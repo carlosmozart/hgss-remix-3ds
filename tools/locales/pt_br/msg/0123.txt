@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 3138df1ffa
+Ela afundou e não sai mais do lugar.

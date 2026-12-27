@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] 78e8fd8e82
+O Lago da Fúria é, na verdade, uma\ncratera feita pela fúria dos GYARADOS.\rA cratera se encheu de água da chuva,\ne assim nasceu o lago.\rEssa é a história que vem do tataravô\ndo meu avô.\rAntes dava para pegar uns MAGIKARP\ncheios de energia lá, mas…\rNão entendo o que está acontecendo.
+
+[1] 2612561293
+O Lago da Fúria não é mais o mesmo\ndesde que aqueles homens de\fpreto chegaram.
+
+[2] e8e005b9c6
+O Lago da Fúria voltou ao normal.\nOs MAGIKARP voltaram.\rTalvez eu ainda realize o meu sonho de\nver o maior MAGIKARP do mundo.\rVocê tem uma Vara de Pesca? Se tiver,\nme ajude, por favor.
+
+[3] 2548f74c7f
+Ah, você tem um MAGIKARP! Vamos ver o\ntamanho desse bebê.\r
+
+[4] a2401b50a5
+{STRVAR_1 52, 0, 0},{STRVAR_1 50, 1, 0} cm! Um MAGIKARP de {STRVAR_1 52, 0, 0},{STRVAR_1 50, 1, 0} cm!\rUau! Este é fora de série!\nTiro o chapéu para você!\rFique com isto como lembrança!\r
+
+[5] bebb24ef3c
+O que vale é o recorde. Pense nisso\ncomo um bônus!
+
+[6] 9e668cdb0f
+{STRVAR_1 52, 0, 0},{STRVAR_1 50, 1, 0} cm!\rQue maravilha! …Ou não.\nJá vi um MAGIKARP do mesmo tamanho.
+
+[7] f44f574da4
+Este MAGIKARP tem {STRVAR_1 52, 0, 0},{STRVAR_1 50, 1, 0} cm.\rMas eu já vi um MAGIKARP de {STRVAR_1 52, 2, 0},{STRVAR_1 50, 3, 0} cm.
+
+[8] d5c6e6a6e4
+O quê? Isso não é um MAGIKARP!
+
+[9] 4bb3209bb8
+…Sua Bolsa está cheia demais! Não cabe\nmais nada…
+
+[10] 256dc3ff7d
+Oh… Então você não pegou um que valha\na pena me mostrar?\fQuem sabe na próxima.

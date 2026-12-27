@@ -1,0 +1,10 @@
+[0] Archer: Oh? Você conseguiu chegar até aqui...? Deve ser um grande talento.|Vamos tomar esta Torre de Rádio e anunciar oficialmente a nossa volta.|Assim, o nosso chefe, Giovanni, deve voltar do seu treinamento solitário.|Vamos recuperar a glória do passado...|Não vou deixar você atrapalhar os nossos planos, feitos com tanto cuidado!
+[1] Archer: Como isto foi acontecer...?|Nossos sonhos deram em nada. No fim, eu não estava à altura da missão.|Como Giovanni fez antes de mim, vou acabar com a Equipe Rocket aqui, hoje.|Adeus...
+[2] Diretor: Oh...!|Você já derrotou todos eles? Muito obrigado!|A sua coragem salvou os Pokémon do país inteiro.|Você merece isto. Aceite, por favor!
+[3] {P} recebeu a Asa Arco-Íris!
+[4] {P} recebeu a Asa de Prata!
+[5] Antigamente, havia outra torre bem aqui.|Quando ela deu lugar à Torre de Rádio, essa Asa Arco-Íris foi achada lá no alto.|Um amigo da Cidade de Cianwood me contou que, com uma Asa Arco-Íris, dá para subir a Torre do Sino, na Cidade de Ecruteak.|Preciso voltar para a minha sala. Até logo!
+[6] Antigamente, havia outra torre bem aqui.|Quando ela deu lugar à Torre de Rádio, essa Asa de Prata foi achada lá no alto.|Um amigo da Cidade de Cianwood me contou que, com uma Asa de Prata, dá para descer a caverna das Ilhas Redemoinho.|Preciso voltar para a minha sala. Até logo!
+[7] Ah, eu quase ia esquecendo!|Segundo o meu amigo de Cianwood, o Pokémon lendário não aparece se você subir a Torre do Sino só com a Asa Arco-Íris.|Parece que é preciso mais uma coisa... Ou algo assim.|O que era mesmo...?|Não consigo lembrar.
+[8] Ah, eu quase ia esquecendo!|Segundo o meu amigo de Cianwood, o Pokémon lendário não aparece se você descer a caverna das Ilhas Redemoinho só com a Asa de Prata.|Parece que é preciso mais uma coisa... Ou algo assim.|O que era mesmo...?|Não consigo lembrar.
+[9] Estava esperando alguma coisa? Isso é o que chamam de Fingimento.|Agora eu preciso mesmo voltar para a minha sala. Até mais!

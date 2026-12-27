@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[0] c75cabc6b3
+Jasmine: …Este Pokémon sempre iluminou\no mar à noite.\r…Mas, de repente, ficou doente… Está\nrespirando com dificuldade…\r…Soube que há uma Farmácia maravilhosa\nem Cianwood…\rMas ela fica do outro lado do mar… E não\nposso deixar a Amphy sem ninguém…\r
+
+[1] 278047ff77
+…Posso pedir que você busque o remédio\npara mim? Por favor?\r
+
+[2] c5e1267d92
+Jasmine: …Esse remédio vai curar\na Amphy?{YESNO 0}
+
+[3] c06849767d
+{STRVAR_1 3, 0, 0} entregou o Remédio Secreto\nà Jasmine.
+
+[4] 2849405979
+Jasmine: …Hã, não me leve a mal,\npor favor…\rA Amphy só aceita as coisas da\nminha mão…\r
+
+[5] 449d40e616
+Jasmine: …\rAmphy, como você está se sentindo?\r
+
+[6] fe670c6a25
+Amphy: Palu! Palulu!\r
+
+[7] 5f9bf1a756
+Jasmine: …Ah, que alívio… Que maravilha…\rMuito, muito obrigada. …Vou voltar para\no Ginásio…\r
+
+[8] 78e731b84d
+Jasmine: …Entendo…\r
+
+[9] 77ee52c859
+…Amphy, aguente firme!\r
+
+[10] aa9d5541ec
+Amphy: … …Pa… palu…\r
+
+[11] ba511d50ed
+A respiração dela está fraca…
+
+[12] 29822070a5
+Amphy: Palu! Palulu!

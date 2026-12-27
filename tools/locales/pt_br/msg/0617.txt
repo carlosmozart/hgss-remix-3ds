@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 48312e9cca
+Isto aconteceu quando eu era jovem.\rDe repente, o céu ficou preto. Um\nPokémon Voador gigante estava tapando\fo sol.\rQue Pokémon será que era?\rParecia um pássaro e parecia\num dragão.
+
+[1] 8f4a417900
+Será que existe mesmo um Pokémon tão\ngrande? Se existe, deve ser poderoso.

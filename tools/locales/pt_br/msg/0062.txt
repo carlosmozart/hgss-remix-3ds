@@ -1,0 +1,88 @@
+#! nomes dialogo
+
+[0] a160fbb539
+Só um Pokémon pode passear com você em\num Pokéwalker…\rNão consigo decidir qual!
+
+[1] 13fa6041e0
+Não parece, mas estou carregando\nmuitos Pokéwalkers! Eles fazem barulho\fquando ando.\rTalvez dar um passeio não seja tão fácil\nquanto pensei…
+
+[2] 9c83ea0ba3
+Prestem atenção, por favor!\r…Ops, preciso parar de pensar como\nprofessora o tempo todo.\rVocê deve treinar Pokémon.\rJá que se esforça tanto, quero que\nfique com isto.\r
+
+[4] 28308eb4c5
+Deixe um Pokémon segurar essa\nGarra Rápida.\rÀs vezes, ele ataca primeiro\nna batalha.
+
+[5] af15eda6de
+É divertido andar com um Pokémon\nfora da Poké Bola, mas o Pokéwalker é\foutra história.
+
+[6] d13961f03b
+Minha mãe não suporta o meu Pokémon e\nnão me deixa brincar com ele em casa.\fMas tudo bem!\rPosso deixá-lo no meu Pokéwalker.\nAssim, estamos sempre juntos!
+
+[7] e7b0236037
+Eu passeio no parque, mas nunca entro\nna grama.\rOs Treinadores sempre\nquerem batalhar…
+
+[8] 00a6462280
+PERSIAN: Fufushaa!
+
+[9] c81c67db48
+Puf, puf, puf…\rEstou… quase… sem ar! Estou correndo\npara tentar carregar o Pokéwalker!
+
+[22] ac40bcc847
+Parque Nacional\nUm Lugar de Descanso para Todos
+
+[23] 4a04d86a86
+Que aviso é este?\rBatalhe apenas na grama do parque.\rParque Nacional\nAdministração
+
+[24] 90ca553226
+Que aviso é este?\rÉ proibido jogar bola.\nPoké Bolas são exceção.\rParque Nacional\nAdministração
+
+[42] 27c9260713
+Participe também do próximo Concurso\nde Captura de Insetos!
+
+[45] bd8b43cd32
+Don: Conseguir ou não o Pokémon certo\né metade sorte.
+
+[48] abc7ded2b8
+Ed: O tamanho do Pokémon não é a única\ncoisa que decide quem vence.
+
+[51] f0fd4d752e
+Abby: Me contaram que os Pokémon\ncoloridos têm mais chance de vencer.\fSerá que é verdade…?
+
+[54] 0528d36f41
+William: Consegui o Pokémon que eu\nqueria, então estou muito feliz.
+
+[57] e0c26f26ca
+Benny: Sabe de uma coisa?\nOutro dia, capturei um SCYTHER e mesmo\fassim não venci…
+
+[60] e37c8c7a41
+Barry: A chance de vencer é maior com\num Pokémon de nível alto. Mas parece\fque não é só isso.
+
+[63] 187249d1ba
+Cindy: Eu adoro Pokémon do tipo Inseto.\rSerá que estou me repetindo?
+
+[66] 44f4e9e8cd
+Josh: Alguém venceu o Concurso com\num CATERPIE!
+
+[69] 53445a481d
+Samuel: Arrgh! Achei que a nota ia\nser maior.
+
+[72] cbbe85db58
+Kipp: Estudar muito os Pokémon do tipo\nInseto não garante a vitória aqui.
+
+[84] e8887915fc
+Bugsy: Oi, {STRVAR_1 3, 0, 0}! Amanhã tem\nConcurso de Captura de Insetos!\rJá venci muitas vezes, então não\nvou participar.\rMas você devia tentar. Tenho certeza\nde que pode vencer!
+
+[85] 66f03e388a
+Bugsy: Oi, {STRVAR_1 3, 0, 0}! Amanhã tem\nConcurso de Captura de Insetos!\rJá venci muitas vezes, então não\nvou participar.\rMas você devia tentar. Tenho certeza\nde que pode vencer!\rA propósito, quer tirar uma\nfoto comigo?{YESNO 0}
+
+[86] 6843089c7e
+Bugsy: Certo! Vamos lá. Sorria!\r
+
+[87] 8752ce4e7b
+Bugsy: Eba! Esta ficou boa!
+
+[88] 8ac09aa991
+Bugsy: Ah, entendi… Tudo bem.\nNão fiquei triste.
+
+[89] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

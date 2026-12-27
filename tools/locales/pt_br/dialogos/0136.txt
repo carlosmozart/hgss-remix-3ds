@@ -1,0 +1,12 @@
+[0] Sabia? Estão construindo uma Zona de Safári logo ali.|Dizem que vai ser muito divertido! Dá para ver vários tipos de Pokémon e capturar à vontade!|Não tem por que não ir, né? Mal posso esperar pela Zona de Safári!|Terminem logo essa obra!
+[1] Sabia? Tem uma Zona de Safári logo ali.|É muito divertido! Dá para ver vários tipos de Pokémon e capturar à vontade!|Não tem por que não ir, né? É logo ali.|Não demora nada. Que tal dar uma passada? Vamos?
+[2] É isso aí! Fica logo ali.|Suba a escada e você sai lá fora. Aí são só uns passos!
+[3] Vale tanto a pena, sabia?
+[4] Viu? A Zona de Safári foi divertida, né? Nem precisa dizer nada! Está na sua cara que foi!
+[5] O quê? Você também quer ir à Zona de Safári?|Ela ainda está em obras. Volte depois, por favor.
+[6] Que bom que todo mundo está ansioso. Mas a moça da recepção parece um pouco dramática demais... Não espere tanto assim!
+[7] Chuck: Ei, {P}! Que bom ver você de novo! Mas nunca imaginei que fosse por aqui.|Será que... você está indo para a Torre Enterrada?|A Torre Enterrada era uma torre enorme que furava o céu.|Dizem que ela tem a ver com o Pokémon mítico que expandiu os mares e com o que alargou as terras.|Mas a torre já não está de pé.
+[8] Chuck: O caminho para a Torre Enterrada é mais difícil do que você imagina.|Você precisa de Escalada e também de Surfar.
+[9] Chuck: Entendi! Então você também derrotou todos os Líderes de Ginásio de Kanto!|Nesse caso, não há com que se preocupar. Acredite em si e siga o seu caminho.|Iá, há, há!
+[10] Tudo é Emoção! Explore e Encontre Pokémon Selvagens!|Zona de Safári do Diretor Baoba//Em Breve!
+[11] Tudo é Emoção! Explore e Encontre Pokémon Selvagens!|Zona de Safári do Diretor Baoba//Aberta e a Todo Vapor!

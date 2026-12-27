@@ -1,0 +1,11 @@
+[0] Daqui para a frente fica a Torre do Sino. Ela foi construída para ser o lugar de descanso de HO-OH, o Pokémon lendário do tipo Voador.|Desde que HO-OH partiu, muita gente subiu a torre para tentar trazê-lo de volta.|Mas ninguém conseguiu fazer HO-OH aparecer...|Morty, o Líder do Ginásio, foi um dos que tentaram.|Parece que você não tem a Insígnia do Ginásio de Ecruteak. Se não consegue nem derrotar o Morty, subir seria perda de tempo.|Desculpe, mas você vai ter que sair.
+[1] Morty, o Líder do Ginásio, subiu esta torre para tentar trazer de volta HO-OH, que não aparece mais.|Nem ele conseguiu.|Parece que você não tem a Insígnia do Ginásio de Ecruteak.|Se não consegue nem derrotar o Morty, subir seria perda de tempo.|Desculpe, mas você vai ter que sair.
+[2] Daqui para a frente fica a Torre do Sino. Ela foi construída para ser o lugar de descanso de HO-OH, o Pokémon lendário do tipo Voador.|Desde que HO-OH partiu, muita gente subiu a torre para tentar trazê-lo de volta.|Mas ninguém conseguiu fazer HO-OH aparecer...|Morty, o Líder do Ginásio, foi um dos que tentaram.|Entendo... Essa é a Insígnia do Ginásio de Ecruteak.|Só a Insígnia não adianta, mas posso deixar você passar.|Por favor, siga em frente.
+[3] Entendo... Essa é a Insígnia do Ginásio de Ecruteak.|Só a Insígnia não adianta, mas posso deixar você passar.|Por favor, siga em frente.
+[4] Por favor, siga em frente.
+[5] Ver HO-OH voltar a esta torre vale muito mais que todo o treinamento por que passei.
+[6] Só quem tem a Asa Arco-Íris recebe permissão para subir ao topo da Torre do Sino...|Mas o Pokémon da cor do arco-íris não desce para qualquer pessoa.|Deve faltar mais alguma coisa. Ouvi dizer que as Moças de Quimono sabem algo sobre isso.
+[7] A região de Johto tem duas lendas.|Uma é a das Ilhas Redemoinho. A outra é a da Torre do Sino...|Na Cidade de Ecruteak, passamos a lenda da Torre do Sino de geração em geração.
+[8] A Torre do Sino tremeu!|Deve ser HO-OH... HO-OH deve ter voltado ao topo!
+[9] Alguém tão jovem enfrentando HO-OH...
+[10] O Pokémon da cor do arco-íris, voando com graça sobre a torre...|O Pokémon de brilho prateado, repousando no fundo do mar em redemoinho...|Tudo isso vai muito além da minha imaginação.

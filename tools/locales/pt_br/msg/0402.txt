@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 00cd48d42c
+Ouvi dizer que às vezes dá para achar\numa Escama Vermelha.\rFalando nisso, conheço alguém\nque gostaria muito de uma Escama\fVermelha. Quem?\rNão lembro…
+
+[1] b55627da05
+Ouvi dizer que às vezes dá para achar\numa Escama Vermelha.\rFalando nisso, conheço alguém\nque gostaria muito de uma Escama\fVermelha. Quem?\rAcho que se chama Senhor alguma coisa…\rComo era mesmo o nome…?

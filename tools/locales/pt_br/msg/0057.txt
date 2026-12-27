@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] bce8ddb73a
+Muita gente já subiu a torre com uma\nAsa Arco-Íris para tentar trazer\fHO-OH de volta.\rMas ninguém conseguiu fazer\nHO-OH aparecer…\rA Asa Arco-Íris só dá permissão para\nsubir esta torre.\rO que HO-OH tanto deseja é a confiança\ninvisível entre pessoas e Pokémon…\rOu alguém capaz de restaurar\nesse laço…\r
+
+[1] 06bd1e38be
+Há muito tempo, um Pokémon vivia no alto\ndesta torre. Era HO-OH.\rMas ele voou para longe, e ninguém mais\no viu…\rSe alguém capaz de restaurar a\nconfiança profunda entre pessoas e\fPokémon viesse aqui com algo ligado\fa HO-OH… Talvez ele descesse por\fessa pessoa…\r
+
+[2] df0084fdbb
+Isso que você tem…!\r
+
+[3] 1a9b99daa7
+Você conseguiu… Pode passar.
+
+[4] a39e8f8ff6
+Essa Asa Arco-Íris só dá permissão\npara subir a torre.\rSe você não for alguém capaz de\nrestaurar a confiança entre pessoas e\fPokémon, HO-OH nunca vai aparecer…
+
+[5] 8f2d1b0947
+Hmmm.\rEntão foram você e o Sino!
+
+[6] 74bbdcb9dd
+Você tem um talento notável para a\nsua idade…
+
+[7] 366ae31a88
+Morty: A Torre do Sino é onde pessoas e\nPokémon testam a sua confiança.\rTalvez você tenha nascido com um dom…\nVamos trocar telefones?\rEu adoraria examinar a confiança\nentre você e os seus Pokémon.{YESNO 0}
+
+[8] afa4837941
+{STRVAR_1 3, 0, 0} registrou o Morty\nno Pokégear!
+
+[9] d093573d14
+Morty: Ligue para mim nas noites de\nterça. Devo estar livre e a postos.
+
+[10] 56b55ed3c2
+Morty: Eu queria muito ver a confiança\nentre você e os seus Pokémon…
+
+[11] f0c23a184b
+Morty: Quer trocar telefones?{YESNO 0}

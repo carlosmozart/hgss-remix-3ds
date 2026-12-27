@@ -1,0 +1,7 @@
+[0] O Coliseu, lá em cima, serve para batalhas em conexão.|O número de batalhas e os resultados ficam registrados no verso do seu Cartão de Treinador.
+[1] Ah, você é da Equipe Rocket...
+[2] Quantos tipos de Pokémon será que existem no mundo?|Há muito tempo, o Professor Oak dizia que eram 150...|Desde então, descobriram muitos Pokémon novos em outras regiões.|Hoje conhecemos quase 500 tipos...
+[3] A Equipe Rocket...!
+[4] Nem sempre vence o Pokémon de nível mais alto.|Afinal, o tipo dele pode estar em desvantagem.|Acho que não existe um único Pokémon que seja o mais forte de todos.
+[5] Acho que já vi você antes...|Você deve ter um motivo para se vestir assim, né...?
+[6] Olha, eu não me importo de curar Pokémon, nem que sejam da Equipe Rocket...|Mas não se meta nos outros lugares, tá?

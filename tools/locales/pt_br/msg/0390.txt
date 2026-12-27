@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] 4ac11a8876
+É uma árvore esquisita! Quer usar o\nRegador Squirtle?{YESNO 0}
+
+[1] 06c00bc2da
+{STRVAR_1 3, 0, 0} usou o Regador Squirtle!\r
+
+[2] 845c6a7d0b
+A árvore esquisita não gostou do\nRegador Squirtle!\rA árvore esquisita atacou!\r
+
+[3] b7b8b77cea
+Ei!\rUma pedra já fechou o seu caminho e deu\ntrabalho? É claro que sim!\rPara gente como você, existe uma MO\nque salva o dia!\r
+
+[4] 69585f6199
+Foi você quem deu um jeito na árvore\nesquisita do caminho?\rVocê é demais! Tome isto!\r
+
+[5] 9f022810e8
+É o Esmaga Pedra, que deixa qualquer um\nno chão.\rCom a Insígnia do Ginásio da Cidade\nde Violet, ele também quebra pedras\fno caminho!\rMas cuidado! É difícil para um Pokémon\nesquecer golpes ocultos como este.\rPense bem em qual Pokémon\ndeve aprender.
+
+[6] 45bcc9baa0
+Sua Bolsa está cheia!
+
+[7] c969cd4f27
+Uma árvore esquisita está fechando o\ncaminho para a Cidade de Ecruteak.\rNão consigo ir às compras. Alguém devia\ndar um jeito nisso.
+
+[8] beb48993d2
+A árvore esquisita sumiu, como se\ntivesse saído andando…! O quê?\fEra um Pokémon?\rBom, finalmente posso ir às compras\nem Ecruteak.\rSeguindo o caminho onde ficava a\nárvore esquisita, você chega à Cidade\fde Ecruteak!
+
+[9] 9b5e16a002
+Rota 36\nEcruteak ao norte
+
+[10] f14172d291
+Ruínas de Alph\nEntrada Norte
+
+[11] eddda97b80
+Dicas para Treinadores\rPokémon da mesma espécie podem\nparecer iguais, mas crescem de\fmaneiras diferentes.\rNo começo, a força deles parece a\nmesma, mas isso pode mudar conforme\feles crescem.
+
+[12] d20e968e32
+Dicas para Treinadores\rO golpe Cavar leva você de volta\nà entrada.\rPara explorar uma caverna ou coisa\nparecida, um Pokémon com Cavar\fajuda muito.
+
+[13] 91f6828d72
+Eu sou a Floria, da Floricultura!\rEscute, escute! Quando joguei água\nnaquela árvore que se remexe, ela deu\fum pulo!\rSó pode ser um Pokémon.\rAposto que, com um bom banho, ela leva\num susto e para de fingir!
+
+[14] 5c842b1e69
+Eu sou a Floria, da Floricultura!\rEscute, escute! Quando joguei água\nnaquela árvore que se remexe, ela deu\fum pulo! Só pode ser um Pokémon.\fSe você der um bom banho nela…\rAh, esse é o Regador Squirtle!\rMolhe a árvore para mim! Quero ver o\nque acontece!
+
+[15] aae5705371
+Que divertido!\rQuero lhe dar isto por me\ndivertir tanto!\r
+
+[16] 07ac140d87
+Com os Vasos de Frutas, você cultiva\nqualquer Fruta, de qualquer região,\fsem preocupação!\r
+
+[17] 3edc2e9534
+É mesmo!\nVou lhe dar umas Frutas também.\rSem Frutas, os Vasos não servem\npara nada.\r
+
+[18] 9ba5ece575
+Plante as Frutas na terra e regue de\nvez em quando. Aí elas crescem fortes!\rPreciso voltar para Goldenrod.\nVocê está indo para Ecruteak?\rEntão siga para o norte. A gente se vê!\r

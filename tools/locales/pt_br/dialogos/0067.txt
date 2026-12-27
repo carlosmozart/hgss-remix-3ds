@@ -1,0 +1,17 @@
+[0] Temos gravações dos gritos de muitos dos Pokémon já encontrados.|Devem ser uns 200 tipos.
+[1] Para quem treina, os Pokémon são parceiros queridos.|É horrível ver a Equipe Rocket tentando controlar os Pokémon.
+[2] Transmitimos programas divertidos 24 horas por dia.|Eu também vou me esforçar o dia inteiro!
+[3] O chefe da Equipe Rocket se trancou lá dentro.|Mas o Diretor consegue abrir a porta.|Ele está no 4º andar. Por favor, salve o Diretor!
+[4] O Diretor está bem?
+[5] Muito obrigado! Você é demais! Isto é um sinal da minha gratidão.
+[6] {P} recebeu a MT11!
+[7] É o Dia de Sol. Ele aumenta por um tempo o poder dos golpes do tipo Fogo.
+[8] Ah, sua Bolsa está cheia.
+[9] Você foi simplesmente incrível!
+[10] A porta está trancada... É preciso um Cartão-chave.
+[11] É a entrada do Cartão-chave.
+[12] {P} inseriu o Cartão-chave.
+[13] Você deve conseguir abrir a porta com o Cartão-chave!
+[14] É a entrada do Cartão-chave.
+[15] 2º andar - Pessoal
+[16] Música Pokémon//com o DJ Ben

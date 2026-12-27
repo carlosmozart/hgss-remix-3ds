@@ -1,0 +1,85 @@
+#! nomes dialogo
+
+[0] e322d52bc4
+Lance: Está tudo bem?\rOs seus Pokémon estão feridos e\ncansados. Tome, dê a eles um pouco do\fmeu remédio.\r
+
+[1] f5a29e1724
+Lance: {STRVAR_1 3, 0, 0}, vamos dar o nosso\nmelhor pelos Pokémon.\r
+
+[2] f5a29e1724
+Lance: {STRVAR_1 3, 0, 0}, vamos dar o nosso\nmelhor pelos Pokémon.\r
+
+[3] 504e114b06
+Ariana: Pode parar aí!
+
+[4] 1853b5dde6
+Ariana: Não podemos deixar uma criança\ncomo você fazer o que bem entende\fpara sempre.\rIsso fere o orgulho da Equipe Rocket\nde novo e de novo.\fE ele vai diminuindo, entende?\r…Então está na hora de acabar com\nvocê. Por mais força que você tenha, se\fnós dois lutarmos ao mesmo tempo, você\fnão tem chance de vencer.\fNão concorda?\rHi, hi, hi! Sinto muito, querida criança.\nAgora, prepare-se para a surra.\r
+
+[5] 185273d8ab
+Lance: Esperem!\rUma batalha de dois contra um?\nQue injustiça!\rÉ a cara da Equipe Rocket jogar\nsujo assim. Permitam que eu entre\fna batalha!\r
+
+[6] df00229c1f
+Ariana: O quê? Você tinha um cúmplice?\nOnde está a sua dignidade?\rComo chefe interina no lugar de\nGiovanni, vou mostrar o erro que é se\fmeter com a Equipe Rocket!\r
+
+[7] 4a64b23ad4
+Tsc, você tem força mesmo. Que pena.\rSe entrasse para a Equipe Rocket,\npoderia chegar ao cargo de Executivo.\r
+
+[8] a94fb4a13b
+Ariana: Mas tudo bem. A transmissão de\nteste foi um sucesso total.\rNão importa mais o que aconteça com\neste esconderijo.\rTemos planos muito maiores. Logo você\nvai conhecer o verdadeiro poder da\fEquipe Rocket.\rAproveite enquanto pode… Hi, hi, hi…\r
+
+[9] 4159e49e87
+Lance: É isso. Derrotamos todos os\nmembros da Equipe Rocket daqui.\rMas estou preocupado com o rapaz\nde cabelo vermelho que enfrentei\fno caminho…\r
+
+[10] ebe7c84a52
+Desculpe, {STRVAR_1 3, 0, 0}.\nVi que você estava indo tão bem que só\ffiquei olhando.\rAgora só falta desligar aquele estranho\nsinal de rádio.\r
+
+[11] ebe7c84a52
+Desculpe, {STRVAR_1 3, 0, 0}.\nVi que você estava indo tão bem que só\ffiquei olhando.\rAgora só falta desligar aquele estranho\nsinal de rádio.\r
+
+[12] b84791fc0a
+É esta máquina que está causando\ntodos os problemas. Não vejo nenhum\fbotão nela…\rNão há escolha. Temos que fazer todos\nos ELECTRODE desmaiarem.\rIsso deve impedir a máquina de\ntransmitir aquele sinal estranho.\rOs ELECTRODE não têm culpa, e isso me\ndeixa triste.\r{STRVAR_1 3, 0, 0}, vamos dividir a tarefa.\r
+
+[13] b84791fc0a
+É esta máquina que está causando\ntodos os problemas. Não vejo nenhum\fbotão nela…\rNão há escolha. Temos que fazer todos\nos ELECTRODE desmaiarem.\rIsso deve impedir a máquina de\ntransmitir aquele sinal estranho.\rOs ELECTRODE não têm culpa, e isso me\ndeixa triste.\r{STRVAR_1 3, 0, 0}, vamos dividir a tarefa.\r
+
+[14] 3a98574eb2
+Lance: Deixe este lado comigo.\r
+
+[15] 548f580655
+Lance: Aquele sinal estranho enfim\nparou. O lago deve voltar ao normal.\fVocê é demais!\rAgradeço em nome de todos os Pokémon.\nAh, sim. Fique com isto.\rAchei aqui, mas não tenho uso para ela.\r
+
+[16] f615506f05
+{STRVAR_1 3, 0, 0} recebeu a MO05 de Lance!
+
+[17] f7b5bc60dc
+Lance: Esse é o Redemoinho.\rEnsine a um Pokémon para atravessar\náguas bravas. Mas lembre-se de\fuma coisa.\rFora de batalha, você só pode usar\nesse golpe com a Insígnia do Ginásio\fde Mahogany.\r
+
+[18] bacfd03d39
+{STRVAR_1 3, 0, 0}…\rO caminho até o topo da Liga Pokémon é\nlongo e difícil.\rMesmo sabendo disso, você vai seguir\nem frente?\r………………\rEntendo. É, você tem razão.\rSe desistisse tão fácil, nem teria\ncorrido atrás desse sonho.\rMal posso esperar para ver você\nde novo!\r
+
+[19] bacfd03d39
+{STRVAR_1 3, 0, 0}…\rO caminho até o topo da Liga Pokémon é\nlongo e difícil.\rMesmo sabendo disso, você vai seguir\nem frente?\r………………\rEntendo. É, você tem razão.\rSe desistisse tão fácil, nem teria\ncorrido atrás desse sonho.\rMal posso esperar para ver você\nde novo!\r
+
+[20] b7e6a69ebd
+“O Transmissor de Rádio”\rParece que esta porta confere a voz de\nquem diz a senha antes de abrir…
+
+[21] 0f59f27673
+A porta está fechada…\r{STRVAR_1 3, 0, 0} informou a senha.\rA porta se abriu!\r
+
+[22] 3870e181c1
+É o transmissor de rádio que está\nenviando o sinal sinistro.\rEle está funcionando a todo vapor.
+
+[23] c942e94fbf
+O transmissor de rádio enfim parou a\nsua transmissão maligna.
+
+[24] 57d8f6151b
+MURKROW: A senha é… Viva Giovanni.\r
+
+[25] 57d8f6151b
+MURKROW: A senha é… Viva Giovanni.\r
+
+[26] 57d8f6151b
+MURKROW: A senha é… Viva Giovanni.\r
+
+[27] f683af8279
+MURKROW gritou a senha, imitando a voz\nde Petrel.\r………………\rO sistema de reconhecimento de voz\ndestrancou a porta!\r

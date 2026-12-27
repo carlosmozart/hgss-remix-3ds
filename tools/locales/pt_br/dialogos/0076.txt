@@ -1,0 +1,11 @@
+[0] Você veio lá de cima...?|Então! Deve ter resolvido o quebra-cabeça do painel de pedra!|Que maravilha!|Você parece ter jeito para a arqueologia. Vou lhe dar este Relatório UNOWN.|Ele registra os UNOWN que você captura. Com certeza vai ser útil!
+[1] Há uma presença estranha aqui...
+[2] É uma sala grande, mas não há nada aqui.
+[3] Este lugar tem um ar místico.|...Ou um ar histórico... Ou um ar sinistro...|Ou um ar antigo... Ou um ar solene... Ou um ar gelado...|No fundo, é um lugar meio etéreo.
+[4] As ruínas nunca foram saqueadas nem alteradas. Também não há pichações.|Está tudo bem conservado. Algo aqui deve dar às pessoas a vontade de preservar.
+[5] É uma réplica de um Pokémon antigo.
+[6] Hmm.|Estudo as ruínas há muitos anos, mas alguma coisa está... diferente.
+[7] Uau!|As figuras de UNOWN na parede...|Parece que estão olhando para mim!
+[8] O que é isso? Algo sinistro está fazendo as minhas pernas tremerem. Não consigo parar!
+[9] Oh, você está bem? Você sumiu bem na minha frente. Que susto!
+[10] Entendi.|O poder de ARCEUS e o dos UNOWN reagiram e criaram uma energia enorme, que levou você às Ruínas Sinjoh...?|Os UNOWN, as Ruínas de Alph e ARCEUS... O mistério só aumenta...|Fiquei com mais curiosidade ainda!|Um dia, vou resolver todos esses mistérios!

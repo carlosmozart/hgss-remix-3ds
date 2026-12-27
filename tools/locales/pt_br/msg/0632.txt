@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 42d07cbcfd
+No distante Planalto Índigo fica a\nLiga Pokémon.\rOuvi dizer que os melhores Treinadores\ndo país se reúnem lá.
+
+[1] 934544e093
+Havia um golpe que eu precisava ensinar\nao meu Pokémon de qualquer jeito.\rEntão pedi ao Apagador de Golpes que\nfizesse ele esquecer um golpe de MO.
+
+[2] 9de992c118
+Dizem que, atrás do Ginásio Pokémon, há\numa caverna especial onde os Líderes\fde Ginásio treinam.

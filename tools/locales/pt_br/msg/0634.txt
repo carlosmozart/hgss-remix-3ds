@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] 7446634594
+DRAGONAIR é uma graça, mas não tenho\nnenhum. Você tem DRAGONAIR㊛?\rQuer trocar pelo meu DODRIO?{YESNO 0}
+
+[1] d9b56608fb
+Uau! Obrigada!\nEu sempre quis um DRAGONAIR!
+
+[2] 07dda8dda9
+Isso não é DRAGONAIR㊛. Se conseguir\num, troque comigo, por favor.
+
+[3] 6f21b6bf1e
+Não quer trocar? Ah, puxa…
+
+[4] 79d1f6a098
+Como vai o DODRIO que eu troquei\ncom você?\rO seu DRAGONAIR é tão fofo!
+
+[5] 02bba2c223
+Oh? {STRVAR_1 0, 0, 0}, o seu Pokémon…\r
+
+[6] 41d4b76872
+Ele se esforçou muito, muito mesmo,\nnão foi?\rComo recompensa, dê a ele a Fita\ndo Esforço.\r
+
+[7] b7def8ed9e
+{STRVAR_1 3, 1, 0} recebeu a Fita do Esforço.\r
+
+[8] 179a619c30
+{STRVAR_1 3, 1, 0} pôs a Fita do Esforço\nem {STRVAR_1 0, 0, 0}.
+
+[9] 0a8d8e5edf
+Ele precisa se esforçar um pouco mais.\rSe conseguir, vou dar uma coisa legal\nao seu Pokémon.
+
+[10] 4257e66a09
+Vejo que ele está se esforçando um\npouco mais.\rMas ainda falta mais esforço!
+
+[11] b038eaa02c
+Vejo que ele está se esforçando\nbastante.\rMas ainda falta só um pouco mais\nde esforço!
+
+[12] 462e192948
+Vejo que ele está se esforçando muito.\rMas ainda falta um pouquinho\nde esforço!
+
+[13] bda42f2b50
+Vejo que ele está se esforçando demais.\rEstá quase lá. Só mais um tiquinho de\nesforço e pronto!
+
+[14] d9ab12cb6e
+Oh! A Fita do Esforço ficou ótima\nem {STRVAR_1 0, 0, 0}!

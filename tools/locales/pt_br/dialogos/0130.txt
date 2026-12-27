@@ -1,0 +1,33 @@
+[0] Hm... Que bom ver você aqui. Nem precisa explicar por que veio.|Foi a Clair que mandou você aqui, não foi? Aquela menina dá trabalho...|Sinto muito, mas preciso testar você.|Não se preocupe: são só algumas perguntas. Vamos lá?
+[1] O que os Pokémon são para você?
+[2] O que ajuda você a vencer batalhas?
+[3] Que tipo de Treinador você quer enfrentar?
+[4] O que é mais importante para criar Pokémon?
+[5] Pokémon fortes. Pokémon fracos. Quais são mais importantes?
+[6] Hm... Entendo... Você se importa muito com os Pokémon.|Isso é admirável. Essa convicção é o que importa!|{P}, não perca essa crença.|Ela vai ajudar você na Liga Pokémon.
+[7] Hã? Não ouvi direito...
+[8] O que foi que você disse?
+[9] Oh, entendo...
+[10] E então, como foi?|Acho que nem preciso perguntar. Você não passou, né? ...|...O quê? Passou?
+[11] {SIZE 200}Não pode ser!{SIZE 100}
+[12] É mentira! Nem eu fui aprovada!
+[13] Clair!|Esta criança é impecável, em habilidade e em espírito!|Admita a derrota e entregue a Insígnia da Ascensão!|...Ou preciso contar isso ao Lance?
+[14] E-eu entendi...
+[15] Tome, esta é a Insígnia da Ascensão... Ande logo! Pegue!
+[16] {P} recebeu a Insígnia da Ascensão de Clair!
+[17] Com a Insígnia da Ascensão, os seus Pokémon podem usar o golpe que sobe cachoeiras.|Além disso, todos os Pokémon vão reconhecer você e obedecer a cada ordem sem questionar.
+[18] Clair...|Reflita sobre o que falta a você e esta criança tem.
+[19] ... ...
+[20] A propósito... Já ouviu falar de LUGIA?|É um Pokémon que teria vivido perto das Ilhas Redemoinho... ...Deixe para lá.|São só devaneios de um velho.
+[21] A propósito... Já ouviu falar de LUGIA? Hã...|Entre Olivine e Cianwood ficam as Ilhas Redemoinho.|No fundo da caverna de lá há uma cachoeira enorme. Dizem que LUGIA|descansa nas profundezas da bacia da cachoeira...|Soube que é preciso ter uma Asa de Prata para chegar à bacia...
+[22] No fundo da caverna de lá há uma cachoeira enorme. Dizem que LUGIA|descansa nas profundezas da bacia da cachoeira...|Soube que é preciso ter uma Asa de Prata para chegar à bacia...
+[23] Volte quando quiser.
+[24] Faz muito tempo que ninguém recebia a rara aprovação do nosso Mestre.|Desde o jovem Mestre Lance, na verdade.
+[25] Você conhece o jovem Mestre Lance?|Ele é a cara do nosso Mestre quando jovem. Está no sangue.
+[26] Hm... Que bom ver você aqui.|Você chegou em boa hora. Tenho uma coisa para você.|Leve este DRATINI como prova de que agora conheço o seu valor.
+[27] {P} recebeu DRATINI do Mestre!
+[28] Hm? Sua equipe está completa.
+[29] Os Pokémon Dragão são o símbolo do nosso clã.|Você mostrou que podemos lhe confiar um deles.
+[30] Parece que a Clair aprendeu uma lição valiosa com você.|Como avô dela, eu agradeço.
+[31] Um menino mais ou menos da sua idade está treinando aqui.|Ele lembra muito a Clair quando era mais nova. Fico um pouco preocupado...
+[32] Quer dar um apelido ao DRATINI que você recebeu?

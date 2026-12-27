@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 5feff7cd91
+Estou esperando para ver a evolução de\num SLOWPOKE. Observando, descobri uma\fcoisa nova.\rUm SLOWPOKE com uma Pedra do Rei\ncostuma ser mordido por um SHELLDER.\rTome, fique com uma Pedra do\nRei também.
+
+[2] a8a3c410f1
+Vou ser como o SLOWPOKE.\rVou esperar com calma até ver um\ndeles evoluir.

@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] a6077ee18b
+O trem não chega…\rJá sei! Vou levar os passageiros\nnas costas!\rNão vai dar certo.
+
+[1] eff6f39dbc
+O Trem Magnético voltou a funcionar!\rOs passageiros precisam passar pela\ncatraca automática…\r
+
+[2] 896f49e8c9
+…Bip!\rSinto muito, mas é preciso ter um Passe\npara embarcar no Trem Magnético…\r
+
+[3] e1ffa338df
+Os passageiros precisam passar pela\ncatraca automática…\r
+
+[4] 261d8c562e
+Plim… fuip! Aqui está o seu Passe\nde volta.\rO trem para a Cidade de Saffron já\nvai partir.
+
+[5] 1942c0167a
+Boa viagem! Ela vai ser magnética e\nmuito atraente!
+
+[6] 00e2266830
+Estamos chegando a Goldenrod!\nGoldenrod! A sílaba forte é o “Gol”!
+
+[7] 88323009f7
+Boa viagem! Ela vai ser magnética e\nmuito atraente!\r
+
+[8] 9c2b2c3ab8
+Eu sou o Presidente.\rMeu sonho era construir um trem mais\nrápido que qualquer Pokémon.\rEle deixou Johto muito mais perto\nde Kanto.
+
+[9] 8995489574
+Pedimos a gentileza de não deixar\nPokémon grandes fora da Poké Bola\fna estação.

@@ -1,0 +1,2 @@
+[0] Os seus Pokémon já sabem o golpe que leva pessoas pela água?
+[1] Meu BUTTERFREE veio do meu namorado, que mora no exterior.|Ele trouxe uma Carta. Quer saber o que diz?|Vejamos...|Não! É segredo!

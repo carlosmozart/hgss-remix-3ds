@@ -1,0 +1,14 @@
+[0] Ei, você! Como vai o treinamento dos seus Pokémon?|Já reparou que, nas montanhas, às vezes há pedras redondas bem no meio do caminho...?|Dá para mover essas pedras com o golpe oculto Força!|Ouvi dizer que os Montanhistas do Monte Mortar às vezes têm um de sobra...
+[1] Nhac... nhac...|...Cof! Argh... Engasguei!|Ufa! Foi por pouco. Preciso mastigar antes de engolir.
+[2] Sempre que chego a Olivine, passo no Café Olivine.|Tudo no cardápio me deixa mais forte. Não consigo parar de comer!
+[3] O cardápio do Café Olivine é cheio de comida reforçada para Marinheiros fortões!
+[4] Jasmine: Oi! ...!|Estes pratos vazios na minha frente não são todos meus...|Hã...|Na verdade, quem se sentou aqui antes de mim comeu muito...|Enfim, quer trocar telefones?
+[5] {P} registrou a Jasmine no Pokégear!
+[6] Jasmine: Agora podemos conversar a qualquer hora.|Acho que consigo batalhar às quartas, perto do meio-dia. Vou esperar a sua ligação!
+[7] Jasmine: Oh... Entendo...
+[8] Jasmine: Mudou de ideia? Quer trocar telefones?
+[9] Jasmine: Parece que nós... sempre nos esbarramos por aí.|Que tal tirar uma foto para guardar de lembrança?
+[10] Jasmine: Tudo pronto?
+[11] Jasmine: Você foi muito bem. A foto ficou bonita.
+[12] Jasmine: Entendo...
+[13] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

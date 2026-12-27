@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] efd3158f86
+Ah. Você está em uma aventura com os\nseus Pokémon?\rBem, o que é uma aventura sem caça\nao tesouro?\rEstou certo ou estou certo?{YESNO 0}
+
+[1] 1de9d01a92
+Ótimo! Você entende o verdadeiro\nespírito da aventura.\rGostei! Leve isto com você.
+
+[3] 81c99ef865
+Há muitos itens por aí que não estão\nà vista.\rToque no Achador de Itens por um tempo\ne veja se ele faz um som agudo.\rSe fizer, há um item perto de você.\rUsar o aparelho enquanto anda ajuda a\nachar itens.\rAh, é! Ouvi dizer que há itens na Torre\nQueimada, em Ecruteak.
+
+[4] d298cdf3bf
+Oh… Bem, cada um com o seu gosto…
+
+[5] 5b3ff295dc
+História de Ecruteak\rQuer ler?{YESNO 0}
+
+[6] 5515be169f
+Em Ecruteak, havia duas torres.\nCada uma era o poleiro de um Pokémon\fVoador poderoso.\rMas uma das torres foi destruída\npelo fogo.\rOs dois Pokémon nunca mais\nforam vistos…\rContinuar lendo?{YESNO 0}
+
+[7] 986b8b5450
+Ecruteak também era o lar de três\nPokémon que corriam pela cidade.\rDizia-se que nasceram da água, do raio\ne do fogo.\rMas eles não conseguiam conter o seu\npoder imenso.\rEntão, conta-se, os três correram\ncomo o vento para os campos.

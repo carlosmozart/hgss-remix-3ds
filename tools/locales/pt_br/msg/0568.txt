@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] ae31253bd8
+Algum dos seus Pokémon conhece…\nos tais golpes ocultos?\rQuando um Pokémon desmaia, só\nquer dizer que ele não tem forças\fpara batalhar.\rMas ele ainda pode usar golpes ocultos\nfora das batalhas!
+
+[1] cf566ffdb3
+No PC do Bill, cada Caixa guarda até\n30 Pokémon.
+
+[2] 56e30dbe87
+Sabe o que é uma Bolota?\rA gente abre, tira o miolo e põe em uma\nmáquina especial…\fAí dá para capturar Pokémon!\rAntes de existirem as Poké Bolas,\ntodo mundo usava Bolotas para\fcapturar Pokémon.\n

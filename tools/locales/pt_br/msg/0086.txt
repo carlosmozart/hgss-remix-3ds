@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 8a6f4b7e9b
+É uma réplica de um Pokémon antigo.
+
+[1] 4a7690f37e
+Hmm.\rEstudo as ruínas há muitos anos, mas\nalguma coisa está… diferente.\r
+
+[2] d592f52a94
+Uau!\rAs figuras de UNOWN na parede…\rParece que estão olhando para mim!\r
+
+[3] 9fe52f8b5a
+O que é isso? Algo sinistro está fazendo\nas minhas pernas tremerem.\fNão consigo parar!\r
+
+[4] f9dfd7a545
+Oh, você está bem? Você sumiu bem na\nminha frente. Que susto!\r
+
+[5] 16f7dc1e2d
+Entendi.\rO poder de ARCEUS e o dos UNOWN\nreagiram e criaram uma energia enorme,\fque levou você às Ruínas Sinjoh…?\rOs UNOWN, as Ruínas de Alph e ARCEUS… O\nmistério só aumenta…\rFiquei com mais curiosidade ainda!\rUm dia, vou resolver todos\nesses mistérios!\r

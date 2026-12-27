@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] a53f855d1a
+Oi. Você deve estar a passeio! Que tal\ntirar uma foto aqui?\rViu a câmera lá fora? Fui eu que pus!\rTalvez você encontre os meus parentes\npor aí.\rEnfim, tire uma foto! Vá até a câmera, e\nela fotografa você.\rVai ser uma bela lembrança da viagem\ncom os seus Pokémon!

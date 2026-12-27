@@ -1,0 +1,40 @@
+[0] Hã... Quem foi que você disse que eu sou mesmo?|... ...|Ah, sim, agora lembrei! Sou o Apagador de Golpes!
+[1] Você veio para eu fazer o seu Pokémon esquecer alguns golpes?
+[2] Qual Pokémon deve esquecer um golpe?
+[3] Lembre-se de mim se houver golpes que precisem ser esquecidos.
+[4] Esse Pokémon só sabe um golpe, então não dá para esquecer...
+[5] O quê? Isso é um Ovo. Ovos não sabem nenhum golpe.
+[6] Certo. Qual golpe deve ser esquecido?
+[7] Hm! O golpe {V6, 0, 0}? É para esquecer esse golpe?
+[8] Funcionou perfeitamente!|O seu Pokémon esqueceu {V6, 0, 0} por completo.
+[9] Eu? Sou o Maníaco por Golpes de Pokémon.|Conheço todos os golpes que os Pokémon aprendem ao subir de nível e posso fazer com que se lembrem deles.|Se quiser, faço um Pokémon seu relembrar um golpe.|Mas... aham! Isso tem um preço.|Faço um Pokémon relembrar um golpe em troca de uma Escama de Coração.
+[10] Rá! É isso! É uma legítima Escama de Coração!|Já sei: você quer que eu ensine um golpe a um dos seus Pokémon?
+[11] Se algum Pokémon seu precisar relembrar um golpe, volte com uma Escama de Coração.
+[12] Qual Pokémon precisa de aula?
+[13] Que golpe ele deve relembrar?
+[14] Desculpe...|Não há nenhum golpe que eu possa fazer esse Pokémon relembrar.
+[15] Hein?|Não acha que é difícil um Ovo relembrar um golpe?|Ele nem nasceu ainda.
+[25] {V3, 3, 0} entregou uma Escama de Coração em troca.
+[26] Ho, ho, ho... Eu sou a Vovó Wilma.|Sinto em você um leve talento para domar dragões.|Quer que eu ensine um golpe a um dos seus Pokémon?
+[27] Ah, é você de novo...|Quer que eu ensine o melhor golpe do tipo Dragão que conheço a um dos seus Pokémon?
+[28] Bem, se mudar de ideia, volte aqui.
+[29] Entendo... Gosto do seu espírito de aventura.|Mas nenhum dos Pokémon que estão com você pode aprender o golpe.
+[30] Muito bem, agora escolha o Pokémon a quem devo ensinar o golpe.
+[31] Sinto muito, mas...|Esse Pokémon pode aprender o golpe, só que ainda não confia totalmente em você...|Até lá, não posso ensinar.
+[32] Sinto muito, mas... Esse Pokémon não pode aprender o golpe.
+[33] Hmm...|Ensinar um golpe a um Ovo é um desafio que está além de mim.
+[34] Oh? Esse Pokémon já sabe {V6, 0, 0}, viu?
+[42] O poder destrutivo do Meteoro do Dragão é assombroso.|Mas ele também reduz o Ataque Especial de quem o usa.
+[43] A sua busca por poder trouxe você até aqui...|Muito bem.|Vou recompensar a sua paixão com golpes absolutamente espantosos.|São os golpes supremos!|Quer que eu os ensine aos seus Pokémon?
+[44] Os golpes supremos!|Quer que eu os ensine aos seus Pokémon?
+[45] A qual Pokémon devo ensinar um golpe?
+[46] Hmm... Bem, tudo bem também. Volte se mudar de ideia.
+[48] Esse Pokémon não pode aprender o golpe! Leia o aviso ali! Quec!
+[49] Ensinar um golpe a um Ovo? Nem eu consigo! Quec!
+[50] O seu laço com o Pokémon ainda não é forte o bastante! Quec!
+[51] Esse Pokémon já sabe o golpe que ofereci! Quec!
+[52] Devo ensinar Queimadura Explosiva a {V0, 0, 0}?
+[53] Devo ensinar Hidro Canhão a {V0, 0, 0}?
+[54] Devo ensinar Planta Mortal a {V0, 0, 0}?
+[61] Os golpes supremos podem ser ensinados aos Pokémon desta lista!|Os ardentes Pokémon do tipo Fogo//{CURSOR_X 7}CHARIZARD TYPHLOSION//{CURSOR_X 7}BLAZIKEN INFERNAPE|Os agitados Pokémon do tipo Água//{CURSOR_X 7}BLASTOISE FERALIGATR//{CURSOR_X 7}SWAMPERT EMPOLEON|Os calmos Pokémon do tipo Planta//{CURSOR_X 7}VENUSAUR MEGANIUM//{CURSOR_X 7}SCEPTILE TORTERRA
+[62] Muito bem, vou ensinar um golpe a {V0, 0, 0}...

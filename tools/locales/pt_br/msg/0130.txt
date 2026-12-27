@@ -1,0 +1,100 @@
+#! nomes dialogo
+
+[0] 8ef876e0db
+Hm… Que bom ver você aqui. Nem precisa\nexplicar por que veio.\rFoi a Clair que mandou você aqui, não\nfoi? Aquela menina dá trabalho…\rSinto muito, mas preciso testar você.\rNão se preocupe: são só algumas\nperguntas. Vamos lá?\r
+
+[1] ed5ff330fb
+O que os Pokémon são para você?{YESNO 0}
+
+[2] c8b7b8425d
+O que ajuda você a vencer batalhas?{YESNO 0}
+
+[3] 16177ae212
+Que tipo de Treinador você\nquer enfrentar?{YESNO 0}
+
+[4] c38b9a06e7
+O que é mais importante para\ncriar Pokémon?{YESNO 0}
+
+[5] 5c74da327d
+Pokémon fortes. Pokémon fracos.\nQuais são mais importantes?{YESNO 0}
+
+[6] 81ab82ae69
+Hm… Entendo… Você se importa muito com\nos Pokémon.\rIsso é admirável. Essa convicção é o\nque importa!\r{STRVAR_1 3, 0, 0}, não perca essa crença.\rEla vai ajudar você na Liga Pokémon.\r
+
+[7] cdf70f6d09
+Hã? Não ouvi direito…\r
+
+[8] e4f85f6615
+O que foi que você disse?
+
+[9] 0f66d1aee2
+Oh, entendo…\r
+
+[10] 0364ccfcf9
+E então, como foi?\rAcho que nem preciso perguntar. Você\nnão passou, né? …\r…O quê? Passou?\r
+
+[11] 4671a921f5
+{SIZE 200}Não pode ser!{SIZE 100}\r
+
+[12] 74d2a1bfef
+É mentira! Nem eu fui aprovada!\r
+
+[13] 1ac8edd7b5
+Clair!\rEsta criança é impecável, em habilidade\ne em espírito!\rAdmita a derrota e entregue a Insígnia\nda Ascensão!\r…Ou preciso contar isso ao Lance?\r
+
+[14] 5afa4b3ac6
+E-eu entendi…\r
+
+[15] f743e970c5
+Tome, esta é a Insígnia da Ascensão…\nAnde logo! Pegue!\r
+
+[16] 2bf909fa32
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da\nAscensão de Clair!
+
+[17] bb696c9b82
+Com a Insígnia da Ascensão, os seus\nPokémon podem usar o golpe que\fsobe cachoeiras.\rAlém disso, todos os Pokémon vão\nreconhecer você e obedecer a cada\fordem sem questionar.\r
+
+[18] d25dcc8d5a
+Clair…\rReflita sobre o que falta a você e esta\ncriança tem.\r
+
+[19] e4f083f421
+… …\r
+
+[20] 92b99e07a8
+A propósito… Já ouviu falar de LUGIA?\rÉ um Pokémon que teria vivido perto das\nIlhas Redemoinho… …Deixe para lá.\rSão só devaneios de um velho.\n
+
+[21] 2485f2fcd1
+A propósito… Já ouviu falar de\nLUGIA? Hã…\rEntre Olivine e Cianwood ficam as\nIlhas Redemoinho.\rNo fundo da caverna de lá há uma\ncachoeira enorme. Dizem que LUGIA\rdescansa nas profundezas da bacia\nda cachoeira…\rSoube que é preciso ter uma Asa de\nPrata para chegar à bacia…
+
+[22] b4233340cd
+No fundo da caverna de lá há uma\ncachoeira enorme. Dizem que LUGIA\rdescansa nas profundezas da bacia\nda cachoeira…\rSoube que é preciso ter uma Asa de\nPrata para chegar à bacia…
+
+[23] 691964ab8f
+Volte quando quiser.
+
+[24] 9ee4a6dcc6
+Faz muito tempo que ninguém recebia a\nrara aprovação do nosso Mestre.\rDesde o jovem Mestre Lance,\nna verdade.
+
+[25] 513a7939cd
+Você conhece o jovem Mestre Lance?\rEle é a cara do nosso Mestre quando\njovem. Está no sangue.
+
+[26] e9a6caed64
+Hm… Que bom ver você aqui.\rVocê chegou em boa hora. Tenho uma\ncoisa para você.\rLeve este DRATINI como prova de que\nagora conheço o seu valor.\r
+
+[27] 5affef68cd
+{STRVAR_1 3, 0, 0} recebeu DRATINI do Mestre!
+
+[28] 230725ced1
+Hm? Sua equipe está completa.
+
+[29] fa643aafbe
+Os Pokémon Dragão são o símbolo do\nnosso clã.\rVocê mostrou que podemos lhe confiar\num deles.
+
+[30] 574d6f05a2
+Parece que a Clair aprendeu uma lição\nvaliosa com você.\rComo avô dela, eu agradeço.
+
+[31] 7f7b50ef55
+Um menino mais ou menos da sua idade\nestá treinando aqui.\rEle lembra muito a Clair quando era mais\nnova. Fico um pouco preocupado…
+
+[32] bfd491050d
+Quer dar um apelido ao DRATINI que\nvocê recebeu?{YESNO 0}

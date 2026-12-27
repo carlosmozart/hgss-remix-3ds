@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] ca5fa3f666
+Você veio lá de cima…?\rEntão! Deve ter resolvido o\nquebra-cabeça do painel de pedra!\rQue maravilha!\rVocê parece ter jeito para a\narqueologia. Vou lhe dar este\fRelatório UNOWN.\rEle registra os UNOWN que você\ncaptura. Com certeza vai ser útil!\r
+
+[1] 44fe9b7ba1
+Há uma presença estranha aqui…
+
+[2] c214032d3a
+É uma sala grande, mas não há\nnada aqui.
+
+[3] 15510f8f69
+Este lugar tem um ar místico.\r…Ou um ar histórico… Ou um ar sinistro…\rOu um ar antigo… Ou um ar solene… Ou um\nar gelado…\rNo fundo, é um lugar meio etéreo.
+
+[4] 3467543673
+As ruínas nunca foram saqueadas nem\nalteradas. Também não há pichações.\rEstá tudo bem conservado. Algo\naqui deve dar às pessoas a vontade\fde preservar.
+
+[5] 8a6f4b7e9b
+É uma réplica de um Pokémon antigo.
+
+[6] 4a7690f37e
+Hmm.\rEstudo as ruínas há muitos anos, mas\nalguma coisa está… diferente.\r
+
+[7] d592f52a94
+Uau!\rAs figuras de UNOWN na parede…\rParece que estão olhando para mim!\r
+
+[8] 9fe52f8b5a
+O que é isso? Algo sinistro está fazendo\nas minhas pernas tremerem.\fNão consigo parar!\r
+
+[9] ef4629fdff
+Oh, você está bem? Você sumiu bem na\nminha frente. Que susto!\r
+
+[10] 16f7dc1e2d
+Entendi.\rO poder de ARCEUS e o dos UNOWN\nreagiram e criaram uma energia enorme,\fque levou você às Ruínas Sinjoh…?\rOs UNOWN, as Ruínas de Alph e ARCEUS… O\nmistério só aumenta…\rFiquei com mais curiosidade ainda!\rUm dia, vou resolver todos\nesses mistérios!\r

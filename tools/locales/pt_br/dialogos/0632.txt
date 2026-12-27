@@ -1,0 +1,3 @@
+[0] No distante Planalto Índigo fica a Liga Pokémon.|Ouvi dizer que os melhores Treinadores do país se reúnem lá.
+[1] Havia um golpe que eu precisava ensinar ao meu Pokémon de qualquer jeito.|Então pedi ao Apagador de Golpes que fizesse ele esquecer um golpe de MO.
+[2] Dizem que, atrás do Ginásio Pokémon, há uma caverna especial onde os Líderes de Ginásio treinam.

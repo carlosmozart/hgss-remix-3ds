@@ -1,0 +1,10 @@
+[0] Ora, olá!|Dizem que, depois deste buraco, havia uma torre enorme que chegava bem alto no céu.|Contam que era uma torre meio estranha, com metade enterrada no penhasco.|Ela não só subia até o céu: também descia fundo na terra!|Há boatos de que chegava até o fundo do oceano!|Enfim, estas ruínas ligavam o céu, a terra e o mar...|Quase toda a torre desmoronou. Só restam a entrada e o interior, onde se veem desenhos estranhos.
+[1] Acho que esta construção foi feita para venerar Pokémon muito ligados ao mar, à terra e ao céu.
+[2] Um cara mascarado que fica ótimo na frente de uma cachoeira gigante... Sou eu, Crasher Wake!|Quem ousa falar comigo com tanta intimidade?|Oh! É você, fã de máscaras que eu vi na Loja de Departamentos de Celadon!
+[3] Wake: Ouvi falar da grande cachoeira perto de Cianwood e resolvi vir ver.|Esta cachoeira é incrível!|Nenhuma pessoa ou Pokémon vive sem água, mas essa mesma água às vezes causa grande sofrimento.
+[4] Wake: Você treina Pokémon nesta região, né?|Espero que você tenha as qualidades da água: forte, difícil de vencer e, ainda assim, refrescante.|Boa sorte, {P}, fã de máscaras!
+[5] Chuck: Uuurgh! Você veio até aqui só para me ver?|Então aproveite e tire uma foto comigo. Que tal?
+[6] Chuck: Diga xis! Não feche os olhos!
+[7] Chuck: Ótima foto! Vai ser uma boa lembrança para você também!
+[8] Chuck: Não? Você veio até aqui só para dizer não?
+[9] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

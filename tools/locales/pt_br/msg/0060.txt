@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 0c02647a28
+{STRVAR_1 3, 0, 0}: ………………\r……Ah, é você.\rDeve ter vindo capturar o Pokémon\nlendário só para parecer forte.\rIsso não passa de um sonho.\rO Pokémon lendário combina com alguém\ncomo eu, que jurou ser o melhor\fTreinador de todos.\rPara você, batalhar com Recrutas da\nEquipe Rocket já está de bom tamanho!\r
+
+[1] bf3ef1d36d
+{STRVAR_1 3, 0, 0}: …Ah, tanto faz.\rVocê nunca conseguiria capturar um\nPokémon lendário mesmo.\r
+
+[2] b9ac627132
+Eusine: Meu nome é Eusine.\rEstou no rastro de um Pokémon\nchamado SUICUNE.\rE você é…? {STRVAR_1 3, 0, 0}? É um prazer.\rOuvi boatos de que SUICUNE está aqui e\nvim procurar.\rOlhe o porão pelo buraco no chão.\rAli. SUICUNE está lá embaixo.\rEu podia descer, mas sei que ele fugiria\nna mesma hora.\rEu sei. Já tentei muitas vezes…
+
+[3] 7811326343
+Eusine: Parece que há em você algo além\ndo que os olhos veem…
+
+[4] 423fb2bc5f
+Morty: Meu nome é Morty. Sou o Líder do\nGinásio de Ecruteak.\rMeu velho amigo Eusine veio atrás de\nSUICUNE, então resolvi investigar a\fTorre Queimada.\rEm Ecruteak, há uma lenda sobre estes\nPokémon lendários: SUICUNE, ENTEI\fe RAIKOU.\rComo Líder do Ginásio de Ecruteak,\npreciso conhecê-la a fundo.

@@ -1,0 +1,13 @@
+[0] Parque Nacional//Um Lugar de Descanso para Todos
+[1] Que aviso é este?|Batalhe apenas na grama do parque.|Parque Nacional//Administração
+[2] Que aviso é este?|É proibido jogar bola. Poké Bolas são exceção.|Parque Nacional//Administração
+[3] Don: Eu vou vencer! Não me atrapalhe.
+[6] Ed: Meu PARASECT faz os Pokémon dormirem com Esporos.
+[9] Abby: Estou treinando meu Pokémon para aumentar a Velocidade dele para o Concurso.
+[12] William: Não me preocupo em vencer.|Só procuro Pokémon raros.
+[15] Benny: Psiu! Assim você espanta os Pokémon.|Depois a gente conversa.
+[18] Barry: Primeiro enfraqueça o Pokémon Inseto. Depois, jogue uma Bola.
+[21] Cindy: Eu adoro Pokémon do tipo Inseto!
+[24] Josh: Coleciono Pokémon do tipo Inseto desde que era bebê.|Não tem como eu perder!
+[27] Samuel: Se tem tempo para conversar, vá procurar Pokémon Insetos.
+[30] Kipp: Estudei muito os Pokémon Insetos. Com certeza vou vencer.

@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[0] 29b4fbebc1
+Whitney: Oi! Eu sou a Whitney!\r…Você! Vi você agora há pouco na Torre\nde Rádio.\rTodo mundo gostava de Pokémon, então\neu entrei na onda!\rPokémon são fofos demais!\rQuer batalhar? Já vou avisando: eu\nsou boa!\r
+
+[1] 6621854785
+Whitney: Snif…\r…Buáááááá! Que maldade!\rNão precisava levar tão a sério! Sua…\nsua criança!
+
+[2] ab334fbbe8
+Whitney: Buááááá!\rBuááááá!\r…Snif, ic. …Que maldade!
+
+[3] 522817810c
+Whitney: Snif…\rO quê? O que você quer? Uma Insígnia?\rAh, é. Esqueci. Aqui está a Insígnia\nda Planície.\r
+
+[4] 89c338dfda
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da\nPlanície de Whitney.
+
+[5] ec11bb2f32
+Whitney: Com a Insígnia da Planície,\nseus Pokémon podem usar Força fora\fdas batalhas.\rAh, pode ficar com isto também!\r
+
+[7] 30e8df6829
+Whitney: É a Atração! Ela usa todo o\ncharme do Pokémon.\rNão é perfeita para uma fofura como eu?\nÉ isso aí!\rOuvi dizer que um tal de Domo\nPokéathlon abriu bem do lado do\fParque Nacional.\rVocê devia ir, já que batalha tão bem\ncom os seus Pokémon!
+
+[8] 8dd5356f61
+Whitney: Ah, chorar faz tão bem!\rVenha me visitar de novo! Tchauzinho!
+
+[9] 36375e5ac6
+Ih! Você fez a Whitney chorar.\rTudo bem. Daqui a pouco ela para.\nEla sempre chora quando perde.\r
+
+[10] d9a506212a
+E aí, futura lenda!\rNeste Ginásio, todo mundo usa Pokémon\ndo tipo Normal.\rRecomendo os Pokémon do tipo Lutador.
+
+[11] 4b6abf3885
+Você venceu? Ótimo! Eu estava aqui\nadmirando as Treinadoras poderosas.
+
+[12] 0eddb54e0d
+Ginásio Pokémon de Goldenrod
+
+[13] 2f83cac381
+Ginásio Pokémon de Goldenrod\rLíder: Whitney\nQuem já venceu: {STRVAR_1 3, 0, 0}

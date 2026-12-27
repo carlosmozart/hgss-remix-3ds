@@ -1,0 +1,2 @@
+[0] Uma vez, no meio da batalha, meu Pokémon não conseguia usar nenhum golpe.|Os Pontos de Poder, ou PP, dos golpes tinham acabado.
+[1] Às vezes, um Pokémon saudável não consegue usar os golpes.|Nesse caso, cure-o em um Centro Pokémon ou use um item.

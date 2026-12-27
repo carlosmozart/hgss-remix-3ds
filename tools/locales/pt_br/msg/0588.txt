@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 74d4b6f98b
+Chegamos a Goldenrod! Goldenrod!\nA sílaba forte é o “Gol”!\r

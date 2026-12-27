@@ -1,3 +1,26 @@
+# Rival em Azalea e no túnel de Goldenrod
+# Ginásio de Azalea
+# Ginásio de Goldenrod
+# Rotas 32 a 35
+# Torre de Rádio tomada pela Equipe Rocket
+# Ruínas de Alph, Caverna Union e Poço dos SLOWPOKE
+# Túnel Goldenrod e depósito
+# Rival em Ecruteak e depois
+# Líderes de Ecruteak, Olivine e Cianwood
+# Ginásio de Ecruteak
+# Ginásio de Cianwood
+# Rotas 36 a 39
+# Mar: rotas 40 e 41
+# Teatro de Dança
+# Torre Queimada e Parque Nacional
+# Farol de Olivine
+# Rotas 47 e 48
+# Líderes de Mahogany e Blackthorn; Lance
+# Ginásio de Mahogany
+# Ginásio de Blackthorn
+# Esconderijo da Equipe Rocket
+# Toca do Dragão e Monte Mortar
+# Rotas 42 a 45
 #! nomes dialogo
 
 [0] 9f69f1a861
@@ -48,6 +71,192 @@ Que ridículo. Não tem como eu perder\npara alguém fraco como você!\n
 [20] e3fb48979f
 …Hunf!\nEu sabia que você estava mentindo.\n
 
+[21] 425794f115
+No desespero, às vezes até os fracos\nconseguem revidar.\n
+
+[22] 4804a6408d
+Não percebe que estou pegando leve\ncom você?\n
+
+[23] faf19bca4f
+…Hunf!\rNunca mais luto com gente fraca.\nÉ brincadeira demais.\n
+
+[24] 16f66314f0
+…Hunf!\rNunca mais luto com gente fraca.\nNão tenho tempo para perder assim.\n
+
+[25] 425794f115
+No desespero, às vezes até os fracos\nconseguem revidar.\n
+
+[26] 4804a6408d
+Não percebe que estou pegando leve\ncom você?\n
+
+[27] faf19bca4f
+…Hunf!\rNunca mais luto com gente fraca.\nÉ brincadeira demais.\n
+
+[28] 16f66314f0
+…Hunf!\rNunca mais luto com gente fraca.\nNão tenho tempo para perder assim.\n
+
+[29] 425794f115
+No desespero, às vezes até os fracos\nconseguem revidar.\n
+
+[30] 4804a6408d
+Não percebe que estou pegando leve\ncom você?\n
+
+[31] faf19bca4f
+…Hunf!\rNunca mais luto com gente fraca.\nÉ brincadeira demais.\n
+
+[32] 16f66314f0
+…Hunf!\rNunca mais luto com gente fraca.\nNão tenho tempo para perder assim.\n
+
+[33] a6e56f69de
+Ei, ei! Para que tanta seriedade?\n
+
+[34] 1a911bb1dd
+Não pode ser…\n
+
+[35] 47eecb1fc1
+…Por quê… Por que eu perco?\rJuntei os Pokémon mais fortes.\nNão peguei leve.\rEntão por que eu perco?\n
+
+[36] eb92c88668
+Hunf. Esta é a minha verdadeira força.\nGente fraca não tem vez.\rA Equipe Rocket vai virar história. E eu\nainda vou esmagar aquele Lance.\n
+
+[37] a6e56f69de
+Ei, ei! Para que tanta seriedade?\n
+
+[38] 1a911bb1dd
+Não pode ser…\n
+
+[39] 47eecb1fc1
+…Por quê… Por que eu perco?\rJuntei os Pokémon mais fortes.\nNão peguei leve.\rEntão por que eu perco?\n
+
+[40] b9c82ec055
+Hunf. Esta é a minha verdadeira força.\nGente fraca não tem vez.\rA Equipe Rocket vai virar história. E eu\nainda vou esmagar aquele Lance.\n
+
+[41] a6e56f69de
+Ei, ei! Para que tanta seriedade?\n
+
+[42] 1a911bb1dd
+Não pode ser…\n
+
+[43] 47eecb1fc1
+…Por quê… Por que eu perco?\rJuntei os Pokémon mais fortes.\nNão peguei leve.\rEntão por que eu perco?\n
+
+[44] b9c82ec055
+Hunf. Esta é a minha verdadeira força.\nGente fraca não tem vez.\rA Equipe Rocket vai virar história. E eu\nainda vou esmagar aquele Lance.\n
+
+[45] 66b6934c6f
+Entendi. Parece que não foi só sorte\nque trouxe você até aqui.\n
+
+[46] a93785877d
+Hunf! Foi forte demais para mim…\n
+
+[47] 5781ebe89c
+…Não consegui vencer…\rDei tudo o que eu tinha…\rO que você tem e me falta…\nComeço a entender\ro que aquele Domador de Dragões\nme disse…\n
+
+[48] fcece4827f
+…Hunf!\rEu sabia. A força é tudo.\nNada mais importa.\n
+
+[49] 66b6934c6f
+Entendi. Parece que não foi só sorte\nque trouxe você até aqui.\n
+
+[50] a93785877d
+Hunf! Foi forte demais para mim…\n
+
+[51] 5781ebe89c
+…Não consegui vencer…\rDei tudo o que eu tinha…\rO que você tem e me falta…\nComeço a entender\ro que aquele Domador de Dragões\nme disse…\n
+
+[52] fcece4827f
+…Hunf!\rEu sabia. A força é tudo.\nNada mais importa.\n
+
+[53] 66b6934c6f
+Entendi. Parece que não foi só sorte\nque trouxe você até aqui.\n
+
+[54] a93785877d
+Hunf! Foi forte demais para mim…\n
+
+[55] 5781ebe89c
+…Não consegui vencer…\rDei tudo o que eu tinha…\rO que você tem e me falta…\nComeço a entender\ro que aquele Domador de Dragões\nme disse…\n
+
+[56] fcece4827f
+…Hunf!\rEu sabia. A força é tudo.\nNada mais importa.\n
+
+[57] 8886662ac4
+Entendi. Você não veio a Kanto só para\nse exibir…\n
+
+[58] 5c8d064c80
+Vejo que você também não\nestava brincando…\n
+
+[59] 1f9657c337
+Hunf! Acho que não tem jeito…\n
+
+[60] 2e318747a0
+Hmm, parece que os meus Pokémon são\nbem bons.\n
+
+[61] 8886662ac4
+Entendi. Você não veio a Kanto só para\nse exibir…\n
+
+[62] 5c8d064c80
+Vejo que você também não\nestava brincando…\n
+
+[63] 1f9657c337
+Hunf! Acho que não tem jeito…\n
+
+[64] 2e318747a0
+Hmm, parece que os meus Pokémon são\nbem bons.\n
+
+[65] 8886662ac4
+Entendi. Você não veio a Kanto só para\nse exibir…\n
+
+[66] 5c8d064c80
+Vejo que você também não\nestava brincando…\n
+
+[67] 1f9657c337
+Hunf! Acho que não tem jeito…\n
+
+[68] 2e318747a0
+Hmm, parece que os meus Pokémon são\nbem bons.\n
+
+[69] 8efdead7cc
+Por quê?! Ainda tenho um!\n
+
+[70] 668c3c86e3
+Acha que já venceu?\n
+
+[71] 38682b700e
+…\rTá. Eu perdi…\n
+
+[72] 3a1cac5abd
+…\rUfa… Com os meus parceiros, eu vou ser\no Campeão!\n
+
+[73] 8efdead7cc
+Por quê?! Ainda tenho um!\n
+
+[74] 668c3c86e3
+Acha que já venceu?\n
+
+[75] 38682b700e
+…\rTá. Eu perdi…\n
+
+[76] 3a1cac5abd
+…\rUfa… Com os meus parceiros, eu vou ser\no Campeão!\n
+
+[77] 8efdead7cc
+Por quê?! Ainda tenho um!\n
+
+[78] 668c3c86e3
+Acha que já venceu?\n
+
+[79] 38682b700e
+…\rTá. Eu perdi…\n
+
+[80] 3a1cac5abd
+…\rUfa… Com os meus parceiros, eu vou ser\no Campeão!\n
+
+[81] 9d1650b827
+Odeio admitir, mas você venceu.\n
+
+[82] 98f899c5c1
+Isso! SUICUNE, você estava nos vendo?\n
+
 [83] 3c81d47f79
 O vento finalmente está a nosso favor!\n
 
@@ -57,6 +266,69 @@ Ainda podemos voar!\n
 [85] eb04604c24
 Entendi… Vou me retirar com dignidade.\n
 
+[86] 333a97128e
+Pode ser o meu último Pokémon, mas os\nInsetos são fortes!\n
+
+[87] 72065ba2c6
+Aguente firme! Só mais um pouco!\n
+
+[88] f71b725c1d
+Ah, acabou…\n
+
+[89] ab5a6e7e83
+E-ei! Só sobrou um? Mas… eu não vou\nperder, ouviu?\n
+
+[90] cb20c123b9
+Coitada de mim!\n
+
+[91] d5b5564275
+Argh…\n
+
+[92] 2e9150dad4
+Não, ainda não acabou! Ainda acredito\nque vamos conseguir!\n
+
+[93] 68a613e053
+Temos mais disciplina que qualquer um!\n
+
+[94] 49e40e1916
+Como isso é possível…\n
+
+[95] cf9b949581
+Aço bem temperado não enferruja com\numa coisa dessas!\n
+
+[96] 0b44df6573
+O aço resiste até o fim!\n
+
+[97] f549c5aed2
+Muito bem…\n
+
+[98] 4fbc772385
+Ainda não perdemos!\n
+
+[99] 806f962b58
+Não… Ainda… não…\n
+
+[100] 7c2086ca7a
+Nós… perdemos…\n
+
+[101] dd45869328
+Hunf… Você treina mesmo muito bem.\n
+
+[102] 1b483af25e
+O salgueiro é o meu lema: flexível e\ndifícil de quebrar. Ainda não desisti.\n
+
+[103] 8356d9849f
+Hmm. Parece que a minha sorte acabou.\n
+
+[104] b9a0fa5747
+Só falta um Pokémon? É aqui que a\nbatalha começa de verdade!\n
+
+[105] 039541784a
+Você está brincando, né? Quem devia\nvencer era eu! Eu já tinha decidido!\n
+
+[106] d6daf72e26
+Eu perdi? …\rNão acredito. Deve haver algum engano…\n
+
 [107] 3c81d47f79
 O vento finalmente está a nosso favor!\n
 
@@ -65,6 +337,69 @@ Ainda podemos voar!\n
 
 [109] eb04604c24
 Entendi… Vou me retirar com dignidade.\n
+
+[110] 333a97128e
+Pode ser o meu último Pokémon, mas os\nInsetos são fortes!\n
+
+[111] 72065ba2c6
+Aguente firme! Só mais um pouco!\n
+
+[112] f71b725c1d
+Ah, acabou…\n
+
+[113] ab5a6e7e83
+E-ei! Só sobrou um? Mas… eu não vou\nperder, ouviu?\n
+
+[114] cb20c123b9
+Coitada de mim!\n
+
+[115] d5b5564275
+Argh…\n
+
+[116] 2e9150dad4
+Não, ainda não acabou! Ainda acredito\nque vamos conseguir!\n
+
+[117] 68a613e053
+Temos mais disciplina que qualquer um!\n
+
+[118] 49e40e1916
+Como isso é possível…\n
+
+[119] cf9b949581
+Aço bem temperado não enferruja com\numa coisa dessas!\n
+
+[120] 0b44df6573
+O aço resiste até o fim!\n
+
+[121] f549c5aed2
+Muito bem…\n
+
+[122] 4fbc772385
+Ainda não perdemos!\n
+
+[123] 806f962b58
+Não… Ainda… não…\n
+
+[124] 7c2086ca7a
+Nós… perdemos…\n
+
+[125] dd45869328
+Hunf… Você treina mesmo muito bem.\n
+
+[126] 1b483af25e
+O salgueiro é o meu lema: flexível e\ndifícil de quebrar. Ainda não desisti.\n
+
+[127] 8356d9849f
+Hmm. Parece que a minha sorte acabou.\n
+
+[128] b9a0fa5747
+Só falta um Pokémon? É aqui que a\nbatalha começa de verdade!\n
+
+[129] 039541784a
+Você está brincando, né? Quem devia\nvencer era eu! Eu já tinha decidido!\n
+
+[130] d6daf72e26
+Eu perdi? …\rNão acredito. Deve haver algum engano…\n
 
 [131] 80016ae65c
 Ora, ora!\rVocê se acha grande coisa? Vamos ver\no que acontece se levar uns empurrões\faqui em cima. Será que tropeça e cai?\rAqui a gente treina dia e noite para\ndominar os Pokémon pássaros.\rPode vir!\r
@@ -83,6 +418,297 @@ Não pode ser verdade!\n
 
 [136] ffdd88b3ea
 Você começou a treinar agora e nem liga\npara esta altura toda…\fÉ impressionante!\n
+
+[137] e8d64901b7
+Amy: Ei, veio desafiar o Líder?\nDe jeito nenhum!\r
+
+[138] d4e663812a
+Amy: Minha nossa!
+
+[139] bd40e7e45c
+Amy: Você é forte mesmo!
+
+[140] 86ae47d706
+Amy: Você só tem um Pokémon?\nQue solidão…
+
+[141] a428b3d0c0
+Mimi: Se você insiste, nós enfrentamos\nvocê.\r
+
+[142] 459a28fee6
+Mimi: Estou meio tonta…\n
+
+[143] 6598e15182
+Mimi: Nossos Pokémon Insetos perderam!\nAh, que pena.\n
+
+[144] 12854fac2e
+Mimi: É meio injusto batalhar com quem\nsó tem um Pokémon.\n
+
+[145] a856ac7dbb
+Os Pokémon Insetos evoluem cedo. Por\nisso, ficam fortes bem mais rápido.\r
+
+[146] 23a9bf944d
+Só evoluir não basta!\n
+
+[147] 30c90f00b8
+Para chegar ao Líder do Ginásio, você\ntem que mover a teia com a alavanca.\n
+
+[148] 7a32bf0d04
+Você chegou até aqui cruzando a teia\ncomo um Pokémon Inseto!\rVou lhe ensinar os encantos dos\nPokémon Insetos!\r
+
+[149] 89ab52488e
+Você provou a sua força…\n
+
+[150] 5c11c91b62
+Só de estar neste Ginásio, parece que\nvirei um Pokémon Inseto!\n
+
+[151] 5083b64dea
+Você salvou todos os SLOWPOKE? Puxa,\nque força!\rMas os meus Pokémon crescidos também\nsão bem fortes!\r
+
+[152] daaa31dbfb
+Urrgggh!\n
+
+[153] fef09e93aa
+Mexendo na teia com a alavanca, você\ndescobre para onde vai o elevador.\n
+
+[154] 48ecb9a351
+Não baixe a guarda só porque eu não\npareço forte!\r
+
+[155] ea7dd5fc41
+Puxa… Achei que ia ser fácil…\n
+
+[156] c4071911d9
+Quem você acha que é mais forte:\nmeninos ou meninas?\n
+
+[157] e2f62aa709
+Gosto mais dos Pokémon fofos que\ndos fortes.\rMas eu tenho Pokémon fortes e fofos!\r
+
+[158] bd3df0837b
+Ah, não, não, não!\n
+
+[159] 5f98798eac
+Treino muito para tentar vencer\na Whitney, mas estou começando\fa desanimar…\rO que eu faço… Bom… Se eu perder, é só\nme esforçar mais na próxima!\n
+
+[160] b41ab37099
+Ah, que gracinha! Gostei de você, mas\nnão vou pegar leve!\r
+
+[161] 57c0fe5e61
+Vejamos… Ops, acabou?\n
+
+[162] afdc8e6540
+Uau, para me vencer, você deve ter\nmuito talento! Continue assim!\n
+
+[163] 89fed9b167
+Dê o seu melhor, ou eu acabo com você!\r
+
+[164] 1237d6d564
+Não! Oh, MEOWTH, me desculpe!\n
+
+[165] 8a0a7ea08b
+Eu ensinei ao MEOWTH golpes contra\ntodos os tipos…\n
+
+[166] 0e104784bf
+Eu vou vencer!\r
+
+[167] 18cf341537
+Eu… Eu… Eu perdi!\n
+
+[168] 9fd5346889
+Quem mais quer vencer é quem vence!\n
+
+[169] 3f99cbb33b
+Perdeu o caminho? Se quiser uma dica,\nme derrote!\r
+
+[170] d7d5421ac8
+O-o quê?\n
+
+[171] 9be0e88a10
+Difícil achar o caminho? Ele está bem na\nnossa frente!\n
+
+[172] 7b6f219a38
+Passei a primavera com os meus\nPokémon. Depois o verão, o outono e\fo inverno…\rE a primavera voltou. Vivemos juntos há\nmuito tempo.\r
+
+[173] 9b8d015d82
+Vitórias e derrotas… Já vivi as duas.\n
+
+[174] 4e97b2b4a1
+De onde vieram os Pokémon?\n
+
+[175] 9e86ab2ce0
+Será que você consegue causar algum\ndano aos nossos Pokémon?\r
+
+[176] 40a53070d0
+Ah! Muito bem!\n
+
+[177] 16fa9f7035
+Só usamos Pokémon do tipo Fantasma.\rNenhum golpe do tipo Normal os atinge!\n
+
+[178] 5895d52f27
+Meus Pokémon e eu somos unidos\npela amizade. Nosso laço nunca vai\fse romper!\r
+
+[179] 9c2dcc293b
+Isto não é real!\n
+
+[180] 52c152af4b
+Você também parece ter um laço forte\ncom os seus Pokémon!\n
+
+[181] 5278203d72
+Nós, das artes marciais, não\ntememos nada!\r
+
+[182] 78b6cdba55
+Que choque!\n
+
+[183] beb770cc7e
+Pokémon do tipo Lutador têm medo do\ntipo Psíquico…\n
+
+[184] 9d5826ebc9
+Palavras são inúteis.\nDeixe os punhos falarem!\r
+
+[185] 02b5fcafc0
+…\n
+
+[186] 1ebe3dd264
+Perdi! Estou sem palavras!\n
+
+[187] 1aeba7510b
+Meus punhos furiosos vão despedaçar os\nseus Pokémon!\r
+
+[188] febe65bdf1
+Fui despedaçado!\n
+
+[189] 4205270203
+Meus Pokémon perderam… Meu…\nmeu orgulho está em pedaços…\n
+
+[190] dcaaea3cbf
+Para chegar ao Pryce, o nosso Líder de\nGinásio, pense antes de deslizar.\r
+
+[191] efc7b7f41b
+No esqui eu não perderia para você…\n
+
+[192] f26a2e411e
+Se você não deslizar com precisão, não\nvai longe neste Ginásio.\n
+
+[193] ad69a8c141
+Olhe só a minha curva paralela!\r
+
+[194] 316460ad1b
+Não! Você me fez levar um tombo!\n
+
+[195] 7cfbcdcbdf
+Eu não devia ter me gabado do\nmeu esqui…\n
+
+[196] 676ce4f7a5
+Ei, ei, está tremendo? Bateu medo de\nme enfrentar?\r
+
+[197] a164b577eb
+A sua força é tanta que dá medo!\n
+
+[198] 9d304dd457
+Quem é mais forte geralmente nem\nparece tão forte. Acho que você\fé assim.\n
+
+[199] 80d3a8a8ec
+O chão deste Ginásio escorrega.\nÉ divertido, né?\rMas, olhe, aqui ninguém está\nde brincadeira!\r
+
+[200] dae892ac3e
+Viu como a gente leva a sério?\n
+
+[201] 8c3a906ed8
+Este Ginásio é ótimo. Adoro andar de\nsnowboard com os meus Pokémon!\n
+
+[202] c73ae26624
+Eu sei o segredo do Pryce.\r
+
+[203] 0d8f9618b8
+Tá bom. Vou contar o segredo do Pryce.\n
+
+[204] dee6dfdd7c
+O Pryce é forte porque…\rTodo dia ele se senta em um gelo muito\nfrio e treina o corpo e o espírito!\n
+
+[205] b3b897fc07
+É a sua primeira batalha contra\ndragões? Vou mostrar como eles\fsão fortes!\r
+
+[206] 4b659eb1fe
+Que pena.\n
+
+[207] 7d4dd14d94
+Você já viu Lance, o Domador de\nDragões? Não acredito em você.\n
+
+[208] 104c1912da
+Não é que todo mundo aqui só use\nPokémon do tipo Dragão.\fÉ mais do que isso…\rO que nos interessa são Pokémon\nfortes. Esse é o meu lema!\r
+
+[209] 77780539a2
+Bem o que eu esperava.\n
+
+[210] 57265446a1
+Preciso deixar os meus Pokémon\nmais fortes!\rTanto os Pokémon quanto quem os treina\nprecisam de treinamento!\n
+
+[211] dc34e26610
+Minha chance de perder?\nNem um por cento!\r
+
+[212] 6d779c4caf
+Que estranho.\n
+
+[213] c9d717e3e8
+Agora conheço os meus pontos fracos.\nObrigado por me mostrar!\n
+
+[214] f114345d81
+Tenho treinado muito com a Clair.\nNão tem como eu perder!\r
+
+[215] ac510bce53
+…Oh, que decepção!\n
+
+[216] 8f4e1ec5b5
+Oh… Parece que preciso treinar\nmais, hein?\n
+
+[217] 9b684079d4
+Os dragões são Pokémon sagrados. São\ncheios de energia vital.\rSe você não levar a sério, não vai\nconseguir vencê-los.\r
+
+[218] 82eb9950f4
+É isso aí!\n
+
+[219] b3e7cc533c
+Os dragões são fracos contra golpes do\ntipo Dragão.\n
+
+[232] 883f9ce3b5
+Muito bem!\nAchei que isto nunca aconteceria!\n
+
+[233] 030edbd06f
+Eu nunca desisto, aconteça o que\nacontecer. Você também deve ser\fassim, não?\n
+
+[234] b06b065cb3
+…Acabou.\rMas é uma sensação estranha.\nNão estou com raiva por ter perdido. Na\fverdade, estou feliz.\rFeliz por ter visto alguém tão incrível\nchegar ao topo da Liga!\n
+
+[247] 883f9ce3b5
+Muito bem!\nAchei que isto nunca aconteceria!\n
+
+[248] 030edbd06f
+Eu nunca desisto, aconteça o que\nacontecer. Você também deve ser\fassim, não?\n
+
+[249] b06b065cb3
+…Acabou.\rMas é uma sensação estranha.\nNão estou com raiva por ter perdido. Na\fverdade, estou feliz.\rFeliz por ter visto alguém tão incrível\nchegar ao topo da Liga!\n
+
+[360] 28741dca9c
+Uau!\n
+
+[402] d63f2f42e8
+Eu sabia que ia perder…\n
+
+[414] 02b5fcafc0
+…\n
+
+[461] 3ecd9baf96
+…\r
+
+[462] 02b5fcafc0
+…\n
+
+[580] aa60baddf8
+Aiiiiii! Não, não, não, acreditar nisso\nnão posso! Muito forte você ser! Páreo\fpara você eu não sou!\n
+
+[591] a1b9031574
+Só pode ser brincadeira!\n
+
+[630] b4b25e75ef
+…\n
 
 [645] 7204675dca
 Acabei de perder, então estou\nprocurando mais Pokémon.\rEspera! Você parece fácil de vencer!\nVem, vamos batalhar!\r
@@ -125,6 +751,831 @@ Dá para capturar Pokémon mesmo com\nseis na equipe.\rO novo vai sozinho para a
 
 [658] d55a466ee3
 Eu estava esperando você.\nVamos batalhar!\r
+
+[659] 39e7d0495c
+Essa Insígnia!\rÉ da Cidade de Violet! Você venceu\no Falkner?\r
+
+[660] 4861d10618
+Sei quais são os meus pontos fracos.\n
+
+[661] 7c79430a67
+Preciso treinar de novo no Ginásio da\nCidade de Violet.\n
+
+[662] ee984299bf
+Esse olhar… Fiquei curioso.\r
+
+[663] a3db3a7708
+Hmmm. Que decepção.\n
+
+[664] dbc4c89671
+Se não quer batalhar, é só não\ncruzar olhares.\n
+
+[665] 650872ea52
+Ei!\rVocê me fez perder aquele peixe!\r
+
+[666] 2fa9d4e2c9
+Tchibum!\n
+
+[667] 6e28b3e9a3
+Calma e concentração…\rA pesca e os Pokémon têm a\nmesma essência.\n
+
+[668] 8ffcbbfd8c
+Sou muito bom na pesca, mas sou melhor\nainda com Pokémon!\r
+
+[669] 7d191093a3
+Tsc! Fui com pressa demais…\n
+
+[670] f31a051856
+A pesca é uma paixão para a vida toda.\nOs Pokémon são amigos para a vida toda!\n
+
+[671] e202fcc5cc
+Ora, veja, uma criança me desafiando!\nEste velho aqui não vai perder hoje!\r
+
+[672] 5696b02561
+Meus Pokémon? Acabei de pescar!\r
+
+[673] 631dcf16c8
+Splash?\n
+
+[674] 27a8f3250c
+Pokémon recém-pescados não são páreo\npara os bem treinados.\n
+
+[675] e0e52c86c6
+Aham. É, e sabe…\rComo é? Batalha Pokémon?\nEstou no telefone.\rAh, tudo bem. Eu aceito o seu desafio!\r
+
+[676] 246e6f4886
+Pff. Perdi antes de levar a sério!\n
+
+[677] 1664615917
+Pelo menos posso reclamar\npelo telefone.\n
+
+[678] 438043da73
+Que demora! Vamos começar logo!\r
+
+[679] f83d158f58
+Nunca vi você por aqui.\nAcha que é forte?\r
+
+[680] 4fc30a08e6
+Você é forte!\n
+
+[681] b7b3ced2ce
+Quero ser o melhor com os Pokémon de\nque eu mais gosto. Não uso os mesmos\fPokémon fortes de todo mundo.\n
+
+[682] 69d9c7d3a7
+Achei uns Pokémon bons na grama! Acho\nque eles vão dar conta!\r
+
+[683] b3fd225ec6
+Puxa. Achei que dava para ganhar.\n
+
+[684] 78bc543952
+Cada Pokémon tem a sua Natureza.\nToda vez que capturo um, ele\fparece diferente. Então deve haver\fmuitas Naturezas!\n
+
+[685] f326285c1c
+Atravessei a caverna, mas ainda tenho\nenergia de sobra.\r
+
+[686] 1c17c329a1
+Uau! Você tem mais pique que eu!\n
+
+[687] 237475df78
+É na montanha que nós, Montanhistas,\ndamos o nosso melhor.\n
+
+[688] 5bf31bb77d
+Então vamos lá! Meus Pokémon e eu\nestamos doidos para começar!\r
+
+[689] 9abe2080fe
+Confio no meu talento para criar\nPokémon. Quer ver?\r
+
+[690] 1848e482cd
+Será que não treinei o bastante?\n
+
+[691] ab98627a76
+Hmm… Será que deixo os meus na Creche\nPokémon? O que eu faço?\n
+
+[692] 98cc2bceb5
+Ei, você voltou!\rVenha enfrentar os meus Pokémon,\ntreinados com todo o cuidado!\r
+
+[693] 4cf5110165
+Acabei de buscar o meu Pokémon na\nCreche. Vamos ver se ficou mais forte!\r
+
+[694] eae72cee62
+Por que acaba assim?\n
+
+[695] f7ad04e762
+Meu Pokémon sabia golpes que eu nem\nimaginava. Fiquei sem saber o que fazer!\n
+
+[696] c04e586aa8
+Kate: Que maldade você fez com as\nminhas irmãzinhas!\r
+
+[697] ad0ec0f79c
+Kate: Não! Não acredito que perdi.\n
+
+[698] 81adcfdaca
+Kate: Você é forte demais. Não tive a\nmenor chance.\rTome. Você merece.\n
+
+[699] d96be478bc
+Irene: Aaai! Alguém para batalhar!\r
+
+[700] cf76b6682c
+Irene: Ohhh! É forte demais!\n
+
+[701] d9ce858403
+Irene: Minha irmã Kate vai pegar você!\n
+
+[702] d7e10aff9e
+Jenn: Quem vence a Irene não fica\nsem castigo!\r
+
+[703] 5656e6bfee
+Jenn: Desculpe, Irene! Mana!\n
+
+[704] 5a13e20928
+Jenn: Não fique se achando! Minha irmã\nKate é forte!\n
+
+[705] e52d64ced9
+Você treina Pokémon? Vamos batalhar\npara praticar.\r
+
+[706] 4edb3cacc7
+Ah, não! Não consigo vencer…\n
+
+[707] df6f1093f7
+Você é forte demais para\ntreinar comigo.\n
+
+[708] 2883c5e5d1
+Você veio! Você veio! Nunca tive\nninguém para treinar comigo antes!\r
+
+[709] b6e0532f5e
+O que foi? O que está fazendo?\r
+
+[710] 8bb96c7023
+Com Pokémon fortes por perto, não é\npreciso ter medo da noite.\n
+
+[711] 52c5cbb46d
+O bando que rouba os Pokémon dos\noutros parece estar crescendo. Tome\fcuidado também.\n
+
+[712] 548982b653
+É aqui que eu treino!\r
+
+[713] 28741dca9c
+Uau!\n
+
+[714] c4e7207c19
+Se falhou no treino, é só se esforçar\nmais! Meu objetivo é ser Líder\fde Ginásio!\n
+
+[715] 4c8f3efbc1
+Sou o melhor da turma em Pokémon.\r
+
+[716] aef1bbaed5
+Não! Tem gente melhor que eu…\n
+
+[717] 9094915b2d
+Estou me esforçando para ser o\ndestaque da turma.\n
+
+[718] 185a381957
+Eu estava à sua espera!\r
+
+[719] 1c3bcd8942
+Que tipo de Poké Bola você usa?\r
+
+[720] 7742da5be2
+Caramba! Não fui rápido o bastante!\n
+
+[721] 6141542512
+Alguns Pokémon fogem logo. Tente\ncapturá-los com a Bola Veloz do Kurt.\rQuando acho uma Bolota Branca, levo\npara o Kurt. Ele a transforma em uma\fBola especial.\n
+
+[722] 1ec1918585
+Pego dados de Pokémon pelo rádio. Acho\nque estou bem.\r
+
+[723] 4dcc692a1c
+Eu desisto!\n
+
+[724] 797a8bc4a1
+A música do rádio muda o humor dos\nPokémon selvagens.\n
+
+[725] 045fc6b47b
+Vou mostrar à minha namorada que sou\no máximo!\r
+
+[726] fd009368dc
+Você bem que podia ter perdido\npara mim…\n
+
+[727] 8ef6791e07
+Passei vergonha na frente da\nminha namorada…\n
+
+[728] e903557f86
+Estou treinando o meu sopro de fogo.\r
+
+[729] 4f5c2b6ad8
+Ai! Queimei a ponta do nariz!\n
+
+[730] cce667b087
+A Marcha Pokémon do rádio atrai\nPokémon selvagens.\n
+
+[731] 462d530166
+Fiquei treinando o sopro de fogo\nenquanto esperava você!\r
+
+[732] f2a81f2ef1
+Admire a minha habilidade e a\nminha graça!\r
+
+[733] 38ea280366
+Ufa! Que choque!\n
+
+[734] 6b549a00f8
+Eu ia deslumbrar você com o meu\nPokémon premiado. Mas foi o seu talento\fque me eletrizou!\n
+
+[735] a35e6366c1
+E aí! Eu estava à sua espera!\r
+
+[736] 4ee89762cd
+Vou a qualquer lugar onde apareçam\nPokémon Insetos.\r
+
+[737] 63dbac22a5
+Entendi. Então dá para batalhar assim.\n
+
+[738] 152077987f
+Meu VENONAT me fez vencer o\nConcurso de Captura de Insetos no\fParque Nacional.\n
+
+[739] f861128fde
+Com os meus Pokémon Insetos, não\nimporta quanto eu tenha que esperar.\fNunca fico entediado!\r
+
+[740] bcc48c71b8
+Meu namorado é fraco, então não posso\ncontar com ele.\r
+
+[741] 7efd43061e
+Nossa! Você é tão forte!\n
+
+[742] 4e90223474
+Posso contar mais com o meu Pokémon do\nque com o meu namorado.\n
+
+[743] e22da8eaef
+Está indo para o Ginásio? Eu também!\r
+
+[744] e91324aa36
+Ah. Não consegui vencer…\n
+
+[745] cdcddf259c
+As Insígnias de Ginásio são bonitas.\nEu coleciono.\n
+
+[746] 05688c5e7c
+O perigo se esconde na noite!\r
+
+[747] 0543fa7992
+Opa!\n
+
+[748] 5dc2cadc17
+Sabe, a noite também tem a sua graça.\nMas não exagere, tá?\n
+
+[749] 4293308bd1
+Vou adivinhar o que você\nestá pensando!\r
+
+[750] ef5805df66
+Eu errei.\n
+
+[751] 7f80f3c09d
+Se você lê a mente do oponente, ataca\ncom mais eficiência!\n
+
+[752] ed2e8ecf59
+Posso me preparar direitinho para\nqualquer Pokémon!\r
+
+[753] 0f36db6c8c
+Hã…? A minha previsão estava errada?\n
+
+[754] 8a65abf07d
+Snif… Eu estudo cinco horas seguidas\ntodo dia…\rAcho que quem só lê o livro perde\nmuita coisa.\n
+
+[755] 0968ad02b5
+Eu me preparei perfeitamente enquanto\nesperava você!\r
+
+[756] 598b97ed1a
+Dormindo, os Pokémon não fazem nada.\nVou mostrar como isso é assustador!\r
+
+[757] 990bcd3643
+Perdi. Que tristeza…\n
+
+[758] cbf9001007
+Fazer o Pokémon dormir ou ficar\nparalisado são boas táticas de batalha.\n
+
+[759] 8dbda82028
+Tori: Vamos batalhar!\r
+
+[760] 626b6a7ec4
+Tori: Perdi…\n
+
+[761] 714f002ce5
+Tori: Nem fazendo dupla com a Til\neu venci…\n
+
+[762] 86c588ac85
+Tori: Vamos batalhar quando você tiver\npelo menos dois Pokémon.\n
+
+[763] c4b69af9a8
+Til: Muito bem, lá vai um Pokémon.\r
+
+[764] 98de4d42c8
+Til: Perdi…\n
+
+[765] 135bcc17d1
+Til: A Tori se esforçou muito por mim,\nmas perdemos mesmo assim…\n
+
+[766] f1de796610
+Til: Não dá para batalhar se você só\ntem um Pokémon…\n
+
+[767] 8d1ca8bb20
+Voe alto no céu, meu querido\nPokémon pássaro!\r
+
+[768] 16aaca2ac0
+Agora, dá vontade de sair voando.\n
+
+[769] acc42ecf98
+Pretendo treinar na Cidade de Cianwood\npara ensinar o meu Pokémon a Voar.\n
+
+[770] 4dca1e9e0c
+Ei, você entende de Pokémon?\rSe entender mesmo, quero que me ensine\numas coisas.\r
+
+[771] 63dbac22a5
+Entendi. Então dá para batalhar assim.\n
+
+[772] 43247a826a
+Eu sei uma coisa boa!\rO leite da Fazenda Moomoo é famoso\npelo sabor.\n
+
+[773] d21c8d8dc1
+Ah, você apareceu de novo! Ainda quero\naprender tanta coisa com você!\r
+
+[774] 0a7745964a
+Já estive no exterior, então conheço\ntodo tipo de Pokémon!\r
+
+[775] 16737a0165
+A sua habilidade é de nível mundial!\n
+
+[776] 9adb53393f
+No mundo todo, pessoas de todo tipo\nvivem felizes com os Pokémon.\n
+
+[777] 46aca3a16d
+Quero testar uma coisa que\naprendi hoje.\r
+
+[778] 20a663ff32
+Acho que não estudei o bastante.\n
+
+[779] b1974e0251
+Tenho tantas provas que sobra pouco\ntempo para os Pokémon.\rPor isso, quando consigo batalhar, eu\nme concentro de verdade.\n
+
+[780] 695104498f
+Você veio ao lugar certo!\rÉ hora de testar tudo o que\naprendi hoje!\r
+
+[781] da5d5ef303
+Oi! Mas que gracinha você é! Posso ver\nos seus Pokémon?\r
+
+[782] a1b48a458e
+Que bom que vi os seus Pokémon!\n
+
+[783] eb524778c4
+Ver Pokémon parece acalmar os\nmeus nervos.\n
+
+[784] 9520544f35
+Deixe-me ver do que os seus Pokémon\nsão capazes.\r
+
+[785] a14f6775f7
+Ooh, os seus Pokémon têm potencial.\n
+
+[786] b4d823e492
+Sabe como cada Pokémon tem as\nsuas capacidades?\rCom as pessoas também é assim.\nCada uma tem o seu potencial.\n
+
+[787] 5f03cd819d
+Posso me gabar dos meus Pokémon?\r
+
+[788] bb50cb0c4a
+Não consegui me gabar…\n
+
+[789] a5f04f3893
+Não vou ouvir você se gabar! Nós,\nPokéfãs, temos a regra de não ouvir os\foutros se gabando!\n
+
+[790] 2a8c25f11f
+Eu estava esperando! Queria tanto me\ngabar para você!\r\n
+
+[791] 87a27767a1
+Que Pokémon adoráveis. Vamos mostrar\nos nossos ao mesmo tempo.\r
+
+[792] 68dd59823b
+Não me importo de perder.\n
+
+[793] 4c16ff0e09
+Já ouviu falar dos Pokémon bebês?\nAposto que são uma graça!\n
+
+[794] 689672d450
+Acabei de voltar a Olivine. E então, que\ntal uma batalha Pokémon?\r
+
+[795] 2bb8fd3f8e
+Uáááárgh!\n
+
+[796] c307ff01c1
+Meus Pokémon foram capturados e\ncriados no exterior. São os meus\fcompanheiros nas longas viagens.\n
+
+[797] 4082633875
+É preciso se aquecer antes de entrar\nna água.\rIsso é o básico.\r
+
+[798] 87f7ba3816
+Tá bom! Eu desisto!\n
+
+[799] ea1691755a
+A Cidade de Cianwood fica bem\nlonge daqui.\n
+
+[800] 1a447d2458
+Ei, você é jovem e tem saúde! Não monte\nno Pokémon! Nade!\r
+
+[801] c638d9452e
+Oh-oh. Perdi…\n
+
+[802] 1b609cee4d
+Nadar exercita o corpo inteiro. Faz bem\nà saúde.\n
+
+[803] 6123e1ede2
+Vai para Cianwood?\rQue tal uma batalha rápida antes?\r
+
+[804] 35ed164533
+Essa eu perdi!\n
+
+[805] 2701f24c34
+Acho que nado melhor que você.\nÉ isso aí!\n
+
+[806] 6531acfff9
+Nada de boia para mim. Vou agarrada a\num Pokémon do mar!\r
+
+[807] 22a6fc1759
+Ooh, estou ficando tonta!\n
+
+[808] 0f4aeb3e91
+Enquanto eu boio assim, as ondas\nme levam.\n
+
+[809] a5a429f298
+A água aqui está quentinha. Estou bem\nsolto. Claro, eu enfrento você!\r
+
+[810] b2afbfca7d
+Caramba!\nMinha pele está toda enrugada!\n
+
+[811] 15ed5cb5b5
+Não é relaxante ficar só boiando assim?\n
+
+[812] 80226ba9fd
+Estou meio cansado. Se eu vencer, me\nempreste o seu Pokémon.\r
+
+[813] 20a21012b3
+Puf, puf…\n
+
+[814] 87632db6f2
+Cianwood fica tão longe. Mas voltar\npara Olivine também não é fácil. O que\feu faço?\n
+
+[815] ca3a8aabe7
+Está vendo aquelas ilhas cercadas\nde redemoinhos? Só pode haver um\fsegredo ali!\r
+
+[816] d70785aece
+Qual é o segredo da sua força?\n
+
+[817] 535013f099
+Era uma noite escura e de tempestade…\rVi um Pokémon gigante sair voando das\nIlhas Redemoinho.\rPenas se soltavam das suas\nasas prateadas.\n
+
+[818] bf4fe1dd43
+As ondas aqui são bravas. Elas cansam\nquem nada.\r
+
+[819] afa52a7373
+Estou acabado!\n
+
+[820] 55151cd559
+As correntes não me deixam chegar\nàquela ilha.\n
+
+[821] f713a54ea7
+Você procura os segredos das\nIlhas Redemoinho?\r
+
+[822] 70a9b7f7ef
+Ooh, você tem muito fôlego!\n
+
+[823] 675fa77016
+Um segredo das Ilhas Redemoinho…\nLá dentro é um breu!\n
+
+[824] 89bc7130e2
+Estou indo para as Ilhas Redemoinho.\nVou explorar com as minhas amigas.\r
+
+[825] f6f1dec389
+Então é assim que se faz?\n
+
+[826] 3882f04014
+Dizem que há um Pokémon grande nas\nprofundezas das Ilhas Redemoinho.\fO que será?\n
+
+[827] 7860c5177d
+Você fica tão elegante montando o\nseu Pokémon.\r
+
+[828] 4100f395ff
+Estou arrasada…\n
+
+[829] 3dd7e26952
+Não havia uma música famosa sobre um\nmenino que montava um LAPRAS?\n
+
+[830] 145f24202c
+O tempo está tão bonito que fico\nnas nuvens!\r
+
+[831] 11d64b2b2c
+Ohhh!\n
+
+[832] 1716e8a832
+Queimadura de sol é a pior coisa para\na pele.\rMas não uso protetor solar. Não quero\npoluir a água.\n
+
+[833] 2a54f7176a
+Se precisar descansar, é só ficar\nboiando. Você recupera o fôlego e\fsegue com tudo.\r
+
+[834] fd790df0c3
+Oh! Você tem mais energia que eu.\n
+
+[835] 88007a3f36
+Ouvi rugidos vindos do fundo das ilhas.\n
+
+[836] c7c5ebffa5
+À noite, os STARYU se juntam perto da\nsuperfície da água.\r
+
+[837] cc41166086
+Oh, céus…\n
+
+[838] 5f5075e5d4
+Os STARYU se acendem todos ao mesmo\ntempo. É tão bonito que dá medo.\n
+
+[839] f251e7dc54
+Deixe eu demonstrar o poder dos\nPokémon que pesquei!\r
+
+[840] b7966b1295
+O quê? Isso não está certo.\n
+
+[841] 4ccace4454
+Quero chegar ao topo usando os\nPokémon que pesquei. É a melhor parte\fda pescaria!\n
+
+[842] c13dde224c
+Eu? Não fiquei esperando nada.\nNão sabia que pescar era tão chato!\r
+
+[843] d45cb1c373
+Ei!\rEste é o meu lugar secreto! Fora daqui,\ngente de fora!\r
+
+[844] 45c2fc5563
+Eu devia ter usado a minha Pedra\nda Lua…\n
+
+[845] bfa02ef824
+Você está completando uma Pokédex?\rUau, deve conhecer uns Pokémon bem\nraros! Posso ver, por favor?\fPor favor?\n
+
+[846] f739f2b104
+Você sabe como é o outro lado do\nMonte Mortar?\rSe me vencer, eu conto.\r
+
+[847] e0946eb0aa
+Guá, há, há! Perdi!\n
+
+[848] 505282c58a
+Contei uma mentira para me\ngabar. Desculpe!\rHá uma cachoeira enorme no caminho,\nentão nunca fui ao outro lado do\fMonte Mortar!\n
+
+[849] 9d1154797e
+Dá para fazer tanta coisa com os meus\nPokémon! É divertido demais!\r
+
+[850] 2e3b9c38f9
+Perder não tem graça nenhuma…\n
+
+[851] 9dd0af90df
+O que está acontecendo no Lago da\nFúria? A gente ia acampar lá.\n
+
+[852] b64b8e7523
+Estou em uma fase ruim.\rTalvez seja o meu equipamento. Vamos\nbatalhar para mudar de ares!\r
+
+[853] 36e7a8b7d0
+Perdi, mas me sinto melhor mesmo assim.\n
+
+[854] 0ab4e6b1ca
+A Bola Isca do Kurt é a melhor para\ncapturar Pokémon fisgados.\rFunciona bem melhor que uma Ultra Bola.\n
+
+[855] 579b2b6eda
+Eu adoro Pokémon!\rFoi por isso que comecei a\ncolecionar Pokémon, e é por isso que\fvou continuar!\r
+
+[856] 39c74685c3
+Como você pôde fazer isso comigo?\n
+
+[857] 39230a5ea8
+Do que mais eu gosto além de Pokémon?\rDa Mary, do rádio. Aposto que ela é\numa graça!\n
+
+[858] 604f0d5c7e
+Ei! Você tem algum Pokémon raro?\r
+
+[859] b0b441682b
+Oh, meus pobres Pokémon! Queridinhos!\n
+
+[860] 5b1f11ed90
+Eu ficaria feliz só de ter um único\nPokémon raro.\n
+
+[861] 1767080d95
+Eu estava esperando! Você trouxe\nalgum Pokémon raro?\r
+
+[862] 304d6a31d5
+Dá para acreditar?\rUm menino de cabelo vermelho zombou do\nmeu precioso Pokémon!\rHunf! O meu Pokémon é ótimo!\r
+
+[863] 64404230e1
+Meu NIDOKING foi extraordinário!\n
+
+[864] 11bbee0197
+Tudo bem cada pessoa gostar de tipos\ndiferentes de Pokémon.\rPokémon não é só ter o mais poderoso.\n
+
+[865] 0e41dfc116
+Também vai para o Lago da Fúria? Vamos\nbrincar um pouquinho!\r
+
+[866] c3fa28bbb2
+Brinquei demais!\n
+
+[867] e1fde5c20a
+Estou fazendo um piquenique com os\nPokémon. Quer participar?\n
+
+[868] e97af816b9
+Ei, você veio! Vamos brincar!\r
+
+[869] e6c1073f43
+Você conhece os Pokémon\npássaros lendários?\r
+
+[870] 52710e1a2f
+Ufa! Você é fogo.\n
+
+[871] 48022cdef2
+ARTICUNO, ZAPDOS e MOLTRES são os\ntrês Pokémon pássaros lendários.\rMas ouvi dizer que há outros\npássaros lendários.\n
+
+[872] 41b7594b9a
+Como vão as coisas?\nVocê viu o Pokémon lendário?\r
+
+[873] 8a7882bd8b
+Só de olhar, sei que você treina bem.\rEu sou bom com Pokémon e vejo que você\ntambém entende do assunto.\r
+
+[874] 3ce24fb3c1
+Tsc! Foi uma derrota completa da\nminha parte.\n
+
+[875] 1bca280c22
+Uau. Quantas Insígnias você tem. Não é\nà toa que tem tanta força.\rSerá que o Morty, do Ginásio de\nEcruteak, ainda está treinando?\fEle acabou comigo.\n
+
+[876] 094662b46a
+Você parece forte.\rQuem treina bem procura oponentes\nfortes por instinto.\r
+
+[877] 4ac05ec072
+Não! Assim não dá mesmo.\n
+
+[878] a55a236f1e
+Todo mundo melhora com muitas\nbatalhas. Batalhei muito para chegar\faonde estou hoje: na elite.\n
+
+[879] 37b143a165
+Com certeza eu vou vencer!\r
+
+[880] 80a0c0d88f
+Argh… Que derrota chocante…\n
+
+[881] 7acbb40379
+É importante ter a convicção do\nseu lado.\n
+
+[882] 4d8df823b7
+Ai! Por sua causa, perdi um POLIWAG!\nE agora, o que você vai fazer?\r
+
+[883] e63f298385
+Deixa isso pra lá.\n
+
+[884] f4e480a355
+O POLIWAG que escapou… Era enorme.\rJuro que devia ter uns 25 metros!\n
+
+[885] 320381110b
+Ei! Eu estava esperando você!\r…Ops, acho que não devo gritar assim. O\nPOLIWAG fugiu…\r
+
+[886] c7352da1c7
+Eu pesco até não aguentar mais.\nTambém batalho até cair. É assim que eu\fe os meus Pokémon somos.\r
+
+[887] f7c78f0ff7
+Hmmmm… Isso não está certo.\n
+
+[888] 97b5bfd62c
+São 100 vitórias e 101 derrotas.\rNão vou batalhar de novo por um tempo.\n
+
+[889] a1f0c01867
+Faço qualquer coisa para pôr as mãos\nem Pokémon raros!\r
+
+[890] 38e7f49c3e
+Oooh, os seus Pokémon são\ntão atraentes.\n
+
+[891] de8d8e5748
+Se um Pokémon tem cores diferentes do\nnormal, ele vale mais.\rO quê? Isso não é verdade?\n
+
+[892] 718e2ce25f
+Qual é a sua estratégia de batalha?\nÉ tolice usar golpes fortes a torto e\fa direito.\r
+
+[893] 4c76d1174d
+Tudo bem. Eu perdi.\n
+
+[894] 1e9d9b69c1
+Não sou fã de golpes poderosos demais.\rQuero vencer, mas também não quero\nmachucar os Pokémon.\n
+
+[895] 1d956e56c0
+O que você pensa sobre criar Pokémon?\r
+
+[896] 3ed87b06ac
+Você ganhou o meu respeito.\n
+
+[897] 2d43ae0d0d
+Vejo que você cria os seus Pokémon\ncom carinho.\rO laço que vocês constroem vai salvar\nvocê nas horas difíceis.\n
+
+[898] af8285d27c
+Eu estava treinando aqui em paz.\nContemple o resultado do meu esforço!\r
+
+[899] 5b93a70784
+Uáááárgh!\n
+
+[900] 3a056c4b8b
+Isto pede medidas extremas.\nDevo ir para as montanhas e treinar\flonge de todos.\n
+
+[901] c9b18a71ca
+Andei estudando enquanto esperava\nvocê voltar…\rVou mostrar os resultados!\r
+
+[902] f10b43ddd2
+Prepare-se para tudo! Vamos ver se os\nseus Pokémon foram bem criados!\r
+
+[903] be4355a648
+Oh, essa eu perdi!\n
+
+[904] 512e7c656b
+Vou voltar à Trilha de Gelo de\nBlackthorn e treinar mais um pouco.\n
+
+[905] 04896f4398
+Oi! Você tem força! Mas quer saber?\nQuando o assunto é força bruta,\fninguém me supera!\r
+
+[906] 9c1cfe6caf
+Meus Pokémon não foram fortes\no bastante!\n
+
+[907] 137c8f0093
+Rapaz, como eu adoro PS Up!\nHmmm, que delícia!\rVivo bebendo os dos meus Pokémon!\nNão resisto!\n
+
+[908] a11c7a66bc
+Meus Pokémon são cheios de força!\r
+
+[909] 57240d9c64
+Uá, há, há! Eu perdi feio!\n
+
+[910] 92b232a7e0
+Não sou muito bom em pensar, sabe?\nEntão vou na base da força!\n
+
+[911] 185a381957
+Eu estava à sua espera!\r
+
+[912] 337beace6b
+Por que subo montanhas? Porque elas\nestão lá.\rPor que treino Pokémon? Porque eles\nestão lá!\r
+
+[913] 2a053c0962
+As derrotas… Elas também estão lá!\n
+
+[914] eaab7d5070
+A melhor coisa que já me aconteceu foi\ndescobrir os Pokémon.\n
+
+[925] 0d9ddd86d2
+Oh, quanta força você tem.\n
+
+[926] 1b0a11a084
+Oh, foi por pouco! Eu quase venci.\n
+
+[927] a1752da1b4
+Não tenho mais nenhum Pokémon…\n
+
+[928] a881454ca8
+Oh, você é uma maravilha…\n
+
+[929] edb7ff70a2
+Ooh, você também entende muito\nde Pokémon.\n
+
+[930] 0ede1f9402
+Parece que eu perdi…\n
+
+[931] 0ed7ae6960
+Quando dois Treinadores se veem, têm\nque batalhar. É o nosso destino.\r
+
+[932] 44234e6abe
+Ufa… Boa batalha.\n
+
+[933] e184277dee
+É batalhando sempre que os Pokémon e\nquem os treina ficam poderosos.\n
+
+[934] 92f79b0f82
+O GYARADOS vermelho? Que medo. Deve\nestar vermelho de raiva! Eu?\rNão estou com raiva nem nada, mas\nvamos batalhar!\r
+
+[935] 11e0c643a7
+Muito bem!\n
+
+[936] 9ee00e0894
+Pensando bem, eu já vi um BUTTERFREE\nrosa.\n
+
+[937] 47b852cb25
+Deixe-me batalhar com o Pokémon que\nacabei de pescar!\r
+
+[938] 68892c5dba
+Posso até pescar como ninguém, mas em\nbatalha Pokémon sou uma negação…\n
+
+[939] 86840c732e
+Na pescaria eu não perco! Pego Pokémon\no dia inteiro.\n
+
+[940] f3a1d0bd30
+Não importa o que eu faça, só pesco o\nmesmo Pokémon…\r
+
+[941] 0d7dd610b6
+Minha linha está toda enrolada…\n
+
+[942] c8f0245545
+Por que não consigo pegar nenhum\nPokémon bom?\n
+
+[950] 4fc30a08e6
+Você é forte!\n
 
 [1026] 07bae6fab9
 Nós protegemos esta torre.\rAqui, expressamos nossa gratidão e\nnosso respeito por todos os Pokémon.\r
@@ -189,6 +1640,900 @@ Ah, excelente!\n
 [1046] e761c3fb1a
 Você e os seus Pokémon saberão usar\nbem este golpe.\rLeve esta MT com o golpe Clarão.\n
 
+[1047] a97fc567e9
+Estou treinando o meu sopro de fogo na\nTorre Queimada! Não tente fazer isso\fem casa!\r
+
+[1048] 52a5c4e91d
+Fuuush… Fuuush… Fuuuuuum…\n
+
+[1049] 670c1dc187
+Ops, não me entenda mal! Não fui eu que\nqueimei esta torre!\n
+
+[1050] 41194d5141
+Não se preocupe! Quem sopra fogo\nconhece o verdadeiro poder dele melhor\fque ninguém!\r
+
+[1051] d5ca0f8709
+Obrigado pela batalha tão quente!\n
+
+[1052] d3bdcd8003
+Esta torre queimou porque foi atingida\npor um raio.\rO fogo que eu sopro não é nada\nperto disso…\n
+
+[1053] b5ac327cba
+Adoramos os nossos Pokémon, mesmo que\neles não gostem da gente. Ser Pokéfã\fé isso.\r
+
+[1054] 0892610285
+M-meu Pokémon!\n
+
+[1055] ee9e1e07ac
+Perdi a batalha, mas os meus Pokémon\nganham o prêmio de mais adoráveis.\n
+
+[1056] 440e89764d
+Meu Pokémon é uma gracinha. Deixe-me\ncontar o orgulho que ele me dá.\r
+
+[1057] 943760bfbd
+Em orgulho eu venço você, mas…\n
+
+[1058] 87220726df
+Devo dizer que os seus Pokémon também\nsão bem fofos.\n
+
+[1059] 169bcbe78f
+Eu estava aqui esperando para me gabar\ndo meu Pokémon para você!\r
+
+[1060] 56eec0ad72
+Alô? Por que está me encarando?\rAh, uma batalha?\r
+
+[1061] c46222a668
+…Hmmm…\n
+
+[1062] 887fa2f17f
+Você ficou me encarando, e achei que eu\ntinha feito algo errado.\n
+
+[1063] 43e1869e08
+O que foi? Encarando os outros…\r…Ah, eu não prometi algo a alguém? Foi\na você?\r
+
+[1064] 9d6124f1bf
+O mundo é profundo. Ainda há muita\ncoisa que não sabemos. Mas eu sei mais\fque você!\r
+
+[1065] bd05a627a9
+O-o-o quê?\n
+
+[1066] ef05520f7c
+Há muito para aprender.\rPor exemplo… Existem mais de 90 tipos\nde MT. E os Pokémon recebidos em\ftrocas sobem de nível mais rápido.\n
+
+[1067] a13c66fb08
+Eba! Você cumpriu a promessa e voltou!\r
+
+[1068] 8819590b45
+V-você é forte…\n
+
+[1069] 1363e6a0b4
+Há três anos, a Equipe Rocket foi\nobrigada a acabar.\rMas estamos voltando, e vai ser aqui!\r
+
+[1070] 40a690ecc2
+Argh! Não venha com gracinhas!\n
+
+[1071] 84ba88bbb2
+Não vamos deixar você estragar os\nplanos da nossa volta!\n
+
+[1072] c403b93eb2
+Somos a Equipe Rocket! Gostamos de\ncriar confusão!\rUuh! Ficou com medo?\r
+
+[1073] 44299e8d7e
+Isso é heroísmo, por acaso?\n
+
+[1074] 46c86ba123
+Não somos sempre maus. Só fazemos o\nque dá vontade.\n
+
+[1075] 91c45e912a
+Ei, ei! Não se meta no nosso caminho!\r
+
+[1076] fe2d735d50
+Argh. Eu desisto.\n
+
+[1077] 847e3d30bf
+Nossos Executivos querem tomar este\nlugar. Eles têm um grande plano.\fO que será?\n
+
+[1078] 01b2bec8d1
+Ha, ha, ha! Que tédio. Foi fácil demais\ntomar este lugar!\rVamos, me divirta!\r
+
+[1079] 48a4f1cbdf
+Q-quem é você?\n
+
+[1080] bc185f9c45
+Você me venceu, e eu não vou esquecer!\n
+
+[1081] 0fc5d8d6b1
+Uma criança desconhecida andando por\naqui? Quem é você?\r
+
+[1082] ff2fbfaeaf
+Tsc! Subestimei você!\n
+
+[1083] 851a43a07d
+Buá, há, há, há…\rDaqui, posso transmitir um sinal tão\nforte quanto eu quiser.\n
+
+[1084] dfd0b2b746
+Recebi ordens rigorosas.\rDevo esmagar quem desafiar a\nEquipe Rocket!\r
+
+[1085] c6edb0b850
+!!!\n
+
+[1086] e513b231cb
+Falhei na minha missão… Vão descontar\ndo meu pagamento…\n
+
+[1087] 62f36fbc41
+É ótimo mandar os Pokémon\ncometerem crimes.\r
+
+[1088] a1b9031574
+Só pode ser brincadeira!\n
+
+[1089] 866be00e8f
+Perder me deixa péssimo! Bah!\nOdeio Pokémon inúteis!\n
+
+[1090] 8f1af5d5bb
+Por que a porta se abriu? Você tem algo\na ver com isso?\r
+
+[1091] ae6ae33e41
+Glup! Que momento sombrio.\n
+
+[1092] e3f60c9fee
+O quê?! Você passou pelos nossos\nhomens no subterrâneo?\fComo conseguiu?\n
+
+[1093] f093a73087
+Proton: Ei, espere aí!\rNão foi você quem nos atrapalhou no\nPoço SLOWPOKE?\rEntendi… Você faz tudo isso só para me\nirritar. Cuidado!\rMas, já que é o que você quer, vou\nmostrar toda a fúria de um Executivo da\fEquipe Rocket!\r
+
+[1094] 0b185ae6ae
+Sério que você me perseguiu até aqui?!\n
+
+[1095] 416f4c2901
+Argh… O que é você?!\n
+
+[1096] a0a9932db0
+Ufa…\n
+
+[1097] ef4c36dc63
+Proton: Você pode ter vencido desta\nvez… Mas só fez crescer a fúria da\fEquipe Rocket…\n
+
+[1098] 6bdc59f8bc
+Excelente!\rEsta Torre de Rádio vai realizar o\nnosso grande projeto.\r
+
+[1099] 23c19bb6b2
+Hmmm… Todo grande plano tem os\nseus imprevistos.\n
+
+[1100] f7ff074e8a
+Você acredita mesmo que pode deter a\nEquipe Rocket?\n
+
+[1101] ea1041d07c
+Quer resgatar o Diretor?\nQue pena, mas não vai dar, porque eu\fvou derrotar você!\r
+
+[1102] 086dd34a84
+Não! Inacreditável!\n
+
+[1103] 3783da687d
+Eu não acredito! Fui derrotada!\n
+
+[1104] c66716ec80
+Ah, não! Eles são tão inúteis!\n
+
+[1105] ee92c52684
+O quê? Estou perdendo?\n
+
+[1106] 2f384ea85b
+Ei, espere, é sério isso?!\n
+
+[1107] fe6928b37c
+Tá bom, tá bom. Eu conto onde ele está.\n
+
+[1108] 4569a8fdbd
+Ariana: Ei, você… Lembra de mim, do\nesconderijo na Cidade de Mahogany?\rDesta vez…\rHi, hi, hi. Desta vez… parece que não há\nmesmo ninguém com você. Que solidão…\rEntão vai ser bem fácil. Venha! Vamos\nacabar com isto!\r\n
+
+[1109] 478f3fd877
+Ei, o que pensa que está fazendo?!\n
+
+[1110] eff9ee6bbf
+O q… O quê… Por que você é tão forte?!\n
+
+[1111] bc7ae37670
+Aaaaaaah! Não pode ser!\rLutei com tudo e perdi mesmo assim…\n
+
+[1112] 121434a359
+Que desperdício… não usar a sua força\npara o mal!\rPff… Gente como você nunca vai\nentender o nosso brilhantismo, nem em\fum milhão de anos!\rÉ uma pena… Passei a respeitar de\nverdade a sua força.\n
+
+[1113] 34be4fa59a
+Você não vai nos atrapalhar antes\nque a notícia da nossa volta chegue\fao Giovanni!\n
+
+[1114] 32528eb4c9
+É impossível…\n
+
+[1115] 5284df0750
+Não! Perdoe-me, Giovanni!\n
+
+[1116] 0c6e311f7e
+Hmmm… Este é um lugar estranho.\r
+
+[1117] 02b5fcafc0
+…\n
+
+[1118] f21d438837
+Gosto de pensar aqui.\n
+
+[1119] 32318f5f8f
+O Supersônico do ZUBAT vive confundindo\no meu Pokémon. Estou irritado de\fverdade com isso!\r
+
+[1120] 840e774a85
+Meu fogo apagou!\n
+
+[1121] 83008d1de0
+Já treinei os meus Pokémon, mas treinei\nmuito mais o meu sopro de fogo.\rNão tente fazer isso em casa, tá?\n
+
+[1122] 6920a78ddc
+Com luz, a caverna não dá medo.\nCom força, os Pokémon não dão medo.\r
+
+[1123] 7e8a59e0ce
+CLARÃO!\n
+
+[1124] d979fe2dfa
+É o fogo do meu Pokémon que ilumina\nesta caverna.\n
+
+[1125] 5872e29afe
+Ando por toda parte atrás de Pokémon.\rVocê também procura Pokémon?\nEntão estamos competindo para ver\fquem coleciona mais!\r
+
+[1126] 4a1d2dc27e
+Argh. Coitado do meu Pokémon…\n
+
+[1127] 29cfa2e359
+Toda sexta-feira, dá para ouvir rugidos\nde Pokémon no fundo da caverna.\n
+
+[1128] 96dded78b0
+Está indo para Azalea, é? Deixe o meu\nPokémon ver se você batalha bem.\r
+
+[1129] d2a2b03bdc
+Oh, oh, oh!\n
+
+[1130] f73093c548
+Muito bem! Está decidido.\rNão saio daqui até os meus Pokémon\nficarem mais fortes!\n
+
+[1131] a79904ad34
+Uau! Que surpresa! Não esperava ver\nninguém por aqui!\r
+
+[1132] cecea24a6a
+Uau! Que derrota!\n
+
+[1133] 508c09ea33
+Me enganaram e me venderam uma\nCauda de SLOWPOKE… Tenho pena do\fpobre Pokémon.\n
+
+[1134] 0f19927197
+Quem está aí? Deixe a mim e ao meu\nPokémon em paz!\r
+
+[1135] e2fd0eb10a
+Vá… Vá embora!\n
+
+[1136] 394d96da0d
+Só eu e o meu Pokémon. Estou louco\nde alegria.\n
+
+[1137] 568240eda8
+Vim até aqui para pesquisar Pokémon.\rVou mostrar as minhas descobertas em\numa batalha de verdade!\r
+
+[1138] 45fcac93d5
+Fui eu que aprendi algo com a\nsua demonstração!\n
+
+[1139] 89392b3507
+Eu devia reunir e divulgar o que\ndescobri. Talvez até fique famoso como\fo Professor Elm.\n
+
+[1140] 35ab1b4415
+Faz tempo que não vejo outra pessoa.\rNão tenha vergonha. Vamos batalhar!\r
+
+[1141] ff1c71d191
+Uurggh…\n
+
+[1142] b5cf981f9b
+Faz tempo que me perdi aqui…\rNão me incomodo com o lugar, mas estou\ncom taaanta fome!\n
+
+[1143] 3fce937c4e
+Ora, quem diria! Uma visita!\r
+
+[1144] a866c06541
+Uá, há, há! Você tem garra!\n
+
+[1145] 8896ff26bb
+Eu moro aqui embaixo. Venha me visitar\nquando quiser!\n
+
+[1146] 16730c14ed
+Existem dois tipos de pessoa: as que\ntêm estilo e as que não têm.\rQual delas é você?\r
+
+[1147] 15b414add7
+O seu estilo é deslumbrante!\n
+
+[1148] e304d77ec7
+Admito que o seu estilo com os Pokémon\né incrível e cheio de vida.\rVocê só vai melhorar!\n
+
+[1149] 52e5cf7884
+Estou treinando. Que tal uma batalha?\r
+
+[1150] 2a210b127d
+Ah, não! Não sou páreo para você.\n
+
+[1151] 061754136d
+Vou treinar por conta própria\naté melhorar.\n
+
+[1152] 6127f4d79c
+Se for para achar os Pokémon de que\ngosto, vou a qualquer lugar.\rÉ assim que se treina de verdade.\r
+
+[1153] 8e84f5bc8d
+Prefiro fazer carinho no meu Pokémon\na batalhar!\n
+
+[1154] c7fe67bd24
+Só uma vez por semana, um Pokémon\naparece na beira da água.\rEu queria ver esse Pokémon…\n
+
+[1155] 273f1d659b
+Não importa aonde a gente vá, sempre\ntem alguém que não concorda conosco…\n
+
+[1156] ded9dd39df
+É sério? Você veio até aqui achando que\npodia estragar os nossos planos?\n
+
+[1157] 93564bd1d9
+Grr… Uma criança boa assim… Por essa eu\nnão esperava.\n
+
+[1158] 1a2551cfff
+Parar de cortar Caudas de SLOWPOKE?\rSe a gente ouvisse você, a fama da\nEquipe Rocket iria para o ralo!\r
+
+[1159] db40d8f0ac
+É… forte demais…\n
+
+[1160] ebe5c98b71
+A gente precisa do dinheiro, mas vender\nCaudas de SLOWPOKE?\rVida de Recruta da Equipe Rocket\né dura!\n
+
+[1161] bc140ac5ff
+Hunf! Eu estava de guarda lá em cima\nquando um velhote gritou comigo.\rLevei um susto tão grande que caí\naqui embaixo.\rQue tal eu descontar a minha raiva\nem você?\r
+
+[1162] 4842da32cf
+Argh! Hoje NÃO é o meu dia!\n
+
+[1163] e676c1554f
+É, andamos cortando as caudas dos\nSLOWPOKE para vender.\rA Equipe Rocket faz qualquer coisa\npor dinheiro!\n
+
+[1164] a79bbf0b25
+Parar de cortar Caudas de SLOWPOKE?\rO quê?! Quer que a gente desobedeça\numa ordem direta do Executivo Proton?\rSe quer nos impedir, vai ter que\nderrotar todo mundo!\fTente, se for capaz!\r
+
+[1165] e153c66cc3
+Sua peste!\n
+
+[1166] b35ee6eb6e
+As Caudas de SLOWPOKE crescem de\nnovo rapidinho!\rAlém disso, foi ordem do Proton, e é\nisso que me preocupa mais!\n
+
+[1167] 5118568517
+O que veio fazer aqui? Só ficar olhando\ncom essa cara? Sugiro que vá embora!\r
+
+[1168] 1797fa43d0
+Você se preocupa mesmo…\n
+
+[1169] 2ee18b2c87
+Como é que se sobe, afinal?\rQuero visitar o Pokémon doente, mas\nnão consigo chegar lá em cima…\n
+
+[1170] ae1d45d2f7
+Estamos bem no alto aqui. Meus Pokémon\npássaros estão em ótima forma.\r
+
+[1171] 4d9ba374ed
+Ops… Eles caíram…\n
+
+[1172] 252524a774
+Meus Pokémon pássaros treinaram em\nCianwood. Já que perdi, talvez a gente\fatravesse o mar.\n
+
+[1173] 7160c77908
+Viajo pelo mundo para treinar os\nmeus Pokémon. Agora, quero batalhar\fcom você.\r
+
+[1174] 87840b384c
+…Ahh… Preciso treinar um pouco mais…\n
+
+[1175] 54fd4915f7
+A Jasmine usava Pokémon do tipo Pedra,\ncomo ONIX.\n
+
+[1176] 8e80f7f912
+Hein? Isto aqui não é lugar\npara brincar.\r
+
+[1177] 99c74e748d
+Ah! Vejo que você leva a sério.\n
+
+[1178] 1b42cba254
+Lá em cima fica o Pokémon que mantém o\nFarol aceso.\rOs Pokémon brilham quando têm saúde,\nigualzinho às pessoas.\n
+
+[1179] ea81bbcbb7
+Ei, você voltou!\r
+
+[1180] e1546caf9f
+Jasmine é a Líder do Ginásio desta\ncidade. Vou levá-la de volta comigo.\rÉ melhor ninguém ficar no meu caminho!\r
+
+[1181] c33d1642c4
+Aaah! Meu Pokémon!\n
+
+[1182] ef972d2193
+É mesmo.\nQualquer pessoa ficaria preocupada se\fo seu Pokémon estivesse mal.\n
+
+[1183] feea382596
+Os homens do mar estão sempre atrás de\numa boa briga!\r
+
+[1184] a816b7630b
+Urf! Perdi!\n
+
+[1185] 87879b896c
+Que poder! Que tal navegar pelos\nmares comigo?\n
+
+[1186] 9e6b0bbaf3
+Ei, você voltou! Bem na hora de eu\nme exibir!\r
+
+[1187] 023d72b407
+Marinheiros são bondosos e fortes.\nE você?\r
+
+[1188] a4c7b7dd8f
+Você tem bondade e força…\n
+
+[1189] a79ff8fabe
+Toda vez que volto a Olivine, visito\no Ginásio.\rO tipo dos Pokémon da Líder mudou, e eu\nnem percebi.\n
+
+[1190] 61113771d6
+A Jasmine deve estar morrendo de\npreocupação com o Pokémon daqui.\fEla nem sorri mais.\r
+
+[1191] f64302f150
+Eu também não consigo sorrir…\n
+
+[1192] 4e7ed969a0
+Falando em doença, ouvi dizer que há\numa boa Farmácia em Cianwood.\n
+
+[1193] 3d26069041
+Eu queria enfrentar a Jasmine, mas ela\nnão está com cabeça para isso.\fQue tal você?\r
+
+[1194] af7c2c31e4
+Opa, opa. É demais para mim!\n
+
+[1195] bd3f9d26ea
+Ser Líder de Ginásio não é só ser forte.\nTambém é preciso ter compaixão.\n
+
+[1196] f84f0f1da8
+Isto aqui já foi um esconderijo ninja.\rHá armadilhas para confundir intrusos\ncomo você.\r
+
+[1197] 7091aa352a
+Entendo…\n
+
+[1198] f06fd4d403
+O PC da minha mesa é o botão que desliga\no alarme dos PERSIAN.\rNem pense em mexer nele, ouviu?\n
+
+[1199] 1810bc0970
+He, he. Acha que está com sorte, é?\rVá em frente, dê mais um passo. Pusemos\nexplosivos no chão! Pise em um e… BUM!\r
+
+[1200] 7e86557cbf
+Cabum!\n
+
+[1201] 981cf4aa61
+Onde estão as armadilhas? É… Bem…\rNem eu lembro mais!\n
+
+[1202] a198f8bc2f
+Grr… Eu falhei…\n
+
+[1203] cdb5bd0f81
+Há câmeras de vigilância nas estátuas\nde Pokémon.\rVamos continuar aparecendo até você\napertar um botão secreto.\n
+
+[1204] 704228a89d
+Argh! Estou ficando nervosa!\n
+
+[1205] a7c9707290
+Iiiih!\n
+
+[1206] 4a27bbe0db
+Tsc, você tem força mesmo.\rQue pena. Se entrasse para a Equipe\nRocket, poderia chegar ao cargo\fde Executivo.\n
+
+[1207] 65d6c86993
+A porta não abre?\rDã, é óbvio. Ela precisa de uma senha\nque só a Equipe Rocket sabe.\r
+
+[1208] 07e270126c
+O quê? Eu perdi?\n
+
+[1209] 6c39e0141b
+He, sou só um Recruta da Equipe\nRocket. Não sei a senha. Azar o seu.\n
+
+[1210] a4aa5bf6f8
+Oh, uma criança? Não gosto muito disso,\nmas eliminar você eu devo.\r
+
+[1211] d63f2f42e8
+Eu sabia que ia perder…\n
+
+[1212] b23294c135
+Na última missão, também levei uma\nsurra de uma criança.\fEstávamos sequestrando Pokémon, e um\fmenino de cabelo vermelho comprido e\folhar malvado acabou comigo…\n
+
+[1213] f7a85206d9
+Sua pestinha!\r
+
+[1214] 8f3f0fe55d
+Grrrr…\n
+
+[1215] 87f26955e8
+He, só quem guarda a sala do chefe sabe\na senha daquela porta.\rOnde fica a sala do chefe? Quem sabe?\nVá procurar.\n
+
+[1216] 02b5fcafc0
+…\n
+
+[1217] d3acfb9648
+Ei, você é demais!\n
+
+[1218] fa334e355e
+Uau, que força!\n
+
+[1219] e25e93f656
+N-não consegui fazer nada… Giovanni,\npor favor, me perdoe…\n
+
+[1220] b0baeb7925
+Eu trabalhava na Silph, mas\nagora comando pesquisas para a\fEquipe Rocket.\rUma criança intrometida como você\nprecisa de castigo.\r
+
+[1221] 45123ac9de
+Um mero erro tático me custou caro…\n
+
+[1222] b2edb9ba55
+Um sinal de rádio que enlouquece\nos Pokémon… Minha experiência é um\fsucesso total. Minha promoção está\fgarantida. Esta derrota não significa\fabsolutamente nada.\n
+
+[1223] 38bdfb3aed
+Não ligo se os Pokémon se machucam com\na nossa experiência.\r
+
+[1224] a0280df896
+O meu forte é pensar, não batalhar.\n
+
+[1225] 2137b4ee81
+Se aumentarmos a potência do sinal\nde rádio e transmitirmos para o\fpaís inteiro…\rSó de pensar, fico empolgado!\n
+
+[1226] a1bb5a9789
+Rá, rá, rá!\rQuer me desafiar para uma batalha? Rá!\nQue maluquice, mas que coragem!\rGostei! Se conseguir me vencer, eu\nconto uma senha da sala do chefe!\r
+
+[1227] 24a1d29fba
+A senha da porta do chefe é…\rCAUDADERATICATE.\n
+
+[1228] 2afb5a75d9
+A senha da porta do chefe\né… CAUDADERATICATE.\rMas, se você não tiver as duas senhas…\nRá, rá, rá!\n
+
+[1229] 69bcd66fe7
+Se eu sei a senha?\rTalvez.\rMas gente fraca não vai arrancá-la\nde mim!\r
+
+[1230] a2d5695227
+A senha da porta do chefe é…\rCAUDADESLOWPOKE.\n
+
+[1231] 9b6e51a4a7
+A senha da sala do chefe\né CAUDADESLOWPOKE.\rMas ela não serve para nada sem as\nduas senhas.\n
+
+[1232] b8c8024940
+Meu Pokémon acabou de cortar o pelo!\nVou mostrar como ele é forte!\r
+
+[1233] 4c7c2886a8
+Aiaiaiai!\n
+
+[1234] 80f341f6ce
+Os seus Pokémon vão gostar mais de\nvocê se cortar o pelo deles.\n
+
+[1235] f75697ae87
+Acho que você tem uns Pokémon raros.\nDeixe-me ver!\r
+
+[1236] 14f0a67351
+Gah! Perdi! Que raiva!\n
+
+[1237] 79037cc628
+Você está fazendo uma Pokédex? Então\nvai uma dica quente.\rBatalhe com o máximo de Treinadores que\nencontrar nas rotas e cavernas.\rOs Pokémon deles ficam registrados\nna Pokédex e ainda fazem os\fseus crescerem!\n
+
+[1238] 4995508fd9
+Me expulsaram do Salão de Jogos.\nEu só ganhava no novo jogo de Fichas, e\facharam que era trapaça…\r
+
+[1239] 5b983feece
+…Resmungo…\n
+
+[1240] 3144f636fc
+Acho que vou ter que jogar limpo…\n
+
+[1241] 7a7566bcfb
+Você leva em conta os tipos dos\nPokémon na batalha?\rQuem conhece os tipos de Pokémon se\nsai melhor.\r
+
+[1242] 780b359009
+Ai, ai, ai!\n
+
+[1243] 23ab67f739
+Conheço todos os tipos de Pokémon. Mas\nsó uso um.\n
+
+[1244] 8e5b3f814a
+Passe tudo o que tem!\r
+
+[1245] 08cc615196
+Piedade!\n
+
+[1246] d376d5d48c
+Roubar e vender!\nÉ o básico do crime, garotada!\n
+
+[1247] 42a5a7bab5
+Largaram esta obra antes de terminar.\nEstou procurando o que sobrou\fde valor.\r
+
+[1248] a12ef4337f
+Tão forte…\n
+
+[1249] 33b8109246
+O depósito subterrâneo?\rO que você quer lá? Não tem nada\nlá embaixo.\n
+
+[1250] 75ca1ff8d8
+Uma porta se abre, outra se fecha.\nDuvido que você chegue aonde quer!\r
+
+[1251] 6a13e9ee01
+Oh-oh! A indecisão me derrubou!\n
+
+[1252] d7a223e25d
+Eu também me confundi…\rTenho quase certeza de que o botão\nverde é o último a apertar… acho?\n
+
+[1253] 4e8d3bea0a
+Não me importa se você se perdeu. Quem\naparece aqui vira vítima!\r
+
+[1254] 65ed202c5f
+Urgh! É, você se acha demais, né?\n
+
+[1255] 27af964aed
+Você deve ter gelo nas veias para\nenfrentar a Equipe Rocket.\n
+
+[1256] c81b2b2e55
+Quá, há, há!\rAs portas estão confundindo você?\rSe me vencer, eu conto um segredo!\r
+
+[1257] e9f8ca8c45
+Uuuh… Estraguei tudo.\n
+
+[1258] 998a47202a
+Tudo bem. Uma dica!\rOlhe a cor dos botões. Você aperta um\nbotão, e a porta da mesma cor se abre…\n
+
+[1259] d755cd8d44
+Você se perdeu? Não, não pode ser.\nNão está com cara de medo. Vou lhe dar\fum bom motivo para ter medo!\r
+
+[1260] dec0a642da
+Como você pôde?\n
+
+[1261] 4b185a6f87
+Vá para onde quiser! Suma! Eu nem ligo!\n
+
+[1262] a47ddba52b
+Você não passa daqui!\nNão tenho piedade dos inimigos, muito\fmenos de criança!\r
+
+[1263] da43dcafa0
+Maldição!\n
+
+[1264] 7878e25259
+Perdi…\rPor favor, me perdoe, Giovanni!\n
+
+[1265] 9237af8673
+Rá, rá, rá! Eu me lembro de você!\rVocê me pegou de jeito no\nnosso esconderijo!\r
+
+[1266] cae8c4520c
+Rá, rá, rá! Então foi assim que\nvocê conseguiu!\n
+
+[1267] 4728f6af65
+Rá, rá, rá! Foi divertido demais!\n
+
+[1268] e29bb2e1a2
+Como você chegou até aqui? Bom, não\ntem jeito. Vou me livrar de você.\r
+
+[1269] 45378ebe89
+Foi de mim que se livraram…\n
+
+[1270] 4ebaa1811d
+A Equipe Rocket vai continuar, à espera\nda volta do Giovanni.\rVamos fazer o que for preciso.\n
+
+[1271] 9f09b37c06
+Uáááárgh! Fui derrotado!\n
+
+[1272] 112675976d
+Você! Como ousa entrar sem convite?\r
+
+[1273] e1b34b15a5
+Q-que força!\n
+
+[1274] bad85b9187
+No Santuário à frente mora o Mestre do\nnosso clã de Domadores de Dragões.\rVocê não pode ir entrando assim!\n
+
+[1275] 36275ef5a6
+Você não devia estar aqui!\r
+
+[1276] 353ee59846
+Ai, caramba, perdi!\n
+
+[1277] 165bc7c567
+Logo o nosso Mestre vai me dar\npermissão para usar dragões.\rAí vou me tornar uma Domadora\nde Dragões admirável e ganhar a\faprovação dele.\n
+
+[1278] 707ac3bc13
+É gente estranha… Alguém que a gente\nnão conhece.\r
+
+[1279] dcea0c8bde
+Ai, ai.\n
+
+[1280] 74445549e4
+Foi como batalhar com o Lance.\n
+
+[1281] 8c5e824d66
+A gente luta em dupla. Volte depois com\nmais Pokémon.\n
+
+[1282] 500690e0ac
+Quem é você?\r
+
+[1283] 2c47b3c8ab
+Que maldade.\n
+
+[1284] 3f03a88c2e
+A gente vai contar tudo.\rO Mestre vai ficar bravo com você.\n
+
+[1285] f61ee6a430
+Você não tem Pokémon suficientes. Volte\nquando tiver mais.\n
+
+[1286] b4b25e75ef
+…\n
+
+[1287] 02b5fcafc0
+…\n
+
+[1292] a0a9932db0
+Ufa…\n
+
+[1359] a0a9932db0
+Ufa…\n
+
+[1414] a12ef4337f
+Tão forte…\n
+
+[1459] 4fc30a08e6
+Você é forte!\n
+
+[1480] 11d64b2b2c
+Ohhh!\n
+
+[1526] de17b851d7
+Ei! Hugh!\r
+
+[1527] efb272788b
+Confundi você com outra pessoa…\n
+
+[1528] 33997bc889
+Vim explorar o Monte Mortar, mas me\nperdi do meu parceiro…\rVocê viu alguém com um SEADRA?\nAquele SEADRA é muito bom em usar\fCachoeira, sabe?\n
+
+[1529] c6215273d3
+Oi! Markus!\r
+
+[1530] aba253a1d6
+Ops! Confundi você feio!\n
+
+[1531] f95ee17248
+Vim explorar o Monte Mortar, mas me\nperdi do meu parceiro…\rVocê viu alguém com um SLOWPOKE?\nAquele SLOWPOKE é muito bom em usar\fForça, sabe?\n
+
+[1532] 8316010c69
+Desta vez eu não perco!\r
+
+[1533] 36310e44c3
+Perdi para uma criança?\n
+
+[1534] 43b7475471
+Um tempo atrás, um cara do karatê quis\nbatalhar. Ele era absurdamente bom.\rAcabou comigo.\rDisse algo sobre treinamento e foi mais\npara o fundo. Por que será?\n
+
+[1535] c7b5ec07c0
+Você estava mesmo olhando?\n
+
+[1536] 55645693b5
+Duff: Cuidar da minha namorada faz o\nmeu coração voar!\r
+
+[1537] f5f74a3562
+Duff: Não fui páreo para você…\n
+
+[1538] 8ebd523cf3
+Duff: Obrigado pela batalha\nimpressionante! Tchau!\n
+
+[1539] 3216224c2c
+Duff: Se quiser nos enfrentar, vai\nprecisar de mais de um Pokémon.\n
+
+[1540] d3cbfdb877
+Eda: O que sinto pelo meu namorado é\nvasto e profundo como o oceano.\r
+
+[1541] 1075f200c1
+Eda: Você é mesmo especial…\n
+
+[1542] aad20a89d3
+Eda: Você também devia encontrar um\npar maravilhoso.\n
+
+[1543] 8ac5c0188c
+Eda: Oh-oh. Você só tem um Pokémon?\n
+
+[1544] 8344be78dd
+Thom: Um mais um são dois. Mas nós dois\njuntos somos muito mais fortes!\r
+
+[1545] 3c7fe7d15e
+Thom: Não era o que eu esperava…\n
+
+[1546] c8a8a9ae8f
+Thom: Parece impossível prever a\nsua força!\n
+
+[1547] 1e249142d7
+Thom: Você devia andar com mais\nPokémon, né?\n
+
+[1548] 5c180608f9
+Kae: Nós dois não somos uma dupla\nsem graça!\r
+
+[1549] e4f846a2f2
+Kae: Você também foge do comum!\n
+
+[1550] 7e36c789f6
+Kae: Achei que você era só mais uma\npessoa qualquer.\fNossa, como me enganei!\n
+
+[1551] a315d29542
+Kae: Não sabia que precisa de pelo\nmenos dois Pokémon para nos enfrentar?\n
+
+[1552] b8c26ab50b
+Sentir falta dos outros… faz parte…\rMas batalha é batalha, então vamos lá!\r
+
+[1553] b2ff37f09a
+Uá, há, há!\n
+
+[1554] 040cb0ae10
+Depois da batalha, sempre se despeça\ncom uma risada!\n
+
+[1555] 7e4287744c
+Não me dou bem com multidões, então\nestou acampando aqui com os meus\fPokémon! Você também é assim?\r
+
+[1556] 6c5449ab9d
+Acho que eu devia ir mais para dentro\nda montanha…\n
+
+[1557] 91ee556587
+Até mais!\n
+
+[1558] 1b89507dbb
+Viu só, Clair?\n
+
+[1559] 4f470b14e2
+Ah, entendi…\n
+
+[1560] fe6d4cc2d8
+Oh, mas que gracinha! Por que não\nbatalha comigo?\r
+
+[1561] 0af4d0eebe
+Você manda bem…\n
+
+[1562] 5b756f3f6e
+Oh, aprendi uma coisa. Existe gente\ncomo você, com muita habilidade mesmo\fsendo tão jovem…\n
+
+[1563] 71bf463457
+Ei, ei, você aí, tão jovem! Não quer\nbatalhar comigo?\r
+
+[1564] 4faeb58404
+Uau, quanta força…\n
+
+[1565] b025665270
+Você… O que será que o futuro\nlhe reserva…\n
+
+[1576] 99c74e748d
+Ah! Vejo que você leva a sério.\n
+
+[1577] 99c74e748d
+Ah! Vejo que você leva a sério.\n
+
+[1578] 99c74e748d
+Ah! Vejo que você leva a sério.\n
+
+[1579] 246e6f4886
+Pff. Perdi antes de levar a sério!\n
+
+[1580] 246e6f4886
+Pff. Perdi antes de levar a sério!\n
+
+[1581] 246e6f4886
+Pff. Perdi antes de levar a sério!\n
+
+[1606] 20a663ff32
+Acho que não estudei o bastante.\n
+
+[1607] 20a663ff32
+Acho que não estudei o bastante.\n
+
+[1608] 20a663ff32
+Acho que não estudei o bastante.\n
+
+[1609] a816b7630b
+Urf! Perdi!\n
+
+[1610] a816b7630b
+Urf! Perdi!\n
+
+[1611] a816b7630b
+Urf! Perdi!\n
+
 [1612] 18033aec13
 Aaaaah…\n
 
@@ -206,3 +2551,165 @@ Não… Fiquei sem Pokémon que\npossam lutar.\n
 
 [1617] 508eb216e7
 Não… Fiquei sem Pokémon que\npossam lutar.\n
+
+[1618] 78b33c5531
+Hã?\n
+
+[1619] 78b33c5531
+Hã?\n
+
+[1620] 78b33c5531
+Hã?\n
+
+[1627] aef1bbaed5
+Não! Tem gente melhor que eu…\n
+
+[1628] aef1bbaed5
+Não! Tem gente melhor que eu…\n
+
+[1629] aef1bbaed5
+Não! Tem gente melhor que eu…\n
+
+[1630] 5b93a70784
+Uáááárgh!\n
+
+[1631] 5b93a70784
+Uáááárgh!\n
+
+[1632] 5b93a70784
+Uáááárgh!\n
+
+[1636] 8e7544e808
+Uá, há, há! Eu perdi feio!\n
+
+[1637] 8e7544e808
+Uá, há, há! Eu perdi feio!\n
+
+[1638] 8e7544e808
+Uá, há, há! Eu perdi feio!\n
+
+[1639] c3fa28bbb2
+Brinquei demais!\n
+
+[1640] c3fa28bbb2
+Brinquei demais!\n
+
+[1641] c3fa28bbb2
+Brinquei demais!\n
+
+[1660] e63f298385
+Deixa isso pra lá.\n
+
+[1661] e63f298385
+Deixa isso pra lá.\n
+
+[1662] e63f298385
+Deixa isso pra lá.\n
+
+[1669] 38ea280366
+Ufa! Que choque!\n
+
+[1670] 38ea280366
+Ufa! Que choque!\n
+
+[1671] 38ea280366
+Ufa! Que choque!\n
+
+[1675] b0b441682b
+Oh, meus pobres Pokémon! Queridinhos!\n
+
+[1676] b0b441682b
+Oh, meus pobres Pokémon! Queridinhos!\n
+
+[1677] b0b441682b
+Oh, meus pobres Pokémon! Queridinhos!\n
+
+[1678] 888d2b16aa
+Hã? Achei que a minha previsão\nestava certa…\n
+
+[1679] 888d2b16aa
+Hã? Achei que a minha previsão\nestava certa…\n
+
+[1680] 888d2b16aa
+Hã? Achei que a minha previsão\nestava certa…\n
+
+[1681] a6d11111fd
+Não consegui me exibir…\n
+
+[1682] a6d11111fd
+Não consegui me exibir…\n
+
+[1683] a6d11111fd
+Não consegui me exibir…\n
+
+[1687] 4842da32cf
+Argh! Hoje NÃO é o meu dia!\n
+
+[1688] 4842da32cf
+Argh! Hoje NÃO é o meu dia!\n
+
+[1689] 4842da32cf
+Argh! Hoje NÃO é o meu dia!\n
+
+[1690] b7966b1295
+O quê? Isso não está certo.\n
+
+[1691] b7966b1295
+O quê? Isso não está certo.\n
+
+[1692] b7966b1295
+O quê? Isso não está certo.\n
+
+[1693] 943760bfbd
+Em orgulho eu venço você, mas…\n
+
+[1694] 943760bfbd
+Em orgulho eu venço você, mas…\n
+
+[1695] 943760bfbd
+Em orgulho eu venço você, mas…\n
+
+[1696] 52710e1a2f
+Ufa! Você é fogo.\n
+
+[1697] 52710e1a2f
+Ufa! Você é fogo.\n
+
+[1698] 52710e1a2f
+Ufa! Você é fogo.\n
+
+[1699] 7d191093a3
+Tsc! Fui com pressa demais…\n
+
+[1700] 7d191093a3
+Tsc! Fui com pressa demais…\n
+
+[1701] 7d191093a3
+Tsc! Fui com pressa demais…\n
+
+[1702] c46222a668
+…Hmmm…\n
+
+[1703] c46222a668
+…Hmmm…\n
+
+[1704] c46222a668
+…Hmmm…\n
+
+[1708] f5cb668156
+Entendi.\nEntão é assim que você batalha.\n
+
+[1709] f5cb668156
+Entendi.\nEntão é assim que você batalha.\n
+
+[1710] f5cb668156
+Entendi.\nEntão é assim que você batalha.\n
+
+[1711] f5cb668156
+Entendi.\nEntão é assim que você batalha.\n
+
+[1712] f5cb668156
+Entendi.\nEntão é assim que você batalha.\n
+
+[1713] f5cb668156
+Entendi.\nEntão é assim que você batalha.\n

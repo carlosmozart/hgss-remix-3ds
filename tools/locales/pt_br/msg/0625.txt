@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] b7047e1ff1
+Ouvi dizer que um GYARADOS vermelho\napareceu no Lago da Fúria.\rQue estranho. Até os GYARADOS comuns\nsão raros naquele lago…
+
+[1] 7d1eca6116
+Meu programa de rádio favorito? Acho\nque é Música Pokémon.
+
+[2] 2a64295c2c
+Ando ouvindo risadas no rádio…\nDá arrepios.

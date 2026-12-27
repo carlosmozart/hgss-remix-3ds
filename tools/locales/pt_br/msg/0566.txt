@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 92584370ca
+E aí! Veio desafiar o Ginásio? Foi o\nBugsy quem fez este lugar. É um ninho\fenorme de Pokémon do tipo Inseto.\rBugsy é jovem, mas é um mestre dos\nPokémon Insetos!\rSem os meus conselhos, vai ser difícil.\rVejamos… Pokémon do tipo Inseto não\ngostam de fogo.\rGolpes do tipo Voador também são\nsuper efetivos.
+
+[1] 36b7399028
+Muito bem! Foi um grande duelo de\njovens talentos.\rCom gente como você, o futuro dos\nPokémon é brilhante!
+
+[2] 7b898662c0
+Ginásio Pokémon de Azalea
+
+[3] 919d699a4f
+Ginásio Pokémon de Azalea\rLíder: Bugsy\nQuem já venceu: {STRVAR_1 3, 0, 0}

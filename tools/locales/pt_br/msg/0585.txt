@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 8c14fbdd79
+Se você trata bem os seus Pokémon,\neles retribuem com amor.\rHum? Deixe-me ver o seu Pokémon…\r
+
+[1] d51c87c640
+Ele parece muito feliz!\nDeve amar você demais.
+
+[2] 9d20b4eb3b
+Dá para sentir que ele confia muito\nem você.
+
+[3] b208bc41e4
+Ele é seu amigo. Parece até feliz.
+
+[4] 70d373f3f9
+Ele é bem fofo.
+
+[5] 58c8de96cc
+Você devia tratá-lo melhor. Ele ainda\nnão se acostumou com você.
+
+[6] 65a74e210d
+Parece que ele não gosta nem um\npouco de você. Está com cara de\fpoucos amigos.
+
+[7] d089471408
+Eu vivo perdendo as batalhas, e os meus\nPokémon acabam desmaiando…\rDeve ser por isso que eles não gostam\nmuito de mim…
+
+[8] 5a433609d5
+Quando uso um item no meu Pokémon, ele\nfica todo contente!

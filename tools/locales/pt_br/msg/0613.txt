@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] b684234ada
+Meu EEVEE evoluiu para ESPEON.\rMas o EEVEE do meu amigo virou UMBREON.\rPor que será? Nós dois criamos os\nnossos EEVEE do mesmo jeito…
+
+[1] 97e817e07f
+Se você usar Reviver, o Pokémon\ndesmaiado acorda na hora.

@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] 2e15b221f6
+Morty: Que bom que você veio.\rAqui em Ecruteak, os Pokémon são\nvenerados há muito tempo.\rDizem que um Pokémon da cor do\narco-íris vai descer e aparecer diante\fde alguém realmente poderoso.\rAcreditei nessa história e, em segredo,\ntreinei aqui a vida toda.\rCom isso, hoje enxergo o que os outros\nnão veem.\rVejo a sombra da pessoa que vai fazer o\nPokémon aparecer.\rAcredito que essa pessoa sou eu!\rE você vai me ajudar a chegar lá!\r
+
+[1] 93f626d9b0
+Morty: Não acho que o nosso potencial\nseja tão diferente. Mas você parece\fter algo a mais…\rQue assim seja. Esta Insígnia é sua.\r
+
+[2] 88748bf228
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da Névoa\nde Morty!
+
+[3] eb4fccead4
+Morty: Com a Insígnia da Névoa, os\nPokémon até o Nv. 50 obedecem a você,\fmesmo os recebidos em trocas.\rEles também podem usar Surfar fora\ndas batalhas.\rMais uma coisa… Quero que fique com\nisto também.\r
+
+[5] acc89c763b
+Morty: É a Bola Sombria. Ela causa dano\ne pode reduzir a Defesa Especial. Use,\fse for do seu agrado.
+
+[6] f533a72958
+Morty: Entendi…\rA pessoa de quem as Moças de Quimono\nfalavam deve ser você…\rDeixa pra lá.\rVocê já deve ter força para cruzar\no mar.\rIndo para o oeste e depois para o sul,\nvocê chega à Cidade de Olivine. Que tal\fir até lá?
+
+[7] d6f6d979ea
+E aí, futura lenda!\nAqui, todo mundo usa Pokémon do tipo\fFantasma como quer.\rUm fantasma é como uma sombra…\nSó a força física não adianta nada.
+
+[8] ad62c10ecc
+Ufa, {STRVAR_1 3, 0, 0}. Você foi incrível!\rEu estava encolhido no canto, morrendo\nde medo!
+
+[9] 4e4b26e67d
+Quer falar com o Líder do Ginásio?\rO Líder, Morty, foi à Torre Queimada.\rDesculpe, mas você vai ter que sair.\nHo, ho, ho.\r
+
+[10] 3ec4bc1e8b
+Ginásio Pokémon de Ecruteak
+
+[11] e0102b258c
+Ginásio Pokémon de Ecruteak\rLíder: Morty\nQuem já venceu: {STRVAR_1 3, 0, 0}

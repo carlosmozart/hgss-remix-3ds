@@ -1,0 +1,136 @@
+#! nomes dialogo
+
+[0] 4664d9bef5
+{SIZE 200}Ei! Ei!{SIZE 100}\r
+
+[1] 142dcfd7b3
+Chega dessa dança séria! Mostre algo\ncomo uma hula!\r
+
+[2] 9ad9e3059f
+…O senhor não deve me obrigar a\nfazer isso.\r
+
+[3] a81de96ae4
+Hã? Está dizendo que não respeita o que\no cliente quer?\r
+
+[4] b797ffe6d8
+Bem, então eu mesmo mostro como\nse dança.\rVou mostrar uma das boas.\nUá, há, há, há!\r
+
+[5] 0861621be0
+Hã? Quem é você?\rComo ousa se meter no meu caminho?\r
+
+[6] 524eed520e
+Ah, não! Assim eu pareço um vilão!\r
+
+[7] a1b2c6c6ea
+Ops! Tenho uma missão importante.\rSe descobrirem que eu estava\nperdendo tempo aqui, vão me fazer\frecomeçar como o Recruta mais baixo da\fEquipe Rocket!\rÉ melhor eu sair já!\r
+
+[8] 6eae3a5b06
+…
+
+[9] 405c0be25e
+Você é {STRVAR_1 3, 0, 0}, correto? Foi mesmo\nexcelente. Tem bondade e força…\fE também cria bem os Pokémon…\rAquela pessoa sabe mesmo o que\nprocurar nos outros…\rOhoho! Eu só estava pensando alto. Não\nfoi nada.
+
+[10] 6f9535445f
+Para uma Moça de Quimono como eu, a\ndança é tudo.\rNunca passei um dia sem ensaiar.\rCom os Pokémon é igual.\rEles crescem com você, um pouquinho a\ncada dia.
+
+[11] dfa8472c6e
+Boas-vindas. Meu nome é Zuki. Nós nos\nconhecemos na Cidade de Violet.\rPara trazer HO-OH de volta,\nprecisávamos de alguém com o laço\fcerto com os Pokémon.\rPedimos ao Sr. Pokémon que entregasse\neste Ovo Misterioso a quem mostrasse\fverdadeiro potencial.\rO Ovo passou do Sr.\nPokémon para o Professor Elm e, por\ffim, chegou a você.\rMas só um coração puro não basta para\nencarar o poder desse Pokémon. Preciso\ftestar você.\rPodemos começar?{YESNO 0}
+
+[12] e3833bbd3b
+Boas-vindas. Meu nome é Zuki. Nós nos\nconhecemos na Cidade de Violet.\rPara trazer LUGIA de volta,\nprecisávamos de alguém com o laço\fcerto com os Pokémon.\rPedimos ao Sr. Pokémon que entregasse\neste Ovo Misterioso a quem mostrasse\fverdadeiro potencial.\rO Ovo passou do Sr.\nPokémon para o Professor Elm e, por\ffim, chegou a você.\rMas só um coração puro não basta para\nencarar o poder desse Pokémon. Preciso\ftestar você.\rPodemos começar?{YESNO 0}
+
+[13] 9b594e4ca4
+Vou testar se você sabe mesmo\ntreinar Pokémon.\rPodemos começar?{YESNO 0}
+
+[14] 92a3ab0ae7
+Está bem…\nVou esperar você se preparar.
+
+[15] 0861ae1b59
+Você tem bastante força.\rVocê me ajudou na Floresta Ilex.\rMeu nome é Naoko. Sou aquela que não é\nmuito boa com caminhos.\rMeus olhos viram você derrotar a Equipe\nRocket quando Kurt estava em apuros\fno Poço dos SLOWPOKE.\rPermita-me desafiar você e os\nseus Pokémon!\r
+
+[16] f1422d92bd
+Você tem muito talento.\rLembro de quando você expulsou aquele\nRecruta da Equipe Rocket bem daqui.\rPreciso agradecer por aquilo.\rMas, na verdade, eu também\ntreino Pokémon.\rQuem mais sabe é quem menos fala!\nEu sou Miki, a Moça de Quimono!\rPermita-me desafiar você e os\nseus Pokémon!\r
+
+[17] 86192e0880
+Que belo espírito de luta!\rVocê me empurrou pelas costas e me\ntirou do gelo.\rSou aquela que patina de sandálias. Eu\nsou Sayo, a Moça de Quimono!\rEu estava ouvindo, na Toca do Dragão,\nquando você passou no teste do Ancião.\rPermita-me desafiar você e os\nseus Pokémon!\r
+
+[18] c98f495e6c
+Eu sou a última.\rDeu para confiar em você no Túnel\nGoldenrod. Sou aquela que rodopia até\fdebaixo da terra.\rEu sou Kuni, a Moça de Quimono!\rVi com admiração quando você impediu\na Equipe Rocket de tomar a Torre\fde Rádio. Agora, mostre a sua força\fpara mim.\rPermita-me desafiar você e os\nseus Pokémon!\r
+
+[19] 15925e2d4d
+Quando quiser começar, fale com a Zuki,\nno meio.
+
+[20] fecaf96e6f
+Não nos enganamos a seu respeito. Você\nmerece mesmo isto…\rPor favor, aceite.\r
+
+[21] a0a8a8d245
+Irmãs!\rAcabei de ver a grande sombra de um\nPokémon sobre a Torre do Sino!\rPode ser que…\r
+
+[22] 332f7c666b
+Irmãs!\rAcabei de ver a grande sombra\nde um Pokémon nas águas das\fIlhas Redemoinho!\rPode ser que…\r
+
+[23] 7537a816d7
+Zuki: {STRVAR_1 3, 0, 0}! Estaremos na Torre\ndo Sino. Até lá!\r
+
+[24] e012c6a3da
+Zuki: {STRVAR_1 3, 0, 0}! Estaremos nas Ilhas\nRedemoinho. Até lá!\r
+
+[25] 6eb2fbb151
+O que esse Recruta da Equipe Rocket\nquer, mexendo com a minha Moça\fde Quimono?\rVocê treina Pokémon, não treina?\nPor favor, ajude a moça!
+
+[26] 7e123400c3
+Maravilha! Quanta coragem para a\nsua idade!\rFoi uma cena rara! Quero que fique com\nisto. Não tenha vergonha, aceite!\r
+
+[28] ab102ea127
+Isso é Surfar. É um golpe que\npermite ao Pokémon nadar pela água\fcom facilidade.\r
+
+[29] b6adce3d01
+Além de ótimas dançarinas, as Moças de\nQuimono são boas com Pokémon.\rMas só batalham por um bom motivo.\rNão sei se você venceria se elas\nmostrassem tudo o que sabem…
+
+[30] aa33ec1c16
+PSYDUCK: Dau dau!
+
+[31] 100a442517
+Aquele homem está sempre com o\nPSYDUCK dele.\rDiz que quer um Pokémon que saiba\nSurfar e dançar.\rSerá que ele quer uma estrela do\nnado sincronizado?
+
+[32] b6eee51821
+Ai… Ui…!\rQue dor de barriga!\rSe não fosse essa dor, eu não deixava\naquele sujeito fazer isso…!
+
+[33] d0ca5cffe3
+Era para eu ser o herói…!\rLá se foi a minha chance de chegar\nperto de uma Moça de Quimono!\n
+
+[34] 25aa2a55f4
+Ai… Ui…!\rQue dor nas costas!\rSe não fosse essa dor, eu não deixava\naquele sujeito fazer isso…!
+
+[35] 978cb46985
+Ai… Ui…!\rQue dor de dente!\rSe não fosse essa dor, eu não deixava\naquele sujeito fazer isso…!
+
+[36] 5f439302d9
+As Moças de Quimono são tão bonitas…\rMas elas passam por um treinamento\nrigoroso.\rE precisam aprender os costumes antes\nde se apresentar em público.\rMas, quando a gente ama uma coisa,\ntudo é possível.
+
+[37] 3ba045c2c9
+Fazer algo tão horrível com uma Moça\nde Quimono!\rNão entendo como os jovens se\ncomportam hoje em dia.
+
+[38] aab613c463
+É mesmo muito talento para a sua idade!
+
+[39] 9143bc9f87
+Esta mesa é usada para\ncertos programas…
+
+[40] 3808749b95
+Obrigada pela ajuda naquele dia.
+
+[41] 248a9fee53
+Estamos ensaiando uma dança.
+
+[42] 70ad400deb
+Obrigada pela ajuda naquele dia.\rVocê provou lindamente que o laço\nentre as pessoas pode se estender\faos Pokémon…\rSomos todas gratas a você,\n{STRVAR_1 3, 0, 0}, por corresponder às\fnossas expectativas!\rSe sente que aprendeu algo com esta\nexperiência, não é a nós que deve\fagradecer, mas ao Sr. Pokémon e ao\fProfessor Elm…
+
+[43] 248a9fee53
+Estamos ensaiando uma dança.
+
+[44] 3808749b95
+Obrigada pela ajuda naquele dia.
+
+[45] 264c057b22
+Vou testar como é forte o seu laço com\nos Pokémon!\r

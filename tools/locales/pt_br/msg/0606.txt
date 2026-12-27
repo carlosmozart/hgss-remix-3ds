@@ -1,0 +1,73 @@
+#! nomes dialogo
+
+[0] 0f544f9b35
+Jasmine: Obrigada pela ajuda no Farol…\rMas agora é diferente. Permita que eu\nme apresente.\rEu sou Jasmine, Líder de Ginásio. Uso o…\nclang! Tipo Aço!\r…Você conhece o tipo Aço?\rEle é muito duro, frio, afiado e forte de\nverdade! Hã… Não estou mentindo.\r
+
+[1] e4b2bbfd39
+Jasmine: …Você é melhor que eu, tanto\nem habilidade quanto em bondade.\rConforme as regras da Liga, eu lhe\nentrego esta Insígnia.\r
+
+[2] 10321833c6
+{STRVAR_1 3, 0, 0} recebeu a Insígnia Mineral\nde Jasmine!
+
+[3] 85e843bad2
+Jasmine: Com essa Insígnia, todos os\nPokémon até o Nv. 70 obedecem a você,\fmesmo os recebidos em trocas. Hã… Por\ffavor, fique com isto também…\r
+
+[5] df8923eedf
+Jasmine: O nome é Cauda de Ferro…\rO Pokémon acerta o alvo com a cauda\ndura e, às vezes, reduz a Defesa dele…
+
+[6] 6c5d23e9c3
+Jasmine: Hã…\rNão sei bem como dizer, mas… boa sorte…
+
+[7] d133c4ed80
+Jasmine: Há quanto tempo.\rHã… Estou bem, obrigada.\rNão sei bem como dizer, mas… nada…
+
+[8] acef9626c9
+Jasmine: Hã… É…\rVocê trocaria um Pokémon seu por\num meu?{YESNO 0}
+
+[9] d2c5b6ab60
+Jasmine: Sério? Muito obrigada!\rQualquer Pokémon me deixa feliz!\r
+
+[10] 7aa6a7faf5
+Jasmine: Ah, sim, entendi. É uma pena,\nmas eu compreendo.
+
+[11] 04fdf43fc1
+Jasmine: Muito obrigada. Vou cuidar\nbem dele.
+
+[12] a0265248a4
+Jasmine: Às vezes não dá vontade de\nesfregar um Pokémon do tipo Aço?\fNão dá?
+
+[13] 1cf37e111e
+Quer trocar {STRVAR_1 1, 1, 0}?{YESNO 0}
+
+[14] 7affa318b7
+Jasmine: Também gosto de Ovos, mas eu\nqueria um Pokémon, {STRVAR_1 3, 0, 0}. Um que\fjá tivesse algum treinamento…
+
+[15] 3ff8dbc204
+Jasmine: Eu agradeço muito… Mas não\nposso aceitar um Pokémon tão precioso.
+
+[16] cf0ce9eed2
+A Jasmine, Líder do Ginásio? Ela está\nno Farol.\rEstá cuidando de um Pokémon doente.\rQuem é forte também tem compaixão…
+
+[17] 3573562475
+A Jasmine usa Pokémon do tipo Aço.\rEla tenta esconder a ternura atrás\ndessa frieza de aço.
+
+[18] 9382d29bc8
+Foi incrível. O tipo Aço, hein?\nQue batalha quente vocês tiveram!
+
+[19] d327162ce4
+Eu sabia que você viria.\rObrigado por ajudar a Líder do Ginásio,\nmas a batalha é outra história.\rVá com tudo!
+
+[20] e4a2a61886
+Impressionante!\rVocê devia seguir viagem para\noutros lugares.\rJá que pode usar Surfar, que tal\nexperimentar no Lago da Fúria?
+
+[21] 82a173f1fa
+Hi, hi…\rDesde o Farol, sei do que você é capaz.\rÉ hora de mostrar esse lado para a\nJasmine! Boa sorte!
+
+[22] ecd83149fa
+Você é incrível…\rCom esse potencial todo, devia mirar\nmais alto.\rJá foi à Cidade de Mahogany?
+
+[23] d719c8148c
+Ginásio Pokémon de Olivine
+
+[24] 23b903b0c5
+Ginásio Pokémon de Olivine\rLíder: Jasmine\nQuem já venceu: {STRVAR_1 3, 0, 0}

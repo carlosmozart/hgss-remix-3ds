@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] 91504f33c5
+Ouvi falar do Concurso de Captura de\nInsetos, que reúne fãs do tipo Inseto\fde toda a região.\r…Eu? Não suporto insetos…
+
+[1] e78b6aa8e5
+O Concurso de Captura de Insetos\nacontece às terças, quintas e sábados.\rSó por participar você já ganha um\nprêmio, e ainda fica com o Pokémon\fInseto que capturar.
+
+[2] c8c989532c
+Sinto muito, mas o Domo Pokéathlon\nainda está em obras, e a entrada ali\fé proibida.\rSabe o que é uma obra às pressas?\rÉ quando todo mundo trabalha sem\nparar. Não deve demorar muito.\rSó mais um pouquinho de paciência, tá?
+
+[3] 9f9810bda8
+O Domo Pokéathlon fica por aqui.\rPasse pelo portão de entrada e\nparticipe dos jogos!
+
+[4] 1601321cc5
+Aaargh!\rQuando esse Pokéathlon vai\nficar pronto?\rNão consigo ficar aqui esperando! Vou\ndar uma volta correndo por toda Johto!
+
+[5] 8fe5dde8b3
+Esperei tanto por este momento!\rVeja só a amizade entre mim e os\nmeus Pokémon!
+
+[6] 012d5096d6
+Será que eu também posso participar? É\nsó correr com os Pokémon, né?
+
+[7] 403ed71925
+Jogue em equipe com os seus\nPokémon, confie neles e acredite no\fpotencial deles!\rA sua amizade com os Pokémon vai\nrealizar o seu sonho!\rPokéathlon para você!
+
+[8] 160a073f3a
+Recarregue as energias com amizade! Dê\nSuco de Bolota aos seus Pokémon!
+
+[9] 8e3adc36da
+Toc, toc, plim, plim!\rEstamos com muita pressa!\nFalta só um pouco de trabalho para\fliberar a passagem.\rEspero que esteja com vontade\nde conhecer!
+
+[10] dc593e31ad
+Ei, ei! Cuidado! Com as obras, é\nperigoso ficar aqui.\rEspere só mais um pouquinho pela\ngrande estreia!\r

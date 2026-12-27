@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 199862681f
+Puf, puf…\nFinalmente saí daquela caverna.\rÉ bem maior do que eu esperava. Cansei\nantes de explorar tudo e vim para fora.
+
+[1] 80f5ebc4a9
+Rota 33\nAzalea a oeste

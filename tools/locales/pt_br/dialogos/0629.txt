@@ -1,0 +1,15 @@
+[0] Sinto muito.|A Clair, Líder do nosso Ginásio, entrou na Toca do Dragão, atrás do Ginásio.|Não faço ideia de quando ela volta.
+[1] A Clair, Líder do nosso Ginásio, está esperando você.|Mas seria impossível alguém comum vencer.
+[2] Você derrotou a Clair? Que incrível!|Nunca ouvi falar de ela perder para alguém além do Lance.
+[3] Não. Só pessoas escolhidas podem treinar aqui. Vá embora, por favor.
+[4] Se a Clair permite, o avô dela, o nosso Mestre, também permite.|Pode entrar.
+[5] Será que o meu rádio quebrou? Ultimamente só pego um sinal esquisito.
+[6] Auuu! Vozes na minha cabeça!|Hã? Só estou ouvindo o meu rádio!
+[7] Você vai fazer o seu Pokémon esquecer alguns golpes?
+[8] Aqueles Treinadores chamados Domadores de Dragões são todos da Cidade de Blackthorn.
+[9] Uau, você veio pela Trilha de Gelo?|Você deve treinar Pokémon muito bem!
+[10] Blackthorn//Um Refúgio Tranquilo nas Montanhas
+[11] Ginásio Pokémon de Blackthorn//Líder: Clair|A Abençoada Usuária de Pokémon Dragão
+[12] Casa do Apagador e do Tutor de Golpes|Uma casa misteriosa onde os Pokémon esquecem e relembram golpes
+[13] Toca do Dragão à frente
+[14] Dicas para Treinadores|Pokémon selvagens aparecem com regularidade se você não correr e andar com calma pela grama alta.|Se a sua equipe estiver cansada, é melhor evitar correr e ir direto a um Centro Pokémon.

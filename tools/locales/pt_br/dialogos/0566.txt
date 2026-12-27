@@ -1,0 +1,4 @@
+[0] E aí! Veio desafiar o Ginásio? Foi o Bugsy quem fez este lugar. É um ninho enorme de Pokémon do tipo Inseto.|Bugsy é jovem, mas é um mestre dos Pokémon Insetos!|Sem os meus conselhos, vai ser difícil.|Vejamos... Pokémon do tipo Inseto não gostam de fogo.|Golpes do tipo Voador também são super efetivos.
+[1] Muito bem! Foi um grande duelo de jovens talentos.|Com gente como você, o futuro dos Pokémon é brilhante!
+[2] Ginásio Pokémon de Azalea
+[3] Ginásio Pokémon de Azalea|Líder: Bugsy//Quem já venceu: {P}

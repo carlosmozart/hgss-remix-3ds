@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 859bbeace6
+Pode parar aí, criança!\rO pedágio para passar é de $1.000.\r
+
+[1] 191ea36f8a
+Muito obrigado!\r
+
+[2] 8e42077532
+Então pague o que tiver, por favor.\rQuem não tem dinheiro, hmm…\npassa de graça!\r
+
+[3] ae73be5e88
+He, he, he. Estamos faturando alto.\rTodo mundo quer ver o que está\nacontecendo no Lago da Fúria.
+
+[4] e3a69030be
+Uns brutamontes da Equipe Rocket me\nexpulsaram do meu posto.\rDepois, eles sumiram. Parece que alguém\ndestruiu o esconderijo deles.\r…Mais uma coisa! Achei isto embaixo do\nbalcão. Não me sinto bem com isso aqui.\fPosso dar para você?\r
+
+[6] 2e840d4d15
+Ela contém Bomba Lodo!\rAlém de causar dano, às vezes envenena\no alvo. Viu?\rNão dá um certo mal-estar?

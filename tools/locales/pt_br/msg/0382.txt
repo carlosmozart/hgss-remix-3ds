@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 037a1389e6
+As Ruínas de Alph. Um ponto turístico\npara ver e tocar. Experimente os\fpainéis de pedra que deslizam!
+
+[1] 260ae90322
+Você estuda as ruínas? Já vejo um\nfuturo cientista aí.
+
+[2] e243e14eac
+Há desenhos nos painéis de pedra.\nTentei mexer neles. O que será que são?

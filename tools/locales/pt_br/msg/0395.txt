@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 655b3cf2eb
+De onde você disse que é?\rDa Cidade de New Bark?\rÉ a cidade onde… mora o Professor Elm,\nnão é? Você veio de bem longe.

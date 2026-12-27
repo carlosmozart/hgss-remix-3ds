@@ -1,0 +1,3 @@
+[0] Já ouviu falar de um lugar chamado Fronteira de Batalha?|É um lugar enorme, com muitas instalações de batalha, a oeste da Cidade de Olivine!|Vejamos...|Se você conseguir vencer tudo até a Liga Pokémon, talvez queira experimentar.
+[1] Rota 45//Estrada da Montanha à frente
+[2] Caverna Escura

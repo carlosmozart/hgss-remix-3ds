@@ -1,0 +1,15 @@
+#! nomes dialogo tela=80
+[0] Minha MILTANK num tá mais dando leite.|O leite desta fazenda é famoso.|Todo mundo quer provar. Acho que, se eu der bastante Fruta pra ela, ela dá bastante leite.
+[1] Que tal o meu Leite Moomoo?|É o meu orgulho, sabe? Dê pros Pokémon pra recuperar PS!|Faço por $500 procê.
+[2] Tá na mão! Beba e aproveite!
+[3] Desculpe, viu? Sem dinheiro, num tem negócio!
+[4] Acho que a sua Bolsa tá cheia.
+[5] Num vai querer? Volte sempre, viu?
+[6] É melhor eu ir ordenhar.
+[7] O nosso leite vai até pra Kanto.|Então, se a nossa MILTANK num der leite, a gente tá em apuros.
+[8] Você curou a nossa MILTANK, meu bem. Agora ela dá Leite Moomoo de novo.|Tome isto pelo trabalho.
+[10] Esse aí é o Dom Natural.|O tipo e o Poder do golpe dependem da Fruta que o Pokémon segura.|Usou uma vez, a Fruta some. Pense bem na hora de usar, meu bem.
+[11] Acho que a sua Bolsa tá cheia.
+[12] ~1 GARRAFA
+[13] ~1 DÚZIA
+[14] ~NÃO QUERO

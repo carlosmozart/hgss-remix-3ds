@@ -1,0 +1,24 @@
+[0] Jasmine: Obrigada pela ajuda no Farol...|Mas agora é diferente. Permita que eu me apresente.|Eu sou Jasmine, Líder de Ginásio. Uso o... clang! Tipo Aço!|...Você conhece o tipo Aço?|Ele é muito duro, frio, afiado e forte de verdade! Hã... Não estou mentindo.
+[1] Jasmine: ...Você é melhor que eu, tanto em habilidade quanto em bondade.|Conforme as regras da Liga, eu lhe entrego esta Insígnia.
+[2] {P} recebeu a Insígnia Mineral de Jasmine!
+[3] Jasmine: Com essa Insígnia, todos os Pokémon até o Nv. 70 obedecem a você, mesmo os recebidos em trocas. Hã... Por favor, fique com isto também...
+[5] Jasmine: O nome é Cauda de Ferro...|O Pokémon acerta o alvo com a cauda dura e, às vezes, reduz a Defesa dele...
+[6] Jasmine: Hã...|Não sei bem como dizer, mas... boa sorte...
+[7] Jasmine: Há quanto tempo.|Hã... Estou bem, obrigada.|Não sei bem como dizer, mas... nada...
+[8] Jasmine: Hã... É...|Você trocaria um Pokémon seu por um meu?
+[9] Jasmine: Sério? Muito obrigada!|Qualquer Pokémon me deixa feliz!
+[10] Jasmine: Ah, sim, entendi. É uma pena, mas eu compreendo.
+[11] Jasmine: Muito obrigada. Vou cuidar bem dele.
+[12] Jasmine: Às vezes não dá vontade de esfregar um Pokémon do tipo Aço? Não dá?
+[13] Quer trocar {V1, 1, 0}?
+[14] Jasmine: Também gosto de Ovos, mas eu queria um Pokémon, {P}. Um que já tivesse algum treinamento...
+[15] Jasmine: Eu agradeço muito... Mas não posso aceitar um Pokémon tão precioso.
+[16] A Jasmine, Líder do Ginásio? Ela está no Farol.|Está cuidando de um Pokémon doente.|Quem é forte também tem compaixão...
+[17] A Jasmine usa Pokémon do tipo Aço.|Ela tenta esconder a ternura atrás dessa frieza de aço.
+[18] Foi incrível. O tipo Aço, hein? Que batalha quente vocês tiveram!
+[19] Eu sabia que você viria.|Obrigado por ajudar a Líder do Ginásio, mas a batalha é outra história.|Vá com tudo!
+[20] Impressionante!|Você devia seguir viagem para outros lugares.|Já que pode usar Surfar, que tal experimentar no Lago da Fúria?
+[21] Hi, hi...|Desde o Farol, sei do que você é capaz.|É hora de mostrar esse lado para a Jasmine! Boa sorte!
+[22] Você é incrível...|Com esse potencial todo, devia mirar mais alto.|Já foi à Cidade de Mahogany?
+[23] Ginásio Pokémon de Olivine
+[24] Ginásio Pokémon de Olivine|Líder: Jasmine//Quem já venceu: {P}

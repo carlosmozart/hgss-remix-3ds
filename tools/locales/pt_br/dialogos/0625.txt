@@ -1,0 +1,3 @@
+[0] Ouvi dizer que um GYARADOS vermelho apareceu no Lago da Fúria.|Que estranho. Até os GYARADOS comuns são raros naquele lago...
+[1] Meu programa de rádio favorito? Acho que é Música Pokémon.
+[2] Ando ouvindo risadas no rádio... Dá arrepios.

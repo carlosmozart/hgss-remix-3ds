@@ -1,0 +1,85 @@
+#! nomes dialogo
+
+[0] d36743ed58
+GYARADOS: Gyashaa!
+
+[1] 54e2394dd2
+DRAGONITE: Gyafooha!
+
+[2] cff8899b62
+Aquele GYARADOS vermelho não estava\nagindo direito. Como eu temia, alguém\fdeve ter forçado a evolução dele…\r
+
+[3] d35267f3f0
+Você veio por causa dos boatos?\rSeu nome é {STRVAR_1 3, 0, 0}? Eu sou Lance e\ntreino Pokémon, como você.\rOuvi uns rumores e vim investigar…\rVi a sua batalha agora há\npouco, {STRVAR_1 3, 0, 0}.\rDá para ver que você tem\nmuita habilidade.\rSe não se importar, pode me ajudar\na investigar?{YESNO 0}
+
+[4] d35267f3f0
+Você veio por causa dos boatos?\rSeu nome é {STRVAR_1 3, 0, 0}? Eu sou Lance e\ntreino Pokémon, como você.\rOuvi uns rumores e vim investigar…\rVi a sua batalha agora há\npouco, {STRVAR_1 3, 0, 0}.\rDá para ver que você tem\nmuita habilidade.\rSe não se importar, pode me ajudar\na investigar?{YESNO 0}
+
+[5] f4bd93d71b
+Lance: Excelente!\rParece que os MAGIKARP do Lago da\nFúria estão sendo forçados a evoluir.\rA causa deve ser uma misteriosa\ntransmissão de rádio vinda de Mahogany.\rE aquela loja de lembranças suspeita…\rVou esperar por você em Mahogany,\n{STRVAR_1 3, 0, 0}.
+
+[6] ae89a1b422
+Lance: Excelente!\rParece que os MAGIKARP do Lago da\nFúria estão sendo forçados a evoluir.\rA causa é uma misteriosa transmissão de\nrádio vinda de Mahogany.\rVou esperar por você, {STRVAR_1 3, 0, 0}.
+
+[7] c84afb00fe
+Oh… Bem, se mudar de ideia, me ajude,\npor favor.
+
+[8] 3819e5a04a
+Lance: O que me diz? Vai me ajudar?{YESNO 0}
+
+[9] 96bf85a900
+Os GYARADOS estão furiosos!\nÉ mau presságio!
+
+[10] 70d031ba39
+Rá, rá! Os MAGIKARP estão mordendo\na isca!
+
+[11] 7ea51ea53a
+Ouvi dizer que este lago foi feito pela\nfúria dos GYARADOS.\rSerá que isso tem a ver com tantos\ndeles aparecendo agora?
+
+[12] df448863f3
+Será que meus olhos me enganaram? Vi\num GYARADOS vermelho no Lago da Fúria…\rMas os GYARADOS não costumam\nser azuis?
+
+[13] e7904a419e
+Pryce: A chuva forte que cai na\nsuperfície parece agitar este lago\fem fúria.\rO nosso reencontro deve ter\nalgum propósito.\rQue tal trocarmos telefones?{YESNO 0}\n
+
+[14] cb8e94660b
+{STRVAR_1 3, 0, 0} registrou o Pryce\nno Pokégear!
+
+[15] dbd2b57843
+Pryce: Costumo treinar nas manhãs\nde segunda para endireitar este\fcorpo preguiçoso.\rSeria bom treinar com você.\nVou esperar a sua ligação!
+
+[16] 51c79ccf3a
+Pryce: Tudo bem também. Cada pessoa\ndeve ter as suas ideias. É assim que as\fcoisas são.
+
+[17] 4b1a0a235a
+Pryce: E então? Quer trocar\ntelefones comigo?{YESNO 0}
+
+[18] 2deab6edb9
+Batalhe com o belo Pokémon que acabei\nde fisgar!
+
+[21] 06eacaf287
+Só consigo pegar o mesmo tipo de\nPokémon. Não importa quanto tempo\feu pesque!
+
+[24] 6531423099
+Quando dois Treinadores se veem, é\nhora do desafio! É assim que funciona!
+
+[27] 9bdd865d29
+O que houve com o GYARADOS vermelho?\rEle se foi? Vim até aqui só por\ncausa dele…\rTá, então eu desafio você!
+
+[30] e82db23905
+Lago da Fúria\nTambém Conhecido como Lago GYARADOS
+
+[31] befff90bbb
+Casa do Guru da Pesca
+
+[32] a9f5436700
+Casa do Guru da Pesca\rRecorde Atual\n{STRVAR_1 52, 0, 0},{STRVAR_1 50, 1, 0} cm {STRVAR_1 3, 2, 0}
+
+[33] 8437a5f9d6
+{STRVAR_1 3, 0, 0} achou {STRVAR_1 8, 1, 0}!
+
+[34] a38c165af2
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0} no\nbolso {COLOR 2}{STRVAR_1 31, 2, 0}{COLOR 0}.
+
+[35] 8f618b41fa
+{STRVAR_1 8, 0, 0}: achado!\rMas que pena! A Bolsa está cheia…

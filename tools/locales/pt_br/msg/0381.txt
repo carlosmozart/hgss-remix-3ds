@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] 5afc4e3e59
+Este lugar é ótimo para pescar. Vendo\ntoda essa gente pescando, deu vontade\fde tentar também?\rQuer uma das minhas Varas?{YESNO 0}
+
+[3] 349ed94078
+Para pescar, fique de frente para a\nágua e use a Vara.\rDepois, concentre-se e olhe bem para\na água!\rAparece um “!” quando um Pokémon\nmorde a isca!\rAperte logo o Botão A para puxar\na linha.\rO resto você vai ver na hora.\rOnde houver água, seja mar ou riacho,\nexperimente a sua Vara.
+
+[4] b4751b5615
+Ah. Que decepção…
+
+[5] 658bd3323e
+Para pescar, fique de frente para a\nágua e use a Vara.\rDepois, concentre-se e olhe bem para\na água!\rAparece um “!” quando um Pokémon\nmorde a isca!\rAperte logo o Botão A para puxar\na linha.\rO resto você vai ver na hora.\n
+
+[6] ecc40c68f3
+O que eu dou para o meu\nPokémon segurar?\rTalvez um item que aumente o Ataque…
+
+[7] 0eb8a5b700
+Bonjour. Tudo bem?\nVocê está colhendo Bolotas?{YESNO 0}
+
+[8] 910dd69b9d
+É assim que se faz! Quem coleciona\nBolotas merece!\rFiquei tão feliz que quero dar isto\na você!\r
+
+[9] d990dcb3aa
+Como não? Que desperdício!\rVou mostrar como as Bolotas\nsão incríveis!\rPrimeiro, tome isto.\r
+
+[10] 2da4f7e3cb
+Bola Isca! Com esta Poké Bola, é fácil\ncapturar os Pokémon que aparecem\fna pesca!\rEla é feita de Bolotas. Considere os\ndois como presentinhos meus.\rSe quiser mais, vá à Cidade de Azalea.\nUm homem chamado Kurt faz Poké Bolas\fespeciais com Bolotas.\rBolotas são o máximo!
+
+[11] 7c81d054b2
+Kurt é o herói de todo colecionador\nde Bolotas.\rSe for à Cidade de Azalea, não deixe de\nfazer uma visita.\rBolota, bolotinha, bolotão!

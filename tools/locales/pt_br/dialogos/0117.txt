@@ -1,0 +1,63 @@
+[0] Olá, meu bem.|Vendo remédios de ervas bem baratinhos. São bons, mas um pouco amargos.|Os seus Pokémon podem não gostar. He, he, he, he...
+[1] Oi! Quer ver umas pechinchas?|Vendo itens raros que ninguém mais tem, mas só um de cada.
+[2] {V8, 0, 0}: ${V53, 1, 0}. Vai levar?
+[3] Obrigado.
+[4] Você guardou {V8, 0, 0} no bolso {V18, 1, 0}!
+[5] Você já comprou esse. Não tenho mais nenhum.
+[6] Ih, o seu dinheiro não dá.
+[7] Ih, sua Bolsa está lotada.
+[8] Por hoje, já fechamos.
+[9] Apareça de vez em quando.
+[10] Boas-vindas!|Este é o meu Salão Pokémon!|Dos dois Irmãos Cabeleireiros, eu sou o mais velho e o melhor.|Deixo o seu Pokémon lindo por apenas $500.|Um bom trato melhora o visual. O seu Pokémon vai ficar mais bonito e mais amigo.|Quer que eu cuide dele?
+[11] De qual Pokémon eu vou cuidar?
+[12] Certo! Veja como ele vai ficar lindo!
+[13] Pronto! Terminei!
+[14] É mesmo? Que pena!
+[15] Você precisa de mais dinheiro.
+[16] Só faço um corte por dia, desculpe. Por hoje, chega.
+[17] Boas-vindas ao Salão Pokémon!|Dos dois Irmãos Cabeleireiros, eu sou o mais novo e o mais barato.|Dou um trato no seu Pokémon por apenas $300.|Um bom trato melhora o visual. O seu Pokémon vai ficar mais bonito e mais amigo.|E então? Vamos lá?
+[18] Certo. Em qual Pokémon eu dou um trato?
+[19] Certo! Tomara que fique bom!
+[20] Prontinho! Terminei!
+[21] Não? Que decepção!
+[22] Falta um pouquinho de dinheiro.
+[23] Acho que o próximo não vai ficar bom. Vou fechar por hoje!
+[24] {V0, 0, 0} parece um pouco mais feliz.
+[25] {V0, 0, 0} parece feliz.
+[26] {V0, 0, 0} parece feliz demais!
+[27] ENTRADA PROIBIDA
+[28] {P} inseriu a Chave do Porão.
+[29] Boas-vindas ao Estúdio de Fotos Memorial. Não somos um estúdio qualquer!|Aqui, você tira foto com o uniforme da Equipe Rocket!|Quer experimentar?
+[30] Depois de se trocar, fique na frente da câmera.
+[31] Tudo pronto?|Vamos! Faça pose de quem é dono do mundo!
+[32] Bom trabalho.|Você pode ver a foto no PC.
+[33] Aqui, você tira foto com o uniforme da Equipe Rocket!|Quer experimentar?
+[34] ...Faz sentido.|Ninguém devia admirar a Equipe Rocket.
+[35] Hmm. Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.
+[36] Hã? Você também acabou de entrar?|Chamamos gente nova para a missão na Torre de Rádio, e aí faltaram uniformes.|Ouvi dizer que este estúdio tem alguns, então resolvi “pegar emprestado”.|Já que está aqui, por que não se troca também?
+[37] Olha só! Ficou muito bem!|Ah, mas não saia por aí assustando os outros com essa roupa, tá?
+[39] Ooh, os seus Pokémon são tão charmosos! Que encanto!|Se quiser arrumar um deles aqui, capriche no visual!|Aí eu penduro até uma foto dele na outra sala!|Você vai fazer isso, não vai?
+[40] Ah, que bobagem... Cadê o seu espírito de aventura?
+[41] Ooh, ooh, sim! Que ótimo! Não vamos perder tempo!|Quer que eu explique como arrumar o seu Pokémon?
+[42] Ooh, qual Pokémon você vai arrumar?
+[43] Hi, hi, hi... Espero que ele fique uma graça!
+[44] Você tem um Estojo de Moda, não tem? Ah, oui, que maravilha!|É só escolher os Acessórios e pôr no Pokémon.|Quando terminar, eu tiro uma foto e penduro aqui do meu lado!|Se você misturar dados com outras pessoas, recebe as fotos delas também!|Acho que vai ser bem mais fácil se você experimentar!
+[45] Ooh, bom trabalho! Vamos pendurar a foto agora mesmo! Ah, mas ela precisa de um título!
+[46] {V28, 0, 0}...|Ooh, sim, sim! Agora entendi! O seu senso estético brilha!
+[47] Oh, non, non, non! Sem título, ela vai ficar tão tristinha.
+[48] Oh... Você saiu sem fazer nada... Que decepção.
+[49] Se você arrumar outro Pokémon, a foto daqui vai ser trocada.|Quer arrumar um Pokémon, meu bem?
+[50] E se eu mesma me arrumar e pendurar uma foto...?|O título podia ser... Hmm... que tal “Paraíso das Garotas”?
+[51] Ooh, non, non, non! Isso é um Ovo! É novinho demais para se arrumar!
+[52] Pus a sua foto bem aqui. Ficou perfeita!
+[53] É uma moldura para fotos de retrato.
+[55] A Equipe Rocket andava correndo por aí, toda de preto...|Eu queria saber o que estava acontecendo. Então você enfrentou a Equipe Rocket? Impressionante!|Talvez você possa encarar o Pokémon lendá...
+[56] Ha, ha, ha! Deixa pra lá.|Preciso ir agora.
+[57] Vem ver!|Este é um sorteio de Acessórios. Nunca se sabe o que vai sair.|Quer tentar por $100?
+[58] Uau, que máximo! Quantos Acessórios e papéis de parede!|Agora vá arrumar os seus Pokémon!
+[59] Volte sempre!
+[60] Ah, não! O seu dinheiro não dá.
+[61] Lá vai!|.................. .................. ...... Você ganhou!
+[62] Que tal um papel de parede?
+[63] Volte sempre!
+[64] Ah, não foi desta vez. Que pena.

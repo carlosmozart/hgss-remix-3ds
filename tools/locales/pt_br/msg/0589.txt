@@ -1,0 +1,43 @@
+#! nomes dialogo
+
+[0] 9d0aed7f91
+Parece que há uma árvore esquisita na\nRota 36.\rDizem que ela dança quando a\ngente rega…\rAh, claro que não!\rAqui é uma Floricultura, então temos\nregadores e coisas assim…\rMas não posso lhe dar um! É perigoso\ndemais! Hmmm…\rBem, se você derrotar a Líder do\nGinásio de Goldenrod, talvez possa…
+
+[1] b9a61aebad
+Parece que há uma árvore esquisita na\nRota 36.\rDizem que ela dança quando a\ngente rega…\rOh, essa é a Insígnia da Planície, do\nGinásio de Goldenrod!\rVocê derrotou a Whitney?! Bem, então\nnão há com que se preocupar, né?\rVou lhe emprestar este Regador\nSquirtle… Ah, quer saber? Pode ficar\fcom ele!\r
+
+[2] ad47477852
+A árvore esquisita fica na Rota 36.\nTome cuidado!
+
+[3] 613aafa552
+Lalalá, lalalalá. Bebam bastante água,\nminhas lindas!\r
+
+[4] 7c2f80aefa
+Você está usando os Vasos de Frutas?\rPode colher todas as Frutas\nque plantou.\rNão se esqueça de regar!
+
+[5] a3d5f696eb
+Que… … … … fofura!\rOnde você conseguiu esse… Pokémon tão,\ntão fofo?\r
+
+[6] 8b714a58de
+É um SHAYMIN? Que fofura!\rJá sei!\rVou dar uma flor a ele!\nTenho uma perfeita!\r
+
+[7] abd97bcfb1
+A Gracídea vai ficar perfeita no\nSHAYMIN! Ponha nele durante o dia.
+
+[8] f6af0734fa
+Adubo! Alguém quer Adubo?\rAs Frutas adoram Adubo.\nCom ele, crescem mais rápido!\r
+
+[9] b3c24e1bd9
+{STRVAR_1 8, 0, 0} é uma mistura de terra\nde ótima qualidade e… hã…\faquilo dos Pokémon…\rÉ cheia de nutrientes! As Frutas vão\ngostar muito.
+
+[10] a722c7e6e4
+Obrigada. Volte sempre!
+
+[11] 27865d7146
+Você comprou {STRVAR_1 8, 0, 0}!\r
+
+[12] 1080d11ea0
+Ai! Sua Bolsa está cheia!
+
+[13] 9eee6ac170
+Bem… Desculpe, mas falta dinheiro.

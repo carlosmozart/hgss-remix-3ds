@@ -1,0 +1,2 @@
+[0] A Floresta Ilex é grande. Tome cuidado para não se perder!
+[1] A floresta é guardada pelo seu protetor.|Nada de travessuras!

@@ -1,0 +1,3 @@
+[0] Você veio de Olivine?|Lembra das quatro ilhas no caminho?|Ouvi dizer que uma criatura mítica do mar se esconde nelas.
+[1] Dizem que só dá para vê-la com uma Asa de Prata.|A asa deve ter o mesmo cheiro da criatura.
+[2] Dizem que é a criatura do mar que faz os redemoinhos em volta das ilhas.|Talvez você precise de um golpe especial para passar por eles.

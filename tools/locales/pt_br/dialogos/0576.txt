@@ -1,0 +1,15 @@
+[0] Eu... Estou em choque!|Um cara mais ou menos da sua idade, de olhar afiado e cabelo comprido, entrou aqui.|Ele me assustou tanto que entreguei o meu Pokémon mais querido!|Ainda tenho um, mas e se ele voltar?|Você parece forte. Pode cuidar do meu Pokémon por um tempo?
+[1] Oh, obrigado! Cuide bem dele, por favor!
+[2] {P} recebeu um Pokémon!
+[3] Sua equipe está completa.
+[4] Ah, não... O que eu faço se ele voltar?
+[5] Oi! Como vai o meu Pokémon?|Acho que agora já passou o perigo. Você pode me devolver?
+[6] Oi! Como vai o meu Pokémon?
+[7] Obrigado!
+[8] Ei, esse não é o meu Pokémon.
+[9] O meu Pokémon se afeiçoou a você.|Tudo bem, pode ficar com ele. Mas prometa cuidar bem dele!
+[10] Ah, não, não... Isso é o mesmo que ser roubado.
+[11] Para um Pokémon, felicidade é estar com quem o trata bem.
+[12] Hã? Ele está segurando um item. É melhor você ficar com isso.
+[13] Hã? A Poké Bola dele está com uma Cápsula! Tire, por favor.
+[14] Hã? Você... só tem um Pokémon! Então não dá para devolver.

@@ -1,0 +1,73 @@
+#! nomes dialogo
+
+[0] d8f281484a
+Hum? Quem é você?\r{STRVAR_1 3, 0, 0}, é? Quer que eu faça\numas Bolas?\rDesculpe, mas isso vai ter que esperar.\rConhece a Equipe Rocket? Ah, não\nimporta. Vou contar mesmo assim.\rÉ uma gangue do mal que usa Pokémon\npara fazer o trabalho sujo.\rDiziam que ela tinha acabado há\ntrês anos.\rPois bem: eles estão no poço, cortando\nCaudas de SLOWPOKE para vender!\rPor isso, vou lá dar uma bela\nlição neles!\rAguente firme, SLOWPOKE! O velho Kurt\njá vai!
+
+[1] 92bff0098e
+Kurt: Oi, {STRVAR_1 3, 0, 0}! Você agiu como\nquem nasceu para isso.\rComo eu disse, um garoto chamado\nRed acabou com a Equipe Rocket há\ftrês anos.\rE agora ela voltou…\nTenho um mau pressentimento…\rDe qualquer forma, vai ser um\nprazer fazer Poké Bolas para você,\f{STRVAR_1 3, 0, 0}. Por enquanto, só tenho\festa, mas pode levar.\r
+
+[3] 2806962fa1
+Kurt: Eu faço Poké Bolas com Bolotas.\rColha nas árvores e traga para mim.\rEu transformo todas em Poké Bolas.
+
+[4] 26545bddfd
+Kurt: Trouxe Bolotas para mim? Ótimo!\nVou transformar em Poké Bolas.\r
+
+[5] d11edce90c
+Kurt: A Poké Bola leva um dia para ficar\npronta. Volte depois para buscar.
+
+[6] 91a47150b2
+Kurt: Ah… Que decepção.
+
+[7] 051d213835
+Kurt: Estou trabalhando!\nNão me atrapalhe!
+
+[8] 503f74d565
+Kurt: Ah, {STRVAR_1 3, 0, 0}! Acabei de\nterminar a sua Poké Bola. Tome!\r
+
+[9] 7d3c7ed786
+Kurt: Sua Bolsa está cheia!\nVolte quando estiver mais leve.
+
+[10] 45bf989ca1
+Kurt: Essa ficou ótima.\rTente capturar um Pokémon com ela.
+
+[11] 06d6017647
+Os SLOWPOKE sumiram… Será que alguém\nmalvado levou eles?
+
+[12] 27d16b8683
+O vovô saiu… Estou me sentindo tão só…
+
+[13] 9f90136e4a
+O SLOWPOKE que o papai me deu voltou! E\na cauda dele cresceu de novo!
+
+[14] 32ddd68b73
+O papai trabalha na Silph, estudando\nPoké Bolas.\rEu fico em casa com o vovô e\no SLOWPOKE.
+
+[15] 549819e528
+É mesmo! Vou dar o número do vovô\na você.{YESNO 0}
+
+[16] 8a60f1a8a6
+{STRVAR_1 3, 0, 0} registrou o Kurt\nno Pokégear!
+
+[17] db8452019f
+Meu vovô sabe contar mais coisas sobre\nas Bolotas.
+
+[18] db82abf690
+Não? Por quê? Você não quer falar com\no meu vovô?
+
+[19] bd1a60782b
+Você quer falar com o meu vovô, né?{YESNO 0}
+
+[20] 2b5cbb0c03
+SLOWPOKE: …Uááá?
+
+[21] 89ff7ebec6
+Três pessoas, com uma paisagem\nao fundo.\rSão Kurt, o Professor Oak e… no meio,\numa moça de olhar decidido.
+
+[22] 5836152b85
+É uma estátua do protetor da floresta.
+
+[23] 9b74d3cc5b
+O rádio está ligado.\rÉ o Conversa Pokémon, do\nProfessor Oak!
+
+[24] 0d637e4764
+O rádio anuncia a volta da\nEquipe Rocket!

@@ -1,0 +1,2 @@
+[0] {P}: Espere aí!|O que eu disse antes era para enganar você. Achei que, indo atrás de você, eu chegaria ao Lance.|Bom, ele não apareceu. ...Não importa.|Eu ia derrotar você depois do Lance. Mas, já que está aqui, vou acertar as contas agora!
+[1] {P}: ...Eu não entendo.|Será verdade o que aquele tal de Lance disse? Que eu não trato bem os Pokémon?|Amor...|Confiança...|É isso mesmo que me falta? É isso que não me deixa vencer?|Eu... Eu não entendo. Mas não vai acabar aqui. Não agora. Não por causa disso.|Não vou desistir do sonho de ser o melhor Treinador Pokémon do mundo!

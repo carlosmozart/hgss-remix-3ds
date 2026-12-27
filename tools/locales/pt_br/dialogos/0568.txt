@@ -1,0 +1,3 @@
+[0] Algum dos seus Pokémon conhece... os tais golpes ocultos?|Quando um Pokémon desmaia, só quer dizer que ele não tem forças para batalhar.|Mas ele ainda pode usar golpes ocultos fora das batalhas!
+[1] No PC do Bill, cada Caixa guarda até 30 Pokémon.
+[2] Sabe o que é uma Bolota?|A gente abre, tira o miolo e põe em uma máquina especial... Aí dá para capturar Pokémon!|Antes de existirem as Poké Bolas, todo mundo usava Bolotas para capturar Pokémon.

@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 15b3239cef
+MACHOKE, ajude a gente a mover\no contêiner!\r
+
+[1] e8d29d3025
+Com o MACHOKE, este depósito fica limpo\nem um instante.\rO que está no chão é tralha.\nLeve, se quiser!
+
+[2] 0dfa211e86
+MACHOKE: Maaacho!

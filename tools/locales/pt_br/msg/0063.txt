@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[0] ac40bcc847
+Parque Nacional\nUm Lugar de Descanso para Todos
+
+[1] 4f3c860268
+Que aviso é este?\rBatalhe apenas na grama do parque.\rParque Nacional\nAdministração
+
+[2] 7057bf0794
+Que aviso é este?\rÉ proibido jogar bola.\nPoké Bolas são exceção.\rParque Nacional\nAdministração
+
+[3] 24e406cbe3
+Don: Eu vou vencer! Não me atrapalhe.
+
+[6] 37796cb564
+Ed: Meu PARASECT faz os Pokémon\ndormirem com Esporos.
+
+[9] a645a15325
+Abby: Estou treinando meu Pokémon\npara aumentar a Velocidade dele para\fo Concurso.
+
+[12] 422de61575
+William: Não me preocupo em vencer.\rSó procuro Pokémon raros.
+
+[15] 950f73c749
+Benny: Psiu! Assim você espanta\nos Pokémon.\rDepois a gente conversa.
+
+[18] 0b2c07798b
+Barry: Primeiro enfraqueça o Pokémon\nInseto. Depois, jogue uma Bola.
+
+[21] 09520ac501
+Cindy: Eu adoro Pokémon do\ntipo Inseto!
+
+[24] 9c34036c50
+Josh: Coleciono Pokémon do tipo Inseto\ndesde que era bebê.\rNão tem como eu perder!
+
+[27] a5ebac4344
+Samuel: Se tem tempo para conversar,\nvá procurar Pokémon Insetos.
+
+[30] ae47bd9fe5
+Kipp: Estudei muito os Pokémon Insetos.\nCom certeza vou vencer.

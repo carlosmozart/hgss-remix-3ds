@@ -1,0 +1,15 @@
+[0] Liguei o rádio quando estava nas ruínas.|Ouvi uma transmissão estranha lá.
+[1] Mary: Por quê? Por que tenho que passar por isso?|MEOWTH, me ajude!
+[2] Mary: Oh! Foi você quem me salvou! Aceita isto como agradecimento?
+[3] {P} recebeu o Pó Brilhante da Mary!
+[4] Mary: Quando um Pokémon segura isso, a precisão do oponente diminui.
+[5] Nããão! Sua Bolsa está cheia!
+[6] Mary: Ouça o Conversa Pokémon. Sou eu quem fala com o Professor Oak.
+[7] MEOWTH: Miauuu...
+[8] 3º andar - Produção
+[9] 3º andar - Estúdio 1
+[10] Ben: Falta uma coisa a essa Equipe Rocket... Falta música!|A música enriquece o coração e a alma.|Quem ama música nunca faria algo tão horrível em um lugar como a Torre de Rádio!
+[11] Ben: Você ouve a nossa música?
+[12] O Proton, que comanda a missão na Torre de Rádio... Ele é tão estiloso.
+[13] Quem é você?|Se veio atrapalhar o Proton... quer dizer, a Equipe Rocket, eu não vou deixar!
+[14] Só preciso da Equipe Rocket e do Proton!|Quem liga para Pokémon?

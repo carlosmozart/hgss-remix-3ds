@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] 9976ab67f2
+Está vendo o item ali?\rFui eu que deixei cair, mas não consigo\nir até lá pegar.\rPor quê?\rAndar no gelo congela os pés!\rMeus sapatos estão tão gastos que nem\ntêm mais sola!
+
+[1] 35f55dc737
+Está vendo o item ali?\rFui eu que deixei cair, mas não consigo\nir até lá pegar.\rPor quê?\rAndar no gelo congela os pés!\rMeus sapatos estão tão gastos que nem\ntêm mais sola!\r
+
+[2] 183ca7509a
+O item que você pegou ali… era uma MO,\nnão era?\rFui eu que deixei cair… mas quero que\nfique com você. Afinal, você teve o\ftrabalho de pegar, né?\rEla contém Cachoeira.\nDivirta-se subindo cachoeiras!\rEu?\rAinda preciso de sapatos novos antes\nde aproveitar as cachoeiras.
+
+[3] 607343a58b
+Ora, ora… É você, {STRVAR_1 3, 0, 0}?\nQue surpresa encontrar você aqui!\rPara dizer a verdade…\nas minhas sandálias congelaram no gelo,\fe não consigo sair daqui.\rOu seja: estou plantada no\nchão, congeladinha.\rHi, hi.\rBem, não é para rir. Você pode dar a\nvolta e empurrar as minhas costas?
+
+[4] c50c6bacef
+Ora, ora… É você, {STRVAR_1 3, 0, 0}?\nQue surpresa encontrar você aqui!\rPara dizer a verdade…\nas minhas sandálias congelaram no gelo,\fe não consigo sair daqui.\rOu seja: estou plantada no\nchão, congeladinha.\rHi, hi.\rBem, não é para rir. Você pode\nempurrar as minhas costas?{YESNO 0}
+
+[5] c8a9919441
+{SIZE 200}EMPURRA!{SIZE 100}\r
+
+[6] a3bc288245
+Que maldade. Você vai me empurrar,\nnão vai?{YESNO 0}
+
+[7] 93c6b18472
+Quanta bondade a sua.\rMuito obrigada!\r

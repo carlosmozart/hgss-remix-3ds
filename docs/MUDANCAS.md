@@ -260,6 +260,11 @@ Pedido em 27/12/2026:
 - **Lugia do menu HOME:** ganhou contorno preto. O banner continua com até 1.000 triângulos, o tamanho que já rodou no
   menu HOME; os triângulos que nunca aparecem deram lugar ao contorno (`port/ajustes/plataforma/remix_contorno.py`).
 
+## Medida do MAGIKARP em centímetros
+
+O Guru da Pesca, no Lago da Fúria, mostra o tamanho em centímetros quando o jogo está em português.
+A conta e o recorde salvo não mudam (`port/ajustes/9595_remix_magikarp.py`).
+
 ## Pedras de evolução em Goldenrod
 
 Pedido em 27/12/2026: vender as pedras em Goldenrod, liberadas conforme o número de

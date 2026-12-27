@@ -1,0 +1,14 @@
+[0] Oi, oi!|Vejo que você acabou de chegar a Mahogany. Então precisa provar um delicioso Doce da Fúria!|Agora mesmo, ele pode ser seu por só $300! Quer um?
+[1,2] Não quero chatear quem acabou de comprar um dos meus doces, mas...|Comprar um Doce da Fúria não tem nada a ver com eu deixar você passar por aqui.|...Johto tem muitos lugares para visitar, como o Farol de Olivine e a Farmácia de Cianwood.|Que tal ir com calma e aproveitar o passeio?
+[3] O quê? Doce da Fúria? Quer comprar um?|É isso aí!|Como antes, ele pode ser seu por só $300! Quer um?
+[4] O quê? Doce da Fúria? Quer comprar outro?|Acho que um já basta para você.
+[5,6] Lembro que, há muito tempo, veio gente lá de Kanto para comprar um.|Por azar, eu estava sem nenhum. A pessoa foi embora bem chateada.|Fiquei com um pouco de pena.
+[7,8] Você não tem dinheiro suficiente.
+[9,10] Ah, tudo bem, então...
+[13] Você viu um cara de capa preta?|Ele vive indo e voltando daqui para o Lago da Fúria, dizendo que estão transmitindo umas ondas de rádio estranhas.|Quem será ele?
+[14] Vai ver a fúria dos GYARADOS no lago?
+[15] Os MAGIKARP voltaram ao Lago da Fúria.|Deve ser uma ótima notícia para quem pesca por lá.
+[16] Visite a loja da vovó. Ela vende coisas que ninguém mais tem...|Você quer comprar coisas, né? Então compre na loja da minha vovó!
+[17] Mahogany//O Lar dos Ninjas
+[18] Apenas uma Loja de Lembranças|Nada de Suspeito Aqui//Não Precisa Se Alarmar
+[19] Ginásio Pokémon de Mahogany//Líder: Pryce|O Professor dos Rigores do Inverno

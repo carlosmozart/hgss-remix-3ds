@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 63c8c97dbf
+Todos os SLOWPOKE sumiram da cidade.\rO protetor da floresta deve estar\nzangado com a gente…\rPode ser um mau presságio. É melhor não\nsair de casa.
+
+[1] c32bde095e
+Os SLOWPOKE voltaram…\rMas os meus FARFETCH’D, não.\nMeu aprendiz foi procurar os dois na\fFloresta Ilex.\rJá faz um tempão. Onde se meteu\naquele preguiçoso?
+
+[2] 664e08ee1e
+Você expulsou a Equipe Rocket e foi até\na Floresta Ilex por conta própria?\rHaja coragem! Gostei. Venha treinar\ncom a gente.
+
+[3] e734c7e3a5
+Para onde foram os SLOWPOKE? Será que\nestão brincando em algum lugar?
+
+[4] 5c087d5be2
+Desculpe, esqueci de agradecer. Este\nCarvão fui eu que fiz.\rOs golpes do tipo Fogo ficam mais fortes\nquando o Pokémon segura isso.
+
+[5] da75288e2c
+{STRVAR_1 3, 0, 0} recebeu o Carvão!
+
+[6] 28cb2c1438
+Os SLOWPOKE voltaram, e você ainda\nachou os FARFETCH’D. Você é demais!
+
+[7] a018cf9a1f
+Ih, sua Bolsa está lotada.
+
+[8] e9838ce019
+FARFETCH’D: Cuááá!

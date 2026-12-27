@@ -1,0 +1,3 @@
+[0] Um clã que comanda livremente os Pokémon do tipo Dragão vive bem aqui, em Blackthorn.|Por isso, há muitas lendas sobre dragões nesta cidade.
+[1] A Clair e o Lance também treinaram aqui para ganhar habilidade com os Pokémon!
+[2] DRATINI: Draa!

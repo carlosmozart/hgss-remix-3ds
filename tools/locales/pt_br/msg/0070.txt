@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] 30f2bfba50
+Archer: Oh? Você conseguiu chegar até\naqui…? Deve ser um grande talento.\rVamos tomar esta Torre de Rádio e\nanunciar oficialmente a nossa volta.\rAssim, o nosso chefe, Giovanni, deve\nvoltar do seu treinamento solitário.\rVamos recuperar a glória do passado…\rNão vou deixar você atrapalhar\nos nossos planos, feitos com\ftanto cuidado!\r
+
+[1] f3653bdc32
+Archer: Como isto foi acontecer…?\rNossos sonhos deram em nada. No fim, eu\nnão estava à altura da missão.\rComo Giovanni fez antes de mim, vou\nacabar com a Equipe Rocket aqui, hoje.\rAdeus…\r
+
+[2] d5cfe94d89
+Diretor: Oh…!\rVocê já derrotou todos eles?\nMuito obrigado!\rA sua coragem salvou os Pokémon do\npaís inteiro.\rVocê merece isto. Aceite, por favor!\r
+
+[3] 329fa9d6eb
+{STRVAR_1 3, 0, 0} recebeu a Asa Arco-Íris!
+
+[4] 3bf438c98d
+{STRVAR_1 3, 0, 0} recebeu a Asa de Prata!
+
+[5] 88ab0e460b
+Antigamente, havia outra torre\nbem aqui.\rQuando ela deu lugar à Torre de Rádio,\nessa Asa Arco-Íris foi achada lá\fno alto.\rUm amigo da Cidade de Cianwood me\ncontou que, com uma Asa Arco-Íris, dá\fpara subir a Torre do Sino, na Cidade\fde Ecruteak.\rPreciso voltar para a minha sala.\nAté logo!\r
+
+[6] a0be15c2ef
+Antigamente, havia outra torre\nbem aqui.\rQuando ela deu lugar à Torre de\nRádio, essa Asa de Prata foi achada lá\fno alto.\rUm amigo da Cidade de Cianwood me\ncontou que, com uma Asa de Prata,\fdá para descer a caverna das\fIlhas Redemoinho.\rPreciso voltar para a minha sala.\nAté logo!\r
+
+[7] 0b43216534
+Ah, eu quase ia esquecendo!\rSegundo o meu amigo de Cianwood,\no Pokémon lendário não aparece se\fvocê subir a Torre do Sino só com a\fAsa Arco-Íris.\rParece que é preciso mais uma coisa… Ou\nalgo assim.\rO que era mesmo…?\rNão consigo lembrar.\r
+
+[8] 0ba6f4b8a1
+Ah, eu quase ia esquecendo!\rSegundo o meu amigo de Cianwood, o\nPokémon lendário não aparece se você\fdescer a caverna das Ilhas Redemoinho\fsó com a Asa de Prata.\rParece que é preciso mais uma coisa… Ou\nalgo assim.\rO que era mesmo…?\rNão consigo lembrar.\r
+
+[9] c9972f954d
+Estava esperando alguma coisa? Isso é\no que chamam de Fingimento.\rAgora eu preciso mesmo voltar para a\nminha sala. Até mais!\r

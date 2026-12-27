@@ -1,0 +1,9 @@
+[0] Rota 42//De Ecruteak a Mahogany
+[1,2] Monte Mortar//Caverna da Cachoeira
+[3] Rota 42//De Mahogany a Ecruteak
+[4] {SIZE 200}Tum!{SIZE 100}
+[5] Ora, ora!|Desculpe a trombada.|Machuquei você?|Não chore, por favor. Tome, leve isto.
+[6] É um golpe chamado Força!|O Pokémon que aprender pode tirar as pedras do seu caminho. Tenha uma vida feliz nas montanhas!
+[7] Eusine: SUICUNE... Que bravura! Que frescor! Que beleza! E como corre rápido!
+[8] {P}! Você parece estar sempre por perto quando SUICUNE aparece.|Bem, tudo bem. O meu desejo de encontrar SUICUNE é muito maior que o seu...|O meu avô... gostava muito de mitos. Ele me contou tantas histórias sobre SUICUNE.
+[9] SUICUNE...|Não vou parar de seguir você até descobrir o que você procura...|Está me ouvindo?

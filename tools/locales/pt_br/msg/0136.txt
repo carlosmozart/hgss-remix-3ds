@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] 6af98bfae8
+Sabia? Estão construindo uma Zona de\nSafári logo ali.\rDizem que vai ser muito divertido!\nDá para ver vários tipos de Pokémon e\fcapturar à vontade!\rNão tem por que não ir, né? Mal posso\nesperar pela Zona de Safári!\rTerminem logo essa obra!
+
+[1] beb20de79e
+Sabia? Tem uma Zona de Safári logo ali.\rÉ muito divertido! Dá para ver vários\ntipos de Pokémon e capturar à vontade!\rNão tem por que não ir, né? É logo ali.\rNão demora nada. Que tal dar uma\npassada? Vamos?{YESNO 0}
+
+[2] 233984e1ef
+É isso aí! Fica logo ali.\rSuba a escada e você sai lá fora. Aí são\nsó uns passos!
+
+[3] 886297c990
+Vale tanto a pena, sabia?
+
+[4] abd434f0a7
+Viu? A Zona de Safári foi divertida, né?\nNem precisa dizer nada! Está na sua\fcara que foi!
+
+[5] 0586cf80ad
+O quê? Você também quer ir à Zona\nde Safári?\rEla ainda está em obras. Volte depois,\npor favor.
+
+[6] 15f50f5ccb
+Que bom que todo mundo está ansioso.\nMas a moça da recepção parece um\fpouco dramática demais… Não espere\ftanto assim!
+
+[7] 88be6e038b
+Chuck: Ei, {STRVAR_1 3, 0, 0}! Que bom ver você\nde novo! Mas nunca imaginei que fosse\fpor aqui.\rSerá que… você está indo para a\nTorre Enterrada?\rA Torre Enterrada era uma torre\nenorme que furava o céu.\rDizem que ela tem a ver com o Pokémon\nmítico que expandiu os mares e com o\fque alargou as terras.\rMas a torre já não está de pé.\r
+
+[8] cc22024c20
+Chuck: O caminho para a Torre\nEnterrada é mais difícil do que\fvocê imagina.\rVocê precisa de Escalada e também\nde Surfar.\r
+
+[9] eaac653c50
+Chuck: Entendi! Então você também\nderrotou todos os Líderes de Ginásio\fde Kanto!\rNesse caso, não há com que se\npreocupar. Acredite em si e siga o\fseu caminho.\rIá, há, há!\r
+
+[10] 6b976171c6
+Tudo é Emoção! Explore e Encontre\nPokémon Selvagens!\rZona de Safári do Diretor Baoba\nEm Breve!
+
+[11] 6994a2f098
+Tudo é Emoção! Explore e Encontre\nPokémon Selvagens!\rZona de Safári do Diretor Baoba\nAberta e a Todo Vapor!

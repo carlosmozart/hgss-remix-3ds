@@ -1,0 +1,121 @@
+#! nomes dialogo
+
+[0] df0e661d7f
+Hã… Quem foi que você disse que eu\nsou mesmo?\r… …\rAh, sim, agora lembrei! Sou o Apagador\nde Golpes!\r
+
+[1] 238c053017
+Você veio para eu fazer o seu\nPokémon esquecer alguns golpes?{YESNO 0}
+
+[2] fdf07f17e8
+Qual Pokémon deve esquecer um golpe?\r
+
+[3] 495118c423
+Lembre-se de mim se houver golpes que\nprecisem ser esquecidos.
+
+[4] 3ff3cf36bd
+Esse Pokémon só sabe um golpe, então\nnão dá para esquecer…\r
+
+[5] 80d6875f16
+O quê? Isso é um Ovo. Ovos não sabem\nnenhum golpe.\r
+
+[6] b4621b9308
+Certo. Qual golpe deve ser esquecido?\r
+
+[7] 2dec1f6c2a
+Hm! O golpe {STRVAR_1 6, 0, 0}? É para\nesquecer esse golpe?{YESNO 0}
+
+[8] 90341462c2
+Funcionou perfeitamente!\rO seu Pokémon esqueceu {STRVAR_1 6, 0, 0}\npor completo.
+
+[9] 24586177ea
+Eu? Sou o Maníaco por Golpes\nde Pokémon.\rConheço todos os golpes que os Pokémon\naprendem ao subir de nível e posso\ffazer com que se lembrem deles.\rSe quiser, faço um Pokémon seu\nrelembrar um golpe.\rMas… aham! Isso tem um preço.\rFaço um Pokémon relembrar um golpe em\ntroca de uma Escama de Coração.
+
+[10] d66487b57a
+Rá! É isso! É uma legítima Escama\nde Coração!\rJá sei: você quer que eu ensine um\ngolpe a um dos seus Pokémon?\r
+
+[11] 5a2e9cbd3d
+Se algum Pokémon seu precisar\nrelembrar um golpe, volte com uma\fEscama de Coração.
+
+[12] fe6b14e6a4
+Qual Pokémon precisa de aula?\r
+
+[13] 55c8f67f96
+Que golpe ele deve relembrar?\r
+
+[14] 785e7a8ffc
+Desculpe…\rNão há nenhum golpe que eu possa fazer\nesse Pokémon relembrar.
+
+[15] a138f18a68
+Hein?\rNão acha que é difícil um Ovo relembrar\num golpe?\rEle nem nasceu ainda.
+
+[25] 51603f7ec7
+{STRVAR_1 3, 3, 0} entregou uma Escama de\nCoração em troca.
+
+[26] 054b8b0b3c
+Ho, ho, ho… Eu sou a Vovó Wilma.\rSinto em você um leve talento para\ndomar dragões.\rQuer que eu ensine um golpe a um dos\nseus Pokémon?{YESNO 0}
+
+[27] 688bbe3e87
+Ah, é você de novo…\rQuer que eu ensine o melhor golpe\ndo tipo Dragão que conheço a um dos\fseus Pokémon?{YESNO 0}
+
+[28] cbc9b77e6e
+Bem, se mudar de ideia, volte aqui.
+
+[29] 4ef4553875
+Entendo… Gosto do seu espírito\nde aventura.\rMas nenhum dos Pokémon que estão com\nvocê pode aprender o golpe.
+
+[30] f30d355353
+Muito bem, agora escolha o Pokémon a\nquem devo ensinar o golpe.\r
+
+[31] feedf6bdba
+Sinto muito, mas…\rEsse Pokémon pode aprender o golpe,\nsó que ainda não confia totalmente\fem você…\rAté lá, não posso ensinar.
+
+[32] 152d02b218
+Sinto muito, mas… Esse Pokémon não\npode aprender o golpe.
+
+[33] 3c26013810
+Hmm…\rEnsinar um golpe a um Ovo é um desafio\nque está além de mim.
+
+[34] 6bf880f102
+Oh? Esse Pokémon já sabe\n{STRVAR_1 6, 0, 0}, viu?
+
+[42] a1145997bc
+O poder destrutivo do Meteoro do\nDragão é assombroso.\rMas ele também reduz o Ataque Especial\nde quem o usa.
+
+[43] 0fb19f1e2a
+A sua busca por poder trouxe você\naté aqui…\rMuito bem.\rVou recompensar a sua paixão com\ngolpes absolutamente espantosos.\rSão os golpes supremos!\rQuer que eu os ensine aos\nseus Pokémon?{YESNO 0}
+
+[44] e94078f962
+Os golpes supremos!\rQuer que eu os ensine aos\nseus Pokémon?{YESNO 0}
+
+[45] e7b63501f5
+A qual Pokémon devo ensinar um golpe?\r
+
+[46] 316c668c7b
+Hmm… Bem, tudo bem também. Volte se\nmudar de ideia.
+
+[48] 3fae531fe7
+Esse Pokémon não pode aprender o\ngolpe! Leia o aviso ali! Quec!
+
+[49] f87879040d
+Ensinar um golpe a um Ovo?\nNem eu consigo! Quec!
+
+[50] 139838d532
+O seu laço com o Pokémon ainda não é\nforte o bastante! Quec!
+
+[51] 0eda951ade
+Esse Pokémon já sabe o golpe que\nofereci! Quec!
+
+[52] fce60f0e88
+Devo ensinar Queimadura Explosiva\na {STRVAR_1 0, 0, 0}?{YESNO 0}
+
+[53] 933b984f20
+Devo ensinar Hidro Canhão\na {STRVAR_1 0, 0, 0}?{YESNO 0}
+
+[54] cab2156308
+Devo ensinar Planta Mortal\na {STRVAR_1 0, 0, 0}?{YESNO 0}
+
+[61] 9d646b427a
+Os golpes supremos podem ser ensinados\naos Pokémon desta lista!\rOs ardentes Pokémon do tipo Fogo\n{CURSOR_X 7}CHARIZARD TYPHLOSION\f{CURSOR_X 7}BLAZIKEN INFERNAPE\rOs agitados Pokémon do tipo Água\n{CURSOR_X 7}BLASTOISE FERALIGATR\f{CURSOR_X 7}SWAMPERT EMPOLEON\rOs calmos Pokémon do tipo Planta\n{CURSOR_X 7}VENUSAUR MEGANIUM\f{CURSOR_X 7}SCEPTILE TORTERRA
+
+[62] 66db89c0a9
+Muito bem, vou ensinar um golpe\na {STRVAR_1 0, 0, 0}…\r

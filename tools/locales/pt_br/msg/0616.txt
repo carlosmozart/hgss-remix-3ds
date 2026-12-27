@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] b5f3a53466
+Daqui para a frente fica a Torre do\nSino. Ela foi construída para ser o\flugar de descanso de HO-OH, o Pokémon\flendário do tipo Voador.\rDesde que HO-OH partiu, muita gente\nsubiu a torre para tentar trazê-lo\fde volta.\rMas ninguém conseguiu fazer\nHO-OH aparecer…\rMorty, o Líder do Ginásio, foi um dos\nque tentaram.\rParece que você não tem a Insígnia do\nGinásio de Ecruteak. Se não consegue\fnem derrotar o Morty, subir seria\fperda de tempo.\rDesculpe, mas você vai ter que sair.
+
+[1] 76e5c502b9
+Morty, o Líder do Ginásio, subiu esta\ntorre para tentar trazer de volta\fHO-OH, que não aparece mais.\rNem ele conseguiu.\rParece que você não tem a Insígnia do\nGinásio de Ecruteak.\rSe não consegue nem derrotar o Morty,\nsubir seria perda de tempo.\rDesculpe, mas você vai ter que sair.
+
+[2] 6ecdfd00b1
+Daqui para a frente fica a Torre do\nSino. Ela foi construída para ser o\flugar de descanso de HO-OH, o Pokémon\flendário do tipo Voador.\rDesde que HO-OH partiu, muita gente\nsubiu a torre para tentar trazê-lo\fde volta.\rMas ninguém conseguiu fazer\nHO-OH aparecer…\rMorty, o Líder do Ginásio, foi um dos\nque tentaram.\rEntendo… Essa é a Insígnia do Ginásio\nde Ecruteak.\rSó a Insígnia não adianta, mas posso\ndeixar você passar.\rPor favor, siga em frente.\r
+
+[3] 2c5cbabd04
+Entendo… Essa é a Insígnia do Ginásio\nde Ecruteak.\rSó a Insígnia não adianta, mas posso\ndeixar você passar.\rPor favor, siga em frente.\r
+
+[4] 7919a11f50
+Por favor, siga em frente.
+
+[5] dfaddad5b8
+Ver HO-OH voltar a esta torre vale\nmuito mais que todo o treinamento por\fque passei.
+
+[6] 7afa59c52f
+Só quem tem a Asa Arco-Íris recebe\npermissão para subir ao topo da Torre\fdo Sino…\rMas o Pokémon da cor do arco-íris não\ndesce para qualquer pessoa.\rDeve faltar mais alguma coisa. Ouvi\ndizer que as Moças de Quimono sabem\falgo sobre isso.
+
+[7] 0251379203
+A região de Johto tem duas lendas.\rUma é a das Ilhas Redemoinho. A outra é\na da Torre do Sino…\rNa Cidade de Ecruteak, passamos a\nlenda da Torre do Sino de geração\fem geração.
+
+[8] 8e2f2bb77d
+A Torre do Sino tremeu!\rDeve ser HO-OH… HO-OH deve ter voltado\nao topo!
+
+[9] 858ee21541
+Alguém tão jovem enfrentando HO-OH…
+
+[10] 6c1c190ff6
+O Pokémon da cor do arco-íris, voando\ncom graça sobre a torre…\rO Pokémon de brilho prateado,\nrepousando no fundo do mar\fem redemoinho…\rTudo isso vai muito além da\nminha imaginação.

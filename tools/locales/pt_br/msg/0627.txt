@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 098b8c5a43
+…Você se afastou muito do caminho…\nAqui eu medito. Dentro de mim, um novo\fpoder despertou.\rPermita que eu divida o meu poder com\nos seus Pokémon. Leve isto, criança.\r
+
+[2] bab1c92e6f
+Você consegue ver? É o Poder Oculto!\rEle extrai o poder do Pokémon\npara atacar.\rLembre-se: o tipo e o poder dele\ndependem de qual Pokémon o usa.
+
+[3] 20395c8739
+Você não tem espaço para isto…
+
+[4] 4d7d048c24
+Estou meditando…

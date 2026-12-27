@@ -1,0 +1,139 @@
+#! nomes dialogo
+
+[0] dbbe925799
+Boas-vindas à Torre de Rádio\nde Goldenrod!
+
+[1] 11d945f3d2
+Boas-vindas à Torre de Rádio\nde Goldenrod!\r…Ou talvez não. Sinto muito, mas\nninguém pode visitar a torre agora.
+
+[2] eafce64a8c
+Hã, sim. Estou mandando os visitantes\nembora, como você ordenou…
+
+[3] 0a0a5747f7
+Temos uma campanha especial: o Quiz!\rAcerte cinco perguntas seguidas e\nganhe um Cartão de Rádio!\rCom ele no Pokégear, você ouve rádio… a\nqualquer hora, em qualquer lugar!\rQuer participar do nosso Quiz?{YESNO 0}
+
+[4] d1e33af55e
+A primeira pergunta!\rDá para ver o Mapa da Cidade\nno Pokégear?{YESNO 0}
+
+[5] 808173342b
+Certa resposta. A segunda pergunta!\rTodo NIDORINA é fêmea. Verdade?{YESNO 0}
+
+[6] 16051f4cb9
+Certa resposta. A terceira pergunta!\rKurt, o criador de Poké Bolas, faz\nas Bolas com bolachas?{YESNO 0}
+
+[7] c120933cce
+Certo de novo. A quarta pergunta!\rÉ impossível usar uma MT em\nMAGIKARP. Verdade?{YESNO 0}
+
+[8] 4a5e09f9b0
+Uau! Só falta uma pergunta.\rNo Conversa Pokémon, o famoso\nprograma do Professor Oak, quem\ffala com ele é a Marie?{YESNO 0}
+
+[9] 0340773d52
+Bingo! Você acertou! Parabéns! Aqui\nestá o seu prêmio, um Cartão de Rádio!\r
+
+[10] b13647f2d4
+{STRVAR_1 3, 0, 0} já pode ouvir rádio\nno Pokégear!
+
+[11] a0609a8b87
+Ouça sempre os nossos programas!
+
+[12] 9cb6fa8d5a
+Ah, não. Sinto muito, mas a resposta\nestá errada. Tente de novo!
+
+[13] deff8e86c8
+Ah. Entendi. Fale comigo se mudar\nde ideia.
+
+[14] 6a311edd3a
+Whitney: Oi! Eu sou a Whitney!\rOuvi falar do Quiz que dá um Cartão de\nRádio e vim buscar o meu…\rMas esse Quiz é muito difícil!\r
+
+[15] 2d1803af19
+Whitney: Uau, você conseguiu!\nEu jurava que a resposta da terceira\fpergunta era bolacha!\rOps! Está na hora de voltar para\no Ginásio!\r
+
+[16] a76a5153f2
+O Ben é um DJ fabuloso! Aquela voz doce\nme derrete toda!
+
+[17] 1d10a8f36d
+Eu adoro a Mary, do Conversa Pokémon.\rSó que nunca vi, só ouvi!
+
+[18] 30b6da3b17
+Quem é você? Estamos cuidando de um\nassunto aqui.\rMandaram só deixar passar gente da\nEquipe Rocket!\rEntendeu?\rVocê só entra usando o uniforme preto\nda Equipe Rocket, que é bem estiloso!
+
+[19] 812b0a7385
+Rá! Você deve ter entrado agora! Ficou\nbem com o uniforme da Equipe Rocket!\rPode passar!\r
+
+[20] 111e9915a9
+O que está fazendo? Suba e vá para o\nseu posto!
+
+[21] 48457d485f
+{STRVAR_1 3, 1, 0}: Ei, Equipe Rocket!\rParem de andar em bando incomodando os\noutros. Seus covardes!\r
+
+[22] 18b7b8813f
+{STRVAR_1 3, 1, 0}: …Hã? Você é {STRVAR_1 3, 0, 0}?\nO que está fazendo aqui?\rNão acredito… Acha que ficou forte só\npor se vestir como eles?\rQue bobagem! Você não devia usar isso!\r
+
+[23] 144091be1f
+O quê? Você! Você não é dos nossos?\nVai ter que batalhar comigo!\r
+
+[24] 2f716406a2
+Você é forte demais.\rPode estragar o nosso plano. Preciso\navisar os outros…\r
+
+[25] 0b2cbbad19
+{STRVAR_1 3, 1, 0}: Entendi. Você queria entrar\nde fininho…\rHunf! Coisa típica dos fracos!\rNão importa. Isto aqui eu deixo\ncom você.\rTenho que derrotar o Domador de\nDragões… Como é o nome dele? Lance!\rDepois… vai ser a sua vez. Prepare-se!\r
+
+[26] abfe5b37cc
+T - Recepção\n1º - Vendas\f2º - Pessoal\f3º - Produção\f4º - Sala do Diretor\f5º - Mirante
+
+[27] 985d1f16ca
+Canal da Sorte! Ganhe com os números\nde identificação dos Pokémon!\rTroque seus Pokémon para juntar\nnúmeros diferentes!
+
+[28] 3d5340e295
+Esta é a Loteria Pokémon. Sou Felicity e\nvou atender você hoje.\rSe o número sorteado for igual ao Nº ID\nde algum dos seus Pokémon, você pode\fganhar prêmios fabulosos.\rQuer conferir o número da sorte\nde hoje?{YESNO 0}
+
+[29] d09c5f5307
+Você já tirou um bilhete hoje.\nVolte amanhã, por favor.
+
+[30] 2a106394ad
+Ah. Entendi. Volte sempre.
+
+[31] 35e0c3b740
+Primeiro, vou ver o número da sorte de\nhoje da Loteria Pokémon.\r…\r
+
+[32] 0c49157084
+O número do seu bilhete é {STRVAR_1 54, 0, 0}.\rAgora, vamos ver se ele bate com o Nº\nID de algum dos seus Pokémon.\r
+
+[33] a8293979f6
+Parabéns!\rO Nº ID de {STRVAR_1 1, 0, 0}, da sua equipe,\nbate com o do bilhete!\r
+
+[34] c564727bd4
+Parabéns!\rO Nº ID de {STRVAR_1 1, 0, 0}, que está no seu\nPC, bate com o do bilhete!\r
+
+[35] 2a9ade063e
+Sinto muito. Nenhum número bateu…
+
+[36] eccf85ab67
+O último número bateu. Você ganhou o\nquarto prêmio!\r
+
+[37] 69e119a4ca
+Você ganhou um novo Fundo para usar\nnos Provadores.
+
+[38] 7f2be092d8
+Os dois últimos números bateram. Você\nganhou o terceiro prêmio!\r
+
+[39] 31fcb2b7fa
+Os três últimos números bateram. Você\nganhou o segundo prêmio!\r
+
+[40] 22c0938d85
+Os quatro últimos números bateram.\nVocê ganhou o primeiro prêmio!\r
+
+[41] 0eddd50a1f
+Minha nossa, os cinco números bateram!\rVocê ganhou o grande prêmio! Isto é\nincrível demais!\r…Ah, desculpe! O seu prêmio!\nEu me empolguei.\rAqui está!\r
+
+[42] baa2c7bf91
+…Oh? Parece que você não tem espaço\npara isto.\rAbra espaço na Bolsa e depois me avise.
+
+[43] 9e2560b0e1
+{STRVAR_1 3, 0, 0}?\nSim, eu estava à sua espera.\rEste é o prêmio que guardamos para\nvocê. Aqui está!\r
+
+[44] a184a95c6b
+Volte sempre! Felicity se despede\nde você!
+
+[45] 6f9d943a8e
+Esta é a Loteria Pokémon.\rQuer conferir de novo o número da\nsorte de hoje?{YESNO 0}

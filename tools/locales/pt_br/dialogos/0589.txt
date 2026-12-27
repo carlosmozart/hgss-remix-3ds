@@ -1,0 +1,14 @@
+[0] Parece que há uma árvore esquisita na Rota 36.|Dizem que ela dança quando a gente rega...|Ah, claro que não!|Aqui é uma Floricultura, então temos regadores e coisas assim...|Mas não posso lhe dar um! É perigoso demais! Hmmm...|Bem, se você derrotar a Líder do Ginásio de Goldenrod, talvez possa...
+[1] Parece que há uma árvore esquisita na Rota 36.|Dizem que ela dança quando a gente rega...|Oh, essa é a Insígnia da Planície, do Ginásio de Goldenrod!|Você derrotou a Whitney?! Bem, então não há com que se preocupar, né?|Vou lhe emprestar este Regador Squirtle... Ah, quer saber? Pode ficar com ele!
+[2] A árvore esquisita fica na Rota 36. Tome cuidado!
+[3] Lalalá, lalalalá. Bebam bastante água, minhas lindas!
+[4] Você está usando os Vasos de Frutas?|Pode colher todas as Frutas que plantou.|Não se esqueça de regar!
+[5] Que... ... ... ... fofura!|Onde você conseguiu esse... Pokémon tão, tão fofo?
+[6] É um SHAYMIN? Que fofura!|Já sei!|Vou dar uma flor a ele! Tenho uma perfeita!
+[7] A Gracídea vai ficar perfeita no SHAYMIN! Ponha nele durante o dia.
+[8] Adubo! Alguém quer Adubo?|As Frutas adoram Adubo. Com ele, crescem mais rápido!
+[9] {V8, 0, 0} é uma mistura de terra de ótima qualidade e... hã... aquilo dos Pokémon...|É cheia de nutrientes! As Frutas vão gostar muito.
+[10] Obrigada. Volte sempre!
+[11] Você comprou {V8, 0, 0}!
+[12] Ai! Sua Bolsa está cheia!
+[13] Bem... Desculpe, mas falta dinheiro.

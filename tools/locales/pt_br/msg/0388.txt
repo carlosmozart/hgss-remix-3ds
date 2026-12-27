@@ -1,0 +1,52 @@
+#! nomes dialogo
+
+[0] b6cf425d55
+Ei, com licença! Outro dia, recebi esta\ncarta de um amigo.\rAqui está a resposta que escrevi.\rNão posso sair daqui e queria saber se\nvocê pode entregar…\rEle está na Rota 31. Pode me dar\nessa ajuda?{YESNO 0}
+
+[1] 2e3325bf2d
+Ah… Deixa pra lá, então… Você também\ndeve ter o que fazer.
+
+[2] 82112178d2
+Hã? Sua equipe está completa!
+
+[3] de7cfc931e
+Uau, valeu!\r
+
+[4] 0c0b9e25f7
+{STRVAR_1 3, 0, 0} recebeu o SPEAROW com\na Carta!
+
+[5] 7a8e2440ac
+Meu amigo está na Rota 31.\rDá para ver que ele adora ler cartas.\nVocê vai saber quem é na hora!
+
+[6] 6651dd3e2c
+Meu amigo está na Rota 31.\rAh, é. Havia uma árvore estranha\nfechando a estrada.\fSerá que já tiraram?
+
+[7] 2eb313d213
+Obrigado por fazer a entrega!\r…E que tal explorar uma caverna?\nAh, dá para passar por aqui mesmo.\rQuero que fique com isto pela\nsua gentileza!\r
+
+[8] 0cfd9cc63c
+Meu amigo estava cochilando, né? Heh,\nele vive dormindo.
+
+[9] 921852e546
+O quê?! Você perdeu a Carta? Ah, tudo\nbem. Não se preocupe com isso.
+
+[10] 065980b4c9
+Está tudo em ordem!
+
+[11] 1db2191a67
+Uma árvore estranha está fechando a\nestrada. Ela se remexe quando falam\fcom ela.\rOuvi dizer que ficou furiosa\nquando alguém jogou água com um\fRegador Squirtle.
+
+[12] 9237c3e736
+Eu gosto da Canção de Ninar Pokémon\nque toca no rádio.
+
+[13] 4c970413e7
+É incrível: uma mudancinha de nada, e o\nPokégear vira um rádio!\rAh, o seu Pokégear ainda não tem\nessa função?\rQue pena!\rNa recepção da Torre de Rádio, no\ntérreo, estão fazendo um quiz.\rQuem acerta as perguntas ganha o\nCartão de Rádio!\rÉ melhor tentar enquanto ainda tem!
+
+[14] ffec4e3618
+Pode não parecer, mas eu entendo bem\nde mecânica.\rQuer saber como se ouve o rádio?{YESNO 0}
+
+[15] a01b693931
+Abra o Pokégear e aperte o botão do\nrádio. Aí aparece a tela de sintonia.\rNo meio da tela fica o mapa de recepção.\rMova a marca que pisca pelo mapa para\nachar os programas.\rPara quem acha isso trabalhoso, há\nquatro canais nos lados, dois em cada,\fpara sintonizar fácil.
+
+[16] b0f0399f8b
+Fui intrometido demais?

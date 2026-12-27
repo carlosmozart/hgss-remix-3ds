@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] 961fa804dc
+Eu… Estou em choque!\rUm cara mais ou menos da sua idade,\nde olhar afiado e cabelo comprido,\fentrou aqui.\rEle me assustou tanto que entreguei o\nmeu Pokémon mais querido!\rAinda tenho um, mas e se ele voltar?\rVocê parece forte. Pode cuidar do\nmeu Pokémon por um tempo?{YESNO 0}
+
+[1] d06f0976ac
+Oh, obrigado!\nCuide bem dele, por favor!\r
+
+[2] ed232f3a5f
+{STRVAR_1 3, 0, 0} recebeu um Pokémon!
+
+[3] 9fcdcc51dd
+Sua equipe está completa.
+
+[4] b4bc405f98
+Ah, não… O que eu faço se ele voltar?
+
+[5] 691d381563
+Oi! Como vai o meu Pokémon?\rAcho que agora já passou o perigo.\nVocê pode me devolver?{YESNO 0}
+
+[6] 7bc1720fb9
+Oi! Como vai o meu Pokémon?
+
+[7] 184eb63a90
+Obrigado!
+
+[8] 2b56d50021
+Ei, esse não é o meu Pokémon.
+
+[9] 6e86d53013
+O meu Pokémon se afeiçoou a você.\rTudo bem, pode ficar com ele.\nMas prometa cuidar bem dele!
+
+[10] 402d7c6c8f
+Ah, não, não… Isso é o mesmo que\nser roubado.
+
+[11] be6b285039
+Para um Pokémon, felicidade é estar com\nquem o trata bem.
+
+[12] 38ff53ace0
+Hã? Ele está segurando um item.\nÉ melhor você ficar com isso.
+
+[13] 5432efe040
+Hã? A Poké Bola dele está com uma\nCápsula! Tire, por favor.
+
+[14] 3ea961d59e
+Hã? Você… só tem um Pokémon! Então não\ndá para devolver.

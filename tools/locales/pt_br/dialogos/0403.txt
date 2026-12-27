@@ -1,0 +1,6 @@
+[0] Pode parar aí, criança!|O pedágio para passar é de $1.000.
+[1] Muito obrigado!
+[2] Então pague o que tiver, por favor.|Quem não tem dinheiro, hmm... passa de graça!
+[3] He, he, he. Estamos faturando alto.|Todo mundo quer ver o que está acontecendo no Lago da Fúria.
+[4] Uns brutamontes da Equipe Rocket me expulsaram do meu posto.|Depois, eles sumiram. Parece que alguém destruiu o esconderijo deles.|...Mais uma coisa! Achei isto embaixo do balcão. Não me sinto bem com isso aqui. Posso dar para você?
+[6] Ela contém Bomba Lodo!|Além de causar dano, às vezes envenena o alvo. Viu?|Não dá um certo mal-estar?

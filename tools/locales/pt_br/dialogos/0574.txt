@@ -1,0 +1,15 @@
+[0] Chuck: Uuurgh! A cachoeira batendo bem na minha cabeça... Arrgh!|Por que você fez a cachoeira parar?!|Estragou o meu treinamento! Já vou avisando: sou um Treinador forte, que treina todos os dias debaixo desta cachoeira!|O quê? Isso não tem nada a ver com Pokémon?|...É verdade!|... ...|Venha. Vamos batalhar!
+[1] Chuck: Urggh! ...|Uuuarrgh!
+[2] Pronto! Ficou com medo agora?|O quê? Isso não tem nada a ver com Pokémon? É verdade! Venha. Vamos batalhar!
+[3] Chuck: Hmm... Eu perdi?|Quem diria! Muito bem. Você merece a Insígnia da Tempestade!
+[4] {P} recebeu a Insígnia da Tempestade de Chuck!
+[5] Chuck: Com a Insígnia da Tempestade, os seus Pokémon podem Voar para qualquer cidade que você já visitou!|Tome, leve isto também!
+[6] Chuck: Esse é o Soco Concentrado.|Ele falha se o inimigo acertar você antes, mas é muito poderoso quando acerta!
+[7] Argh... Sua Bolsa está entupida!
+[8] Chuck: Uá, há, há! Gostei de batalhar com você!|Mas derrota é derrota!|De agora em diante, vou treinar 24 horas por dia!
+[9] Ele está tão concentrado no treinamento que nem parece notar você.
+[10] Há um guincho grande. Quer girar?
+[11] {P} girou o guincho com pura força!
+[12] Não gira mais.
+[13] Ginásio Pokémon de Cianwood
+[14] Ginásio Pokémon de Cianwood|Líder: Chuck//Quem já venceu: {P}

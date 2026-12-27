@@ -1,0 +1,55 @@
+#! nomes dialogo
+
+[0] be77f86af8
+Olá. Oh, o seu Pokémon…\r
+
+[1] eb19d6dd2c
+Ele é muito apegado a você.\rEste golpe deve ser perfeito para uma\ndupla assim.\r
+
+[3] 4ab65d9171
+Que gracinha!\rVocê devia ensinar bons golpes de MT\na ele.
+
+[4] 58662b7cb9
+Ele tem um ar meio malvado. Que tal esta\nMT para ele?\r
+
+[6] 79a7809fce
+Com certeza há MTs perfeitas para os\nseus Pokémon.
+
+[7] 4806bd6c85
+Presente Misterioso.\rCom um bip, chega um presente.
+
+[8] c57fbd0515
+O Presente Misterioso não funciona com\no Game Boy Color.
+
+[9] 896b72e16f
+Eu coleciono Pokémon.\nVocê tem um DROWZEE?\rQuer trocar pelo meu MACHOP?{YESNO 0}
+
+[10] edb9a9c8d5
+Eba! Consegui um DROWZEE! Valeu!
+
+[11] 3f303986ff
+Hã? Isso não é um DROWZEE.\nQue decepção…
+
+[12] 871043394b
+Não quer trocar? Ah…
+
+[13] d2eb7f21be
+Oi, como vai o meu antigo MACHOP?
+
+[14] 5aaa49665a
+Hã? Você… é da Equipe Rocket?\nDesde quando?
+
+[15] 353cec2ca1
+Aos domingos, uma moça vem ver os\nPokémon da gente.\rEla até dá MTs de presente!
+
+[16] 0e2b7bef59
+A Equipe Rocket… O que eles vieram\nfazer aqui?
+
+[17] 5a4e97787a
+Não dá para mudar o nome de um Pokémon\nrecebido em troca.\rO nome mostra o carinho do Treinador\noriginal por ele.
+
+[18] cad5160d61
+Não devia usar essa roupa preta.\nVão achar que você é da Equipe Rocket.\rO quê? Você é mesmo?
+
+[19] bbbba50e6a
+Transforme o seu Pokémon\n4º andar - Cantinho das MTs

@@ -1,0 +1,49 @@
+#! nomes dialogo tela=40
+
+[0] 0b8db762c8
+O que se vê aqui é como o mundo inteiro\nama Pokémon.\rOs Vídeos de Batalha deixam você sentir\na diversão de cada um.
+
+[1] b69ab6b992
+É uma ótima ideia.\nTodo mundo pode participar.\rMesmo que você perca, a batalha ainda\npode virar um belo Vídeo de Batalha.
+
+[2] 529afae8f6
+Que Vídeos de Batalha impressionantes!\nSerá que volto para casa e treino mais\fos meus Pokémon?
+
+[3] 87730701d7
+Dos meus Vídeos de Batalha, prefiro\nos que só têm MARILL pequenininhos\fe fofos.
+
+[4] 01068bd533
+Que coleção incrível! Agora entendo\npor que faz tanto sucesso.\rSó de ver alguns destes Vídeos de\nBatalha, já me sinto mais forte!
+
+[5] 673c3bf1b8
+Assistir a Vídeos de Batalha todos\nos dias…\rEis um passatempo digno de um\nverdadeiro cavalheiro.
+
+[6] f1102c898b
+Meu Vídeo de Batalha misterioso.\nMeu Vídeo de Batalha misterioso.\rO que tem nele? O que tem nele?\rÉ um mistério! É um mistério! E é sério!
+
+[7] baa124401d
+Vou fazer um rap com as letras de GOLD,\nde Goldenrod, sacou?\rG… Grande é a Floresta Ilex, é só ir\npara o sul.\rO… O Túnel Goldenrod fica debaixo\ndo chão.\rL… Ladrões de pijama preto: é a\nEquipe Rocket.\rD… Hã… D… é… Tá, eu sei, ficou ruim.\nTente você!
+
+[8] ed22f621db
+O Montanhista que está vendo os Dados\nde Caixa lá no 1º andar é meu irmão\fmais novo.
+
+[9] bd8055bbd9
+Leva ao GTS e ao Ranking de\nTreinadores, no térreo.
+
+[10] 4699dfc827
+Leva aos estúdios de Dados de Caixa e\nDados de Moda, no 1º andar.
+
+[11] 9f5f34536f
+Conectar à Nintendo Wi-Fi\nConnection para ver os Vídeos\fde Batalha?{YESNO 0}
+
+[12] 4804fb516e
+Aqui, você pode mostrar um Vídeo de\nBatalha dos seus Pokémon.\rTambém dá para ver os Vídeos de\nBatalha de outras pessoas.\rEles podem ser separados por Pokémon,\nlocal de batalha e assim por diante.\rO seu Vídeo de Batalha recebe um\nnúmero de 12 dígitos.\rDigitando esse número aqui, os seus\namigos podem assistir ao vídeo.\r
+
+[13] 7dcf46a0ef
+USAR
+
+[14] 9c9cf99982
+INFO
+
+[15] 1507c40f04
+SAIR

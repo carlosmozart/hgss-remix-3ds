@@ -1,0 +1,10 @@
+[0] Este lugar é ótimo para pescar. Vendo toda essa gente pescando, deu vontade de tentar também?|Quer uma das minhas Varas?
+[3] Para pescar, fique de frente para a água e use a Vara.|Depois, concentre-se e olhe bem para a água!|Aparece um “!” quando um Pokémon morde a isca!|Aperte logo o Botão A para puxar a linha.|O resto você vai ver na hora.|Onde houver água, seja mar ou riacho, experimente a sua Vara.
+[4] Ah. Que decepção...
+[5] Para pescar, fique de frente para a água e use a Vara.|Depois, concentre-se e olhe bem para a água!|Aparece um “!” quando um Pokémon morde a isca!|Aperte logo o Botão A para puxar a linha.|O resto você vai ver na hora.
+[6] O que eu dou para o meu Pokémon segurar?|Talvez um item que aumente o Ataque...
+[7] Bonjour. Tudo bem? Você está colhendo Bolotas?
+[8] É assim que se faz! Quem coleciona Bolotas merece!|Fiquei tão feliz que quero dar isto a você!
+[9] Como não? Que desperdício!|Vou mostrar como as Bolotas são incríveis!|Primeiro, tome isto.
+[10] Bola Isca! Com esta Poké Bola, é fácil capturar os Pokémon que aparecem na pesca!|Ela é feita de Bolotas. Considere os dois como presentinhos meus.|Se quiser mais, vá à Cidade de Azalea. Um homem chamado Kurt faz Poké Bolas especiais com Bolotas.|Bolotas são o máximo!
+[11] Kurt é o herói de todo colecionador de Bolotas.|Se for à Cidade de Azalea, não deixe de fazer uma visita.|Bolota, bolotinha, bolotão!

@@ -1,0 +1,12 @@
+[0] Obrigada por comprar conosco hoje.|Para qual andar você quer ir?
+[1] Espero atender você de novo.
+[2] Pois não. Subindo.
+[3] Pois não. Descendo.
+[4] Já estamos nesse andar?!
+[5] No térreo ficam o Atendimento e a entrada principal.
+[6] No 1º andar fica o Mercado do Treinador, com vários itens úteis.
+[7] No 2º andar fica a Coleção de Batalha, para quem quer Pokémon fortes e resistentes.
+[8] No 3º andar fica a Caixa de Remédios, para aumentar o potencial dos seus Pokémon.
+[9] No 4º andar fica o Cantinho das MTs, para dar um algo a mais aos seus Pokémon.
+[10] No 5º andar fica o Terraço. Não perca o Sorteio do Dia!
+[11] No subsolo fica o depósito. Os clientes não podem entrar.

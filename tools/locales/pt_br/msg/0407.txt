@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] 45be60bffd
+Ora, olá!\rDizem que, depois deste buraco, havia\numa torre enorme que chegava bem alto\fno céu.\rContam que era uma torre meio\nestranha, com metade enterrada\fno penhasco.\rEla não só subia até o céu: também\ndescia fundo na terra!\rHá boatos de que chegava até o fundo\ndo oceano!\rEnfim, estas ruínas ligavam o céu, a\nterra e o mar…\rQuase toda a torre desmoronou.\nSó restam a entrada e o interior, onde\fse veem desenhos estranhos.
+
+[1] b29a288836
+Acho que esta construção foi feita para\nvenerar Pokémon muito ligados ao mar, à\fterra e ao céu.
+
+[2] 0fa0c71c8c
+Um cara mascarado que fica ótimo na\nfrente de uma cachoeira gigante…\fSou eu, Crasher Wake!\rQuem ousa falar comigo com\ntanta intimidade?\rOh! É você, fã de máscaras que eu vi na\nLoja de Departamentos de Celadon!\r
+
+[3] c79a26a370
+Wake: Ouvi falar da grande cachoeira\nperto de Cianwood e resolvi vir ver.\rEsta cachoeira é incrível!\rNenhuma pessoa ou Pokémon vive sem\nágua, mas essa mesma água às vezes\fcausa grande sofrimento.\r
+
+[4] b0460dc893
+Wake: Você treina Pokémon nesta\nregião, né?\rEspero que você tenha as qualidades da\nágua: forte, difícil de vencer e, ainda\fassim, refrescante.\rBoa sorte, {STRVAR_1 3, 0, 0}, fã de máscaras!\r
+
+[5] bc387132c7
+Chuck: Uuurgh! Você veio até aqui só\npara me ver?\rEntão aproveite e tire uma foto\ncomigo. Que tal?{YESNO 0}
+
+[6] ce7c24be32
+Chuck: Diga xis! Não feche os olhos!\r
+
+[7] f0ab280926
+Chuck: Ótima foto! Vai ser uma boa\nlembrança para você também!
+
+[8] beef194460
+Chuck: Não? Você veio até aqui só para\ndizer não?
+
+[9] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

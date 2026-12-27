@@ -1,0 +1,5 @@
+[0] Ai, ai... Abri uma filial aqui, mas não vendo nenhuma Bicicleta. Por que será?|Você pode andar de Bicicleta por aí e fazer propaganda para mim?
+[1] Sério? Que ótimo!|Me dê o seu nome e o telefone, e eu empresto uma Bicicleta.
+[3] A loja principal fica em Cerulean, lá em Kanto.|Se passar por lá, mande um abraço para o gerente!|Nossas Bicicletas são de primeira! Dá para andar em Kanto também!
+[4] Ai, ai... Falta gente de bom coração neste mundo...
+[5] É uma Bicicleta novinha em folha!

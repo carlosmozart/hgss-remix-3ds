@@ -1,0 +1,7 @@
+[0] As moças desta loja tratam com respeito até criança como eu.|Isso é que é profissionalismo!
+[1] As moças desta loja nunca mudam de atitude.|Pode ser cliente antigo ou alguém da Equipe Rocket.|Isso é que é profissionalismo!
+[2] Só pela loja de departamentos já se vê que Goldenrod é uma cidade grande.|Nenhum outro lugar tem tanta variedade.
+[3] É melhor me ouvir.|Saia já dessa tal de Equipe Rocket!
+[4] Ganhei meu ABRA no Salão de Jogos. Agora ele é o meu melhor parceiro.
+[5] Ah, a Equipe Rocket! Por favor, não leve o meu ABRA!
+[6] Seu Companheiro de Viagem//1º andar - Mercado do Treinador

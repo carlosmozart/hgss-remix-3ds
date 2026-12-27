@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] fc2af93267
+Pryce: Os Pokémon passam por muitas\nexperiências na vida, assim como nós.\rEu também já vi e sofri muito na minha.\rComo sou mais velho que você, vou\nmostrar o que isso quer dizer.\rTreino Pokémon desde antes de\nvocê nascer.\rNão perco com facilidade. Eu, Pryce, o\nTreinador do Inverno, vou demonstrar o\fmeu poder!\r
+
+[1] c345ee3c15
+Pryce: Fiquei impressionado com a\nsua perícia.\rCom essa força de vontade, sei que\nvocê vai superar todos os obstáculos\fda vida. Você merece esta Insígnia!\r
+
+[2] b2eb4af212
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da\nGeleira de Pryce!
+
+[3] 5b1ae01018
+Pryce: Essa Insígnia aumenta os\natributos Especiais dos Pokémon.\rEla também permite que os seus Pokémon\nusem Redemoinho para atravessar\fredemoinhos de verdade.\rE isto… É um presente meu!\r
+
+[4] 57cda717a2
+Pryce: Essa MT contém Granizo.\rEle invoca uma chuva de granizo que\ndura cinco turnos e causa dano a todos\fos tipos, menos o Gelo.
+
+[5] 3e0fdc7287
+Pryce: Quando o gelo e a neve\nderretem, chega a primavera.\rVocê e os seus Pokémon vão passar\nmuitos anos juntos.\fValorizem esse tempo!
+
+[6] 69d971e4d5
+Pryce: É você…\rJá que está aqui, que tal tirarmos\numa foto?{YESNO 0}
+
+[7] 70ebb2fed7
+Pryce: Tenho um conselho antes\nda foto.\rPrimeiro, respire fundo e relaxe.\nDepois, comece a sorrir devagar.\fVamos lá?\r
+
+[8] 931373fee0
+Pryce: Vejamos… Será que ficou boa?
+
+[9] a54b8c77fa
+Pryce: Tudo bem também.\nVocê é quem sabe.
+
+[10] af3e64f19e
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

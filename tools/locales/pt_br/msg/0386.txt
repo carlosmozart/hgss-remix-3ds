@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 31395e8e0f
+Oh, meu bem. Você está fazendo\numa Pokédex?\rDeve estar enfrentando Pokémon de\ntodo tipo.\rQue tal usar esta MT para variar?
+
+[2] d305d70309
+É o golpe Insulto.\rCom ele, por um tempo, o Pokémon\natingido só pode usar golpes que causam\fdano ao seu Pokémon.
+
+[3] 0a95c4b32b
+BUTTERFREE: Friii!
+
+[4] fbff143cd2
+Você viu o santuário em homenagem\nao protetor?\rEsse protetor cuida da floresta\natravés do tempo.\rAcho que ele só pode ser um Pokémon do\ntipo Planta.

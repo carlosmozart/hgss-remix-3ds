@@ -1,0 +1,62 @@
+[0] Ai, caramba... O chefe vai ficar uma fera...|Os FARFETCH’D que cortam as árvores para fazer carvão fugiram para a floresta.|Você pode pegar os dois para mim? Os FARFETCH’D têm ouvidos sensíveis.|Se você pisar em um galho, eles se viram para você. Essa é a sua chance.|Chegue de fininho por trás e pegue... Acha que consegue?
+[1] Uau! Você achou um FARFETCH’D! Valeu!|Mas... Ainda falta um.|Se você pisar em um galho, ele vira para aquele lado, lembra?|É a sua chance. Chegue devagarinho por trás.
+[2] Uau! Você pegou os dois. Valeu mesmo!|Os Pokémon do chefe não me obedecem, porque eu não tenho Insígnia.|Ufa. Você me salvou.
+[3,4] FARFETCH’D: Cuááá!
+[5] {P} pegou o FARFETCH’D!
+[6] Ah! Meus FARFETCH’D!|Foi você quem achou os dois? Sem eles, não dá para cortar as árvores e fazer carvão.|Muito obrigado!|Como posso agradecer? Já sei! Tome, fique com isto.
+[8] É a MO do golpe Cortar. Ensine a um Pokémon para tirar as arvorezinhas do caminho.|Claro que, para usar, você precisa da Insígnia do Ginásio de Azalea.
+[10] Quer aprender a fazer carvão comigo?|Em dez anos, você vai ser craque!
+[11] O que estou fazendo?|Balançando as árvores com o golpe Cabeçada.|É divertido. Que tal experimentar com o seu Pokémon também?
+[12] Quer experimentar com o seu Pokémon?
+[13] Entendi... Cuide bem da cabeça dele.
+[14] Qual Pokémon vai aprender?
+[15] Hmmm... Nem eu consigo ensinar um golpe a um Ovo.
+[16] Sinto muito... Esse Pokémon não pode aprender Cabeçada.
+[17] {V1, 0, 0} quer aprender Cabeçada.|Mas {V1, 0, 0} não pode aprender mais de quatro golpes.|Quer apagar um golpe antigo para aprender Cabeçada?
+[18] Tudo bem esquecer o golpe {V6, 1, 0}?
+[19] Desistir de ensinar Cabeçada?
+[20,21] 1,{PAUSE 20} 2,{PAUSE 20} e...{PAUSE 20} ...{PAUSE 20} Puf!
+[22] Pronto. O que achou? {V0, 0, 0} parece mais forte!
+[23] {V0, 0, 0} já aprendeu Cabeçada.
+[24] {V1, 0, 0} esqueceu o golpe {V6, 1, 0}!|E...
+[25] {V1, 0, 0} aprendeu Cabeçada.
+[26] {V1, 0, 0} aprendeu Cabeçada!
+[27] Dicas para Treinadores!|A Floresta Ilex tem tantas árvores que mal se vê o céu.|Fique de olho nos itens que alguém pode ter deixado cair.
+[28] Santuário da Floresta Ilex...|Uma homenagem ao protetor da floresta...
+[29] Moça de Quimono, Moça de Quimono, perdida e tão sozinha. Coitada, perdida na escura Floresta Ilex.
+[30] O quê? Você se lembra de mim, lá de Violet? Deve ser imaginação sua.|Bem, você me mostra como sair desta floresta?
+[31] Mostra...? Mas você também não se perdeu? Como sabe o caminho para sair daqui?
+[32] Ora, ora... Você também se perdeu, não foi?
+[33] Uau! Você vai me mostrar a saída? Que Pokémon mais esperto!
+[34] Até logo.
+[35] O FARFETCH’D notou você! Ele parece virar para o lado do barulho quando você pisa em um galho.
+[36] É preciso pegá-lo por trás.
+[37] Você chegou de fininho e pegou o Pokémon por trás antes que ele notasse!
+[38] É um PICHU...! Uma das orelhas dele é espetada!
+[39] Ele quer entrar na sua equipe. Deixe ele entrar!
+[40] O PICHU de Orelha Espetada entrou na sua equipe!
+[41] ...Sua equipe está completa!
+[42] ...Sua equipe está completa!|Primeiro, guarde um Pokémon em uma Caixa do PC.
+[43] PICHU de Orelha Espetada: Zapzap chu!
+[44] {P} recebeu a Poké Bola!
+[45] Quer dar um apelido ao PICHU de Orelha Espetada?
+[46] Ei, ei! Não mexa nesse santuário! Dizem que as pessoas somem.
+[47] Crianças e Pokémon às vezes somem perto deste santuário.|Dizem que quem faz isso é um Pokémon que vaga pelo tempo.|É uma coisa muito estranha...
+[48] Ora, ora, este deve ser...|Deve ser o PICHU que vive nesta floresta há um bom tempo.|Quando o vi pela primeira vez, parecia tão sozinho. Hoje está cheio de energia.
+[49] Entendi. Parece que estes velhos amigos se reencontraram depois de muito tempo.
+[50] Você está com muitos Pokémon.|Por que não guarda um deles no Centro Pokémon? Eu cuido dele enquanto isso.
+[51] Ele vai ficar feliz perto dos amigos. Cuide bem dele.
+[52] Ah, aqui está! Tome, fique com esta Poké Bola.|Eu usava destas quando era jovem.|Não se preocupe. Ainda está em bom estado.
+[53] Parece que o PICHU de Orelha Espetada quer ficar na sua Poké Bola.
+[54] O nome dele é {V1, 0, 0}? Que nome fofo!
+[55] Ele esperou por você esse tempo todo.|Fale com ele. Ele vai ficar feliz.
+[56] Ethan: Oi, {P}. Já ouviu a lenda do santuário?|Dizem que quem mexe nele desaparece.
+[57] =56 Ethan:>Lyra:
+[58] Ethan: ...O que foi isso?
+[59] Lyra: ...O que foi isso?
+[60] Ethan: Viajar no tempo não é nada agradável.
+[61] Lyra: Viajar no tempo não é nada agradável.
+[62,63] Ei, meu MARILL!
+[64] Achei que nunca mais ia ver você!|Peraí... Então voltamos para o nosso tempo!
+[65] Que saudade de você!|Peraí... Então voltamos para o nosso tempo!
+[66,67] Foi tudo tão esquisito. Mas voltamos sãos e salvos, e o plano horrível da Equipe Rocket deu errado. Tudo está bem quando acaba bem, né?|{P}, com você, sempre acontece uma grande aventura!|Mas que dia cansativo. É melhor eu ir andando.|Até mais!

@@ -1,0 +1,41 @@
+#! nomes dialogo tela=112
+[0] Trocamos as suas Fichas por prêmios fabulosos!
+[1] Junte Fichas e volte sempre!
+[2] Sinto muito! Você precisa de mais Fichas.
+[3] Quer trocar as Fichas por {V8, 0, 0}?
+[4] Aqui está!
+[5] Sinto muito. Você não pode levar mais.
+[6] Sua equipe está completa! Abra espaço antes de voltar.
+[7] Quer trocar as Fichas por {V0, 1, 0}?
+[8] {P} recebeu {V0, 1, 0}!
+[9] Boas-vindas!|Trocamos as suas Fichas por prêmios fabulosos!
+[10] Você guardou {V8, 0, 0} no bolso {V18, 1, 0}!
+[11] ~SAIR
+[12] ~MÁQUINA TÉCNICA
+[13] ~ITENS PARA SEGURAR
+[14] ~Substituição//2.000 Fichas
+[15] ~Dança Espada//4.000 Fichas
+[16] ~Descansar//6.000 Fichas
+[17] ~Lança-chamas//10.000 Fichas
+[18] ~Raio Congel.//10.000 Fichas
+[19] ~Relâmpago//10.000 Fichas
+[20] ~Lenço de Seda//1.000 Fichas
+[21] ~Lente Ampla//1.000 Fichas
+[22] ~Lente de Zoom//1.000 Fichas
+[23] ~Metrônomo//1.000 Fichas
+[24] ~ABRA{CURSOR_X 103}200 Fichas
+[25] ~EKANS{CURSOR_X 103}700 Fichas
+[26] ~DRATINI{CURSOR_X 90}2.100 Fichas
+[27] ~SANDSHREW{CURSOR_X 103}700 Fichas
+[28] Eu sou o Senhor Jogo!|Meu coração bate forte quando alguém se diverte com o meu jogo de Fichas!|É para isso que eu vivo! Você parece uma ótima companhia!|Por que não joga o meu jogo de Fichas?|Se juntar muitas Fichas, pode ganhar prêmios fabulosos.
+[31] Muito bem! Aqui está a sua Sacola de Moedas!
+[32] Mostre como você joga, e o meu coração vai bater forte!
+[33] Quando você joga o meu jogo de Fichas, o seu coração e o meu batem forte juntos, sabia?
+[34] Eu sou o Senhor Jogo!|Meu coração bate forte quando alguém se diverte com o meu jogo de Fichas!|É para isso que eu vivo! Vamos, jogue!|Faça o meu coração bater forte!
+[35] Vamos, jogue o meu jogo de Fichas! Faça o meu coração bater forte!
+[36] Que emoção!|Nada como assistir a um jogo de Fichas! Ah! Eu quase ia esquecendo!|Você pode trocar as Fichas por prêmios com aqueles dois senhores ali na mesa.
+[37] Você voltou para jogar o meu jogo de Fichas?
+[38] Parece que é preciso ter uma Sacola de Moedas para jogar...
+[39] Senhor Jogo: Arrá!|Você deve ter vindo jogar o meu jogo de Fichas! Venha cá, e eu lhe dou uma Sacola de Moedas!
+[40] Senhor Jogo: Mostre como você joga e faça o meu coração bater forte!
+[41] Senhor Jogo: Hã?|Que tal se sentar na minha frente e me mostrar como você joga?

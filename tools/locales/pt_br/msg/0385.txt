@@ -1,0 +1,61 @@
+#! nomes dialogo
+
+[0] ea0be63d5a
+Lyra: Vovó!\rDeixa eu apresentar meu amigo.\nEste é {STRVAR_1 3, 0, 0}!\r
+
+[1] 702a079b76
+Ah, sim. Então este é o seu namo…\namigo. Sei. Hmm.\r
+
+[2] da19ed7e22
+Lyra: O quê? Vovó…! Do que você\nestá falando?\rÉ que ele mora perto de mim…\r
+
+[3] 51dd4e89a3
+Vovó: Ha, ha, ha. Eu sei. Eu sei.\rSe você o trouxe aqui, Lyra, é porque\nconfia no talento dele.\rNão é, {STRVAR_1 3, 0, 0}? Venha nos visitar\nquando quiser!\r
+
+[4] c49b2a498f
+Lyra: Bom, é melhor eu ir… Até mais!\r
+
+[5] 9f926fc432
+Lyra: Oh! Quase esqueci!\r
+
+[6] e27a6d8304
+Lyra: Aqui! Este é o número do\nmeu Pokégear!\r
+
+[7] eaedab101f
+{STRVAR_1 3, 0, 0} registrou a Lyra\nno Pokégear!\r
+
+[8] 2f06816f8d
+Lyra: Sabia que dá para falar com o\nPokémon que anda com você?\rEles fazem um monte de coisas fofas nas\nestradas e nas cidades.\rEu anoto toda vez que eles fazem\nalgo engraçado.\rLigue para mim, e eu conto algumas\ndessas histórias.\r
+
+[9] b136f002f8
+Lyra: Vovó!\rNão diga nada.\rNós dois treinamos Pokémon, e todo\nmundo troca número. É só isso.\r
+
+[10] f9a4b81fb4
+Ethan: Vovó!\rDeixa eu apresentar minha amiga. Esta\né {STRVAR_1 3, 0, 0}!\r
+
+[11] e245a77394
+Ah, sim. Então esta é a sua namo…\namiga. Sei. Hmm.\r
+
+[12] 9b99d0b559
+Ethan: O quê? Vovó…! Do que você\nestá falando?\rÉ que ela mora perto de mim…\r
+
+[13] 45a864dd4e
+Ha, ha, ha. Eu sei. Eu sei.\rSe você a trouxe aqui, Ethan, é porque\nconfia no talento dela.\rNão é, {STRVAR_1 3, 0, 0}? Venha nos visitar\nquando quiser!\r
+
+[14] 57a14d0401
+Ethan: Bom, é melhor eu ir… Até mais!\r
+
+[15] 92d4c41419
+Ethan: Oh! Quase esqueci!\r
+
+[16] 3279c627b7
+Ethan: Aqui! Este é o número do\nmeu Pokégear!\r
+
+[17] bd29ab635b
+{STRVAR_1 3, 0, 0} registrou o Ethan\nno Pokégear!\r
+
+[18] bbccdf5161
+Ethan: Sabia que dá para falar com o\nPokémon que anda com você?\rEles fazem um monte de coisas fofas nas\nestradas e nas cidades.\rEu anoto toda vez que eles fazem\nalgo engraçado.\rLigue para mim, e eu conto algumas\ndessas histórias.\r
+
+[19] 334409ee64
+Ethan: Vovó!\rNão diga nada.\rNós dois treinamos Pokémon, e todo\nmundo troca número. É só isso.\r

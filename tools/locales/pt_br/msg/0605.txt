@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 0ce9808106
+Os seus Pokémon já sabem o golpe que\nleva pessoas pela água?
+
+[1] d404d83f55
+Meu BUTTERFREE veio do meu namorado,\nque mora no exterior.\rEle trouxe uma Carta. Quer saber o\nque diz?\rVejamos…\rNão! É segredo!

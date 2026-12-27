@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 8ebe761181
+Elevador do Farol. Subindo para a sala\nda luz.\r
+
+[1] f0fbdf1ed3
+Elevador do Farol. Descendo para\no térreo.\r
+
+[2] 296ef63301
+Você chegou à sala da luz.
+
+[3] ee0e607261
+Você chegou ao térreo.

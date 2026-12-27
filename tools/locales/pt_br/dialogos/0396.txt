@@ -1,0 +1,15 @@
+[0] Rota 39//Olivine ao sul
+[1] Fazenda Moomoo//Prove o Nosso Leite Fresquinho
+[2] Dicas para Treinadores|Use Cabeçada nas árvores para derrubar Pokémon.|De cada árvore caem Pokémon diferentes.|Use Cabeçada em toda árvore que encontrar!
+[3] MILTANK: Muuu!
+[4] Baoba: ...Ohh! Isso na sua mão é... o que chamam de... Pokédex! Faz séculos que não vejo uma dessas.|Meu nome é Baoba!|Eu tinha uma Zona de Safári na Cidade de Fuchsia, mas surgiram novas diversões, e ela foi ficando ultrapassada.|Resolvi ir ao exterior aprender a tecnologia mais nova e abrir uma Zona de Safári moderníssima em Cianwood.|Talvez esta conversa não seja só coincidência.|Que tal registrar o número um do outro no Pokégear?|Quando a Zona de Safári abrir, ligo para você antes de todo mundo!
+[5] Quer registrar?
+[6] É assim que se fala!
+[7] Hã, eu não esperava um não. Lá também há Pokémon difíceis de achar.|Você avançaria bastante na sua Pokédex...
+[8] {P} registrou o Baoba no Pokégear!
+[9] Baoba: Quando estiver pronta, aviso você pelo Pokégear!
+[10] Lt. Surge: Ei, você!|Não quer uma boa lembrança da gente? Que tal tirar uma foto comigo?
+[11] Lt. Surge: OK! OK!|Mostre o seu melhor sorriso!
+[12] Lt. Surge: Uau! Ficou boa demais!|Viva a Rota 39!
+[13] Lt. Surge: Tudo bem...|Se mudar de ideia, me avise.
+[14] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC antes de voltar.

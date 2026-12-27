@@ -1,0 +1,11 @@
+[0] Pryce: Os Pokémon passam por muitas experiências na vida, assim como nós.|Eu também já vi e sofri muito na minha.|Como sou mais velho que você, vou mostrar o que isso quer dizer.|Treino Pokémon desde antes de você nascer.|Não perco com facilidade. Eu, Pryce, o Treinador do Inverno, vou demonstrar o meu poder!
+[1] Pryce: Fiquei impressionado com a sua perícia.|Com essa força de vontade, sei que você vai superar todos os obstáculos da vida. Você merece esta Insígnia!
+[2] {P} recebeu a Insígnia da Geleira de Pryce!
+[3] Pryce: Essa Insígnia aumenta os atributos Especiais dos Pokémon.|Ela também permite que os seus Pokémon usem Redemoinho para atravessar redemoinhos de verdade.|E isto... É um presente meu!
+[4] Pryce: Essa MT contém Granizo.|Ele invoca uma chuva de granizo que dura cinco turnos e causa dano a todos os tipos, menos o Gelo.
+[5] Pryce: Quando o gelo e a neve derretem, chega a primavera.|Você e os seus Pokémon vão passar muitos anos juntos. Valorizem esse tempo!
+[6] Pryce: É você...|Já que está aqui, que tal tirarmos uma foto?
+[7] Pryce: Tenho um conselho antes da foto.|Primeiro, respire fundo e relaxe. Depois, comece a sorrir devagar. Vamos lá?
+[8] Pryce: Vejamos... Será que ficou boa?
+[9] Pryce: Tudo bem também. Você é quem sabe.
+[10] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

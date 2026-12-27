@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[15] e923061a92
+Rota 38\nOlivine ao sul
+
+[16] bcf59090d9
+Dicas para Treinadores\rSe um Pokémon estiver evoluindo, você\npode impedir.\rAperte o Botão B durante a evolução.\rO Pokémon leva um susto e para\nde evoluir.

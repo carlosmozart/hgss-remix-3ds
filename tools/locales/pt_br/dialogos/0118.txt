@@ -1,0 +1,3 @@
+[0] MACHOKE, ajude a gente a mover o contêiner!
+[1] Com o MACHOKE, este depósito fica limpo em um instante.|O que está no chão é tralha. Leve, se quiser!
+[2] MACHOKE: Maaacho!

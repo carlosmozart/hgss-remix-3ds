@@ -1,0 +1,26 @@
+[18] Estou de patrulha, procurando gente suspeita.
+[19] Irene: Quem é você?!
+[21,22] Irene: Vou contar tudo para a minha irmã!
+[23] Irene: Como você achou este lugar? É o nosso esconderijo!
+[24] Jenn: Mas o que...? O que você está fazendo?
+[26] Jenn: Não ria ainda. Minha irmã é muito forte!
+[27] Jenn: Você e a gente... Já que é assim, vamos ser amigos!
+[28] Kate: Preciso retribuir o que você fez com as minhas irmãs!
+[30] Kate: Você é forte demais. Perdemos, e não temos desculpa...|Tome, fique com isto!
+[32] Kate: Desculpe por partirmos para cima de você.|Não esperávamos que alguém nos achasse aqui. Foi um susto e tanto.
+[33] Rota 34//Azalea ao sul
+[34] Dicas para Treinadores//Goldenrod ao norte|A Torre de Rádio de Goldenrod está dando Cartões de Rádio.|Responda às perguntas e ganhe um Cartão de Rádio!
+[35] Creche Pokémon//Deixe que a gente cria os seus Pokémon!
+[36] Lyra: Vovô!
+[37] Lyra: Bom trabalho, vovô! O Pokémon que você criou para mim está saudável que só vendo!|E você também está em forma!
+[38] Lyra: Oi, {P}!
+[39] Deixa eu apresentar vocês. Este é {P}. Ele é Treinador.|Parece que ele está ficando bom em criar Pokémon.|Não tão bom quanto você, vovô, é claro!
+[40,45] Vem comigo, {P}!
+[41] Ethan: Vovô!
+[42] =37 Lyra:>Ethan:
+[43] Ethan: Ei, {P}!
+[44] Deixa eu apresentar vocês. Esta é {P}. Ela é Treinadora.|Parece que ela está ficando boa em criar Pokémon.|Não tão boa quanto você, vovô, é claro!
+[46] Tenho uma ideia! Vou dar os nossos números a você.|Assim, você pode saber como estão os Pokémon que a gente cria.
+[47] {P} registrou o Senhor da Creche no Pokégear!
+[48] {P} registrou a Senhora da Creche no Pokégear!
+[49] Ligue de vez em quando, se deixar seus Pokémon com a gente.|Vai ser bom usar este Pokégear que ganhei de presente na família.

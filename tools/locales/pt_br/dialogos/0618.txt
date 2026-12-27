@@ -1,0 +1,43 @@
+[0] {SIZE 200}Ei! Ei!{SIZE 100}
+[1] Chega dessa dança séria! Mostre algo como uma hula!
+[2] ...O senhor não deve me obrigar a fazer isso.
+[3] Hã? Está dizendo que não respeita o que o cliente quer?
+[4] Bem, então eu mesmo mostro como se dança.|Vou mostrar uma das boas. Uá, há, há, há!
+[5] Hã? Quem é você?|Como ousa se meter no meu caminho?
+[6] Ah, não! Assim eu pareço um vilão!
+[7] Ops! Tenho uma missão importante.|Se descobrirem que eu estava perdendo tempo aqui, vão me fazer recomeçar como o Recruta mais baixo da Equipe Rocket!|É melhor eu sair já!
+[8] ...
+[9] Você é {P}, correto? Foi mesmo excelente. Tem bondade e força... E também cria bem os Pokémon...|Aquela pessoa sabe mesmo o que procurar nos outros...|Ohoho! Eu só estava pensando alto. Não foi nada.
+[10] Para uma Moça de Quimono como eu, a dança é tudo.|Nunca passei um dia sem ensaiar.|Com os Pokémon é igual.|Eles crescem com você, um pouquinho a cada dia.
+[11] Boas-vindas. Meu nome é Zuki. Nós nos conhecemos na Cidade de Violet.|Para trazer HO-OH de volta, precisávamos de alguém com o laço certo com os Pokémon.|Pedimos ao Sr. Pokémon que entregasse este Ovo Misterioso a quem mostrasse verdadeiro potencial.|O Ovo passou do Sr. Pokémon para o Professor Elm e, por fim, chegou a você.|Mas só um coração puro não basta para encarar o poder desse Pokémon. Preciso testar você.|Podemos começar?
+[12] =11 HO-OH>LUGIA
+[13] Vou testar se você sabe mesmo treinar Pokémon.|Podemos começar?
+[14] Está bem... Vou esperar você se preparar.
+[15] Você tem bastante força.|Você me ajudou na Floresta Ilex.|Meu nome é Naoko. Sou aquela que não é muito boa com caminhos.|Meus olhos viram você derrotar a Equipe Rocket quando Kurt estava em apuros no Poço dos SLOWPOKE.|Permita-me desafiar você e os seus Pokémon!
+[16] Você tem muito talento.|Lembro de quando você expulsou aquele Recruta da Equipe Rocket bem daqui.|Preciso agradecer por aquilo.|Mas, na verdade, eu também treino Pokémon.|Quem mais sabe é quem menos fala! Eu sou Miki, a Moça de Quimono!|Permita-me desafiar você e os seus Pokémon!
+[17] Que belo espírito de luta!|Você me empurrou pelas costas e me tirou do gelo.|Sou aquela que patina de sandálias. Eu sou Sayo, a Moça de Quimono!|Eu estava ouvindo, na Toca do Dragão, quando você passou no teste do Ancião.|Permita-me desafiar você e os seus Pokémon!
+[18] Eu sou a última.|Deu para confiar em você no Túnel Goldenrod. Sou aquela que rodopia até debaixo da terra.|Eu sou Kuni, a Moça de Quimono!|Vi com admiração quando você impediu a Equipe Rocket de tomar a Torre de Rádio. Agora, mostre a sua força para mim.|Permita-me desafiar você e os seus Pokémon!
+[19] Quando quiser começar, fale com a Zuki, no meio.
+[20] Não nos enganamos a seu respeito. Você merece mesmo isto...|Por favor, aceite.
+[21] Irmãs!|Acabei de ver a grande sombra de um Pokémon sobre a Torre do Sino!|Pode ser que...
+[22] Irmãs!|Acabei de ver a grande sombra de um Pokémon nas águas das Ilhas Redemoinho!|Pode ser que...
+[23] Zuki: {P}! Estaremos na Torre do Sino. Até lá!
+[24] Zuki: {P}! Estaremos nas Ilhas Redemoinho. Até lá!
+[25] O que esse Recruta da Equipe Rocket quer, mexendo com a minha Moça de Quimono?|Você treina Pokémon, não treina? Por favor, ajude a moça!
+[26] Maravilha! Quanta coragem para a sua idade!|Foi uma cena rara! Quero que fique com isto. Não tenha vergonha, aceite!
+[28] Isso é Surfar. É um golpe que permite ao Pokémon nadar pela água com facilidade.
+[29] Além de ótimas dançarinas, as Moças de Quimono são boas com Pokémon.|Mas só batalham por um bom motivo.|Não sei se você venceria se elas mostrassem tudo o que sabem...
+[30] PSYDUCK: Dau dau!
+[31] Aquele homem está sempre com o PSYDUCK dele.|Diz que quer um Pokémon que saiba Surfar e dançar.|Será que ele quer uma estrela do nado sincronizado?
+[32] Ai... Ui...!|Que dor de barriga!|Se não fosse essa dor, eu não deixava aquele sujeito fazer isso...!
+[33] Era para eu ser o herói...!|Lá se foi a minha chance de chegar perto de uma Moça de Quimono!
+[34] Ai... Ui...!|Que dor nas costas!|Se não fosse essa dor, eu não deixava aquele sujeito fazer isso...!
+[35] Ai... Ui...!|Que dor de dente!|Se não fosse essa dor, eu não deixava aquele sujeito fazer isso...!
+[36] As Moças de Quimono são tão bonitas...|Mas elas passam por um treinamento rigoroso.|E precisam aprender os costumes antes de se apresentar em público.|Mas, quando a gente ama uma coisa, tudo é possível.
+[37] Fazer algo tão horrível com uma Moça de Quimono!|Não entendo como os jovens se comportam hoje em dia.
+[38] É mesmo muito talento para a sua idade!
+[39] Esta mesa é usada para certos programas...
+[40,44] Obrigada pela ajuda naquele dia.
+[41,43] Estamos ensaiando uma dança.
+[42] Obrigada pela ajuda naquele dia.|Você provou lindamente que o laço entre as pessoas pode se estender aos Pokémon...|Somos todas gratas a você, {P}, por corresponder às nossas expectativas!|Se sente que aprendeu algo com esta experiência, não é a nós que deve agradecer, mas ao Sr. Pokémon e ao Professor Elm...
+[45] Vou testar como é forte o seu laço com os Pokémon!

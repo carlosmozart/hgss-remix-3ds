@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 42e62c337c
+Eusine: Você viu?\rSUICUNE passou como um raio, bem na\nfrente dos meus olhos!\rEstou atrás de SUICUNE há quase dez\nanos e nunca cheguei tão perto! Estou\faté com um nó na garganta!\r
+
+[1] 6bb7791936
+A propósito… Para mim, ficou claro que\nSUICUNE notou a sua presença.\rDizem que os Pokémon lendários de\nEcruteak só se aproximam de quem\ftem talento.\rTalvez eu devesse ser mais ousado\ncom SUICUNE…\rEnfim, {STRVAR_1 3, 0, 0}, vamos nos ver\nde novo!\r

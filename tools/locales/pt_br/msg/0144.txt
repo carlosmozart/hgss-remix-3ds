@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 05f6757841
+Quando o caminho se divide em uma\ncaverna, quase sempre um lado é o\fcerto e o outro não tem saída. Mas a\fgente não resiste a tentar os dois.\rVocê quer subir a escada ou descer\na escada?

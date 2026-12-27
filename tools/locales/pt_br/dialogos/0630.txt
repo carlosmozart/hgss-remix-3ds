@@ -1,0 +1,2 @@
+[0] Não dá para comprar um Máximo Reviver, mas ele recupera por completo um Pokémon desmaiado.|Cuidado: ele não recupera os PP, os Pontos de Poder que os golpes gastam.
+[1] O Repelente Máximo mantém longe os Pokémon fracos. É o que dura mais tempo entre os Repelentes.

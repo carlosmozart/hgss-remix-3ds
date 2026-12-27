@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[1] e7f5c2b853
+Nada aconteceu…

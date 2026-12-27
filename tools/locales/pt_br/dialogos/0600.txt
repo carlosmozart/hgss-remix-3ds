@@ -1,0 +1,38 @@
+#! nomes dialogo tela=40
+[0] Boas-vindas! Esta é a Estação de Trocas Globais, ou GTS.|Aqui, você troca Pokémon com pessoas do mundo inteiro pela Nintendo WFC.|Quer fazer uma troca global de Pokémon?
+[1] Olá! Boas-vindas ao GTS!|Quer fazer uma troca global de Pokémon pela Nintendo Wi-Fi Connection?
+[2] No GTS, há duas maneiras de trocar Pokémon.|Você pode oferecer um Pokémon ou procurar entre os que foram oferecidos.|Quer que eu explique melhor?
+[3] Você deixa conosco o Pokémon que quer trocar.|Nessa hora, diz qual Pokémon quer receber em troca.|Se alguém oferecer o Pokémon que você quer pelo que você deixou, a troca é feita.|Quer que eu explique mais alguma coisa?
+[4] Você pode procurar entre os Pokémon oferecidos por outras pessoas.|Cada um mostra qual Pokémon o Treinador quer em troca.|Se achar um que interesse, você precisa entregar o Pokémon pedido em troca.|Quer que eu explique mais alguma coisa?
+[5] Quer fazer uma troca global de Pokémon?
+[6] Volte sempre.
+[7] Aproveite a sua visita ao GTS!
+[8] ...Oh, não!|Sinto muito, mas a sua equipe e todas as Caixas do PC estão cheias.|Para usar o GTS, você precisa ter espaço na equipe ou em uma Caixa do PC.
+[9] ...Oh, não! Você só está com um Pokémon.|Para usar o GTS, você precisa ter pelo menos dois Pokémon.|Volte com mais Pokémon na equipe, por favor.
+[10] Que mundo pequeno, né?|Hã? Peraí, isto é uma miniatura? A Terra de verdade é milhões de vezes maior?|Uaaaaaaau!
+[11] Dizem que, quando você se comunica com alguém, o lugar da pessoa fica marcado neste globo gigante.
+[12] É só deixar um Pokémon aqui para trocar.|Quem sabe ele não é trocado esta noite, enquanto eu durmo?
+[13] Com este equipamento, é fácil trocar Pokémon com fãs do outro lado do mundo!|É incrível!
+[14] Você pode registrar onde mora neste globo gigante.|Depois, quem se comunicar com você vai poder ver o lugar.
+[15] A Nintendo WFC é tão fácil que agora até eu consigo trocar Pokémon!
+[16] Esta semana, eu consigo!|Quero muito ficar entre os quatro primeiros do ranking.
+[17] O Terminal Global tem três andares.|Para ir de um andar a outro, use os painéis de teletransporte.|O azul leva ao GTS, no térreo.|O verde leva aos estúdios de Dados de Caixa e Dados de Moda, no 1º andar.|O rosa leva à Galeria de Vídeos de Batalha, no 2º andar.
+[18] O seu favorito é {V0, 0, 0}, não é?
+[19] O seu favorito é esse Ovo, não é?
+[20] Isso, acertei! Eu sabia!
+[21] ...Hã? Mas o seu favorito é {V0, 0, 0} mesmo, não é?
+[22] ...Hã? Mas o seu favorito é esse Ovo mesmo, não é?
+[23] Quero saber de quais Pokémon cada pessoa mais gosta.
+[24] Yo, yo, yo!|Quer que o mundo conheça você? Então manda a letra para mim, yo!
+[25] Yo, agora já sei tudo o que preciso sobre você.|Se quiser mudar a sua mensagem, é só falar comigo, yo!
+[26] Yo! Não tem nada para dizer?|Se quiser mudar a sua mensagem, é só falar comigo, yo!
+[27] Aqui no Terminal Global há várias máquinas de acesso.|Para se comunicar, encaixe o seu Registro de Batalhas nelas.|Experimente! As próprias máquinas explicam como usar.
+[28] Boas-vindas ao Terminal Global!|Aqui, você faz parte da enorme comunidade mundial de Treinadores.|Você pode ver os registros de gente do mundo inteiro.|Também pode trocar Pokémon com o mundo todo.
+[29] Conectar à Nintendo Wi-Fi Connection para ver o Ranking de Treinadores?
+[30] O Ranking de Treinadores é uma disputa em equipes entre pessoas do mundo inteiro.|Os participantes são divididos em grupos e classificados em várias categorias.|Se você entrar, os seus resultados são enviados automaticamente à sua equipe.|Ou seja, o que você faz pode ajudar a sua equipe a subir no ranking.|Atenção!|Se você entrar mais de uma vez na mesma categoria, só contam os pontos ganhos desde o último envio.
+[31] Conectar à Nintendo Wi-Fi Connection e ver o Ranking de Vídeos de Batalha?
+[32] O Ranking de Vídeos de Batalha é uma galeria dos vídeos mais populares.|Estude várias batalhas clássicas e melhore as suas habilidades.
+[33] ~USAR
+[34] ~INFO
+[35] ~SAIR
+[36] O painel verde leva aos estúdios de Dados de Caixa e Dados de Moda, no 1º andar.|O painel rosa leva à Galeria de Vídeos de Batalha, no 2º andar.

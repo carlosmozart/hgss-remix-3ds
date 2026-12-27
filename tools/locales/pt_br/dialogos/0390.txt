@@ -1,0 +1,19 @@
+[0] É uma árvore esquisita! Quer usar o Regador Squirtle?
+[1] {P} usou o Regador Squirtle!
+[2] A árvore esquisita não gostou do Regador Squirtle!|A árvore esquisita atacou!
+[3] Ei!|Uma pedra já fechou o seu caminho e deu trabalho? É claro que sim!|Para gente como você, existe uma MO que salva o dia!
+[4] Foi você quem deu um jeito na árvore esquisita do caminho?|Você é demais! Tome isto!
+[5] É o Esmaga Pedra, que deixa qualquer um no chão.|Com a Insígnia do Ginásio da Cidade de Violet, ele também quebra pedras no caminho!|Mas cuidado! É difícil para um Pokémon esquecer golpes ocultos como este.|Pense bem em qual Pokémon deve aprender.
+[6] Sua Bolsa está cheia!
+[7] Uma árvore esquisita está fechando o caminho para a Cidade de Ecruteak.|Não consigo ir às compras. Alguém devia dar um jeito nisso.
+[8] A árvore esquisita sumiu, como se tivesse saído andando...! O quê? Era um Pokémon?|Bom, finalmente posso ir às compras em Ecruteak.|Seguindo o caminho onde ficava a árvore esquisita, você chega à Cidade de Ecruteak!
+[9] Rota 36//Ecruteak ao norte
+[10] Ruínas de Alph//Entrada Norte
+[11] Dicas para Treinadores|Pokémon da mesma espécie podem parecer iguais, mas crescem de maneiras diferentes.|No começo, a força deles parece a mesma, mas isso pode mudar conforme eles crescem.
+[12] Dicas para Treinadores|O golpe Cavar leva você de volta à entrada.|Para explorar uma caverna ou coisa parecida, um Pokémon com Cavar ajuda muito.
+[13] Eu sou a Floria, da Floricultura!|Escute, escute! Quando joguei água naquela árvore que se remexe, ela deu um pulo!|Só pode ser um Pokémon.|Aposto que, com um bom banho, ela leva um susto e para de fingir!
+[14] Eu sou a Floria, da Floricultura!|Escute, escute! Quando joguei água naquela árvore que se remexe, ela deu um pulo! Só pode ser um Pokémon. Se você der um bom banho nela...|Ah, esse é o Regador Squirtle!|Molhe a árvore para mim! Quero ver o que acontece!
+[15] Que divertido!|Quero lhe dar isto por me divertir tanto!
+[16] Com os Vasos de Frutas, você cultiva qualquer Fruta, de qualquer região, sem preocupação!
+[17] É mesmo! Vou lhe dar umas Frutas também.|Sem Frutas, os Vasos não servem para nada.
+[18] Plante as Frutas na terra e regue de vez em quando. Aí elas crescem fortes!|Preciso voltar para Goldenrod. Você está indo para Ecruteak?|Então siga para o norte. A gente se vê!

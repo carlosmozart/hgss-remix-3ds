@@ -1,0 +1,13 @@
+[0] Whitney: Oi! Eu sou a Whitney!|...Você! Vi você agora há pouco na Torre de Rádio.|Todo mundo gostava de Pokémon, então eu entrei na onda!|Pokémon são fofos demais!|Quer batalhar? Já vou avisando: eu sou boa!
+[1] Whitney: Snif...|...Buáááááá! Que maldade!|Não precisava levar tão a sério! Sua... sua criança!
+[2] Whitney: Buááááá!|Buááááá!|...Snif, ic. ...Que maldade!
+[3] Whitney: Snif...|O quê? O que você quer? Uma Insígnia?|Ah, é. Esqueci. Aqui está a Insígnia da Planície.
+[4] {P} recebeu a Insígnia da Planície de Whitney.
+[5] Whitney: Com a Insígnia da Planície, seus Pokémon podem usar Força fora das batalhas.|Ah, pode ficar com isto também!
+[7] Whitney: É a Atração! Ela usa todo o charme do Pokémon.|Não é perfeita para uma fofura como eu? É isso aí!|Ouvi dizer que um tal de Domo Pokéathlon abriu bem do lado do Parque Nacional.|Você devia ir, já que batalha tão bem com os seus Pokémon!
+[8] Whitney: Ah, chorar faz tão bem!|Venha me visitar de novo! Tchauzinho!
+[9] Ih! Você fez a Whitney chorar.|Tudo bem. Daqui a pouco ela para. Ela sempre chora quando perde.
+[10] E aí, futura lenda!|Neste Ginásio, todo mundo usa Pokémon do tipo Normal.|Recomendo os Pokémon do tipo Lutador.
+[11] Você venceu? Ótimo! Eu estava aqui admirando as Treinadoras poderosas.
+[12] Ginásio Pokémon de Goldenrod
+[13] Ginásio Pokémon de Goldenrod|Líder: Whitney//Quem já venceu: {P}

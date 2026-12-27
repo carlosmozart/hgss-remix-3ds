@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] d3ca1bb1a9
+Diretor: Quem? O quê? Você veio me\nsalvar? Obrigado!\rA Torre de Rádio!\nO que está acontecendo lá?\rA Equipe Rocket tomou conta? Tome.\nLeve este Cartão-chave.\r
+
+[2] 2f34833909
+Diretor: Use-o para abrir as portas do\n2º andar.\r
+
+[3] 71bb684d46
+Eu imploro a sua ajuda.\rNem quero pensar no que eles vão fazer\nse controlarem o transmissor.\rPodem até controlar os Pokémon com um\nsinal especial!\rSó posso contar com você. Por favor,\nsalve a Torre de Rádio… e os Pokémon do\fpaís inteiro!

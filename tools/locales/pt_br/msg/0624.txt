@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] a85f154c34
+Como é que é? A Equipe Rocket voltou?\rEu vi uns homens de preto no Lago\nda Fúria.
+
+[1] bf17979fb9
+Eu não deixo os meus Pokémon evoluírem\ncedo demais.\rSó deixo evoluir depois que aprendem\ncertos golpes.
+
+[2] ab71759e25
+É verdade que os Pokémon ficam mais\nfortes quando evoluem, mas também\fdemoram mais para aprender golpes.

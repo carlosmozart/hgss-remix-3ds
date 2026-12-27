@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] a836c6bca3
+Kurt: Muito bem, {STRVAR_1 3, 0, 0}!\rA Equipe Rocket se mandou.\rMinhas costas também melhoraram. Vamos\nsair daqui.\r
+
+[1] 6e83407888
+Proton: Ora, o que temos aqui?\rDizem que sou o sujeito mais cruel e\nassustador da Equipe Rocket…\rÉ melhor você não se meter nos\nnossos negócios!\r
+
+[2] db18a4829f
+Proton: Hunf… A Equipe Rocket acabou\nmesmo há três anos. Mas continuamos\fagindo às escondidas.\rUm obstáculo tão pequeno não vai\natrapalhar a nossa missão.\rÉ bom ter muito medo do que vem por aí!\r
+
+[3] 6625c86c19
+Um SLOWPOKE com a cauda cortada…\rHã? Ele tem uma Carta. Quer ler?{YESNO 0}
+
+[4] 246d4da950
+{STRVAR_1 3, 0, 0} leu a Carta.\rComporte-se e cuide da casa com o vovô\ne o SLOWPOKE.\fCom amor, papai
+
+[5] d514fec813
+Um SLOWPOKE com a cauda cortada…

@@ -1,0 +1,12 @@
+[0] Lá embaixo, me chamaram para uma batalha.|A coisa é feia ali. É melhor tomar cuidado.
+[1] Você parece tão gente boa. Como foi parar na Equipe Rocket...?
+[2] A Equipe Rocket nunca para de incomodar, né?
+[3] Há algumas lojas lá embaixo...|Mas também há Treinadores. Tenho medo de descer.
+[4] É... A Equipe Rocket também pode usar o túnel.
+[5] Todo mundo que trabalhava no túnel foi embora. Ninguém quer problemas com a Equipe Rocket.
+[6] Lyra: Oi, {P}. Você chegou na hora certa!
+[7] Lyra: Seguindo este túnel, você chega à Loja de Moda.|Lá, os seus Pokémon põem Acessórios, se arrumam e tiram fotos!|A propósito, aqui está o Estojo de Moda!|Você disse que quer? Eu sabia!|É um presente meu!
+[8] Lyra: Guarde os Acessórios no Estojo de Moda, tá?|Preciso ir. Até mais!
+[9] =6 Lyra:>Ethan:
+[10] =7 Lyra:>Ethan:
+[11] =8 Lyra:>Ethan:

@@ -1,0 +1,7 @@
+[0] Ah. Você está em uma aventura com os seus Pokémon?|Bem, o que é uma aventura sem caça ao tesouro?|Estou certo ou estou certo?
+[1] Ótimo! Você entende o verdadeiro espírito da aventura.|Gostei! Leve isto com você.
+[3] Há muitos itens por aí que não estão à vista.|Toque no Achador de Itens por um tempo e veja se ele faz um som agudo.|Se fizer, há um item perto de você.|Usar o aparelho enquanto anda ajuda a achar itens.|Ah, é! Ouvi dizer que há itens na Torre Queimada, em Ecruteak.
+[4] Oh... Bem, cada um com o seu gosto...
+[5] História de Ecruteak|Quer ler?
+[6] Em Ecruteak, havia duas torres. Cada uma era o poleiro de um Pokémon Voador poderoso.|Mas uma das torres foi destruída pelo fogo.|Os dois Pokémon nunca mais foram vistos...|Continuar lendo?
+[7] Ecruteak também era o lar de três Pokémon que corriam pela cidade.|Dizia-se que nasceram da água, do raio e do fogo.|Mas eles não conseguiam conter o seu poder imenso.|Então, conta-se, os três correram como o vento para os campos.

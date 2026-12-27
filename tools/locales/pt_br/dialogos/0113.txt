@@ -1,0 +1,22 @@
+[0] Lance: Está tudo bem?|Os seus Pokémon estão feridos e cansados. Tome, dê a eles um pouco do meu remédio.
+[1,2] Lance: {P}, vamos dar o nosso melhor pelos Pokémon.
+[3] Ariana: Pode parar aí!
+[4] Ariana: Não podemos deixar uma criança como você fazer o que bem entende para sempre.|Isso fere o orgulho da Equipe Rocket de novo e de novo. E ele vai diminuindo, entende?|...Então está na hora de acabar com você. Por mais força que você tenha, se nós dois lutarmos ao mesmo tempo, você não tem chance de vencer. Não concorda?|Hi, hi, hi! Sinto muito, querida criança. Agora, prepare-se para a surra.
+[5] Lance: Esperem!|Uma batalha de dois contra um? Que injustiça!|É a cara da Equipe Rocket jogar sujo assim. Permitam que eu entre na batalha!
+[6] Ariana: O quê? Você tinha um cúmplice? Onde está a sua dignidade?|Como chefe interina no lugar de Giovanni, vou mostrar o erro que é se meter com a Equipe Rocket!
+[7] Tsc, você tem força mesmo. Que pena.|Se entrasse para a Equipe Rocket, poderia chegar ao cargo de Executivo.
+[8] Ariana: Mas tudo bem. A transmissão de teste foi um sucesso total.|Não importa mais o que aconteça com este esconderijo.|Temos planos muito maiores. Logo você vai conhecer o verdadeiro poder da Equipe Rocket.|Aproveite enquanto pode... Hi, hi, hi...
+[9] Lance: É isso. Derrotamos todos os membros da Equipe Rocket daqui.|Mas estou preocupado com o rapaz de cabelo vermelho que enfrentei no caminho...
+[10,11] Desculpe, {P}. Vi que você estava indo tão bem que só fiquei olhando.|Agora só falta desligar aquele estranho sinal de rádio.
+[12,13] É esta máquina que está causando todos os problemas. Não vejo nenhum botão nela...|Não há escolha. Temos que fazer todos os ELECTRODE desmaiarem.|Isso deve impedir a máquina de transmitir aquele sinal estranho.|Os ELECTRODE não têm culpa, e isso me deixa triste.|{P}, vamos dividir a tarefa.
+[14] Lance: Deixe este lado comigo.
+[15] Lance: Aquele sinal estranho enfim parou. O lago deve voltar ao normal. Você é demais!|Agradeço em nome de todos os Pokémon. Ah, sim. Fique com isto.|Achei aqui, mas não tenho uso para ela.
+[16] {P} recebeu a MO05 de Lance!
+[17] Lance: Esse é o Redemoinho.|Ensine a um Pokémon para atravessar águas bravas. Mas lembre-se de uma coisa.|Fora de batalha, você só pode usar esse golpe com a Insígnia do Ginásio de Mahogany.
+[18,19] {P}...|O caminho até o topo da Liga Pokémon é longo e difícil.|Mesmo sabendo disso, você vai seguir em frente?|..................|Entendo. É, você tem razão.|Se desistisse tão fácil, nem teria corrido atrás desse sonho.|Mal posso esperar para ver você de novo!
+[20] “O Transmissor de Rádio”|Parece que esta porta confere a voz de quem diz a senha antes de abrir...
+[21] A porta está fechada...|{P} informou a senha.|A porta se abriu!
+[22] É o transmissor de rádio que está enviando o sinal sinistro.|Ele está funcionando a todo vapor.
+[23] O transmissor de rádio enfim parou a sua transmissão maligna.
+[24,25,26] MURKROW: A senha é... Viva Giovanni.
+[27] MURKROW gritou a senha, imitando a voz de Petrel.|..................|O sistema de reconhecimento de voz destrancou a porta!

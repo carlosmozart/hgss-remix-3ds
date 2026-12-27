@@ -1,0 +1,142 @@
+#! nomes dialogo
+
+[0] 4c7ecc020b
+Construíram a nova Torre de Rádio no\nlugar da antiga, que rangia toda.
+
+[1] ed6f79e5c9
+Já foi ao Domo Pokéathlon? É um centro\nesportivo enorme, onde os Pokémon\fcompetem entre si.\rFoi um espetáculo!
+
+[2] ddcf6482b1
+Sei que abriu uma Loja de Bicicletas,\nmas não acho em lugar nenhum.
+
+[3] b8cb90c453
+Se você tem uma Bicicleta… é porque\nconseguiu na Loja de Bicicletas, né?\rEntão, com certeza, há uma Loja de\nBicicletas em algum lugar desta cidade!
+
+[4] 59436d248e
+Aquele homem de preto está fantasiado\nde Equipe Rocket? Que bobagem!
+
+[5] 4b7ce83f50
+Aquele homem de preto era mesmo da\nEquipe Rocket? Não acredito!
+
+[6] eb528f7106
+A Torre de Rádio é o símbolo da Cidade\nde Goldenrod.\rEles estão com uma campanha.\rAdaptam o seu Pokégear para ele\nfuncionar também como rádio.
+
+[7] 2022d9ea42
+A Torre de Rádio é o símbolo da Cidade\nde Goldenrod.\rEles estão com uma campanha.\rAdaptam o seu Pokégear para ele\nfuncionar também como rádio.\rAh, o seu Pokégear já funciona\ncomo rádio!
+
+[8] 0bd5fa1755
+He, he, he… Levei bronca por brincar no\nporão da loja de departamentos.
+
+[9] c7f6aecca2
+O homem daquela tenda avalia os nomes\ndos seus Pokémon.\rEle pode até mudar os nomes.
+
+[10] 2cad3bf935
+Se os meus Pokémon forem bem no\nPokéathlon, acho que vou dar uns\fapelidos legais como prêmio.
+
+[11] b8fe9881b0
+Ufa! Que cidade grande. Não sei onde\nfica nada.
+
+[12] e23a26dc32
+Sei que, para chegar ao Domo\nPokéathlon, é só seguir a Rota 35\fpara o norte e passar pelo portão\fda esquerda…\rMas parece que me perco toda vez que\nvenho a esta cidade…
+
+[13] cf3cd111ec
+Então esta é a Torre de Rádio…\r
+
+[14] 4385c4aad7
+O que você quer, sua peste?\nSuma daqui!\r
+
+[15] cf306a11cb
+O que está fazendo?\nJá para o seu posto!\r
+
+[16] 710348606e
+Pokémon? Não passam de ferramentas\npara ganhar dinheiro!
+
+[17] 8c7a56d05a
+Estamos de guarda aqui.\nNão se preocupe!
+
+[18] 4759db3e2a
+Tomar a Torre de Rádio…\rO quê? Não é da sua conta!
+
+[19] cab77aaa22
+Você parece bem jovem… Entrou agora?
+
+[20] 11cf24f7e4
+Ei, pirralhada não entra aqui!\nDê o fora!
+
+[21] 214176991c
+Ei, ei! Daqui cuido eu!\rPor que você não vai para a Torre\nde Rádio?
+
+[22] d5bb44ec09
+Amizade com os Pokémon?\rNão me faça rir!
+
+[23] c317caf7e5
+Nosso sonho está quase se realizando…\nFoi uma luta tão longa…
+
+[24] d71f1ec172
+Quem é você? Acabou de entrar?\rOs uniformes da Equipe\nRocket acabaram.\rUm dos meus foi buscar mais…\rPor que está demorando tanto?\rO estúdio do túnel fica logo ali.
+
+[25] f3871acf54
+Tão jovem e já decidiu entrar para a\nEquipe Rocket… É assim que se faz!
+
+[26] ace221f189
+Saia da minha frente!\rNós, do Ginásio, nunca vamos\ndeixar a Equipe Rocket aprontar na\fnossa cidade!
+
+[27] e2d8f06da6
+Hi, hi, hi!\rO pessoal do Ginásio pode dar trabalho.\nFiquem lá dentro e não atrapalhem!
+
+[28] 3be4f807be
+A Líder do Ginásio, Whitney, passou\nvoando e dizendo: “Eu preciso de um\fCartão de Rádio!”
+
+[29] 3bf9e37546
+O-o que você quer? Não está vendo este\nuniforme preto cheio de estilo?\rVocê não tem medo da Equipe\nRocket? Hein?
+
+[30] a1da6eb292
+Com esse uniforme, você nem assusta\ncomo alguém da Equipe Rocket… Faça uma\fcara mais feia e diga: “Grrr!”\rE de dentes cerrados!
+
+[31] dc1b60dc3d
+Aonde pensa que vai? Estamos no meio\nda missão!
+
+[32] 682e6820eb
+Aonde pensa que vai? A Torre de Rádio\nnão fica aqui!
+
+[33] 7012c2c283
+No GTS, dá para trocar Pokémon com o\nmundo todo!\r…Só que agora temos algo mais\nimportante a fazer!
+
+[34] 48d36f8e69
+Se gosta tanto de trocar, espere a\nmissão da Torre de Rádio acabar.\rAí vai ter tempo de sobra!
+
+[35] 2dcd77cf16
+Calma aí!\rSó mandaram a mim para cá.\nNão me arrume mais problemas, tá?\r
+
+[36] aa9f8613aa
+Trem Magnético Johto-Kanto\nEstação da Cidade de Goldenrod
+
+[37] a831456081
+Torre de Rádio de Goldenrod\rA Rede que Leva a Johto Informações\nInteressantes
+
+[38] def676f38d
+Ginásio Pokémon de Goldenrod\nLíder: Whitney\rA Garota Incrivelmente Linda!
+
+[39] cdac23f28c
+Goldenrod\nUma Cidade Grande e Agitada
+
+[40] 40bedaf1a9
+Loja de Bicicletas\nFilial de Goldenrod\rO Mundo é uma Ciclovia!
+
+[41] 86c3c1c94a
+Salão de Jogos de Goldenrod\nUm Parque Seguro e Tranquilo!
+
+[42] 8ccb86fd67
+Avaliador de Nomes\nAvalie os Apelidos dos seus Pokémon
+
+[43] 55c21bad8a
+Atenção!\nDesça da Bicicleta no Túnel
+
+[44] d5f83b7c90
+Cuidado!\nDesça da Bicicleta no Túnel
+
+[45] 96b5939f29
+O Terminal Global\rUm Terminal Incrível e Totalmente\nGlobal!\n
+
+[46] b2bea906e6
+Floricultura de Goldenrod\rUma Lojinha Cheia de Beleza

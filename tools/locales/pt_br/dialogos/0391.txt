@@ -1,0 +1,2 @@
+[0] Estas são as Ruínas de Alph. Uma tradição antiga feita de pedra.|Quem será que fez algo assim? E por quê?
+[1] Você viu aquela árvore estranha na estrada?|Talvez seja por isso que menos gente visita as Ruínas de Alph.

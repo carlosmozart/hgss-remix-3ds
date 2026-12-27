@@ -1,0 +1,3 @@
+[0] Hã? Precisa de remédio? Os seus Pokémon parecem bem. Alguma coisa preocupa você?|...|O Pokémon do Farol está mal?|Entendi! Isto deve resolver.
+[2] O meu Remédio Secreto é um pouco forte demais. Só ofereço em emergências.
+[3] E aí? Precisa de remédio?

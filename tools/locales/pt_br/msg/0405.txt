@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] bd8bfbabe6
+Já ouviu falar de um lugar chamado\nFronteira de Batalha?\rÉ um lugar enorme, com muitas\ninstalações de batalha, a oeste da\fCidade de Olivine!\rVejamos…\rSe você conseguir vencer tudo\naté a Liga Pokémon, talvez\fqueira experimentar.
+
+[1] 911442a7b8
+Rota 45\nEstrada da Montanha à frente
+
+[2] 34eb6da31a
+Caverna Escura

@@ -1,0 +1,43 @@
+#! nomes dialogo
+
+[0] e8eafd46fa
+Ei, você! Como vai o treinamento dos\nseus Pokémon?\rJá reparou que, nas montanhas, às\nvezes há pedras redondas bem no meio\fdo caminho…?\rDá para mover essas pedras com o golpe\noculto Força!\rOuvi dizer que os Montanhistas do Monte\nMortar às vezes têm um de sobra…
+
+[1] feefdcc652
+Nhac… nhac…\r…Cof! Argh… Engasguei!\rUfa! Foi por pouco. Preciso mastigar\nantes de engolir.
+
+[2] 9fbbb0e194
+Sempre que chego a Olivine, passo no\nCafé Olivine.\rTudo no cardápio me deixa mais forte.\nNão consigo parar de comer!
+
+[3] 13295bf644
+O cardápio do Café Olivine é\ncheio de comida reforçada para\fMarinheiros fortões!
+
+[4] c05cb7accc
+Jasmine: Oi! …!\rEstes pratos vazios na minha frente\nnão são todos meus…\rHã…\rNa verdade, quem se sentou aqui antes\nde mim comeu muito…\rEnfim, quer trocar telefones?{YESNO 0}
+
+[5] 6332e47b95
+{STRVAR_1 3, 0, 0} registrou a Jasmine\nno Pokégear!
+
+[6] 5e0e681c2a
+Jasmine: Agora podemos conversar a\nqualquer hora.\rAcho que consigo batalhar às quartas,\nperto do meio-dia. Vou esperar a\fsua ligação!
+
+[7] b86e88c350
+Jasmine: Oh… Entendo…
+
+[8] de8648c636
+Jasmine: Mudou de ideia?\nQuer trocar telefones?{YESNO 0}
+
+[9] 012874b875
+Jasmine: Parece que nós… sempre nos\nesbarramos por aí.\rQue tal tirar uma foto para guardar\nde lembrança?{YESNO 0}
+
+[10] 0bd0e18633
+Jasmine: Tudo pronto?\r
+
+[11] 1857a0329c
+Jasmine: Você foi muito bem.\nA foto ficou bonita.
+
+[12] 81b7308a34
+Jasmine: Entendo…
+
+[13] af3e64f19e
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] afd375c5ac
+Estas são as Ruínas de Alph.\nUma tradição antiga feita de pedra.\rQuem será que fez algo assim?\nE por quê?
+
+[1] b142ea74db
+Você viu aquela árvore estranha\nna estrada?\rTalvez seja por isso que menos gente\nvisita as Ruínas de Alph.

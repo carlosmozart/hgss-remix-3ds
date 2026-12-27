@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 6edd56c936
+Muita gente treina neste Farol.\rNão é fácil subir com tantos\nTreinadores por aqui.
+
+[1] 56e07d4bed
+Antigamente, eram os Pokémon que\niluminavam o mar de Olivine à noite.\rO Farol foi construído em homenagem\na eles.

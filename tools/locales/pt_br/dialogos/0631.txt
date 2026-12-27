@@ -1,0 +1,11 @@
+[0,2] E aí, futura lenda!|O chão deste Ginásio é instável. Deixe os seus Pokémon nas Poké Bolas.|A Clair usa os míticos e sagrados Pokémon do tipo Dragão.|Não é nada fácil causar dano a eles.|Mas, sabe, dizem que eles são fracos contra golpes do tipo Gelo.
+[1] Ei! Você foi incrível ao vencer a Clair!|Ela pode dizer o que quiser, mas você já treina muito bem. Eu acho...|Mesmo assim, eu faria o que a Clair pediu.
+[3] Clair: Eu sou a Clair.|A maior mestra do tipo Dragão do mundo.|Eu enfrento de igual para igual até a Elite dos Quatro da Liga Pokémon.|Ainda quer me encarar?|...Muito bem. Vamos lá!|Como Líder de Ginásio, uso todo o meu poder contra qualquer oponente!
+[4] Clair: Isso eu não aceito.|Posso ter perdido, mas você ainda não está à altura da Liga Pokémon.|Já sei. Você devia encarar o desafio dos mestres de dragões.|Atrás deste Ginásio fica a Toca do Dragão. No centro dela há um pequeno santuário. Vá até lá.|Se provar que abandonou esses ideais preguiçosos, vou admitir que você merece uma Insígnia de Ginásio!
+[5] Clair: O que foi?|É esperar demais de você?
+[6] Clair: Você me fez esperar!|Tome! Leve isto!
+[7] Clair: Ela contém Pulso Dragão.|Bem, o Pulso Dragão é um tipo de... hã... Deixa pra lá!|É algum tipo de energia enorme. Se você não quiser, não precisa aceitar.
+[8] O que é isso? Você não tem espaço?
+[9] Clair: O que foi?|Você não está indo para a Liga Pokémon?|A sua cara... me diz que ainda há assuntos pendentes...|Espere aí! Você veio da Cidade de New Bark, onde fica o Laboratório do Professor Elm, né?|Talvez seja bom voltar para lá.|Seja o que for que você tenha de enfrentar, vai ser mais difícil.|Mas não se atreva a desistir!|Se desistir, vou me sentir pior ainda por ter perdido para você!|...Dê tudo de si.
+[10] Ginásio Pokémon de Blackthorn
+[11] Ginásio Pokémon de Blackthorn|Líder: Clair//Quem já venceu: {P}

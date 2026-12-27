@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] ebf7f38c45
+Ei!\rEu sou o Rei do Karatê! Treino aqui na\ncaverna, longe de todos!\rVocê! Batalhe comigo! Uáááárgh!\r
+
+[1] d613ffaef7
+Eu… Eu fui esmagado…\rMeu treinamento ainda não basta…\nMas derrota é derrota. Eu admito.\rComo prova de que você me derrotou,\nvou lhe dar um raro Pokémon do\ftipo Lutador.\r
+
+[2] 6e427da6c2
+{STRVAR_1 3, 0, 0} recebeu TYROGUE do Rei\ndo Karatê!
+
+[3] c6e1ca012e
+TYROGUE é do tipo Lutador. Ele evolui\npara um Pokémon mais forte.\rContinue se esforçando. Também vou\ncontinuar o meu treinamento. Adeus!
+
+[4] 5a348a3ba5
+Não há espaço na sua equipe!
+
+[5] 405c1e54a6
+Quer dar um apelido ao TYROGUE que\nvocê recebeu?{YESNO 0}

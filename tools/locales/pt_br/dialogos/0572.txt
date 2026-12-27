@@ -1,0 +1,22 @@
+[0] Você cruzou o mar para chegar aqui?|Deve ter sido difícil.|Seria bem mais fácil se os seus Pokémon soubessem Voar...
+[1] Mas não dá para usar Voar sem a Insígnia do Ginásio desta cidade.|Se vencer o Líder do Ginásio daqui, venha me ver. Vou ter um belo presente para você.
+[2] Essa é a Insígnia do Ginásio de Cianwood!|Então fique com esta MO.
+[4] Ensine Voar ao seu Pokémon.|Você vai poder voar na hora para qualquer lugar que já visitou.
+[5] Meu marido perdeu para você, então precisa treinar mais.|Que bom, porque ele estava ficando meio gordinho.
+[6] Sua Bolsa está cheia.
+[7] O único passatempo dele é batalhar com gente forte.|Quer o telefone do meu marido?
+[8] {P} registrou o Chuck no Pokégear!
+[9] Nas noites de quarta, ele descansa da cachoeira.|Nessa hora, ele deve poder conversar com você.
+[10] Ah, entendi. Meu marido não seria um bom adversário?
+[11] Quer trocar telefones com o meu marido?
+[12] Com Voar, você volta para Olivine na mesma hora.
+[13] Dá para quebrar as pedras ao norte da cidade.|Talvez elas escondam alguma coisa. Os seus Pokémon podem usar Esmaga Pedra.
+[14] Chuck, o Líder do Ginásio, luta com os próprios Pokémon do tipo Lutador.
+[15] Eusine: Oi, {P}.|Aquele agora há pouco não era SUICUNE?|Foi só um instante, mas acho que vi SUICUNE correndo sobre as ondas.|SUICUNE é belo e grandioso. E cruza cidades e estradas a uma velocidade incrível.|É maravilhoso...|Quero ver SUICUNE de perto...|Está decidido. Vou enfrentar você em uma batalha para ganhar o respeito de SUICUNE!|Vamos, {P}. Vamos batalhar agora!
+[16] Você é incrível, {P}!|Começo a entender por que SUICUNE estava de olho em você.|Vou continuar procurando SUICUNE.|Sinto que ainda vamos nos ver. Até mais!
+[17] Há várias ilhas entre aqui e Olivine.|Dizem que uma criatura mítica do mar vive lá.
+[18] Cianwood//O Porto das Ondas Bravas
+[19] Ginásio Pokémon de Cianwood//Líder: Chuck|Seus Punhos Trovejantes Falam por Ele
+[20] Farmácia de Cianwood|500 Anos de Tradição//Tire Aqui as suas Dúvidas sobre Remédios
+[21] Casa do Cameron, o Fotógrafo.//Tire uma Foto de Lembrança!
+[22] Entrada do caminho para a Zona de Safári.|Viva encontros emocionantes com Pokémon selvagens, de coração para coração!|A Zona de Safári fica logo depois desta entrada!

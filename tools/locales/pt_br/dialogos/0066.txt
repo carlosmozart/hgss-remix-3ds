@@ -1,0 +1,65 @@
+#! nomes dialogo tela=100
+[0] Rádio é bom, sabe?|Música legal e informações sobre Pokémon... Notícias surpreendentes e dramas emocionantes... Tem de tudo!|Só faltam as imagens.|.................. Ops, isso se chama TV!
+[1] As canções de ninar do rádio dão sono nos Pokémon selvagens.|Por isso, quase não aparecem Pokémon na grama alta quando elas estão tocando.
+[2] Por que eles iam querer tomar a Torre de Rádio?
+[3] JIGGLYPUFF: Jiggly...
+[4] Desculpe. Daqui para a frente, só pessoal autorizado.|Antes não era assim. Tem alguma coisa errada com o Diretor...
+[5] Pode olhar tudo à vontade. O Diretor voltou a ser gentil como antes.
+[6] 1º andar - Vendas
+[7] Conversa Pokémon com o Professor Oak//O Maior Sucesso do Rádio!
+[8] 1º andar - Estúdio 2
+[9] Buena: Hã? A senha de hoje?|SOCORRO, é claro!
+[10] Buena: Oi! Eu sou a Buena!|Conhece o programa de rádio Senha da Buena?|Se me disser a senha do programa, você ganha pontos.|Junte pontos e troque por ótimos prêmios com aquela moça simpática ali!|Aqui está! É o seu próprio cartão de pontos!
+[11] Buena: Obrigada por ouvir o programa todo dia!
+[12,13] Buena: {P}! Obrigada por ouvir o meu programa!
+[14] Buena: Você se lembra da senha de hoje?
+[15,16] Buena: Oh, uau! Obrigada! Como é o seu nome mesmo?|...{P}!|Vamos, {P}. Participe do programa.
+[17,18] Buena: Valeu, {P}!|Venha participar do programa, como sempre!
+[19] Buena: Volte depois de ouvir o meu programa, tá? Até mais!
+[20,21] Buena: Todo mundo pronto?|Quero ouvir {P} dizer bem alto a senha de hoje!
+[22] Buena: Eba! Está certa!|Você ouviu mesmo! Que alegria! Ganhou um ponto! Parabéns!
+[23] Buena: Ah... Não é essa... Você esqueceu a senha?
+[24,25] Buena: Oh! Hoje o seu Cartão Azul chegou a 30 pontos! Que demais!|Hmm... Você vem aqui tantas vezes, {P}, que merece algo especial!|Que tal ficar com o meu telefone?
+[26] {P} registrou a Buena no Pokégear!
+[27] Buena: Vou esperar a sua ligação!
+[28] Buena: Ouça o meu programa de senhas!
+[29] Buena: Desculpe... É só uma chance por dia.|Volte amanhã para tentar de novo!
+[30] Buena: Sua Bolsa está cheia!
+[32] Buena: Ouça o meu programa de novo amanhã!
+[33] Junte pontos no Cartão Azul e ganhe ótimos prêmios!
+[34] Seu Cartão Azul agora tem {V51, 0, 0} pontos.
+[35] Parabéns!|Agora você tem {V51, 0, 0} pontos. O prêmio é: {V8, 1, 0}! Aqui está!
+[36] Seu Cartão Azul chegou ao máximo de pontos. Vou lhe dar um novo!
+[37] Você recebeu um novo Cartão Azul!
+[38] Participe do programa outra vez!
+[39] Alguém precisa dar uma surra nessa Equipe Rocket malvada! Como há três anos!
+[40] ~CYNDAQUIL
+[41] ~TOTODILE
+[42] ~CHIKORITA
+[43] ~Poção
+[44] ~Antídoto
+[45] ~Cura Paral.
+[46] ~Poké Bola
+[47] ~Grande Bola
+[48] ~Ultra Bola
+[49] ~PIKACHU
+[50] ~RATTATA
+[51] ~GEODUDE
+[52] ~HOOTHOOT
+[53] ~SPINARAK
+[54] ~DROWZEE
+[55] ~New Bark
+[56] ~Cherrygrove
+[57] ~Azalea
+[58] ~Pokémon Inseto
+[59] ~Pokémon Pássaro
+[60] ~Pokémon Planta
+[61] ~Investida
+[62] ~Rosnado
+[63] ~Tapa de Lama
+[64] ~Ataque X
+[65] ~Defesa X
+[66] ~Velocidade X
+[67] ~Conversa Pokémon
+[68] ~Música Pokémon
+[69] ~Senha da Buena

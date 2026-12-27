@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] 30d1992995
+Sinto muito.\rA Clair, Líder do nosso Ginásio, entrou\nna Toca do Dragão, atrás do Ginásio.\rNão faço ideia de quando ela volta.
+
+[1] a8568c9c69
+A Clair, Líder do nosso Ginásio, está\nesperando você.\rMas seria impossível alguém\ncomum vencer.
+
+[2] 8241a30ce6
+Você derrotou a Clair? Que incrível!\rNunca ouvi falar de ela perder para\nalguém além do Lance.
+
+[3] afb337be4e
+Não. Só pessoas escolhidas podem\ntreinar aqui. Vá embora, por favor.
+
+[4] cb56175189
+Se a Clair permite, o avô dela, o nosso\nMestre, também permite.\rPode entrar.
+
+[5] d04e0c7dd9
+Será que o meu rádio quebrou?\nUltimamente só pego um sinal esquisito.
+
+[6] 570305b009
+Auuu! Vozes na minha cabeça!\rHã? Só estou ouvindo o meu rádio!
+
+[7] 8a65084b12
+Você vai fazer o seu Pokémon esquecer\nalguns golpes?
+
+[8] 2536f07a03
+Aqueles Treinadores chamados\nDomadores de Dragões são todos da\fCidade de Blackthorn.
+
+[9] 4c3a9bf003
+Uau, você veio pela Trilha de Gelo?\rVocê deve treinar Pokémon muito bem!
+
+[10] 2d20cdec86
+Blackthorn\nUm Refúgio Tranquilo nas Montanhas
+
+[11] 35dc2873be
+Ginásio Pokémon de Blackthorn\nLíder: Clair\rA Abençoada Usuária de Pokémon Dragão
+
+[12] 6def764461
+Casa do Apagador e do Tutor de Golpes\rUma casa misteriosa onde os Pokémon\nesquecem e relembram golpes
+
+[13] 5cb693b13c
+Toca do Dragão à frente
+
+[14] abb1678424
+Dicas para Treinadores\rPokémon selvagens aparecem com\nregularidade se você não correr e\fandar com calma pela grama alta.\rSe a sua equipe estiver cansada, é\nmelhor evitar correr e ir direto a um\fCentro Pokémon.

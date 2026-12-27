@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] e110a599fc
+Hã? Precisa de remédio?\nOs seus Pokémon parecem bem. Alguma\fcoisa preocupa você?\r…\rO Pokémon do Farol está mal?\rEntendi! Isto deve resolver.
+
+[2] 6a686e698e
+O meu Remédio Secreto é um pouco forte\ndemais. Só ofereço em emergências.
+
+[3] c4ba96a887
+E aí? Precisa de remédio?{YESNO 0}

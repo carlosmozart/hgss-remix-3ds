@@ -1,0 +1,5 @@
+[0] Bill: Oi, eu sou o Bill. E você?|Hmm, {P}, é?
+[1] Sabe de uma coisa? Fui eu que desenvolvi o sistema de transferência de Pokémon.|Mas eu não teria conseguido sem ajuda.|Por exemplo, conhece a região de Hoenn? Uma garota de lá, a Lanette, deixou o Sistema de Armazenamento de Pokémon mais fácil de usar.|Meus amigos do mundo todo trabalham juntos para melhorar as trocas e o armazenamento de Pokémon.|Preciso correr para Goldenrod e ver a minha família. Tchauzinho!
+[2] As Moças de Quimono são tão bonitas.|A dança delas e o jeito como usam os Pokémon são duas maravilhas.
+[3] O Líder do Ginásio, Morty, é tãããão legal.|E os Pokémon dele são bem fortes.
+[4] Lago da Fúria... Um GYARADOS vermelho apareceu... Sinto cheiro de conspiração. Eu sei!

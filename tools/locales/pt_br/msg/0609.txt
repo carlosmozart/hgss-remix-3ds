@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] eed10e048d
+No caminho para Cianwood, há quatro\nilhas desertas.\rAs crianças malcriadas vão para lá\nde castigo!
+
+[1] fe7f04a446
+Quando eu apronto, o papai sempre me\nassusta com isso.
+
+[2] 8981bcb80f
+Minha irmã me deu um monte de Selos!\nTome, fique com alguns!\r
+
+[3] 97c04d7d11
+Uau! Você tem tantos Selos!\rDá para cobrir as suas Poké Bolas\nde Selos!
+
+[4] d2447c0b1f
+Amanhã eu posso lhe dar uns melhores!
+
+[5] 751b2ba623
+Hã? Você não tem um Estojo de Selos?\nEu ia lhe dar uns Selos…
+
+[6] 49318b3e47
+Pronto! Fique com isto!\r
+
+[7] 0f83f9a758
+Tome mais um!\r
+
+[8] 3b5f85eb69
+Tome mais!\r
+
+[9] 78640fdd0f
+Cole nas suas Cápsulas!
+
+[10] 4d9e7891e7
+O seu Estojo de Selos está cheio!
+
+[11] 2178892186
+{STRVAR_1 10, 0, 0}: guardado no Estojo de Selos!\r

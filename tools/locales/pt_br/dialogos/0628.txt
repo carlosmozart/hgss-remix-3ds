@@ -1,0 +1,11 @@
+[0] O Lago da Fúria é, na verdade, uma cratera feita pela fúria dos GYARADOS.|A cratera se encheu de água da chuva, e assim nasceu o lago.|Essa é a história que vem do tataravô do meu avô.|Antes dava para pegar uns MAGIKARP cheios de energia lá, mas...|Não entendo o que está acontecendo.
+[1] O Lago da Fúria não é mais o mesmo desde que aqueles homens de preto chegaram.
+[2] O Lago da Fúria voltou ao normal. Os MAGIKARP voltaram.|Talvez eu ainda realize o meu sonho de ver o maior MAGIKARP do mundo.|Você tem uma Vara de Pesca? Se tiver, me ajude, por favor.
+[3] Ah, você tem um MAGIKARP! Vamos ver o tamanho desse bebê.
+[4] {V52, 0, 0},{V50, 1, 0} cm! Um MAGIKARP de {V52, 0, 0},{V50, 1, 0} cm!|Uau! Este é fora de série! Tiro o chapéu para você!|Fique com isto como lembrança!
+[5] O que vale é o recorde. Pense nisso como um bônus!
+[6] {V52, 0, 0},{V50, 1, 0} cm!|Que maravilha! ...Ou não. Já vi um MAGIKARP do mesmo tamanho.
+[7] Este MAGIKARP tem {V52, 0, 0},{V50, 1, 0} cm.|Mas eu já vi um MAGIKARP de {V52, 2, 0},{V50, 3, 0} cm.
+[8] O quê? Isso não é um MAGIKARP!
+[9] ...Sua Bolsa está cheia demais! Não cabe mais nada...
+[10] Oh... Então você não pegou um que valha a pena me mostrar? Quem sabe na próxima.

@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] c6c7fead72
+Rota 42\nDe Ecruteak a Mahogany
+
+[1] d7dcf1458a
+Monte Mortar\nCaverna da Cachoeira
+
+[2] d7dcf1458a
+Monte Mortar\nCaverna da Cachoeira
+
+[3] 7965f2722e
+Rota 42\nDe Mahogany a Ecruteak
+
+[4] b02d30bcce
+{SIZE 200}Tum!{SIZE 100}\r
+
+[5] e753d111c4
+Ora, ora!\rDesculpe a trombada.\rMachuquei você?\rNão chore, por favor. Tome, leve isto.\r
+
+[6] 9449a8b70c
+É um golpe chamado Força!\rO Pokémon que aprender pode tirar as\npedras do seu caminho. Tenha uma vida\ffeliz nas montanhas!\r
+
+[7] e6e1fa053b
+Eusine: SUICUNE… Que bravura!\nQue frescor! Que beleza!\fE como corre rápido!\r
+
+[8] 1eb1108a09
+{STRVAR_1 3, 0, 0}! Você parece estar sempre\npor perto quando SUICUNE aparece.\rBem, tudo bem. O meu desejo de\nencontrar SUICUNE é muito maior que\fo seu…\rO meu avô… gostava muito de mitos.\nEle me contou tantas histórias\fsobre SUICUNE.\r
+
+[9] 2b707df07b
+SUICUNE…\rNão vou parar de seguir você até\ndescobrir o que você procura…\rEstá me ouvindo?\r

@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] 90458405d6
+Bill: Oi, {STRVAR_1 3, 0, 0}! Pode me fazer um\nfavor e ficar com este EEVEE?\rEle apareceu quando eu estava\najustando a Nintendo Wi-Fi Connection.\rAlguém precisa cuidar dele, mas eu não\ngosto de sair.\rPosso contar com você para brincar\ncom ele, {STRVAR_1 3, 0, 0}?{YESNO 0}
+
+[1] 044fde919d
+Bill: Eu sabia que você não ia me\ndecepcionar! Você é demais!\fCerto, conto com você. Cuide bem dele!\r
+
+[2] c99f3ba1f5
+{STRVAR_1 3, 0, 0} recebeu o EEVEE!
+
+[3] bcca41d29a
+Bill: O Professor Elm disse que\nEEVEE pode evoluir para sete\fPokémon diferentes!
+
+[4] 301e9352d0
+Opa, espere. Você não pode levar\nmais Pokémon.
+
+[5] a02d92a4cb
+Ah… E agora, o que eu faço?
+
+[6] 125cb252a0
+Bill: Eu fazia experiências para\ntransferir coisas.\rO GTS e a Nintendo Wi-Fi Connection\nse inspiraram na minha máquina\fde transferência!
+
+[7] c23a32d2b5
+Quer dar um apelido ao EEVEE\nque recebeu?{YESNO 0}
+
+[9] 173deb8538
+Ah, você coleciona Pokémon? Meu filho,\nBill, entende tudo disso.\rEle acabou de ser chamado ao Centro\nPokémon da Cidade de Ecruteak.
+
+[10] e92e1272df
+Aconteça o que acontecer, fico feliz em\nver o meu filho.
+
+[11] 815801d4e9
+Meu irmão mais velho, Bill, criou o\nSistema de Armazenamento de Pokémon.
+
+[12] 9ebee8d57b
+Você treina Pokémon?\rTenho um telefone útil para você.{YESNO 0}
+
+[13] 3e07f6d9fc
+{STRVAR_1 3, 0, 0} registrou o Bill\nno Pokégear!
+
+[14] efd0b577a3
+Meu irmão criou o Sistema de\nArmazenamento de Pokémon.\rEu ia dar o número do Bill a você…
+
+[15] 22de5fe006
+Se você ligar para o meu irmão, ele\nconta como estão as Caixas do PC onde\fvocê guarda os Pokémon!

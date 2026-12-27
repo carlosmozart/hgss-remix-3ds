@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 1265eeb503
+Trilha de Gelo\rCuidado para não escorregar, cair e\nvirar picolé no gelo.
+
+[1] 5ed77be903
+Rota 44\nBlackthorn a leste

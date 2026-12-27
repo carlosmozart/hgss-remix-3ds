@@ -1,0 +1,25 @@
+[0] Bravo!|Acaba de chegar um jovem talento que vai começar a jornada da arqueologia!
+[1] O quê? Só está de visita? Ah, entendi... Eu me animei à toa.
+[2] Minha equipe aqui no Centro de Pesquisa das Ruínas é excelente. A pesquisa avança bem sem nenhum esforço meu.|Se tiver alguma dúvida, fale com o pessoal!
+[3] Com a sua ajuda, desvendei boa parte do mistério dos UNOWN!|Obrigado, muito obrigado. E obrigado de novo!
+[4] As ruínas têm uns 1.500 anos. É tudo o que sabemos delas.|Mas ninguém sabe por que foram construídas... nem por quem.
+[5] Uau, você capturou um UNOWN? Que maravilha!|Pensando bem... Por que será que os UNOWN começaram a aparecer de repente?
+[6] Você precisa ouvir isto! É uma grande descoberta!|Foi você quem resolveu o quebra-cabeça do painel de pedra e fez os UNOWN aparecerem.|Aquelas placas são a chave para despertar os UNOWN!|Mas... Por que alguém faria uma chave dessas?
+[7] Você precisa ouvir isto! É uma grande descoberta!|Quem liga o rádio nas ruínas recebe ondas misteriosas!|É a prova de que os UNOWN conversam entre si por ondas de rádio!
+[8] Você precisa ouvir isto! É uma grande descoberta!|Existem tantos UNOWN quantas são as letras do alfabeto!|Já confirmamos 26 formas. Que tal colecionar todas?
+[9] Gostou do Relatório UNOWN que dei a você?|Ele registra cada UNOWN que você captura. É bem útil!
+[10] Você precisa ouvir isto! É uma grande descoberta!|Descobrimos que os UNOWN seguem uma ordem! Deixe-me ver o seu relatório.
+[11] Pronto! Pus os UNOWN na ordem certa! Talvez agora dê para saber mais sobre eles.
+[12] O quê? Você achou uma sala com símbolos de UNOWN? É uma grande descoberta!|Vamos estudar tudo agora mesmo.
+[13] Você precisa ouvir isto! É uma grande descoberta!|Achamos dois símbolos novos de UNOWN!|Isso quer dizer que... Deve haver mais dois tipos de UNOWN em algum lugar...
+[14] Você precisa ouvir isto! Estamos descobrindo cada vez mais sobre os símbolos do chão!|...Parece que os UNOWN viviam nas ruínas com um clã de humanos.|Acredita-se que esse clã fez as estátuas de Pokémon do subterrâneo.|Os UNOWN se assustavam fácil e não saíam de lá.|Quando mais e mais gente apareceu perto das ruínas, o clã, que queria viver em paz com os UNOWN, acabou indo embora...|Graças à nossa pesquisa e à sua ajuda, desvendamos muito desse mistério!|Claro que ainda há muita coisa que não sabemos.|A arqueologia nunca termina.
+[15] Se eu descobrir mais alguma coisa, aviso você.
+[16] {P} abriu o Relatório UNOWN e fez anotações!
+[17] Graças à nossa pesquisa e à sua ajuda, desvendamos muito desse mistério!|Claro que ainda há muita coisa que não sabemos.|A arqueologia nunca termina.
+[18] Há desenhos estranhos nas paredes das ruínas.|Eles devem ser a chave para desvendar o mistério deste lugar.
+[19] O Pokémon estranho que você viu nas ruínas?|Ele se parece muito com os desenhos das paredes de lá.|Hmm...|Então deve haver muitos tipos diferentes deles...
+[20] Hã? Parece que eu não faço nada?|Ora! Pode não parecer, mas quem criou o Relatório UNOWN fui eu!
+[21] Exploração das Ruínas de Alph//Ano 10
+[22] Pokémon misterioso//Nome: UNOWN|Total de 26 tipos encontrados.
+[23] Ruínas de Alph//Relatório de Pesquisa|Dedico este relatório ao Professor Silktree, fundador do Centro de Pesquisa...
+[24] Há muitos livros de estudo.|“Mistérios dos Antigos” “Manual do Decifrador” “O Desgaste das Ruínas”

@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] cc4e8edadd
+{STRVAR_1 3, 0, 0}: Espere aí!\rO que eu disse antes era para enganar\nvocê. Achei que, indo atrás de você, eu\fchegaria ao Lance.\rBom, ele não apareceu. …Não importa.\rEu ia derrotar você depois do Lance.\nMas, já que está aqui, vou acertar as\fcontas agora!\r
+
+[1] 886a4746c4
+{STRVAR_1 3, 0, 0}: …Eu não entendo.\rSerá verdade o que aquele tal de\nLance disse? Que eu não trato bem\fos Pokémon?\rAmor…\rConfiança…\rÉ isso mesmo que me falta? É isso que\nnão me deixa vencer?\rEu… Eu não entendo. Mas não vai acabar\naqui. Não agora. Não por causa disso.\rNão vou desistir do sonho de ser o\nmelhor Treinador Pokémon do mundo!\r

@@ -1,0 +1,61 @@
+#! nomes dialogo
+
+[0] 4e55a0034f
+Floresta Ilex à frente\nEntre pelo portão.
+
+[1] 0b3765b5a1
+{STRVAR_1 3, 0, 0}: …Me diga uma coisa.\rÉ verdade que a Equipe Rocket voltou?\rO quê? Você acabou com eles? Rá! Pare\nde mentir.\rÉ sério? Então vamos ver se você é\nforte mesmo.\r
+
+[2] 4a503ca916
+{STRVAR_1 3, 0, 0}: Eu odeio os fracos.\rPokémon, Treinadores. Não importa quem\nou o quê.\rOdeio ver gente assim por perto. Isso\nvale para a Equipe Rocket também.\rEm bando, eles se acham grandes\ne valentes.\rMas, sozinhos, são uns fracos. Odeio\ntodos eles.\rNão fique no meu caminho.\nSe atrapalhar, não vou abrir exceção\fpara você.\r
+
+[3] 312c4e6a85
+Não tem nada acontecendo. É perigoso\nentrar aí, então fico de guarda para\fninguém entrar sem querer.\rNão sou um bom samaritano?
+
+[4] a1951f7762
+Conhece a Cauda de SLOWPOKE?\nOuvi dizer que é uma delícia!\rNão é bom saber disso?
+
+[5] 845cc0c5ea
+Os SLOWPOKE sumiram da cidade…\rOuvi dizer que estão vendendo a cauda\ndeles por aí.
+
+[6] ca2151e00f
+Os SLOWPOKE voltaram.\rDo jeito que eles são, podiam estar só\ndescansando em algum lugar.
+
+[7] b5b16e8ce5
+Você veio pedir umas Poké Bolas ao\nKurt? Muita gente vem para isso.
+
+[8] 6c34287332
+Passando por Azalea, você chega à\nFloresta Ilex.\rMas essas árvores fininhas não deixam\nninguém passar.\rOs Pokémon do carvoeiro conseguem\ncortar árvores.
+
+[9] 7c9bf8bf61
+SLOWPOKE: …\r…\r
+
+[10] cb0434ce45
+…Uááá?
+
+[11] 4e411ca565
+Azalea\nVivendo Feliz com os Pokémon
+
+[12] b742b633e3
+Casa do Kurt\rO Teimoso Criador de Poké Bolas que Só\nPensa em Bolotas
+
+[13] 571ec52a52
+Ginásio Pokémon de Azalea\nLíder: Bugsy\rA Enciclopédia Ambulante de\nPokémon Insetos
+
+[14] 88c7972621
+Poço dos SLOWPOKE\nTambém chamado de Poço da Chuva\rO povo daqui acredita que o bocejo de\num SLOWPOKE chama a chuva.\rHá registros de que um bocejo deles\nacabou com uma seca há 400 anos.
+
+[15] 8a936db6d1
+Forno de Carvão\rNossos FARFETCH’D buscam os galhos\npara fazer o carvão!
+
+[16] 3f72c8b2c6
+Quem é você? Não conhece a gente?\rNós somos… a Equipe Rocket!\r…O quê? Que acabamos faz tempo?\rAh, dá um tempo! Nós não acabamos!\rBom, na verdade, acabamos.\nMas voltamos para realizar a ambição\fdo Giovanni.\rChega de papo.\nCale a boca e suma daqui!\r
+
+[17] b02d30bcce
+{SIZE 200}Tum!{SIZE 100}\r
+
+[18] 3eaf5a0e97
+Nesta cidade, temos um valentão\nchamado Kurt. Ele deve dar um\fjeito nisso…
+
+[19] f52d6fbf01
+Eu sabia que podíamos contar com\no Kurt!

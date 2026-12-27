@@ -1,0 +1,14 @@
+[0] Hã?|Você está ouvindo um vento nesta sala? É... só eu assobiando.|Chega disso. Que tal comprar alguma coisa?
+[1] Argh... Você achou a escada secreta...|Como conseguiu? Eu achava que ela estava bem disfarçada...
+[2] He, he! A experiência foi um sucesso.|Os MAGIKARP não valem nada, mas os GYARADOS rendem uma fortuna.
+[3] Urgh...|Os Pokémon do tipo Dragão daquele cara são duros na queda...
+[4] Lance: DRAGONITE, Hiper-raio.
+[5,6] Por que demorou tanto, {P}?|É como eu pensava: aquele estranho sinal de rádio vem daqui.
+[7] A escada fica bem aqui.
+[8,9] Lance: {P}, é melhor a gente se separar para vasculhar o lugar. Eu vou na frente.
+[10] Fiu... fiu...|Esse barulho incomoda você? Sou eu. A minha dentadura não encaixa direito, e o vão faz esse som.|Chega disso. Que tal comprar alguma coisa?
+[11] O rádio está ligado.|O programa de variedades está transmitindo A Patrulha de Busca Pokémon!
+[12] O rádio está ligado.|O programa de variedades está transmitindo A Minissérie do Rádio!
+[13] O rádio está ligado.|O programa de variedades está transmitindo Senha da Buena!
+[14] A Equipe Rocket está anunciando a sua volta no rádio!
+[15] Você ouve algo estranho...!

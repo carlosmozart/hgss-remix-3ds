@@ -1,0 +1,208 @@
+#! nomes dialogo tela=100
+
+[0] 3d6de0a4e5
+Rádio é bom, sabe?\rMúsica legal e informações sobre\nPokémon… Notícias surpreendentes e\fdramas emocionantes… Tem de tudo!\rSó faltam as imagens.\r……………… Ops, isso se chama TV!
+
+[1] 2d7adc0277
+As canções de ninar do rádio dão sono\nnos Pokémon selvagens.\rPor isso, quase não aparecem\nPokémon na grama alta quando elas\festão tocando.
+
+[2] e41fcca68f
+Por que eles iam querer tomar a Torre\nde Rádio?
+
+[3] 0dc73e2017
+JIGGLYPUFF: Jiggly…
+
+[4] d3c346db3c
+Desculpe. Daqui para a frente, só\npessoal autorizado.\rAntes não era assim. Tem alguma coisa\nerrada com o Diretor…
+
+[5] 5a16778a09
+Pode olhar tudo à vontade. O Diretor\nvoltou a ser gentil como antes.
+
+[6] a74d0ed3b1
+1º andar - Vendas
+
+[7] 60f69511d8
+Conversa Pokémon com o Professor Oak\nO Maior Sucesso do Rádio!
+
+[8] 8381930db3
+1º andar - Estúdio 2
+
+[9] c680c00003
+Buena: Hã? A senha de hoje?\rSOCORRO, é claro!
+
+[10] 4dba683314
+Buena: Oi! Eu sou a Buena!\rConhece o programa de rádio Senha\nda Buena?\rSe me disser a senha do programa, você\nganha pontos.\rJunte pontos e troque por ótimos\nprêmios com aquela moça simpática ali!\rAqui está! É o seu próprio cartão\nde pontos!\r
+
+[11] 25188c2544
+Buena: Obrigada por ouvir o programa\ntodo dia!\r
+
+[12] 8bbbda7ab9
+Buena: {STRVAR_1 3, 0, 0}! Obrigada por ouvir o\nmeu programa!\r
+
+[13] 36e78e33ca
+Buena: {STRVAR_1 3, 0, 0}! Obrigada por ouvir o\nmeu programa!\r
+
+[14] 1fca1a5aff
+Buena: Você se lembra da senha\nde hoje?{YESNO 0}
+
+[15] 3781278be7
+Buena: Oh, uau! Obrigada! Como é o seu\nnome mesmo?\r…{STRVAR_1 3, 0, 0}!\rVamos, {STRVAR_1 3, 0, 0}.\nParticipe do programa.\r
+
+[16] 3781278be7
+Buena: Oh, uau! Obrigada! Como é o seu\nnome mesmo?\r…{STRVAR_1 3, 0, 0}!\rVamos, {STRVAR_1 3, 0, 0}.\nParticipe do programa.\r
+
+[17] c5bca8baa5
+Buena: Valeu, {STRVAR_1 3, 0, 0}!\rVenha participar do programa,\ncomo sempre!\r
+
+[18] c5bca8baa5
+Buena: Valeu, {STRVAR_1 3, 0, 0}!\rVenha participar do programa,\ncomo sempre!\r
+
+[19] d9f57e585f
+Buena: Volte depois de ouvir o meu\nprograma, tá? Até mais!
+
+[20] 67adf08042
+Buena: Todo mundo pronto?\rQuero ouvir {STRVAR_1 3, 0, 0} dizer bem alto a\nsenha de hoje!\r
+
+[21] 67adf08042
+Buena: Todo mundo pronto?\rQuero ouvir {STRVAR_1 3, 0, 0} dizer bem alto a\nsenha de hoje!\r
+
+[22] 141b6f89ed
+Buena: Eba! Está certa!\rVocê ouviu mesmo! Que alegria! Ganhou\num ponto! Parabéns!\r
+
+[23] c212b6b227
+Buena: Ah… Não é essa… Você esqueceu\na senha?
+
+[24] a8508bae2d
+Buena: Oh! Hoje o seu Cartão Azul\nchegou a 30 pontos! Que demais!\rHmm… Você vem aqui tantas vezes,\n{STRVAR_1 3, 0, 0}, que merece algo especial!\rQue tal ficar com o meu telefone?\r
+
+[25] a8508bae2d
+Buena: Oh! Hoje o seu Cartão Azul\nchegou a 30 pontos! Que demais!\rHmm… Você vem aqui tantas vezes,\n{STRVAR_1 3, 0, 0}, que merece algo especial!\rQue tal ficar com o meu telefone?\r
+
+[26] 1e1dec3d05
+{STRVAR_1 3, 0, 0} registrou a Buena\nno Pokégear!\r
+
+[27] c41fb8ee18
+Buena: Vou esperar a sua ligação!\r
+
+[28] e2fa843e3a
+Buena: Ouça o meu programa de senhas!
+
+[29] 02e4360762
+Buena: Desculpe… É só uma chance\npor dia.\rVolte amanhã para tentar de novo!
+
+[30] 2e1ba72954
+Buena: Sua Bolsa está cheia!
+
+[32] f8fc3f9b13
+Buena: Ouça o meu programa de\nnovo amanhã!\r
+
+[33] c217373c18
+Junte pontos no Cartão Azul e ganhe\nótimos prêmios!
+
+[34] d1db8225c2
+Seu Cartão Azul agora tem {STRVAR_1 51, 0, 0} pontos.
+
+[35] b3efa3cfc3
+Parabéns!\rAgora você tem {STRVAR_1 51, 0, 0} pontos. O prêmio é:\n{STRVAR_1 8, 1, 0}! Aqui está!\r
+
+[36] 7be232ceaa
+Seu Cartão Azul chegou ao máximo de\npontos. Vou lhe dar um novo!\r
+
+[37] 2a699666ea
+Você recebeu um novo Cartão Azul!
+
+[38] 5ce0060d52
+Participe do programa outra vez!\r
+
+[39] d91a93c30a
+Alguém precisa dar uma surra nessa\nEquipe Rocket malvada!\fComo há três anos!
+
+[40] 94bd91a313
+CYNDAQUIL
+
+[41] a2df248a8b
+TOTODILE
+
+[42] f7e405788a
+CHIKORITA
+
+[43] 5f4632af95
+Poção
+
+[44] 742e618590
+Antídoto
+
+[45] 0e5b58a885
+Cura Paral.
+
+[46] 62915d8367
+Poké Bola
+
+[47] 27a44a962c
+Grande Bola
+
+[48] f67fe6beb1
+Ultra Bola
+
+[49] 25e4c4111b
+PIKACHU
+
+[50] d72281d131
+RATTATA
+
+[51] c0c7402009
+GEODUDE
+
+[52] 1a0b2a0a09
+HOOTHOOT
+
+[53] 1e231851be
+SPINARAK
+
+[54] 98a9384d7b
+DROWZEE
+
+[55] c1656ce66a
+New Bark
+
+[56] 6807d2368f
+Cherrygrove
+
+[57] 70772ad3b0
+Azalea
+
+[58] 78fe22aa85
+Pokémon Inseto
+
+[59] 643b134a44
+Pokémon Pássaro
+
+[60] fc5eb1e78f
+Pokémon Planta
+
+[61] 13b10e8c1a
+Investida
+
+[62] 03032b1066
+Rosnado
+
+[63] e592e97553
+Tapa de Lama
+
+[64] 0d4d626e06
+Ataque X
+
+[65] 408349b377
+Defesa X
+
+[66] 2085dd8216
+Velocidade X
+
+[67] d4e6c6aa4f
+Conversa Pokémon
+
+[68] 7e2c960a8b
+Música Pokémon
+
+[69] 3641f6e3f1
+Senha da Buena

@@ -1,0 +1,7 @@
+[0,1] Está vendo o item ali?|Fui eu que deixei cair, mas não consigo ir até lá pegar.|Por quê?|Andar no gelo congela os pés!|Meus sapatos estão tão gastos que nem têm mais sola!
+[2] O item que você pegou ali... era uma MO, não era?|Fui eu que deixei cair... mas quero que fique com você. Afinal, você teve o trabalho de pegar, né?|Ela contém Cachoeira. Divirta-se subindo cachoeiras!|Eu?|Ainda preciso de sapatos novos antes de aproveitar as cachoeiras.
+[3] Ora, ora... É você, {P}? Que surpresa encontrar você aqui!|Para dizer a verdade... as minhas sandálias congelaram no gelo, e não consigo sair daqui.|Ou seja: estou plantada no chão, congeladinha.|Hi, hi.|Bem, não é para rir. Você pode dar a volta e empurrar as minhas costas?
+[4] Ora, ora... É você, {P}? Que surpresa encontrar você aqui!|Para dizer a verdade... as minhas sandálias congelaram no gelo, e não consigo sair daqui.|Ou seja: estou plantada no chão, congeladinha.|Hi, hi.|Bem, não é para rir. Você pode empurrar as minhas costas?
+[5] {SIZE 200}EMPURRA!{SIZE 100}
+[6] Que maldade. Você vai me empurrar, não vai?
+[7] Quanta bondade a sua.|Muito obrigada!

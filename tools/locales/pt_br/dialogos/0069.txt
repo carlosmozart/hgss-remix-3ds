@@ -1,0 +1,9 @@
+[0] Ahã, estão me ouvindo?|...Aqui é o Diretor.|Decidimos transmitir programas maravilhosos em louvor à Equipe Rocket!|Não quero ouvir reclamações. Façam direito o trabalho de...
+[1] Opa! Estou ocupado fingindo ser o... Quem é você?
+[2] ...Ah, não. Você de novo, {P}?
+[3] Petrel: Não, não, não! Eu fingia ser o Diretor para a região inteira apoiar a Equipe Rocket!|Desta vez, não vou me segurar! Mostre tudo o que você tem!
+[4] Petrel: Escute bem.|Escondemos o Diretor de verdade no depósito subterrâneo.|Fica lá no fundo do Túnel Goldenrod.|Eu sou um cara legal. Vou lhe dar a Chave do Porão, que abre o caminho para o depósito. Leve e agradeça!
+[5] Petrel: Escondemos o Diretor no depósito subterrâneo.|Fica lá no fundo do Túnel Goldenrod.|Ha, ha, ha... Duvido que uma criança consiga chegar lá.
+[6] Diretor: Olá, é você! Sabe, eu amo Pokémon.|Construí esta Torre de Rádio só para mostrar o meu amor pelos Pokémon.|Seria bom se as pessoas gostassem dos nossos programas.
+[7] 4º andar - Sala do Diretor
+[8] Suba para o Mirante

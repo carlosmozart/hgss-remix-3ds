@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] c1aaf1f3b1
+Eu-eu-eu não tenho paciência nenhuma!\rNa batalha, uso a Velocidade X para\nacelerar os meus Pokémon.
+
+[1] 394d3d1bee
+Minha nossa… A Equipe Rocket já\nchegou aqui!
+
+[2] bb7434447d
+Ei! Você usa o Especial X nas batalhas?\rÉ incrível.\nAumenta muito o Ataque Especial!
+
+[3] f9a2f60bd8
+Nunca pensei nisso, mas a Equipe Rocket\ntambém faz compras…
+
+[4] 209663c725
+Para Quem Busca a Vitória\n2º andar - Coleção de Batalha

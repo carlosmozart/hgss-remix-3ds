@@ -1,0 +1,11 @@
+[0] Hum? Isso é uma Pokédex, não é? Posso ver?|Existem tantos tipos de Pokémon. Hum? O que é isto?|Que Pokémon é este? Parece a escrita estranha das paredes das ruínas.|Se aqueles desenhos forem mesmo Pokémon, deve haver muitos outros.|Já sei! Vou melhorar a sua Pokédex. Venha comigo.
+[1] Ai!
+[2] Você está bem? Eu estava com pressa e... Desculpe, machuquei você?
+[3] Não pode ser! Será um Pokémon de Sinnoh... O tal ARCEUS...?
+[4] Ah, será...? Será que ARCEUS está causando tudo isso...?|Não consigo pensar em outra explicação...
+[5] Será que ARCEUS é a chave do mistério dos UNOWN e das Ruínas de Alph...?
+[6] Você pode ir às Ruínas de Alph comigo? Por favor! Você precisa ir!|Estou tremendo de emoção. Acho que algo está para acontecer!
+[7] Ruínas de Alph|Quem se interessa por arqueologia é sempre bem-vindo.
+[8] Ruínas de Alph|Explore as ruínas à vontade e fique especialista em fósseis!
+[9] Centro de Pesquisa das Ruínas
+[10] Este é um salão misterioso. Cuidado onde pisa.

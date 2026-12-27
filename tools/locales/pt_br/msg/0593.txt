@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] 8244c43e9b
+As moças desta loja tratam com\nrespeito até criança como eu.\rIsso é que é profissionalismo!
+
+[1] fcb12650c3
+As moças desta loja nunca mudam\nde atitude.\rPode ser cliente antigo ou alguém da\nEquipe Rocket.\rIsso é que é profissionalismo!
+
+[2] cc86db5b4e
+Só pela loja de departamentos já se vê\nque Goldenrod é uma cidade grande.\rNenhum outro lugar tem\ntanta variedade.
+
+[3] 43c43ad879
+É melhor me ouvir.\rSaia já dessa tal de Equipe Rocket!
+
+[4] dc37774252
+Ganhei meu ABRA no Salão de Jogos.\nAgora ele é o meu melhor parceiro.
+
+[5] f2f5b56cd4
+Ah, a Equipe Rocket! Por favor, não\nleve o meu ABRA!
+
+[6] f6a8fe2fb1
+Seu Companheiro de Viagem\n1º andar - Mercado do Treinador

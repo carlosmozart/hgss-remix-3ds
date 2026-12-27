@@ -1,0 +1,5 @@
+[0] O quê? Cheguei antes de todo mundo!|Logo vai haver uma Fronteira de Batalha depois daqui.|Estou na fila para entrar primeiro. Não durmo há dias.|Se quiser entrar em segundo, vá para a fila!
+[1] Zzz... ...|Ele está em pé... mas dormindo!
+[2] Zzz... Zzz... ...|Parece que ele não vai acordar tão cedo!
+[3] Esta é a entrada da Fronteira de Batalha. Não faça fila aqui.
+[4] A Fronteira de Batalha está aberta!|Pode entrar.

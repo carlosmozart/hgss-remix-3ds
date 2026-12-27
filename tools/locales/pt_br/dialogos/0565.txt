@@ -1,0 +1,2 @@
+[0] O número de Insígnias mostra a força de quem treina Pokémon.|Quanto mais Insígnias você tiver, melhores serão os itens nas lojas!
+[1] A Grande Bola é melhor que a Poké Bola para capturar Pokémon.|Mas as do Kurt, às vezes, são melhores ainda.

@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] ad90b02476
+Já conheceu o maníaco desta cidade?\rEle vive se gabando dos seus\nPokémon raros.
+
+[1] c7ea32ff6b
+A gente não resiste a exibir os Pokémon\nque tem, não acha?\rEu adoraria mostrar os meus a um amigo\nque mora em Violet…
+
+[2] 52da60af3b
+Os Pokémon deste Ginásio são todos\nbrutos e fortes.\rEles acabariam comigo em um segundo.\nVou lhe dar um conselho.\rO Líder do Ginásio usa Pokémon do\ntipo Lutador.\rTente confundir todos eles com Pokémon\ndo tipo Psíquico.\rOu simplesmente vença antes que\nmostrem a força que têm.\rA propósito, Chuck, o Líder, vive\ntreinando na cachoeira.\rEle só vai ouvir você se der um jeito de\nparar a água.
+
+[3] 8739800e64
+{STRVAR_1 3, 0, 0}! Você venceu, né? Está na\nsua cara.
+
+[4] ee41f70f98
+Hã? Será que… você só tem um Pokémon?\rDeve ser difícil. …\rJá sei! Vou lhe dar um TENTACOOL!\rCapturei alguns a mais. Eu ia soltar\neste, então leve. Pode pegar!\r
+
+[5] 952c42f200
+{STRVAR_1 3, 0, 0} recebeu o TENTACOOL!
+
+[6] c82a41fd4b
+Quer dar um apelido ao TENTACOOL?{YESNO 0}

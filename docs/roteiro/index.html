@@ -97,10 +97,10 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 <script>
 /* DADOS: esta é a parte que muda. Tarefa = [estado, texto, nota]; f feito, a em andamento, p pendente, v depende do autor. */
 const DATA='27/12/2026';
-const AGORA='O começo da história está em português: abertura do Professor Oak, New Bark, Cherrygrove, Violet, as rotas entre elas, a Torre Sprout e o Ginásio do Falkner.';
-const DEPOIS='Seguir para Azalea e Goldenrod ou para o Pokégear.';
+const AGORA='Os oito Ginásios de Johto estão em português: a história vai do começo até Blackthorn, com o Lago da Fúria, o esconderijo da Equipe Rocket, a Trilha de Gelo e a Toca do Dragão.';
+const DEPOIS='Seguir para a Liga Pokémon ou para o Pokégear.';
 const VOCE='Escolher a próxima parte da tradução e as funções das hackroms Recharged. O teste no New 3DS fica para a campanha do zero.';
-const TEXTOS=[12267,43730];
+const TEXTOS=[14853,43730];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
 ['f','Começar por SoulSilver (US)','HeartGold fica na fase 10'],['f','Usar o port nativo de New 3DS como base'],['f','Escolher as mudanças do jogo','Você decidiu uma a uma, em docs/MUDANCAS.md'],['v','Caixa dos termos','Sugestão: “Poção”, “Rota 29”, como no HGSS'],['v','Nome do projeto'],['v','Contato com o autor do port','Sugestão: propor cedo o suporte a idiomas']]},
@@ -115,7 +115,7 @@ const FASES=[
 {n:'Menus e batalha',x:570,y:290,pr:'nenhuma tela comum mostrar inglês nem texto cortado',t:[
 ['f','Menu principal, opções, menu Start e salvar'],['f','Bolsa e equipe'],['f','Resumo, PC, Cartas e loja'],['f','Mensagens da batalha'],['p','Ver em jogo: treinador, dupla, subida de nível e evolução'],['p','Pokégear: telefone, rádio, mapa e cartões'],['f','Pokédex: botões, busca, ordem e listas','Botões e títulos em imagem são redesenhados a partir da sua ROM'],['p','Pokéathlon, Frontier, Voltorb Flip, Concurso e Safári'],['p','Pokéwalker, GTS, Mystery Gift e Union Room'],['p','Fala Fácil, com a ordem alfabética'],['p','Batalha por conexão e gravações'],['p','Gráficos com palavras: YES e NO, tipos, títulos e logo'],['p','Teclado de nomes com acentos']]},
 {n:'Diálogos',x:655,y:370,pr:'os oito blocos tiverem sido jogados em português',t:[
-['f','1. New Bark a Violet','Telefonemas ficam para a etapa do Pokégear; revisar na sua campanha'],['p','2. Azalea e Goldenrod'],['p','3. Ecruteak, Olivine e Cianwood'],['p','4. Mahogany e Blackthorn'],['p','5. Liga Pokémon'],['p','6. Kanto'],['p','7. Safári, Pokéathlon e Battle Frontier'],['p','8. Eventos'],['p','Treinadores','1.717 textos'],['p','Telefone, rádio e Pokémon que segue o jogador'],['p','Textos comuns: placas, objetos e Centro Pokémon']]},
+['f','1. New Bark a Violet','Telefonemas ficam para a etapa do Pokégear; revisar na sua campanha'],['f','2. Azalea e Goldenrod','Telefonemas ficam para a etapa do Pokégear; revisar na sua campanha'],['f','3. Ecruteak, Olivine e Cianwood','Telefonemas ficam para a etapa do Pokégear; revisar na sua campanha'],['f','4. Mahogany e Blackthorn','Telefonemas ficam para a etapa do Pokégear; revisar na sua campanha'],['p','5. Liga Pokémon'],['p','6. Kanto'],['p','7. Safári, Pokéathlon e Battle Frontier'],['p','8. Eventos'],['p','Treinadores','1.717 textos'],['p','Telefone, rádio e Pokémon que segue o jogador'],['p','Textos comuns: placas, objetos e Centro Pokémon']]},
 {n:'Interface do port',x:708,y:482,pr:'a tela de baixo e as configurações estiverem em português',t:[
 ['p','Função de texto com inglês e português'],['p','Configurações: abas, linhas e descrições'],['p','Painel da tela de toque'],['p','Dados de batalha, captura e dano'],['p','Mapa de encontros e DexNav'],['p','Abertura, avisos e mensagens de erro']]},
 {n:'Bugs do original',x:825,y:405,pr:'cada erro conhecido estiver corrigido ou com um motivo para ficar',t:[
@@ -134,6 +134,9 @@ const DECISOES=[
 ['Caixa dos termos','“Poção” e “Rota 29”, como no HGSS, ou maiúsculas, como no Emerald.'],
 ['Autor do port','Propor ou não o suporte a idiomas para o projeto original.']];
 const DIARIO=[
+['27/12/2026','Diálogos de Mahogany a Blackthorn em português, com o Lago da Fúria, o esconderijo da Equipe Rocket, as rotas 42 a 45, a Trilha de Gelo, a Toca do Dragão e os treinadores. O Guru da Pesca mede o MAGIKARP em centímetros. Vistos no emulador só a loja de Mahogany, a casa dos golpes e a placa do Guru.'],
+['27/12/2026','Diálogos de Ecruteak a Cianwood em português, com as rotas 36 a 41, 47 e 48, o Parque Nacional, as torres, o Farol, as Ilhas Redemoinho e os treinadores. Vistos no emulador só a Fazenda Moomoo, duas casas e a placa do Ginásio de Ecruteak.'],
+['27/12/2026','Diálogos de Azalea a Goldenrod em português, com as rotas 32 a 35, as Ruínas de Alph, a Torre de Rádio, as lojas e os treinadores. Salão de Jogos, casa do Kurt e uma placa de Azalea vistos no emulador.'],
 ['27/12/2026','Criado o repositório público hgss-remix-3ds, só com o que é do remix e com o guia para traduzir em outro PC.'],
 ['27/12/2026','Diálogos de New Bark a Violet em português, com a abertura do Oak, a mãe, os treinadores e os avisos do Centro Pokémon. Nomes conferidos no Bulbapedia, no projeto do Emerald e no AllGenWiki. New Bark, Violet e a abertura vistos em parte no emulador.'],
 ['27/12/2026','Corrigidos os restos de letras na busca da Pokédex. O defeito era do texto nítido do port, que devolvia letras da tela anterior.'],

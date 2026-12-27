@@ -1,0 +1,49 @@
+#! nomes dialogo
+
+[0] ae50f1ea90
+Hã?\rVocê está ouvindo um vento nesta sala?\nÉ… só eu assobiando.\rChega disso. Que tal comprar\nalguma coisa?{YESNO 0}
+
+[1] 2d97fe5ddb
+Argh… Você achou a escada secreta…\rComo conseguiu? Eu achava que ela\nestava bem disfarçada…
+
+[2] ad374e0a63
+He, he! A experiência foi um sucesso.\rOs MAGIKARP não valem nada, mas os\nGYARADOS rendem uma fortuna.
+
+[3] 759e44942e
+Urgh…\rOs Pokémon do tipo Dragão daquele cara\nsão duros na queda…
+
+[4] 89d00d8e95
+Lance: DRAGONITE, Hiper-raio.\r
+
+[5] cc3c25e4ad
+Por que demorou tanto, {STRVAR_1 3, 0, 0}?\rÉ como eu pensava: aquele estranho\nsinal de rádio vem daqui.\r
+
+[6] cc3c25e4ad
+Por que demorou tanto, {STRVAR_1 3, 0, 0}?\rÉ como eu pensava: aquele estranho\nsinal de rádio vem daqui.\r
+
+[7] b4d3dc6eb8
+A escada fica bem aqui.\r
+
+[8] 8ea6ebe209
+Lance: {STRVAR_1 3, 0, 0}, é melhor a gente se\nseparar para vasculhar o lugar. Eu vou\fna frente.\r
+
+[9] 8ea6ebe209
+Lance: {STRVAR_1 3, 0, 0}, é melhor a gente se\nseparar para vasculhar o lugar. Eu vou\fna frente.\r
+
+[10] c4d2d3b466
+Fiu… fiu…\rEsse barulho incomoda você? Sou eu.\nA minha dentadura não encaixa direito,\fe o vão faz esse som.\rChega disso.\nQue tal comprar alguma coisa?\r
+
+[11] 8cddeb43cf
+O rádio está ligado.\rO programa de variedades está\ntransmitindo A Patrulha de\fBusca Pokémon!
+
+[12] 1a75253815
+O rádio está ligado.\rO programa de variedades está\ntransmitindo A Minissérie do Rádio!
+
+[13] fe500da304
+O rádio está ligado.\rO programa de variedades está\ntransmitindo Senha da Buena!
+
+[14] 27b5b6f833
+A Equipe Rocket está anunciando a sua\nvolta no rádio!
+
+[15] 705dd6b97c
+Você ouve algo estranho…!

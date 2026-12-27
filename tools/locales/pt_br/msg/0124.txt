@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] 9546813307
+Há muito tempo, as Ilhas Redemoinho\neram uma só ilha grande.\rNaquela época, dois países brigavam\npor ela.\rLUGIA, o guardião da ilha, ficou\nfurioso, lançou raios que a partiram\fem quatro e sumiu nas profundezas da\fbacia da cachoeira…\rDeixo você passar se trouxer a Asa de\nPrata, que dizem ter caído de LUGIA.\rMas o verdadeiro desafio é saber se\nLUGIA vai aparecer diante de você.\rO que LUGIA tanto deseja é a confiança\ninvisível entre pessoas e Pokémon…\rOu alguém capaz de restaurar\nesse laço…
+
+[1] 8336cb2316
+LUGIA, o Pokémon da ilha, se escondeu\nnas profundezas da bacia da cachoeira,\fe ninguém mais o viu…\rSe alguém capaz de restaurar a\nconfiança profunda entre pessoas e\fPokémon viesse aqui com algo ligado a\fLUGIA, talvez ele aparecesse…
+
+[2] df0084fdbb
+Isso que você tem…!\r
+
+[3] e1db7a4cbf
+Você conseguiu… Por favor, siga\nem frente.\r
+
+[4] 267c598fc9
+Você conseguiu… Por favor, siga\nem frente.
+
+[5] e6d9dfa363
+A Asa de Prata só dá permissão para\ndescer a cachoeira.\rSe você não for alguém capaz de\nrestaurar a confiança entre pessoas e\fPokémon, LUGIA nunca vai aparecer…
+
+[6] 8f2d1b0947
+Hmmm.\rEntão foram você e o Sino!
+
+[7] 74bbdcb9dd
+Você tem um talento notável para a\nsua idade…

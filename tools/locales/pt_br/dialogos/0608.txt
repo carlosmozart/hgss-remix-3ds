@@ -1,0 +1,5 @@
+[0] Oi, estou procurando um Pokémon.|Se você tiver um KRABBY, troca pelo meu VOLTORB?
+[1] Legal! Obrigado!|Finalmente tenho um KRABBY!
+[2] Você não tem um KRABBY? Que pena, então.
+[3] Você também não tem?|Puxa, que decepção...
+[4] Oi! O KRABBY que você me deu está ótimo!

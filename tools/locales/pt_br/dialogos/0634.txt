@@ -1,0 +1,15 @@
+[0] DRAGONAIR é uma graça, mas não tenho nenhum. Você tem DRAGONAIR㊛?|Quer trocar pelo meu DODRIO?
+[1] Uau! Obrigada! Eu sempre quis um DRAGONAIR!
+[2] Isso não é DRAGONAIR㊛. Se conseguir um, troque comigo, por favor.
+[3] Não quer trocar? Ah, puxa...
+[4] Como vai o DODRIO que eu troquei com você?|O seu DRAGONAIR é tão fofo!
+[5] Oh? {V0, 0, 0}, o seu Pokémon...
+[6] Ele se esforçou muito, muito mesmo, não foi?|Como recompensa, dê a ele a Fita do Esforço.
+[7] {V3, 1, 0} recebeu a Fita do Esforço.
+[8] {V3, 1, 0} pôs a Fita do Esforço em {V0, 0, 0}.
+[9] Ele precisa se esforçar um pouco mais.|Se conseguir, vou dar uma coisa legal ao seu Pokémon.
+[10] Vejo que ele está se esforçando um pouco mais.|Mas ainda falta mais esforço!
+[11] Vejo que ele está se esforçando bastante.|Mas ainda falta só um pouco mais de esforço!
+[12] Vejo que ele está se esforçando muito.|Mas ainda falta um pouquinho de esforço!
+[13] Vejo que ele está se esforçando demais.|Está quase lá. Só mais um tiquinho de esforço e pronto!
+[14] Oh! A Fita do Esforço ficou ótima em {V0, 0, 0}!

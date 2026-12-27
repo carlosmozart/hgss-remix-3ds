@@ -1,0 +1,9 @@
+[0] ...|Você de novo?|Não precisa ficar em guarda. Não perco tempo com gente fraca como você.|Falando em gente fraca, a Líder do Ginásio desta cidade não está. Parece que foi cuidar de um Pokémon doente no Farol.|Hunf! Que peninha! Pokémon doente é para largar!|Pokémon que não batalha não vale nada!|Por que você não vai treinar no Farol?|Quem sabe assim você melhora um pouquinho!
+[1] As ruas escuras são perigosas à noite.|Mas, na escuridão total, o mar é mais traiçoeiro ainda!|Sem a luz do Farol como guia, nenhum navio pode navegar.
+[2] Isso aí é um Pokégear, né? Uau, que legal.
+[3] Uau, você tem um Pokémon! Que demais.
+[4] Ei, você que treina Pokémon! O mar é uma doçura!|Cante comigo! O mar é azul! O mar é salgado!
+[5] Olivine//O Porto da Brisa do Mar
+[6] Porto de Olivine//Píer do Navio Rápido
+[7] Ginásio Pokémon de Olivine//Líder: Jasmine|A Garota da Defesa de Aço
+[8] Farol de Olivine|Também conhecido como Farol Cintilante.

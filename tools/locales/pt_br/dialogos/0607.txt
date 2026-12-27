@@ -1,0 +1,9 @@
+[0] Quanto mais tempo você passa com os Pokémon, mais amigos eles ficam.
+[1] Eles brilham como uma luz forte, um farol que nos guia à noite...|Eles nos levam pela água nas costas quando não temos barco...|Os Pokémon nos ajudam em todo lugar. Não consigo imaginar a vida sem eles!
+[2] Tem uma pessoa na Cidade de Cianwood, do outro lado do mar.|Ouvi essa pessoa se gabar dos seus Pokémon raros.
+[3] ...Pronto! Terminei! Vai surpreender qualquer um!
+[4] Oh, você treina Pokémon?|Chegou bem na hora! Acabei de pôr a minha Cápsula na Poké Bola.|Quer batalhar e se encantar com a minha decoração?
+[5] Muito bem! Lá vou eu!
+[6] Com os Selos, você transforma as suas Poké Bolas em criações só suas.|Não é demais ter uma Poké Bola única no mundo inteiro? Experimente!|Ah, quando a Cápsula estiver pronta, lembre de pôr em uma Poké Bola!
+[7] Ah, é mesmo?|Se um dia quiser ver a minha Cápsula, fale comigo!
+[8] Agora quer ver a minha Cápsula?|Batalhe comigo, e eu mostro!

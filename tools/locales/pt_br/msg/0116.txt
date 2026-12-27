@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] d29f132484
+Lá embaixo, me chamaram para\numa batalha.\rA coisa é feia ali.\nÉ melhor tomar cuidado.
+
+[1] 65a2c38558
+Você parece tão gente boa. Como foi\nparar na Equipe Rocket…?
+
+[2] fc8ae86cd6
+A Equipe Rocket nunca para de\nincomodar, né?
+
+[3] a4b1991e69
+Há algumas lojas lá embaixo…\rMas também há Treinadores. Tenho medo\nde descer.
+
+[4] b82ba71eb0
+É… A Equipe Rocket também pode usar\no túnel.
+
+[5] 87357f5d75
+Todo mundo que trabalhava no túnel foi\nembora. Ninguém quer problemas com a\fEquipe Rocket.
+
+[6] 3e7ea8f34f
+Lyra: Oi, {STRVAR_1 3, 0, 0}. Você chegou na\nhora certa!\r
+
+[7] 54d471675c
+Lyra: Seguindo este túnel, você chega\nà Loja de Moda.\rLá, os seus Pokémon põem Acessórios,\nse arrumam e tiram fotos!\rA propósito, aqui está o Estojo\nde Moda!\rVocê disse que quer? Eu sabia!\rÉ um presente meu!\r
+
+[8] 8502158572
+Lyra: Guarde os Acessórios no Estojo\nde Moda, tá?\rPreciso ir. Até mais!\r
+
+[9] 76885c6f00
+Ethan: Oi, {STRVAR_1 3, 0, 0}. Você chegou na\nhora certa!\r
+
+[10] 468b24a8f0
+Ethan: Seguindo este túnel, você chega\nà Loja de Moda.\rLá, os seus Pokémon põem Acessórios,\nse arrumam e tiram fotos!\rA propósito, aqui está o Estojo\nde Moda!\rVocê disse que quer? Eu sabia!\rÉ um presente meu!\r
+
+[11] a4741f54b4
+Ethan: Guarde os Acessórios no Estojo\nde Moda, tá?\rPreciso ir. Até mais!\r

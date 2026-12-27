@@ -1,0 +1,4 @@
+[0] Oh, meu bem. Você está fazendo uma Pokédex?|Deve estar enfrentando Pokémon de todo tipo.|Que tal usar esta MT para variar?
+[2] É o golpe Insulto.|Com ele, por um tempo, o Pokémon atingido só pode usar golpes que causam dano ao seu Pokémon.
+[3] BUTTERFREE: Friii!
+[4] Você viu o santuário em homenagem ao protetor?|Esse protetor cuida da floresta através do tempo.|Acho que ele só pode ser um Pokémon do tipo Planta.

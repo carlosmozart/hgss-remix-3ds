@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] fb199c38da
+…\rVocê de novo?\rNão precisa ficar em guarda. Não perco\ntempo com gente fraca como você.\rFalando em gente fraca, a Líder do\nGinásio desta cidade não está. Parece\fque foi cuidar de um Pokémon doente\fno Farol.\rHunf! Que peninha! Pokémon doente é\npara largar!\rPokémon que não batalha não vale nada!\rPor que você não vai treinar no Farol?\rQuem sabe assim você melhora\num pouquinho!\r
+
+[1] 8dd58039f5
+As ruas escuras são perigosas à noite.\rMas, na escuridão total, o mar é mais\ntraiçoeiro ainda!\rSem a luz do Farol como guia, nenhum\nnavio pode navegar.
+
+[2] fd7b46c316
+Isso aí é um Pokégear, né?\nUau, que legal.
+
+[3] 8e376c13a2
+Uau, você tem um Pokémon! Que demais.
+
+[4] 53b49b7415
+Ei, você que treina Pokémon! O mar é\numa doçura!\rCante comigo! O mar é azul!\nO mar é salgado!
+
+[5] 0493e81368
+Olivine\nO Porto da Brisa do Mar
+
+[6] 3a02c6ceb3
+Porto de Olivine\nPíer do Navio Rápido
+
+[7] 726bc2bdb9
+Ginásio Pokémon de Olivine\nLíder: Jasmine\rA Garota da Defesa de Aço
+
+[8] e944dfd065
+Farol de Olivine\rTambém conhecido como Farol Cintilante.

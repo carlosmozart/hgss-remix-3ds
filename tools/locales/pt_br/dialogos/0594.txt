@@ -1,0 +1,5 @@
+[0] Eu-eu-eu não tenho paciência nenhuma!|Na batalha, uso a Velocidade X para acelerar os meus Pokémon.
+[1] Minha nossa... A Equipe Rocket já chegou aqui!
+[2] Ei! Você usa o Especial X nas batalhas?|É incrível. Aumenta muito o Ataque Especial!
+[3] Nunca pensei nisso, mas a Equipe Rocket também faz compras...
+[4] Para Quem Busca a Vitória//2º andar - Coleção de Batalha

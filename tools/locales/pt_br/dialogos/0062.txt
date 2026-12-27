@@ -1,0 +1,29 @@
+[0] Só um Pokémon pode passear com você em um Pokéwalker...|Não consigo decidir qual!
+[1] Não parece, mas estou carregando muitos Pokéwalkers! Eles fazem barulho quando ando.|Talvez dar um passeio não seja tão fácil quanto pensei...
+[2] Prestem atenção, por favor!|...Ops, preciso parar de pensar como professora o tempo todo.|Você deve treinar Pokémon.|Já que se esforça tanto, quero que fique com isto.
+[4] Deixe um Pokémon segurar essa Garra Rápida.|Às vezes, ele ataca primeiro na batalha.
+[5] É divertido andar com um Pokémon fora da Poké Bola, mas o Pokéwalker é outra história.
+[6] Minha mãe não suporta o meu Pokémon e não me deixa brincar com ele em casa. Mas tudo bem!|Posso deixá-lo no meu Pokéwalker. Assim, estamos sempre juntos!
+[7] Eu passeio no parque, mas nunca entro na grama.|Os Treinadores sempre querem batalhar...
+[8] PERSIAN: Fufushaa!
+[9] Puf, puf, puf...|Estou... quase... sem ar! Estou correndo para tentar carregar o Pokéwalker!
+[22] Parque Nacional//Um Lugar de Descanso para Todos
+[23] Que aviso é este?|Batalhe apenas na grama do parque.|Parque Nacional//Administração
+[24] Que aviso é este?|É proibido jogar bola. Poké Bolas são exceção.|Parque Nacional//Administração
+[42] Participe também do próximo Concurso de Captura de Insetos!
+[45] Don: Conseguir ou não o Pokémon certo é metade sorte.
+[48] Ed: O tamanho do Pokémon não é a única coisa que decide quem vence.
+[51] Abby: Me contaram que os Pokémon coloridos têm mais chance de vencer. Será que é verdade...?
+[54] William: Consegui o Pokémon que eu queria, então estou muito feliz.
+[57] Benny: Sabe de uma coisa? Outro dia, capturei um SCYTHER e mesmo assim não venci...
+[60] Barry: A chance de vencer é maior com um Pokémon de nível alto. Mas parece que não é só isso.
+[63] Cindy: Eu adoro Pokémon do tipo Inseto.|Será que estou me repetindo?
+[66] Josh: Alguém venceu o Concurso com um CATERPIE!
+[69] Samuel: Arrgh! Achei que a nota ia ser maior.
+[72] Kipp: Estudar muito os Pokémon do tipo Inseto não garante a vitória aqui.
+[84] Bugsy: Oi, {P}! Amanhã tem Concurso de Captura de Insetos!|Já venci muitas vezes, então não vou participar.|Mas você devia tentar. Tenho certeza de que pode vencer!
+[85] Bugsy: Oi, {P}! Amanhã tem Concurso de Captura de Insetos!|Já venci muitas vezes, então não vou participar.|Mas você devia tentar. Tenho certeza de que pode vencer!|A propósito, quer tirar uma foto comigo?
+[86] Bugsy: Certo! Vamos lá. Sorria!
+[87] Bugsy: Eba! Esta ficou boa!
+[88] Bugsy: Ah, entendi... Tudo bem. Não fiquei triste.
+[89] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

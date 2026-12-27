@@ -1,0 +1,6 @@
+[0] Kurt: Muito bem, {P}!|A Equipe Rocket se mandou.|Minhas costas também melhoraram. Vamos sair daqui.
+[1] Proton: Ora, o que temos aqui?|Dizem que sou o sujeito mais cruel e assustador da Equipe Rocket...|É melhor você não se meter nos nossos negócios!
+[2] Proton: Hunf... A Equipe Rocket acabou mesmo há três anos. Mas continuamos agindo às escondidas.|Um obstáculo tão pequeno não vai atrapalhar a nossa missão.|É bom ter muito medo do que vem por aí!
+[3] Um SLOWPOKE com a cauda cortada...|Hã? Ele tem uma Carta. Quer ler?
+[4] {P} leu a Carta.|Comporte-se e cuide da casa com o vovô e o SLOWPOKE.//Com amor, papai
+[5] Um SLOWPOKE com a cauda cortada...

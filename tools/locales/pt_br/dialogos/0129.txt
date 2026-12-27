@@ -1,0 +1,30 @@
+[0] Espere!
+[1] Clair: Sinto muito por isso. Tome, aceite como um pedido de desculpas.
+[3] Ela contém Pulso Dragão.|Bem, o Pulso Dragão é um tipo de... hã... deixa pra lá!|É algum tipo de energia enorme. Se você não quiser, não precisa aceitar.
+[4] Oh? Você não tem espaço para isto.|Vou voltar para o Ginásio. Abra espaço e vá me ver lá.
+[5] O que foi? Se você vai para a Liga Pokémon, volte à Cidade de New Bark e use Surfar pela Rota 27.|A sua cara... me diz que ainda há assuntos pendentes...|Ora, vamos!|Seja o que for que você tenha de enfrentar, não se atreva a desistir!|Se desistir, vou me sentir pior ainda por ter perdido para você! Dê tudo de si.
+[6] Santuário do Dragão|Um santuário em honra ao Pokémon Dragão que teria vivido na Toca do Dragão.
+[7] {R}: ...O quê? {P}?|É, estou treinando os meus Pokémon aqui. Pode rir de mim agora...|Mas é preciso. Os meus Pokémon ainda não estão prontos para vencer você. Não posso exigir demais deles agora.|Preciso de disciplina para chegar ao topo entre os Treinadores Pokémon...
+[8] {R}: ...|Ufa...|Aprenda a não ficar no meu caminho...
+[9] Clair: Ainda é cedo, e você já não tem nada para fazer?|Talvez eu tenha tempo para ouvir você. Se faz tanta questão, também podemos trocar telefones!
+[10] {P} registrou a Clair no Pokégear!
+[11] Clair: Se faz tanta questão, posso batalhar com você nas noites de sexta!
+[12] Clair: ...
+[13] Clair: Então você quer trocar telefones?
+[14] {R}: ...O quê? Veio rir do meu treinamento?|Hunf! Eu me dei ao trabalho de vir até aqui,|mas o Mestre não me diz nada e faz o maior mistério...|Então resolvi treinar os meus Pokémon aqui.
+[15,16] Lance: Oi, {P}! E... você. Nós nos vimos no esconderijo da Equipe Rocket.
+[17] {R}: Você! Onde se meteu esse tempo todo?|Desta vez, prepare-se para perder. Eu desafio você!
+[18] Lance: Calma. Eu estava com um pouco de pressa naquele dia.|Desculpe por aquilo. Mas... desafios são sempre bem-vindos!|Ei! Que tal uma Batalha em Dupla?
+[19] {R}: Hunf! Você não consegue me vencer sozinho, né?
+[20,21] Lance: Ora, vamos. Uma Batalha em Dupla não é nada mau. {P}, você fica do meu lado!
+[22] Clair: Pois bem, você aí! Quer formar dupla comigo?
+[23] {R}: Só pode ser brincadeira!|Com aquela ali da roupa esquisita? Que mico! Não dá para batalhar ao lado dela!
+[24] {P}! Venha para o meu lado! Vamos vencer o Lance juntos!
+[25,26] Lance: É como eu esperava. Vocês formam uma bela dupla...|Seguir sem ninguém é um jeito de chegar ao topo, com certeza...|Mas batalha Pokémon não é só isso. Se bem que acho que nem preciso lembrar vocês disso.|Até a próxima, {P}!
+[27] Clair: Com licença, preciso ir.|...{P}, foi uma batalha divertida.|Isso vale para você também, espertinho.
+[28] {R}: {P}...|Não era para ter sido assim... De qualquer forma, não desisti de vencer você!|Vou treinar os meus Pokémon e... o meu coração também.|Vou voltar como o seu maior desafio!
+[29] Clair: Você... está morrendo de vontade de tirar fotos comigo, hein?
+[30] Clair: Tudo pronto?
+[31] Clair: Saí ótima! Mais uma foto incrível.
+[32] Clair: Que pena.
+[33] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

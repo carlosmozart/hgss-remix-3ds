@@ -1,0 +1,55 @@
+#! nomes dialogo tela=40
+
+[0] caf5499501
+Por quê? Não é justo! Por que só tem\nfoto de Pokémon?\rPor que não tem foto de moças?\nIsso é discriminação!
+
+[1] d943df5fc6
+Uma coisa é subir a montanha para ver\na paisagem…\rMas espiar as Caixas do PC dos outros\nme dá uma alegria meio culpada.
+
+[2] af70050d15
+Sabe a minha Caixa do PC?\rEstá cheia de Pokémon que todo mundo\nquer, como…\r…Não, seria falta de modéstia dizer. Ia\nparecer que estou me gabando.\rSe quer mesmo saber, veja com os\npróprios olhos.
+
+[3] 9e7a4e4133
+Venho todo dia ver os Dados de Moda\ndos outros.\rPara mim, é o primeiro passo para\nter estilo!
+
+[4] 60acc1da6f
+Minha nossa! Que coisa!\nÉ quase um escândalo!
+
+[5] 309dcdb953
+Para combinar Pokémon e Acessórios,\ndá para tirar ideias olhando o que os\foutros fazem.
+
+[6] e0fba91f97
+O mesmo Acessório pode causar\nimpressões bem diferentes.\rDepende muito de onde e como ele\né usado.
+
+[7] ad7888f7fc
+Ganhei um Fundo no sorteio de\nAcessórios do Túnel Goldenrod.
+
+[8] fbb5a4461e
+O que eu gosto de fazer…\rÉ espiar as pessoas que vêm ver os\nDados de Moda.
+
+[9] bd8055bbd9
+Leva ao GTS e ao Ranking de\nTreinadores, no térreo.
+
+[10] e3d5571a31
+Leva à Galeria de Vídeos de Batalha, no\n2º andar.
+
+[11] 1074878668
+Conectar à Nintendo Wi-Fi\nConnection para ver os Dados\fde Moda?{YESNO 0}
+
+[12] 0c351f734c
+Aqui, você pode mostrar os Dados de\nModa dos seus Pokémon.\rEles são criados e salvos no\nTúnel Goldenrod.\rTambém dá para ver os Dados de Moda de\noutras pessoas.\rEles podem ser separados por Pokémon\npara facilitar.\r
+
+[13] 483243d60e
+Conectar à Nintendo Wi-Fi\nConnection para ver os Dados\fde Caixa?{YESNO 0}
+
+[14] d3761a4011
+Aqui, você pode mostrar os Dados de\nCaixa com os seus Pokémon.\rEscolha um papel de parede e ponha os\nPokémon nele para montar uma cena.\rQuando terminar, envie para que os\noutros vejam.\rTambém dá para ver os Dados de Caixa\nde outras pessoas.\r
+
+[15] 7dcf46a0ef
+USAR
+
+[16] 9c9cf99982
+INFO
+
+[17] 1507c40f04
+SAIR

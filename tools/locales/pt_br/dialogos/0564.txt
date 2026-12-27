@@ -1,0 +1,20 @@
+[0] Floresta Ilex à frente//Entre pelo portão.
+[1] {P}: ...Me diga uma coisa.|É verdade que a Equipe Rocket voltou?|O quê? Você acabou com eles? Rá! Pare de mentir.|É sério? Então vamos ver se você é forte mesmo.
+[2] {P}: Eu odeio os fracos.|Pokémon, Treinadores. Não importa quem ou o quê.|Odeio ver gente assim por perto. Isso vale para a Equipe Rocket também.|Em bando, eles se acham grandes e valentes.|Mas, sozinhos, são uns fracos. Odeio todos eles.|Não fique no meu caminho. Se atrapalhar, não vou abrir exceção para você.
+[3] Não tem nada acontecendo. É perigoso entrar aí, então fico de guarda para ninguém entrar sem querer.|Não sou um bom samaritano?
+[4] Conhece a Cauda de SLOWPOKE? Ouvi dizer que é uma delícia!|Não é bom saber disso?
+[5] Os SLOWPOKE sumiram da cidade...|Ouvi dizer que estão vendendo a cauda deles por aí.
+[6] Os SLOWPOKE voltaram.|Do jeito que eles são, podiam estar só descansando em algum lugar.
+[7] Você veio pedir umas Poké Bolas ao Kurt? Muita gente vem para isso.
+[8] Passando por Azalea, você chega à Floresta Ilex.|Mas essas árvores fininhas não deixam ninguém passar.|Os Pokémon do carvoeiro conseguem cortar árvores.
+[9] SLOWPOKE: ...|...
+[10] ...Uááá?
+[11] Azalea//Vivendo Feliz com os Pokémon
+[12] Casa do Kurt|O Teimoso Criador de Poké Bolas que Só Pensa em Bolotas
+[13] Ginásio Pokémon de Azalea//Líder: Bugsy|A Enciclopédia Ambulante de Pokémon Insetos
+[14] Poço dos SLOWPOKE//Também chamado de Poço da Chuva|O povo daqui acredita que o bocejo de um SLOWPOKE chama a chuva.|Há registros de que um bocejo deles acabou com uma seca há 400 anos.
+[15] Forno de Carvão|Nossos FARFETCH’D buscam os galhos para fazer o carvão!
+[16] Quem é você? Não conhece a gente?|Nós somos... a Equipe Rocket!|...O quê? Que acabamos faz tempo?|Ah, dá um tempo! Nós não acabamos!|Bom, na verdade, acabamos. Mas voltamos para realizar a ambição do Giovanni.|Chega de papo. Cale a boca e suma daqui!
+[17] {SIZE 200}Tum!{SIZE 100}
+[18] Nesta cidade, temos um valentão chamado Kurt. Ele deve dar um jeito nisso...
+[19] Eu sabia que podíamos contar com o Kurt!

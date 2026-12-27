@@ -1,0 +1,10 @@
+[0] Morty: O Pokémon lendário não me escolheu...|Mas isso não quer dizer que perdi o meu futuro.|Vou continuar treinando até descobrir um novo futuro para mim.|Diga, quer fazer parte do meu treinamento?
+[1] {P} registrou o Morty no Pokégear!
+[2] Morty: Se quiser batalhar, ligue para mim na noite de terça!
+[3] Morty: Oh... Que pena...
+[4] Morty: E então, vai fazer parte do meu treinamento?
+[5] Morty: Oi, é você!|Que tal tirar uma foto comigo aqui, de lembrança?
+[6] Morty: Certo! Venha e fique do meu lado.
+[7] Morty: Hmmm... Esta foto ficou muito boa!
+[8] Morty: Entendo... Você deve ter muito o que fazer.
+[9] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

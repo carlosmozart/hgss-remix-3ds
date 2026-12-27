@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 95ebba0a90
+O Pryce é um veterano que treina\nPokémon há uns 50 anos.\rVocê vai ver: os ataques dele dão\ncalafrios neste Ginásio gelado.\rQuer mesmo virar picolé?\rDigo… mantenha aceso esse espírito de\nluta contra o gelo!
+
+[1] a21129aaf2
+O Pryce é incrível, mas você é\nmais ainda!\rFoi uma batalha quente entre gerações!
+
+[2] 6a2b332c27
+Ginásio Pokémon de Mahogany
+
+[3] c38bfd422d
+Ginásio Pokémon de Mahogany\rLíder: Pryce\nQuem já venceu: {STRVAR_1 3, 0, 0}

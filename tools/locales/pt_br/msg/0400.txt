@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] e3338ee59d
+O Monte Mortar é um labirinto por\ndentro. Tome cuidado para não\fse perder.

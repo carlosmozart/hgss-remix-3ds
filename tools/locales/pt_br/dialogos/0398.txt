@@ -1,0 +1,20 @@
+[0,5] A Moomoo está doente... Ela precisa de muitas Frutas Oran.
+[1] Obrigada! A Moomoo está novinha em folha!|Vou lhe dar estes Selos pelo trabalho.
+[2] Que choque! Eu queria muito lhe dar uns Selos, mas você não tem um Estojo de Selos...|Mas não se preocupe. Minha irmã pode lhe dar um Estojo de Selos!
+[3] Rá! O seu Estojo de Selos está cheio!
+[4] A Moomoo está novinha em folha!
+[6] Obrigada! A Moomoo está novinha em folha!|Vou lhe dar este Estojo de Selos pelo trabalho.
+[7] Com ele, você personaliza as suas Poké Bolas.|Escolha “CÁPSULAS” no PC, cole os Selos como quiser em uma Cápsula e ponha a Cápsula em uma das suas Poké Bolas.|Experimente e você vai ver. Minha irmã pode lhe dar Selos!
+[8] A gente vende Leite Moomoo em casa. Não deixe de passar lá!
+[9] MILTANK: ...Mu...
+[10] O mugido dela está fraco...
+[11] MILTANK: Muuu!
+[12] Ela está cheia de energia.
+[13] Quer dar uma Fruta Oran à MILTANK?
+[14] {P} deu uma Fruta Oran à MILTANK.
+[15] A MILTANK ficou um pouco mais saudável!
+[16] A MILTANK está melhorando!
+[17] A MILTANK ficou totalmente saudável!
+[18] {P} não tem Frutas Oran...
+[19] {P} não quis dar uma Fruta Oran.|A MILTANK parece triste.
+[20] {V10, 0, 0}: tudo guardado no Estojo de Selos!

@@ -1,0 +1,6 @@
+[0] Ei!|Eu sou o Rei do Karatê! Treino aqui na caverna, longe de todos!|Você! Batalhe comigo! Uáááárgh!
+[1] Eu... Eu fui esmagado...|Meu treinamento ainda não basta... Mas derrota é derrota. Eu admito.|Como prova de que você me derrotou, vou lhe dar um raro Pokémon do tipo Lutador.
+[2] {P} recebeu TYROGUE do Rei do Karatê!
+[3] TYROGUE é do tipo Lutador. Ele evolui para um Pokémon mais forte.|Continue se esforçando. Também vou continuar o meu treinamento. Adeus!
+[4] Não há espaço na sua equipe!
+[5] Quer dar um apelido ao TYROGUE que você recebeu?

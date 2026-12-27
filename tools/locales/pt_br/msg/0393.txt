@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] f3026105ae
+Rota 37\nEcruteak ao norte
+
+[1] d20e968e32
+Dicas para Treinadores\rO golpe Cavar leva você de volta\nà entrada.\rPara explorar uma caverna ou coisa\nparecida, um Pokémon com Cavar\fajuda muito.

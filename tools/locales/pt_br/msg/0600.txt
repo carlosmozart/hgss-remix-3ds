@@ -1,0 +1,112 @@
+#! nomes dialogo tela=40
+
+[0] dcfa4c7d19
+Boas-vindas! Esta é a Estação de\nTrocas Globais, ou GTS.\rAqui, você troca Pokémon com pessoas\ndo mundo inteiro pela Nintendo WFC.\rQuer fazer uma troca global\nde Pokémon?{YESNO 0}
+
+[1] aeb05e1b8a
+Olá! Boas-vindas ao GTS!\rQuer fazer uma troca global\nde Pokémon pela Nintendo\fWi-Fi Connection?{YESNO 0}
+
+[2] aa74306273
+No GTS, há duas maneiras de\ntrocar Pokémon.\rVocê pode oferecer um Pokémon\nou procurar entre os que\fforam oferecidos.\rQuer que eu explique melhor?{YESNO 0}
+
+[3] dc3303193e
+Você deixa conosco o Pokémon que\nquer trocar.\rNessa hora, diz qual Pokémon quer\nreceber em troca.\rSe alguém oferecer o Pokémon que você\nquer pelo que você deixou, a troca\fé feita.\rQuer que eu explique mais\nalguma coisa?{YESNO 0}
+
+[4] c2cc5fda24
+Você pode procurar entre os Pokémon\noferecidos por outras pessoas.\rCada um mostra qual Pokémon o\nTreinador quer em troca.\rSe achar um que interesse, você\nprecisa entregar o Pokémon pedido\fem troca.\rQuer que eu explique mais\nalguma coisa?{YESNO 0}
+
+[5] 389d81611f
+Quer fazer uma troca global\nde Pokémon?{YESNO 0}
+
+[6] 45db9b7e03
+Volte sempre.
+
+[7] e647fece05
+Aproveite a sua visita ao GTS!\r
+
+[8] d2d228ce99
+…Oh, não!\rSinto muito, mas a sua equipe e todas as\nCaixas do PC estão cheias.\rPara usar o GTS, você precisa ter\nespaço na equipe ou em uma Caixa do PC.
+
+[9] 06e72a5680
+…Oh, não! Você só está com um Pokémon.\rPara usar o GTS, você precisa ter pelo\nmenos dois Pokémon.\rVolte com mais Pokémon na equipe,\npor favor.
+
+[10] 941492667c
+Que mundo pequeno, né?\rHã? Peraí, isto é uma miniatura? A Terra\nde verdade é milhões de vezes maior?\rUaaaaaaau!
+
+[11] c58b1a672d
+Dizem que, quando você se comunica com\nalguém, o lugar da pessoa fica marcado\fneste globo gigante.
+
+[12] 5092ab8936
+É só deixar um Pokémon aqui\npara trocar.\rQuem sabe ele não é trocado esta noite,\nenquanto eu durmo?
+
+[13] 1e50b037da
+Com este equipamento, é fácil trocar\nPokémon com fãs do outro lado\fdo mundo!\rÉ incrível!
+
+[14] 03df0677a0
+Você pode registrar onde mora neste\nglobo gigante.\rDepois, quem se comunicar com você vai\npoder ver o lugar.
+
+[15] 349d8cd97d
+A Nintendo WFC é tão fácil que agora\naté eu consigo trocar Pokémon!
+
+[16] 9f8de17c6e
+Esta semana, eu consigo!\rQuero muito ficar entre os quatro\nprimeiros do ranking.
+
+[17] 8e88840e2a
+O Terminal Global tem três andares.\rPara ir de um andar a outro, use os\npainéis de teletransporte.\rO azul leva ao GTS, no térreo.\rO verde leva aos estúdios de Dados de\nCaixa e Dados de Moda, no 1º andar.\rO rosa leva à Galeria de Vídeos de\nBatalha, no 2º andar.
+
+[18] 8580d87f34
+O seu favorito é {STRVAR_1 0, 0, 0}, não é?{YESNO 0}
+
+[19] c491fb0381
+O seu favorito é esse Ovo, não é?{YESNO 0}
+
+[20] c799e0c1bf
+Isso, acertei! Eu sabia!
+
+[21] 7b47010600
+…Hã? Mas o seu favorito é {STRVAR_1 0, 0, 0}\nmesmo, não é?
+
+[22] e1a94a5a68
+…Hã? Mas o seu favorito é esse Ovo\nmesmo, não é?
+
+[23] 776430e372
+Quero saber de quais Pokémon cada\npessoa mais gosta.
+
+[24] dffb19a9fa
+Yo, yo, yo!\rQuer que o mundo conheça você?\nEntão manda a letra para mim, yo!{YESNO 0}
+
+[25] 36792bc1cc
+Yo, agora já sei tudo o que preciso\nsobre você.\rSe quiser mudar a sua mensagem, é só\nfalar comigo, yo!
+
+[26] 2fd5a84b8a
+Yo! Não tem nada para dizer?\rSe quiser mudar a sua mensagem, é só\nfalar comigo, yo!
+
+[27] 60cd80a707
+Aqui no Terminal Global há várias\nmáquinas de acesso.\rPara se comunicar, encaixe o seu\nRegistro de Batalhas nelas.\rExperimente! As próprias máquinas\nexplicam como usar.
+
+[28] 4c75a759f7
+Boas-vindas ao Terminal Global!\rAqui, você faz parte da enorme\ncomunidade mundial de Treinadores.\rVocê pode ver os registros de gente do\nmundo inteiro.\rTambém pode trocar Pokémon com o\nmundo todo.
+
+[29] 30e03dd16b
+Conectar à Nintendo Wi-Fi\nConnection para ver o Ranking\fde Treinadores?{YESNO 0}
+
+[30] ad0fd8202b
+O Ranking de Treinadores é uma\ndisputa em equipes entre pessoas do\fmundo inteiro.\rOs participantes são divididos\nem grupos e classificados em\fvárias categorias.\rSe você entrar, os seus resultados são\nenviados automaticamente à sua equipe.\rOu seja, o que você faz pode ajudar a\nsua equipe a subir no ranking.\rAtenção!\rSe você entrar mais de uma vez na\nmesma categoria, só contam os pontos\fganhos desde o último envio.\r
+
+[31] ac405609d2
+Conectar à Nintendo Wi-Fi\nConnection e ver o Ranking de\fVídeos de Batalha?{YESNO 0}
+
+[32] 47810bd145
+O Ranking de Vídeos de Batalha é uma\ngaleria dos vídeos mais populares.\rEstude várias batalhas clássicas e\nmelhore as suas habilidades.\r
+
+[33] 7dcf46a0ef
+USAR
+
+[34] 9c9cf99982
+INFO
+
+[35] 1507c40f04
+SAIR
+
+[36] d3b1b095f2
+O painel verde leva aos estúdios de\nDados de Caixa e Dados de Moda, no\f1º andar.\rO painel rosa leva à Galeria de Vídeos\nde Batalha, no 2º andar.

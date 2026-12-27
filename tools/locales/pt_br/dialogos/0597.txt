@@ -1,0 +1,34 @@
+[0] Você ouve rádio?|De qual programa gosta mais?|Eu gosto do Senha da Buena!|Quando consigo ouvir, anoto a senha para não esquecer.|Por isso o meu Pokégear está todo rabiscado!
+[1] Até a Equipe Rocket sabe como é gostoso ouvir rádio no terraço, né?
+[2] Se bater o cansaço, tome algo da máquina de bebidas. Seus Pokémon também vão adorar.
+[3] Equipe Rocket...|Tome algo da máquina de bebidas e descanse um pouco.|Está na hora de pensar em como você quer viver a sua vida.
+[4] Dê um Tempo nas Compras!//5º andar - Terraço
+[5] É uma máquina de bebidas. O que você quer beber?
+[6] Clang!|Caiu uma lata: {V8, 0, 0}!
+[7] Clang!|Bônus! Caiu mais uma lata: {V8, 0, 0}!
+[8] O dinheiro não dá...
+[9] Você decidiu não comprar bebida.
+[10] A maior atração da Loja de Departamentos de Goldenrod! Boas-vindas ao Sorteio do Dia!|Custa $300 e tem prêmios maravilhosos!|Quer tentar?
+[11] Certo. Tire um papelzinho!|... ...
+[12] Uau! Você tirou o {V50, 0, 0}º prêmio!|Pode levar.
+[14] Ai, ai...
+[15] Ai, ai... Sua Bolsa está cheia.|Então vamos devolver o dinheiro.
+[16] Ai, ai... Falta dinheiro.|Volte sempre.
+[17] Volte sempre.
+[18] Os prêmios de domingo são:|1º, MT02! 2º, Bola Luxo! Ou 3º, uma Fruta!
+[19] Os prêmios de segunda são:|1º, MT65! 2º, Bola de Ninho! Ou 3º, uma Fruta!
+[20] Os prêmios de terça são:|1º, MT91! 2º, Bola de Repetição! Ou 3º, uma Fruta!
+[21] Os prêmios de quarta são:|1º, MT57! 2º, Bola Tela! Ou 3º, uma Fruta!
+[22] Os prêmios de quinta são:|1º, MT60! 2º, Bola Rápida! Ou 3º, uma Fruta!
+[23] Os prêmios de sexta são:|1º, MT42! 2º, Bola de Penumbra! Ou 3º, uma Fruta!
+[24] Os prêmios de sábado são:|1º, MT62! 2º, Bola Tempo! Ou 3º, uma Fruta!
+[25] Whitney: Que coincidência! Isso só pode ser o destino.|Quer trocar telefones comigo? Por favorzinho?
+[26] {P} registrou a Whitney no Pokégear!
+[27] Whitney: Estou livre aos sábados, perto do meio-dia.|Ligue para mim quando tiver tempo.
+[28] Whitney: Não faz essa maldade comigo.
+[29] Whitney: Agora você quer saber o meu telefone?
+[30] Whitney: Que tal a gente tirar uma foto?
+[31] Whitney: Legal! Fique bem do meu lado, aqui!
+[32] Whitney: A gente não fica bem na foto?
+[33] Whitney: Que pena!
+[34] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

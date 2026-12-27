@@ -1,0 +1,103 @@
+#! nomes dialogo
+
+[0] ba383b3a61
+Você ouve rádio?\rDe qual programa gosta mais?\rEu gosto do Senha da Buena!\rQuando consigo ouvir, anoto a senha\npara não esquecer.\rPor isso o meu Pokégear está\ntodo rabiscado!
+
+[1] dd2cea1ecf
+Até a Equipe Rocket sabe como é\ngostoso ouvir rádio no terraço, né?
+
+[2] 0cf8927c72
+Se bater o cansaço, tome algo da\nmáquina de bebidas. Seus Pokémon\ftambém vão adorar.
+
+[3] e129710cd3
+Equipe Rocket…\rTome algo da máquina de bebidas e\ndescanse um pouco.\rEstá na hora de pensar em como você\nquer viver a sua vida.
+
+[4] 780a87fe7b
+Dê um Tempo nas Compras!\n5º andar - Terraço
+
+[5] 4c2f1fcc22
+É uma máquina de bebidas. O que você\nquer beber?{YESNO 0}
+
+[6] e8c890e240
+Clang!\rCaiu uma lata: {STRVAR_1 8, 0, 0}!\r
+
+[7] 753a66b910
+Clang!\rBônus!\nCaiu mais uma lata: {STRVAR_1 8, 0, 0}!\r
+
+[8] 7c96998b66
+O dinheiro não dá…
+
+[9] a6ac58786a
+Você decidiu não comprar bebida.
+
+[10] b59b91597b
+A maior atração da Loja de\nDepartamentos de Goldenrod!\fBoas-vindas ao Sorteio do Dia!\rCusta $300 e tem prêmios maravilhosos!\rQuer tentar?{YESNO 0}
+
+[11] b1e7143301
+Certo. Tire um papelzinho!\r… …\r
+
+[12] feb32677b8
+Uau! Você tirou o {STRVAR_1 50, 0, 0}º prêmio!\rPode levar.\r
+
+[14] 0cc9e65ec5
+Ai, ai…
+
+[15] 6939f712b7
+Ai, ai… Sua Bolsa está cheia.\rEntão vamos devolver o dinheiro.\r
+
+[16] 424baf591f
+Ai, ai… Falta dinheiro.\rVolte sempre.
+
+[17] 268879b411
+Volte sempre.
+
+[18] f18ccf54dc
+Os prêmios de domingo são:\r1º, MT02! 2º, Bola Luxo!\nOu 3º, uma Fruta!
+
+[19] f0a5219dd3
+Os prêmios de segunda são:\r1º, MT65! 2º, Bola de Ninho!\nOu 3º, uma Fruta!
+
+[20] 2f0f9161c9
+Os prêmios de terça são:\r1º, MT91! 2º, Bola de Repetição! Ou 3º,\numa Fruta!
+
+[21] 24e9499f14
+Os prêmios de quarta são:\r1º, MT57! 2º, Bola Tela!\nOu 3º, uma Fruta!
+
+[22] f9451b2c33
+Os prêmios de quinta são:\r1º, MT60! 2º, Bola Rápida!\nOu 3º, uma Fruta!
+
+[23] fc6e7cd349
+Os prêmios de sexta são:\r1º, MT42! 2º, Bola de Penumbra! Ou 3º,\numa Fruta!
+
+[24] d47e43a484
+Os prêmios de sábado são:\r1º, MT62! 2º, Bola Tempo!\nOu 3º, uma Fruta!
+
+[25] 0fbb1ae3d3
+Whitney: Que coincidência! Isso só pode\nser o destino.\rQuer trocar telefones comigo?\nPor favorzinho?{YESNO 0}
+
+[26] ef28910544
+{STRVAR_1 3, 0, 0} registrou a Whitney\nno Pokégear!
+
+[27] cd0f0483d7
+Whitney: Estou livre aos sábados, perto\ndo meio-dia.\rLigue para mim quando tiver tempo.
+
+[28] 1c8be39ee8
+Whitney: Não faz essa maldade comigo.
+
+[29] 64f203d321
+Whitney: Agora você quer saber o\nmeu telefone?{YESNO 0}
+
+[30] c5dae65446
+Whitney: Que tal a gente tirar\numa foto?{YESNO 0}
+
+[31] 16a39305cd
+Whitney: Legal! Fique bem do meu\nlado, aqui!\r
+
+[32] f72f0d1696
+Whitney: A gente não fica bem na foto?
+
+[33] 1fd909d178
+Whitney: Que pena!
+
+[34] af3e64f19e
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

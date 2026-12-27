@@ -1,0 +1,55 @@
+#! nomes dialogo
+
+[0] 6d00ba0d68
+Oi, oi!\rVejo que você acabou de chegar a\nMahogany. Então precisa provar um\fdelicioso Doce da Fúria!\rAgora mesmo, ele pode ser seu por\nsó $300! Quer um?{YESNO 0}
+
+[1] f06be50ea0
+Não quero chatear quem acabou de\ncomprar um dos meus doces, mas…\rComprar um Doce da Fúria não tem\nnada a ver com eu deixar você passar\fpor aqui.\r…Johto tem muitos lugares para visitar,\ncomo o Farol de Olivine e a Farmácia\fde Cianwood.\rQue tal ir com calma e aproveitar\no passeio?
+
+[2] 83c3fe0e9d
+Não quero chatear quem acabou de\ncomprar um dos meus doces, mas…\rComprar um Doce da Fúria não tem\nnada a ver com eu deixar você passar\fpor aqui.\r…Johto tem muitos lugares para visitar,\ncomo o Farol de Olivine e a Farmácia\fde Cianwood.\rQue tal ir com calma e aproveitar\no passeio?\r
+
+[3] a6995edc0e
+O quê? Doce da Fúria? Quer comprar um?\rÉ isso aí!\rComo antes, ele pode ser seu por só\n$300! Quer um?{YESNO 0}
+
+[4] fd09a6031b
+O quê? Doce da Fúria?\nQuer comprar outro?\rAcho que um já basta para você.
+
+[5] 5476132fc3
+Lembro que, há muito tempo, veio gente\nlá de Kanto para comprar um.\rPor azar, eu estava sem nenhum.\nA pessoa foi embora bem chateada.\rFiquei com um pouco de pena.
+
+[6] 1ab9a2d77b
+Lembro que, há muito tempo, veio gente\nlá de Kanto para comprar um.\rPor azar, eu estava sem nenhum.\nA pessoa foi embora bem chateada.\rFiquei com um pouco de pena.\r
+
+[7] 8cf9d02d5e
+Você não tem dinheiro suficiente.
+
+[8] 4a2e2be8cc
+Você não tem dinheiro suficiente.\r
+
+[9] eab45fd229
+Ah, tudo bem, então…
+
+[10] 1e1dae31d3
+Ah, tudo bem, então…\r
+
+[13] 53b8e652a6
+Você viu um cara de capa preta?\rEle vive indo e voltando daqui\npara o Lago da Fúria, dizendo que\festão transmitindo umas ondas de\frádio estranhas.\rQuem será ele?\n
+
+[14] 215d92b8a8
+Vai ver a fúria dos GYARADOS no lago?
+
+[15] 09d60efcb2
+Os MAGIKARP voltaram ao Lago da Fúria.\rDeve ser uma ótima notícia para quem\npesca por lá.
+
+[16] eae60c5a16
+Visite a loja da vovó. Ela vende coisas\nque ninguém mais tem…\rVocê quer comprar coisas, né? Então\ncompre na loja da minha vovó!
+
+[17] a44952a509
+Mahogany\nO Lar dos Ninjas
+
+[18] 29636a74dc
+Apenas uma Loja de Lembranças\rNada de Suspeito Aqui\nNão Precisa Se Alarmar
+
+[19] c8796ffc4b
+Ginásio Pokémon de Mahogany\nLíder: Pryce\rO Professor dos Rigores do Inverno

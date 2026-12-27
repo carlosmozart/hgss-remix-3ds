@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] c7b1b8a262
+Rota 39\nOlivine ao sul
+
+[1] 621d014167
+Fazenda Moomoo\nProve o Nosso Leite Fresquinho
+
+[2] 43d28fc18f
+Dicas para Treinadores\rUse Cabeçada nas árvores para\nderrubar Pokémon.\rDe cada árvore caem Pokémon\ndiferentes.\rUse Cabeçada em toda árvore\nque encontrar!
+
+[3] bfcd7ba4d0
+MILTANK: Muuu!
+
+[4] b85fcf8eaf
+Baoba: …Ohh! Isso na sua mão é…\no que chamam de… Pokédex! Faz séculos\fque não vejo uma dessas.\rMeu nome é Baoba!\rEu tinha uma Zona de Safári na Cidade de\nFuchsia, mas surgiram novas diversões,\fe ela foi ficando ultrapassada.\rResolvi ir ao exterior aprender a\ntecnologia mais nova e abrir uma Zona\fde Safári moderníssima em Cianwood.\rTalvez esta conversa não seja\nsó coincidência.\rQue tal registrar o número um do outro\nno Pokégear?\rQuando a Zona de Safári abrir, ligo para\nvocê antes de todo mundo!\r
+
+[5] f74b8befb4
+Quer registrar?{YESNO 0}
+
+[6] 5ad33662d0
+É assim que se fala!\r
+
+[7] 915572e7ba
+Hã, eu não esperava um não. Lá também\nhá Pokémon difíceis de achar.\rVocê avançaria bastante na\nsua Pokédex…\r
+
+[8] b2dbc41e34
+{STRVAR_1 3, 0, 0} registrou o Baoba\nno Pokégear!
+
+[9] 4b8dfbfa2a
+Baoba: Quando estiver pronta, aviso\nvocê pelo Pokégear!\r
+
+[10] 6334b5e322
+Lt. Surge: Ei, você!\rNão quer uma boa lembrança\nda gente? Que tal tirar uma\ffoto comigo?{YESNO 0}
+
+[11] 94030c3a05
+Lt. Surge: OK! OK!\rMostre o seu melhor sorriso!\r
+
+[12] 19d702e678
+Lt. Surge: Uau! Ficou boa demais!\rViva a Rota 39!
+
+[13] b05fb7d3fa
+Lt. Surge: Tudo bem…\rSe mudar de ideia, me avise.
+
+[14] 98c33ce57e
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC antes\nde voltar.

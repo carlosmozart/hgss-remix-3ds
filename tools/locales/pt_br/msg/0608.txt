@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 402708370c
+Oi, estou procurando um Pokémon.\rSe você tiver um KRABBY, troca pelo\nmeu VOLTORB?{YESNO 0}
+
+[1] 623cc88802
+Legal! Obrigado!\rFinalmente tenho um KRABBY!
+
+[2] 0b1f7ce7b0
+Você não tem um KRABBY?\nQue pena, então.
+
+[3] c6c317eff8
+Você também não tem?\rPuxa, que decepção…
+
+[4] 2a1b8aec54
+Oi! O KRABBY que você me deu\nestá ótimo!

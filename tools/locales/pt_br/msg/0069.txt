@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 7be977eddb
+Ahã, estão me ouvindo?\r…Aqui é o Diretor.\rDecidimos transmitir programas\nmaravilhosos em louvor à Equipe Rocket!\rNão quero ouvir reclamações.\nFaçam direito o trabalho de…\r
+
+[1] a2ef0a18cb
+Opa! Estou ocupado fingindo ser o…\nQuem é você?\r
+
+[2] 40b05ca24d
+…Ah, não. Você de novo, {STRVAR_1 3, 0, 0}?\r
+
+[3] db69462349
+Petrel: Não, não, não! Eu fingia ser o\nDiretor para a região inteira apoiar a\fEquipe Rocket!\rDesta vez, não vou me segurar! Mostre\ntudo o que você tem!\r
+
+[4] a1a1d7e0c9
+Petrel: Escute bem.\rEscondemos o Diretor de verdade no\ndepósito subterrâneo.\rFica lá no fundo do Túnel Goldenrod.\rEu sou um cara legal. Vou lhe dar a\nChave do Porão, que abre o caminho\fpara o depósito. Leve e agradeça!\r
+
+[5] 4bb03fc244
+Petrel: Escondemos o Diretor no\ndepósito subterrâneo.\rFica lá no fundo do Túnel Goldenrod.\rHa, ha, ha… Duvido que uma criança\nconsiga chegar lá.
+
+[6] 226a04b6a5
+Diretor: Olá, é você!\nSabe, eu amo Pokémon.\rConstruí esta Torre de Rádio só para\nmostrar o meu amor pelos Pokémon.\rSeria bom se as pessoas gostassem dos\nnossos programas.
+
+[7] 5d8ec51a64
+4º andar - Sala do Diretor
+
+[8] f8f9691586
+Suba para o Mirante

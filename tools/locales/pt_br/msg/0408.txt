@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 4fde16d98c
+Rota 48\nZona de Safári ao norte

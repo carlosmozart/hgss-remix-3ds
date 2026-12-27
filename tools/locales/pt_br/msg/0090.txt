@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] b68af8c4f5
+Kurt: Ei, {STRVAR_1 3, 0, 0}!\rO guarda lá de cima fugiu quando gritei\ncom ele.\rMas aí eu despenquei dentro do poço.\rCaí de costas com tudo e não consigo\nme mexer.\rQue droga! Se eu estivesse inteiro,\nmeus Pokémon dariam uma lição neles…\rAh, paciência.\r{STRVAR_1 3, 0, 0}, mostre a eles a sua\ncoragem no meu lugar!

@@ -1,0 +1,64 @@
+#! nomes dialogo
+
+[0] f55968025c
+A Moomoo está doente… Ela precisa de\nmuitas Frutas Oran.\r
+
+[1] 4e8dd0926f
+Obrigada! A Moomoo está novinha\nem folha!\rVou lhe dar estes Selos pelo trabalho.\r
+
+[2] 2ccdbd0c30
+Que choque! Eu queria muito lhe dar\nuns Selos, mas você não tem um Estojo\fde Selos…\rMas não se preocupe. Minha irmã pode\nlhe dar um Estojo de Selos!\r
+
+[3] d7c7552029
+Rá! O seu Estojo de Selos está cheio!\r
+
+[4] 2bf3acf98f
+A Moomoo está novinha em folha!\r
+
+[5] f55968025c
+A Moomoo está doente… Ela precisa de\nmuitas Frutas Oran.\r
+
+[6] a2b4231fe2
+Obrigada! A Moomoo está novinha\nem folha!\rVou lhe dar este Estojo de Selos\npelo trabalho.\r
+
+[7] 8754e71013
+Com ele, você personaliza as suas\nPoké Bolas.\rEscolha “CÁPSULAS” no PC, cole os\nSelos como quiser em uma Cápsula\fe ponha a Cápsula em uma das suas\fPoké Bolas.\rExperimente e você vai ver. Minha irmã\npode lhe dar Selos!\r
+
+[8] 0bb83995a8
+A gente vende Leite Moomoo em casa.\nNão deixe de passar lá!\r
+
+[9] 21c0d42060
+MILTANK: …Mu…\r
+
+[10] 1ba4bae4ab
+O mugido dela está fraco…
+
+[11] 2a37bd3a26
+MILTANK: Muuu!\r
+
+[12] d488345b41
+Ela está cheia de energia.
+
+[13] dc914019bb
+Quer dar uma Fruta Oran à MILTANK?{YESNO 0}
+
+[14] 5d7ccf081b
+{STRVAR_1 3, 0, 0} deu uma Fruta Oran\nà MILTANK.
+
+[15] f06388bec8
+A MILTANK ficou um pouco mais saudável!
+
+[16] 65e97933d4
+A MILTANK está melhorando!
+
+[17] 02520c4960
+A MILTANK ficou totalmente saudável!
+
+[18] 51cb5c3fc8
+{STRVAR_1 3, 0, 0} não tem Frutas Oran…
+
+[19] db4537ad4a
+{STRVAR_1 3, 0, 0} não quis dar uma Fruta Oran.\rA MILTANK parece triste.
+
+[20] 65aceabcce
+{STRVAR_1 10, 0, 0}: tudo guardado no Estojo de Selos!

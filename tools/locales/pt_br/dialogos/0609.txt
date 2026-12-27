@@ -1,0 +1,12 @@
+[0] No caminho para Cianwood, há quatro ilhas desertas.|As crianças malcriadas vão para lá de castigo!
+[1] Quando eu apronto, o papai sempre me assusta com isso.
+[2] Minha irmã me deu um monte de Selos! Tome, fique com alguns!
+[3] Uau! Você tem tantos Selos!|Dá para cobrir as suas Poké Bolas de Selos!
+[4] Amanhã eu posso lhe dar uns melhores!
+[5] Hã? Você não tem um Estojo de Selos? Eu ia lhe dar uns Selos...
+[6] Pronto! Fique com isto!
+[7] Tome mais um!
+[8] Tome mais!
+[9] Cole nas suas Cápsulas!
+[10] O seu Estojo de Selos está cheio!
+[11] {V10, 0, 0}: guardado no Estojo de Selos!

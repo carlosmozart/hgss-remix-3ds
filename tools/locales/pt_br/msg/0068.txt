@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] 38c65b7f40
+Liguei o rádio quando estava\nnas ruínas.\rOuvi uma transmissão estranha lá.
+
+[1] 85bcb3befc
+Mary: Por quê? Por que tenho que\npassar por isso?\rMEOWTH, me ajude!
+
+[2] 4affcfe0c9
+Mary: Oh! Foi você quem me salvou!\nAceita isto como agradecimento?\r
+
+[3] 0bcde19a0b
+{STRVAR_1 3, 0, 0} recebeu o Pó Brilhante\nda Mary!
+
+[4] 232ebde17c
+Mary: Quando um Pokémon segura isso, a\nprecisão do oponente diminui.
+
+[5] 7102324c33
+Nããão! Sua Bolsa está cheia!
+
+[6] 9a24bc3c9f
+Mary: Ouça o Conversa Pokémon. Sou eu\nquem fala com o Professor Oak.
+
+[7] 741645c7dc
+MEOWTH: Miauuu…
+
+[8] 31318b5189
+3º andar - Produção
+
+[9] af33cf726e
+3º andar - Estúdio 1
+
+[10] a069fcef1a
+Ben: Falta uma coisa a essa Equipe\nRocket… Falta música!\rA música enriquece o coração e a alma.\rQuem ama música nunca faria algo tão\nhorrível em um lugar como a Torre\fde Rádio!
+
+[11] 6fe6ce66a9
+Ben: Você ouve a nossa música?
+
+[12] 3f3d623b3b
+O Proton, que comanda a missão na\nTorre de Rádio… Ele é tão estiloso.\r
+
+[13] ce4121dce3
+Quem é você?\rSe veio atrapalhar o Proton…\nquer dizer, a Equipe Rocket, eu não\fvou deixar!\r
+
+[14] 0e8356a4c6
+Só preciso da Equipe Rocket e\ndo Proton!\rQuem liga para Pokémon?

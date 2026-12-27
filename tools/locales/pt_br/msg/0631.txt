@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] 010cf73e35
+E aí, futura lenda!\rO chão deste Ginásio é instável. Deixe\nos seus Pokémon nas Poké Bolas.\rA Clair usa os míticos e sagrados\nPokémon do tipo Dragão.\rNão é nada fácil causar dano a eles.\rMas, sabe, dizem que eles são fracos\ncontra golpes do tipo Gelo.
+
+[1] 7e91e1fb6d
+Ei! Você foi incrível ao vencer a Clair!\rEla pode dizer o que quiser, mas você já\ntreina muito bem. Eu acho…\rMesmo assim, eu faria o que a\nClair pediu.
+
+[2] 6ba637b737
+E aí, futura lenda!\rO chão deste Ginásio é instável. Deixe\nos seus Pokémon nas Poké Bolas.\rA Clair usa os míticos e sagrados\nPokémon do tipo Dragão.\rNão é nada fácil causar dano a eles.\rMas, sabe, dizem que eles são fracos\ncontra golpes do tipo Gelo.\r
+
+[3] f131854436
+Clair: Eu sou a Clair.\rA maior mestra do tipo Dragão do mundo.\rEu enfrento de igual para igual até a\nElite dos Quatro da Liga Pokémon.\rAinda quer me encarar?\r…Muito bem. Vamos lá!\rComo Líder de Ginásio, uso todo o meu\npoder contra qualquer oponente!\r
+
+[4] b28fb773d8
+Clair: Isso eu não aceito.\rPosso ter perdido, mas você ainda não\nestá à altura da Liga Pokémon.\rJá sei. Você devia encarar o desafio\ndos mestres de dragões.\rAtrás deste Ginásio fica a Toca do\nDragão. No centro dela há um pequeno\fsantuário. Vá até lá.\rSe provar que abandonou esses ideais\npreguiçosos, vou admitir que você\fmerece uma Insígnia de Ginásio!
+
+[5] b0ba4a4391
+Clair: O que foi?\rÉ esperar demais de você?
+
+[6] f8ca16e27f
+Clair: Você me fez esperar!\rTome! Leve isto!\r
+
+[7] f799f36a85
+Clair: Ela contém Pulso Dragão.\rBem, o Pulso Dragão é um tipo de… hã…\nDeixa pra lá!\rÉ algum tipo de energia enorme. Se você\nnão quiser, não precisa aceitar.\r
+
+[8] 4ee6d4d242
+O que é isso? Você não tem espaço?
+
+[9] 13e56fa337
+Clair: O que foi?\rVocê não está indo para a Liga Pokémon?\rA sua cara… me diz que ainda há\nassuntos pendentes…\rEspere aí! Você veio da Cidade de\nNew Bark, onde fica o Laboratório do\fProfessor Elm, né?\rTalvez seja bom voltar para lá.\rSeja o que for que você tenha de\nenfrentar, vai ser mais difícil.\rMas não se atreva a desistir!\rSe desistir, vou me sentir pior ainda\npor ter perdido para você!\r…Dê tudo de si.
+
+[10] 9263f37f10
+Ginásio Pokémon de Blackthorn
+
+[11] 5bddf632d1
+Ginásio Pokémon de Blackthorn\rLíder: Clair\nQuem já venceu: {STRVAR_1 3, 0, 0}

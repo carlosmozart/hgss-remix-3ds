@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 1a94d5fe73
+Olivine fica no mar!\rE, se fica no mar, com certeza tem\ncoisa para pescar!\rPesco aqui há 30 anos.\rQuer encarar o mar e pescar?{YESNO 0}
+
+[1] db76933be2
+Ah, há, há! Temos mais alguém\nna pescaria!
+
+[3] 375574e0a1
+Os Pokémon do tipo Água não vivem só no\nmar. Eles estão onde houver água.
+
+[4] 72ac559117
+O quêêê? Você não gosta de pescar?!\nNão dá para entender!
+
+[5] 7aa4314445
+Como vão as coisas?\nPescou um dos grandes?

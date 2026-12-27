@@ -1,0 +1,13 @@
+[0] É preciso se aquecer antes de entrar na água.|Isso é o básico.
+[3] Ei, você é jovem e tem saúde! Não monte no Pokémon! Nade!
+[6] Vai para Cianwood?|Que tal uma batalha rápida antes?
+[9] Nada de boia para mim. Vou agarrada a um Pokémon do mar!
+[12] Não dá para ver daqui, mas há uma cidade grande chamada Cianwood do outro lado do mar.
+[13] Peguei o navio e fui passear em Olivine. Gostei muito do clima de lá.|Por ser um porto, não tem nada a ver com as cidades grandes.
+[14] Sabe o que há logo depois deste portão?|É a Fronteira de Batalha!|Em toda viagem, criei mais Pokémon “úteis”.|Mas, agora que estou aqui, acho que devia ter trazido os meus Pokémon “de batalha”!
+[15] Ei! As ondas aqui são ótimas!|Ninguém resiste a ondas assim!
+[16] Entendi... Você ainda não tem Surfar... Fica só entre nós...|Consegui Surfar com um homem em Ecruteak, e acho que ele ainda está lá.|Que tal tentar?
+[17] Fica só entre nós. Consegui Surfar com um homem em Ecruteak. Acho que ele ainda está lá.|Que tal tentar?
+[18] Ei! As ondas aqui são ótimas!|Ninguém resiste a ondas assim!
+[19] Rota 40//Cianwood ao sul
+[20] Fronteira de Batalha à frente

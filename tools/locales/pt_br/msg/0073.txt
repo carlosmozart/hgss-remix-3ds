@@ -1,0 +1,76 @@
+#! nomes dialogo
+
+[0] 9bcb84a211
+Bravo!\rAcaba de chegar um jovem talento que\nvai começar a jornada da arqueologia!\r
+
+[1] 9f01cfab5b
+O quê? Só está de visita? Ah, entendi…\nEu me animei à toa.
+
+[2] 989851360b
+Minha equipe aqui no Centro de Pesquisa\ndas Ruínas é excelente. A pesquisa\favança bem sem nenhum esforço meu.\rSe tiver alguma dúvida, fale com\no pessoal!
+
+[3] 699bb0d1d5
+Com a sua ajuda, desvendei boa parte\ndo mistério dos UNOWN!\rObrigado, muito obrigado. E obrigado\nde novo!
+
+[4] 6e395c734f
+As ruínas têm uns 1.500 anos. É tudo o\nque sabemos delas.\rMas ninguém sabe por que foram\nconstruídas… nem por quem.
+
+[5] 7e33c5ad45
+Uau, você capturou um UNOWN?\nQue maravilha!\rPensando bem…\nPor que será que os UNOWN começaram a\faparecer de repente?
+
+[6] ed0acd8801
+Você precisa ouvir isto!\nÉ uma grande descoberta!\rFoi você quem resolveu o quebra-cabeça\ndo painel de pedra e fez os\fUNOWN aparecerem.\rAquelas placas são a chave para\ndespertar os UNOWN!\rMas… Por que alguém faria uma\nchave dessas?\r
+
+[7] 65d5735e4b
+Você precisa ouvir isto!\nÉ uma grande descoberta!\rQuem liga o rádio nas ruínas recebe\nondas misteriosas!\rÉ a prova de que os UNOWN conversam\nentre si por ondas de rádio!\r
+
+[8] 6d9dc09cdf
+Você precisa ouvir isto!\nÉ uma grande descoberta!\rExistem tantos UNOWN quantas são as\nletras do alfabeto!\rJá confirmamos 26 formas.\nQue tal colecionar todas?\r
+
+[9] 969507704b
+Gostou do Relatório UNOWN que dei\na você?\rEle registra cada UNOWN que você\ncaptura. É bem útil!
+
+[10] 672cee71a1
+Você precisa ouvir isto!\nÉ uma grande descoberta!\rDescobrimos que os UNOWN seguem uma\nordem! Deixe-me ver o seu relatório.\r
+
+[11] 759529998f
+Pronto! Pus os UNOWN na ordem certa!\nTalvez agora dê para saber mais\fsobre eles.\r
+
+[12] 49fa563a46
+O quê? Você achou uma sala com símbolos\nde UNOWN? É uma grande descoberta!\rVamos estudar tudo agora mesmo.\r
+
+[13] fbbd097f37
+Você precisa ouvir isto!\nÉ uma grande descoberta!\rAchamos dois símbolos novos de UNOWN!\rIsso quer dizer que… Deve haver mais\ndois tipos de UNOWN em algum lugar…\r
+
+[14] 34d737e0ea
+Você precisa ouvir isto!\nEstamos descobrindo cada vez mais\fsobre os símbolos do chão!\r…Parece que os UNOWN viviam nas ruínas\ncom um clã de humanos.\rAcredita-se que esse clã fez as\nestátuas de Pokémon do subterrâneo.\rOs UNOWN se assustavam fácil e não\nsaíam de lá.\rQuando mais e mais gente apareceu\nperto das ruínas, o clã, que queria\fviver em paz com os UNOWN, acabou\findo embora…\rGraças à nossa pesquisa e à sua ajuda,\ndesvendamos muito desse mistério!\rClaro que ainda há muita coisa que\nnão sabemos.\rA arqueologia nunca termina.\r
+
+[15] 2d509606e5
+Se eu descobrir mais alguma coisa,\naviso você.
+
+[16] e8bd706439
+{STRVAR_1 3, 0, 0} abriu o Relatório UNOWN e\nfez anotações!
+
+[17] bbd32d10e8
+Graças à nossa pesquisa e à sua ajuda,\ndesvendamos muito desse mistério!\rClaro que ainda há muita coisa que\nnão sabemos.\rA arqueologia nunca termina.
+
+[18] df926b42d5
+Há desenhos estranhos nas paredes\ndas ruínas.\rEles devem ser a chave para desvendar\no mistério deste lugar.
+
+[19] 5f470fd93e
+O Pokémon estranho que você viu\nnas ruínas?\rEle se parece muito com os desenhos\ndas paredes de lá.\rHmm…\rEntão deve haver muitos tipos\ndiferentes deles…
+
+[20] da6ea7b5c2
+Hã? Parece que eu não faço nada?\rOra! Pode não parecer, mas quem criou\no Relatório UNOWN fui eu!
+
+[21] 1dfdde982d
+Exploração das Ruínas de Alph\nAno 10
+
+[22] 556735b4e5
+Pokémon misterioso\nNome: UNOWN\rTotal de 26 tipos encontrados.
+
+[23] 6397bf1fef
+Ruínas de Alph\nRelatório de Pesquisa\rDedico este relatório ao Professor\nSilktree, fundador do Centro\fde Pesquisa…
+
+[24] ba0ac046f7
+Há muitos livros de estudo.\r“Mistérios dos Antigos” “Manual do\nDecifrador” “O Desgaste das Ruínas”

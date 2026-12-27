@@ -1,0 +1,4 @@
+[0] Goldenrod//Elevador da Torre de Rádio//Próxima parada: Mirante
+[1] Goldenrod//Elevador da Torre de Rádio//Próxima parada: 4º andar
+[2] Você chegou ao Mirante.
+[3] Você chegou ao 4º andar.

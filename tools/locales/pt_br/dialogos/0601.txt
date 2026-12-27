@@ -1,0 +1,19 @@
+#! nomes dialogo tela=40
+[0] Por quê? Não é justo! Por que só tem foto de Pokémon?|Por que não tem foto de moças? Isso é discriminação!
+[1] Uma coisa é subir a montanha para ver a paisagem...|Mas espiar as Caixas do PC dos outros me dá uma alegria meio culpada.
+[2] Sabe a minha Caixa do PC?|Está cheia de Pokémon que todo mundo quer, como...|...Não, seria falta de modéstia dizer. Ia parecer que estou me gabando.|Se quer mesmo saber, veja com os próprios olhos.
+[3] Venho todo dia ver os Dados de Moda dos outros.|Para mim, é o primeiro passo para ter estilo!
+[4] Minha nossa! Que coisa! É quase um escândalo!
+[5] Para combinar Pokémon e Acessórios, dá para tirar ideias olhando o que os outros fazem.
+[6] O mesmo Acessório pode causar impressões bem diferentes.|Depende muito de onde e como ele é usado.
+[7] Ganhei um Fundo no sorteio de Acessórios do Túnel Goldenrod.
+[8] O que eu gosto de fazer...|É espiar as pessoas que vêm ver os Dados de Moda.
+[9] Leva ao GTS e ao Ranking de Treinadores, no térreo.
+[10] Leva à Galeria de Vídeos de Batalha, no 2º andar.
+[11] Conectar à Nintendo Wi-Fi Connection para ver os Dados de Moda?
+[12] Aqui, você pode mostrar os Dados de Moda dos seus Pokémon.|Eles são criados e salvos no Túnel Goldenrod.|Também dá para ver os Dados de Moda de outras pessoas.|Eles podem ser separados por Pokémon para facilitar.
+[13] Conectar à Nintendo Wi-Fi Connection para ver os Dados de Caixa?
+[14] Aqui, você pode mostrar os Dados de Caixa com os seus Pokémon.|Escolha um papel de parede e ponha os Pokémon nele para montar uma cena.|Quando terminar, envie para que os outros vejam.|Também dá para ver os Dados de Caixa de outras pessoas.
+[15] ~USAR
+[16] ~INFO
+[17] ~SAIR

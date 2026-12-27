@@ -50,3 +50,710 @@
 [1044] Que bom que você veio!|A Torre Sprout é um lugar de treinamento. Aqui, pessoas e Pokémon testam seus laços para construir juntos um futuro brilhante. Eu sou o teste final.|Deixe-me ver os laços entre você e os seus Pokémon!
 [1045] Ah, excelente!
 [1046] Você e os seus Pokémon saberão usar bem este golpe.|Leve esta MT com o golpe Clarão.
+# Rival em Azalea e no túnel de Goldenrod
+[33,37,41] Ei, ei! Para que tanta seriedade?
+[34,38,42] Não pode ser...
+[35,39,43] ...Por quê... Por que eu perco?|Juntei os Pokémon mais fortes. Não peguei leve.|Então por que eu perco?
+[36,40,44] Hunf. Esta é a minha verdadeira força. Gente fraca não tem vez.|A Equipe Rocket vai virar história. E eu ainda vou esmagar aquele Lance.
+# Ginásio de Azalea
+[86,110] Pode ser o meu último Pokémon, mas os Insetos são fortes!
+[87,111] Aguente firme! Só mais um pouco!
+[88,112] Ah, acabou...
+[89,113] E-ei! Só sobrou um? Mas... eu não vou perder, ouviu?
+[90,114] Coitada de mim!
+[91,115] Argh...
+[137] Amy: Ei, veio desafiar o Líder? De jeito nenhum!
+[138] Amy: Minha nossa!
+[139] Amy: Você é forte mesmo!
+[140] Amy: Você só tem um Pokémon? Que solidão...
+[141] Mimi: Se você insiste, nós enfrentamos você.
+[142] Mimi: Estou meio tonta...
+[143] Mimi: Nossos Pokémon Insetos perderam! Ah, que pena.
+[144] Mimi: É meio injusto batalhar com quem só tem um Pokémon.
+[145] Os Pokémon Insetos evoluem cedo. Por isso, ficam fortes bem mais rápido.
+[146] Só evoluir não basta!
+[147] Para chegar ao Líder do Ginásio, você tem que mover a teia com a alavanca.
+[148] Você chegou até aqui cruzando a teia como um Pokémon Inseto!|Vou lhe ensinar os encantos dos Pokémon Insetos!
+[149] Você provou a sua força...
+[150] Só de estar neste Ginásio, parece que virei um Pokémon Inseto!
+[151] Você salvou todos os SLOWPOKE? Puxa, que força!|Mas os meus Pokémon crescidos também são bem fortes!
+[152] Urrgggh!
+[153] Mexendo na teia com a alavanca, você descobre para onde vai o elevador.
+# Ginásio de Goldenrod
+[154] Não baixe a guarda só porque eu não pareço forte!
+[155] Puxa... Achei que ia ser fácil...
+[156] Quem você acha que é mais forte: meninos ou meninas?
+[157] Gosto mais dos Pokémon fofos que dos fortes.|Mas eu tenho Pokémon fortes e fofos!
+[158] Ah, não, não, não!
+[159] Treino muito para tentar vencer a Whitney, mas estou começando a desanimar...|O que eu faço... Bom... Se eu perder, é só me esforçar mais na próxima!
+[160] Ah, que gracinha! Gostei de você, mas não vou pegar leve!
+[161] Vejamos... Ops, acabou?
+[162] Uau, para me vencer, você deve ter muito talento! Continue assim!
+[163] Dê o seu melhor, ou eu acabo com você!
+[164] Não! Oh, MEOWTH, me desculpe!
+[165] Eu ensinei ao MEOWTH golpes contra todos os tipos...
+[185,414,462,1117,1216,1287] ...
+[360,713] Uau!
+[591,1088] Só pode ser brincadeira!
+# Rotas 32 a 35
+[659] Essa Insígnia!|É da Cidade de Violet! Você venceu o Falkner?
+[660] Sei quais são os meus pontos fracos.
+[661] Preciso treinar de novo no Ginásio da Cidade de Violet.
+[662] Esse olhar... Fiquei curioso.
+[663] Hmmm. Que decepção.
+[664] Se não quer batalhar, é só não cruzar olhares.
+[665] Ei!|Você me fez perder aquele peixe!
+[666] Tchibum!
+[667] Calma e concentração...|A pesca e os Pokémon têm a mesma essência.
+[668] Sou muito bom na pesca, mas sou melhor ainda com Pokémon!
+[669,1699,1700,1701] Tsc! Fui com pressa demais...
+[670] A pesca é uma paixão para a vida toda. Os Pokémon são amigos para a vida toda!
+[671] Ora, veja, uma criança me desafiando! Este velho aqui não vai perder hoje!
+[672] Meus Pokémon? Acabei de pescar!
+[673] Splash?
+[674] Pokémon recém-pescados não são páreo para os bem treinados.
+[675] Aham. É, e sabe...|Como é? Batalha Pokémon? Estou no telefone.|Ah, tudo bem. Eu aceito o seu desafio!
+[676,1579,1580,1581] Pff. Perdi antes de levar a sério!
+[677] Pelo menos posso reclamar pelo telefone.
+[678] Que demora! Vamos começar logo!
+[679] Nunca vi você por aqui. Acha que é forte?
+[680,950,1459] Você é forte!
+[681] Quero ser o melhor com os Pokémon de que eu mais gosto. Não uso os mesmos Pokémon fortes de todo mundo.
+[682] Achei uns Pokémon bons na grama! Acho que eles vão dar conta!
+[683] Puxa. Achei que dava para ganhar.
+[684] Cada Pokémon tem a sua Natureza. Toda vez que capturo um, ele parece diferente. Então deve haver muitas Naturezas!
+[685] Atravessei a caverna, mas ainda tenho energia de sobra.
+[686] Uau! Você tem mais pique que eu!
+[687] É na montanha que nós, Montanhistas, damos o nosso melhor.
+[688] Então vamos lá! Meus Pokémon e eu estamos doidos para começar!
+[689] Confio no meu talento para criar Pokémon. Quer ver?
+[690] Será que não treinei o bastante?
+[691] Hmm... Será que deixo os meus na Creche Pokémon? O que eu faço?
+[692] Ei, você voltou!|Venha enfrentar os meus Pokémon, treinados com todo o cuidado!
+[693] Acabei de buscar o meu Pokémon na Creche. Vamos ver se ficou mais forte!
+[694] Por que acaba assim?
+[695] Meu Pokémon sabia golpes que eu nem imaginava. Fiquei sem saber o que fazer!
+[696] Kate: Que maldade você fez com as minhas irmãzinhas!
+[697] Kate: Não! Não acredito que perdi.
+[698] Kate: Você é forte demais. Não tive a menor chance.|Tome. Você merece.
+[699] Irene: Aaai! Alguém para batalhar!
+[700] Irene: Ohhh! É forte demais!
+[701] Irene: Minha irmã Kate vai pegar você!
+[702] Jenn: Quem vence a Irene não fica sem castigo!
+[703] Jenn: Desculpe, Irene! Mana!
+[704] Jenn: Não fique se achando! Minha irmã Kate é forte!
+[705] Você treina Pokémon? Vamos batalhar para praticar.
+[706] Ah, não! Não consigo vencer...
+[707] Você é forte demais para treinar comigo.
+[708] Você veio! Você veio! Nunca tive ninguém para treinar comigo antes!
+[709] O que foi? O que está fazendo?
+[710] Com Pokémon fortes por perto, não é preciso ter medo da noite.
+[711] O bando que rouba os Pokémon dos outros parece estar crescendo. Tome cuidado também.
+[712] É aqui que eu treino!
+[714] Se falhou no treino, é só se esforçar mais! Meu objetivo é ser Líder de Ginásio!
+[715] Sou o melhor da turma em Pokémon.
+[716,1627,1628,1629] Não! Tem gente melhor que eu...
+[717] Estou me esforçando para ser o destaque da turma.
+[718,911] Eu estava à sua espera!
+[719] Que tipo de Poké Bola você usa?
+[720] Caramba! Não fui rápido o bastante!
+[721] Alguns Pokémon fogem logo. Tente capturá-los com a Bola Veloz do Kurt.|Quando acho uma Bolota Branca, levo para o Kurt. Ele a transforma em uma Bola especial.
+[722] Pego dados de Pokémon pelo rádio. Acho que estou bem.
+[723] Eu desisto!
+[724] A música do rádio muda o humor dos Pokémon selvagens.
+[725] Vou mostrar à minha namorada que sou o máximo!
+[726] Você bem que podia ter perdido para mim...
+[727] Passei vergonha na frente da minha namorada...
+[728] Estou treinando o meu sopro de fogo.
+[729] Ai! Queimei a ponta do nariz!
+[730] A Marcha Pokémon do rádio atrai Pokémon selvagens.
+[731] Fiquei treinando o sopro de fogo enquanto esperava você!
+[732] Admire a minha habilidade e a minha graça!
+[733,1669,1670,1671] Ufa! Que choque!
+[734] Eu ia deslumbrar você com o meu Pokémon premiado. Mas foi o seu talento que me eletrizou!
+[735] E aí! Eu estava à sua espera!
+[736] Vou a qualquer lugar onde apareçam Pokémon Insetos.
+[737,771] Entendi. Então dá para batalhar assim.
+[738] Meu VENONAT me fez vencer o Concurso de Captura de Insetos no Parque Nacional.
+[739] Com os meus Pokémon Insetos, não importa quanto eu tenha que esperar. Nunca fico entediado!
+[740] Meu namorado é fraco, então não posso contar com ele.
+[741] Nossa! Você é tão forte!
+[742] Posso contar mais com o meu Pokémon do que com o meu namorado.
+[743] Está indo para o Ginásio? Eu também!
+[744] Ah. Não consegui vencer...
+[745] As Insígnias de Ginásio são bonitas. Eu coleciono.
+[746] O perigo se esconde na noite!
+[747] Opa!
+[748] Sabe, a noite também tem a sua graça. Mas não exagere, tá?
+# Torre de Rádio tomada pela Equipe Rocket
+[1068] V-você é forte...
+[1069] Há três anos, a Equipe Rocket foi obrigada a acabar.|Mas estamos voltando, e vai ser aqui!
+[1070] Argh! Não venha com gracinhas!
+[1071] Não vamos deixar você estragar os planos da nossa volta!
+[1072] Somos a Equipe Rocket! Gostamos de criar confusão!|Uuh! Ficou com medo?
+[1073] Isso é heroísmo, por acaso?
+[1074] Não somos sempre maus. Só fazemos o que dá vontade.
+[1075] Ei, ei! Não se meta no nosso caminho!
+[1076] Argh. Eu desisto.
+[1077] Nossos Executivos querem tomar este lugar. Eles têm um grande plano. O que será?
+[1078] Ha, ha, ha! Que tédio. Foi fácil demais tomar este lugar!|Vamos, me divirta!
+[1079] Q-quem é você?
+[1080] Você me venceu, e eu não vou esquecer!
+[1081] Uma criança desconhecida andando por aqui? Quem é você?
+[1082] Tsc! Subestimei você!
+[1083] Buá, há, há, há...|Daqui, posso transmitir um sinal tão forte quanto eu quiser.
+[1084] Recebi ordens rigorosas.|Devo esmagar quem desafiar a Equipe Rocket!
+[1085] !!!
+[1086] Falhei na minha missão... Vão descontar do meu pagamento...
+[1087] É ótimo mandar os Pokémon cometerem crimes.
+[1089] Perder me deixa péssimo! Bah! Odeio Pokémon inúteis!
+[1090] Por que a porta se abriu? Você tem algo a ver com isso?
+[1091] Glup! Que momento sombrio.
+[1092] O quê?! Você passou pelos nossos homens no subterrâneo? Como conseguiu?
+[1093] Proton: Ei, espere aí!|Não foi você quem nos atrapalhou no Poço SLOWPOKE?|Entendi... Você faz tudo isso só para me irritar. Cuidado!|Mas, já que é o que você quer, vou mostrar toda a fúria de um Executivo da Equipe Rocket!
+[1094] Sério que você me perseguiu até aqui?!
+[1095] Argh... O que é você?!
+[1096,1292,1359] Ufa...
+[1097] Proton: Você pode ter vencido desta vez... Mas só fez crescer a fúria da Equipe Rocket...
+[1098] Excelente!|Esta Torre de Rádio vai realizar o nosso grande projeto.
+[1099] Hmmm... Todo grande plano tem os seus imprevistos.
+[1100] Você acredita mesmo que pode deter a Equipe Rocket?
+[1101] Quer resgatar o Diretor? Que pena, mas não vai dar, porque eu vou derrotar você!
+[1102] Não! Inacreditável!
+[1103] Eu não acredito! Fui derrotada!
+[1104] Ah, não! Eles são tão inúteis!
+[1105] O quê? Estou perdendo?
+[1106] Ei, espere, é sério isso?!
+[1107] Tá bom, tá bom. Eu conto onde ele está.
+[1108] Ariana: Ei, você... Lembra de mim, do esconderijo na Cidade de Mahogany?|Desta vez...|Hi, hi, hi. Desta vez... parece que não há mesmo ninguém com você. Que solidão...|Então vai ser bem fácil. Venha! Vamos acabar com isto!
+[1109] Ei, o que pensa que está fazendo?!
+[1110] O q... O quê... Por que você é tão forte?!
+[1111] Aaaaaaah! Não pode ser!|Lutei com tudo e perdi mesmo assim...
+[1112] Que desperdício... não usar a sua força para o mal!|Pff... Gente como você nunca vai entender o nosso brilhantismo, nem em um milhão de anos!|É uma pena... Passei a respeitar de verdade a sua força.
+[1113] Você não vai nos atrapalhar antes que a notícia da nossa volta chegue ao Giovanni!
+[1114] É impossível...
+[1115] Não! Perdoe-me, Giovanni!
+# Ruínas de Alph, Caverna Union e Poço dos SLOWPOKE
+[1116] Hmmm... Este é um lugar estranho.
+[1118] Gosto de pensar aqui.
+[1119] O Supersônico do ZUBAT vive confundindo o meu Pokémon. Estou irritado de verdade com isso!
+[1120] Meu fogo apagou!
+[1121] Já treinei os meus Pokémon, mas treinei muito mais o meu sopro de fogo.|Não tente fazer isso em casa, tá?
+[1122] Com luz, a caverna não dá medo. Com força, os Pokémon não dão medo.
+[1123] CLARÃO!
+[1124] É o fogo do meu Pokémon que ilumina esta caverna.
+[1125] Ando por toda parte atrás de Pokémon.|Você também procura Pokémon? Então estamos competindo para ver quem coleciona mais!
+[1126] Argh. Coitado do meu Pokémon...
+[1127] Toda sexta-feira, dá para ouvir rugidos de Pokémon no fundo da caverna.
+[1128] Está indo para Azalea, é? Deixe o meu Pokémon ver se você batalha bem.
+[1129] Oh, oh, oh!
+[1130] Muito bem! Está decidido.|Não saio daqui até os meus Pokémon ficarem mais fortes!
+[1131] Uau! Que surpresa! Não esperava ver ninguém por aqui!
+[1132] Uau! Que derrota!
+[1133] Me enganaram e me venderam uma Cauda de SLOWPOKE... Tenho pena do pobre Pokémon.
+[1134] Quem está aí? Deixe a mim e ao meu Pokémon em paz!
+[1135] Vá... Vá embora!
+[1136] Só eu e o meu Pokémon. Estou louco de alegria.
+[1137] Vim até aqui para pesquisar Pokémon.|Vou mostrar as minhas descobertas em uma batalha de verdade!
+[1138] Fui eu que aprendi algo com a sua demonstração!
+[1139] Eu devia reunir e divulgar o que descobri. Talvez até fique famoso como o Professor Elm.
+[1140] Faz tempo que não vejo outra pessoa.|Não tenha vergonha. Vamos batalhar!
+[1141] Uurggh...
+[1142] Faz tempo que me perdi aqui...|Não me incomodo com o lugar, mas estou com taaanta fome!
+[1143] Ora, quem diria! Uma visita!
+[1144] Uá, há, há! Você tem garra!
+[1145] Eu moro aqui embaixo. Venha me visitar quando quiser!
+[1146] Existem dois tipos de pessoa: as que têm estilo e as que não têm.|Qual delas é você?
+[1147] O seu estilo é deslumbrante!
+[1148] Admito que o seu estilo com os Pokémon é incrível e cheio de vida.|Você só vai melhorar!
+[1149] Estou treinando. Que tal uma batalha?
+[1150] Ah, não! Não sou páreo para você.
+[1151] Vou treinar por conta própria até melhorar.
+[1152] Se for para achar os Pokémon de que gosto, vou a qualquer lugar.|É assim que se treina de verdade.
+[1153] Prefiro fazer carinho no meu Pokémon a batalhar!
+[1154] Só uma vez por semana, um Pokémon aparece na beira da água.|Eu queria ver esse Pokémon...
+[1155] Não importa aonde a gente vá, sempre tem alguém que não concorda conosco...
+[1156] É sério? Você veio até aqui achando que podia estragar os nossos planos?
+[1157] Grr... Uma criança boa assim... Por essa eu não esperava.
+[1158] Parar de cortar Caudas de SLOWPOKE?|Se a gente ouvisse você, a fama da Equipe Rocket iria para o ralo!
+[1159] É... forte demais...
+[1160] A gente precisa do dinheiro, mas vender Caudas de SLOWPOKE?|Vida de Recruta da Equipe Rocket é dura!
+[1161] Hunf! Eu estava de guarda lá em cima quando um velhote gritou comigo.|Levei um susto tão grande que caí aqui embaixo.|Que tal eu descontar a minha raiva em você?
+[1162,1687,1688,1689] Argh! Hoje NÃO é o meu dia!
+[1163] É, andamos cortando as caudas dos SLOWPOKE para vender.|A Equipe Rocket faz qualquer coisa por dinheiro!
+[1164] Parar de cortar Caudas de SLOWPOKE?|O quê?! Quer que a gente desobedeça uma ordem direta do Executivo Proton?|Se quer nos impedir, vai ter que derrotar todo mundo! Tente, se for capaz!
+[1165] Sua peste!
+[1166] As Caudas de SLOWPOKE crescem de novo rapidinho!|Além disso, foi ordem do Proton, e é isso que me preocupa mais!
+# Túnel Goldenrod e depósito
+[1232] Meu Pokémon acabou de cortar o pelo! Vou mostrar como ele é forte!
+[1233] Aiaiaiai!
+[1234] Os seus Pokémon vão gostar mais de você se cortar o pelo deles.
+[1235] Acho que você tem uns Pokémon raros. Deixe-me ver!
+[1236] Gah! Perdi! Que raiva!
+[1237] Você está fazendo uma Pokédex? Então vai uma dica quente.|Batalhe com o máximo de Treinadores que encontrar nas rotas e cavernas.|Os Pokémon deles ficam registrados na Pokédex e ainda fazem os seus crescerem!
+[1238] Me expulsaram do Salão de Jogos. Eu só ganhava no novo jogo de Fichas, e acharam que era trapaça...
+[1239] ...Resmungo...
+[1240] Acho que vou ter que jogar limpo...
+[1241] Você leva em conta os tipos dos Pokémon na batalha?|Quem conhece os tipos de Pokémon se sai melhor.
+[1242] Ai, ai, ai!
+[1243] Conheço todos os tipos de Pokémon. Mas só uso um.
+[1244] Passe tudo o que tem!
+[1245] Piedade!
+[1246] Roubar e vender! É o básico do crime, garotada!
+[1247] Largaram esta obra antes de terminar. Estou procurando o que sobrou de valor.
+[1248,1414] Tão forte...
+[1249] O depósito subterrâneo?|O que você quer lá? Não tem nada lá embaixo.
+[1250] Uma porta se abre, outra se fecha. Duvido que você chegue aonde quer!
+[1251] Oh-oh! A indecisão me derrubou!
+[1252] Eu também me confundi...|Tenho quase certeza de que o botão verde é o último a apertar... acho?
+[1253] Não me importa se você se perdeu. Quem aparece aqui vira vítima!
+[1254] Urgh! É, você se acha demais, né?
+[1255] Você deve ter gelo nas veias para enfrentar a Equipe Rocket.
+[1256] Quá, há, há!|As portas estão confundindo você?|Se me vencer, eu conto um segredo!
+[1257] Uuuh... Estraguei tudo.
+[1258] Tudo bem. Uma dica!|Olhe a cor dos botões. Você aperta um botão, e a porta da mesma cor se abre...
+[1259] Você se perdeu? Não, não pode ser. Não está com cara de medo. Vou lhe dar um bom motivo para ter medo!
+[1260] Como você pôde?
+[1261] Vá para onde quiser! Suma! Eu nem ligo!
+[1262] Você não passa daqui! Não tenho piedade dos inimigos, muito menos de criança!
+[1263] Maldição!
+[1264] Perdi...|Por favor, me perdoe, Giovanni!
+[1265] Rá, rá, rá! Eu me lembro de você!|Você me pegou de jeito no nosso esconderijo!
+[1266] Rá, rá, rá! Então foi assim que você conseguiu!
+[1267] Rá, rá, rá! Foi divertido demais!
+[1268] Como você chegou até aqui? Bom, não tem jeito. Vou me livrar de você.
+[1269] Foi de mim que se livraram...
+[1270] A Equipe Rocket vai continuar, à espera da volta do Giovanni.|Vamos fazer o que for preciso.
+# Rival em Ecruteak e depois
+[21,25,29] No desespero, às vezes até os fracos conseguem revidar.
+[22,26,30] Não percebe que estou pegando leve com você?
+[23,27,31] ...Hunf!|Nunca mais luto com gente fraca. É brincadeira demais.
+[24,28,32] ...Hunf!|Nunca mais luto com gente fraca. Não tenho tempo para perder assim.
+[45,49,53] Entendi. Parece que não foi só sorte que trouxe você até aqui.
+[46,50,54] Hunf! Foi forte demais para mim...
+[47,51,55] ...Não consegui vencer...|Dei tudo o que eu tinha...|O que você tem e me falta... Começo a entender|o que aquele Domador de Dragões me disse...
+[48,52,56] ...Hunf!|Eu sabia. A força é tudo. Nada mais importa.
+[57,61,65] Entendi. Você não veio a Kanto só para se exibir...
+[58,62,66] Vejo que você também não estava brincando...
+[59,63,67] Hunf! Acho que não tem jeito...
+[60,64,68] Hmm, parece que os meus Pokémon são bem bons.
+[69,73,77] Por quê?! Ainda tenho um!
+[70,74,78] Acha que já venceu?
+[71,75,79] ...|Tá. Eu perdi...
+[72,76,80] ...|Ufa... Com os meus parceiros, eu vou ser o Campeão!
+[81] Odeio admitir, mas você venceu.
+[82] Isso! SUICUNE, você estava nos vendo?
+# Líderes de Ecruteak, Olivine e Cianwood
+[92,116] Não, ainda não acabou! Ainda acredito que vamos conseguir!
+[93,117] Temos mais disciplina que qualquer um!
+[94,118] Como isso é possível...
+[95,119] Aço bem temperado não enferruja com uma coisa dessas!
+[96,120] O aço resiste até o fim!
+[97,121] Muito bem...
+[98,122] Ainda não perdemos!
+[99,123] Não... Ainda... não...
+[100,124] Nós... perdemos...
+# Ginásio de Ecruteak
+[166] Eu vou vencer!
+[167] Eu... Eu... Eu perdi!
+[168] Quem mais quer vencer é quem vence!
+[169] Perdeu o caminho? Se quiser uma dica, me derrote!
+[170] O-o quê?
+[171] Difícil achar o caminho? Ele está bem na nossa frente!
+[172] Passei a primavera com os meus Pokémon. Depois o verão, o outono e o inverno...|E a primavera voltou. Vivemos juntos há muito tempo.
+[173] Vitórias e derrotas... Já vivi as duas.
+[174] De onde vieram os Pokémon?
+[175] Será que você consegue causar algum dano aos nossos Pokémon?
+[176] Ah! Muito bem!
+[177] Só usamos Pokémon do tipo Fantasma.|Nenhum golpe do tipo Normal os atinge!
+# Ginásio de Cianwood
+[178] Meus Pokémon e eu somos unidos pela amizade. Nosso laço nunca vai se romper!
+[179] Isto não é real!
+[180] Você também parece ter um laço forte com os seus Pokémon!
+[181] Nós, das artes marciais, não tememos nada!
+[182] Que choque!
+[183] Pokémon do tipo Lutador têm medo do tipo Psíquico...
+[184] Palavras são inúteis. Deixe os punhos falarem!
+[186] Perdi! Estou sem palavras!
+[187] Meus punhos furiosos vão despedaçar os seus Pokémon!
+[188] Fui despedaçado!
+[189] Meus Pokémon perderam... Meu... meu orgulho está em pedaços...
+[461,630,1286] ...
+# Rotas 36 a 39
+[749] Vou adivinhar o que você está pensando!
+[750] Eu errei.
+[751] Se você lê a mente do oponente, ataca com mais eficiência!
+[752] Posso me preparar direitinho para qualquer Pokémon!
+[753] Hã...? A minha previsão estava errada?
+[754] Snif... Eu estudo cinco horas seguidas todo dia...|Acho que quem só lê o livro perde muita coisa.
+[755] Eu me preparei perfeitamente enquanto esperava você!
+[1678,1679,1680] Hã? Achei que a minha previsão estava certa...
+[756] Dormindo, os Pokémon não fazem nada. Vou mostrar como isso é assustador!
+[757] Perdi. Que tristeza...
+[758] Fazer o Pokémon dormir ou ficar paralisado são boas táticas de batalha.
+[759] Tori: Vamos batalhar!
+[760] Tori: Perdi...
+[761] Tori: Nem fazendo dupla com a Til eu venci...
+[762] Tori: Vamos batalhar quando você tiver pelo menos dois Pokémon.
+[763] Til: Muito bem, lá vai um Pokémon.
+[764] Til: Perdi...
+[765] Til: A Tori se esforçou muito por mim, mas perdemos mesmo assim...
+[766] Til: Não dá para batalhar se você só tem um Pokémon...
+[767] Voe alto no céu, meu querido Pokémon pássaro!
+[768] Agora, dá vontade de sair voando.
+[769] Pretendo treinar na Cidade de Cianwood para ensinar o meu Pokémon a Voar.
+[770] Ei, você entende de Pokémon?|Se entender mesmo, quero que me ensine umas coisas.
+[1708,1709,1710,1711,1712,1713] Entendi. Então é assim que você batalha.
+[772] Eu sei uma coisa boa!|O leite da Fazenda Moomoo é famoso pelo sabor.
+[773] Ah, você apareceu de novo! Ainda quero aprender tanta coisa com você!
+[774] Já estive no exterior, então conheço todo tipo de Pokémon!
+[775] A sua habilidade é de nível mundial!
+[776] No mundo todo, pessoas de todo tipo vivem felizes com os Pokémon.
+[777] Quero testar uma coisa que aprendi hoje.
+[778,1606,1607,1608] Acho que não estudei o bastante.
+[779] Tenho tantas provas que sobra pouco tempo para os Pokémon.|Por isso, quando consigo batalhar, eu me concentro de verdade.
+[780] Você veio ao lugar certo!|É hora de testar tudo o que aprendi hoje!
+[781] Oi! Mas que gracinha você é! Posso ver os seus Pokémon?
+[782] Que bom que vi os seus Pokémon!
+[783] Ver Pokémon parece acalmar os meus nervos.
+[784] Deixe-me ver do que os seus Pokémon são capazes.
+[785] Ooh, os seus Pokémon têm potencial.
+[786] Sabe como cada Pokémon tem as suas capacidades?|Com as pessoas também é assim. Cada uma tem o seu potencial.
+[787] Posso me gabar dos meus Pokémon?
+[788] Não consegui me gabar...
+[789] Não vou ouvir você se gabar! Nós, Pokéfãs, temos a regra de não ouvir os outros se gabando!
+[790] Eu estava esperando! Queria tanto me gabar para você!
+[1681,1682,1683] Não consegui me exibir...
+[791] Que Pokémon adoráveis. Vamos mostrar os nossos ao mesmo tempo.
+[792] Não me importo de perder.
+[793] Já ouviu falar dos Pokémon bebês? Aposto que são uma graça!
+[794] Acabei de voltar a Olivine. E então, que tal uma batalha Pokémon?
+[795] Uáááárgh!
+[796] Meus Pokémon foram capturados e criados no exterior. São os meus companheiros nas longas viagens.
+# Mar: rotas 40 e 41
+[797] É preciso se aquecer antes de entrar na água.|Isso é o básico.
+[798] Tá bom! Eu desisto!
+[799] A Cidade de Cianwood fica bem longe daqui.
+[800] Ei, você é jovem e tem saúde! Não monte no Pokémon! Nade!
+[801] Oh-oh. Perdi...
+[802] Nadar exercita o corpo inteiro. Faz bem à saúde.
+[803] Vai para Cianwood?|Que tal uma batalha rápida antes?
+[804] Essa eu perdi!
+[805] Acho que nado melhor que você. É isso aí!
+[806] Nada de boia para mim. Vou agarrada a um Pokémon do mar!
+[807] Ooh, estou ficando tonta!
+[808] Enquanto eu boio assim, as ondas me levam.
+[809] A água aqui está quentinha. Estou bem solto. Claro, eu enfrento você!
+[810] Caramba! Minha pele está toda enrugada!
+[811] Não é relaxante ficar só boiando assim?
+[812] Estou meio cansado. Se eu vencer, me empreste o seu Pokémon.
+[813] Puf, puf...
+[814] Cianwood fica tão longe. Mas voltar para Olivine também não é fácil. O que eu faço?
+[815] Está vendo aquelas ilhas cercadas de redemoinhos? Só pode haver um segredo ali!
+[816] Qual é o segredo da sua força?
+[817] Era uma noite escura e de tempestade...|Vi um Pokémon gigante sair voando das Ilhas Redemoinho.|Penas se soltavam das suas asas prateadas.
+[818] As ondas aqui são bravas. Elas cansam quem nada.
+[819] Estou acabado!
+[820] As correntes não me deixam chegar àquela ilha.
+[821] Você procura os segredos das Ilhas Redemoinho?
+[822] Ooh, você tem muito fôlego!
+[823] Um segredo das Ilhas Redemoinho... Lá dentro é um breu!
+[824] Estou indo para as Ilhas Redemoinho. Vou explorar com as minhas amigas.
+[825] Então é assim que se faz?
+[826] Dizem que há um Pokémon grande nas profundezas das Ilhas Redemoinho. O que será?
+[827] Você fica tão elegante montando o seu Pokémon.
+[828] Estou arrasada...
+[829] Não havia uma música famosa sobre um menino que montava um LAPRAS?
+[830] O tempo está tão bonito que fico nas nuvens!
+[831,1480] Ohhh!
+[832] Queimadura de sol é a pior coisa para a pele.|Mas não uso protetor solar. Não quero poluir a água.
+[833] Se precisar descansar, é só ficar boiando. Você recupera o fôlego e segue com tudo.
+[834] Oh! Você tem mais energia que eu.
+[835] Ouvi rugidos vindos do fundo das ilhas.
+[836] À noite, os STARYU se juntam perto da superfície da água.
+[837] Oh, céus...
+[838] Os STARYU se acendem todos ao mesmo tempo. É tão bonito que dá medo.
+# Teatro de Dança
+[925] Oh, quanta força você tem.
+[926] Oh, foi por pouco! Eu quase venci.
+[927] Não tenho mais nenhum Pokémon...
+[928] Oh, você é uma maravilha...
+[929] Ooh, você também entende muito de Pokémon.
+[930] Parece que eu perdi...
+# Torre Queimada e Parque Nacional
+[1047] Estou treinando o meu sopro de fogo na Torre Queimada! Não tente fazer isso em casa!
+[1048] Fuuush... Fuuush... Fuuuuuum...
+[1049] Ops, não me entenda mal! Não fui eu que queimei esta torre!
+[1050] Não se preocupe! Quem sopra fogo conhece o verdadeiro poder dele melhor que ninguém!
+[1051] Obrigado pela batalha tão quente!
+[1052] Esta torre queimou porque foi atingida por um raio.|O fogo que eu sopro não é nada perto disso...
+[1053] Adoramos os nossos Pokémon, mesmo que eles não gostem da gente. Ser Pokéfã é isso.
+[1054] M-meu Pokémon!
+[1055] Perdi a batalha, mas os meus Pokémon ganham o prêmio de mais adoráveis.
+[1056] Meu Pokémon é uma gracinha. Deixe-me contar o orgulho que ele me dá.
+[1057,1693,1694,1695] Em orgulho eu venço você, mas...
+[1058] Devo dizer que os seus Pokémon também são bem fofos.
+[1059] Eu estava aqui esperando para me gabar do meu Pokémon para você!
+[1060] Alô? Por que está me encarando?|Ah, uma batalha?
+[1061,1702,1703,1704] ...Hmmm...
+[1062] Você ficou me encarando, e achei que eu tinha feito algo errado.
+[1063] O que foi? Encarando os outros...|...Ah, eu não prometi algo a alguém? Foi a você?
+[1064] O mundo é profundo. Ainda há muita coisa que não sabemos. Mas eu sei mais que você!
+[1065] O-o-o quê?
+[1618,1619,1620] Hã?
+[1066] Há muito para aprender.|Por exemplo... Existem mais de 90 tipos de MT. E os Pokémon recebidos em trocas sobem de nível mais rápido.
+[1067] Eba! Você cumpriu a promessa e voltou!
+# Farol de Olivine
+[1167] O que veio fazer aqui? Só ficar olhando com essa cara? Sugiro que vá embora!
+[1168] Você se preocupa mesmo...
+[1169] Como é que se sobe, afinal?|Quero visitar o Pokémon doente, mas não consigo chegar lá em cima...
+[1170] Estamos bem no alto aqui. Meus Pokémon pássaros estão em ótima forma.
+[1171] Ops... Eles caíram...
+[1172] Meus Pokémon pássaros treinaram em Cianwood. Já que perdi, talvez a gente atravesse o mar.
+[1173] Viajo pelo mundo para treinar os meus Pokémon. Agora, quero batalhar com você.
+[1174] ...Ahh... Preciso treinar um pouco mais...
+[1175] A Jasmine usava Pokémon do tipo Pedra, como ONIX.
+[1176] Hein? Isto aqui não é lugar para brincar.
+[1177,1576,1577,1578] Ah! Vejo que você leva a sério.
+[1178] Lá em cima fica o Pokémon que mantém o Farol aceso.|Os Pokémon brilham quando têm saúde, igualzinho às pessoas.
+[1179] Ei, você voltou!
+[1180] Jasmine é a Líder do Ginásio desta cidade. Vou levá-la de volta comigo.|É melhor ninguém ficar no meu caminho!
+[1181] Aaah! Meu Pokémon!
+[1182] É mesmo. Qualquer pessoa ficaria preocupada se o seu Pokémon estivesse mal.
+[1183] Os homens do mar estão sempre atrás de uma boa briga!
+[1184,1609,1610,1611] Urf! Perdi!
+[1185] Que poder! Que tal navegar pelos mares comigo?
+[1186] Ei, você voltou! Bem na hora de eu me exibir!
+[1187] Marinheiros são bondosos e fortes. E você?
+[1188] Você tem bondade e força...
+[1189] Toda vez que volto a Olivine, visito o Ginásio.|O tipo dos Pokémon da Líder mudou, e eu nem percebi.
+[1190] A Jasmine deve estar morrendo de preocupação com o Pokémon daqui. Ela nem sorri mais.
+[1191] Eu também não consigo sorrir...
+[1192] Falando em doença, ouvi dizer que há uma boa Farmácia em Cianwood.
+[1193] Eu queria enfrentar a Jasmine, mas ela não está com cabeça para isso. Que tal você?
+[1194] Opa, opa. É demais para mim!
+[1195] Ser Líder de Ginásio não é só ser forte. Também é preciso ter compaixão.
+# Rotas 47 e 48
+[1535] Você estava mesmo olhando?
+[1536] Duff: Cuidar da minha namorada faz o meu coração voar!
+[1537] Duff: Não fui páreo para você...
+[1538] Duff: Obrigado pela batalha impressionante! Tchau!
+[1539] Duff: Se quiser nos enfrentar, vai precisar de mais de um Pokémon.
+[1540] Eda: O que sinto pelo meu namorado é vasto e profundo como o oceano.
+[1541] Eda: Você é mesmo especial...
+[1542] Eda: Você também devia encontrar um par maravilhoso.
+[1543] Eda: Oh-oh. Você só tem um Pokémon?
+[1544] Thom: Um mais um são dois. Mas nós dois juntos somos muito mais fortes!
+[1545] Thom: Não era o que eu esperava...
+[1546] Thom: Parece impossível prever a sua força!
+[1547] Thom: Você devia andar com mais Pokémon, né?
+[1548] Kae: Nós dois não somos uma dupla sem graça!
+[1549] Kae: Você também foge do comum!
+[1550] Kae: Achei que você era só mais uma pessoa qualquer. Nossa, como me enganei!
+[1551] Kae: Não sabia que precisa de pelo menos dois Pokémon para nos enfrentar?
+[1552] Sentir falta dos outros... faz parte...|Mas batalha é batalha, então vamos lá!
+[1553] Uá, há, há!
+[1554] Depois da batalha, sempre se despeça com uma risada!
+[1555] Não me dou bem com multidões, então estou acampando aqui com os meus Pokémon! Você também é assim?
+[1556] Acho que eu devia ir mais para dentro da montanha...
+[1557] Até mais!
+[1560] Oh, mas que gracinha! Por que não batalha comigo?
+[1561] Você manda bem...
+[1562] Oh, aprendi uma coisa. Existe gente como você, com muita habilidade mesmo sendo tão jovem...
+[1563] Ei, ei, você aí, tão jovem! Não quer batalhar comigo?
+[1564] Uau, quanta força...
+[1565] Você... O que será que o futuro lhe reserva...
+# Líderes de Mahogany e Blackthorn; Lance
+[101,125] Hunf... Você treina mesmo muito bem.
+[102,126] O salgueiro é o meu lema: flexível e difícil de quebrar. Ainda não desisti.
+[103,127] Hmm. Parece que a minha sorte acabou.
+[104,128] Só falta um Pokémon? É aqui que a batalha começa de verdade!
+[105,129] Você está brincando, né? Quem devia vencer era eu! Eu já tinha decidido!
+[106,130] Eu perdi? ...|Não acredito. Deve haver algum engano...
+[232,247] Muito bem! Achei que isto nunca aconteceria!
+[233,248] Eu nunca desisto, aconteça o que acontecer. Você também deve ser assim, não?
+[234,249] ...Acabou.|Mas é uma sensação estranha. Não estou com raiva por ter perdido. Na verdade, estou feliz.|Feliz por ter visto alguém tão incrível chegar ao topo da Liga!
+[1558] Viu só, Clair?
+[1559] Ah, entendi...
+# Ginásio de Mahogany
+[190] Para chegar ao Pryce, o nosso Líder de Ginásio, pense antes de deslizar.
+[191] No esqui eu não perderia para você...
+[192] Se você não deslizar com precisão, não vai longe neste Ginásio.
+[193] Olhe só a minha curva paralela!
+[194] Não! Você me fez levar um tombo!
+[195] Eu não devia ter me gabado do meu esqui...
+[196] Ei, ei, está tremendo? Bateu medo de me enfrentar?
+[197] A sua força é tanta que dá medo!
+[198] Quem é mais forte geralmente nem parece tão forte. Acho que você é assim.
+[199] O chão deste Ginásio escorrega. É divertido, né?|Mas, olhe, aqui ninguém está de brincadeira!
+[200] Viu como a gente leva a sério?
+[201] Este Ginásio é ótimo. Adoro andar de snowboard com os meus Pokémon!
+[202] Eu sei o segredo do Pryce.
+[203] Tá bom. Vou contar o segredo do Pryce.
+[204] O Pryce é forte porque...|Todo dia ele se senta em um gelo muito frio e treina o corpo e o espírito!
+# Ginásio de Blackthorn
+[205] É a sua primeira batalha contra dragões? Vou mostrar como eles são fortes!
+[206] Que pena.
+[207] Você já viu Lance, o Domador de Dragões? Não acredito em você.
+[208] Não é que todo mundo aqui só use Pokémon do tipo Dragão. É mais do que isso...|O que nos interessa são Pokémon fortes. Esse é o meu lema!
+[209] Bem o que eu esperava.
+[210] Preciso deixar os meus Pokémon mais fortes!|Tanto os Pokémon quanto quem os treina precisam de treinamento!
+[211] Minha chance de perder? Nem um por cento!
+[212] Que estranho.
+[213] Agora conheço os meus pontos fracos. Obrigado por me mostrar!
+[214] Tenho treinado muito com a Clair. Não tem como eu perder!
+[215] ...Oh, que decepção!
+[216] Oh... Parece que preciso treinar mais, hein?
+[217] Os dragões são Pokémon sagrados. São cheios de energia vital.|Se você não levar a sério, não vai conseguir vencê-los.
+[218] É isso aí!
+[219] Os dragões são fracos contra golpes do tipo Dragão.
+# Esconderijo da Equipe Rocket
+[402,1211] Eu sabia que ia perder...
+[580] Aiiiiii! Não, não, não, acreditar nisso não posso! Muito forte você ser! Páreo para você eu não sou!
+[1196] Isto aqui já foi um esconderijo ninja.|Há armadilhas para confundir intrusos como você.
+[1197] Entendo...
+[1198] O PC da minha mesa é o botão que desliga o alarme dos PERSIAN.|Nem pense em mexer nele, ouviu?
+[1199] He, he. Acha que está com sorte, é?|Vá em frente, dê mais um passo. Pusemos explosivos no chão! Pise em um e... BUM!
+[1200] Cabum!
+[1201] Onde estão as armadilhas? É... Bem...|Nem eu lembro mais!
+[1202] Grr... Eu falhei...
+[1203] Há câmeras de vigilância nas estátuas de Pokémon.|Vamos continuar aparecendo até você apertar um botão secreto.
+[1204] Argh! Estou ficando nervosa!
+[1205] Iiiih!
+[1206] Tsc, você tem força mesmo.|Que pena. Se entrasse para a Equipe Rocket, poderia chegar ao cargo de Executivo.
+[1207] A porta não abre?|Dã, é óbvio. Ela precisa de uma senha que só a Equipe Rocket sabe.
+[1208] O quê? Eu perdi?
+[1209] He, sou só um Recruta da Equipe Rocket. Não sei a senha. Azar o seu.
+[1210] Oh, uma criança? Não gosto muito disso, mas eliminar você eu devo.
+[1212] Na última missão, também levei uma surra de uma criança. Estávamos sequestrando Pokémon, e um menino de cabelo vermelho comprido e olhar malvado acabou comigo...
+[1213] Sua pestinha!
+[1214] Grrrr...
+[1215] He, só quem guarda a sala do chefe sabe a senha daquela porta.|Onde fica a sala do chefe? Quem sabe? Vá procurar.
+[1217] Ei, você é demais!
+[1218] Uau, que força!
+[1219] N-não consegui fazer nada... Giovanni, por favor, me perdoe...
+[1220] Eu trabalhava na Silph, mas agora comando pesquisas para a Equipe Rocket.|Uma criança intrometida como você precisa de castigo.
+[1221] Um mero erro tático me custou caro...
+[1222] Um sinal de rádio que enlouquece os Pokémon... Minha experiência é um sucesso total. Minha promoção está garantida. Esta derrota não significa absolutamente nada.
+[1223] Não ligo se os Pokémon se machucam com a nossa experiência.
+[1224] O meu forte é pensar, não batalhar.
+[1225] Se aumentarmos a potência do sinal de rádio e transmitirmos para o país inteiro...|Só de pensar, fico empolgado!
+[1226] Rá, rá, rá!|Quer me desafiar para uma batalha? Rá! Que maluquice, mas que coragem!|Gostei! Se conseguir me vencer, eu conto uma senha da sala do chefe!
+[1227] A senha da porta do chefe é...|CAUDADERATICATE.
+[1228] A senha da porta do chefe é... CAUDADERATICATE.|Mas, se você não tiver as duas senhas... Rá, rá, rá!
+[1229] Se eu sei a senha?|Talvez.|Mas gente fraca não vai arrancá-la de mim!
+[1230] A senha da porta do chefe é...|CAUDADESLOWPOKE.
+[1231] A senha da sala do chefe é CAUDADESLOWPOKE.|Mas ela não serve para nada sem as duas senhas.
+# Toca do Dragão e Monte Mortar
+[1271] Uáááárgh! Fui derrotado!
+[1272] Você! Como ousa entrar sem convite?
+[1273] Q-que força!
+[1274] No Santuário à frente mora o Mestre do nosso clã de Domadores de Dragões.|Você não pode ir entrando assim!
+[1275] Você não devia estar aqui!
+[1276] Ai, caramba, perdi!
+[1277] Logo o nosso Mestre vai me dar permissão para usar dragões.|Aí vou me tornar uma Domadora de Dragões admirável e ganhar a aprovação dele.
+[1278] É gente estranha... Alguém que a gente não conhece.
+[1279] Ai, ai.
+[1280] Foi como batalhar com o Lance.
+[1281] A gente luta em dupla. Volte depois com mais Pokémon.
+[1282] Quem é você?
+[1283] Que maldade.
+[1284] A gente vai contar tudo.|O Mestre vai ficar bravo com você.
+[1285] Você não tem Pokémon suficientes. Volte quando tiver mais.
+[1526] Ei! Hugh!
+[1527] Confundi você com outra pessoa...
+[1528] Vim explorar o Monte Mortar, mas me perdi do meu parceiro...|Você viu alguém com um SEADRA? Aquele SEADRA é muito bom em usar Cachoeira, sabe?
+[1529] Oi! Markus!
+[1530] Ops! Confundi você feio!
+[1531] Vim explorar o Monte Mortar, mas me perdi do meu parceiro...|Você viu alguém com um SLOWPOKE? Aquele SLOWPOKE é muito bom em usar Força, sabe?
+[1532] Desta vez eu não perco!
+[1533] Perdi para uma criança?
+[1534] Um tempo atrás, um cara do karatê quis batalhar. Ele era absurdamente bom.|Acabou comigo.|Disse algo sobre treinamento e foi mais para o fundo. Por que será?
+# Rotas 42 a 45
+[839] Deixe eu demonstrar o poder dos Pokémon que pesquei!
+[840,1690,1691,1692] O quê? Isso não está certo.
+[841] Quero chegar ao topo usando os Pokémon que pesquei. É a melhor parte da pescaria!
+[842] Eu? Não fiquei esperando nada. Não sabia que pescar era tão chato!
+[843] Ei!|Este é o meu lugar secreto! Fora daqui, gente de fora!
+[844] Eu devia ter usado a minha Pedra da Lua...
+[845] Você está completando uma Pokédex?|Uau, deve conhecer uns Pokémon bem raros! Posso ver, por favor? Por favor?
+[846] Você sabe como é o outro lado do Monte Mortar?|Se me vencer, eu conto.
+[847] Guá, há, há! Perdi!
+[848] Contei uma mentira para me gabar. Desculpe!|Há uma cachoeira enorme no caminho, então nunca fui ao outro lado do Monte Mortar!
+[849] Dá para fazer tanta coisa com os meus Pokémon! É divertido demais!
+[850] Perder não tem graça nenhuma...
+[851] O que está acontecendo no Lago da Fúria? A gente ia acampar lá.
+[852] Estou em uma fase ruim.|Talvez seja o meu equipamento. Vamos batalhar para mudar de ares!
+[853] Perdi, mas me sinto melhor mesmo assim.
+[854] A Bola Isca do Kurt é a melhor para capturar Pokémon fisgados.|Funciona bem melhor que uma Ultra Bola.
+[855] Eu adoro Pokémon!|Foi por isso que comecei a colecionar Pokémon, e é por isso que vou continuar!
+[856] Como você pôde fazer isso comigo?
+[857] Do que mais eu gosto além de Pokémon?|Da Mary, do rádio. Aposto que ela é uma graça!
+[858] Ei! Você tem algum Pokémon raro?
+[859,1675,1676,1677] Oh, meus pobres Pokémon! Queridinhos!
+[860] Eu ficaria feliz só de ter um único Pokémon raro.
+[861] Eu estava esperando! Você trouxe algum Pokémon raro?
+[862] Dá para acreditar?|Um menino de cabelo vermelho zombou do meu precioso Pokémon!|Hunf! O meu Pokémon é ótimo!
+[863] Meu NIDOKING foi extraordinário!
+[864] Tudo bem cada pessoa gostar de tipos diferentes de Pokémon.|Pokémon não é só ter o mais poderoso.
+[865] Também vai para o Lago da Fúria? Vamos brincar um pouquinho!
+[866,1639,1640,1641] Brinquei demais!
+[867] Estou fazendo um piquenique com os Pokémon. Quer participar?
+[868] Ei, você veio! Vamos brincar!
+[869] Você conhece os Pokémon pássaros lendários?
+[870,1696,1697,1698] Ufa! Você é fogo.
+[871] ARTICUNO, ZAPDOS e MOLTRES são os três Pokémon pássaros lendários.|Mas ouvi dizer que há outros pássaros lendários.
+[872] Como vão as coisas? Você viu o Pokémon lendário?
+[873] Só de olhar, sei que você treina bem.|Eu sou bom com Pokémon e vejo que você também entende do assunto.
+[874] Tsc! Foi uma derrota completa da minha parte.
+[875] Uau. Quantas Insígnias você tem. Não é à toa que tem tanta força.|Será que o Morty, do Ginásio de Ecruteak, ainda está treinando? Ele acabou comigo.
+[876] Você parece forte.|Quem treina bem procura oponentes fortes por instinto.
+[877] Não! Assim não dá mesmo.
+[878] Todo mundo melhora com muitas batalhas. Batalhei muito para chegar aonde estou hoje: na elite.
+[879] Com certeza eu vou vencer!
+[880] Argh... Que derrota chocante...
+[881] É importante ter a convicção do seu lado.
+[882] Ai! Por sua causa, perdi um POLIWAG! E agora, o que você vai fazer?
+[883,1660,1661,1662] Deixa isso pra lá.
+[884] O POLIWAG que escapou... Era enorme.|Juro que devia ter uns 25 metros!
+[885] Ei! Eu estava esperando você!|...Ops, acho que não devo gritar assim. O POLIWAG fugiu...
+[886] Eu pesco até não aguentar mais. Também batalho até cair. É assim que eu e os meus Pokémon somos.
+[887] Hmmmm... Isso não está certo.
+[888] São 100 vitórias e 101 derrotas.|Não vou batalhar de novo por um tempo.
+[889] Faço qualquer coisa para pôr as mãos em Pokémon raros!
+[890] Oooh, os seus Pokémon são tão atraentes.
+[891] Se um Pokémon tem cores diferentes do normal, ele vale mais.|O quê? Isso não é verdade?
+[892] Qual é a sua estratégia de batalha? É tolice usar golpes fortes a torto e a direito.
+[893] Tudo bem. Eu perdi.
+[894] Não sou fã de golpes poderosos demais.|Quero vencer, mas também não quero machucar os Pokémon.
+[895] O que você pensa sobre criar Pokémon?
+[896] Você ganhou o meu respeito.
+[897] Vejo que você cria os seus Pokémon com carinho.|O laço que vocês constroem vai salvar você nas horas difíceis.
+[898] Eu estava treinando aqui em paz. Contemple o resultado do meu esforço!
+[899,1630,1631,1632] Uáááárgh!
+[900] Isto pede medidas extremas. Devo ir para as montanhas e treinar longe de todos.
+[901] Andei estudando enquanto esperava você voltar...|Vou mostrar os resultados!
+[902] Prepare-se para tudo! Vamos ver se os seus Pokémon foram bem criados!
+[903] Oh, essa eu perdi!
+[904] Vou voltar à Trilha de Gelo de Blackthorn e treinar mais um pouco.
+[905] Oi! Você tem força! Mas quer saber? Quando o assunto é força bruta, ninguém me supera!
+[906] Meus Pokémon não foram fortes o bastante!
+[907] Rapaz, como eu adoro PS Up! Hmmm, que delícia!|Vivo bebendo os dos meus Pokémon! Não resisto!
+[908] Meus Pokémon são cheios de força!
+[909,1636,1637,1638] Uá, há, há! Eu perdi feio!
+[910] Não sou muito bom em pensar, sabe? Então vou na base da força!
+[912] Por que subo montanhas? Porque elas estão lá.|Por que treino Pokémon? Porque eles estão lá!
+[913] As derrotas... Elas também estão lá!
+[914] A melhor coisa que já me aconteceu foi descobrir os Pokémon.
+[931] Quando dois Treinadores se veem, têm que batalhar. É o nosso destino.
+[932] Ufa... Boa batalha.
+[933] É batalhando sempre que os Pokémon e quem os treina ficam poderosos.
+[934] O GYARADOS vermelho? Que medo. Deve estar vermelho de raiva! Eu?|Não estou com raiva nem nada, mas vamos batalhar!
+[935] Muito bem!
+[936] Pensando bem, eu já vi um BUTTERFREE rosa.
+[937] Deixe-me batalhar com o Pokémon que acabei de pescar!
+[938] Posso até pescar como ninguém, mas em batalha Pokémon sou uma negação...
+[939] Na pescaria eu não perco! Pego Pokémon o dia inteiro.
+[940] Não importa o que eu faça, só pesco o mesmo Pokémon...
+[941] Minha linha está toda enrolada...
+[942] Por que não consigo pegar nenhum Pokémon bom?

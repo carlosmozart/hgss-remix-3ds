@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] aa35e8365a
+Um clã que comanda livremente os\nPokémon do tipo Dragão vive bem aqui,\fem Blackthorn.\rPor isso, há muitas lendas sobre\ndragões nesta cidade.
+
+[1] 1c5fb708a0
+A Clair e o Lance também treinaram aqui\npara ganhar habilidade com os Pokémon!
+
+[2] 3cc455670f
+DRATINI: Draa!

@@ -1,0 +1,190 @@
+#! nomes dialogo
+
+[0] 6c9de310ac
+Olá, meu bem.\rVendo remédios de ervas bem\nbaratinhos.\fSão bons, mas um pouco amargos.\rOs seus Pokémon podem não gostar.\nHe, he, he, he…{YESNO 0}
+
+[1] 9fd426f788
+Oi! Quer ver umas pechinchas?\rVendo itens raros que ninguém mais\ntem, mas só um de cada.{YESNO 0}
+
+[2] 22909ea740
+{STRVAR_1 8, 0, 0}: ${STRVAR_1 53, 1, 0}. Vai levar?
+
+[3] 8d353dd824
+Obrigado.\r
+
+[4] 92f3300982
+Você guardou {STRVAR_1 8, 0, 0} no\nbolso {STRVAR_1 18, 1, 0}!{YESNO 0}
+
+[5] fb2e365f55
+Você já comprou esse. Não tenho\nmais nenhum.{YESNO 0}
+
+[6] f42371af7d
+Ih, o seu dinheiro não dá.{YESNO 0}
+
+[7] 822016d2c8
+Ih, sua Bolsa está lotada.{YESNO 0}
+
+[8] ad4e7bc1bd
+Por hoje, já fechamos.
+
+[9] 0c313de850
+Apareça de vez em quando.
+
+[10] f2cf99c813
+Boas-vindas!\rEste é o meu Salão Pokémon!\rDos dois Irmãos Cabeleireiros, eu sou o\nmais velho e o melhor.\rDeixo o seu Pokémon lindo por\napenas $500.\rUm bom trato melhora o visual.\nO seu Pokémon vai ficar mais bonito e\fmais amigo.\rQuer que eu cuide dele?{YESNO 0}
+
+[11] d86a147715
+De qual Pokémon eu vou cuidar?
+
+[12] 2813b4bc17
+Certo! Veja como ele vai ficar lindo!
+
+[13] de5eb8dacc
+Pronto! Terminei!
+
+[14] 198ef93c4d
+É mesmo? Que pena!
+
+[15] 284536c130
+Você precisa de mais dinheiro.
+
+[16] dc85db4822
+Só faço um corte por dia, desculpe. Por\nhoje, chega.
+
+[17] 4d50ae8012
+Boas-vindas ao Salão Pokémon!\rDos dois Irmãos Cabeleireiros, eu sou o\nmais novo e o mais barato.\rDou um trato no seu Pokémon por\napenas $300.\rUm bom trato melhora o visual.\nO seu Pokémon vai ficar mais bonito e\fmais amigo.\rE então? Vamos lá?
+
+[18] de62f0b4c2
+Certo. Em qual Pokémon eu dou\num trato?
+
+[19] f83bf88b7d
+Certo! Tomara que fique bom!
+
+[20] ea43c60f7a
+Prontinho! Terminei!
+
+[21] 80a14d2700
+Não? Que decepção!
+
+[22] 7295d8562f
+Falta um pouquinho de dinheiro.
+
+[23] d1c09656ba
+Acho que o próximo não vai ficar bom.\nVou fechar por hoje!
+
+[24] ead34e4bdd
+{STRVAR_1 0, 0, 0} parece um pouco mais feliz.
+
+[25] 8c7dde07db
+{STRVAR_1 0, 0, 0} parece feliz.
+
+[26] f04289ab91
+{STRVAR_1 0, 0, 0} parece feliz demais!
+
+[27] e6e1723a0e
+ENTRADA PROIBIDA
+
+[28] 66887caecf
+{STRVAR_1 3, 0, 0} inseriu a Chave do Porão.\r
+
+[29] af329812f8
+Boas-vindas ao Estúdio de Fotos\nMemorial.\fNão somos um estúdio qualquer!\rAqui, você tira foto com o uniforme da\nEquipe Rocket!\rQuer experimentar?{YESNO 0}
+
+[30] 48a43f68cb
+Depois de se trocar, fique na frente\nda câmera.\r
+
+[31] 3638b59818
+Tudo pronto?\rVamos! Faça pose de quem é dono\ndo mundo!\r
+
+[32] 7757c1cf64
+Bom trabalho.\rVocê pode ver a foto no PC.
+
+[33] ffea95a248
+Aqui, você tira foto com o uniforme da\nEquipe Rocket!\rQuer experimentar?{YESNO 0}
+
+[34] a7750bb583
+…Faz sentido.\rNinguém devia admirar a Equipe Rocket.
+
+[35] 3de3ae2e2b
+Hmm. Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.
+
+[36] 99d9e0440d
+Hã? Você também acabou de entrar?\rChamamos gente nova para a missão na\nTorre de Rádio, e aí faltaram uniformes.\rOuvi dizer que este estúdio tem alguns,\nentão resolvi “pegar emprestado”.\rJá que está aqui, por que não se\ntroca também?\r
+
+[37] 1566f1c3b9
+Olha só! Ficou muito bem!\rAh, mas não saia por aí assustando os\noutros com essa roupa, tá?
+
+[39] d53e56e12b
+Ooh, os seus Pokémon são tão\ncharmosos! Que encanto!\rSe quiser arrumar um deles aqui,\ncapriche no visual!\rAí eu penduro até uma foto dele na\noutra sala!\rVocê vai fazer isso, não vai?{YESNO 0}
+
+[40] 8543a4c86f
+Ah, que bobagem… Cadê o seu espírito\nde aventura?
+
+[41] 875f82a108
+Ooh, ooh, sim! Que ótimo! Não vamos\nperder tempo!\rQuer que eu explique como arrumar o\nseu Pokémon?{YESNO 0}
+
+[42] 26ab674c34
+Ooh, qual Pokémon você vai arrumar?\r
+
+[43] 373e31b4f7
+Hi, hi, hi… Espero que ele fique\numa graça!\r
+
+[44] 5c0b45cf78
+Você tem um Estojo de Moda, não tem?\nAh, oui, que maravilha!\rÉ só escolher os Acessórios e pôr\nno Pokémon.\rQuando terminar, eu tiro uma foto e\npenduro aqui do meu lado!\rSe você misturar dados com outras\npessoas, recebe as fotos delas também!\rAcho que vai ser bem mais fácil se\nvocê experimentar!{YESNO 0}
+
+[45] fcb26c60ac
+Ooh, bom trabalho! Vamos pendurar a\nfoto agora mesmo! Ah, mas ela precisa\fde um título!\r
+
+[46] 1259fcf6af
+{STRVAR_1 28, 0, 0}…\rOoh, sim, sim! Agora entendi!\nO seu senso estético brilha!\r
+
+[47] ab0c4b91fa
+Oh, non, non, non! Sem título, ela vai\nficar tão tristinha.\r
+
+[48] 71c8cc15e5
+Oh… Você saiu sem fazer nada…\nQue decepção.
+
+[49] 9669ebac66
+Se você arrumar outro Pokémon, a foto\ndaqui vai ser trocada.\rQuer arrumar um Pokémon, meu bem?{YESNO 0}
+
+[50] c82ee63739
+E se eu mesma me arrumar e pendurar\numa foto…?\rO título podia ser… Hmm…\nque tal “Paraíso das Garotas”?
+
+[51] e613e34d97
+Ooh, non, non, non! Isso é um Ovo!\nÉ novinho demais para se arrumar!\r
+
+[52] bd33b34b3d
+Pus a sua foto bem aqui. Ficou perfeita!
+
+[53] d25d49f331
+É uma moldura para fotos de retrato.
+
+[55] 3c92549935
+A Equipe Rocket andava correndo por\naí, toda de preto…\rEu queria saber o que estava\nacontecendo. Então você enfrentou a\fEquipe Rocket? Impressionante!\rTalvez você possa encarar o\nPokémon lendá…\r
+
+[56] 26b4c355e1
+Ha, ha, ha! Deixa pra lá.\rPreciso ir agora.\r
+
+[57] 6ed254d03c
+Vem ver!\rEste é um sorteio de Acessórios. Nunca\nse sabe o que vai sair.\rQuer tentar por $100?{YESNO 0}
+
+[58] b206bcf97a
+Uau, que máximo! Quantos Acessórios e\npapéis de parede!\rAgora vá arrumar os seus Pokémon!
+
+[59] c7f939445e
+Volte sempre!
+
+[60] f45107acdf
+Ah, não! O seu dinheiro não dá.
+
+[61] 97ec5f21d8
+Lá vai!\r……………… ……………… …… Você ganhou!\r
+
+[62] b6890c5e5b
+Que tal um papel de parede?\r
+
+[63] e41a5b239b
+Volte sempre!
+
+[64] 262a647f15
+Ah, não foi desta vez. Que pena.\r

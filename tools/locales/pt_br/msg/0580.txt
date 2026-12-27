@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 8cf6db6ae1
+Nem lembro a última vez que alguém veio\nme visitar.\rQuando jovem, eu também treinava\nPokémon. Tentei alcançar a torre e\fmergulhar no oceano.\rEu me esforcei em muitas coisas. Hoje\nlevo a vida com calma, ouvindo as ondas\fe o vento desta praia.
+
+[1] b569ef67ed
+Já ouviu falar da Torre do Sino,\nem Ecruteak?\rNo alto da torre estão os chamados\nSinos Cintilantes.\rNem com vento forte eles fazem um\núnico som.\rSó há uma maneira de fazê-los tocar.\rÉ conseguir outro Sino Cintilante, igual\naos do alto da torre. Fui atrás dele\fquando era jovem. Mas nunca consegui…
+
+[2] 670bb9199a
+Já ouviu falar das Ilhas Redemoinho?\rLá, na bacia da cachoeira, estão os\nchamados Sinos das Marés.\rNem com ondas bravas eles fazem um\núnico som.\rSó há uma maneira de fazê-los tocar.\rÉ conseguir outro Sino das Marés, igual\naos da bacia da cachoeira.\fFui atrás dele quando era jovem.\fMas nunca consegui…
+
+[3] 75693a183d
+Oh! Você conseguiu um Sino Cintilante?\rMeu velho sonho… Entendo…\nVocê conseguiu…\r… …Estou ouvindo!\rO som dos sinos no vento, vindo lá da\nTorre do Sino…
+
+[4] 99923716e5
+Oh! Você conseguiu um Sino das Marés?\rMeu velho sonho… Entendo…\nVocê conseguiu…\r… …Estou ouvindo!\rO som dos sinos na brisa do mar, vindo\nlá das Ilhas Redemoinho…

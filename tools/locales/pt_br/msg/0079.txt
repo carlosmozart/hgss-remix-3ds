@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] 8a6f4b7e9b
+É uma réplica de um Pokémon antigo.
+
+[1] 4b653cbe85
+Hmmm. Quando foi que isto apareceu…?\rO que será que estes símbolos\nquerem dizer…\r………………\r
+
+[2] fecdf62789
+Ei, você! Vamos voltar para o Centro\nde Pesquisa!\r
+
+[3] 1c717d2ce9
+Os símbolos no painel de pedra\neram assim…\r
+
+[4] 2485d3cbec
+NOSSOS AMIGOS OLHAM PARA CIMA E NOS\nFELICITAM DE CORAÇÃO\r
+
+[5] f3a29c1f84
+O que será que isso quer dizer?\nPrecisamos examinar as ruínas mais\fuma vez.\r
+
+[6] e8bd706439
+{STRVAR_1 3, 0, 0} abriu o Relatório UNOWN e\nfez anotações!

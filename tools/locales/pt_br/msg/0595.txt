@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] 4af4b69165
+Ei. Eu adoro Pokémon fortes.\rDou Proteína a eles para turbinar\no Ataque.
+
+[1] b83c7c11e5
+Eu me acho um cara mau, mas nunca\ngostei de andar com gente má como a\fEquipe Rocket.
+
+[2] 591ce8ed21
+O Ferro aumenta a Defesa dos\nseus Pokémon.
+
+[3] f473b3311b
+Equipe Rocket… O que veio fazer aqui?
+
+[4] 280e0bc56f
+Alguns Pokémon só evoluem por troca.\rConheço quatro: MACHOKE, KADABRA,\nHAUNTER e, hã, GRAVELER. Ouvi dizer que\fhá outros.
+
+[5] d86faf1375
+Nem a Equipe Rocket roubaria os\nPokémon dos próprios membros, né?
+
+[6] 55c2bae518
+Vamos Turbinar os seus Pokémon!\n3º andar - Caixa de Remédios

@@ -1,0 +1,9 @@
+[0] Todos os SLOWPOKE sumiram da cidade.|O protetor da floresta deve estar zangado com a gente...|Pode ser um mau presságio. É melhor não sair de casa.
+[1] Os SLOWPOKE voltaram...|Mas os meus FARFETCH’D, não. Meu aprendiz foi procurar os dois na Floresta Ilex.|Já faz um tempão. Onde se meteu aquele preguiçoso?
+[2] Você expulsou a Equipe Rocket e foi até a Floresta Ilex por conta própria?|Haja coragem! Gostei. Venha treinar com a gente.
+[3] Para onde foram os SLOWPOKE? Será que estão brincando em algum lugar?
+[4] Desculpe, esqueci de agradecer. Este Carvão fui eu que fiz.|Os golpes do tipo Fogo ficam mais fortes quando o Pokémon segura isso.
+[5] {P} recebeu o Carvão!
+[6] Os SLOWPOKE voltaram, e você ainda achou os FARFETCH’D. Você é demais!
+[7] Ih, sua Bolsa está lotada.
+[8] FARFETCH’D: Cuááá!

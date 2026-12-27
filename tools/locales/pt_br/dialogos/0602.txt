@@ -1,0 +1,17 @@
+#! nomes dialogo tela=40
+[0] O que se vê aqui é como o mundo inteiro ama Pokémon.|Os Vídeos de Batalha deixam você sentir a diversão de cada um.
+[1] É uma ótima ideia. Todo mundo pode participar.|Mesmo que você perca, a batalha ainda pode virar um belo Vídeo de Batalha.
+[2] Que Vídeos de Batalha impressionantes! Será que volto para casa e treino mais os meus Pokémon?
+[3] Dos meus Vídeos de Batalha, prefiro os que só têm MARILL pequenininhos e fofos.
+[4] Que coleção incrível! Agora entendo por que faz tanto sucesso.|Só de ver alguns destes Vídeos de Batalha, já me sinto mais forte!
+[5] Assistir a Vídeos de Batalha todos os dias...|Eis um passatempo digno de um verdadeiro cavalheiro.
+[6] Meu Vídeo de Batalha misterioso. Meu Vídeo de Batalha misterioso.|O que tem nele? O que tem nele?|É um mistério! É um mistério! E é sério!
+[7] Vou fazer um rap com as letras de GOLD, de Goldenrod, sacou?|G... Grande é a Floresta Ilex, é só ir para o sul.|O... O Túnel Goldenrod fica debaixo do chão.|L... Ladrões de pijama preto: é a Equipe Rocket.|D... Hã... D... é... Tá, eu sei, ficou ruim. Tente você!
+[8] O Montanhista que está vendo os Dados de Caixa lá no 1º andar é meu irmão mais novo.
+[9] Leva ao GTS e ao Ranking de Treinadores, no térreo.
+[10] Leva aos estúdios de Dados de Caixa e Dados de Moda, no 1º andar.
+[11] Conectar à Nintendo Wi-Fi Connection para ver os Vídeos de Batalha?
+[12] Aqui, você pode mostrar um Vídeo de Batalha dos seus Pokémon.|Também dá para ver os Vídeos de Batalha de outras pessoas.|Eles podem ser separados por Pokémon, local de batalha e assim por diante.|O seu Vídeo de Batalha recebe um número de 12 dígitos.|Digitando esse número aqui, os seus amigos podem assistir ao vídeo.
+[13] ~USAR
+[14] ~INFO
+[15] ~SAIR

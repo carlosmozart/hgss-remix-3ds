@@ -679,7 +679,7 @@ Cataratas Tohjo
 Floresta Viridian
 
 [225] 4b92780e81
-Dome Pokéathlon
+Domo Pokéathlon
 
 [226] e923d07f06
 S.S. Aqua

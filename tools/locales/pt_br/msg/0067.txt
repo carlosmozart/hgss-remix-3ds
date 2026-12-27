@@ -1,0 +1,52 @@
+#! nomes dialogo
+
+[0] a9bdd689df
+Temos gravações dos gritos de muitos\ndos Pokémon já encontrados.\rDevem ser uns 200 tipos.
+
+[1] d362a3fe4b
+Para quem treina, os Pokémon são\nparceiros queridos.\rÉ horrível ver a Equipe Rocket\ntentando controlar os Pokémon.
+
+[2] d9caf5ca08
+Transmitimos programas divertidos 24\nhoras por dia.\rEu também vou me esforçar o\ndia inteiro!
+
+[3] 672b590f24
+O chefe da Equipe Rocket se trancou\nlá dentro.\rMas o Diretor consegue abrir a porta.\rEle está no 4º andar. Por favor, salve\no Diretor!
+
+[4] 7e76aa4990
+O Diretor está bem?
+
+[5] 90b300288d
+Muito obrigado! Você é demais! Isto é\num sinal da minha gratidão.\r
+
+[6] f40dc4bd0a
+{STRVAR_1 3, 0, 0} recebeu a MT11!
+
+[7] 37f860f9ff
+É o Dia de Sol. Ele aumenta por um tempo\no poder dos golpes do tipo Fogo.
+
+[8] 56f9681551
+Ah, sua Bolsa está cheia.
+
+[9] 0b4eabfa75
+Você foi simplesmente incrível!
+
+[10] dfea4f6f9d
+A porta está trancada…\nÉ preciso um Cartão-chave.
+
+[11] 7e9b44494b
+É a entrada do Cartão-chave.\r
+
+[12] 893fe10a77
+{STRVAR_1 3, 0, 0} inseriu o Cartão-chave.\r
+
+[13] bfc32bffef
+Você deve conseguir abrir a porta com\no Cartão-chave!
+
+[14] 322917ffc6
+É a entrada do Cartão-chave.
+
+[15] 88fb216242
+2º andar - Pessoal
+
+[16] 320c2c7b3e
+Música Pokémon\ncom o DJ Ben

@@ -1,0 +1,17 @@
+[0] Ei, com licença! Outro dia, recebi esta carta de um amigo.|Aqui está a resposta que escrevi.|Não posso sair daqui e queria saber se você pode entregar...|Ele está na Rota 31. Pode me dar essa ajuda?
+[1] Ah... Deixa pra lá, então... Você também deve ter o que fazer.
+[2] Hã? Sua equipe está completa!
+[3] Uau, valeu!
+[4] {P} recebeu o SPEAROW com a Carta!
+[5] Meu amigo está na Rota 31.|Dá para ver que ele adora ler cartas. Você vai saber quem é na hora!
+[6] Meu amigo está na Rota 31.|Ah, é. Havia uma árvore estranha fechando a estrada. Será que já tiraram?
+[7] Obrigado por fazer a entrega!|...E que tal explorar uma caverna? Ah, dá para passar por aqui mesmo.|Quero que fique com isto pela sua gentileza!
+[8] Meu amigo estava cochilando, né? Heh, ele vive dormindo.
+[9] O quê?! Você perdeu a Carta? Ah, tudo bem. Não se preocupe com isso.
+[10] Está tudo em ordem!
+[11] Uma árvore estranha está fechando a estrada. Ela se remexe quando falam com ela.|Ouvi dizer que ficou furiosa quando alguém jogou água com um Regador Squirtle.
+[12] Eu gosto da Canção de Ninar Pokémon que toca no rádio.
+[13] É incrível: uma mudancinha de nada, e o Pokégear vira um rádio!|Ah, o seu Pokégear ainda não tem essa função?|Que pena!|Na recepção da Torre de Rádio, no térreo, estão fazendo um quiz.|Quem acerta as perguntas ganha o Cartão de Rádio!|É melhor tentar enquanto ainda tem!
+[14] Pode não parecer, mas eu entendo bem de mecânica.|Quer saber como se ouve o rádio?
+[15] Abra o Pokégear e aperte o botão do rádio. Aí aparece a tela de sintonia.|No meio da tela fica o mapa de recepção.|Mova a marca que pisca pelo mapa para achar os programas.|Para quem acha isso trabalhoso, há quatro canais nos lados, dois em cada, para sintonizar fácil.
+[16] Fui intrometido demais?

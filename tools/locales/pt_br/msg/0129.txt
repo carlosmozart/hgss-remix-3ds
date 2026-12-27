@@ -1,0 +1,100 @@
+#! nomes dialogo
+
+[0] deb6420f26
+Espere!\r
+
+[1] 3a1a465363
+Clair: Sinto muito por isso. Tome, aceite\ncomo um pedido de desculpas.\r
+
+[3] b449096a46
+Ela contém Pulso Dragão.\rBem, o Pulso Dragão é um tipo de… hã…\ndeixa pra lá!\rÉ algum tipo de energia enorme. Se você\nnão quiser, não precisa aceitar.\r
+
+[4] ccbb1292f6
+Oh? Você não tem espaço para isto.\rVou voltar para o Ginásio. Abra espaço\ne vá me ver lá.\r
+
+[5] 2aede10c1f
+O que foi? Se você vai para a Liga\nPokémon, volte à Cidade de New Bark e\fuse Surfar pela Rota 27.\rA sua cara… me diz que ainda há\nassuntos pendentes…\rOra, vamos!\rSeja o que for que você tenha de\nenfrentar, não se atreva a desistir!\rSe desistir, vou me sentir pior ainda\npor ter perdido para você! Dê tudo\fde si.\r
+
+[6] e854cce927
+Santuário do Dragão\rUm santuário em honra ao Pokémon\nDragão que teria vivido na Toca\fdo Dragão.
+
+[7] afd535fa42
+{STRVAR_1 3, 1, 0}: …O quê? {STRVAR_1 3, 0, 0}?\rÉ, estou treinando os meus Pokémon\naqui. Pode rir de mim agora…\rMas é preciso. Os meus Pokémon ainda\nnão estão prontos para vencer você.\fNão posso exigir demais deles agora.\rPreciso de disciplina para chegar ao\ntopo entre os Treinadores Pokémon…
+
+[8] 56774369a1
+{STRVAR_1 3, 1, 0}: …\rUfa…\rAprenda a não ficar no meu caminho…
+
+[9] c74889a3ac
+Clair: Ainda é cedo, e você já não tem\nnada para fazer?\rTalvez eu tenha tempo para ouvir\nvocê. Se faz tanta questão, também\fpodemos trocar telefones!{YESNO 0}
+
+[10] 31107010b3
+{STRVAR_1 3, 0, 0} registrou a Clair\nno Pokégear!
+
+[11] 851e360a23
+Clair: Se faz tanta questão, posso\nbatalhar com você nas noites de sexta!
+
+[12] c0387a4c35
+Clair: …
+
+[13] d00535e248
+Clair: Então você quer\ntrocar telefones?{YESNO 0}
+
+[14] 7e03c4b0bf
+{STRVAR_1 3, 1, 0}: …O quê?\nVeio rir do meu treinamento?\rHunf! Eu me dei ao trabalho de vir\naté aqui,\rmas o Mestre não me diz nada e faz o\nmaior mistério…\rEntão resolvi treinar os meus\nPokémon aqui.\r
+
+[15] a2b4a1ba9d
+Lance: Oi, {STRVAR_1 3, 0, 0}! E… você. Nós nos\nvimos no esconderijo da Equipe Rocket.\r
+
+[16] a2b4a1ba9d
+Lance: Oi, {STRVAR_1 3, 0, 0}! E… você. Nós nos\nvimos no esconderijo da Equipe Rocket.\r
+
+[17] 7d30f77a07
+{STRVAR_1 3, 1, 0}: Você! Onde se meteu esse\ntempo todo?\rDesta vez, prepare-se para perder. Eu\ndesafio você!\r
+
+[18] cbde5390df
+Lance: Calma. Eu estava com um pouco\nde pressa naquele dia.\rDesculpe por aquilo. Mas… desafios são\nsempre bem-vindos!\rEi! Que tal uma Batalha em Dupla?\r
+
+[19] 66e2122e6c
+{STRVAR_1 3, 1, 0}: Hunf! Você não consegue me\nvencer sozinho, né?\r
+
+[20] 9fe9495dea
+Lance: Ora, vamos. Uma Batalha em\nDupla não é nada mau. {STRVAR_1 3, 0, 0}, você\ffica do meu lado!\r
+
+[21] 9fe9495dea
+Lance: Ora, vamos. Uma Batalha em\nDupla não é nada mau. {STRVAR_1 3, 0, 0}, você\ffica do meu lado!\r
+
+[22] 87ad0ede3b
+Clair: Pois bem, você aí! Quer formar\ndupla comigo?\r
+
+[23] 1a6f9a26d0
+{STRVAR_1 3, 1, 0}: Só pode ser brincadeira!\rCom aquela ali da roupa esquisita?\nQue mico! Não dá para batalhar ao\flado dela!\r
+
+[24] 79f1179bca
+{STRVAR_1 3, 0, 0}! Venha para o meu lado!\nVamos vencer o Lance juntos!\r
+
+[25] eaf6e588c6
+Lance: É como eu esperava.\nVocês formam uma bela dupla…\rSeguir sem ninguém é um jeito de chegar\nao topo, com certeza…\rMas batalha Pokémon não é só isso. Se\nbem que acho que nem preciso lembrar\fvocês disso.\rAté a próxima, {STRVAR_1 3, 0, 0}!\r
+
+[26] eaf6e588c6
+Lance: É como eu esperava.\nVocês formam uma bela dupla…\rSeguir sem ninguém é um jeito de chegar\nao topo, com certeza…\rMas batalha Pokémon não é só isso. Se\nbem que acho que nem preciso lembrar\fvocês disso.\rAté a próxima, {STRVAR_1 3, 0, 0}!\r
+
+[27] 5d1cf7dbbe
+Clair: Com licença, preciso ir.\r…{STRVAR_1 3, 0, 0}, foi uma batalha divertida.\rIsso vale para você também,\nespertinho.\r
+
+[28] a4d5b1243b
+{STRVAR_1 3, 1, 0}: {STRVAR_1 3, 0, 0}…\rNão era para ter sido assim…\nDe qualquer forma, não desisti de\fvencer você!\rVou treinar os meus Pokémon e… o meu\ncoração também.\rVou voltar como o seu maior desafio!\r
+
+[29] 3a1bd8e251
+Clair: Você… está morrendo de\nvontade de tirar fotos comigo, hein?{YESNO 0}
+
+[30] 62f98ee3f6
+Clair: Tudo pronto?\r
+
+[31] 7cc708b3c6
+Clair: Saí ótima! Mais uma foto incrível.
+
+[32] 41a56bd304
+Clair: Que pena.
+
+[33] c8a27d4a3d
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.\n

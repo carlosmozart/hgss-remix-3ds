@@ -1,0 +1,7 @@
+[0] Já conheceu o maníaco desta cidade?|Ele vive se gabando dos seus Pokémon raros.
+[1] A gente não resiste a exibir os Pokémon que tem, não acha?|Eu adoraria mostrar os meus a um amigo que mora em Violet...
+[2] Os Pokémon deste Ginásio são todos brutos e fortes.|Eles acabariam comigo em um segundo. Vou lhe dar um conselho.|O Líder do Ginásio usa Pokémon do tipo Lutador.|Tente confundir todos eles com Pokémon do tipo Psíquico.|Ou simplesmente vença antes que mostrem a força que têm.|A propósito, Chuck, o Líder, vive treinando na cachoeira.|Ele só vai ouvir você se der um jeito de parar a água.
+[3] {P}! Você venceu, né? Está na sua cara.
+[4] Hã? Será que... você só tem um Pokémon?|Deve ser difícil. ...|Já sei! Vou lhe dar um TENTACOOL!|Capturei alguns a mais. Eu ia soltar este, então leve. Pode pegar!
+[5] {P} recebeu o TENTACOOL!
+[6] Quer dar um apelido ao TENTACOOL?

@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 38b7c23319
+Boas-vindas a esta câmara!\rEstamos remontando antigos painéis de\npedra com desenhos de Pokémon.\rToque rapidinho em uma peça\npara girá-la.\rPara mudar a peça de lugar, toque nela\ne deslize.\rAcho que dá para pôr todas de volta\nno lugar…
+
+[1] 3135983d49
+Você remontou o painel de pedra?\rQue ótimo!\nTemos um gênio da arqueologia aqui!
+
+[3] e7f5c2b853
+Nada aconteceu…

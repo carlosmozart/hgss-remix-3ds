@@ -1,0 +1,6 @@
+[0] É uma réplica de um Pokémon antigo.
+[1] Hmm.|Estudo as ruínas há muitos anos, mas alguma coisa está... diferente.
+[2] Uau!|As figuras de UNOWN na parede...|Parece que estão olhando para mim!
+[3] O que é isso? Algo sinistro está fazendo as minhas pernas tremerem. Não consigo parar!
+[4] Oh, você está bem? Você sumiu bem na minha frente. Que susto!
+[5] Entendi.|O poder de ARCEUS e o dos UNOWN reagiram e criaram uma energia enorme, que levou você às Ruínas Sinjoh...?|Os UNOWN, as Ruínas de Alph e ARCEUS... O mistério só aumenta...|Fiquei com mais curiosidade ainda!|Um dia, vou resolver todos esses mistérios!

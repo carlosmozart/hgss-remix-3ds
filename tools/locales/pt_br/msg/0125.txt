@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 9c78b9d710
+Zuki: Isso mesmo.\nÉ aqui que recebemos LUGIA.\rQuando a dança que ensaiamos por\ntantos dias se unir ao som do Sino das\fMarés que confiamos a você, LUGIA\fsurgirá mais uma vez das profundezas\fda bacia da cachoeira!\r
+
+[1] 35df955a1e
+Isto é tudo o que podemos fazer por\nvocê… Daqui em diante, só depende\fde você…
+
+[2] d4dca3440f
+É mesmo LUGIA… O guardião destas ilhas\ndesde os tempos antigos…\rTantos tentaram, tantos falharam…\r{STRVAR_1 3, 0, 0}, o seu coração em plena\nharmonia com o Sino das Marés enfim o\ffez aparecer…\r
+
+[3] 83ba36e1ce
+{STRVAR_1 3, 0, 0}, você não percebe?\rLUGIA devia estar esperando por alguém\ncomo você esse tempo todo. Não acha…?
+
+[4] e17dc5ebd0
+LUGIA: Gyaaas!\r
+
+[5] 2ebfd9d2c1
+Você fez um ótimo trabalho.\nMande lembranças ao Professor Elm.
+
+[6] 32efd79320
+Você não só fez LUGIA aparecer como\ntambém o capturou…\rVocê é uma maravilha. Não temos mais\nnada a dizer.\rCuide-se bem na sua jornada…
+
+[7] d505f44461
+Se é nisso que você acredita, não vamos\ntentar convencer você do contrário.\rMas, se quiser ver LUGIA mais uma vez,\ntalvez possa voltar aqui quando tudo\festiver resolvido…
+
+[8] a431abc28c
+Acho que, se você lhe der as costas,\nLUGIA vai demorar a voltar…\rSe quiser ver LUGIA, talvez\npossa voltar aqui quando tudo\festiver resolvido…

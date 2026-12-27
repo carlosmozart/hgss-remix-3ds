@@ -1,0 +1,9 @@
+[0] O trem não chega...|Já sei! Vou levar os passageiros nas costas!|Não vai dar certo.
+[1] O Trem Magnético voltou a funcionar!|Os passageiros precisam passar pela catraca automática...
+[2] ...Bip!|Sinto muito, mas é preciso ter um Passe para embarcar no Trem Magnético...
+[3] Os passageiros precisam passar pela catraca automática...
+[4] Plim... fuip! Aqui está o seu Passe de volta.|O trem para a Cidade de Saffron já vai partir.
+[5,7] Boa viagem! Ela vai ser magnética e muito atraente!
+[6] Estamos chegando a Goldenrod! Goldenrod! A sílaba forte é o “Gol”!
+[8] Eu sou o Presidente.|Meu sonho era construir um trem mais rápido que qualquer Pokémon.|Ele deixou Johto muito mais perto de Kanto.
+[9] Pedimos a gentileza de não deixar Pokémon grandes fora da Poké Bola na estação.

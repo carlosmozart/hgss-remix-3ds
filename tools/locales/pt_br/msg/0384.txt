@@ -1,0 +1,85 @@
+#! nomes dialogo
+
+[18] 6e4e272671
+Estou de patrulha, procurando\ngente suspeita.
+
+[19] f745988d10
+Irene: Quem é você?!\r
+
+[21] bd720886c1
+Irene: Vou contar tudo para a\nminha irmã!\r
+
+[22] 73668c09a4
+Irene: Vou contar tudo para a\nminha irmã!
+
+[23] ff833cf1b6
+Irene: Como você achou este lugar? É o\nnosso esconderijo!
+
+[24] 5ea8350fb8
+Jenn: Mas o que…?\nO que você está fazendo?\r
+
+[26] 0cbdf37a1a
+Jenn: Não ria ainda.\nMinha irmã é muito forte!
+
+[27] 92d9149562
+Jenn: Você e a gente… Já que é assim,\nvamos ser amigos!
+
+[28] 115d220520
+Kate: Preciso retribuir o que você fez\ncom as minhas irmãs!\r
+
+[30] e125bfb6dc
+Kate: Você é forte demais. Perdemos, e\nnão temos desculpa…\rTome, fique com isto!\r
+
+[32] c480ab17bf
+Kate: Desculpe por partirmos para cima\nde você.\rNão esperávamos que alguém nos\nachasse aqui. Foi um susto e tanto.
+
+[33] 2c6bf1b088
+Rota 34\nAzalea ao sul
+
+[34] 631a65bbcb
+Dicas para Treinadores\nGoldenrod ao norte\rA Torre de Rádio de Goldenrod está\ndando Cartões de Rádio.\rResponda às perguntas e ganhe um\nCartão de Rádio!
+
+[35] 470c539181
+Creche Pokémon\nDeixe que a gente cria os seus Pokémon!
+
+[36] ba0cfbab08
+Lyra: Vovô!\r
+
+[37] 52e3b264ec
+Lyra: Bom trabalho, vovô! O Pokémon\nque você criou para mim está saudável\fque só vendo!\rE você também está em forma!\r
+
+[38] 15ad3f2f51
+Lyra: Oi, {STRVAR_1 3, 0, 0}!\r
+
+[39] 761d811ec3
+Deixa eu apresentar vocês.\nEste é {STRVAR_1 3, 0, 0}. Ele é Treinador.\rParece que ele está ficando bom em\ncriar Pokémon.\rNão tão bom quanto você, vovô,\né claro!\r
+
+[40] 46010bffff
+Vem comigo, {STRVAR_1 3, 0, 0}!\r
+
+[41] d83cabe047
+Ethan: Vovô!\r
+
+[42] 9ad57cf2b1
+Ethan: Bom trabalho, vovô! O Pokémon\nque você criou para mim está saudável\fque só vendo!\rE você também está em forma!\r
+
+[43] 9000849743
+Ethan: Ei, {STRVAR_1 3, 0, 0}!\r
+
+[44] e5d3106daf
+Deixa eu apresentar vocês.\nEsta é {STRVAR_1 3, 0, 0}. Ela é Treinadora.\rParece que ela está ficando boa em\ncriar Pokémon.\rNão tão boa quanto você, vovô,\né claro!\r
+
+[45] 46010bffff
+Vem comigo, {STRVAR_1 3, 0, 0}!\r
+
+[46] 6a63363638
+Tenho uma ideia! Vou dar os nossos\nnúmeros a você.\rAssim, você pode saber como estão os\nPokémon que a gente cria.\r
+
+[47] 82a6c0b429
+{STRVAR_1 3, 0, 0} registrou o Senhor da\nCreche no Pokégear!
+
+[48] b7bebbd696
+{STRVAR_1 3, 0, 0} registrou a Senhora da\nCreche no Pokégear!
+
+[49] 29e1b0a9e9
+Ligue de vez em quando, se deixar seus\nPokémon com a gente.\rVai ser bom usar este Pokégear que\nganhei de presente na família.\r

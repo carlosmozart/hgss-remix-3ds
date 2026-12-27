@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[21] 780866a995
+Seus Pokémon parecem bem fortes. Dá\npara ir a qualquer lugar em segurança.
+
+[28] 622db3e1d7
+Rota 35\nGoldenrod ao sul
+
+[29] 857e0e82f1
+Parque Nacional ao norte\nDomo Pokéathlon a oeste

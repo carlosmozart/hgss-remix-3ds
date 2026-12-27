@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 1b46cbfef9
+Quanto mais tempo você passa com os\nPokémon, mais amigos eles ficam.
+
+[1] 4facfe1eea
+Eles brilham como uma luz forte, um\nfarol que nos guia à noite…\rEles nos levam pela água nas costas\nquando não temos barco…\rOs Pokémon nos ajudam em todo lugar.\nNão consigo imaginar a vida sem eles!
+
+[2] 367f4027c7
+Tem uma pessoa na Cidade de Cianwood,\ndo outro lado do mar.\rOuvi essa pessoa se gabar dos seus\nPokémon raros.
+
+[3] 74006de302
+…Pronto! Terminei! Vai surpreender\nqualquer um!\r
+
+[4] e312415c48
+Oh, você treina Pokémon?\rChegou bem na hora! Acabei de pôr a\nminha Cápsula na Poké Bola.\rQuer batalhar e se encantar com a\nminha decoração?{YESNO 0}
+
+[5] 6e2f773102
+Muito bem! Lá vou eu!\r
+
+[6] 63587e956d
+Com os Selos, você transforma as suas\nPoké Bolas em criações só suas.\rNão é demais ter uma Poké Bola única no\nmundo inteiro? Experimente!\rAh, quando a Cápsula estiver pronta,\nlembre de pôr em uma Poké Bola!
+
+[7] 5a8a2a55d2
+Ah, é mesmo?\rSe um dia quiser ver a minha Cápsula,\nfale comigo!
+
+[8] 2458fde9a9
+Agora quer ver a minha Cápsula?\rBatalhe comigo, e eu mostro!{YESNO 0}

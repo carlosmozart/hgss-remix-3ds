@@ -1,0 +1,61 @@
+#! nomes dialogo
+
+[0] fb23cc1ae7
+Ecruteak tinha duas torres, uma a\nleste e outra a oeste.
+
+[1] d1207cd643
+Sabia que estão falando em reconstruir\na Torre Queimada?\rVamos ter duas torres de novo!\nMal posso esperar!
+
+[2] 95fe8cfff7
+Hmm… Acho que ouvi uma mulher gritar ou\ncoisa parecida…\rSerá que fui só eu?
+
+[3] 4fbd270ae7
+As Moças de Quimono vivem ensaiando no\nTeatro de Dança.
+
+[4] 8e4d8c8f36
+Vou ensaiar no Teatro de Dança. Quer\nvir comigo?
+
+[5] 3278dba6b1
+A torre que ficava aqui… Ouvi dizer que\nera bem mais alta antes do incêndio.
+
+[6] 7879ca520e
+Três Pokémon grandes saíram correndo,\ncada um para um lado. O que eram?
+
+[7] 279c2b004c
+Dizem que logo vão começar as obras\npara reconstruir esta torre!
+
+[8] e008651f58
+Oh! Que belo Pokémon anda com você!\nEles alegram a gente, não é?\rÉ como se nos dessem uma luz\nde esperança.\rFalando em luz, ouvi algo sobre o Farol\nde Olivine.\rO Pokémon que serve de luz ficou\ndoente. Parece que a situação é séria.
+
+[9] ce854908a5
+O Pokémon do Farol de Olivine já está\ntotalmente curado.\rOuvi dizer que os barcos podem\nsair para o mar à noite de novo,\fem segurança.
+
+[10] 8890a06602
+Seguindo desta cidade para o oeste,\nvocê chega a um porto: a Cidade\fde Olivine.\rQuando o seu Pokémon aprender\nSurfar, dá para ir ao mar pela Rota 40\fsem navio!
+
+[11] b118ce86f6
+Ecruteak\nUma Cidade Histórica
+
+[12] 850766de82
+Ginásio Pokémon de Ecruteak\nLíder: Morty\rO Místico que Enxerga o Futuro
+
+[13] 309163aad4
+Teatro de Dança de Ecruteak
+
+[14] e8e73d155f
+Torre Queimada\nDestruída por um incêndio misterioso.\rMantenha distância.\nO local não é seguro.
+
+[15] 5b61a6d9b6
+Posto da Torre do Sino\nEntrada Proibida a Quem Não For Digno
+
+[16] 7ef081ef84
+{SIZE 200}Tum!!
+
+[17] 74fb771d58
+{STRVAR_1 3, 1, 0}: Como…? Como isso é\npossível? Como posso perder para meras\fMoças de Quimono…?\r
+
+[18] e747b7a6d1
+{STRVAR_1 3, 1, 0}: Você estava me\nolhando, {STRVAR_1 3, 0, 0}…\rÉ, isso mesmo!\rNunca pensei que derrotar cinco Moças\nde Quimono fosse tão difícil…\rLevei uma surra…\r…\rVocê deve ter vindo pelo mesmo\nmotivo, né?\rNão fique se achando só porque\nderrotou a Equipe Rocket!\rEssas Moças de Quimono são\nabsurdamente fortes.\rVá em frente! Veja se consegue\nderrotar todas.\rMas eu não volto lá. Não quero ver\nvocê vencer.\r
+
+[19] b064b7ff0e
+Em um passado distante…\rQuando esta torre pegou fogo, três\nPokémon sem nome morreram nela.\rEntão, um Pokémon da cor do arco-íris\ndesceu do céu e, de algum modo, os\ftrouxe de volta…\rAs pessoas temeram o poder que\no Pokémon da cor do arco-íris\ftinha mostrado.\rTentaram controlá-lo à força.\rOs Pokémon sem nome não tentaram\nrevidar. Foi a grande tristeza que os\ffez partir.\rEsta lenda é passada adiante pelo Líder\ndo Ginásio de Ecruteak. Eu?\rEu treinava Pokémon, muito tempo\natrás. Ho, ho, ho!

@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[18] 8e58c50834
+Rota 43\nLago da Fúria ao norte
+
+[19] a0acedd261
+Dicas para Treinadores\rTodo Pokémon tem vantagens e\ndesvantagens, conforme o seu tipo.\rDependendo dos tipos, até um Pokémon\nde nível mais alto pode perder.\rAprenda quais tipos são fortes ou\nfracos contra o do seu Pokémon.
+
+[20] 0620aa847b
+Lago da Fúria ao norte\nMahogany ao sul

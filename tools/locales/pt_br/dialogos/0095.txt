@@ -1,0 +1,4 @@
+[0] Elevador do Farol. Subindo para a sala da luz.
+[1] Elevador do Farol. Descendo para o térreo.
+[2] Você chegou à sala da luz.
+[3] Você chegou ao térreo.

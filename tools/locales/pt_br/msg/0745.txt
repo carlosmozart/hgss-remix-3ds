@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 389d54c414
+O quê? Cheguei antes de todo mundo!\rLogo vai haver uma Fronteira de Batalha\ndepois daqui.\rEstou na fila para entrar primeiro. Não\ndurmo há dias.\rSe quiser entrar em segundo, vá para\na fila!\r
+
+[1] 10d31b59e8
+Zzz… …\rEle está em pé… mas dormindo!\r
+
+[2] 9db099c3d8
+Zzz… Zzz… …\rParece que ele não vai acordar\ntão cedo!
+
+[3] 48d608bdde
+Esta é a entrada da Fronteira de\nBatalha. Não faça fila aqui.
+
+[4] 4d6d7a5149
+A Fronteira de Batalha está aberta!\rPode entrar.

@@ -1,0 +1,47 @@
+[0] Construíram a nova Torre de Rádio no lugar da antiga, que rangia toda.
+[1] Já foi ao Domo Pokéathlon? É um centro esportivo enorme, onde os Pokémon competem entre si.|Foi um espetáculo!
+[2] Sei que abriu uma Loja de Bicicletas, mas não acho em lugar nenhum.
+[3] Se você tem uma Bicicleta... é porque conseguiu na Loja de Bicicletas, né?|Então, com certeza, há uma Loja de Bicicletas em algum lugar desta cidade!
+[4] Aquele homem de preto está fantasiado de Equipe Rocket? Que bobagem!
+[5] Aquele homem de preto era mesmo da Equipe Rocket? Não acredito!
+[6] A Torre de Rádio é o símbolo da Cidade de Goldenrod.|Eles estão com uma campanha.|Adaptam o seu Pokégear para ele funcionar também como rádio.
+[7] A Torre de Rádio é o símbolo da Cidade de Goldenrod.|Eles estão com uma campanha.|Adaptam o seu Pokégear para ele funcionar também como rádio.|Ah, o seu Pokégear já funciona como rádio!
+[8] He, he, he... Levei bronca por brincar no porão da loja de departamentos.
+[9] O homem daquela tenda avalia os nomes dos seus Pokémon.|Ele pode até mudar os nomes.
+[10] Se os meus Pokémon forem bem no Pokéathlon, acho que vou dar uns apelidos legais como prêmio.
+[11] Ufa! Que cidade grande. Não sei onde fica nada.
+[12] Sei que, para chegar ao Domo Pokéathlon, é só seguir a Rota 35 para o norte e passar pelo portão da esquerda...|Mas parece que me perco toda vez que venho a esta cidade...
+[13] Então esta é a Torre de Rádio...
+[14] O que você quer, sua peste? Suma daqui!
+[15] O que está fazendo? Já para o seu posto!
+[16] Pokémon? Não passam de ferramentas para ganhar dinheiro!
+[17] Estamos de guarda aqui. Não se preocupe!
+[18] Tomar a Torre de Rádio...|O quê? Não é da sua conta!
+[19] Você parece bem jovem... Entrou agora?
+[20] Ei, pirralhada não entra aqui! Dê o fora!
+[21] Ei, ei! Daqui cuido eu!|Por que você não vai para a Torre de Rádio?
+[22] Amizade com os Pokémon?|Não me faça rir!
+[23] Nosso sonho está quase se realizando... Foi uma luta tão longa...
+[24] Quem é você? Acabou de entrar?|Os uniformes da Equipe Rocket acabaram.|Um dos meus foi buscar mais...|Por que está demorando tanto?|O estúdio do túnel fica logo ali.
+[25] Tão jovem e já decidiu entrar para a Equipe Rocket... É assim que se faz!
+[26] Saia da minha frente!|Nós, do Ginásio, nunca vamos deixar a Equipe Rocket aprontar na nossa cidade!
+[27] Hi, hi, hi!|O pessoal do Ginásio pode dar trabalho. Fiquem lá dentro e não atrapalhem!
+[28] A Líder do Ginásio, Whitney, passou voando e dizendo: “Eu preciso de um Cartão de Rádio!”
+[29] O-o que você quer? Não está vendo este uniforme preto cheio de estilo?|Você não tem medo da Equipe Rocket? Hein?
+[30] Com esse uniforme, você nem assusta como alguém da Equipe Rocket... Faça uma cara mais feia e diga: “Grrr!”|E de dentes cerrados!
+[31] Aonde pensa que vai? Estamos no meio da missão!
+[32] Aonde pensa que vai? A Torre de Rádio não fica aqui!
+[33] No GTS, dá para trocar Pokémon com o mundo todo!|...Só que agora temos algo mais importante a fazer!
+[34] Se gosta tanto de trocar, espere a missão da Torre de Rádio acabar.|Aí vai ter tempo de sobra!
+[35] Calma aí!|Só mandaram a mim para cá. Não me arrume mais problemas, tá?
+[36] Trem Magnético Johto-Kanto//Estação da Cidade de Goldenrod
+[37] Torre de Rádio de Goldenrod|A Rede que Leva a Johto Informações Interessantes
+[38] Ginásio Pokémon de Goldenrod//Líder: Whitney|A Garota Incrivelmente Linda!
+[39] Goldenrod//Uma Cidade Grande e Agitada
+[40] Loja de Bicicletas//Filial de Goldenrod|O Mundo é uma Ciclovia!
+[41] Salão de Jogos de Goldenrod//Um Parque Seguro e Tranquilo!
+[42] Avaliador de Nomes//Avalie os Apelidos dos seus Pokémon
+[43] Atenção!//Desça da Bicicleta no Túnel
+[44] Cuidado!//Desça da Bicicleta no Túnel
+[45] O Terminal Global|Um Terminal Incrível e Totalmente Global!
+[46] Floricultura de Goldenrod|Uma Lojinha Cheia de Beleza

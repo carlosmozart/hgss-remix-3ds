@@ -1,0 +1,18 @@
+[0] Olá. Oh, o seu Pokémon...
+[1] Ele é muito apegado a você.|Este golpe deve ser perfeito para uma dupla assim.
+[3] Que gracinha!|Você devia ensinar bons golpes de MT a ele.
+[4] Ele tem um ar meio malvado. Que tal esta MT para ele?
+[6] Com certeza há MTs perfeitas para os seus Pokémon.
+[7] Presente Misterioso.|Com um bip, chega um presente.
+[8] O Presente Misterioso não funciona com o Game Boy Color.
+[9] Eu coleciono Pokémon. Você tem um DROWZEE?|Quer trocar pelo meu MACHOP?
+[10] Eba! Consegui um DROWZEE! Valeu!
+[11] Hã? Isso não é um DROWZEE. Que decepção...
+[12] Não quer trocar? Ah...
+[13] Oi, como vai o meu antigo MACHOP?
+[14] Hã? Você... é da Equipe Rocket? Desde quando?
+[15] Aos domingos, uma moça vem ver os Pokémon da gente.|Ela até dá MTs de presente!
+[16] A Equipe Rocket... O que eles vieram fazer aqui?
+[17] Não dá para mudar o nome de um Pokémon recebido em troca.|O nome mostra o carinho do Treinador original por ele.
+[18] Não devia usar essa roupa preta. Vão achar que você é da Equipe Rocket.|O quê? Você é mesmo?
+[19] Transforme o seu Pokémon//4º andar - Cantinho das MTs

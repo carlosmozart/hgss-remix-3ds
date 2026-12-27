@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] 6f1ee72429
+Boas-vindas à Loja de Departamentos\nde Goldenrod.
+
+[1] 3531c62a82
+A loja de departamentos tem uma\nboa variedade.\rMas alguns itens só existem como prêmio\nno Salão de Jogos.
+
+[2] 98bff8451b
+O que alguém da Equipe Rocket viria\nfazer aqui?\rJuízo a gente não vende.
+
+[3] 5db74d850f
+Hoje estou com tudo para\nfazer compras!
+
+[4] 7329c0c426
+Equipe Rocket, “Equipe Croquete” ou\nseja lá o que for… me deixe em paz!\rEstou fazendo compras e não tenho\ntempo a perder!
+
+[5] 02b48962e8
+A mamãe é boa de pechincha.\rEla sempre compra tudo mais barato.
+
+[6] 350b9505dc
+A mamãe falou para eu ficar longe de\ngente de roupa preta.
+
+[7] 03887d913f
+T - Atendimento\n1º - Mercado do Treinador\f2º - Coleção de Batalha\f3º - Caixa de Remédios\f4º - Cantinho das MTs\f5º - Terraço

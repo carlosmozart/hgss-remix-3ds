@@ -1,0 +1,11 @@
+[0] Ouvi falar do Concurso de Captura de Insetos, que reúne fãs do tipo Inseto de toda a região.|...Eu? Não suporto insetos...
+[1] O Concurso de Captura de Insetos acontece às terças, quintas e sábados.|Só por participar você já ganha um prêmio, e ainda fica com o Pokémon Inseto que capturar.
+[2] Sinto muito, mas o Domo Pokéathlon ainda está em obras, e a entrada ali é proibida.|Sabe o que é uma obra às pressas?|É quando todo mundo trabalha sem parar. Não deve demorar muito.|Só mais um pouquinho de paciência, tá?
+[3] O Domo Pokéathlon fica por aqui.|Passe pelo portão de entrada e participe dos jogos!
+[4] Aaargh!|Quando esse Pokéathlon vai ficar pronto?|Não consigo ficar aqui esperando! Vou dar uma volta correndo por toda Johto!
+[5] Esperei tanto por este momento!|Veja só a amizade entre mim e os meus Pokémon!
+[6] Será que eu também posso participar? É só correr com os Pokémon, né?
+[7] Jogue em equipe com os seus Pokémon, confie neles e acredite no potencial deles!|A sua amizade com os Pokémon vai realizar o seu sonho!|Pokéathlon para você!
+[8] Recarregue as energias com amizade! Dê Suco de Bolota aos seus Pokémon!
+[9] Toc, toc, plim, plim!|Estamos com muita pressa! Falta só um pouco de trabalho para liberar a passagem.|Espero que esteja com vontade de conhecer!
+[10] Ei, ei! Cuidado! Com as obras, é perigoso ficar aqui.|Espere só mais um pouquinho pela grande estreia!

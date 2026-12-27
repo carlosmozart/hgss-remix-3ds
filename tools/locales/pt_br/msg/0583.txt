@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] 0d160485dc
+O Coliseu, lá em cima, serve para\nbatalhas em conexão.\rO número de batalhas e os resultados\nficam registrados no verso do seu\fCartão de Treinador.
+
+[1] 30f04d5e61
+Ah, você é da Equipe Rocket…
+
+[2] 052424e88f
+Quantos tipos de Pokémon será que\nexistem no mundo?\rHá muito tempo, o Professor Oak dizia\nque eram 150…\rDesde então, descobriram muitos\nPokémon novos em outras regiões.\rHoje conhecemos quase 500 tipos…
+
+[3] a9bc9d617a
+A Equipe Rocket…!
+
+[4] 978bc0ecd0
+Nem sempre vence o Pokémon de nível\nmais alto.\rAfinal, o tipo dele pode estar\nem desvantagem.\rAcho que não existe um único Pokémon\nque seja o mais forte de todos.
+
+[5] 015d3da19e
+Acho que já vi você antes…\rVocê deve ter um motivo para se vestir\nassim, né…?
+
+[6] 6fd9dc4215
+Olha, eu não me importo de\ncurar Pokémon, nem que sejam da\fEquipe Rocket…\rMas não se meta nos outros\nlugares, tá?

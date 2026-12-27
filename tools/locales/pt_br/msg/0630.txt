@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] f0e5ca6b3d
+Não dá para comprar um Máximo Reviver,\nmas ele recupera por completo um\fPokémon desmaiado.\rCuidado: ele não recupera os PP, os\nPontos de Poder que os golpes gastam.
+
+[1] 2a2ccd7289
+O Repelente Máximo mantém longe os\nPokémon fracos. É o que dura mais\ftempo entre os Repelentes.

@@ -1,0 +1,46 @@
+[0] Boas-vindas à Torre de Rádio de Goldenrod!
+[1] Boas-vindas à Torre de Rádio de Goldenrod!|...Ou talvez não. Sinto muito, mas ninguém pode visitar a torre agora.
+[2] Hã, sim. Estou mandando os visitantes embora, como você ordenou...
+[3] Temos uma campanha especial: o Quiz!|Acerte cinco perguntas seguidas e ganhe um Cartão de Rádio!|Com ele no Pokégear, você ouve rádio... a qualquer hora, em qualquer lugar!|Quer participar do nosso Quiz?
+[4] A primeira pergunta!|Dá para ver o Mapa da Cidade no Pokégear?
+[5] Certa resposta. A segunda pergunta!|Todo NIDORINA é fêmea. Verdade?
+[6] Certa resposta. A terceira pergunta!|Kurt, o criador de Poké Bolas, faz as Bolas com bolachas?
+[7] Certo de novo. A quarta pergunta!|É impossível usar uma MT em MAGIKARP. Verdade?
+[8] Uau! Só falta uma pergunta.|No Conversa Pokémon, o famoso programa do Professor Oak, quem fala com ele é a Marie?
+[9] Bingo! Você acertou! Parabéns! Aqui está o seu prêmio, um Cartão de Rádio!
+[10] {P} já pode ouvir rádio no Pokégear!
+[11] Ouça sempre os nossos programas!
+[12] Ah, não. Sinto muito, mas a resposta está errada. Tente de novo!
+[13] Ah. Entendi. Fale comigo se mudar de ideia.
+[14] Whitney: Oi! Eu sou a Whitney!|Ouvi falar do Quiz que dá um Cartão de Rádio e vim buscar o meu...|Mas esse Quiz é muito difícil!
+[15] Whitney: Uau, você conseguiu! Eu jurava que a resposta da terceira pergunta era bolacha!|Ops! Está na hora de voltar para o Ginásio!
+[16] O Ben é um DJ fabuloso! Aquela voz doce me derrete toda!
+[17] Eu adoro a Mary, do Conversa Pokémon.|Só que nunca vi, só ouvi!
+[18] Quem é você? Estamos cuidando de um assunto aqui.|Mandaram só deixar passar gente da Equipe Rocket!|Entendeu?|Você só entra usando o uniforme preto da Equipe Rocket, que é bem estiloso!
+[19] Rá! Você deve ter entrado agora! Ficou bem com o uniforme da Equipe Rocket!|Pode passar!
+[20] O que está fazendo? Suba e vá para o seu posto!
+[21] {R}: Ei, Equipe Rocket!|Parem de andar em bando incomodando os outros. Seus covardes!
+[22] {R}: ...Hã? Você é {P}? O que está fazendo aqui?|Não acredito... Acha que ficou forte só por se vestir como eles?|Que bobagem! Você não devia usar isso!
+[23] O quê? Você! Você não é dos nossos? Vai ter que batalhar comigo!
+[24] Você é forte demais.|Pode estragar o nosso plano. Preciso avisar os outros...
+[25] {R}: Entendi. Você queria entrar de fininho...|Hunf! Coisa típica dos fracos!|Não importa. Isto aqui eu deixo com você.|Tenho que derrotar o Domador de Dragões... Como é o nome dele? Lance!|Depois... vai ser a sua vez. Prepare-se!
+[26] T - Recepção//1º - Vendas//2º - Pessoal//3º - Produção//4º - Sala do Diretor//5º - Mirante
+[27] Canal da Sorte! Ganhe com os números de identificação dos Pokémon!|Troque seus Pokémon para juntar números diferentes!
+[28] Esta é a Loteria Pokémon. Sou Felicity e vou atender você hoje.|Se o número sorteado for igual ao Nº ID de algum dos seus Pokémon, você pode ganhar prêmios fabulosos.|Quer conferir o número da sorte de hoje?
+[29] Você já tirou um bilhete hoje. Volte amanhã, por favor.
+[30] Ah. Entendi. Volte sempre.
+[31] Primeiro, vou ver o número da sorte de hoje da Loteria Pokémon.|...
+[32] O número do seu bilhete é {V54, 0, 0}.|Agora, vamos ver se ele bate com o Nº ID de algum dos seus Pokémon.
+[33] Parabéns!|O Nº ID de {V1, 0, 0}, da sua equipe, bate com o do bilhete!
+[34] Parabéns!|O Nº ID de {V1, 0, 0}, que está no seu PC, bate com o do bilhete!
+[35] Sinto muito. Nenhum número bateu...
+[36] O último número bateu. Você ganhou o quarto prêmio!
+[37] Você ganhou um novo Fundo para usar nos Provadores.
+[38] Os dois últimos números bateram. Você ganhou o terceiro prêmio!
+[39] Os três últimos números bateram. Você ganhou o segundo prêmio!
+[40] Os quatro últimos números bateram. Você ganhou o primeiro prêmio!
+[41] Minha nossa, os cinco números bateram!|Você ganhou o grande prêmio! Isto é incrível demais!|...Ah, desculpe! O seu prêmio! Eu me empolguei.|Aqui está!
+[42] ...Oh? Parece que você não tem espaço para isto.|Abra espaço na Bolsa e depois me avise.
+[43] {P}? Sim, eu estava à sua espera.|Este é o prêmio que guardamos para você. Aqui está!
+[44] Volte sempre! Felicity se despede de você!
+[45] Esta é a Loteria Pokémon.|Quer conferir de novo o número da sorte de hoje?

@@ -1,0 +1,199 @@
+#! nomes dialogo
+
+[0] d44c07679a
+Ai, caramba… O chefe vai ficar uma fera…\rOs FARFETCH’D que cortam as árvores\npara fazer carvão fugiram para\fa floresta.\rVocê pode pegar os dois para mim?\nOs FARFETCH’D têm ouvidos sensíveis.\rSe você pisar em um galho, eles se viram\npara você. Essa é a sua chance.\rChegue de fininho por trás e pegue…\nAcha que consegue?
+
+[1] 4dd6a4ceae
+Uau! Você achou um FARFETCH’D! Valeu!\rMas… Ainda falta um.\rSe você pisar em um galho, ele vira para\naquele lado, lembra?\rÉ a sua chance. Chegue devagarinho\npor trás.
+
+[2] 13e0abc719
+Uau! Você pegou os dois. Valeu mesmo!\rOs Pokémon do chefe não me obedecem,\nporque eu não tenho Insígnia.\rUfa. Você me salvou.
+
+[3] 548340c59e
+FARFETCH’D: Cuááá!\r
+
+[4] e9838ce019
+FARFETCH’D: Cuááá!
+
+[5] 0c02a4477b
+{STRVAR_1 3, 0, 0} pegou o FARFETCH’D!\r
+
+[6] a9b5881d8b
+Ah! Meus FARFETCH’D!\rFoi você quem achou os dois? Sem\neles, não dá para cortar as árvores e\ffazer carvão.\rMuito obrigado!\rComo posso agradecer? Já sei! Tome,\nfique com isto.\r
+
+[8] c480b76e9b
+É a MO do golpe Cortar. Ensine a um\nPokémon para tirar as arvorezinhas\fdo caminho.\rClaro que, para usar, você precisa da\nInsígnia do Ginásio de Azalea.
+
+[10] 745ad7d4af
+Quer aprender a fazer carvão comigo?\rEm dez anos, você vai ser craque!
+
+[11] feb8b1a999
+O que estou fazendo?\rBalançando as árvores com o\ngolpe Cabeçada.\rÉ divertido. Que tal experimentar\ncom o seu Pokémon também?{YESNO 0}
+
+[12] 711c0e7613
+Quer experimentar com o\nseu Pokémon?{YESNO 0}
+
+[13] 9818eb7d84
+Entendi… Cuide bem da cabeça dele.
+
+[14] 2d775a55bb
+Qual Pokémon vai aprender?\r
+
+[15] fc46e1d5ed
+Hmmm… Nem eu consigo ensinar um golpe a\num Ovo.\r
+
+[16] 2227ae2c3b
+Sinto muito… Esse Pokémon não pode\naprender Cabeçada.\r
+
+[17] fe36312698
+{STRVAR_1 1, 0, 0} quer aprender Cabeçada.\rMas {STRVAR_1 1, 0, 0} não pode aprender mais\nde quatro golpes.\rQuer apagar um golpe antigo para\naprender Cabeçada?{YESNO 0}
+
+[18] 358fc80578
+Tudo bem esquecer o\ngolpe {STRVAR_1 6, 1, 0}?{YESNO 0}
+
+[19] 884c0fb7b7
+Desistir de ensinar Cabeçada?{YESNO 0}
+
+[20] f3249e3243
+1,{PAUSE 20} 2,{PAUSE 20} e…{PAUSE 20} …{PAUSE 20} Puf!
+
+[21] f3249e3243
+1,{PAUSE 20} 2,{PAUSE 20} e…{PAUSE 20} …{PAUSE 20} Puf!
+
+[22] 47f8068524
+Pronto. O que achou? {STRVAR_1 0, 0, 0}\nparece mais forte!
+
+[23] a52ee0dff9
+{STRVAR_1 0, 0, 0} já aprendeu Cabeçada.\r
+
+[24] 74a6092d34
+{STRVAR_1 1, 0, 0} esqueceu o\ngolpe {STRVAR_1 6, 1, 0}!\rE…
+
+[25] f6aef166b2
+{STRVAR_1 1, 0, 0} aprendeu Cabeçada.
+
+[26] 44592b6ffc
+{STRVAR_1 1, 0, 0} aprendeu Cabeçada!
+
+[27] c5fe558cec
+Dicas para Treinadores!\rA Floresta Ilex tem tantas árvores que\nmal se vê o céu.\rFique de olho nos itens que alguém pode\nter deixado cair.
+
+[28] d5e0c7c91d
+Santuário da Floresta Ilex…\rUma homenagem ao protetor\nda floresta…
+
+[29] cb32b538a1
+Moça de Quimono, Moça de Quimono,\nperdida e tão sozinha. Coitada, perdida\fna escura Floresta Ilex.\r
+
+[30] 4912a105b3
+O quê? Você se lembra de mim, lá de\nViolet? Deve ser imaginação sua.\rBem, você me mostra como sair\ndesta floresta?{YESNO 0}
+
+[31] 685dc5e67b
+Mostra…? Mas você também não se\nperdeu? Como sabe o caminho para\fsair daqui?\r
+
+[32] 89f3878e38
+Ora, ora… Você também se perdeu,\nnão foi?\r
+
+[33] 9a1a81ebc5
+Uau! Você vai me mostrar a saída? Que\nPokémon mais esperto!\r
+
+[34] 04bfd84e12
+Até logo.\r
+
+[35] 1970668fa5
+O FARFETCH’D notou você! Ele parece\nvirar para o lado do barulho quando\fvocê pisa em um galho.
+
+[36] c432e2919b
+É preciso pegá-lo por trás.
+
+[37] 68cb1e72ec
+Você chegou de fininho e pegou\no Pokémon por trás antes que\fele notasse!
+
+[38] bc970c9129
+É um PICHU…! Uma das orelhas dele\né espetada!\r
+
+[39] 81fc23e801
+Ele quer entrar na sua equipe. Deixe\nele entrar!\r
+
+[40] 302ee2d37e
+O PICHU de Orelha Espetada entrou na\nsua equipe!
+
+[41] 2eda66253d
+…Sua equipe está completa!\r
+
+[42] 790118965e
+…Sua equipe está completa!\rPrimeiro, guarde um Pokémon em uma\nCaixa do PC.
+
+[43] c9086a590e
+PICHU de Orelha Espetada: Zapzap chu!\r
+
+[44] f9289269dc
+{STRVAR_1 3, 0, 0} recebeu a Poké Bola!
+
+[45] 134fe85abe
+Quer dar um apelido ao PICHU de\nOrelha Espetada?{YESNO 0}
+
+[46] fc992cd9bd
+Ei, ei! Não mexa nesse santuário! Dizem\nque as pessoas somem.\r
+
+[47] 5b917cdccf
+Crianças e Pokémon às vezes somem\nperto deste santuário.\rDizem que quem faz isso é um Pokémon\nque vaga pelo tempo.\rÉ uma coisa muito estranha…\r
+
+[48] 3f8b07771f
+Ora, ora, este deve ser…\rDeve ser o PICHU que vive nesta\nfloresta há um bom tempo.\rQuando o vi pela primeira vez, parecia\ntão sozinho.\fHoje está cheio de energia.\r
+
+[49] fdf8a56060
+Entendi. Parece que estes velhos\namigos se reencontraram depois de\fmuito tempo.\r
+
+[50] a3aa69ff2a
+Você está com muitos Pokémon.\rPor que não guarda um deles no Centro\nPokémon? Eu cuido dele enquanto isso.
+
+[51] 4de44720bb
+Ele vai ficar feliz perto dos amigos.\nCuide bem dele.\r
+
+[52] a4a6e4de87
+Ah, aqui está! Tome, fique com esta\nPoké Bola.\rEu usava destas quando era jovem.\rNão se preocupe.\nAinda está em bom estado.\r
+
+[53] 3f79188f47
+Parece que o PICHU de Orelha Espetada\nquer ficar na sua Poké Bola.\r
+
+[54] 509ec6cb30
+O nome dele é {STRVAR_1 1, 0, 0}?\nQue nome fofo!\r
+
+[55] 62159d847f
+Ele esperou por você esse tempo todo.\rFale com ele. Ele vai ficar feliz.
+
+[56] 98e14fbafb
+Ethan: Oi, {STRVAR_1 3, 0, 0}. Já ouviu a lenda\ndo santuário?\rDizem que quem mexe nele desaparece.\r
+
+[57] 3356518c16
+Lyra: Oi, {STRVAR_1 3, 0, 0}. Já ouviu a lenda\ndo santuário?\rDizem que quem mexe nele desaparece.\r
+
+[58] 28910bee8f
+Ethan: …O que foi isso?\r
+
+[59] 26134b8c44
+Lyra: …O que foi isso?\r
+
+[60] e28a2071ae
+Ethan: Viajar no tempo não é\nnada agradável.\r
+
+[61] 43b81f1331
+Lyra: Viajar no tempo não é\nnada agradável.\r
+
+[62] 3faae081ca
+Ei, meu MARILL!\r
+
+[63] 3faae081ca
+Ei, meu MARILL!\r
+
+[64] 7350be3255
+Achei que nunca mais ia ver você!\rPeraí… Então voltamos para o\nnosso tempo!\r
+
+[65] 4922e167ae
+Que saudade de você!\rPeraí… Então voltamos para o\nnosso tempo!\r
+
+[66] 88bd3fd022
+Foi tudo tão esquisito. Mas voltamos\nsãos e salvos, e o plano horrível da\fEquipe Rocket deu errado. Tudo está\fbem quando acaba bem, né?\r{STRVAR_1 3, 0, 0}, com você, sempre acontece\numa grande aventura!\rMas que dia cansativo. É melhor eu\nir andando.\rAté mais!\r
+
+[67] 88bd3fd022
+Foi tudo tão esquisito. Mas voltamos\nsãos e salvos, e o plano horrível da\fEquipe Rocket deu errado. Tudo está\fbem quando acaba bem, né?\r{STRVAR_1 3, 0, 0}, com você, sempre acontece\numa grande aventura!\rMas que dia cansativo. É melhor eu\nir andando.\rAté mais!\r

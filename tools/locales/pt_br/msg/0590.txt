@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] f5abc758d7
+Uma vez, no meio da batalha,\nmeu Pokémon não conseguia usar\fnenhum golpe.\rOs Pontos de Poder, ou PP, dos golpes\ntinham acabado.
+
+[1] a99bbbe016
+Às vezes, um Pokémon saudável não\nconsegue usar os golpes.\rNesse caso, cure-o em um Centro\nPokémon ou use um item.

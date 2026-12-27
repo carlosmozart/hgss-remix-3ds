@@ -1,0 +1,9 @@
+[0] Se você trata bem os seus Pokémon, eles retribuem com amor.|Hum? Deixe-me ver o seu Pokémon...
+[1] Ele parece muito feliz! Deve amar você demais.
+[2] Dá para sentir que ele confia muito em você.
+[3] Ele é seu amigo. Parece até feliz.
+[4] Ele é bem fofo.
+[5] Você devia tratá-lo melhor. Ele ainda não se acostumou com você.
+[6] Parece que ele não gosta nem um pouco de você. Está com cara de poucos amigos.
+[7] Eu vivo perdendo as batalhas, e os meus Pokémon acabam desmaiando...|Deve ser por isso que eles não gostam muito de mim...
+[8] Quando uso um item no meu Pokémon, ele fica todo contente!

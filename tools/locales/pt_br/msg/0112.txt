@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] ca995a0b70
+Ei! Alerta de intruso!\r
+
+[1] 750fb58780
+É a minha vez! Não há para onde fugir!\r
+
+[2] c31949f703
+É uma estátua de PERSIAN… Os olhos\ndela brilham em vermelho…\rVocê sente que alguém pode estar\nde olho…
+
+[3] 70493a3dc2
+É uma estátua de PERSIAN… Os olhos\ndela brilham em azul…\rVocê não sente ninguém de olho…
+
+[4] 8608e83c35
+Os olhos da estátua de PERSIAN não\nbrilham mais…
+
+[5] 98bb47c275
+Um botão secreto!\rO botão vermelho está piscando de\num jeito suspeito. Quer apertar?{YESNO 0}
+
+[6] 3f625bbe78
+Um botão secreto!\rO botão azul está aceso.\nQuer apertar?{YESNO 0}
+
+[7] 29617515b3
+É melhor apertar.\r
+
+[8] 62accf2805
+O botão secreto não está mais aceso…
+
+[9] 325945e726
+O sistema de vigilância foi desligado!
+
+[10] ae9d521cb2
+O sistema de vigilância foi ligado!

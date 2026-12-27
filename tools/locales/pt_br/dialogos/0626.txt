@@ -1,0 +1,27 @@
+[0] GYARADOS: Gyashaa!
+[1] DRAGONITE: Gyafooha!
+[2] Aquele GYARADOS vermelho não estava agindo direito. Como eu temia, alguém deve ter forçado a evolução dele...
+[3,4] Você veio por causa dos boatos?|Seu nome é {P}? Eu sou Lance e treino Pokémon, como você.|Ouvi uns rumores e vim investigar...|Vi a sua batalha agora há pouco, {P}.|Dá para ver que você tem muita habilidade.|Se não se importar, pode me ajudar a investigar?
+[5] Lance: Excelente!|Parece que os MAGIKARP do Lago da Fúria estão sendo forçados a evoluir.|A causa deve ser uma misteriosa transmissão de rádio vinda de Mahogany.|E aquela loja de lembranças suspeita...|Vou esperar por você em Mahogany, {P}.
+[6] Lance: Excelente!|Parece que os MAGIKARP do Lago da Fúria estão sendo forçados a evoluir.|A causa é uma misteriosa transmissão de rádio vinda de Mahogany.|Vou esperar por você, {P}.
+[7] Oh... Bem, se mudar de ideia, me ajude, por favor.
+[8] Lance: O que me diz? Vai me ajudar?
+[9] Os GYARADOS estão furiosos! É mau presságio!
+[10] Rá, rá! Os MAGIKARP estão mordendo a isca!
+[11] Ouvi dizer que este lago foi feito pela fúria dos GYARADOS.|Será que isso tem a ver com tantos deles aparecendo agora?
+[12] Será que meus olhos me enganaram? Vi um GYARADOS vermelho no Lago da Fúria...|Mas os GYARADOS não costumam ser azuis?
+[13] Pryce: A chuva forte que cai na superfície parece agitar este lago em fúria.|O nosso reencontro deve ter algum propósito.|Que tal trocarmos telefones?
+[14] {P} registrou o Pryce no Pokégear!
+[15] Pryce: Costumo treinar nas manhãs de segunda para endireitar este corpo preguiçoso.|Seria bom treinar com você. Vou esperar a sua ligação!
+[16] Pryce: Tudo bem também. Cada pessoa deve ter as suas ideias. É assim que as coisas são.
+[17] Pryce: E então? Quer trocar telefones comigo?
+[18] Batalhe com o belo Pokémon que acabei de fisgar!
+[21] Só consigo pegar o mesmo tipo de Pokémon. Não importa quanto tempo eu pesque!
+[24] Quando dois Treinadores se veem, é hora do desafio! É assim que funciona!
+[27] O que houve com o GYARADOS vermelho?|Ele se foi? Vim até aqui só por causa dele...|Tá, então eu desafio você!
+[30] Lago da Fúria//Também Conhecido como Lago GYARADOS
+[31] Casa do Guru da Pesca
+[32] Casa do Guru da Pesca|Recorde Atual//{V52, 0, 0},{V50, 1, 0} cm {V3, 2, 0}
+[33] {P} achou {V8, 1, 0}!
+[34] {P} guardou {V8, 1, 0} no bolso {COLOR 2}{V31, 2, 0}{COLOR 0}.
+[35] {V8, 0, 0}: achado!|Mas que pena! A Bolsa está cheia...

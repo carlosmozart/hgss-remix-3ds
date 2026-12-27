@@ -1,0 +1,67 @@
+#! nomes dialogo
+
+[0] f8922f6891
+Você cruzou o mar para chegar aqui?\rDeve ter sido difícil.\rSeria bem mais fácil se os seus Pokémon\nsoubessem Voar…\r
+
+[1] 7c3c78ba41
+Mas não dá para usar Voar sem a\nInsígnia do Ginásio desta cidade.\rSe vencer o Líder do Ginásio daqui,\nvenha me ver. Vou ter um belo presente\fpara você.
+
+[2] 67de58c94b
+Essa é a Insígnia do Ginásio\nde Cianwood!\rEntão fique com esta MO.\r
+
+[4] d0e0bc6260
+Ensine Voar ao seu Pokémon.\rVocê vai poder voar na hora para\nqualquer lugar que já visitou.
+
+[5] 04a2684564
+Meu marido perdeu para você, então\nprecisa treinar mais.\rQue bom, porque ele estava ficando\nmeio gordinho.
+
+[6] 2400b3ff15
+Sua Bolsa está cheia.
+
+[7] 1d5e34fbaa
+O único passatempo dele é batalhar com\ngente forte.\rQuer o telefone do meu marido?{YESNO 0}
+
+[8] 1f5ac80252
+{STRVAR_1 3, 0, 0} registrou o Chuck\nno Pokégear!
+
+[9] e839e856f8
+Nas noites de quarta, ele descansa\nda cachoeira.\rNessa hora, ele deve poder conversar\ncom você.
+
+[10] 753d685ba7
+Ah, entendi. Meu marido não seria um\nbom adversário?
+
+[11] b5f7c23ec8
+Quer trocar telefones com o\nmeu marido?{YESNO 0}
+
+[12] 3b6bade0c6
+Com Voar, você volta para Olivine na\nmesma hora.
+
+[13] b93867c30c
+Dá para quebrar as pedras ao norte\nda cidade.\rTalvez elas escondam alguma coisa. Os\nseus Pokémon podem usar Esmaga Pedra.
+
+[14] f0d1e0bee6
+Chuck, o Líder do Ginásio, luta com os\npróprios Pokémon do tipo Lutador.
+
+[15] 24d37d8bc2
+Eusine: Oi, {STRVAR_1 3, 0, 0}.\rAquele agora há pouco não era SUICUNE?\rFoi só um instante, mas acho que vi\nSUICUNE correndo sobre as ondas.\rSUICUNE é belo e grandioso.\nE cruza cidades e estradas a uma\fvelocidade incrível.\rÉ maravilhoso…\rQuero ver SUICUNE de perto…\rEstá decidido. Vou enfrentar você em\numa batalha para ganhar o respeito\fde SUICUNE!\rVamos, {STRVAR_1 3, 0, 0}.\nVamos batalhar agora!
+
+[16] 8e14d31c95
+Você é incrível, {STRVAR_1 3, 0, 0}!\rComeço a entender por que SUICUNE\nestava de olho em você.\rVou continuar procurando SUICUNE.\rSinto que ainda vamos nos ver.\nAté mais!\r
+
+[17] 5d103e6927
+Há várias ilhas entre aqui e Olivine.\rDizem que uma criatura mítica do mar\nvive lá.
+
+[18] 2e4bff37f8
+Cianwood\nO Porto das Ondas Bravas
+
+[19] 47c4505c7c
+Ginásio Pokémon de Cianwood\nLíder: Chuck\rSeus Punhos Trovejantes Falam por Ele
+
+[20] 0ff92a2096
+Farmácia de Cianwood\r500 Anos de Tradição\nTire Aqui as suas Dúvidas\fsobre Remédios
+
+[21] c0d5b386d8
+Casa do Cameron, o Fotógrafo.\nTire uma Foto de Lembrança!
+
+[22] dc2b42d543
+Entrada do caminho para a Zona\nde Safári.\rViva encontros emocionantes com\nPokémon selvagens, de coração\fpara coração!\rA Zona de Safári fica logo depois\ndesta entrada!

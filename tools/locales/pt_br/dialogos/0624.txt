@@ -1,0 +1,3 @@
+[0] Como é que é? A Equipe Rocket voltou?|Eu vi uns homens de preto no Lago da Fúria.
+[1] Eu não deixo os meus Pokémon evoluírem cedo demais.|Só deixo evoluir depois que aprendem certos golpes.
+[2] É verdade que os Pokémon ficam mais fortes quando evoluem, mas também demoram mais para aprender golpes.

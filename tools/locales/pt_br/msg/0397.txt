@@ -1,0 +1,43 @@
+#! nomes dialogo tela=80
+
+[0] e75f37c27f
+Minha MILTANK num tá mais dando leite.\rO leite desta fazenda é famoso.\rTodo mundo quer provar. Acho que, se\neu der bastante Fruta pra ela, ela dá\fbastante leite.
+
+[1] 307bddab20
+Que tal o meu Leite Moomoo?\rÉ o meu orgulho, sabe? Dê pros Pokémon\npra recuperar PS!\rFaço por $500 procê.{YESNO 0}
+
+[2] 92d1684e75
+Tá na mão! Beba e aproveite!\r
+
+[3] cf6ddd7396
+Desculpe, viu? Sem dinheiro, num\ntem negócio!
+
+[4] 7968e5f0b6
+Acho que a sua Bolsa tá cheia.
+
+[5] efe6d5f71e
+Num vai querer? Volte sempre, viu?
+
+[6] 5b4de71a2d
+É melhor eu ir ordenhar.
+
+[7] a8bd776877
+O nosso leite vai até pra Kanto.\rEntão, se a nossa MILTANK num der\nleite, a gente tá em apuros.
+
+[8] 3659ec269c
+Você curou a nossa MILTANK, meu bem.\nAgora ela dá Leite Moomoo de novo.\rTome isto pelo trabalho.
+
+[10] 2539deff7e
+Esse aí é o Dom Natural.\rO tipo e o Poder do golpe dependem da\nFruta que o Pokémon segura.\rUsou uma vez, a Fruta some. Pense bem\nna hora de usar, meu bem.
+
+[11] 7968e5f0b6
+Acho que a sua Bolsa tá cheia.
+
+[12] 5d6d0f6e6a
+{ALN_CENTER}1 GARRAFA
+
+[13] 31bd41300f
+{ALN_CENTER}1 DÚZIA
+
+[14] 264d1a46fe
+{ALN_CENTER}NÃO QUERO

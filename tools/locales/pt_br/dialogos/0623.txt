@@ -1,0 +1,4 @@
+[0] O Pryce é um veterano que treina Pokémon há uns 50 anos.|Você vai ver: os ataques dele dão calafrios neste Ginásio gelado.|Quer mesmo virar picolé?|Digo... mantenha aceso esse espírito de luta contra o gelo!
+[1] O Pryce é incrível, mas você é mais ainda!|Foi uma batalha quente entre gerações!
+[2] Ginásio Pokémon de Mahogany
+[3] Ginásio Pokémon de Mahogany|Líder: Pryce//Quem já venceu: {P}

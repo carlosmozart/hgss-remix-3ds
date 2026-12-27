@@ -1,0 +1,6 @@
+[0] Bugsy: Eu sou Bugsy! Quando o assunto é Pokémon Inseto, eu nunca perco.|Minha pesquisa vai me tornar a maior autoridade em Pokémon do tipo Inseto!|Vou mostrar o que aprendi nos meus estudos.
+[1] Bugsy: Uau, incrível! Você entende muito de Pokémon!|Minha pesquisa ainda não acabou. Tudo bem, você venceu. Tome esta Insígnia.
+[2] {P} recebeu a Insígnia da Colmeia de Bugsy!
+[3] Bugsy: Sabe para que serve a Insígnia da Colmeia?|Com ela, os Pokémon até o Nv. 30 obedecem a você, mesmo os recebidos em trocas.|Quem conhece o golpe Cortar também pode usá-lo fora das batalhas.|Tome, quero que fique com isto também.
+[5] Bugsy: A MT89 contém Giro em U.|Com ele, o Pokémon ataca e depois troca de lugar com outro da equipe.|Não é ótimo?
+[6] Bugsy: O mundo dos Pokémon Insetos é profundo. Há muitos mistérios a explorar.|Estude a fundo os seus favoritos.

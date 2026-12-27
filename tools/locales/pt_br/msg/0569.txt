@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 11cf0f26e2
+A Floresta Ilex é grande. Tome cuidado\npara não se perder!
+
+[1] 25548fac0a
+A floresta é guardada pelo\nseu protetor.\rNada de travessuras!

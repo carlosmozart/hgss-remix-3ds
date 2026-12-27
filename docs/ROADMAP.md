@@ -339,15 +339,17 @@ dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
 - [x] **1. New Bark a Violet:** T20, T21, T22, R29 a R31, R46 e Sprout Tower
       (D15). Falta: telefonemas do Joey, do Wade e do Professor Oak, na etapa do
       Pokégear.
-- [ ] **2. Azalea e Goldenrod:** T23, T25, R32 a R35, Union Cave (D25), Slowpoke
+- [x] **2. Azalea e Goldenrod:** T23, T25, R32 a R35, Union Cave (D25), Slowpoke
       Well (D26), Ilex Forest (D36), Ruins of Alph (D24), Radio Tower (D23) e
-      túnel de Goldenrod (D37).
-- [ ] **3. Ecruteak, Olivine e Cianwood:** T27, T26, T24, R36 a R41, National
+      túnel de Goldenrod (D37). Falta: telefonemas, na etapa do Pokégear, e ver
+      no jogo as cenas da Equipe Rocket.
+- [x] **3. Ecruteak, Olivine e Cianwood:** T27, T26, T24, R36 a R41, National
       Park (D22), Burned Tower (D18), Bell Tower (D17), farol (D27), Whirl
       Islands (D40), rotas de água W40 e W41, R47, R48, D48 e D50.
-- [ ] **4. Mahogany e Blackthorn:** T28, T29, T30, R42 a R45, Mt. Mortar (D38),
+      Falta: telefonemas, na etapa do Pokégear. O navio (P01) fica com Kanto.
+- [x] **4. Mahogany e Blackthorn:** T28, T29, T30, R42 a R45, Mt. Mortar (D38),
       loja e esconderijo Rocket (D35), Ice Path (D39), Dark Cave (D42) e
-      Dragon's Den (D44).
+      Dragon's Den (D44). Falta: telefonemas, na etapa do Pokégear.
 - [ ] **5. Liga:** R26, R27, Tohjo Falls (D45), Victory Road (D43) e Indigo
       Plateau (T10).
 - [ ] **6. Kanto:** S.S. Aqua (P01), T01 a T09, T11, R01 a R25, R28, D01, D02,
@@ -586,4 +588,5 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Escolher a próxima parte da tradução: Azalea e Goldenrod ou o Pokégear.
+2. Escolher a próxima parte da tradução: a Liga (rotas 26 e 27, Estrada da Vitória e Planalto
+   Índigo) ou o Pokégear.

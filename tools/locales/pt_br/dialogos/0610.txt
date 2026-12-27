@@ -1,0 +1,5 @@
+[0] Olivine fica no mar!|E, se fica no mar, com certeza tem coisa para pescar!|Pesco aqui há 30 anos.|Quer encarar o mar e pescar?
+[1] Ah, há, há! Temos mais alguém na pescaria!
+[3] Os Pokémon do tipo Água não vivem só no mar. Eles estão onde houver água.
+[4] O quêêê? Você não gosta de pescar?! Não dá para entender!
+[5] Como vão as coisas? Pescou um dos grandes?

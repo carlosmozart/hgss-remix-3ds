@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[0] 47e99abffc
+Lance: {STRVAR_1 3, 0, 0}! Para destrancar\na porta do transmissor de rádio, é\fpreciso ter a voz de certa pessoa.\rO nome dela é Petrel, o Executivo da\nEquipe Rocket!\rDescobri que ele está escondido na sala\ndo líder deles!\rMas, infelizmente, essa sala também é\nprotegida por senha…\r{STRVAR_1 3, 0, 0}! Primeiro, precisamos da\nsenha da sala do líder!\r
+
+[1] 47e99abffc
+Lance: {STRVAR_1 3, 0, 0}! Para destrancar\na porta do transmissor de rádio, é\fpreciso ter a voz de certa pessoa.\rO nome dela é Petrel, o Executivo da\nEquipe Rocket!\rDescobri que ele está escondido na sala\ndo líder deles!\rMas, infelizmente, essa sala também é\nprotegida por senha…\r{STRVAR_1 3, 0, 0}! Primeiro, precisamos da\nsenha da sala do líder!\r
+
+[2] 4b650dd8f8
+Urgh… O cara de capa é forte demais…\ne não tive escolha a não ser contar\ftodos os segredos deste esconderijo…\rMenos que a sala do nosso líder é\nprotegida por duas senhas!\n
+
+[3] c157f21154
+{STRVAR_1 3, 0, 0}: …\rEntão você está se metendo com eles\nde novo.\rHunf, você deve gostar mesmo da\nEquipe Rocket.\r…Me diga: quem era o cara de capa que\nusava Pokémon do tipo Dragão?\rOs meus Pokémon não deram nem para\no começo.\rNão ligo de ter perdido. Posso vencer\nquando tiver Pokémon mais fortes.\rO que me incomoda é o que ele disse… Que\neu não amo nem confio nos meus Pokémon\fo bastante.\rQue raiva perder para um coração\nmole daqueles.\r…Hunf! Não tenho tempo para gente\ncomo você!\r
+
+[4] 379f3d4004
+Muá, há, há, estávamos esperando por\nvocê. Então, você é {STRVAR_1 3, 0, 0}…\rEu? Não sabe quem eu sou?\rSou eu, Giovanni. O majestoso Giovanni\nem pessoa! Uá, há, há, há!\r
+
+[5] 5dda4093c9
+…Hã? A minha voz não tem nada a ver com\na do Giovanni?\rE nem me pareço com o Giovanni?\nComo assim? Eu me esforcei tanto\fpara imitá-lo!\r
+
+[6] 70aaadd221
+Petrel: Eu sou um Executivo da\nEquipe Rocket!\rVocê deve estar tentando entrar na\nsala do transmissor de rádio. Pois isso\fnão vai acontecer.\rAquela sala é protegida por uma senha\nespecial. A senha é “Viva Giovanni”. Não\fesperava ouvir isso de mim, né?\rSó que saber a senha não vai ajudar.\rA porta só abre se eu disser a senha.\nEla só reage à minha voz.\r
+
+[7] 230bd7fe98
+Petrel: Desde que desfez a Equipe\nRocket, há três anos, o nosso Giovanni\festá desaparecido.\rMas temos certeza de que ele espera a\nhora certa para a nossa volta…\rUá, há, há, há!\rPerder para você não muda o fato de\nque você não consegue entrar na sala\fdo transmissor!\rVocê precisa da minha voz para abrir\na porta!\r
+
+[8] 9169a98560
+MURKROW: Viva Giovanni.\r
+
+[9] ba5126403a
+MURKROW está imitando a voz de Petrel!\rTalvez você consiga…!?\r
+
+[10] 9169a98560
+MURKROW: Viva Giovanni.\r
+
+[11] 4ad758e333
+A porta está fechada…\rÉ preciso ter duas senhas para abrir.
+
+[12] 18a251c0be
+A porta está fechada…\r{STRVAR_1 3, 0, 0} informou as duas senhas.\rA porta se abriu!\r

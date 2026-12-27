@@ -1,0 +1,8 @@
+[0] Boas-vindas à Loja de Departamentos de Goldenrod.
+[1] A loja de departamentos tem uma boa variedade.|Mas alguns itens só existem como prêmio no Salão de Jogos.
+[2] O que alguém da Equipe Rocket viria fazer aqui?|Juízo a gente não vende.
+[3] Hoje estou com tudo para fazer compras!
+[4] Equipe Rocket, “Equipe Croquete” ou seja lá o que for... me deixe em paz!|Estou fazendo compras e não tenho tempo a perder!
+[5] A mamãe é boa de pechincha.|Ela sempre compra tudo mais barato.
+[6] A mamãe falou para eu ficar longe de gente de roupa preta.
+[7] T - Atendimento//1º - Mercado do Treinador//2º - Coleção de Batalha//3º - Caixa de Remédios//4º - Cantinho das MTs//5º - Terraço

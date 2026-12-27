@@ -1,0 +1,11 @@
+[0,1] Lance: {P}! Para destrancar a porta do transmissor de rádio, é preciso ter a voz de certa pessoa.|O nome dela é Petrel, o Executivo da Equipe Rocket!|Descobri que ele está escondido na sala do líder deles!|Mas, infelizmente, essa sala também é protegida por senha...|{P}! Primeiro, precisamos da senha da sala do líder!
+[2] Urgh... O cara de capa é forte demais... e não tive escolha a não ser contar todos os segredos deste esconderijo...|Menos que a sala do nosso líder é protegida por duas senhas!
+[3] {P}: ...|Então você está se metendo com eles de novo.|Hunf, você deve gostar mesmo da Equipe Rocket.|...Me diga: quem era o cara de capa que usava Pokémon do tipo Dragão?|Os meus Pokémon não deram nem para o começo.|Não ligo de ter perdido. Posso vencer quando tiver Pokémon mais fortes.|O que me incomoda é o que ele disse... Que eu não amo nem confio nos meus Pokémon o bastante.|Que raiva perder para um coração mole daqueles.|...Hunf! Não tenho tempo para gente como você!
+[4] Muá, há, há, estávamos esperando por você. Então, você é {P}...|Eu? Não sabe quem eu sou?|Sou eu, Giovanni. O majestoso Giovanni em pessoa! Uá, há, há, há!
+[5] ...Hã? A minha voz não tem nada a ver com a do Giovanni?|E nem me pareço com o Giovanni? Como assim? Eu me esforcei tanto para imitá-lo!
+[6] Petrel: Eu sou um Executivo da Equipe Rocket!|Você deve estar tentando entrar na sala do transmissor de rádio. Pois isso não vai acontecer.|Aquela sala é protegida por uma senha especial. A senha é “Viva Giovanni”. Não esperava ouvir isso de mim, né?|Só que saber a senha não vai ajudar.|A porta só abre se eu disser a senha. Ela só reage à minha voz.
+[7] Petrel: Desde que desfez a Equipe Rocket, há três anos, o nosso Giovanni está desaparecido.|Mas temos certeza de que ele espera a hora certa para a nossa volta...|Uá, há, há, há!|Perder para você não muda o fato de que você não consegue entrar na sala do transmissor!|Você precisa da minha voz para abrir a porta!
+[8,10] MURKROW: Viva Giovanni.
+[9] MURKROW está imitando a voz de Petrel!|Talvez você consiga...!?
+[11] A porta está fechada...|É preciso ter duas senhas para abrir.
+[12] A porta está fechada...|{P} informou as duas senhas.|A porta se abriu!

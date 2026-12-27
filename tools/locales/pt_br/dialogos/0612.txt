@@ -1,0 +1,20 @@
+[0] Ecruteak tinha duas torres, uma a leste e outra a oeste.
+[1] Sabia que estão falando em reconstruir a Torre Queimada?|Vamos ter duas torres de novo! Mal posso esperar!
+[2] Hmm... Acho que ouvi uma mulher gritar ou coisa parecida...|Será que fui só eu?
+[3] As Moças de Quimono vivem ensaiando no Teatro de Dança.
+[4] Vou ensaiar no Teatro de Dança. Quer vir comigo?
+[5] A torre que ficava aqui... Ouvi dizer que era bem mais alta antes do incêndio.
+[6] Três Pokémon grandes saíram correndo, cada um para um lado. O que eram?
+[7] Dizem que logo vão começar as obras para reconstruir esta torre!
+[8] Oh! Que belo Pokémon anda com você! Eles alegram a gente, não é?|É como se nos dessem uma luz de esperança.|Falando em luz, ouvi algo sobre o Farol de Olivine.|O Pokémon que serve de luz ficou doente. Parece que a situação é séria.
+[9] O Pokémon do Farol de Olivine já está totalmente curado.|Ouvi dizer que os barcos podem sair para o mar à noite de novo, em segurança.
+[10] Seguindo desta cidade para o oeste, você chega a um porto: a Cidade de Olivine.|Quando o seu Pokémon aprender Surfar, dá para ir ao mar pela Rota 40 sem navio!
+[11] Ecruteak//Uma Cidade Histórica
+[12] Ginásio Pokémon de Ecruteak//Líder: Morty|O Místico que Enxerga o Futuro
+[13] Teatro de Dança de Ecruteak
+[14] Torre Queimada//Destruída por um incêndio misterioso.|Mantenha distância. O local não é seguro.
+[15] Posto da Torre do Sino//Entrada Proibida a Quem Não For Digno
+[16] {SIZE 200}Tum!!
+[17] {R}: Como...? Como isso é possível? Como posso perder para meras Moças de Quimono...?
+[18] {R}: Você estava me olhando, {P}...|É, isso mesmo!|Nunca pensei que derrotar cinco Moças de Quimono fosse tão difícil...|Levei uma surra...|...|Você deve ter vindo pelo mesmo motivo, né?|Não fique se achando só porque derrotou a Equipe Rocket!|Essas Moças de Quimono são absurdamente fortes.|Vá em frente! Veja se consegue derrotar todas.|Mas eu não volto lá. Não quero ver você vencer.
+[19] Em um passado distante...|Quando esta torre pegou fogo, três Pokémon sem nome morreram nela.|Então, um Pokémon da cor do arco-íris desceu do céu e, de algum modo, os trouxe de volta...|As pessoas temeram o poder que o Pokémon da cor do arco-íris tinha mostrado.|Tentaram controlá-lo à força.|Os Pokémon sem nome não tentaram revidar. Foi a grande tristeza que os fez partir.|Esta lenda é passada adiante pelo Líder do Ginásio de Ecruteak. Eu?|Eu treinava Pokémon, muito tempo atrás. Ho, ho, ho!

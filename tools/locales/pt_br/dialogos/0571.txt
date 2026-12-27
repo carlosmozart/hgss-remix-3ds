@@ -1,0 +1,24 @@
+[0] Hum? Quem é você?|{P}, é? Quer que eu faça umas Bolas?|Desculpe, mas isso vai ter que esperar.|Conhece a Equipe Rocket? Ah, não importa. Vou contar mesmo assim.|É uma gangue do mal que usa Pokémon para fazer o trabalho sujo.|Diziam que ela tinha acabado há três anos.|Pois bem: eles estão no poço, cortando Caudas de SLOWPOKE para vender!|Por isso, vou lá dar uma bela lição neles!|Aguente firme, SLOWPOKE! O velho Kurt já vai!
+[1] Kurt: Oi, {P}! Você agiu como quem nasceu para isso.|Como eu disse, um garoto chamado Red acabou com a Equipe Rocket há três anos.|E agora ela voltou... Tenho um mau pressentimento...|De qualquer forma, vai ser um prazer fazer Poké Bolas para você, {P}. Por enquanto, só tenho esta, mas pode levar.
+[3] Kurt: Eu faço Poké Bolas com Bolotas.|Colha nas árvores e traga para mim.|Eu transformo todas em Poké Bolas.
+[4] Kurt: Trouxe Bolotas para mim? Ótimo! Vou transformar em Poké Bolas.
+[5] Kurt: A Poké Bola leva um dia para ficar pronta. Volte depois para buscar.
+[6] Kurt: Ah... Que decepção.
+[7] Kurt: Estou trabalhando! Não me atrapalhe!
+[8] Kurt: Ah, {P}! Acabei de terminar a sua Poké Bola. Tome!
+[9] Kurt: Sua Bolsa está cheia! Volte quando estiver mais leve.
+[10] Kurt: Essa ficou ótima.|Tente capturar um Pokémon com ela.
+[11] Os SLOWPOKE sumiram... Será que alguém malvado levou eles?
+[12] O vovô saiu... Estou me sentindo tão só...
+[13] O SLOWPOKE que o papai me deu voltou! E a cauda dele cresceu de novo!
+[14] O papai trabalha na Silph, estudando Poké Bolas.|Eu fico em casa com o vovô e o SLOWPOKE.
+[15] É mesmo! Vou dar o número do vovô a você.
+[16] {P} registrou o Kurt no Pokégear!
+[17] Meu vovô sabe contar mais coisas sobre as Bolotas.
+[18] Não? Por quê? Você não quer falar com o meu vovô?
+[19] Você quer falar com o meu vovô, né?
+[20] SLOWPOKE: ...Uááá?
+[21] Três pessoas, com uma paisagem ao fundo.|São Kurt, o Professor Oak e... no meio, uma moça de olhar decidido.
+[22] É uma estátua do protetor da floresta.
+[23] O rádio está ligado.|É o Conversa Pokémon, do Professor Oak!
+[24] O rádio anuncia a volta da Equipe Rocket!

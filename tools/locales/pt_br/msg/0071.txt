@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 768ec01d8f
+Goldenrod\nElevador da Torre de Rádio\fPróxima parada: Mirante\r
+
+[1] 00445b1395
+Goldenrod\nElevador da Torre de Rádio\fPróxima parada: 4º andar\r
+
+[2] 32ec07738a
+Você chegou ao Mirante.
+
+[3] e32241f70d
+Você chegou ao 4º andar.

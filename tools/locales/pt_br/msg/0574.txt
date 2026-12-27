@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] a03863c54a
+Chuck: Uuurgh! A cachoeira batendo bem\nna minha cabeça… Arrgh!\rPor que você fez a cachoeira parar?!\rEstragou o meu treinamento!\nJá vou avisando: sou um Treinador\fforte, que treina todos os dias debaixo\fdesta cachoeira!\rO quê? Isso não tem nada a ver\ncom Pokémon?\r…É verdade!\r… …\rVenha. Vamos batalhar!\r
+
+[1] fb911c9bad
+Chuck: Urggh! …\rUuuarrgh!
+
+[2] f0660d20b6
+Pronto! Ficou com medo agora?\rO quê? Isso não tem nada a ver com\nPokémon? É verdade! Venha.\fVamos batalhar!\r
+
+[3] 025b645587
+Chuck: Hmm… Eu perdi?\rQuem diria! Muito bem. Você merece a\nInsígnia da Tempestade!\r
+
+[4] 65f67b8f06
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da\nTempestade de Chuck!
+
+[5] 5c373e3540
+Chuck: Com a Insígnia da Tempestade,\nos seus Pokémon podem Voar para\fqualquer cidade que você já visitou!\rTome, leve isto também!\r
+
+[6] 410ae0b459
+Chuck: Esse é o Soco Concentrado.\rEle falha se o inimigo acertar\nvocê antes, mas é muito poderoso\fquando acerta!
+
+[7] 2777fd4459
+Argh… Sua Bolsa está entupida!
+
+[8] 79d7e4f8a4
+Chuck: Uá, há, há! Gostei de batalhar\ncom você!\rMas derrota é derrota!\rDe agora em diante, vou treinar 24\nhoras por dia!
+
+[9] abb77f3e4b
+Ele está tão concentrado no\ntreinamento que nem parece notar você.
+
+[10] 7185f195e5
+Há um guincho grande. Quer girar?{YESNO 0}
+
+[11] bb58bb3a10
+{STRVAR_1 3, 0, 0} girou o guincho com\npura força!\r
+
+[12] cd3ef8957d
+Não gira mais.
+
+[13] 2dfb6814d4
+Ginásio Pokémon de Cianwood
+
+[14] bcedefc081
+Ginásio Pokémon de Cianwood\rLíder: Chuck\nQuem já venceu: {STRVAR_1 3, 0, 0}

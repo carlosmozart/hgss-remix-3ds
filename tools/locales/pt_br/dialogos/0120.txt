@@ -1,0 +1,3 @@
+[0] Diretor: Quem? O quê? Você veio me salvar? Obrigado!|A Torre de Rádio! O que está acontecendo lá?|A Equipe Rocket tomou conta? Tome. Leve este Cartão-chave.
+[2] Diretor: Use-o para abrir as portas do 2º andar.
+[3] Eu imploro a sua ajuda.|Nem quero pensar no que eles vão fazer se controlarem o transmissor.|Podem até controlar os Pokémon com um sinal especial!|Só posso contar com você. Por favor, salve a Torre de Rádio... e os Pokémon do país inteiro!

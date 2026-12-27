@@ -182,6 +182,56 @@ Conferidos no Bulbapedia em 27/12/2026 quando há nome oficial.
 
 O Bulbapedia não traz os nomes brasileiros das Insígnias de Johto; os do projeto continuam a conferir na dublagem.
 
+## Diálogos de Azalea a Goldenrod
+
+Escolhas do projeto, sem forma oficial conhecida, salvo quando indicado.
+
+- Andares: o 1F do jogo é o térreo; 2F é o 1º andar, e assim por diante. Vale para a
+  Torre de Rádio, a Loja de Departamentos e o Terminal Global.
+- Lugares: Domo Pokéathlon, Túnel Goldenrod, Poço dos SLOWPOKE (na fala), Loja de
+  Bicicletas, Loja de Moda, Floricultura, Salão Pokémon, Estúdio de Fotos Memorial,
+  Mirante, Terraço, Trem Magnético, Centro de Pesquisa das Ruínas.
+- Programas de rádio: Conversa Pokémon, Senha da Buena, Música Pokémon, Canal da Sorte,
+  Canção de Ninar Pokémon, Marcha Pokémon.
+- Salão de Jogos: Coins são Fichas; Coin Case é Sacola de Moedas; Mr. Game é Senhor Jogo.
+- Loteria Pokémon; Loto Ticket é bilhete; Relatório UNOWN; Regador Squirtle.
+- Terminal Global: Vídeo de Batalha, Dados de Caixa, Dados de Moda, Ranking de
+  Treinadores. GTS e Nintendo Wi-Fi Connection ficam como estão.
+- “Yo! Champ in the making!” é “E aí, futura lenda!”. “Certified Trainers” nas placas dos
+  Ginásios é “Quem já venceu”.
+- O irmão mais velho do Salão, o Senhor Jogo e o Avaliador de Nomes falam com pompa; a
+  dona da Loja de Moda mantém o “oui” e o “non”.
+- O rap das letras de “Goldenrod” usa G, O, L e D em português.
+
+## Diálogos de Ecruteak a Cianwood
+
+- “Fronteira de Batalha” é a forma do emerald3ds (Bulbapedia em português); no mapa,
+  “Front. Batalha”.
+- Escolhas do projeto: Fazenda Moomoo, Teatro de Dança, Posto da Torre do Sino, Farol
+  Cintilante (Glitter Lighthouse), Café Olivine, Navio Rápido, Farmácia de Cianwood,
+  Diretor Baoba, Ancião.
+- Insígnias da Névoa, da Tempestade e Mineral: continuam a conferir na dublagem.
+- Seal é Selo; Ball Capsule é Cápsula, como no botão CÁPSULAS do PC.
+- Bond entre pessoas e Pokémon é laço; trust é confiança.
+- O casal da Fazenda Moomoo fala regional (num, tá, procê), sem exagero.
+- As Moças de Quimono e o monge da torre falam com cerimônia; a Jasmine hesita (“Hã...”).
+- Amphy, do Farol, é ela. O apelido fica como está.
+
+## Diálogos de Mahogany a Blackthorn
+
+- Escolhas do projeto: Loja de Lembranças, Santuário do Dragão, Rei do Karatê, Guru da
+  Pesca, Vovó Wilma, Posto da Rota 43.
+- Senhas da Equipe Rocket: “Viva Giovanni” (Hail Giovanni), CAUDADERATICATE e
+  CAUDADESLOWPOKE, para combinar com a Cauda de SLOWPOKE.
+- Programas de rádio: A Patrulha de Busca Pokémon (The Pokémon Search Party) e A Minissérie
+  do Rádio (The Radio Miniseries).
+- Insígnias da Geleira e da Ascensão: continuam a conferir na dublagem.
+- Golpes por extenso na fala: Meteoro do Dragão, Queimadura Explosiva, Hidro Canhão, Planta
+  Mortal. Nos menus valem as formas curtas.
+- O MAGIKARP do Guru da Pesca é medido em centímetros (`port/ajustes/9595_remix_magikarp.py`).
+- A Clair é orgulhosa e ríspida; o Pryce fala com calma, como um mais velho; o Mestre é
+  cerimonioso.
+
 ## Diferenças para o Emerald
 
 | Inglês | Emerald | Aqui | Motivo |

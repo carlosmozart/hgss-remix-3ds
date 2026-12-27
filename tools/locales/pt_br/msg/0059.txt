@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] d31d3d6de6
+Morty: O Pokémon lendário não\nme escolheu…\rMas isso não quer dizer que perdi o\nmeu futuro.\rVou continuar treinando até descobrir\num novo futuro para mim.\rDiga, quer fazer parte do\nmeu treinamento?{YESNO 0}
+
+[1] afa4837941
+{STRVAR_1 3, 0, 0} registrou o Morty\nno Pokégear!
+
+[2] e0e65b89b0
+Morty: Se quiser batalhar, ligue para\nmim na noite de terça!
+
+[3] d889efeff5
+Morty: Oh… Que pena…
+
+[4] 41fabab8c0
+Morty: E então, vai fazer parte do\nmeu treinamento?{YESNO 0}
+
+[5] cc6e38bb61
+Morty: Oi, é você!\rQue tal tirar uma foto comigo aqui,\nde lembrança?{YESNO 0}
+
+[6] 027ce7a5f2
+Morty: Certo! Venha e fique do\nmeu lado.\r
+
+[7] 77c0b7c89c
+Morty: Hmmm… Esta foto ficou muito boa!
+
+[8] a61af68fb4
+Morty: Entendo… Você deve ter muito o\nque fazer.
+
+[9] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

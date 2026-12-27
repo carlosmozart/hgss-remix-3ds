@@ -1,0 +1,15 @@
+[0] Bill: Oi, {P}! Pode me fazer um favor e ficar com este EEVEE?|Ele apareceu quando eu estava ajustando a Nintendo Wi-Fi Connection.|Alguém precisa cuidar dele, mas eu não gosto de sair.|Posso contar com você para brincar com ele, {P}?
+[1] Bill: Eu sabia que você não ia me decepcionar! Você é demais! Certo, conto com você. Cuide bem dele!
+[2] {P} recebeu o EEVEE!
+[3] Bill: O Professor Elm disse que EEVEE pode evoluir para sete Pokémon diferentes!
+[4] Opa, espere. Você não pode levar mais Pokémon.
+[5] Ah... E agora, o que eu faço?
+[6] Bill: Eu fazia experiências para transferir coisas.|O GTS e a Nintendo Wi-Fi Connection se inspiraram na minha máquina de transferência!
+[7] Quer dar um apelido ao EEVEE que recebeu?
+[9] Ah, você coleciona Pokémon? Meu filho, Bill, entende tudo disso.|Ele acabou de ser chamado ao Centro Pokémon da Cidade de Ecruteak.
+[10] Aconteça o que acontecer, fico feliz em ver o meu filho.
+[11] Meu irmão mais velho, Bill, criou o Sistema de Armazenamento de Pokémon.
+[12] Você treina Pokémon?|Tenho um telefone útil para você.
+[13] {P} registrou o Bill no Pokégear!
+[14] Meu irmão criou o Sistema de Armazenamento de Pokémon.|Eu ia dar o número do Bill a você...
+[15] Se você ligar para o meu irmão, ele conta como estão as Caixas do PC onde você guarda os Pokémon!

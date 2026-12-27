@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 22ce617319
+Bill: Oi, eu sou o Bill. E você?\rHmm, {STRVAR_1 3, 0, 0}, é?\r
+
+[1] 0a3f346f42
+Sabe de uma coisa?\nFui eu que desenvolvi o sistema de\ftransferência de Pokémon.\rMas eu não teria conseguido sem ajuda.\rPor exemplo, conhece a região de\nHoenn? Uma garota de lá, a Lanette,\fdeixou o Sistema de Armazenamento de\fPokémon mais fácil de usar.\rMeus amigos do mundo todo trabalham\njuntos para melhorar as trocas e o\farmazenamento de Pokémon.\rPreciso correr para Goldenrod e ver a\nminha família. Tchauzinho!\r
+
+[2] 2c2353a4ff
+As Moças de Quimono são tão bonitas.\rA dança delas e o jeito como usam os\nPokémon são duas maravilhas.
+
+[3] ea618bae43
+O Líder do Ginásio, Morty, é\ntãããão legal.\rE os Pokémon dele são bem fortes.
+
+[4] 51f0a9b907
+Lago da Fúria… Um GYARADOS vermelho\napareceu… Sinto cheiro de conspiração.\fEu sei!

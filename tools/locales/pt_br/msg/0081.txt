@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 8a6f4b7e9b
+É uma réplica de um Pokémon antigo.

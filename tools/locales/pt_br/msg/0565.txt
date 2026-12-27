@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 406ee074a0
+O número de Insígnias mostra a força de\nquem treina Pokémon.\rQuanto mais Insígnias você tiver,\nmelhores serão os itens nas lojas!
+
+[1] 6f7f940343
+A Grande Bola é melhor que a Poké Bola\npara capturar Pokémon.\rMas as do Kurt, às vezes, são\nmelhores ainda.

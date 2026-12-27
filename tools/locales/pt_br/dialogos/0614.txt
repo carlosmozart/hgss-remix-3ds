@@ -1,0 +1,11 @@
+[0] Morty: Que bom que você veio.|Aqui em Ecruteak, os Pokémon são venerados há muito tempo.|Dizem que um Pokémon da cor do arco-íris vai descer e aparecer diante de alguém realmente poderoso.|Acreditei nessa história e, em segredo, treinei aqui a vida toda.|Com isso, hoje enxergo o que os outros não veem.|Vejo a sombra da pessoa que vai fazer o Pokémon aparecer.|Acredito que essa pessoa sou eu!|E você vai me ajudar a chegar lá!
+[1] Morty: Não acho que o nosso potencial seja tão diferente. Mas você parece ter algo a mais...|Que assim seja. Esta Insígnia é sua.
+[2] {P} recebeu a Insígnia da Névoa de Morty!
+[3] Morty: Com a Insígnia da Névoa, os Pokémon até o Nv. 50 obedecem a você, mesmo os recebidos em trocas.|Eles também podem usar Surfar fora das batalhas.|Mais uma coisa... Quero que fique com isto também.
+[5] Morty: É a Bola Sombria. Ela causa dano e pode reduzir a Defesa Especial. Use, se for do seu agrado.
+[6] Morty: Entendi...|A pessoa de quem as Moças de Quimono falavam deve ser você...|Deixa pra lá.|Você já deve ter força para cruzar o mar.|Indo para o oeste e depois para o sul, você chega à Cidade de Olivine. Que tal ir até lá?
+[7] E aí, futura lenda! Aqui, todo mundo usa Pokémon do tipo Fantasma como quer.|Um fantasma é como uma sombra... Só a força física não adianta nada.
+[8] Ufa, {P}. Você foi incrível!|Eu estava encolhido no canto, morrendo de medo!
+[9] Quer falar com o Líder do Ginásio?|O Líder, Morty, foi à Torre Queimada.|Desculpe, mas você vai ter que sair. Ho, ho, ho.
+[10] Ginásio Pokémon de Ecruteak
+[11] Ginásio Pokémon de Ecruteak|Líder: Morty//Quem já venceu: {P}

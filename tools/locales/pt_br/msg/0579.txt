@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] a6dfdda616
+Você veio de Olivine?\rLembra das quatro ilhas no caminho?\rOuvi dizer que uma criatura mítica do\nmar se esconde nelas.
+
+[1] a6e564d503
+Dizem que só dá para vê-la com uma Asa\nde Prata.\rA asa deve ter o mesmo cheiro\nda criatura.
+
+[2] 12739c0c76
+Dizem que é a criatura do mar que faz\nos redemoinhos em volta das ilhas.\rTalvez você precise de um golpe\nespecial para passar por eles.

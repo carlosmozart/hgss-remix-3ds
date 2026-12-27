@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] b28fa5d5da
+Ai, ai… Abri uma filial aqui, mas não\nvendo nenhuma Bicicleta. Por que será?\rVocê pode andar de Bicicleta por aí\ne fazer propaganda para mim?{YESNO 0}
+
+[1] cc726c04b1
+Sério? Que ótimo!\rMe dê o seu nome e o telefone, e eu\nempresto uma Bicicleta.{YESNO 0}
+
+[3] f90c21930f
+A loja principal fica em Cerulean, lá\nem Kanto.\rSe passar por lá, mande um abraço para\no gerente!\rNossas Bicicletas são de primeira!\nDá para andar em Kanto também!
+
+[4] 422d0cda19
+Ai, ai… Falta gente de bom coração\nneste mundo…
+
+[5] dac4148e6c
+É uma Bicicleta novinha em folha!

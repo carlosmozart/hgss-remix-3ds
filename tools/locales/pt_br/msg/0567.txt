@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 7adfbc6492
+Bugsy: Eu sou Bugsy! Quando o assunto\né Pokémon Inseto, eu nunca perco.\rMinha pesquisa vai me tornar a maior\nautoridade em Pokémon do tipo Inseto!\rVou mostrar o que aprendi nos\nmeus estudos.\r
+
+[1] fba8cfb0b5
+Bugsy: Uau, incrível! Você entende\nmuito de Pokémon!\rMinha pesquisa ainda não acabou. Tudo\nbem, você venceu. Tome esta Insígnia.\r
+
+[2] ad6d9c27df
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da\nColmeia de Bugsy!
+
+[3] 227100dc75
+Bugsy: Sabe para que serve a Insígnia\nda Colmeia?\rCom ela, os Pokémon até o Nv.\n30 obedecem a você, mesmo os recebidos\fem trocas.\rQuem conhece o golpe Cortar também\npode usá-lo fora das batalhas.\rTome, quero que fique com isto também.\r
+
+[5] b283eade43
+Bugsy: A MT89 contém Giro em U.\rCom ele, o Pokémon ataca e depois troca\nde lugar com outro da equipe.\rNão é ótimo?
+
+[6] 8a7bb6338c
+Bugsy: O mundo dos Pokémon Insetos\né profundo. Há muitos mistérios\fa explorar.\rEstude a fundo os seus favoritos.

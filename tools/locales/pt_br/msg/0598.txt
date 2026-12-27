@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] 1b4bbe0fdc
+Obrigada por comprar conosco hoje.\rPara qual andar você quer ir?{YESNO 0}
+
+[1] fd2cdb975b
+Espero atender você de novo.
+
+[2] 3b1d7bac4c
+Pois não. Subindo.\r
+
+[3] 87d46cb2c7
+Pois não. Descendo.\r
+
+[4] fb603d4de9
+Já estamos nesse andar?!
+
+[5] 422e375ac6
+No térreo ficam o Atendimento e a\nentrada principal.
+
+[6] 1ae51beb45
+No 1º andar fica o Mercado do\nTreinador, com vários itens úteis.
+
+[7] a12ec9213b
+No 2º andar fica a Coleção de Batalha,\npara quem quer Pokémon fortes\fe resistentes.
+
+[8] 706248a09d
+No 3º andar fica a Caixa de Remédios,\npara aumentar o potencial dos\fseus Pokémon.
+
+[9] fbb099ea4d
+No 4º andar fica o Cantinho das\nMTs, para dar um algo a mais aos\fseus Pokémon.
+
+[10] 6d04565798
+No 5º andar fica o Terraço. Não perca o\nSorteio do Dia!
+
+[11] d822214067
+No subsolo fica o depósito. Os clientes\nnão podem entrar.

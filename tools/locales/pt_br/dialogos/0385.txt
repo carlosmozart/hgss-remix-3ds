@@ -1,0 +1,20 @@
+[0] Lyra: Vovó!|Deixa eu apresentar meu amigo. Este é {P}!
+[1] Ah, sim. Então este é o seu namo... amigo. Sei. Hmm.
+[2] Lyra: O quê? Vovó...! Do que você está falando?|É que ele mora perto de mim...
+[3] Vovó: Ha, ha, ha. Eu sei. Eu sei.|Se você o trouxe aqui, Lyra, é porque confia no talento dele.|Não é, {P}? Venha nos visitar quando quiser!
+[4] Lyra: Bom, é melhor eu ir... Até mais!
+[5] Lyra: Oh! Quase esqueci!
+[6] Lyra: Aqui! Este é o número do meu Pokégear!
+[7] {P} registrou a Lyra no Pokégear!
+[8] Lyra: Sabia que dá para falar com o Pokémon que anda com você?|Eles fazem um monte de coisas fofas nas estradas e nas cidades.|Eu anoto toda vez que eles fazem algo engraçado.|Ligue para mim, e eu conto algumas dessas histórias.
+[9] Lyra: Vovó!|Não diga nada.|Nós dois treinamos Pokémon, e todo mundo troca número. É só isso.
+[10] Ethan: Vovó!|Deixa eu apresentar minha amiga. Esta é {P}!
+[11] Ah, sim. Então esta é a sua namo... amiga. Sei. Hmm.
+[12] Ethan: O quê? Vovó...! Do que você está falando?|É que ela mora perto de mim...
+[13] Ha, ha, ha. Eu sei. Eu sei.|Se você a trouxe aqui, Ethan, é porque confia no talento dela.|Não é, {P}? Venha nos visitar quando quiser!
+[14] Ethan: Bom, é melhor eu ir... Até mais!
+[15] Ethan: Oh! Quase esqueci!
+[16] Ethan: Aqui! Este é o número do meu Pokégear!
+[17] {P} registrou o Ethan no Pokégear!
+[18] =8 Lyra:>Ethan:
+[19] =9 Lyra:>Ethan:
