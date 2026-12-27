@@ -1,0 +1,23 @@
+#! nomes dialogo tela=76
+[0] ~Baoba
+[1] Tão de perto, acho que nunca fiz algo assim!|Falar ao telefone, quero dizer!
+[2,3] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Esperar, eu fiz você, desculpe! Enfim aberta, a Zona de Safári está!|Onde ela fica, você sabe?|O portão dentro da caverna, em Cianwood, conhece?|Se passar por ali e andar um pouco, logo a Zona de Safári você verá!|Fora de mão, um pouco ela é, mas venha nos visitar!
+[4,5] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Esperar, eu fiz você, desculpe! No próximo teste, enfim pensei.|Na Zona de Safári, os detalhes eu dou. Até lá!
+[6,7] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Esperar, eu fiz você, desculpe! Em um jeito novo de brincar, pensei!|Arrumação de Objetos, ele se chama!|Na Zona de Safári, os detalhes eu dou. Até lá!
+[8,9] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Objetos novos, nós criamos.|Com eles, muitos Pokémon diferentes você deve encontrar.|O seu melhor, faça!
+[10,11] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Objetos novos, nós criamos! Tantos eles são agora!|Com estes a mais, suficiente deve ser, eu acho!|Vários objetos diferentes, tente pôr, para ver que Pokémon você encontra.
+[12,13] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Em um jeito novo de brincar, pensei! Arrumação de Objetos, ele se chama!|...Espere... Disso, eu já falei?|Bom, objetos novos para a Arrumação de Objetos, nós temos...|...Disso também, eu já falei...|Bom, tudo bem! Se à Zona de Safári você vier, do que estou falando vai entender!|Até lá!
+[14,15] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Mudança nos Pokémon houve, parece. O lugar é este: {V4, 10, 0}...|Com os mesmos objetos na mesma Área, depois de um tempo, os Pokémon que moram lá mudam.|Se a Área você tirar e depois refizer com os mesmos objetos, os Pokémon de antes voltam. Preocupação, não tenha!
+[16,17] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Uma pequena mudança nos Pokémon da Zona de Safári houve, parece!|Os lugares são estes: {V4, 10, 0} e {V4, 11, 0}.|Se objetos que combinam com a Área você puser, os Pokémon que moram lá mudam.|Se a Área você tirar e depois refizer com os mesmos objetos, os Pokémon de antes voltam. Preocupação, não tenha!
+[18,19] =16 {V4, 10, 0} e {V4, 11, 0}>{V4, 10, 0}, {V4, 11, 0} e {V4, 12, 0}
+[20,21] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Uma pequena mudança nos Pokémon da Zona de Safári houve, parece!|Os lugares são estes: {V4, 10, 0}, {V4, 11, 0}, {V4, 12, 0} e {V4, 13, 0}.|Com os mesmos objetos na mesma Área, depois de um tempo, os Pokémon que moram lá mudam.|Se a Área você tirar e depois refizer com os mesmos objetos, os Pokémon de antes voltam. Preocupação, não tenha!
+[22,23] =20 {V4, 12, 0} e {V4, 13, 0}>{V4, 12, 0}, {V4, 13, 0} e {V4, 14, 0}
+[24,25] Oh, olá, {P}! O Diretor Baoba, aqui fala.|Uma pequena mudança nos Pokémon da Zona de Safári houve, parece!|Com os mesmos objetos na mesma Área, depois de um tempo, os Pokémon que moram lá mudam.|Se a Área você tirar e depois refizer com os mesmos objetos, os Pokémon de antes voltam. Preocupação, não tenha!
+[26,27] Alô? Oh, olá, {P}!|Desculpas, eu peço. Pronta, a Zona de Safári ainda não está. Um pouco mais de paciência, por favor, tenha.|Mais tarde, eu ligo.
+[28,29] Alô? Oh, olá, {P}!|Aberta, a Zona de Safári agora está! Quando quiser, venha!|Onde ela fica, você sabe?|O portão dentro da caverna, em Cianwood, conhece?|Se passar por ali e andar um pouco, logo a Zona de Safári você verá!|Bom, até lá!
+[30,31] Alô? Oh, olá, {P}!|Um GEODUDE na Zona de Safári, você consegue pegar?|O seu melhor, faça!
+[32,33] Alô? Oh, olá, {P}!|Desculpe, no próximo desafio ainda estou pensando. Um pouco mais de tempo, pode me dar?
+[34,35] Oh, olá, {P}! No próximo desafio, enfim pensei.|Na Zona de Safári, os detalhes eu dou. Até lá!
+[36,37] Alô? Oh, olá, {P}!|Um SANDSHREW na Área do Deserto, você consegue pegar?|O seu melhor, faça!
+[38,39] Alô? Oh, olá, {P}!|Em um jeito novo de brincar na Zona de Safári, estou pensando.|Se uma ideia eu tiver, para você com certeza ligo!
+[40,41] Alô? Oh, olá, {P}!|Como vai? Da Zona de Safári, gostando você está?|Mais tarde, com você eu falo...

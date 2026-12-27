@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] 63330cabbe
+Jamie
+
+[1] 277c612c45
+Você batalha muito bem. A gente devia\nbatalhar de novo um dia.\rDesafiando alguém tão forte, acho que\ntambém posso melhorar.\rE aí? Você me dá o seu número\nde telefone?{YESNO 0}
+
+[2] 07a5edf735
+Vamos batalhar de novo um dia!
+
+[3] bd691b5973
+Que pena… Avise se mudar de ideia.
+
+[4] 1b27ff31bc
+Desafiando alguém tão forte, acho que\ntambém posso melhorar.\rE aí? Você me dá o seu número\nde telefone?{YESNO 0}
+
+[6] 1f4b1b54f1
+Hã? Você… não está por perto?\rPor que não vem aqui falar cara a\ncara comigo?
+
+[7] 701b7d580f
+Lembra do meu querido {STRVAR_1 0, 10, 0}?\rO {STRVAR_1 0, 10, 0} corre muito rápido.\rÉ emocionante montar nele quando\ndispara de verdade.\rTchauzinho!
+
+[8] 5eec9ad01b
+Ah, você já viu um {STRVAR_1 0, 11, 0}?\rAcabei de enfrentar um… Era bem mais\nrápido do que eu esperava.\rLevei um pequeno susto.\nMas venci, claro.\rTchauzinho!
+
+[9] cdd59703d4
+Ah, acabei de ver um {STRVAR_1 0, 11, 0}\nselvagem. Eu ia tentar pegá-lo quando\fpercebi que estava sem Poké Bolas.\rSe você não conferir os itens, eles\npodem acabar na pior hora. Espero que\faprenda com o meu erro.\rTchauzinho!
+
+[10] 433fc6b1c2
+Quer batalhar?\nDesta vez eu vou vencer!\rVou esperar você perto da\n{STRVAR_1 4, 3, 0}. Me procure, tá?
+
+[11] 16e6f08c4b
+Hã… {STRVAR_1 3, 0, 0}? O que houve? Esqueceu\no nosso trato?\r{STRVAR_1 4, 3, 0}.\nÉ lá que estou esperando.
+
+[12] 16e6f08c4b
+Hã… {STRVAR_1 3, 0, 0}? O que houve? Esqueceu\no nosso trato?\r{STRVAR_1 4, 3, 0}.\nÉ lá que estou esperando.
+
+[13] 95e9bb7704
+Vamos batalhar de novo um dia!

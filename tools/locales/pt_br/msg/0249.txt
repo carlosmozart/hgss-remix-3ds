@@ -1,0 +1,22 @@
+#! nomes dialogo tela=27
+
+[0] 5b528404d1
+Qual é o seu nome?{YESNO 0}
+
+[1] 6cf8655027
+Apelido de {STRVAR_1 1, 0, 0}?{YESNO 0}
+
+[2] 9be6859702
+Nome da Caixa?{YESNO 0}
+
+[3] fa92f58110
+Qual é o nome deste menino?{YESNO 0}
+
+[5] b04dac0760
+Nome do grupo?{YESNO 0}
+
+[7] 171a0606f7
+Grupo
+
+[8] c0192d71fa
+Nome da sua amizade?{YESNO 0}

@@ -1,0 +1,36 @@
+# As frases 6 a 18 e 19 a 31 são sorteadas e juntadas: "ao vê-lo pela primeira vez,
+# você não vai conseguir parar de rir!". Cada uma cabe em uma linha.
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+[0] Conversa Pokémon
+[1] Mary e Oak
+[2] Mary: Um alô para todos os fãs de Pokémon!//Com vocês, o maior especialista em Pokémon, o Professor Oak, e, claro, eu, a Mary!
+[3] Pokémon! Pokémon!//Canal Pokémon...
+[4] Professor Oak: Dá para ver {V0, 1, 0} por aqui: {V4, 0, 0}!
+[5] Mary: {V0, 1, 0}://{V28, 2, 0}//{V28, 3, 0}
+[6] logo à primeira vista,
+[7] em tamanha quantidade,
+[8] sem nenhum motivo,
+[9] só quando você está lá,
+[10] visto de cima ou de baixo,
+[11] se ele andar ao seu lado,
+[12] se você o chamar pelo nome,
+[13] visto de outro ângulo,
+[14] com aquele jeito de professor,
+[15] sem que você resista,
+[16] a qualquer hora,
+[17] se você der uma cutucadinha,
+[18] mais do que se espera,
+[19] vai fazer você rir sem parar!
+[20] vai deixar você à vontade.
+[21] vai encher você de esperança.
+[22] vai prender o seu olhar.
+[23] vai cativar você!
+[24] vai ser um grande amigo!
+[25] vai fazer todos admirarem você!
+[26] nunca vai deixar de surpreender!
+[27] vai dar muito charme a você.
+[28] vai parecer maravilhoso...
+[29] vai deixar você com estilo.
+[30] vai causar uma sensação estranha...
+[31] vai parecer um Pokémon bem típico.
+[32] Mary: Notícia urgente!//Um bando de {V0, 1, 0} resolveu aparecer neste lugar://{V4, 0, 0}!//Se você é Treinador e queria muito achar {V0, 1, 0}, corra para lá://{V4, 0, 0}!//Fim da notícia urgente!

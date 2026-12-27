@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Josh
+[1] Foi divertido batalhar com você! Eu adoraria trocar números de telefone. Por favor? Vamos lá, vamos trocar números!
+[2] Valeu! Vamos batalhar de novo um dia!|É só me ligar quando quiser.
+[3] Ui!|Quer dizer que você me acha tão fraco que nem conto como oponente?
+[4] Eu faria qualquer coisa para ter o seu número!|Por favor, vamos trocar números!
+[5] Ah, é. Esta é uma Pedra Brilho.|Tudo bem, sem vergonha! Pode ficar com ela. Vamos!
+[6] Hã? Tem algo estranho na sua voz... Não me diga que... você está aqui perto, né?|Se já chegou tão perto, por que não vem falar pessoalmente?
+[7] Continuo peso-pena, como sempre...|O meu companheiro de todas as horas, o {V0, 10, 0}, está treinando muito!|Outro dia, ele até nocauteou um {V0, 11, 0} em menos de dois segundos!|Tá, tá, dois segundos é um pouco de exagero... Na verdade, foram cinco minutos e 37 segundos...
+[8] O meu {V0, 10, 0} ficou bem forte!|Bom, ficou forte, mas um {V0, 11, 0} que ele enfrentava fugiu antes do fim da luta...|A culpa foi do {V0, 10, 0}, né?|Foi minha?|É, acho que é uma possibilidade!
+[9] Mais cedo, eu andava pensando na vida...|De repente, um {V0, 11, 0} pulou na minha frente!|Levei um baita susto, e aí ele fugiu!|Fiquei pensando: eu tinha combinado uma troca com um amigo, então estava justamente atrás de um {V0, 11, 0}...|Que pena...
+[10] Onde você está agora? Eu estou sempre na {V4, 3, 0}.|O que acha de batalhar comigo de novo? Boa ideia? Vou esperar!
+[11] Estou esperando na {V4, 3, 0}. Não esqueça!
+[12] Ah... Ah... Atchim!|Ah... Ah... Ah... Atchim!|Ah, não é nada. É que o meu Pokémon pássaro começou a bater as asas do nada... então tem pó e outras coisas das asas voando na minha cara... Ah... Ah... Agora o meu nariz está coçando...|Atchiiiim!
+[13] Outro dia, o meu Pokémon estava com uma coisa no bico.|Pensei: “Mas o que é isso?”, e puxei... Era uma Pedra Brilho! Fiquei surpreso. Você não ficaria?|...Mas o que é uma Pedra Brilho?|Não tenho o que fazer com ela, nem sei quanto vale... então vou dar para você!|Espero você na {V4, 3, 0}. Venha buscar!
+[14] Você quer uma Pedra Brilho, né? Estou na {V4, 3, 0}. Venha buscar!

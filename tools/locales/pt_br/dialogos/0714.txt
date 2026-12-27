@@ -1,0 +1,12 @@
+#! nomes dialogo tela=76
+[0] ~Arnie
+[1] Você troca números de telefone comigo... Não troca?
+[2] Se me der vontade de batalhar de novo, ligo com certeza!
+[3] Entendi... Que pena. Bom, se resolver batalhar comigo de novo, é só chamar!
+[4] Resolveu trocar números de telefone, afinal?
+[5] É, dá para ouvir você muito bem! Esta área é a céu aberto, então o sinal aqui é ótimo!
+[6] Estou sempre com o meu {V0, 10, 0}! Ele é tão fofo! Eu adoro!|Mudando de assunto, vi um {V0, 11, 0} pela primeira vez. Na verdade, foi fácil de vencer.|Vamos conversar de novo, tá?
+[7] Estou sempre com o meu {V0, 10, 0}! Ele é tão fofo! Eu adoro!|Eu queria saber: por acaso você tem um {V0, 11, 0}?|Não consigo pegar nenhum. Qual será o ponto fraco dele?|Vamos conversar de novo, tá?
+[8] Ei, vamos pôr os nossos Pokémon para batalhar!|Estou na {V4, 3, 0}, então avise quando chegar!|No Mapa da Cidade do Pokégear, você pode tocar na {V4, 3, 0}, e um “!” aparece para você não esquecer o lugar!
+[9] Vamos batalhar. Vou esperar você na {V4, 3, 0}!|Se não souber onde fica, veja no Mapa da Cidade do Pokégear!
+[10] Por Pokémon do tipo Inseto, vou a qualquer lugar!|Bom, digo isso, mas estou sempre na Rota 35.|É que tem um lago aqui perto, muito mato e, o melhor de tudo, são só 28 passos até o Parque Nacional. É um lugar ótimo!

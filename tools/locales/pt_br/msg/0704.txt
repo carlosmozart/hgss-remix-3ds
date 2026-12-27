@@ -1,0 +1,73 @@
+#! nomes dialogo tela=76
+
+[0] bc5351ffae
+Jack
+
+[1] e4b32ceb0f
+Você sabe das coisas! Gostei!\rQuer trocar dicas de batalha? Eu ligo\nse souber de algo bom.\rMe diz o seu número?{YESNO 0}
+
+[2] cf7e43af05
+Ligo se souber de alguma coisa!
+
+[3] c7a9b427c0
+Ah, tudo bem. Que pena…\rBom, se um dia quiser o meu número,\nvenha me ver, tá?
+
+[4] 46d654d491
+Quer trocar dicas de batalha? Eu ligo\nse souber de algo bom.\rMe diz o seu número?{YESNO 0}
+
+[6] c26ae1f0f9
+O que foi? Estamos tão perto… Por que\nnão vem falar pessoalmente?
+
+[7] 2f7b51fb32
+A inteligência do meu {STRVAR_1 0, 10, 0} não\npara de crescer. Talvez ele seja mais\fesperto que o seu!\rAté mais!
+
+[8] cec88ec54d
+Outro dia, derrotei fácil um\n{STRVAR_1 0, 11, 0} selvagem.\rAcho que trocar dicas com você está\ncomeçando a ajudar.\rAté mais!
+
+[9] 7da660221c
+Por um triz não peguei um {STRVAR_1 0, 11, 0}\nselvagem.\rSe eu soubesse mais, com certeza\nteria conseguido…\rAté mais!
+
+[10] a49cf5dfa0
+Sabia…?\rQuando chove, o golpe Trovão\nsempre acerta.
+
+[11] c54f19f2f5
+Sabia…?\rSe você usar Espiral Defensiva, o poder\nde Rolagem fica bem acima do normal.
+
+[12] ee51eaefa8
+Sabia…?\rSe o sol estiver forte, Raio Solar não\nprecisa carregar.
+
+[13] 0d4b449975
+Sabia…?\rSe o oponente usar Minimizar, o seu\nPisotear fica mais forte.
+
+[14] 1633b413a3
+Sabia…?\rSe o oponente estiver no ar com Voar, a\nsua Lufada fica bem mais forte.
+
+[15] b69538b1b0
+Sabia…?\rSe o oponente estiver no ar com Voar, o\nseu Twister fica mais forte.
+
+[16] 33e06bca5a
+Sabia…?\rSe o oponente usar Cavar, o seu\nTerremoto fica mais forte.
+
+[17] a9031a4ec5
+Sabia…?\rSe o oponente usar Cavar, a sua\nMagnitude fica mais forte.
+
+[18] 090731905f
+Sabia…?\rOs tipos Pedra, Terrestre e Aço não\nsofrem dano da Tempestade de Areia.
+
+[19] efd6bebe1b
+Sabia…?\rSe o sol estiver forte, os golpes do\ntipo Água ficam bem mais fracos.
+
+[20] e5b0879217
+Sabia…?\rQuando chove, os golpes do tipo Fogo\nficam bem mais fracos que o normal.
+
+[21] aa51085cef
+Quer batalhar? Vou mostrar como se\nbatalha com lógica.\rVou estar no {STRVAR_1 4, 3, 0}.\rDê um grito se estiver por perto.
+
+[22] 514654d2a3
+Ei, {STRVAR_1 3, 0, 0}!\rLembra da sua promessa? A gente tem\nque batalhar logo!\rVou estar no {STRVAR_1 4, 3, 0}.
+
+[23] 514654d2a3
+Ei, {STRVAR_1 3, 0, 0}!\rLembra da sua promessa? A gente tem\nque batalhar logo!\rVou estar no {STRVAR_1 4, 3, 0}.
+
+[24] b8b236b91e
+Um amigo meu soube de umas dicas\nótimas. Ele vai me contar algumas.\rQuando ele contar, eu ligo para passar\na você.

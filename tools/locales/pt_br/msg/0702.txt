@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] d83431fc33
+Tim & Sue
+
+[1] b136944343
+Então, que tal trocar números\nde telefone?{YESNO 0}
+
+[2] 9281c6b262
+Ligue se pensar em alguma coisa!
+
+[3] bf5e6dd1dc
+Hã, tudo bem. Que pena…
+
+[4] 7fb521d821
+Resolveu trocar números\nde telefone?{YESNO 0}
+
+[5] 9912cf3495
+Hum? De onde você está ligando?\rSe está por perto, podia vir aqui falar\npessoalmente, sabia?
+
+[6] 1a8c4e1bac
+Aqui é a Sue!\rComo tem passado? Está treinando bem\nos seus Pokémon? Aqui está tudo ótimo!\rO {STRVAR_1 0, 10, 0} está se esforçando.\rVocê também tem um bom Pokémon. Com o\ntempo, vai ver que ele será um parceiro\fsensacional! Hi, hi!
+
+[7] d8e4a2283d
+Aqui é a Sue!\rComo tem passado? Os seus Pokémon\nestão vencendo as batalhas?\rAqui está tudo ótimo! Até vencemos um\n{STRVAR_1 0, 11, 0} selvagem.\rVocê também tem um bom Pokémon. Agora\nsó falta alguém especial… Sabe do que\festou falando? Hi, hi!
+
+[8] c7ac3315a5
+Aqui é a Sue!\rComo tem se sentido desde a nossa\núltima conversa?\fTenho muitos Pokémon… Ah!\rAlô? Aqui é o Tim! Deixe eu falar\ntambém… Uá!\rEnfim, outro dia ele deixou um\n{STRVAR_1 0, 11, 0} selvagem fugir!\rÀs vezes ele diz cada coisa estranha.\nDisse que não dava para me comparar\fcom Pokémon, mas… Ah!\rAlô! Aqui é o Tim! Ela é mesmo… Uá!\rÉ, é assim mesmo, né?\nVou parar por aqui. Depois a gente liga\fde novo. Tchauzinho!
+
+[9] 2910aff45c
+Ei, quer batalhar com a gente de novo?\rQue tal?\rEstamos esperando na\n{STRVAR_1 4, 3, 0}. Até lá!
+
+[10] 7c0d25523c
+Ei, esqueceu a nossa promessa?\rEstou aqui com o Tim, então não é tão\nchato, mas mesmo assim…\rEstamos esperando na\n{STRVAR_1 4, 3, 0}, então venha logo,\fpor favor.
+
+[11] 81d23802ce
+Oi, aqui é a Sue! Estou num tédio,\ntédio, tédio.\rO Tim deu uma saída, mas deve voltar\nlogo. Isso me lembra!\rOutro dia, a gente viu um\nhomem incrível.\rEle usava um smoking roxo e uma\ngravata-borboleta vermelha. Ficava\fótimo nele.\rAh, o meu namorado voltou! A gente\nse fala!

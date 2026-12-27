@@ -1,0 +1,14 @@
+#! nomes dialogo tela=76
+[0] ~Joey
+[1] Ei, me dá o seu número? Eu ligo para a gente batalhar.
+[2] Ligo sempre que der vontade de batalhar!
+[3] Ah, tudo bem... Mas não vou perder para você de novo!
+[4] Pode me dar o seu número de telefone?|Não quero ficar perdendo para você! A gente tem que batalhar de novo, tá?
+[5] Mais uma derrota... Não tem dúvida: você é demais.|De tanto perder, até começou a ficar bom!|Tome, fique com isto. Use para melhorar ainda mais. Aí eu também vou melhorar!
+[6] Ei, você está por perto, né? Para que ligar? Venha falar comigo!
+[7] Ei, lembra do meu {V0, 10, 0} super legal?|O meu {V0, 10, 0} é diferente dos {V0, 10, 0} comuns.|É tipo assim: o meu {V0, 10, 0} está no topo da porcentagem dos {V0, 10, 0}.|Deu para entender?
+[8] Ah, é, outro dia derrubei um {V0, 11, 0} selvagem.|Foi moleza. Bom, fazer o quê, se a gente é tão forte?|Beleza. Até mais!
+[9] Ah, é, vi um {V0, 11, 0} selvagem! Pensei em pegá-lo, mas não consegui!|Bom, acho que é assim mesmo. Não sou muito bom em pegar Pokémon...
+[10] Vamos nos encontrar e batalhar! Prometo que desta vez vai ser diferente!|Vou estar na {V4, 3, 0}. Dê um grito quando chegar.|Beleza. Até mais!
+[11] Por que está demorando, {P}?|Vamos logo batalhar! Estou esperando na {V4, 3, 0}!
+[12] Estou estudando os golpes do {V0, 10, 0} e bolando umas estratégias.|Quando eu achar uma boa, a gente batalha!|Beleza. Até mais!

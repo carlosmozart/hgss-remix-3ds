@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Kyler
+[1] Um dia eu queria ter outra batalha Pokémon com você. Vamos trocar números de telefone?
+[2] Ei! Valeu!
+[3] Ei! Fazer o quê!
+[4] Um dia eu queria ter outra batalha Pokémon com você. Vamos trocar números de telefone?
+[5] Mesmo você estando perto, pelo telefone parece longe.|Sem vergonha. Por que não vem falar comigo pessoalmente?
+[6] Tem gente por aí que diz: “Pokémon capturado não precisa mais de isca.” Mas eu sou diferente.|O meu {V0, 10, 0} faz um ótimo trabalho.|Então dou coisas gostosas para ele comer, escovo, faço carinho, mostro afeto e cuido muito bem dele!
+[7] Ontem fui pescar e nocauteei um {V0, 11, 0}!|Sei que, se eu for às montanhas, à floresta, ao campo, às cavernas ou a qualquer lugar assim, posso achar todo tipo de Pokémon.|Mas é que eu gosto mesmo é de Pokémon como o {V0, 11, 0}, sabe...
+[8] O maior Pokémon é sempre aquele que você quase pegou, sabe?|Outro dia mesmo, eu quase peguei um {V0, 11, 0}, mas ele fugiu! Que decepção!|Na pesca, nada de arrependimentos! Pesque com toda a força! Ei! Lute!
+[9] Estou me cansando de pescar. Prefiro uma batalha Pokémon com você!|Ei! Estou esperando na {V4, 3, 0}.
+[10] Alô? A gente combinou de batalhar na {V4, 3, 0}, certo? Ei! Venha logo para cá.
+[11] A graça da pesca é que você nunca sabe o que vai pegar até tirar da água.|Um dia, quem sabe, eu puxo a vara e tem um Pokémon lendário na outra ponta da linha...|Até parece. A chance de isso acontecer é praticamente zero.|Por exemplo, o RAIKOU e os outros, que vivem saltando por aí... Vai que o pé deles escorrega e eles caem no mar...|O que você acha, será que eu pego um RAIKOU pescando, sem querer?|...Que bobagem, né?

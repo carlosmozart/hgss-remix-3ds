@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] d835116e0d
+Janine
+
+[1] fdcfd61847
+Como? Acho que não estou ouvindo bem.\nA ligação deve estar ruim.\rPode ligar de novo, de outro lugar?
+
+[2] 5f74d2503a
+Alô, alô, alô… Ah, oi, o que anda\nfazendo? Eu estou muito bem, obrigada!\r
+
+[3] 76397b65b8
+Muitos Líderes de Ginásio são bem\nmais fortes que eu. Só nos resta\ftreinar mais!
+
+[4] 1f705cea38
+As minhas tardes de segunda são bem\nlivres. Pode me ligar nesse horário?
+
+[5] ce0334e14a
+Agora ouço você direitinho. Olha,\nacabou de abrir uma folga na minha\fagenda. Quer marcar uma batalha?{YESNO 0}
+
+[6] e5e4389600
+Ótimo! Estou pegando fogo, pronta\npara lutar!\rEspero você no Dojo de Luta,\nem Saffron!
+
+[7] fe75d9f5fa
+Ah, entendi… Você tem medo de me\nenfrentar… Não, não é isso, né?
+
+[8] 7d04e6c75c
+Tem certeza de que quer marcar uma\nbatalha comigo?\rA sua agenda não está meio cheia, com\noutros compromissos?
+
+[9] f754524972
+Espero você no Dojo de Luta, em\nSaffron! Vamos! Corra como o vento!
+
+[10] d22a104a76
+Aqui é a Janine. Como vai?\r
+
+[11] 74edb4f4f6
+Lembre-se: você prometeu me encontrar\nno Dojo de Luta, em Saffron.\fEstou pronta quando você quiser…\ftipo, agora!
+
+[12] bae0a47cd3
+Ei, posso falar do meu pai? Só se você\nquiser ouvir, claro.\rSério? Se eu não tomar cuidado, posso\nfalar até cansar os seus ouvidos!
+
+[13] 61bfe0d5aa
+Sabe, treino com o meu pai desde\npequena, para ser Líder de Ginásio.\rNunca nem pensei em seguir\noutro caminho.\rO meu sonho é ser, um dia, uma Líder\nmelhor que ele!
+
+[14] fc3fb431f5
+O Falkner, de Violet… Ele fala do pai o\ntempo todo!\rSério, ele é tão filhinho de papai! Uma\nhora vai ter que andar com as próprias\fpernas, né?\rComo assim, olha quem fala? Ha, ha!\nCuide da sua vida!

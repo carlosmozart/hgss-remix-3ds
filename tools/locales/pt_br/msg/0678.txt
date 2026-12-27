@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] ee826891a5
+Ernest
+
+[1] 64c19068e3
+Você tem coragem, hein? Que demais!\nÉ isso que procuro em uma amizade!\rQue tal a gente trocar números de\ntelefone e virar unha e carne?{YESNO 0}
+
+[2] bffa0896fd
+Isso aí! Me ligue quando quiser!\rPara falar de estudo, de Pokémon, de\num enigma ou do truque de um Ginásio.\fMesmo que não tenha nenhum problema,\fpode me ligar!\rNão devo saber a resposta, mas pelo\nmenos posso escutar!\rPorque amizade é isso, sabe?
+
+[3] 87abd33a18
+Ei! O que foi, ficou com medo?
+
+[4] 4eb8647fe2
+Ah, enfim percebeu como eu sou\nincrível, é?\rBom, já era de se esperar. Vamos\ntrocar números de telefone!{YESNO 0}
+
+[5] a006d46b5e
+Bom, devo parecer bem mais assustador\ndo que sou. Acredita que, na verdade,\fsou gente boa?\rEu não mordo, então venha falar\ncomigo pessoalmente!
+
+[6] a94caba6dd
+E aí, Teddy! Você imita moto bem\npra caramba!\rQuando der, a gente devia sair rodando\npor aí, gritando que nem moto. O que\fme diz?\r……Espere, quem é?\rAh, não! Foi engano! Desculpe!
+
+[7] 1161ecf315
+O meu {STRVAR_1 0, 10, 0} manda muito bem! É\nque o espírito de luta dele é diferente.\rEle só perde para os Pokémon\nmais fortes!\rE os seus Pokémon? Têm espírito\nde luta?\rDeixe para lá, não precisa responder.\rEu, mais que ninguém, sei como os seus\nPokémon são fortes!
+
+[8] 3e3a22f2b8
+Somos uma gangue de Motoqueiros, sabe?\nTemos Pokémon venenosos, cheios de\fespinhos, com presas, e até uns do\ftipo Fantasma. Tudo para mostrar como\fsomos durões.\rMas…\rQuanto a mim…\rEu gosto mesmo é de Pokémon fofos, tipo\no MARILL!
+
+[9] 24b035b2fe
+Então, ontem achei que ia pegar um\n{STRVAR_1 0, 11, 0}. Mas esse {STRVAR_1 0, 11, 0} deu\fuma olhada para mim e saiu correndo!\rQue falta de educação!\rVocê não sairia correndo se me\nvisse, sairia…?
+
+[10] daa8f8852d
+E aí! Então, quero muito batalhar\ncom você de novo. Estou doido para\fme mostrar!\rEstou sempre na {STRVAR_1 4, 3, 0}.\nNão vá ficar com medo e fugir, ouviu?!
+
+[11] b5881336a0
+O que está acontecendo com você?\nEstou esperando na {STRVAR_1 4, 3, 0}!\rNão ia esquecer uma promessa entre\nparceiros, né?
+
+[12] 19cf9dc090
+Sabe, o meu mano Markey estava falando\ndisso esses dias… Já pensou em entrar\fpara a nossa turma?\rA gente fica na Ciclovia fazendo\nbarulho, joga lixo por aí, depois\frecolhe tudo e leva para jogar fora em\fcasa. É tão divertido!

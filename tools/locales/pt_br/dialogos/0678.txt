@@ -1,0 +1,14 @@
+#! nomes dialogo tela=76
+[0] ~Ernest
+[1] Você tem coragem, hein? Que demais! É isso que procuro em uma amizade!|Que tal a gente trocar números de telefone e virar unha e carne?
+[2] Isso aí! Me ligue quando quiser!|Para falar de estudo, de Pokémon, de um enigma ou do truque de um Ginásio. Mesmo que não tenha nenhum problema, pode me ligar!|Não devo saber a resposta, mas pelo menos posso escutar!|Porque amizade é isso, sabe?
+[3] Ei! O que foi, ficou com medo?
+[4] Ah, enfim percebeu como eu sou incrível, é?|Bom, já era de se esperar. Vamos trocar números de telefone!
+[5] Bom, devo parecer bem mais assustador do que sou. Acredita que, na verdade, sou gente boa?|Eu não mordo, então venha falar comigo pessoalmente!
+[6] E aí, Teddy! Você imita moto bem pra caramba!|Quando der, a gente devia sair rodando por aí, gritando que nem moto. O que me diz?|......Espere, quem é?|Ah, não! Foi engano! Desculpe!
+[7] O meu {V0, 10, 0} manda muito bem! É que o espírito de luta dele é diferente.|Ele só perde para os Pokémon mais fortes!|E os seus Pokémon? Têm espírito de luta?|Deixe para lá, não precisa responder.|Eu, mais que ninguém, sei como os seus Pokémon são fortes!
+[8] Somos uma gangue de Motoqueiros, sabe? Temos Pokémon venenosos, cheios de espinhos, com presas, e até uns do tipo Fantasma. Tudo para mostrar como somos durões.|Mas...|Quanto a mim...|Eu gosto mesmo é de Pokémon fofos, tipo o MARILL!
+[9] Então, ontem achei que ia pegar um {V0, 11, 0}. Mas esse {V0, 11, 0} deu uma olhada para mim e saiu correndo!|Que falta de educação!|Você não sairia correndo se me visse, sairia...?
+[10] E aí! Então, quero muito batalhar com você de novo. Estou doido para me mostrar!|Estou sempre na {V4, 3, 0}. Não vá ficar com medo e fugir, ouviu?!
+[11] O que está acontecendo com você? Estou esperando na {V4, 3, 0}!|Não ia esquecer uma promessa entre parceiros, né?
+[12] Sabe, o meu mano Markey estava falando disso esses dias... Já pensou em entrar para a nossa turma?|A gente fica na Ciclovia fazendo barulho, joga lixo por aí, depois recolhe tudo e leva para jogar fora em casa. É tão divertido!

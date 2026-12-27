@@ -20,7 +20,8 @@ entradas novas são acrescentadas e as que já estão em msg/0040.txt não mudam
     {V4, 2, 0}                 o mesmo que {STRVAR_1 4, 2, 0}
     # comentário               vai para o começo do catálogo
     #! nomes dialogo           opções do catálogo (localize_portuguese.py); tela=54 é a
-                               largura que cabe nos textos com ~
+                               largura que cabe nos textos com ~; radio: linhas corridas,
+                               sem botão nem limite de 2 linhas (rádio e mapa do Pokégear)
 
 {YESNO 0}, {ALN_CENTER} e as quebras do fim são copiados do inglês; "..." vira "…".
 """
@@ -65,9 +66,12 @@ def quebrar(texto: str, limite: int) -> list[str]:
     return list(melhor(0)[2])
 
 
-def montar_texto(texto: str, sim_nao: bool = False) -> str:
+def montar_texto(texto: str, sim_nao: bool = False, corrido: int = 0) -> str:
+    texto = texto.rstrip('|')   # a quebra do fim vem do inglês
     if texto[0] == '~':
         return '\\n'.join(linha.strip() for linha in texto[1:].split('//'))
+    if corrido:
+        return '\\n'.join(x for parte in texto.split('//') for x in quebrar(parte.strip(), corrido))
     paginas = []
     lista = texto.split('|')
     for n, pagina in enumerate(lista, 1):
@@ -96,7 +100,8 @@ def ler_fonte(numero: int) -> tuple[list[str], str, dict[int, str]]:
 def montar(numero: int, caminho) -> int:
     ingles = L.ler_ingles(caminho)
     comentarios, cabecalho, textos = ler_fonte(numero)
-    tela = L.ler_opcoes(cabecalho[2:]).get('tela', 0)
+    gerais = L.ler_opcoes(cabecalho[2:])
+    tela, corrido = gerais.get('tela', 0), gerais.get('largura', 0) if 'radio' in gerais else 0
     erros, blocos = 0, {}
     for i, texto in sorted(textos.items()):
         if copia := re.match(r'=(\d+)\s*(.*)', texto):
@@ -109,13 +114,13 @@ def montar(numero: int, caminho) -> int:
         texto = texto.replace('{P}', '{STRVAR_1 3, 0, 0}').replace('{R}', '{STRVAR_1 3, 1, 0}')
         texto = re.sub(r'\{V(\d+), ?(\d+), ?0\}', r'{STRVAR_1 \1, \2, 0}', texto)
         texto = texto.replace('...', '…').replace("'", '’')
-        original, pronto = ingles[i], montar_texto(texto, '{YESNO' in ingles[i])
+        original, pronto = ingles[i], montar_texto(texto, '{YESNO' in ingles[i], corrido)
         if '{YESNO 0}' in original:
             pronto += '{YESNO 0}'
         if '{ALN_CENTER}' in original:
             pronto = '{ALN_CENTER}' + pronto
         pronto += re.search(r'(?:\\[nrf])*$', original)[0]
-        problemas = L.conferir_texto(original, pronto, {'nomes': 1, 'largura': L.CAIXA})
+        problemas = L.conferir_texto(original, pronto, {'nomes': 1, 'largura': L.CAIXA, **(gerais if corrido else {})})
         if texto[0] == '~' and L.largura(pronto) > max(L.largura(original), tela):
             problemas.append(f'{L.largura(pronto)} px; o inglês tem {L.largura(original)}. Veja no jogo e ajuste "tela="')
         for p in problemas:

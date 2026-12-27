@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Krise
+[1] Você... Você me acha legal, né?|Então, que tal trocar números de telefone?
+[2] Não se preocupe, pode me ligar quando quiser!
+[3] Ah, entendi... Talvez eu esteja pensando demais...
+[4] Eu sabia! Sabia que você me acharia legal!|Então, vamos trocar números de telefone agora?
+[5] Você deve ter muita vergonha. Se está por perto, pode vir falar comigo pessoalmente. Não tem problema.
+[6] O meu precioso {V0, 10, 0} está ótimo.|De qual Pokémon você gosta mais? Devia me mostrar um dia.
+[7] Ei, escute só! Ontem a gente lutava com um {V0, 11, 0} selvagem.|Usei uma Poção sem pensar, na hora errada, e parecia que íamos perder.|O meu Pokémon se esforçou tanto. Eu queria muito vencer, sabe?|Bom, acho que essas coisas acontecem.
+[8] Você guarda nas Caixas do PC todos os Pokémon que captura?|Eu costumo soltar todos...|Isso me lembra: outro dia soltei um {V0, 11, 0}...|É meio que um desperdício, né?
+[9] Ei, o que acha de batalhar comigo de novo?|Estou no {V4, 3, 0} agora.|Venha para cá!
+[10] Alô? Lembra da sua promessa?|A gente tem que batalhar logo! Vou estar no {V4, 3, 0}.
+[11] Vir de minissaia ao Parque não foi uma ideia muito boa, né...?|É que estas folhas não param de arranhar as minhas pernas...

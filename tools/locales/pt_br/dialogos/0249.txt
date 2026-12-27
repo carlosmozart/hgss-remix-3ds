@@ -1,0 +1,8 @@
+#! nomes dialogo tela=27
+[0] Qual é o seu nome?
+[1] Apelido de {V1, 0, 0}?
+[2] Nome da Caixa?
+[3] Qual é o nome deste menino?
+[5] Nome do grupo?
+[7] Grupo
+[8] Nome da sua amizade?

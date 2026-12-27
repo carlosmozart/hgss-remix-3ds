@@ -1,0 +1,15 @@
+#! nomes dialogo tela=76
+[0] ~Tully
+[1] Ei, você também quer chegar ao topo dos Treinadores? Então estamos no mesmo barco!|Se eu achar mais itens perto da água, dou alguns para você.|É só me passar o seu número de telefone.
+[2] Se eu achar algo bom, você vai ficar sabendo.
+[3] É mesmo? Então vou ter que usar tudo eu mesmo.
+[4] Se eu achar mais itens perto da água, dou alguns para você.|É só me passar o seu número de telefone.
+[5] Ei, aí está você! Um presente, como prometi!
+[6] Ei, se está por perto, venha conversar comigo pessoalmente!
+[7] O meu {V0, 10, 0} cresceu de novo.|Quando o peguei, era só deste tamanhinho, mas agora está bem maior.|Ah, é, nocauteei um {V0, 11, 0} selvagem. Era enorme... DESTE tamanho, até.|He, acho que por telefone não dá para ver...|Bom, a gente se vê.
+[8] O meu {V0, 10, 0} cresceu de novo.|Quando o peguei, era só deste tamanhinho, mas agora está bem maior.|Ah, é, deixei escapar um {V0, 11, 0} selvagem. Era enorme... DESTE tamanho, até.|He, acho que por telefone não dá para ver...|Bom, a gente se vê.
+[9] A gente devia marcar uma batalha!|Vou estar pescando na {V4, 3, 0}. Se tiver tempo, dê uma passada.
+[10] Quê? Você se perdeu, por acaso? A nossa batalha é na {V4, 3, 0}!
+[11] Se achei algo bom? Não, ainda não.|É como pescar: precisa de paciência.
+[12] Peguei uma coisinha legal na beira da água. Como prometi, é sua. Vou esperar na {V4, 3, 0}.
+[13] Tenho uma coisa boa para você. Corra para a {V4, 3, 0}.

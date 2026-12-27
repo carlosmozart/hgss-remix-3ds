@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Brock
+[1] Hã? Não ouço você. Acho que a ligação está ruim.|Vá para outro lugar e ligue de novo!
+[2] Alô... Tudo bem? Eu estou ótimo!|
+[3] Hmm... Eu gostaria de enfrentar você de novo, mas acho que ainda há Ginásios que você não visitou, não há?
+[4] No fim da tarde de sábado, posso fazer uma pausa. Se quiser, ligue nesse horário.
+[5] Ei, você ligou bem na hora! Estou livre agora. Quer batalhar comigo de novo?
+[6] Isso, isso! Mal posso esperar!|Encontro você no Dojo de Luta, em Saffron!|Não vou estar no Ginásio de Pewter, tá? Não vá se confundir!
+[7] Ah, é... Bom, você também deve ter muito o que fazer...
+[8] É, eu gostaria muito de enfrentar você de novo... Mas você não marcou com outra pessoa?|Quando cumprir o que combinou com os outros Treinadores, ligue de novo!
+[9] Vou esperar você no Dojo de Luta, em Saffron. É uma promessa entre Treinadores!
+[10] Aqui é o Brock. Ah, oi, como vai?|
+[11] A gente marcou uma batalha no Dojo de Luta, em Saffron, não foi? Você não esqueceu, né?
+[12] Há pouco tempo houve um grande terremoto. Parte das paredes do meu Ginásio desmoronou um pouco.|Bom, o meu Ginásio é famoso por esse tipo de coisa mesmo.|Então, ainda que as paredes caiam um pouco, ninguém repara!
+[13] Há tantos tipos de Pokémon no mundo. Como você deve imaginar, prefiro os do tipo Pedra.|São firmes e ásperos e, ao mesmo tempo, meio quebradiços. Para quem os conhece bem, são até fofos.|O que acha?
+[14] O Ginásio de cada cidade é diferente! O visual, os truques, tudo muda. É interessante!|Cada Líder que a Liga Pokémon escolhe para cuidar de um Ginásio decora do jeito que quiser.|Claro, o visual do Ginásio de Pewter é o meu orgulho!|Não tem muitos truques, mas você há de concordar que, ao entrar, ele tira o fôlego, né?

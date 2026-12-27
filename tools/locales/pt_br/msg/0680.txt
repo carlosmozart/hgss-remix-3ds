@@ -1,0 +1,97 @@
+#! nomes dialogo tela=76
+
+[0] 27c247043c
+Liz
+
+[1] 9efbb63258
+Ah, é? Você está em uma grande jornada\npara conhecer o mundo? Que legal!\rVamos fazer amizade! Me dá o seu\nnúmero de telefone?\rQuero ouvir sobre tudo o que\nvocê viu!{YESNO 0}
+
+[2] 095fc12bf1
+Eu telefono se souber de\nalgo interessante.
+
+[3] 7407834ec8
+Ah… Você não quer a minha amizade?
+
+[4] 4605f26b85
+Vamos fazer amizade! Me dá o seu\nnúmero de telefone?\rQuero ouvir sobre tudo o que\nvocê viu!{YESNO 0}
+
+[5] 64914c5d38
+Se está por perto, venha\nfalar pessoalmente!
+
+[6] ddf6760563
+Ah, você tem que ouvir esta.\rO meu {STRVAR_1 0, 10, 0} é uma gracinha! Está\nsempre querendo se esfregar em mim!\rE… e… Hum…\rAgora há pouco, vencemos um\n{STRVAR_1 0, 11, 0} selvagem com um golpe só.\fMas ficamos com pena dele.\rBom, depois eu ligo!
+
+[7] 73c9c34ccd
+Ah, você tem que ouvir esta.\rO meu {STRVAR_1 0, 10, 0} é uma gracinha! Está\nsempre me olhando com aquela carinha!\rE… e… Hã…\rAcabamos de ver um {STRVAR_1 0, 11, 0} lindo\nde morrer.\rMas eu estava ao telefone, e ele fugiu.\nA gente ficou com muita raiva!\rBom, depois eu ligo!
+
+[8] 6a58da0986
+Escute, escute!\rEu estava ouvindo rádio nas Ruínas de\nAlph quando uma transmissão esquisita\fentrou no meio do programa. O que será\fque era? Que estranho!\rBom, depois eu ligo!
+
+[9] 8fad2dfa62
+Escute, escute!\rVocê não acha o Falkner, do Ginásio de\nViolet, descolado e bonito?\rMas dizem que o pai dele, que está\nviajando para treinar, é ainda mais\fdescolado e bonito que o Falkner.\rEu queria tanto conhecê-lo!\rBom, depois eu ligo!
+
+[10] 5b733a1e6c
+Escute, escute!\rConhece o Earl, o professor da Escola\nPokémon de Violet?\rEu o vi correndo e fazendo piruetas ao\nmesmo tempo. Foi hilário!\rBom, depois eu ligo!
+
+[11] 0fd930f86d
+Escute, escute!\rAs Moças de Quimono de Ecruteak não\nestudam só dança!\rElas também se esforçam para trazer\nde volta Pokémon lendários que não\faparecem diante das pessoas há muito,\fmuito tempo.\rNão é incrível?\rBom, depois eu ligo!
+
+[12] f7d3c6f61f
+Escute, escute!\rJá ouviu falar do Leite Moomoo?\rVende na Fazenda Moomoo. Dizem que faz\nbem para a saúde e a beleza.\rQuero muito provar. Aposto que é\numa delícia!\rBom, depois eu ligo!
+
+[13] ba99fd4b90
+Escute, escute!\rEm Goldenrod tem um Salão Pokémon de\ndois irmãos.\rO mais velho é bom, mas o mais novo\nnem tanto.\rSó que o mais novo cobra menos e, às\nvezes, trabalha melhor que o irmão.\rToda vez que vou lá, é uma dificuldade\ndecidir com quem ir…\rBom, depois eu ligo!
+
+[14] a095fb7fce
+Escute, escute!\rA Whitney, do Ginásio de Goldenrod,\ncomeçou a batalhar faz pouco tempo!\rMas a Liga Pokémon a escolheu como\nLíder de Ginásio! Aposto que ela tem um\ftalento enorme.\rBom, depois eu ligo!
+
+[15] 41acad9f73
+Escute, escute!\rVocê já participou de um Concurso de\nCaptura de Insetos no Parque Nacional?\rEu participei uma vez, mas só consegui\npegar um CATERPIE.\rMas adivinhe! Ganhei com esse CATERPIE.\nNão é o máximo?\rBom, depois eu ligo!
+
+[16] 20231eed0d
+Escute, escute!\rVi uma {STRVAR_1 14, 4, 0} linda!\rEu também queria virar uma\n{STRVAR_1 14, 4, 0} linda.\rBom, depois eu ligo!
+
+[17] 9120b29a0d
+Escute, escute!\rHã… Hum… Opa! Esqueci o que ia dizer!\rBom, depois eu ligo!
+
+[18] 70c3c94941
+Escute, escute!\rParticipei do sorteio no 5º andar da\nLoja de Departamentos de Goldenrod.\rPor $300, você tem a chance de ganhar\numa MT. É um ótimo negócio!\rMas tentei dez vezes e só ganhei\nFrutas! Acho que não tenho sorte para\fo prêmio principal.\rBom, depois eu ligo!
+
+[19] bd8eba8f40
+Oi! Você tem um tempinho livre?\rEu tenho tempo de sobra. Se puder,\nquer batalhar?\rVou esperar na {STRVAR_1 4, 3, 0}.\nAvise quando chegar!
+
+[20] 6dd3e35ae0
+Estou com tempo demais sobrando!\nVamos batalhar já!\rVou esperar na {STRVAR_1 4, 3, 0}!
+
+[21] f3ca565447
+Oi, Tania. Tudo bem? É a Liz. Estou bem,\nmas morrendo de tédio!\rHã… Foi engano? Opa! Desculpe!
+
+[22] 6e94b91e46
+Escute, escute!\rO meu {STRVAR_1 0, 10, 0}… é… tão bonito… e…\nhi, hi… tão demais… sim… mas… muito… iiih!\fE… adorável… simplesmente lindo… Ah, é\fdemais! Abraçar… Dormindo… Isso mesmo…\fbonito… Ai, ai… Tão bonzinho… fofo…\r…Opa! Olha a hora! Falei demais!\rDesculpe por tomar tanto do seu tempo!\nEu adoro conversar!
+
+[23] bb3f6f13ba
+Treinadora Ás
+
+[24] 61939b8678
+Beldade
+
+[25] 92a3e20f8c
+Rocket
+
+[26] da33ddcb58
+Professora
+
+[27] 6cc40bc299
+Nadadora♀
+
+[28] 67b69cc451
+Moça Quimono
+
+[29] 6a13d0973d
+Esquiadora
+
+[30] d404968ea9
+Médium
+
+[31] 935abb78cd
+Pokéfã

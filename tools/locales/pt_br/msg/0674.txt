@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 42e49e41d5
+Huey
+
+[1] 7593001916
+Legal! Fazia tempo que eu não perdia!\rEi, me dê o seu número de telefone.\rBatalhar com você é divertido,\nentão ligo quando ficar mais forte!{YESNO 0}
+
+[2] 668b5129fa
+Ei, vamos batalhar de novo!
+
+[3] 783beda407
+Pelo jeito, você é só um peixe pequeno…
+
+[4] 02e458c870
+Ei, me dê o seu número de telefone.\rBatalhar com você é divertido,\nentão ligo quando ficar mais forte!{YESNO 0}
+
+[5] fa7211ae87
+Caramba! Que força, como sempre!\rJá batalhei tantas vezes com você,\n{STRVAR_1 3, 0, 0}, e não venci nenhuma.\rComprei um montão de itens para\nfortalecer os meus Pokémon, mas\fnão adiantou…\rSó itens não resolvem. Deve ser isso…\rTome, fique com isto, {STRVAR_1 3, 0, 0}.\nNão vou mais precisar…\r
+
+[6] b904fd26cb
+Nossa, quando você liga de dentro do\nFarol, a sua voz meio que ecoa.\fÉ bem legal!
+
+[7] dd8a2e753e
+Como estão os seus Pokémon? Os meus\ntêm energia até demais.\rPrincipalmente o {STRVAR_1 0, 10, 0}.\rÉ só ver outro Treinador que ele já\nparte para a batalha!\rÀs vezes é demais para mim! Até mais!
+
+[8] 451827e695
+O meu {STRVAR_1 0, 10, 0} parece mais durão do\nque nunca.\rParece mais durão até do que eu!\nAté mais!
+
+[9] ac8c601947
+Ei, desafio você para uma batalha! Não\nvai ser como da última vez!\rEspero você no {STRVAR_1 4, 3, 0}.\nVenha para cá já!
+
+[10] 7bf71fc447
+Ei, espero que você não tenha\nesquecido a nossa batalha!\r{STRVAR_1 4, 3, 0}! Venha logo!\nEstou esperando!
+
+[11] bbe39e7130
+A gente tem que batalhar de novo um\ndia. Pode apostar que vou continuar\fdesafiando você até vencer.

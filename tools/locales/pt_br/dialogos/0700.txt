@@ -1,0 +1,15 @@
+#! nomes dialogo tela=76
+[0] ~Dana
+[1] Você leva muito jeito com Pokémon!|Os garotos me dão itens depois das batalhas, mas às vezes é demais.|Da próxima vez, posso dividir, se quiser. Me dá o seu número de telefone.
+[2] Da próxima vez que um garoto me der algo depois da batalha, eu divido com você!|Será que isso soa ingrato?
+[3] Ah, não quer nada? Mas é tudo de graça...
+[4] Vou dividir os meus presentes com você.|Me dá o seu número de telefone.
+[5] Oi! Veio buscar o seu presente?|Isto vai alegrar o seu dia!
+[6] Ei, me diga: não acha que uma garota ao telefone tem o seu charme?|Não?|Ha, ha, ha, você está por perto, não está? Por que não vem aqui falar pessoalmente?
+[7] O meu {V0, 10, 0} está cada vez mais bonito! Já tirei um montão de fotos!|Levou só um segundo para derrotar um {V0, 11, 0} selvagem.|...Deve ser porque você me deu umas dicas de batalha da última vez!|Até mais!
+[8] O meu {V0, 10, 0} está cada vez mais bonito! Já tirei um montão de fotos!|Quer saber? Um {V0, 11, 0} selvagem fugiu de mim outra vez.|Foi por tão pouco! Sério, só mais um pouquinho e eu teria...|Até mais!
+[9] Agora estou na {V4, 3, 0}.|Se estiver por perto, vamos batalhar! Vou esperar você!
+[10] Oi! Você não esqueceu a promessa de batalhar comigo, esqueceu?|Estou esperando na {V4, 3, 0}!
+[11] Ah! Você queria um presente, né? Ganhei um, mas quero ficar com este.|Pode esperar mais um pouco?
+[12] Quer saber? Ganhei um presente bom! Como prometi, é seu!|Com certeza você vai gostar. Venha buscar! Estou esperando na {V4, 3, 0}!
+[13] Alô?|Se você não vier buscar o seu presente logo, vou dar para outra pessoa.|Estou esperando na {V4, 3, 0}!

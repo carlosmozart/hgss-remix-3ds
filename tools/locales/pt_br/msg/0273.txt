@@ -1,0 +1,335 @@
+# Mapa do Pokégear. As descrições cabem em 2 linhas e o jogo guarda 90 letras.
+#! nomes radio largura=222 maxlinhas=2 letras=88
+
+[0] 521f20a29b
+Kanto
+
+[1] 33d550a13a
+Johto
+
+[2] 9bac204e03
+{STRVAR_1 4, 0, 0}
+
+[3] 023d4a1452
+{STRVAR_1 28, 0, 0}
+
+[4] 51cf5e40ff
+Escolha o destino.
+
+[5] 398b33a3f5
+Voar para {STRVAR_1 4, 0, 0}?
+
+[6] bbfa773e5a
+Fechar
+
+[7] 873c7db571
+Voar
+
+[8] 1a2285d888
+Sair
+
+[10] 2e435af7c9
+Uma cidade nova e tranquila. É pequena\ne bonita.
+
+[11] ee7854be34
+Uma bela cidade, envolta em verde o\nano inteiro.
+
+[12] 466a9bc5c2
+Uma cidade calma, entre montanhas e\nrochas escarpadas.
+
+[13] 50ccd69ff0
+Uma bela cidade, de águas correntes e\nflores abertas.
+
+[14] 1c82cb9a25
+Uma cidadezinha coberta por um belo tom\nde roxo.
+
+[15] 39d00c6aa4
+Uma cidade do sul, banhada pelo laranja\ndo pôr do sol.
+
+[16] 0104cfec69
+Uma rica cidade das cores do arco-íris,\nque atrai pessoas e Pokémon.
+
+[17] 1c9bf6d012
+Uma vila histórica que se renovou.
+
+[18] d508c77f1a
+Aqui havia uma cidade, até uma erupção\nvarrer tudo.
+
+[19] e78c231d47
+Aqui se decide o destino de muitos\nTreinadores que miram o topo.
+
+[20] c4781d9875
+A maior cidade de Kanto, que brilha com\numa luz dourada.
+
+[21] 601e6b91df
+Uma cidade onde o vento sopra e\nanuncia mudanças.
+
+[22] 0f1850b217
+Uma cidade com perfume de florzinhas e de\nbrisa do mar.
+
+[23] 34d7b3c730
+Uma antiga vila, ainda cercada de árvores\ne belas paisagens.
+
+[24] 225bf6eae7
+Uma cidade onde pessoas e Pokémon vivem\nem harmonia.
+
+[25] fc417de252
+Uma cidade à beira-mar que deve muito\nao oceano.
+
+[26] 9323e3e2d8
+Uma cidade em crescimento, onde pessoas\ne Pokémon vão e vêm.
+
+[27] 0b471e6534
+Uma cidade onde se ouve a melodia do mar.
+
+[28] f89c38c0e2
+Uma cidade que ainda guarda as marcas da\nsua história.
+
+[29] 411d59ddbd
+Uma cidade de ar suspeito.\nÉ um esconderijo de ninjas.
+
+[30] 02ce069fb8
+Um lago enorme, cheio de água azul\ne cristalina.
+
+[31] f1fc97e084
+Uma misteriosa vila cravada na encosta\nda montanha.
+
+[32] f6767a7cdd
+Uma montanha onde algo misterioso espera\nsob os seus pés.
+
+[33] a6b8ac7778
+Um túnel cavado por DIGLETT que liga\nVermilion a Pewter.
+
+[34] 54cb964abb
+Uma montanha onde caiu uma estrela.\nGuarda um poder misterioso.
+
+[35] 1ebbb94f46
+Uma caverna que já desabou uma vez e\nfoi reconstruída.
+
+[36] 1de96b3e33
+Um túnel escuro que começa em Lavender\ne sai em Cerulean.
+
+[37] 598123e411
+Aqui ficava a Zona de Safári. Hoje, é o\nPal Park.
+
+[38] fea7dba7db
+Duas ilhotas que flutuam de leve\nno oceano.
+
+[39] 310d9fdca2
+Uma torre onde se estuda a fundo a vida\ncom os Pokémon.
+
+[40] ea35868165
+Dizem que um Pokémon lendário pousa\nnesta torre.
+
+[41] 0c2ae3c23d
+Dizem que esta trilha tem cara de fim de\ntarde em qualquer estação.
+
+[42] b9f1057fff
+Uma torre que foi atingida por um raio,\npegou fogo e queimou.
+
+[43] 97dadf99fa
+Um parque amplo e bonito, ligado ao\nDomo Pokéathlon.
+
+[44] e7d3083755
+Um prédio antigo, reaproveitado como\ntorre de transmissão de rádio.
+
+[45] 828fed1cc4
+Um lugar onde se encontra uma aventura\ndo passado.
+
+[46] 502eca07fd
+Bem no fundo, ela se liga ao oceano.\nA água corre por aqui.
+
+[47] 12cc0f3a4c
+Quando têm sede, os SLOWPOKE vêm\nbeber aqui.
+
+[48] 73deb568ca
+Brilha intensamente sobre o oceano com o\npoder da AMPHAROS.
+
+[49] 6f9eb64677
+Um estádio de batalha com cinco\nconjuntos de regras para curtir.
+
+[50] ec8d462d48
+Gente de toda parte vem aqui para\nmostrar a sua força.
+
+[52] 12b569073c
+Uma grande floresta, cheia de árvores\nusadas para fazer carvão.
+
+[54] 2a8ab50098
+Uma imensa gruta natural, incrivelmente\nespaçosa.
+
+[55] 6c1dfe57d6
+Uma caverna que liga a Rota 44\na Blackthorn.
+
+[56] 533197eab2
+Quatro ilhas de difícil acesso, protegidas\npor redemoinhos.
+
+[57] 8cb2679017
+Uma montanha sagrada que se ergue entre\nJohto e Kanto.
+
+[58] 05ea334302
+Um túnel escuro e difícil de percorrer,\nsob a região de Johto.
+
+[59] 6a822b3a1b
+Uma estrada que testa os Treinadores\nque visam a Liga Pokémon.
+
+[61] 8f6e50fb25
+As cataratas Tohjo, que unem as regiões\nde Kanto e Johto.
+
+[62] f654d75093
+Uma floresta cheia de natureza e de\nPokémon do tipo Inseto.
+
+[63] ff71e6af76
+Um lugar onde os Pokémon competem e\nmedem forças.
+
+[65] cb0db4995e
+Um lugar nevado de antigas lendas,\ncercado por um muro de neve.
+
+[67] 798bc57ac3
+A usina que gera toda a energia da região\nde Kanto.
+
+[68] 3d572c2e27
+Um lugar para viver emoções selvagens\nem segurança.
+
+[69] d466475843
+Um barco que cruza as rotas do oceano\ncom força hidráulica.
+
+[70] dfc2cda4ff
+Uma estrada rural, cheia de verde e de\ntrechos irregulares.
+
+[71] 3c88067424
+Um caminho sinuoso que parte da entrada\nda floresta.
+
+[72] 885a735f23
+Uma estrada com crateras abertas pelas\nrochas que caíram do céu.
+
+[73] cedc0a0593
+Uma descida suave de mão única, gostosa\nde percorrer.
+
+[74] b733b092cd
+Uma estrada ao norte de Saffron, ligada\nao Caminho Subterrâneo.
+
+[75] 01d7e969e4
+Uma estrada ao sul de Saffron, ligada ao\nCaminho Subterrâneo.
+
+[76] d2a5622eff
+Uma estrada curta que leva ao Caminho\nSubterrâneo bloqueado.
+
+[77] d2a5622eff
+Uma estrada curta que leva ao Caminho\nSubterrâneo bloqueado.
+
+[78] 9d8f5debe8
+Uma estrada em labirinto que cruza uma\npequena montanha rochosa.
+
+[79] db97114926
+Uma estrada que segue o canal e sai na\nUsina de Força.
+
+[80] d86b04772d
+Um caminho de mato com uma brisa suave\ne refrescante.
+
+[81] a6fccaabc7
+Uma ponte famosa pela pesca. É a chamada\n“Ponte do Silêncio”.
+
+[82] d62bf41928
+Um caminho estreito e difícil, com muitos\nTreinadores à espera.
+
+[83] 302d69b3b1
+Uma agradável estrada costeira, com\nbrisa e o som das ondas.
+
+[84] 206d5f3c86
+Um caminho que corta a fileira de árvores\ne sai no litoral.
+
+[85] 85b44bc0a2
+O ponto de partida da Ciclovia, ao norte.
+
+[86] 738a8290ae
+Um trecho fácil da Ciclovia, que passa\nsobre o mar.
+
+[87] 3d861a706e
+O ponto final da Ciclovia, ao sul.
+
+[88] 25074c8232
+Uma estrada costeira cheia de rochas da\nerupção do vulcão de Cinnabar.
+
+[89] 468c6b3b82
+Um caminho querido dos nadadores.\nAs Ilhas Seafoam ficam aqui.
+
+[90] 94789c6b97
+Uma estrada costeira onde a única ameaça\né o vulcão no horizonte.
+
+[91] 8d8a673276
+Um caminho para a Estrada da Vitória que\nacaba sem passagem.
+
+[93] f34b5a5b1b
+Uma bela ponte que se estende sobre\num rio.
+
+[94] a31a46d247
+Um caminho que serpenteia pela floresta\ne sai com vista para o mar.
+
+[95] 73031b629e
+Uma estrada de montanha tão difícil que\nparece uma prova.
+
+[96] 0485df09be
+Uma estrada de Johto para Kanto, como\numa nova jornada.
+
+[97] 80d2b302fe
+Uma estrada deserta e escondida na\nmontanha, até o Monte Prata.
+
+[98] 82035bc3f5
+A estrada onde começa uma jornada.\nCheira a grama recém-cortada.
+
+[99] 82485ba040
+Um caminho de mato onde dá para batalhar\ncom jovens Treinadores.
+
+[100] 7b61db931a
+Um caminho curto e nostálgico, que\nserpenteia pela natureza.
+
+[101] adb8ca4daa
+Sob a ponte do Trem Magnético, a\nnatureza encontra a tecnologia.
+
+[102] 6c2fdc61f0
+Um caminho difícil e sempre chuvoso, que\nsai de uma caverna.
+
+[103] 7ec5274269
+Um caminho verde e viçoso, bem ao lado de\numa cidade.
+
+[104] 7b1728c832
+Um caminho claro, com um lago bonito e\nfácil de atravessar.
+
+[105] ec2bde2303
+Um caminho verde, de mato fechado, que\nse divide em dois.
+
+[106] 82a3bb5bfc
+Uma rota querida dos Treinadores,\nmarcada por três árvores de Bolotas.
+
+[107] 4d7eef88f8
+Um caminho que passa entre árvores e sai\nem uma fazenda.
+
+[108] 6de3e1ea37
+Uma descida que passa por uma planície de\nmato e brisa.
+
+[109] 41178262d5
+Neste caminho do oeste de Olivine até o\nmar, ouvem-se as ondas.
+
+[110] a9e29bf0d2
+Um trecho de mar bravo, onde\nredemoinhos bloqueiam a passagem.
+
+[111] cda8cda97e
+Um pequeno caminho aberto ao pé do\ndesafiador Monte Mortar.
+
+[112] 4360e1a46d
+Um caminho no bosque que sai em um lago.\nCuidado com o posto ganancioso.
+
+[113] 3dfa9deb1a
+Um lindo caminho com fontes agradáveis e\nmuito verde.
+
+[114] 255d202095
+Uma estrada sinuosa à beira de um rio,\nchamada de “Estrada da Montanha”.
+
+[115] 0b4e513de3
+Um caminho de volta, do pé da montanha\naté a planície.
+
+[116] 0d66bdc5b2
+Uma estrada no penhasco que dá medo em\nquem ousa passar.
+
+[117] d6b6348f73
+Um caminho agradável, do pé da montanha\naté a Zona de Safári.

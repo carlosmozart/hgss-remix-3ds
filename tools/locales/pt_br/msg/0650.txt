@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] db59f722e9
+Misty
+
+[1] c89d046b31
+Pode repetir? Não estou ouvindo nada.\nAcho que a ligação está ruim.\rVá para outro lugar e ligue de novo,\npor favor!
+
+[2] bcbf78aeba
+Oi… Ah, oi! O que conta? Por aqui está\ntudo bem.\r
+
+[3] 13e14f9c47
+Nós dois sabemos que há Líderes de\nGinásio bem mais fortes que eu, né?\fÉ bom se preparar para suar.
+
+[4] 2158931fbe
+Sinto muito, mas tenho um monte de\ncoisa para fazer… Ando bem ocupada…\rBom, nas manhãs de quarta tenho\num tempinho. Quer tentar ligar\fnesse horário?
+
+[5] b49f4a5a63
+Ah, oi, hoje estou livre!\nVamos batalhar de novo?{YESNO 0}
+
+[6] ed900e9b21
+Beleza! Então vejo você no Dojo de\nLuta, em Saffron!
+
+[7] 1206bb952a
+Ah… Assim eu fico triste…
+
+[8] 52efb07290
+Não sei, não… Você só marcou comigo?\rJá não tinha combinado alguma coisa com\noutra pessoa?
+
+[9] a59c607246
+Estou esperando no Dojo de Luta, em\nSaffron. Se você me der um bolo, vou\fficar triste.
+
+[10] 5342ced8c3
+Sim, aqui é a Misty… Oi, tudo bem?\r
+
+[11] 8f7455a297
+A gente combinou de se encontrar no\nDojo de Luta, em Saffron.\rVocê se lembrou do nosso encontro?\nEstou esperando tanto por isso…
+
+[12] 3992774945
+Ei, você já viajou por toda a região de\nKanto? O que achou, perto de Johto?\fTem muita paisagem linda aqui, né?\rEu amo principalmente o cabo da\nRota 25!\rTenho tantas lembranças\ndaquele litoral…\rQue tipo de lembranças? Pfff!\nAté parece que vou contar!
+
+[13] 193f6ac16a
+Por falar nisso… Aquele sujeito\nestranho que apareceu no meu Ginásio\fesses dias…\rFoi você quem o derrotou e o mandou\nembora, não foi?\rEsqueci de agradecer!\rTodo mundo no Ginásio ficou muito feliz.\nMuito obrigada!
+
+[14] 4defdfb64a
+Ei, ficou sabendo?\nQuem vence as seis pessoas da Rota 25\fsem perder nenhuma vez pode fazer um\fpedido de amor verdadeiro!\rNão sabia? Sério?\rBom, é porque acabei de inventar! Ha,\nha, ha!

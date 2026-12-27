@@ -59,6 +59,8 @@ troca(r, '{"ALWAYS CATCH","cheat_catch",', '{"FORGET HM MOVES","forget_hms",')
 troca(r, '{"SHINY WILD","cheat_shiny",', '{"POKEWALKER SHINY","walker_shiny",')
 troca(r, '{"NO WILD ENCOUNTERS","cheat_no_encounters",', '{"PREMIER BALL PER 10","premier_10",')
 troca(r, '{"TEXT_AUTO","text_auto",', '{"EVERSTONE ALWAYS","everstone_sure",')
+#     O port le o texto automatico pela posicao da linha, nao pelo nome: com a Everstone ali, ligada, as falas avancavam sozinhas
+troca(r, 'int P3DS_TextAutoCfg(void){return genGet(kTextAutoItem-33);}', 'int P3DS_TextAutoCfg(void){return 0;} /* remix */')
 troca(r, '{"SELECT RESET","select_reset",', '{"FAST POKEMON CENTER","center_fast",')
 troca(r, '{"AUTO RUN","auto_run",', '{"VITAMINS TO 252","vitamin_max",')
 troca(r, '{"ACHIEVEMENT TOASTS","ach_toasts",', '{"DESTINY KNOT","destiny_knot",')
@@ -188,6 +190,16 @@ troca('ss3ds_gametext.c', '        if (w->shown != w->pend) gGen++;\n        w->
       '    for (int i = 0; vram && i < kWins; i++) { GtWin *o = &gWin[i];   /* remix */\n'
       '        if (o == w || !o->used || !o->vValid || !o->vram || o->vram >= (const u8 *)vram + size || (const u8 *)vram >= o->vram + o->vSize) continue;\n'
       '        o->vValid = 0; o->shown = 0; gGen++; }\n')
+
+#     Tela do nome: ao trocar de pagina, o teclado que sai fica guardado por cima do campo do nome, e o jogo o esconde ali com uma
+#     janela do DS. O texto nitido olhava so a prioridade e escondia as letras digitadas: quem esta escondido nao cobre
+g = 'ss3ds_gametext.c'
+troca(g, 'GtBg cov[3]; int nc = 0;', 'GtBg cov[3]; int covB[3]; int nc = 0;')
+troca(g, '(o.prio == g.prio && ob < b)) cov[nc++] = o; }', '(o.prio == g.prio && ob < b)) { covB[nc] = ob; cov[nc++] = o; } }')
+troca(g, 'covered = bgOpaque(V, vmask, &cov[k], sx, sy);', 'covered = winShows(R, dc, covB[k], sx, sy) && bgOpaque(V, vmask, &cov[k], sx, sy); /* remix */')
+troca(g, 'g->prio < o->prio) covered = bgOpaque(V, vmask, g, X, Y); }', 'g->prio < o->prio) covered = winShows(R, dc, b, X, Y) && bgOpaque(V, vmask, g, X, Y); } /* remix */')
+#     as letras soltas valem para o teclado e o campo (tela de baixo), nao para a pergunta da tela de cima
+troca(g, 'const int nameGap = namingScr && prev', 'const int nameGap = namingScr && e == 0 && prev')
 
 # --- tela larga: a caixa de golpes do PC (BG2, que desliza) ficava longe da borda direita, e a barra do item na tela da
 #     equipe so chegava as bordas ate a linha 192 da figura; os lados esticam e o conteudo continua no centro

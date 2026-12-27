@@ -1,0 +1,7 @@
+#! nomes dialogo tela=80
+
+[0] 07b1468122
+MUDAR
+
+[1] 5860c84587
+SAIR

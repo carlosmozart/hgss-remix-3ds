@@ -1,0 +1,112 @@
+# Mapa do Pokégear. As descrições cabem em 2 linhas e o jogo guarda 90 letras.
+#! nomes radio largura=222 maxlinhas=2 letras=88
+[0] Kanto
+[1] Johto
+[2] {V4, 0, 0}
+[3] {V28, 0, 0}
+[4] Escolha o destino.
+[5] Voar para {V4, 0, 0}?
+[6] Fechar
+[7] Voar
+[8] Sair
+[10] Uma cidade nova e tranquila. É pequena e bonita.
+[11] Uma bela cidade, envolta em verde o ano inteiro.
+[12] Uma cidade calma, entre montanhas e rochas escarpadas.
+[13] Uma bela cidade, de águas correntes e flores abertas.
+[14] Uma cidadezinha coberta por um belo tom de roxo.
+[15] Uma cidade do sul, banhada pelo laranja do pôr do sol.
+[16] Uma rica cidade das cores do arco-íris, que atrai pessoas e Pokémon.
+[17] Uma vila histórica que se renovou.
+[18] Aqui havia uma cidade, até uma erupção varrer tudo.
+[19] Aqui se decide o destino de muitos Treinadores que miram o topo.
+[20] A maior cidade de Kanto, que brilha com uma luz dourada.
+[21] Uma cidade onde o vento sopra e anuncia mudanças.
+[22] Uma cidade com perfume de florzinhas e de brisa do mar.
+[23] Uma antiga vila, ainda cercada de árvores e belas paisagens.
+[24] Uma cidade onde pessoas e Pokémon vivem em harmonia.
+[25] Uma cidade à beira-mar que deve muito ao oceano.
+[26] Uma cidade em crescimento, onde pessoas e Pokémon vão e vêm.
+[27] Uma cidade onde se ouve a melodia do mar.
+[28] Uma cidade que ainda guarda as marcas da sua história.
+[29] Uma cidade de ar suspeito. É um esconderijo de ninjas.
+[30] Um lago enorme, cheio de água azul e cristalina.
+[31] Uma misteriosa vila cravada na encosta da montanha.
+[32] Uma montanha onde algo misterioso espera sob os seus pés.
+[33] Um túnel cavado por DIGLETT que liga Vermilion a Pewter.
+[34] Uma montanha onde caiu uma estrela. Guarda um poder misterioso.
+[35] Uma caverna que já desabou uma vez e foi reconstruída.
+[36] Um túnel escuro que começa em Lavender e sai em Cerulean.
+[37] Aqui ficava a Zona de Safári. Hoje, é o Pal Park.
+[38] Duas ilhotas que flutuam de leve no oceano.
+[39] Uma torre onde se estuda a fundo a vida com os Pokémon.
+[40] Dizem que um Pokémon lendário pousa nesta torre.
+[41] Dizem que esta trilha tem cara de fim de tarde em qualquer estação.
+[42] Uma torre que foi atingida por um raio, pegou fogo e queimou.
+[43] Um parque amplo e bonito, ligado ao Domo Pokéathlon.
+[44] Um prédio antigo, reaproveitado como torre de transmissão de rádio.
+[45] Um lugar onde se encontra uma aventura do passado.
+[46] Bem no fundo, ela se liga ao oceano. A água corre por aqui.
+[47] Quando têm sede, os SLOWPOKE vêm beber aqui.
+[48] Brilha intensamente sobre o oceano com o poder da AMPHAROS.
+[49] Um estádio de batalha com cinco conjuntos de regras para curtir.
+[50] Gente de toda parte vem aqui para mostrar a sua força.
+[52] Uma grande floresta, cheia de árvores usadas para fazer carvão.
+[54] Uma imensa gruta natural, incrivelmente espaçosa.
+[55] Uma caverna que liga a Rota 44 a Blackthorn.
+[56] Quatro ilhas de difícil acesso, protegidas por redemoinhos.
+[57] Uma montanha sagrada que se ergue entre Johto e Kanto.
+[58] Um túnel escuro e difícil de percorrer, sob a região de Johto.
+[59] Uma estrada que testa os Treinadores que visam a Liga Pokémon.
+[61] As cataratas Tohjo, que unem as regiões de Kanto e Johto.
+[62] Uma floresta cheia de natureza e de Pokémon do tipo Inseto.
+[63] Um lugar onde os Pokémon competem e medem forças.
+[65] Um lugar nevado de antigas lendas, cercado por um muro de neve.
+[67] A usina que gera toda a energia da região de Kanto.
+[68] Um lugar para viver emoções selvagens em segurança.
+[69] Um barco que cruza as rotas do oceano com força hidráulica.
+[70] Uma estrada rural, cheia de verde e de trechos irregulares.
+[71] Um caminho sinuoso que parte da entrada da floresta.
+[72] Uma estrada com crateras abertas pelas rochas que caíram do céu.
+[73] Uma descida suave de mão única, gostosa de percorrer.
+[74] Uma estrada ao norte de Saffron, ligada ao Caminho Subterrâneo.
+[75] Uma estrada ao sul de Saffron, ligada ao Caminho Subterrâneo.
+[76,77] Uma estrada curta que leva ao Caminho Subterrâneo bloqueado.
+[78] Uma estrada em labirinto que cruza uma pequena montanha rochosa.
+[79] Uma estrada que segue o canal e sai na Usina de Força.
+[80] Um caminho de mato com uma brisa suave e refrescante.
+[81] Uma ponte famosa pela pesca. É a chamada “Ponte do Silêncio”.
+[82] Um caminho estreito e difícil, com muitos Treinadores à espera.
+[83] Uma agradável estrada costeira, com brisa e o som das ondas.
+[84] Um caminho que corta a fileira de árvores e sai no litoral.
+[85] O ponto de partida da Ciclovia, ao norte.
+[86] Um trecho fácil da Ciclovia, que passa sobre o mar.
+[87] O ponto final da Ciclovia, ao sul.
+[88] Uma estrada costeira cheia de rochas da erupção do vulcão de Cinnabar.
+[89] Um caminho querido dos nadadores. As Ilhas Seafoam ficam aqui.
+[90] Uma estrada costeira onde a única ameaça é o vulcão no horizonte.
+[91] Um caminho para a Estrada da Vitória que acaba sem passagem.
+[93] Uma bela ponte que se estende sobre um rio.
+[94] Um caminho que serpenteia pela floresta e sai com vista para o mar.
+[95] Uma estrada de montanha tão difícil que parece uma prova.
+[96] Uma estrada de Johto para Kanto, como uma nova jornada.
+[97] Uma estrada deserta e escondida na montanha, até o Monte Prata.
+[98] A estrada onde começa uma jornada. Cheira a grama recém-cortada.
+[99] Um caminho de mato onde dá para batalhar com jovens Treinadores.
+[100] Um caminho curto e nostálgico, que serpenteia pela natureza.
+[101] Sob a ponte do Trem Magnético, a natureza encontra a tecnologia.
+[102] Um caminho difícil e sempre chuvoso, que sai de uma caverna.
+[103] Um caminho verde e viçoso, bem ao lado de uma cidade.
+[104] Um caminho claro, com um lago bonito e fácil de atravessar.
+[105] Um caminho verde, de mato fechado, que se divide em dois.
+[106] Uma rota querida dos Treinadores, marcada por três árvores de Bolotas.
+[107] Um caminho que passa entre árvores e sai em uma fazenda.
+[108] Uma descida que passa por uma planície de mato e brisa.
+[109] Neste caminho do oeste de Olivine até o mar, ouvem-se as ondas.
+[110] Um trecho de mar bravo, onde redemoinhos bloqueiam a passagem.
+[111] Um pequeno caminho aberto ao pé do desafiador Monte Mortar.
+[112] Um caminho no bosque que sai em um lago. Cuidado com o posto ganancioso.
+[113] Um lindo caminho com fontes agradáveis e muito verde.
+[114] Uma estrada sinuosa à beira de um rio, chamada de “Estrada da Montanha”.
+[115] Um caminho de volta, do pé da montanha até a planície.
+[116] Uma estrada no penhasco que dá medo em quem ousa passar.
+[117] Um caminho agradável, do pé da montanha até a Zona de Safári.

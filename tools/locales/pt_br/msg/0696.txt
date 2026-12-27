@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] ed6f458832
+Vance
+
+[1] 5a22030a14
+Que força a sua! Mas não quero\nsimplesmente ir embora de fininho…\rJá sei! Me dá o seu número? Vamos\nnos encontrar para mais batalhas!{YESNO 0}
+
+[2] a36126134f
+Não esqueça de vir me ver quando eu\ndesafiar você!
+
+[3] 9550a5c7ad
+A amizade de um Ornitólogo não é nada\nruim, eu diria…\rNão quer pensar melhor?
+
+[4] 20a87ebcd8
+Quero enfrentar Treinadores fortes\nsempre que puder!\rMe dá o seu número? Vamos nos\nencontrar para mais batalhas!{YESNO 0}
+
+[5] f95ef6453e
+Você é forte demais, sério!\rValeu por me enfrentar tantas vezes.\nAprendi um montão com você.\rJá sei! Isto serve como agradecimento!\r
+
+[6] 0035e47925
+Você está por perto, né?\rPor que não vem falar pessoalmente?
+
+[7] 65bd5b0834
+O meu {STRVAR_1 0, 10, 0} ficou mais forte.\nNós decolamos!\rA gente vence fácil um {STRVAR_1 0, 11, 0}!\r…Hã? Você também? Que legal, né? Depois\na gente se fala!
+
+[8] 82a34e039b
+O meu {STRVAR_1 0, 10, 0} ficou mais forte.\nNós decolamos!\rMas escute só: um {STRVAR_1 0, 11, 0} selvagem\nescapou da gente por pouco. Eu queria\fVoar atrás dele…\rDepois a gente se fala!
+
+[9] 6e70e17dd0
+Agora estou na {STRVAR_1 4, 3, 0}.\nSabe, onde a gente se conheceu?\rQuer batalhar? Vou esperar aqui.
+
+[10] c241ccdeb2
+Ei, {STRVAR_1 3, 0, 0}! Rápido, rápido!\r{STRVAR_1 4, 3, 0}! Venha voando!
+
+[11] c241ccdeb2
+Ei, {STRVAR_1 3, 0, 0}! Rápido, rápido!\r{STRVAR_1 4, 3, 0}! Venha voando!
+
+[12] 2143205fe3
+Vou esperar ansioso pela nossa\npróxima batalha!

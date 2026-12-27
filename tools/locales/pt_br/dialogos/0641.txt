@@ -1,0 +1,29 @@
+#! nomes dialogo tela=76
+[0] ~Buena
+[1,2] Ei, é {P}? Se um dia passar aqui por perto, nada de vergonha, tá? Venha conversar comigo.
+[3,4] Oi, aqui é a Buena...|Ah! Bom dia, {P}! Eu fico meio aérea de manhã...
+[5,6] Oi, aqui é a Buena...|Ah! Oi, {P}! Você ouve o meu programa?
+[7,8] Oi, aqui é a Buena... Ah! Oi, {P}!|Acabei de sair do trabalho. Olha, estou morta de cansaço!
+[9] Oi... Aqui é a Buena.|Não posso atender agora.|Se quiser bater papo, ouça o Senha da Buena no rádio e me ligue depois da meia-noite!
+[10] Estou pensando em ir ao Salão de Jogos amanhã. Faz tempo que não vou.|Sabe, tenho uma ótima estratégia para jogar... Sempre me dou bem!|Hã? Nã-não, é segredo! Você vai ter que descobrir!|Até mais!
+[11] Oi! Você usa o Pokégear para ouvir rádio, né?|Ouvi dizer que ele até mostra o mapa da região.|O meu senso de direção é péssimo, então o Pokégear seria útil...|Enfim, valeu por ligar! Até!
+[12] Está fazendo sol hoje?|Quem fica tanto tempo na Torre de Rádio, como eu, perde o contato com o mundo lá fora.|Às vezes é um tédio. Ligue de novo, por favor!
+[13,14] Ah. Oi, {P}! Vai você como?|Aiai! Não é hora de fazer piadinha com os cumprimentos!|A Torre de Rádio está com um problemão! {P}, tome cuidado!
+[15,16] {P}! Oi, é a Buena! Acordei cedo e resolvi ligar!
+[17,18] {P}! Oi, é a Buena! Eu precisava bater papo com alguém!
+[19,20] {P}! Oi, é a Buena! Não consegui dormir, então liguei.
+[21] Outro dia, saí para comer com o DJ Ben! Não é o máximo?|E tem mais: ele disse que a música do meu programa é legal!|Ai, nossa! Tipo, o que eu faço?|...Opa, preciso me arrumar para o programa! Até mais!
+[22] Sabe a recepcionista da Torre de Rádio?|Ela só diz “boas-vindas”.|Mas, na verdade, ela é a pessoa mais tagarela da Torre.|Então deve estar se segurando. Não é engraçado?|Até mais!
+[23] Você já ganhou a Loteria Pokémon, que acontece no térreo da Torre de Rádio?|Quanto mais você troca Pokémon com amigos diferentes, mais chances tem.
+[24] Sabe, ontem à noite...|Eu estava tão estressada do trabalho que comi um monte de besteira!|A Mary e eu combinamos de emagrecer... Assim não dá...|Hã? Quanto ela pesa? É segredo absoluto!|A Mary pesa...|Aiai! M-Mary!|Hã... Hum... Eu... Desculpe, foi engano!
+[25] Ontem, o Professor Oak veio ao estúdio gravar o programa dele.|Aí fui me apresentar. Acredita que ele ouve o meu programa?|Tomara que ele venha amanhã de novo!
+[26] ...Cof, cof! Hum, disgulbe, esdou gribada.|Bas sou brofissional e breciso disfarçar, bra dinguém berceber quando esdou do ar.|Vou boubar a voz agora.|A gente se fala. Aqui foi a Buena!
+[27] Oi! Foi você quem acertou o quiz da recepção e ganhou o Cartão de Rádio, não foi?|Adivinha? Fui eu que fiz as perguntas! ...Eram fáceis demais para você?|Bom, vamos conversar de novo!
+[28] Fico muito feliz de ver mais gente participando do meu programa.|Mas, quando a senha foi PIKACHU, foi... hã... ufa... demais.|O povo do Fã-Clube veio em peso, gritando “PIKACHU!” sem parar.|Eles faziam um barulhão.|Quem ligou o rádio naquela hora deve ter levado um susto!|Bom, de volta ao trabalho! Vamos conversar de novo!
+[29] Adivinha? O Diretor da Torre de Rádio adora TV!|Há um tempo, um programa de moda na TV disse que terno marrom estava em alta.|Agora ele só usa terno marrom.|Mas é segredo que o nosso Diretor é fã de TV. Se encontrar com ele, nem pense em comentar!|Ah! Ele já vem vindo! Até! Ouça o meu programa!
+[30] Me conta.|Quando é que você relaxa mais? Para mim, é no estúdio, logo depois do programa, com uma boa xícara de chá.|É tão gostoso que vai me dando sono...|...... ...... ......|...... ...... ......Zzz|Opa, cochilei só de pensar! Que, hã... vergonha!|Por favor, esqueça isso! Até!
+[31] Me conta, qual foi o primeiro Pokémon que você pegou?|...Ah, é?|Já vi muitos Pokémon por aí, mas nunca peguei nenhum.|Um dia eu devia tentar.|Sabia que o primeiro Pokémon da Mary foi um DROWZEE? Não tem nada a ver com ela, né?|Só que o DROWZEE fazia ela dormir no trabalho, então ela o trocou com um fã por um MEOWTH.|Vamos falar de Pokémon de novo! Tchauzinho!
+[32] Sabia...? O Ben ficou horas ao telefone com o pessoal da rádio, falando de qual música Pokémon tocar em cada dia da semana.|No fim, o gosto do Ben meio que se impôs.|Eles aguentaram por um bom tempo a empolgação toda do Ben.|Disseram que até gostaram! Vamos conversar de novo!
+[33] Logo vou fazer compras com a Mary. Tomara que a Loja de Departamentos de Goldenrod esteja em promoção...|Ah, quem sabe você também vai com a gente! Até mais!
+[34,35] Adivinha? Todo mundo da Torre de Rádio vai fazer uma viagem da empresa à Torre de Rádio de Lavender.|Gastar as férias em outra Torre de Rádio?|Eu preferia mil vezes ir à praia!|{P}, divirta-se na sua jornada por nós dois!|Tchauzinho!
+[36] Ei, você não está visitando um monte de lugares para ajudar o Professor Elm?|Que legal. Sério, que inveja.|Se um dia eu tirasse férias, sairia viajando por aí, sem rumo.|Ah, não! Preciso voltar ao trabalho! A gente se fala!

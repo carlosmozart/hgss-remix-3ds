@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 1ae0192c20
+Reese
+
+[1] 4fa8983ab7
+Hoje eu não estava no meu melhor dia,\nsó isso!\rA gente devia trocar números de\ntelefone, aí dá para batalhar\fde novo!{YESNO 0}
+
+[2] 1f5325db56
+Da próxima vez, vou estar muito mais\nforte, prometo!
+
+[3] 0ea48cd44a
+Vai só vencer e sair correndo?\nQue golpe baixo!
+
+[4] 4fa8983ab7
+Hoje eu não estava no meu melhor dia,\nsó isso!\rA gente devia trocar números de\ntelefone, aí dá para batalhar\fde novo!{YESNO 0}
+
+[5] 92d6dc3661
+Veio buscar a Pedra Crepúsculo?\nÉ esta aqui…\rNada de vergonha! Isto está ficando\nmeio sem graça, então pegue logo!\r
+
+[6] 08b76f3132
+Ei, ei… Eu dou tanto medo assim?\rVocê sabe que eu sei que você está na\nCiclovia, né?\rSe veio até aqui, podia pelo menos\nfalar pessoalmente!
+
+[7] 8d74acc4d0
+Bua, ha, ha, ha! O meu {STRVAR_1 0, 10, 0}\nficou tão mais forte. Você ficaria de\fqueixo caído!\rOutro dia, a gente derrubou um\n{STRVAR_1 0, 11, 0} em cheio… BUM! Assim mesmo!\rAgora nada assusta a gente… desde que\no nível seja baixo!
+
+[8] 8a5e11b70d
+O meu {STRVAR_1 0, 10, 0} ficou bem mais forte,\nmas mesmo assim deixamos um {STRVAR_1 0, 11, 0}\fselvagem fugir!\rQuê, acha que ele escapou da gente?\nNada disso! A gente DEIXOU ele fugir!
+
+[9] 9c29d2ff55
+Outro dia, achamos um {STRVAR_1 0, 11, 0}\nselvagem na beira da estrada!\rEle pulou do nada, e o susto foi tão\ngrande que eu caí!\rSe me machuquei?\rNão, caí em cima do meu Pokémon, e ele\namorteceu a queda!
+
+[10] 8460a88478
+Uau… Nem acredito em como estou\nfortão agora.\rVou mostrar os meus golpes na\n{STRVAR_1 4, 3, 0}, então venha levar\fuma surra! Vou esperar!
+
+[11] 200748cd0c
+Qual é?! Você não disse que vinha aqui\naprender uma lição?!\rVamos! Estou esperando na\n{STRVAR_1 4, 3, 0}, então venha logo!
+
+[12] 79b059f543
+Depois que a minha gangue de\nMotoqueiros apareceu na Ciclovia, o\fclima azedou…\rPelo menos, é o que andam dizendo.\rMas a gente não faz mal a ninguém!\rSó desafia Treinadores fortes para\nbatalhas Pokémon, só isso!\rGente como você, por exemplo!
+
+[13] f4a1efb2f0
+Eu estava rodando no meio da\nnoite e achei um negócio chamado\fPedra Crepúsculo!\rVocê parece ter muito futuro, então\nquero lhe dar a pedra.\rSe quiser, vou esperar\nna {STRVAR_1 4, 3, 0}.
+
+[14] 5bfe1415bc
+Sabe, tive um trabalhão para guardar\nesta Pedra Crepúsculo para você, e\fvocê nem quer!\rEstou na {STRVAR_1 4, 3, 0}, então\nvenha quando quiser. Não… Venha agora!

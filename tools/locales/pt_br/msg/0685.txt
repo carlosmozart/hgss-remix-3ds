@@ -1,0 +1,70 @@
+#! nomes dialogo tela=76
+
+[0] 6c6b1b2b3e
+Chad
+
+[1] 28d8b53d82
+Hã? Isso aí é uma Pokédex?\nVocê conhece o Professor Oak?\rHã? Conhece? Que demais!\rO meu sonho é ser pesquisador Pokémon,\ncomo o Professor Oak.\rPor favor, você me dá o seu número\nde telefone?\rA gente devia conversar sobre o\nProfessor Oak.\rCom certeza vai ser muito divertido!{YESNO 0}
+
+[2] 105da58c5b
+Você ouve o Conversa Pokémon do\nProfessor Oak, né?
+
+[3] 7452d9ec2b
+Ah… Eu queria ter a chance de conhecer\no Professor Oak…
+
+[4] 949f555090
+Por favor, você me dá o seu número\nde telefone?\rA gente devia conversar sobre o\nProfessor Oak.\fVai ser muito divertido!{YESNO 0}
+
+[5] caeaebd97c
+Hã? Espere, você não está por perto?\nGosta tanto assim de telefone?
+
+[6] 370a5b3196
+Comecei há pouco a observar\n{STRVAR_1 0, 10, 0} selvagens.\rTenho aprendido muita coisa nova com as\nminhas observações.\rEu queria logo ser pesquisador\nPokémon, como o Professor Oak.\rAté mais!
+
+[7] 49dcca8158
+Ah, sim, faz um tempo consegui\nnocautear um {STRVAR_1 0, 11, 0} selvagem.\rBom, com o tanto que estudo Pokémon\ntodo dia, era inevitável.\rAté mais!
+
+[8] 8a2ff7bfb1
+Ah, sim, por pouco não peguei um\n{STRVAR_1 0, 11, 0} selvagem, mas ele fugiu.\rFaz tanto tempo que quero observar um\n{STRVAR_1 0, 11, 0}. Puxa…\rAté mais!\n
+
+[9] bd015c769d
+Você conhece o Blue?\rÉ neto do Professor Oak e ex-Campeão\nda Liga Pokémon! Um Treinador Pokémon\ffora de série!\rAté mais!
+
+[10] 60438883b0
+O Professor Oak tem uma neta\nchamada Daisy.\rQuando ela está por perto, até o\nPokémon mais feroz se acalma.\rAté mais!
+
+[11] db40147443
+Todo mundo anda falando do\nProfessor Elm.\rEle já foi assistente do grande\nProfessor Oak!\rQue demais! Que inveja!\rAté mais!
+
+[12] cff44b219e
+O sonho do Professor Oak é montar uma\nPokédex completa.\rQue inveja de você, que participa\ndesse projeto…\rAté mais!
+
+[13] 1a5d8d9fb3
+Conhece o Kurt, o artesão de\nPoké Bolas?\rEle e o Professor Oak se conhecem há\nmuito tempo. Acho que gente incrível\fatrai gente incrível!\rAté mais!
+
+[14] 80487dd9f2
+A Liga Pokémon é o grande ponto de\nencontro de todos os Treinadores que\fsonham em ser Campeões.\rO Professor Oak é conselheiro da sede\nda Liga Pokémon.\rEle é mesmo um grande homem.\rAté mais!
+
+[15] e540486e35
+O Conversa Pokémon do Professor Oak é\num programa de rádio popular, né?\rSabia que, no começo, ele ia recusar\no programa?\rMas a energia e a insistência da Mary\no convenceram. Então temos que\fagradecer à Mary!\rAté mais!
+
+[16] 49b8d99fec
+Há muito tempo, o Professor Oak\nfoi Treinador.\rMas, mais do que batalhar, ele achava\ninteressantes os próprios Pokémon.\rEntão largou os treinos para se dedicar\nà pesquisa.\rAté mais!
+
+[17] 3f5a1c1f78
+O Professor Oak tem uma neta\nchamada Daisy.\rTodo dia, ela toma chá por uma hora, a\npartir das três da tarde.\rEu queria tomar chá com ela e\nconversar sobre o Professor Oak.\rAté mais!
+
+[18] eb6abeffde
+Sabia? O Professor Oak viajou pelo\nmundo todo quando era jovem.\rNas viagens, deve ter aprendido sobre\nos Pokémon naturalmente.\rQue inveja… Eu também queria viajar\ne aprender…\rAté mais!
+
+[19] eb6abeffde
+Sabia? O Professor Oak viajou pelo\nmundo todo quando era jovem.\rNas viagens, deve ter aprendido sobre\nos Pokémon naturalmente.\rQue inveja… Eu também queria viajar\ne aprender…\rAté mais!
+
+[20] ac30ca0a79
+Quer batalhar?\rTenho que batalhar de vez em quando\npara não enferrujar.\rVou estar na {STRVAR_1 4, 3, 0}!
+
+[21] ef29b9da0d
+Você se lembra da nossa batalha?\rO lugar é a {STRVAR_1 4, 3, 0}. Venha\nlogo, estou esperando.
+
+[22] cb093e0688
+Vou estudar tudo sobre Pokémon\npara o Professor Oak me aceitar\fcomo assistente!

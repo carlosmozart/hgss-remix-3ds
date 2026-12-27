@@ -1,0 +1,49 @@
+#! nomes dialogo tela=76
+
+[0] c3de411391
+Gina
+
+[1] df5ad4dbaa
+Sempre que vejo alguém que treina bem,\ndá vontade de torcer.\rQuando saio para passear, às vezes\npego uns itens.\rSe eu achar alguma coisa, pode ficar\ncom ela!\rQuer me dar o seu número?\nLigo sempre que tiver algo.{YESNO 0}
+
+[2] 85ef70d965
+Ligo assim que tiver alguma coisa!
+
+[3] ea28e755d5
+Sério? Bom, vou torcer por você\nmesmo assim!
+
+[4] 125cd2e7e8
+Se eu achar um item, ele é seu! Quer\nme dar o seu número?{YESNO 0}
+
+[5] 90a9d55873
+Até que enfim! Acho que isto vai deixar\nvocê feliz.\r
+
+[6] 390c80644e
+Você deve gostar mesmo de telefonar,\npara ligar estando aqui do lado!
+
+[7] e08530e35c
+O meu {STRVAR_1 0, 10, 0} e eu estamos cada vez\nmais em sintonia.\rEnfrentamos um {STRVAR_1 0, 11, 0} selvagem e\nconseguimos vencer uma luta apertada.\fEstamos pegando o ritmo!\rTchau! Vamos conversar de novo!
+
+[8] 47cd3813ae
+O meu {STRVAR_1 0, 10, 0} e eu estamos cada vez\nmais em sintonia.\rMas quer saber?\rAinda não peguei um {STRVAR_1 0, 11, 0}. Já\nestá passando do ponto de frustrante…\rTchau! Vamos conversar de novo!
+
+[9] e12976cb76
+Quer treinar comigo de novo um dia?\rVou esperar na {STRVAR_1 4, 3, 0}…\rDa próxima vez, pode pegar um pouco\nmais leve?
+
+[10] 220e6fab8d
+Você ainda demora?\nNão esqueça, {STRVAR_1 4, 3, 0}!
+
+[11] 220e6fab8d
+Você ainda demora?\nNão esqueça, {STRVAR_1 4, 3, 0}!
+
+[12] d158fdf0c5
+Desculpe, ainda não achei nada de útil…\nPrometo que, se achar alguma coisa,\fé sua!
+
+[13] 301573902c
+Hoje peguei uma coisa legal. Quero que\nfique com você, por isso liguei!\rVocê vem buscar, né?\nEstou na {STRVAR_1 4, 3, 0}.
+
+[14] 75ace1ccc5
+Não aguento mais esperar para lhe dar\no meu presente!\rCorra para a {STRVAR_1 4, 3, 0}!
+
+[15] e15608577b
+Ficou sabendo da Equipe Rocket?\rEles tomaram a Torre de Rádio\nde Goldenrod.\rSerá que as pessoas lá dentro\nestão bem?

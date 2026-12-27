@@ -1,0 +1,34 @@
+#! nomes dialogo tela=76
+
+[0] cb1da6d9fd
+Arnie
+
+[1] 174ea095b0
+Você troca números de telefone\ncomigo… Não troca?{YESNO 0}
+
+[2] 7dfdc311f4
+Se me der vontade de batalhar de novo,\nligo com certeza!
+
+[3] 0704403eed
+Entendi… Que pena. Bom, se resolver\nbatalhar comigo de novo, é só chamar!
+
+[4] e9d4f94293
+Resolveu trocar números de\ntelefone, afinal?{YESNO 0}
+
+[5] 1c9ba600d8
+É, dá para ouvir você muito bem! Esta\nárea é a céu aberto, então o sinal aqui\fé ótimo!
+
+[6] 9db4ef4824
+Estou sempre com o meu {STRVAR_1 0, 10, 0}! Ele\né tão fofo! Eu adoro!\rMudando de assunto, vi um {STRVAR_1 0, 11, 0}\npela primeira vez. Na verdade, foi fácil\fde vencer.\rVamos conversar de novo, tá?
+
+[7] 003702bfc5
+Estou sempre com o meu {STRVAR_1 0, 10, 0}! Ele\né tão fofo! Eu adoro!\rEu queria saber: por acaso você tem\num {STRVAR_1 0, 11, 0}?\rNão consigo pegar nenhum. Qual será o\nponto fraco dele?\rVamos conversar de novo, tá?
+
+[8] 09f51f9a0a
+Ei, vamos pôr os nossos Pokémon\npara batalhar!\rEstou na {STRVAR_1 4, 3, 0}, então\navise quando chegar!\rNo Mapa da Cidade do Pokégear, você\npode tocar na {STRVAR_1 4, 3, 0}, e um\f“!” aparece para você não esquecer\fo lugar!
+
+[9] 6019459eb5
+Vamos batalhar. Vou esperar você\nna {STRVAR_1 4, 3, 0}!\rSe não souber onde fica, veja no Mapa\nda Cidade do Pokégear!
+
+[10] 45d07681e3
+Por Pokémon do tipo Inseto, vou a\nqualquer lugar!\rBom, digo isso, mas estou sempre na\nRota 35.\rÉ que tem um lago aqui perto, muito\nmato e, o melhor de tudo, são só 28\fpassos até o Parque Nacional.\fÉ um lugar ótimo!

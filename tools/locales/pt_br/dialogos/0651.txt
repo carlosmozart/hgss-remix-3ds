@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Blaine
+[1] Hã? Não estou ouvindo bem. A ligação deve estar ruim.|Tente ligar de outro lugar!
+[2] Alô... Ah, oi, algum problema? Não precisa se preocupar comigo. Como vai você?|
+[3] Já visitou todos os Ginásios? Ainda há Líderes que você não enfrentou, não há?
+[4] Terça, perto do meio-dia, não faço nada. Quando tiver um tempo, ligue para mim nesse horário.
+[5] Uoooh!|Você ligou bem na hora! Quer batalhar comigo de novo? Vamos lá, o que me diz?
+[6] Uoooh!|Valeu! Espero você no Dojo de Luta, em Saffron.
+[7] Uoooh! Que frieza!
+[8] Olhe, fico feliz que queira me enfrentar de novo, mas você já não marcou com outra pessoa?
+[9] Uoooh! Espero você no Dojo de Luta, em Saffron.
+[10] Ei, aqui é o Blaine. Tudo bem?|
+[11] A gente marcou uma batalha no Dojo de Luta, em Saffron, certo? Estou esperando você!
+[12] Sabe, mesmo quem perde o Ginásio, se empilhar pedra por pedra, um pouco todo dia, cedo ou tarde ergue outro muito bom no lugar!|Construir um novo Ginásio virou a missão da minha vida.
+[13] Fico grato por tantos Treinadores virem a um Ginásio caseiro como o meu...|Agradeço a você também, por ter vindo de tão longe só para me enfrentar!
+[14] Ando gostando muito das Ilhas Seafoam. O problema é na hora das compras: aqui não tem loja nenhuma...

@@ -1,0 +1,3 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+[0] Transmissão Misteriosa
+[1] ---

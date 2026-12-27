@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Gina
+[1] Sempre que vejo alguém que treina bem, dá vontade de torcer.|Quando saio para passear, às vezes pego uns itens.|Se eu achar alguma coisa, pode ficar com ela!|Quer me dar o seu número? Ligo sempre que tiver algo.
+[2] Ligo assim que tiver alguma coisa!
+[3] Sério? Bom, vou torcer por você mesmo assim!
+[4] Se eu achar um item, ele é seu! Quer me dar o seu número?
+[5] Até que enfim! Acho que isto vai deixar você feliz.
+[6] Você deve gostar mesmo de telefonar, para ligar estando aqui do lado!
+[7] O meu {V0, 10, 0} e eu estamos cada vez mais em sintonia.|Enfrentamos um {V0, 11, 0} selvagem e conseguimos vencer uma luta apertada. Estamos pegando o ritmo!|Tchau! Vamos conversar de novo!
+[8] O meu {V0, 10, 0} e eu estamos cada vez mais em sintonia.|Mas quer saber?|Ainda não peguei um {V0, 11, 0}. Já está passando do ponto de frustrante...|Tchau! Vamos conversar de novo!
+[9] Quer treinar comigo de novo um dia?|Vou esperar na {V4, 3, 0}...|Da próxima vez, pode pegar um pouco mais leve?
+[10,11] Você ainda demora? Não esqueça, {V4, 3, 0}!
+[12] Desculpe, ainda não achei nada de útil... Prometo que, se achar alguma coisa, é sua!
+[13] Hoje peguei uma coisa legal. Quero que fique com você, por isso liguei!|Você vem buscar, né? Estou na {V4, 3, 0}.
+[14] Não aguento mais esperar para lhe dar o meu presente!|Corra para a {V4, 3, 0}!
+[15] Ficou sabendo da Equipe Rocket?|Eles tomaram a Torre de Rádio de Goldenrod.|Será que as pessoas lá dentro estão bem?

@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] d3eecef0b5
+Krise
+
+[1] 2bfcf08015
+Você… Você me acha legal, né?\rEntão, que tal trocar números\nde telefone?{YESNO 0}
+
+[2] 93ca34adc1
+Não se preocupe, pode me ligar\nquando quiser!
+
+[3] 26fcec7cc5
+Ah, entendi… Talvez eu esteja\npensando demais…
+
+[4] 1f798dd713
+Eu sabia!\nSabia que você me acharia legal!\rEntão, vamos trocar números de\ntelefone agora?{YESNO 0}
+
+[5] a43d99429c
+Você deve ter muita vergonha. Se\nestá por perto, pode vir falar comigo\fpessoalmente. Não tem problema.
+
+[6] 7c87c76232
+O meu precioso {STRVAR_1 0, 10, 0} está ótimo.\rDe qual Pokémon você gosta mais? Devia\nme mostrar um dia.
+
+[7] 0fcd7722a5
+Ei, escute só! Ontem a gente lutava com\num {STRVAR_1 0, 11, 0} selvagem.\rUsei uma Poção sem pensar, na hora\nerrada, e parecia que íamos perder.\rO meu Pokémon se esforçou tanto.\nEu queria muito vencer, sabe?\rBom, acho que essas coisas acontecem.
+
+[8] 26d9a22e3c
+Você guarda nas Caixas do PC todos os\nPokémon que captura?\rEu costumo soltar todos…\rIsso me lembra: outro dia soltei\num {STRVAR_1 0, 11, 0}…\rÉ meio que um desperdício, né?
+
+[9] e8261d94cb
+Ei, o que acha de batalhar comigo\nde novo?\rEstou no {STRVAR_1 4, 3, 0} agora.\rVenha para cá!
+
+[10] 17e27f444a
+Alô? Lembra da sua promessa?\rA gente tem que batalhar logo!\nVou estar no {STRVAR_1 4, 3, 0}.
+
+[11] 68748b0747
+Vir de minissaia ao Parque não foi uma\nideia muito boa, né…?\rÉ que estas folhas não param de\narranhar as minhas pernas…

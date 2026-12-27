@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 96a04bd812
+Parry
+
+[1] 7902685330
+Puxa, que ataque o seu! Foi demais!\nA gente devia se encontrar de novo!\rQue tal me dar o seu número?{YESNO 0}
+
+[2] 2d087f0f24
+Ligo quando der vontade de batalhar!
+
+[3] ebc9ac9c29
+Não? Tudo bem. Um não bem dito é fácil\nde aceitar!\rVou estar aqui quando quiser\na revanche.
+
+[4] 65aeccec30
+Então quer registrar o meu número\npara uma revanche, hein?{YESNO 0}
+
+[5] b02f5a4a8f
+Bom, você é mesmo especial.\rAh, se eu tivesse começado a treinar\nPokémon um pouco mais jovem…\rQuero que se esforce e vença por nós\ndois. Então fique com isto, tá?\r
+
+[6] 3258fde76a
+Hum? Isso aí no fundo é um rio?\nVocê está por perto!
+
+[7] f6852b40b6
+Nada se compara ao meu {STRVAR_1 0, 10, 0}\nagora.\rÉ, a gente nocauteou um {STRVAR_1 0, 11, 0}\nselvagem!\rAté que foi bom, mas eu queria mesmo\nera pegá-lo…\rBom, me ligue de novo!
+
+[8] 98e2b846a5
+Nada se compara ao meu {STRVAR_1 0, 10, 0}\nagora.\rE ontem avistamos um {STRVAR_1 0, 11, 0}\nselvagem.\rA gente discutia se ia pegá-lo ou só\nganhar experiência na batalha.\rAí apareceu outro sujeito e o pegou! Vê\nse pode!\rBom, me ligue de novo!
+
+[9] e52cc4a66e
+Você está pensando que gostaria de me\nenfrentar. Acertei ou não?\rIsso! A gente se encontra\nna {STRVAR_1 4, 3, 0}!
+
+[10] c27d762513
+Você ainda não chegou\nà {STRVAR_1 4, 3, 0}?\rEsperar aqui não é problema, mas eu\nqueria muito batalhar!
+
+[11] 059d499086
+Você vai batalhar comigo de novo, né?

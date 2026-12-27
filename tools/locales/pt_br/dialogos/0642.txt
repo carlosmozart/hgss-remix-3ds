@@ -1,0 +1,4 @@
+#! nomes dialogo tela=76
+[0] ~Bicicletaria
+[1,2] {P}... é você?|Você é demais, sabia?
+[3] Ah, oi, aqui é da Bicicletaria! Tenho vendido um monte de Bicicletas!|É porque você anda por aí com ela, fazendo propaganda para mim!|Eu estava pensando em como agradecer e resolvi lhe dar de vez a Bicicleta que você está usando.|É sua! Muito obrigado!

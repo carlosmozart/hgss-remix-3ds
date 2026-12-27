@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] e415917ca3
+Kyler
+
+[1] 670b83960a
+Um dia eu queria ter outra batalha\nPokémon com você. Vamos trocar\fnúmeros de telefone?{YESNO 0}
+
+[2] 54c748f21d
+Ei! Valeu!
+
+[3] da3af648ff
+Ei! Fazer o quê!
+
+[4] 670b83960a
+Um dia eu queria ter outra batalha\nPokémon com você. Vamos trocar\fnúmeros de telefone?{YESNO 0}
+
+[5] 87c25fd703
+Mesmo você estando perto, pelo\ntelefone parece longe.\rSem vergonha. Por que não vem falar\ncomigo pessoalmente?
+
+[6] 10e1768c78
+Tem gente por aí que diz: “Pokémon\ncapturado não precisa mais de isca.”\fMas eu sou diferente.\rO meu {STRVAR_1 0, 10, 0} faz um\nótimo trabalho.\rEntão dou coisas gostosas para ele\ncomer, escovo, faço carinho, mostro\fafeto e cuido muito bem dele!
+
+[7] 87d44aa0a7
+Ontem fui pescar e nocauteei\num {STRVAR_1 0, 11, 0}!\rSei que, se eu for às montanhas, à\nfloresta, ao campo, às cavernas ou a\fqualquer lugar assim, posso achar todo\ftipo de Pokémon.\rMas é que eu gosto mesmo é de Pokémon\ncomo o {STRVAR_1 0, 11, 0}, sabe…
+
+[8] b7b95f7541
+O maior Pokémon é sempre aquele que\nvocê quase pegou, sabe?\rOutro dia mesmo, eu quase peguei um\n{STRVAR_1 0, 11, 0}, mas ele fugiu!\fQue decepção!\rNa pesca, nada de arrependimentos!\nPesque com toda a força! Ei! Lute!
+
+[9] 3363306f61
+Estou me cansando de pescar. Prefiro\numa batalha Pokémon com você!\rEi!\nEstou esperando na {STRVAR_1 4, 3, 0}.
+
+[10] 770fa59e89
+Alô? A gente combinou de batalhar na\n{STRVAR_1 4, 3, 0}, certo? Ei! Venha\flogo para cá.
+
+[11] 07019f4f35
+A graça da pesca é que você nunca sabe\no que vai pegar até tirar da água.\rUm dia, quem sabe, eu puxo a vara e\ntem um Pokémon lendário na outra ponta\fda linha…\rAté parece. A chance de isso acontecer\né praticamente zero.\rPor exemplo, o RAIKOU e os outros,\nque vivem saltando por aí… Vai que o pé\fdeles escorrega e eles caem no mar…\rO que você acha, será que eu pego um\nRAIKOU pescando, sem querer?\r…Que bobagem, né?

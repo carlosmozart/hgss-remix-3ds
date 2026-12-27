@@ -1,0 +1,73 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+
+[0] 93fc6618bc
+Aquela Cidade, Aquela Gente
+
+[1] 35c412e780
+Locutor
+
+[2] 46c24843e5
+Os três melhores de cada cidade!\nÉ o Aquela Cidade, Aquela Gente!
+
+[3] 9134ec49ba
+Aquela cidade, esta cidade, juntando\ntodo mundo, é o Canal da Cidade!
+
+[4] fdf6fbbbd5
+E agora, os 3 mais de New Bark!\nO número três é… Tchã-ram!\nO vento que sopra pela cidade!\nComo os moradores sabem, um vento forte\ncostuma atravessar a cidade de repente.\nEm seguida, o número dois é… Tchã-ram!\nOs cata-ventos!\nEspalhados pela cidade, eles nos ajudam\na prever quando o vento vai soprar.\nE o número um é… Tchã-ram!\nO Laboratório do Professor Elm!\nO Professor Elm faz uma grande pesquisa\nsobre os Pokémon como companheiros.\nPor isso, o Laboratório dele é o nosso\nesplêndido número um!
+
+[5] 110c770e6c
+E agora, os 3 mais de Cherrygrove!\nO número três é… Tchã-ram!\nO som das ondas!\nO som das ondas da praia a oeste faz bem\na todo mundo, não faz?\nEm seguida, o número dois é… Tchã-ram!\nOs canteirinhos de flores!\nHá muitos deles espalhados por aqui, e\neles deixam a cidade ainda mais bonita.\nE o número um é… Tchã-ram!\nO Senhor Guia!\nQuando um viajante chega pela primeira\nvez, o Senhor Guia mostra a cidade e\ndá uma mão. Por isso, ele é o nosso\nesplêndido número um!
+
+[6] c8980958ab
+E agora, os 3 mais de Violet!\nO número três é… Tchã-ram!\nA ponte em arco!\nEla cruza o rio que corta a cidade e\né tão redonda que lembra um tambor\naos moradores.\nEm seguida, o número dois é… Tchã-ram!\nO elegante Centro Pokémon!\nPintado em cores naturais, ele combina\ncom a bela paisagem em vez de destoar\ndela. Muito elegante!\nE o número um é… Tchã-ram!\nA Torre Sprout!\nSempre balançando devagar, é onde\ntreinam os Treinadores que miram o topo!\nEla é rigorosa, e por isso é querida. É o\nnosso esplêndido número um!
+
+[7] 6c8a3ec059
+E agora, os 3 mais de Azalea!\nO número três é… Tchã-ram!\nO carvão do FARFETCH’D!\nEsta cidade é famosa pelo carvão que os\nFARFETCH’D fazem com o material que eles\nmesmos juntam.\nEm seguida, o número dois é… Tchã-ram!\nO Poço dos SLOWPOKE!\nTambém chamado de Poço da Chuva, é um\npasseio muito querido.\nE o número um é… Tchã-ram!\nO Kurt!\nEle é um talentoso artesão de Poké\nBolas, que usa técnicas de antigamente.\nUm grande mestre, e por isso é o nosso\nesplêndido número um!
+
+[8] 89c3ddf823
+E agora, os 3 mais de Goldenrod!\nO número três é… Tchã-ram!\nO dono da Loja de Moda!\nO senhor que cuida da loja no túnel é\ndurão por fora, mas tem um coração de\nmenininha. É gente muito boa.\nEm seguida, o número dois é… Tchã-ram!\nO Terminal Global!\nLá você troca Pokémon com gente do\nmundo inteiro. Já era de esperar que\nfizesse sucesso.\nE o número um é… Tchã-ram!\nA Torre de Rádio!\nEla leva informação a toda Johto e é a\natração mais brilhante de todas. E é dela\nque vem este programa. Por isso, é o\nnosso esplêndido número um!
+
+[9] dc2b430c4d
+E agora, os 3 mais de Olivine!\nO número três é… Tchã-ram!\nO Café Olivine!\nEste café perto do mar é famoso na\ncidade pela boa comida. Tudo no cardápio\né uma delícia!\nEm seguida, o número dois é… Tchã-ram!\nO Navio Rápido S.S. Aqua!\nMovido a jato de água, ele é uma mão\nna roda para quem viaja entre Johto\ne Kanto!\nE o número um é… Tchã-ram!\nO Farol!\nSímbolo brilhante de Olivine, ele ilumina o\ncaminho dos navios no mar. Por isso, é o\nnosso esplêndido número um!
+
+[10] 0b335d4fce
+E agora, os 3 mais de Ecruteak!\nO número três é… Tchã-ram!\nA Torre Queimada!\nO grande buraco aberto pelo fogo lembra\na sua longa e triste história.\nMesmo assim, ela ainda atrai curiosos.\nEm seguida, o número dois é… Tchã-ram!\nO Teatro de Dança de Ecruteak!\nDele sempre sai uma música elegante, e os\nturistas o adoram. É tanto charme que dá\nvontade de dançar!\nE o número um é… Tchã-ram!\nA Trilha do Sino!\nPor algum motivo, o caminho até a Torre\ndo Sino tem sempre cores de outono.\nQue visão magnífica! Nem todos podem\nentrar, mas ela é muito querida.\nÉ o nosso esplêndido número um!
+
+[11] 86d6c78ba5
+E agora, os 3 mais de Cianwood!\nO número três é… Tchã-ram!\nA Farmácia!\nEsta farmácia funciona há 500 anos,\ndá para acreditar? São 500 anos no\nmesmo ramo!\nEm seguida, o número dois é… Tchã-ram!\nPegar KRABBY na praia!\nQuando você quebra pedras na praia, às\nvezes aparecem KRABBY. Aí, muita gente\ntenta pegá-los.\nE o número um é… Tchã-ram!\nA Moça Guia!\nCom a sua fala ritmada, ela mostra o\ncaminho que leva à Zona de Safári.\nOs moradores a adoram, e por isso ela é o\nnosso esplêndido número um!
+
+[12] eb9897c3ff
+E agora, os 3 mais de Mahogany!\nO número três é… Tchã-ram!\nAs torres de vigia contra incêndios!\nA cidade aprendeu com o incêndio da\nvizinha Ecruteak e construiu estas\ntorres, que ficaram em terceiro na\nnossa lista!\nEm seguida, o número dois é… Tchã-ram!\nO famoso RageCandyBar!\nQue lembrancinha esperta!\nNão sabemos se é gostoso, mas, sem\nsaber por quê, compramos um! É o poder\ndo RageCandyBar!\nE o número um é… Tchã-ram!\nA estranha loja de lembranças!\nEla não vende nada de especial.\nEntão por que tantos clientes de roupa\npreta entram e saem o dia todo? A nossa\nrádio recebeu uma misteriosa enxurrada\nde votos nela. É o nosso esplêndido\nnúmero um!
+
+[13] 4ef83e1ec8
+E agora, os 3 mais de Blackthorn!\nO número três é… Tchã-ram!\nA Toca do Dragão!\nAchei que seria bem mais chique…\nÉ proibida para a maioria. Só entra quem\ntem um convite especial…\nEm seguida, o número dois é… Tchã-ram!\nA Trilha de Gelo!\nPerto da cidade fica a entrada da Trilha\nde Gelo, de onde sempre sopra um vento\nfresco. É gostoso passar um tempo ali,\npor isso faz tanto sucesso!\nE o número um é… Tchã-ram!\nA Casa do Apagador e do Tutor de Golpes!\nÉ ótima para os Treinadores que gostam\nde ensinar golpes novos aos Pokémon e\nfazê-los esquecer os antigos. É o nosso\nesplêndido número um!
+
+[14] 6748d9d09a
+E agora, os 3 mais de Pallet!\nO número três é… Tchã-ram!\nA casa do Red!\nO Red está em uma jornada e faz tempo\nque não volta, mas a casa dele é o\nnosso número três! Por onde será que\nele anda…\nEm seguida, o número dois é… Tchã-ram!\nA casa do Blue!\nO Treinador Blue é muito habilidoso.\nDizem que não fica atrás do Red, e por\nisso está em segundo lugar!\nE o número um é… Tchã-ram!\nO Laboratório do Professor Oak!\nQuem fala em Pallet não pode deixar de\nfora o maior centro de pesquisa Pokémon,\no Laboratório do Professor Oak! Só podia\nser o nosso número um!
+
+[15] a4c7b8fce6
+E agora, os 3 mais de Viridian!\nO número três é… Tchã-ram!\nOs postes de luz!\nEm geral, ninguém repara neles. Mas,\nquando anoitece nesta cidade pequena,\neles se acendem e dão um ar bonito\nàs ruas.\nEm seguida, o número dois é… Tchã-ram!\nO Ginásio de Viridian!\nO truque deste Ginásio são quatro\ntipos de neon que iluminam o chão com um\nbelo brilho.\nE o número um é… Tchã-ram!\nA Casa dos Treinadores!\nÉ a novidade de Viridian que está\nchamando a atenção.\nLá você enfrenta Treinadores com quem\nse conectou pelo Pokéwalker. É o nosso\nesplêndido número um!
+
+[16] 136d065641
+E agora, os 3 mais de Pewter!\nO número três é… Tchã-ram!\nO enorme canteiro de flores!\nA beleza das flores aquece o coração de\ntodos os moradores.\nEm seguida, o número dois é… Tchã-ram!\nO vovô viajante!\nÀs vezes ele acha coisas estranhas nas\nsuas jornadas. Este vovô que adora\nviajar ficou com o nosso segundo lugar!\nE o número um é… Tchã-ram!\nO Museu de Ciências!\nEste museu tão querido sabe como\nrestaurar Fósseis antigos. Por isso, é o\nnosso número um! Parabéns!
+
+[17] 6d87afc061
+E agora, os 3 mais de Cerulean!\nO número três é… Tchã-ram!\nA Loja de Bicicletas!\nEla ficou em terceiro, mas corre o boato\nde que vai virar uma loja de boias.\nSerá verdade?\nEm seguida, o número dois é… Tchã-ram!\nA Ponte Nugget!\nJunto com o cabo mais adiante, é um lugar\nmuito querido dos casais.\nE o número um é… Tchã-ram!\nA Caverna Cerulean!\nSó entra quem derrotou todos os Ginásios\nde Kanto! Por isso todo mundo morre de\nvontade de entrar. É o nosso esplêndido\nnúmero um!
+
+[18] 371629692a
+E agora, os 3 mais de Lavender!\nO número três é… Tchã-ram!\nO Avaliador de Nomes!\nEste senhor, que dá nomes ainda melhores\naos nossos queridos Pokémon, conquistou\no terceiro lugar!\nEm seguida, o número dois é… Tchã-ram!\nA Torre de Rádio de Kanto!\nNão impressiona tanto quanto a de\nGoldenrod, mas tem o seu valor. Não é à\ntoa que todos gostam tanto de rádio!\nE o número um é… Tchã-ram!\nA Casa das Lembranças!\nÉ para os Pokémon que viveram ao máximo\ncom os seus Treinadores de confiança.\nOuvimos os fãs de Pokémon, e ela foi a\nnúmero um, com folga!
+
+[19] 4f73f13805
+E agora, os 3 mais de Vermilion!\nO número três é… Tchã-ram!\nA área da obra!\nSó há um senhor com um MACHOP alisando\na terra. O terreno está vazio há tanto\ntempo, sem sinal de obra, que acabou\nficando famoso em Vermilion.\nEm seguida, o número dois é… Tchã-ram!\nO Portão do Cais de Vermilion!\nO portão do cais dos navios tem um piso\npor onde dá para ver o mar lá embaixo.\nE o número um é… Tchã-ram!\nO Fã-Clube Pokémon!\nClaro que ele seria o número um! E,\nquando o Presidente do fã-clube souber,\nvai falar disso até cansar os ouvidos de\ntodo mundo!
+
+[20] aa204f9908
+E agora, os 3 mais de Celadon!\nO número três é… Tchã-ram!\nO Condomínio Celadon!\nEle faz tanto sucesso que, além de ser o\nnosso número três, até a GAME FREAK se\nmudou para lá!\nEm seguida, o número dois é… Tchã-ram!\nO concurso de comilança!\nEste evento do restaurante de Celadon é\ntão querido que vem gente até da região\nde Sinnoh para competir!\nE o número um é… Tchã-ram!\nA Loja de Departamentos de Celadon!\nDos mais velhos aos mais jovens, a\nloja é o centro da vida social. Com uma\navalanche de votos, é a número um!
+
+[21] 61e078c989
+E agora, os 3 mais de Fuchsia!\nO número três é… Tchã-ram!\nO Ginásio de Fuchsia!\nO antigo Líder, o Koga, entrou para a\nElite dos Quatro e deixou o Ginásio com a\nfilha, a Janine. A dedicação dela parece\nter rendido votos.\nEm seguida, o número dois é… Tchã-ram!\nO Pal Park!\nOh, que surpresa!\nEu tinha certeza de que seria o número\num, mas o Pal Park ficou em segundo.\nE quem ficou em primeiro?\nTchã-ram!\nO trio de AIPOM!\nEntendi! Parece que todo mundo ama os\ntrês AIPOM de estimação do Guarda do\nPal Park!
+
+[22] 75707d0fc6
+E agora, os 3 mais de Cinnabar!\nO número três é… Tchã-ram!\nO vulcão!\nDesde o dia em que a erupção\nvarreu a cidade, a boca do vulcão\ncontinua aberta.\nEm seguida, o número dois é… Tchã-ram!\n…\n…\n…Hã? Não tem número dois?\n…O quê? Também não tem número um?\nBom, faz sentido.\nQuando reconstruírem a cidade, devem\nsurgir novos lugares queridos.\nVamos ficar de olho em Cinnabar, à espera\ndo que vem por aí!
+
+[23] f5d77da0a7
+E agora, os 3 mais de Saffron!\nO número três é… Tchã-ram!\nO Sr. Psíquico!\nÉ o senhor dos poderes psíquicos que\ntodos na cidade conhecem!\nEm seguida, o número dois é… Tchã-ram!\nO Dojo de Luta!\nDizem que o dono é um Rei do Karatê. No\nDojo, os Treinadores que amam batalhas\nse reúnem para conversar.\nE o número um é… Tchã-ram!\nA Silph Co.!\nComo já se esperava, né?\nA Silph Co. cria todo tipo de invenção e\nde eletrodoméstico. É o nosso esplêndido\nnúmero um!

@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] bb601000a1
+Sabrina
+
+[1] 76a8484403
+Hã? Não ouço você muito bem. Será a\nnossa ligação?\rTente ligar de outro lugar.
+
+[2] ba4dceecb9
+Alô… Alguma novidade?\nEu estou como sempre.\r
+
+[3] 4cbe5ce9a8
+Há Líderes de Ginásio mais fortes que\neu, sabia? Assim não dá!
+
+[4] 2b084c3bef
+Acho que tenho um tempo livre aos\ndomingos, perto do meio-dia.\rPode me ligar nesse horário?
+
+[5] 3e581c9f67
+Ah, maravilha! Tenho um tempo livre\nagora mesmo.\rQuer batalhar de novo?{YESNO 0}
+
+[6] 592ff2a5c3
+Eu sabia. É bem a sua cara.\rEntão vejo você no Dojo de Luta,\nem Saffron!
+
+[7] e6a08d9bda
+Entendo…\nVocê tem o direito de recusar. Eu não\fdevia ter criado esperanças. Mas ainda\fé um pouco decepcionante…
+
+[8] 588de698bf
+Você tem mesmo tempo para\nbatalhar comigo?\rSe combinou algo com outras pessoas,\ndevia cumprir isso primeiro.
+
+[9] 534213541b
+Vou esperar no Dojo de Luta, em\nSaffron. Não esqueça!
+
+[10] 0c3cb06b89
+Sim, aqui é a Sabrina. Como vai?\r
+
+[11] f768741ee1
+Tenho quase certeza de que marcamos\num encontro no Dojo de Luta, em\fSaffron… Você esqueceu mesmo?
+
+[12] a9905d27de
+Vou contar um pouco sobre o treino de\num Psíquico.\rO poder psíquico é o poder de\ninfluenciar as pessoas.\rVocê fecha os olhos, limpa a mente\ndos pensamentos em excesso… e olha\ffixamente para o seu eu adormecido.\rÉ só isso.\rO verdadeiro Psíquico não é o que move\ncoisas com a mente.\rO segredo é controlar a própria mente.
+
+[13] 5b741de178
+Você… Você vai ficar ainda mais forte do\nque é agora, eu sei…\rVai derrotar todos os Treinadores\nà sua frente e um dia alcançar a\fglória radiante…\rEu só queria dizer isso. Até mais!
+
+[14] 302350c59d
+Você treina muito bem, com um bom\nequilíbrio entre inteligência, força\fe coração.\rMas, acima de tudo, é a força do seu\ncoração que é especial.\rO que acha de tentar de verdade, uma\nvez, estudar para ser Psíquico?\rAposto que, com esforço, você\nme superaria…

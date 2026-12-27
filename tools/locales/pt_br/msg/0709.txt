@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 0b7afc3e93
+Aiden
+
+[1] 81094be12d
+Ei! Troque números de telefone\ncomigo, meu chapa!{YESNO 0}
+
+[2] ab506d4f11
+Me ligue um dia!\nEu também ligo às vezes!\n
+
+[3] 0568d541cc
+Nem vem!
+
+[4] da4ad7cd99
+Ei, ei! Desta vez, vamos trocar os\nnossos números, meu chapa!{YESNO 0}
+
+[5] 97b224265b
+Uá, ha, ha! {STRVAR_1 3, 0, 0}! Aqui está a\nPedra Alvorada que você queria.\rTome.\r…E, agora que já tem o que veio buscar,\nCAI FORA!\r
+
+[6] 8ccc9238f4
+É perigoso falar ao telefone andando na\nCiclovia, mas às vezes não tem jeito!\rSe está por perto, vamos\nfalar pessoalmente!
+
+[7] 072b414b9c
+O meu {STRVAR_1 0, 10, 0} ficou forte\npra caramba!\rEle nocauteou um {STRVAR_1 0, 11, 0} selvagem\nem, tipo, dois segundos!\fUahahahahahahaha!\r…Quê? Acha que estou exagerando?\rCale a boca! É a mais pura verdade!
+
+[8] 8b542c4d2f
+O meu {STRVAR_1 0, 10, 0} ficou incrivelmente\nforte!\rAgora a gente pode ir pegar\num {STRVAR_1 0, 11, 0}!
+
+[9] 0f9d52d7b0
+Outro dia, encontrei um {STRVAR_1 0, 11, 0}\nselvagem na estrada.\rDe repente, ele pula! Caí da moto para\nnão bater nele!\rMas está tudo bem, mesmo com\nuns arranhões.\rTudo bem, porque eu gosto de ser legal\ncom os Pokémon selvagens!
+
+[10] 9428eeacbf
+Ei! Agora estou na {STRVAR_1 4, 3, 0}!\rNão corra, não se esconda, só venha\naqui e lute comigo!
+
+[11] 2c172afa6f
+Escute! Estou aqui, esperando na boa e\nvelha {STRVAR_1 4, 3, 0}!\rÉ hora de outra batalha, limpa e justa,\nentão não traga ninguém!\rEspere… Traga os seus Pokémon!\nSem Pokémon não dá para batalhar!
+
+[12] 815b3004d6
+Você… Você tem um Pokémon do seu\nlado, né?\rIsso… Isso é bem legal, não é?\rSe você vivesse voando pela estrada a\ntoda, como eu, não ia conseguir andar\fcom o Pokémon do lado.\rPara falar a verdade, fico com um pouco\nde inveja.
+
+[13] 5d7b8da845
+Ei! Achei uma coisa ótima!\rMostrei para alguém que entende disso.\nDisseram que é uma Pedra Alvorada.\rSe quiser, estou na {STRVAR_1 4, 3, 0},\nentão venha buscar!
+
+[14] 51dee8b6ac
+Escute! Apresse o passo e venha pegar\nesta Pedra Alvorada!\fNa {STRVAR_1 4, 3, 0}!

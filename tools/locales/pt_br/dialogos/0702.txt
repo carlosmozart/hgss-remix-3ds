@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Tim & Sue
+[1] Então, que tal trocar números de telefone?
+[2] Ligue se pensar em alguma coisa!
+[3] Hã, tudo bem. Que pena...
+[4] Resolveu trocar números de telefone?
+[5] Hum? De onde você está ligando?|Se está por perto, podia vir aqui falar pessoalmente, sabia?
+[6] Aqui é a Sue!|Como tem passado? Está treinando bem os seus Pokémon? Aqui está tudo ótimo!|O {V0, 10, 0} está se esforçando.|Você também tem um bom Pokémon. Com o tempo, vai ver que ele será um parceiro sensacional! Hi, hi!
+[7] Aqui é a Sue!|Como tem passado? Os seus Pokémon estão vencendo as batalhas?|Aqui está tudo ótimo! Até vencemos um {V0, 11, 0} selvagem.|Você também tem um bom Pokémon. Agora só falta alguém especial... Sabe do que estou falando? Hi, hi!
+[8] Aqui é a Sue!|Como tem se sentido desde a nossa última conversa? Tenho muitos Pokémon... Ah!|Alô? Aqui é o Tim! Deixe eu falar também... Uá!|Enfim, outro dia ele deixou um {V0, 11, 0} selvagem fugir!|Às vezes ele diz cada coisa estranha. Disse que não dava para me comparar com Pokémon, mas... Ah!|Alô! Aqui é o Tim! Ela é mesmo... Uá!|É, é assim mesmo, né? Vou parar por aqui. Depois a gente liga de novo. Tchauzinho!
+[9] Ei, quer batalhar com a gente de novo?|Que tal?|Estamos esperando na {V4, 3, 0}. Até lá!
+[10] Ei, esqueceu a nossa promessa?|Estou aqui com o Tim, então não é tão chato, mas mesmo assim...|Estamos esperando na {V4, 3, 0}, então venha logo, por favor.
+[11] Oi, aqui é a Sue! Estou num tédio, tédio, tédio.|O Tim deu uma saída, mas deve voltar logo. Isso me lembra!|Outro dia, a gente viu um homem incrível.|Ele usava um smoking roxo e uma gravata-borboleta vermelha. Ficava ótimo nele.|Ah, o meu namorado voltou! A gente se fala!

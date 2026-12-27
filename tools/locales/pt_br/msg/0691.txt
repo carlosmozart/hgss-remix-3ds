@@ -1,0 +1,124 @@
+#! nomes dialogo tela=76
+
+[0] 6f659be9c4
+Irwin
+
+[1] 5c2cb9da3a
+Nunca enfrentei ninguém tão bom!\rHã? Foi você quem salvou todos\nos SLOWPOKE?\rEntão está explicado por que não\nconsegui vencer! Pode me dar o\fseu número?\rNão quero perder nada do que você\nfizer daqui para a frente!{YESNO 0}
+
+[2] 8031afc4df
+Uau! Puxa, valeu!\rAgora posso ligar quando quiser, com ou\nsem novidade.\rSabe, só para bater papo!
+
+[3] be380d26bf
+Ah, mas… eu não sou perigoso!\rSó quero ligar e conversar sobre tudo\ne sobre nada!
+
+[4] f0f5d5c815
+Você vai me dizer o seu número?{YESNO 0}
+
+[5] c823a9d405
+Hã? Espere, você não está por perto?
+
+[6] d9d128772f
+{STRVAR_1 3, 0, 0}, ficou sabendo?\rA Torre de Rádio de Goldenrod foi\ntomada pela Equipe Rocket!\r…Hã… O que é Equipe Rocket?
+
+[7] d9d128772f
+{STRVAR_1 3, 0, 0}, ficou sabendo?\rA Torre de Rádio de Goldenrod foi\ntomada pela Equipe Rocket!\r…Hã… O que é Equipe Rocket?
+
+[8] 3f9f52adf4
+{STRVAR_1 3, 0, 0}, fiquei sabendo!\nVocê derrotou a Whitney?\rTenho orgulho da nossa amizade! Depois\neu ligo!
+
+[9] 3f9f52adf4
+{STRVAR_1 3, 0, 0}, fiquei sabendo!\nVocê derrotou a Whitney?\rTenho orgulho da nossa amizade! Depois\neu ligo!
+
+[10] e8ec10c410
+Eu vi, eu ouvi!\rVocê venceu o Morty, do Ginásio de\nEcruteak! I-isso é incrível!\rNa verdade, fui até a entrada do\nGinásio torcer por você.\rSabia? Mas todo mundo lá tinha umas\nvelas na cabeça, foi meio sinistro…\rAí fiquei com medo e voltei correndo\npara casa…\rDepois eu ligo!
+
+[11] e8ec10c410
+Eu vi, eu ouvi!\rVocê venceu o Morty, do Ginásio de\nEcruteak! I-isso é incrível!\rNa verdade, fui até a entrada do\nGinásio torcer por você.\rSabia? Mas todo mundo lá tinha umas\nvelas na cabeça, foi meio sinistro…\rAí fiquei com medo e voltei correndo\npara casa…\rDepois eu ligo!
+
+[12] fe2937b6d9
+Ei, ouvi falar de você!\rVocê salvou aquele Pokémon do Farol,\nnão foi?\r{STRVAR_1 3, 0, 0}, eu queria que você viesse\nme ver quando eu ficasse de cama\fcom gripe!\rDepois eu ligo!
+
+[13] fe2937b6d9
+Ei, ouvi falar de você!\rVocê salvou aquele Pokémon do Farol,\nnão foi?\r{STRVAR_1 3, 0, 0}, eu queria que você viesse\nme ver quando eu ficasse de cama\fcom gripe!\rDepois eu ligo!
+
+[14] 0cf2b6407c
+Ouvi, ouvi, ouvi!\rVocê destruiu o esconderijo da Equipe\nRocket! Parece até coisa de filme!\rMas, hã…\nO que era mesmo a Equipe Rocket?\rEu estou totalmente por fora, né?
+
+[15] 0cf2b6407c
+Ouvi, ouvi, ouvi!\rVocê destruiu o esconderijo da Equipe\nRocket! Parece até coisa de filme!\rMas, hã…\nO que era mesmo a Equipe Rocket?\rEu estou totalmente por fora, né?
+
+[16] 27fb1b625b
+Ouvi, ouvi, ouvi!\rVocê libertou a Torre de Rádio com\nheroísmo! Você arrasa!\rEu só queria ter certeza de que você\nsabe que é demais!\rDepois eu ligo!
+
+[17] 27fb1b625b
+Ouvi, ouvi, ouvi!\rVocê libertou a Torre de Rádio com\nheroísmo! Você arrasa!\rEu só queria ter certeza de que você\nsabe que é demais!\rDepois eu ligo!
+
+[18] 2a3a87b6db
+Vi, vi, vi você, {STRVAR_1 3, 0, 0}!\nVi você entrar na Toca do Dragão!\rTenho certeza de que passou! Ah, nada\nde modéstia! Você não falha!\rDepois eu ligo!
+
+[19] 2a3a87b6db
+Vi, vi, vi você, {STRVAR_1 3, 0, 0}!\nVi você entrar na Toca do Dragão!\rTenho certeza de que passou! Ah, nada\nde modéstia! Você não falha!\rDepois eu ligo!
+
+[20] 9cccc8f932
+Ontem fui até New Bark.\nTinha uma mulher muito parecida com\fvocê, {STRVAR_1 3, 0, 0}.\rQuê? Era a sua mãe? Ah, eu devia ter\nme apresentado!\rAposto que a sua mãe tem muito orgulho\nde tudo o que você conquistou.\rDepois eu ligo!
+
+[21] 9cccc8f932
+Ontem fui até New Bark.\nTinha uma mulher muito parecida com\fvocê, {STRVAR_1 3, 0, 0}.\rQuê? Era a sua mãe? Ah, eu devia ter\nme apresentado!\rAposto que a sua mãe tem muito orgulho\nde tudo o que você conquistou.\rDepois eu ligo!
+
+[22] 910b844882
+Vi, vi, vi!\rVocê embarcando em um navio com passos\nfirmes, {STRVAR_1 3, 0, 0}!\rNão consigo esquecer como você fica\nbem com o mar ao fundo!\rOdeio ter que desligar! Depois eu ligo!
+
+[23] 910b844882
+Vi, vi, vi!\rVocê embarcando em um navio com passos\nfirmes, {STRVAR_1 3, 0, 0}!\rNão consigo esquecer como você fica\nbem com o mar ao fundo!\rOdeio ter que desligar! Depois eu ligo!
+
+[24] ec35c4bd73
+Ouvi, ouvi!\rVocê ganhou um Passe do\nTrem Magnético!\rQuando vi você partindo no navio, fiquei\ntriste, porque a gente não ia se ver\fpor um tempo.\rMas, com esse Passe, você volta\nrapidinho quando quiser! Que alívio!\rQuê? Você pode Voar de volta\nquando quiser?\rComo assim, Voar?\rDepois eu ligo!
+
+[25] ec35c4bd73
+Ouvi, ouvi!\rVocê ganhou um Passe do\nTrem Magnético!\rQuando vi você partindo no navio, fiquei\ntriste, porque a gente não ia se ver\fpor um tempo.\rMas, com esse Passe, você volta\nrapidinho quando quiser! Que alívio!\rQuê? Você pode Voar de volta\nquando quiser?\rComo assim, Voar?\rDepois eu ligo!
+
+[26] fe8732d88c
+Vi, vi!\rVocê acordando o SNORLAX!\rEu estava olhando de longe, então não\ndeu para ver direito o que você fez.\rVocê tocou uma flauta para acordá-lo?\rUau! Parece mágica! Depois eu ligo!
+
+[27] fe8732d88c
+Vi, vi!\rVocê acordando o SNORLAX!\rEu estava olhando de longe, então não\ndeu para ver direito o que você fez.\rVocê tocou uma flauta para acordá-lo?\rUau! Parece mágica! Depois eu ligo!
+
+[28] 1299981f2f
+{STRVAR_1 3, 0, 0}, fiquei sabendo!\rVocê está causando o maior rebuliço lá\nem Kanto!\rDeve ser uma glória só! Você arrasa!\rDepois eu ligo!
+
+[29] 1299981f2f
+{STRVAR_1 3, 0, 0}, fiquei sabendo!\rVocê está causando o maior rebuliço lá\nem Kanto!\rDeve ser uma glória só! Você arrasa!\rDepois eu ligo!
+
+[30] 720bca85f7
+Ouço falar de você em tudo que é lugar.\rSó me resta suspirar, {STRVAR_1 3, 0, 0}. Como\nvocê ficou tão forte?\rAgora, rumo ao campeonato mundial!\nSempre vou torcer por você!\rDepois eu ligo! …Posso?
+
+[31] 720bca85f7
+Ouço falar de você em tudo que é lugar.\rSó me resta suspirar, {STRVAR_1 3, 0, 0}. Como\nvocê ficou tão forte?\rAgora, rumo ao campeonato mundial!\nSempre vou torcer por você!\rDepois eu ligo! …Posso?
+
+[32] 463da4917c
+Estou sempre esperando para ver o que\nvocê vai fazer, {STRVAR_1 3, 0, 0}!
+
+[33] 463da4917c
+Estou sempre esperando para ver o que\nvocê vai fazer, {STRVAR_1 3, 0, 0}!
+
+[34] 430a0b8b2a
+Ouvir as suas aventuras faz a minha\nalma vibrar! E como faz!
+
+[35] 430a0b8b2a
+Ouvir as suas aventuras faz a minha\nalma vibrar! E como faz!
+
+[36] 64d5f03901
+Sabe, toda vez que lembro das\nsuas aventuras, {STRVAR_1 3, 0, 0}, eu me\femociono tanto!
+
+[37] 64d5f03901
+Sabe, toda vez que lembro das\nsuas aventuras, {STRVAR_1 3, 0, 0}, eu me\femociono tanto!
+
+[38] 430a0b8b2a
+Ouvir as suas aventuras faz a minha\nalma vibrar! E como faz!
+
+[39] 4a7a20aac9
+Que bom que você ligou!\rEu já ia ligar para você também! Acho\nque a gente combina!
+
+[40] 1781ca71d3
+Como você está?\rO que está fazendo?\rOnde você está?\rQuantas Insígnias você tem agora?\rQuanto dinheiro já guardou?\rComo vai a sua mãe?\rJá tem muitos Pokémon?\rSerá que amanhã vai fazer sol?\rAaaah, é tanta coisa para conversar!\nAssim não dá!

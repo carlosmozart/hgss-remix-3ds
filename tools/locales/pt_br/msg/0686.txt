@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] b1eeb89231
+Hillary
+
+[1] 9d369599bd
+Eu adoraria fazer mais aulas e revisões\nde batalha com você…\rJá sei! Que tal trocarmos números\nde telefone?{YESNO 0}
+
+[2] 51de620c88
+Muito bem, espero falar com você de\nnovo. Se surgir algo, ligo com certeza!
+
+[3] decaded6da
+Ei, é para prestar atenção quando a\nProfessora está falando!
+
+[4] dd9fea99dc
+Mudou de ideia sobre trocar números\nde telefone?{YESNO 0}
+
+[5] 9055b9e86f
+Sabe, tenho quase certeza de que\nacabei de ver você de relance…\rSe está por perto, não deve falar\npelo telefone.\fDeve vir falar comigo pessoalmente.
+
+[6] 53ff269c30
+Ei!\rVocê tirou mais um zero na prova!\nNão presta atenção em nada do que digo\fna aula, não é? Acha mesmo que vence\fum Líder de Ginásio com esse tipo de…\rHã?\rVocê não é o Travis…\rAi, minha nossa! Mil desculpas!
+
+[7] 815caf1d32
+Sabe, costumo usar o {STRVAR_1 0, 10, 0}.\rNão é gostoso batalhar com o seu\nPokémon preferido?\rMas fica meio solitário usar sempre o\nmesmo Pokémon, vez após vez.\rÀs vezes gosto de passear com os\nPokémon que acabei de pegar.\rTambém pode ser muito divertido, sabia?
+
+[8] 9a1dcf8bcf
+Outro dia, eu estava enfrentando um\n{STRVAR_1 0, 11, 0} na Rota 15. As pessoas\fpararam para ver e logo juntou uma\fmultidão! Fiquei tão nervosa…\rEstou acostumada a falar diante de uma\nturma de crianças… mas batalha Pokémon\fé outra coisa.\rNão consigo ficar à vontade batalhando\nna frente de tanta gente!
+
+[9] eac63a4352
+Sabe… Isto fica só entre nós, certo?\rOutro dia, eu tentava pegar\num {STRVAR_1 0, 11, 0}.\rEu me enganei, joguei a Poké Bola\nerrada, e o Pokémon fugiu.\rAinda bem que nenhum aluno meu estava\nvendo. Mesmo assim, que vergonha.
+
+[10] 086f3be475
+A propósito, você gostaria de fazer\naulas e revisões de batalha Pokémon,\fnão gostaria?\rVamos ter outra batalha Pokémon!\rEstou sempre na {STRVAR_1 4, 3, 0}.\nEspero você lá!
+
+[11] 93c3ac3b76
+Ei! Lembra que marcou um compromisso\ncomigo?\rCombinamos de nos encontrar na\n{STRVAR_1 4, 3, 0} para uma batalha\fPokémon, certo? Não esqueça!
+
+[12] 602e6402d5
+É verdade… Se me perguntarem quem\né mais fofo, os meus alunos ou os\fPokémon, vai ser difícil decidir.\rPensando bem, para muitas crianças, o\nprimeiro Pokémon é o mais fofo do mundo.\rE nada que se diga muda essa opinião.

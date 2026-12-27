@@ -1,0 +1,14 @@
+#! nomes dialogo tela=76
+[0] ~Ian
+[1] Hmm. Se você viesse para a minha turma, eu passaria a ser só o segundo melhor aluno, né?|Quero ficar mais forte antes que isso aconteça. Então, troca números de telefone comigo?|Aí a gente pode batalhar com os nossos Pokémon!
+[2] Legal. Ligo quando estiver pronto para outra batalha!|Você também pode me ligar!
+[3] Espere... não me diga que você vai mesmo se transferir para a minha escola?!
+[4] Hmm. Se você viesse para a minha turma, eu passaria a ser só o segundo melhor aluno, né?|Antes que isso aconteça, quero batalhar mais com você para ficar bem mais forte! Vamos trocar números de telefone.|Aí a gente pode batalhar com os nossos Pokémon!
+[5] Quero lhe dar uma coisa como agradecimento por batalhar comigo! Tome, uma Fruta!
+[6] Hm? Espere, onde você está? Tenho quase certeza de que está por perto.|Se veio até aqui, pode chegar perto de mim, por favor!
+[7] Sabe, aprendi muito vendo você batalhar e venho praticando com o meu {V0, 10, 0}.|Graças a você, a gente melhorou muito!|Mas, mesmo que a gente tenha ficado mais forte, você também deve ter ficado, eu acho.|Então... quer dizer que ainda não vamos conseguir vencer você, eu acho!
+[8] Outro dia, usei as dicas que aprendi vendo você batalhar para derrubar um {V0, 11, 0} selvagem!|Graças a você, o meu Pokémon está bem mais forte!|Se a gente se encontrar de novo, tomara que você me mostre mais truques!
+[9] Ei, ei, escute só!|Há alguns dias, eu tentava pegar um {V0, 11, 0} selvagem...|Foi até o último instante, mas ele acabou fugindo!|Eu devia ter levado um montão de Poké Bolas, eu sei...
+[10] Sabe, ultimamente ando com vontade de batalhar com você de novo... O que me diz?|Topa? Estou esperando na {V4, 3, 0}!
+[11] Alô? A gente não combinou de batalhar na {V4, 3, 0}?|Com certeza você não esqueceu! Venha logo!
+[12] Ei, sabe por que eu sempre uso shorts?|É porque são muito legais!|Sabe quando você rala o joelho e, de shorts, todo mundo vê os curativos? Fico com cara de selvagem e perigoso!

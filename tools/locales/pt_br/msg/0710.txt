@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] 44354581a0
+Walt
+
+[1] be317c71f4
+O que eu mais faço é cuspir\nfogo, mas quer trocar números\fde telefone?{YESNO 0}
+
+[2] 9a972d5374
+Isso aí!\rNão se preocupe. Eu paro de cuspir\nfogo enquanto a gente estiver ao\ftelefone… então me ligue um dia!
+
+[3] a71ac581f3
+Eu sabia que nós, Cospe-fogos, não\nsomos muito queridos…
+
+[4] b228547138
+Ah! Quer cuspir fogo comigo?\r…Ah, não quer.\rEntão quer trocar números de\ntelefone, afinal?{YESNO 0}
+
+[5] 8fc2c95f49
+Tudo bem.\nPrometo que não queimo você, então\fpode vir falar comigo pessoalmente.
+
+[6] 22d12e887f
+Sabe, muita gente entende errado.\rPode parecer que nós, Cospe-fogos,\nusamos o fogo para ameaçar os nossos\fPokémon no treino.\rMas não é nada disso! A gente treina\nos Pokémon normalmente!\fNão é, {STRVAR_1 0, 10, 0}?\rCuspir fogo é só um passatempo!
+
+[7] 2964bbf9a6
+Buoaaahbobobo!\rO que acha? Descobri uma técnica nova\npara cuspir fogo!\rBom, por telefone não dá para ver…\rDeixe para lá. Ontem peguei um\n{STRVAR_1 0, 11, 0} selvagem.\rAcho que logo vou começar a treiná-lo.
+
+[8] 2048043357
+Você gosta de {STRVAR_1 0, 11, 0}?\rEu… acho mais ou menos. Tem de tudo\nneste mundo.
+
+[9] 8f372ae65b
+Buoaaahbobobo! Hoje é um grande dia!\rVocê devia batalhar comigo de novo!\nEstou esperando e treinando\fna {STRVAR_1 4, 3, 0}!
+
+[10] 566a176719
+Já estou pronto, esperando você na\n{STRVAR_1 4, 3, 0}, então venha logo!
+
+[11] 38d1a24af9
+Sabe como existem tantos tipos de\nPokémon, né?\rCada tipo tem pontos fortes e fracos,\nentão não é fácil dizer qual é o melhor.\rMas…\rEu só posso escolher o tipo\nFogo! Buoaaahbobobo!!
+
+[12] 3222b3b266
+Sabia que hoje tem Concurso de Captura\nde Insetos?\rNão sou muito fã de Pokémon do tipo\nInseto, mas o Parque Nacional nem fica\ftão longe da Rota 35… Acho que vou lá\fdar uma olhada.

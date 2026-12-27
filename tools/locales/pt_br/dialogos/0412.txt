@@ -1,0 +1,38 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+[0] Comerciais
+[2] Comercial: Sempre onde você precisa! O Centro Pokémon do seu bairro!
+[3] Comercial: Cheio de sorrisos! O seu alegre Poké Mart!
+[4] Comercial: O seu parceiro de aventura, o seu Pokégear... Pokégear... Pokégear!//O Pokégear da Silph Co.//Leve o nosso último modelo na sua próxima aventura!
+[5] Comercial: Troque olhares com um Treinador e comece uma batalha intensa!//Mas não provoque quem não é Treinador.//Esta foi uma mensagem da Liga Pokémon.
+[6] Comercial: É só virar o rosto e lá está ele. O seu companheiro de sempre na jornada da vida.//O seu Pokémon está sempre ali para ajudar.//Esta foi uma mensagem da Liga Pokémon.
+[7] Comercial: O tempo que corre devagar, uma silhueta antiga...//O suave balanço da Torre Sprout, em Violet...//Ela espera por você.//Um oferecimento da Secretaria de Turismo de Johto.
+[8] Comercial: Uma mensagem antiga está sendo descoberta, agora mesmo, nas Ruínas de Alph!//Um oferecimento da Secretaria de Turismo de Johto.
+[9] Comercial: Belos sons e danças graciosas, juntos no Teatro de Dança de Ecruteak.//Um oferecimento da Secretaria de Turismo de Johto.
+[10] Comercial: A luz da esperança brilha sobre as viagens de barco mais aflitas, no símbolo desta cidade portuária!//Venha ver o Farol!//Um oferecimento da Secretaria de Turismo de Johto.
+[11] Comercial: Glub, glub! Que delícia! Aprijuice! Aprijuice!//Corra e chacoalhe, faça Aprijuice!//Glub, glub! Beba tudo! Aprijuice!//Todo mundo ama Aprijuice!//Só para Pokémon! Nada para humanos! Aprijuice!
+[12] Comercial: Um design refinado, uma silhueta ágil. Uma nuvem de poeira que se levanta.//Corra com os seus Pokémon usando os seus Tênis de Correr!
+[13] Comercial: Um encontro do destino que começa no Centro Pokémon...//Um laço entre duas pessoas...//Suba a escada e você vai encontrá-la.//A Sala União.
+[14] Comercial: Um encontro do destino que começa no Centro Pokémon...//Um laço entre duas pessoas...//Desça a escada rolante e você vai encontrá-lo.//O Clube Wi-Fi.
+[15] Comercial: O símbolo de Goldenrod, o Terminal Global!//Um lugar para você conhecer o mundo e para o mundo conhecer você.//E lá fica a Estação de Troca Global, onde dá para trocar Pokémon.
+[16] Comercial: Venham todos, venham! Sejam todos bem-vindos à Praça Wi-Fi, onde todo mundo se encontra!//Jogue com outras pessoas na Praça Wi-Fi! Na... Praça... Wi-Fi!
+[17] Comercial: Se são produtos Pokémon que você quer, aqui tem de tudo.//De cima a baixo, um maravilhoso mundo de compras na Loja de Departamentos de Goldenrod.
+[18] Comercial: Entre uma batalha e outra, que tal uma pausa para relaxar no Salão de Jogos de Goldenrod?
+[19] Comercial: Olá, ouvintes do nosso rádio. Aqui é a Rede de Rádio de Johto.//Levamos sonhos pelas ondas do ar.//Lá, lá, lá, Rádio Johto!
+[20] Comercial: Vamos, vamos, vamos!//Você também não quer ver os seus Pokémon vitoriosos?//Então vamos ao Pokéathlon!//São dez provas diferentes para competir!
+[21] Comercial: Tá, tá, tá, tum, tum, tum, tá, tá!//Amizade! Cooperação! Confiança! Fé nas possibilidades!//O suor que pinga é a prova do seu esforço!//...//O hino do Pokéathlon, “Acredite nos Pokémon!”//Em breve nas lojas!
+[22] Comercial: Você anda pegando Pokémon do tipo Inseto?//Pois toda terça, quinta e sábado é dia de Concurso de Captura de Insetos!//Fãs de Pokémon do tipo Inseto, reúnam-se no Parque Nacional toda terça, quinta e sábado!//Até lá!
+[23] Comercial: Tum, tá, tá, tum, tum, tá, tá, tum, tum.//Pá, pá, pá, pá, tá, tum, pá, pá, pá, pá, tá, tum, Pokémon!//Pegue quantos Pokémon quiser, até acabarem as Poké Bolas, na Zona de Safári do Diretor Baoba... Baoba...
+[24] Comercial: O famoso RageCandyBar de Mahogany!//Eles trabalham muito, todos os dias, para fazer estes famosos RageCandyBar!//Que tal levar um para os amigos? RageCandyBar!
+[25] Comercial: Batalhas Pokémon extraordinárias, do tipo com que você sempre sonhou, só na Torre de Batalha.//Participe de batalhas do mais alto nível.//Você vai encarar o desafio só ou em dupla?
+[26] Comercial: Você conhece a verdadeira face da Torre de Batalha?//Portas abertas para o planeta inteiro, com Treinadores de toda parte à sua espera!//Até onde você consegue ir?
+[27] Comercial: Um lugar onde o seu Pokémon querido pode ser o número um.//A batalha de uma vida, no Palco de Batalha!//Só você pode fazer o seu Pokémon brilhar aqui!
+[28] Comercial: Junte Pontos do Castelo!//Administre os seus Pontos e use-os antes de cada luta no Castelo de Batalha!
+[29] Comercial: A sorte é volúvel e caprichosa no Arcade de Batalha!//Acredite nos seus Pokémon e vá! Lute contra o destino no Arcade de Batalha!//O próximo passo vai levar você ao paraíso ou à derrota?
+[30] Comercial: Você conhece as melhores técnicas para tirar dos Pokémon todo o potencial?//A Fábrica de Batalha!//Quem não conhece não vence! Até lá, na Fábrica de Batalha!
+[31] Comercial: Convidamos você para uma viagem rápida como um raio entre Olivine e Vermilion, em um barco que parece voar sobre a água!
+[32] Comercial: Se você quer pedalar à vontade sob o céu de Kanto, que tal a Ciclovia?//Ela espera por você na Rota 17.
+[33] Comercial: A Liga Pokémon espera por você, quando quiser nos desafiar.//Para quem vem de Kanto, ficamos logo no fim da Rota 22.//Um oferecimento da Liga Pokémon.
+[34] Comercial: O homem que reergueu uma cidade devastada por uma erupção vulcânica.//Esse homem é ninguém menos que Blaine!//Ele perdeu o Ginásio de Cinnabar, mas conseguiu reabri-lo nas Ilhas Seafoam!
+[35] Comercial: Olá, ouvintes do nosso rádio. Aqui é a Rede de Rádio de Kanto.//Levamos sonhos pelas ondas do ar.//Lá, lá, lá, Rádio Kanto!
+[36] Comercial: A Silph Co. é uma empresa de alta tecnologia e inovação, dedicada a melhorar a vida das pessoas e a construir um futuro maravilhoso.
+[37] Comercial: De Goldenrod a Saffron, uma chegada surpreendente de tão rápida e uma viagem de alta qualidade!//Ande no Trem Magnético, o transporte do futuro!

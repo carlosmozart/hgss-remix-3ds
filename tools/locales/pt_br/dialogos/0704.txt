@@ -1,0 +1,24 @@
+#! nomes dialogo tela=76
+[0] ~Jack
+[1] Você sabe das coisas! Gostei!|Quer trocar dicas de batalha? Eu ligo se souber de algo bom.|Me diz o seu número?
+[2] Ligo se souber de alguma coisa!
+[3] Ah, tudo bem. Que pena...|Bom, se um dia quiser o meu número, venha me ver, tá?
+[4] Quer trocar dicas de batalha? Eu ligo se souber de algo bom.|Me diz o seu número?
+[6] O que foi? Estamos tão perto... Por que não vem falar pessoalmente?
+[7] A inteligência do meu {V0, 10, 0} não para de crescer. Talvez ele seja mais esperto que o seu!|Até mais!
+[8] Outro dia, derrotei fácil um {V0, 11, 0} selvagem.|Acho que trocar dicas com você está começando a ajudar.|Até mais!
+[9] Por um triz não peguei um {V0, 11, 0} selvagem.|Se eu soubesse mais, com certeza teria conseguido...|Até mais!
+[10] Sabia...?|Quando chove, o golpe Trovão sempre acerta.
+[11] Sabia...?|Se você usar Espiral Defensiva, o poder de Rolagem fica bem acima do normal.
+[12] Sabia...?|Se o sol estiver forte, Raio Solar não precisa carregar.
+[13] Sabia...?|Se o oponente usar Minimizar, o seu Pisotear fica mais forte.
+[14] Sabia...?|Se o oponente estiver no ar com Voar, a sua Lufada fica bem mais forte.
+[15] Sabia...?|Se o oponente estiver no ar com Voar, o seu Twister fica mais forte.
+[16] Sabia...?|Se o oponente usar Cavar, o seu Terremoto fica mais forte.
+[17] Sabia...?|Se o oponente usar Cavar, a sua Magnitude fica mais forte.
+[18] Sabia...?|Os tipos Pedra, Terrestre e Aço não sofrem dano da Tempestade de Areia.
+[19] Sabia...?|Se o sol estiver forte, os golpes do tipo Água ficam bem mais fracos.
+[20] Sabia...?|Quando chove, os golpes do tipo Fogo ficam bem mais fracos que o normal.
+[21] Quer batalhar? Vou mostrar como se batalha com lógica.|Vou estar no {V4, 3, 0}.|Dê um grito se estiver por perto.
+[22,23] Ei, {P}!|Lembra da sua promessa? A gente tem que batalhar logo!|Vou estar no {V4, 3, 0}.
+[24] Um amigo meu soube de umas dicas ótimas. Ele vai me contar algumas.|Quando ele contar, eu ligo para passar a você.

@@ -1,0 +1,12 @@
+#! nomes dialogo tela=76
+[0] ~Todd
+[1] A gente devia treinar mais os nossos Pokémon e batalhar de novo!|Então tem que trocar números de telefone. Não concorda?
+[2] Certo! Até mais!
+[3] Ah, você não tem confiança de que me vence de novo?
+[4] Hmm? Resolveu que quer o meu número, afinal?
+[5] Hã? É impressão minha ou a sua voz está alta demais? Não me diga que... você está por perto?
+[6] O meu {V0, 10, 0} está cada vez mais parecido comigo. Está ficando mais fofo!|E sabe do que mais? Agora a gente nocauteia {V0, 11, 0} fácil.|Eu devia desafiar o Ginásio de Goldenrod.|Até mais!
+[7] O meu {V0, 10, 0} está cada vez mais parecido comigo. Está ficando mais fofo!|E sabe do que mais? Por muito pouco não vencemos um {V0, 11, 0}.|Acho que o nível dos meus Pokémon ainda não é alto o bastante...|Até mais!
+[8] Você já deve estar bem melhor, né?|Que tal me mostrar a sua técnica em uma batalha de verdade?|Vou esperar na {V4, 3, 0}.
+[9] Onde você está? Vamos batalhar logo!|Vou esperar na {V4, 3, 0}.
+[10] Alô!|Sabe, fui ao 5º andar da Loja de Departamentos de Goldenrod tentar a sorte no sorteio. É tão emocionante!

@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Morty
+[1] Hã? Não ouço você muito bem. A ligação deve estar ruim.|Tente ligar de outro lugar!
+[2] Alô... O que conta de novo? Eu estou ótimo.|
+[3] Há Líderes de Ginásio mais fortes que eu por aí. Todos esperam para torcer por você!
+[4] É verdade... Se formos batalhar de novo, tem que ser quando eu estiver livre, como nas noites de terça.|Ligue para mim nesse horário.
+[5] Hoje estou totalmente livre. Que tal uma batalha?
+[6] Muito bem!|Você sabe onde fica o Dojo de Luta, em Saffron? Vou esperar lá.
+[7] Entendo... Bom, você também tem os seus planos.
+[8] Ei! Antes de me enfrentar de novo, não há mais ninguém com quem você prometeu batalhar?
+[9] Estarei no Dojo de Luta, em Saffron. Prepare-se e me encontre lá!
+[10] Aqui é o Morty! Como vai?|
+[11] Ei, a gente não marcou de se encontrar no Dojo de Luta, em Saffron? Eu me lembrei! Você não esqueceu, né?
+[12] Os Pokémon lendários Suicune, Entei e Raikou... De qual você gosta mais?|Ao contrário do Eusine, não me interesso muito pelo Suicune.|Então eu diria o Entei... Mas não dá para deixar o Raikou de fora... Hmm... Acho que não consigo decidir.
+[13] Sabe, uma vez eu vi o Entei. Bem de perto. Foi incrível.|Ele me olhou nos olhos. Nunca vou esquecer aquele olhar.|Era como se enxergasse através de mim, até o fundo do meu coração...
+[14] Como tem passado? Aconteceu algo interessante?|Eu sigo na mesma, só com os deveres de sempre do Ginásio.|Desde que você passou por aqui, não veio mais nenhum Treinador forte de verdade.|Acho que você é daqueles gênios que a gente raramente encontra.|Ha, ha, ha! Não é bajulação!

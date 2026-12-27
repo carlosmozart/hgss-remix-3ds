@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Kay & Tia
+[1] Foi divertido batalhar com a gente, né?|Que tal trocar números de telefone? Assim, se der vontade de batalhar de novo, é só ligar!
+[2] Pronto, agora você tem o nosso número, e a gente tem o seu.
+[3] Ah? Mas... Bom, tudo bem.
+[4] Resolveu trocar números, afinal?
+[5] Pronto, aqui está! É uma Pedra Oval.
+[6] Hã? Espere, você não está por perto?|Você gosta tanto assim de falar ao telefone? Que passatempo estranho.
+[7] O nosso {V0, 10, 0} está bem mais forte agora!|Outro dia, a gente enfrentou um {V0, 11, 0} e acabou antes de a gente perceber!|Ah, é, aliás, aqui é a Tia.
+[8] O nosso {V0, 10, 0} está bem mais forte agora!|Outro dia, a gente enfrentou um {V0, 11, 0} e acabou antes de a gente perceber!|Ah, é, aliás, aqui é a Kay.
+[9] Mais cedo, a gente viu um {V0, 11, 0} na Rota 15. Não foi, Tia?|É, aí de repente surgiu um {V0, 11, 0} do nada. Não foi, Kay?|É, e a surpresa foi tão grande que a gente fugiu. Não foi, Tia?|Fico pensando, Kay: se a gente tem Pokémon, devia ter batalhado, né?|É difícil saber quem é quem quando você fala com as duas ao telefone?
+[10] A gente devia batalhar de novo, só nós três.|Estamos na {V4, 3, 0}, então apareça quando puder.
+[11] A gente não tinha combinado outra batalha?|Estamos esperando na {V4, 3, 0}, não esqueça, tá?
+[12] Já que estamos ao telefone, que tal um quiz?|...|Quem está falando agora? A Kay ou a Tia?|... ... ... ... A resposta certa é...|A Eleanor, do Fã-Clube Pokémon, que está do lado das gêmeas!
+[13] Ei, a Tia achou uma Pedra Oval.|A gente dá para você se vier nos encontrar na {V4, 3, 0}. Entendeu?
+[14] Estamos esperando na {V4, 3, 0}. Vamos lhe dar uma Pedra Oval...

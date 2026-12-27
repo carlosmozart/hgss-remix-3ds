@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Chuck
+[1] Hã? Quê...? Não ouço você. A ligação deve estar ruim.|Vá para outro lugar e tente ligar de novo!
+[2] Alô?! Ah, oi, desculpe a gritaria!|Eu estou ótimo!|
+[3] Tem uns Líderes de Ginásio mais fortes por aí, sabia? Não desanime! Siga em frente!
+[4] Vejamos... Quase toda quarta à noite estou livre. Ligue nesse horário, tá?
+[5] Ah, oi! Acabei de terminar o treino. Quer batalhar de novo?
+[6] Muito bem!|Vou esperar lá no Dojo de Luta, em Saffron!
+[7] Nãããããão! Que horror!
+[8] Hmm... Você vai batalhar só comigo, né? Não tem outros planos?
+[9] Vou esperar no Dojo de Luta, em Saffron. Prepare-se!
+[10] Opa! Aqui é o Chuck! Tudo certo?|
+[11] Ei, a gente não marcou de se encontrar no Dojo de Luta, em Saffron? Não me diga que esqueceu! Vamos! Estou esperando!
+[12] Sabe, todo dia passo um tempão treinando debaixo de uma cachoeira.|Acho que é por isso que ando brigando tanto com a minha esposa.|Pensei em levá-la em uma viagem para pedir desculpas, mas nenhum lugar bom me vem à cabeça.|...Já sei!|Vou levá-la às Cataratas Tohjo! O que acha?
+[13] Olhe, só vou dizer isto uma vez, mas eu...|Eu adoro doces. São a melhor coisa do mundo.|Depois do treino de cada dia, o que mais espero é comer um doce escondido da minha esposa.|Por sorte, não tenho engordado muito...|Ah! Não conte para a minha esposa! Por favor!
+[14] Ultimamente a cachoeira do meu Ginásio anda com defei... Aaaaahh!|Buuumchuááá chuááá chuááá chuááá chuááá chuááá chuááá...!|...Arf, arf, arf. Desculpe. Enquanto a gente falava, o aparelho quebrou e levei um banho.|Ligo de volta quando as coisas se acalmarem por aqui!

@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Alfred
+[1] Bem, agora que já nos conhecemos, vamos trocar números de telefone?
+[2] Que maravilha! Agora poderei ligar quando quiser.
+[3] Entendo...|Como era de se esperar, os jovens preferem passar o tempo com gente da mesma idade...
+[4] Você não quer mesmo trocar números de telefone comigo, quer?
+[5] O que houve? Não estamos no mesmo andar neste momento?|Por que não falamos pessoalmente?
+[6] Que surpresa eu tive! Há alguns dias, recebi um NOCTOWL em uma troca.|Acontece que era o mesmo NOCTOWL que eu tinha dado a outra pessoa em uma troca, anos atrás!|É como dizem: “tudo que vai, volta”. E ele voltou para mim.|Este mundo é mesmo pequeno!
+[7] É um pouco decepcionante. Há alguns dias, recebi um NOCTOWL em uma troca.|Era um NOCTOWL tão familiar...|Pensei que fosse aquele que eu mesmo treinei, no começo!|De algum jeito, ele tinha achado o caminho de volta... Fiquei tão comovido... Mas, olhando de perto, vi que não era o NOCTOWL que eu pensava.|Esse tipo de coisa não acontece de verdade neste mundo, não é?
+[8] Sabe, sempre que tento pegar um Pokémon selvagem, ele acaba fugindo. Já aconteceu tantas vezes.|Uns dias atrás, um RATTATA escapou de mim...|Quando encontro uma pessoa ou um Pokémon, sempre faço questão de tirar o chapéu e me apresentar como se deve, e é aí que eles fogem.|Os RATTATA são criaturas tão mal-educadas...
+[9] Ha, ha, gostaria de batalhar de novo? Acho uma ótima ideia!|Encontro você no {V4, 3, 0}!
+[10] Está tudo bem? Você se esqueceu do nosso compromisso?|Estou esperando no {V4, 3, 0}. Até já!
+[11] Assim, ligando para alguém jovem como você, a gente pode trocar informações.|É assim que os Pokémon aproximam as pessoas, não é?|Os Pokémon são mesmo criaturas extraordinárias.

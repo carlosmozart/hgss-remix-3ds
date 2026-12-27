@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] 64d7a959f7
+Joey
+
+[1] 11b8bee5d7
+Ei, me dá o seu número? Eu ligo para\na gente batalhar.{YESNO 0}
+
+[2] c86a16073c
+Ligo sempre que der vontade\nde batalhar!
+
+[3] 1c956c0c10
+Ah, tudo bem… Mas não vou perder para\nvocê de novo!
+
+[4] 6a67b0aff1
+Pode me dar o seu número de telefone?\rNão quero ficar perdendo para\nvocê! A gente tem que batalhar de\fnovo, tá?{YESNO 0}
+
+[5] d32aff4f49
+Mais uma derrota… Não tem dúvida: você\né demais.\rDe tanto perder, até começou a\nficar bom!\rTome, fique com isto. Use para melhorar\nainda mais. Aí eu também vou melhorar!\r
+
+[6] 377b6bcb2e
+Ei, você está por perto, né? Para que\nligar? Venha falar comigo!
+
+[7] 85817e3e28
+Ei, lembra do meu {STRVAR_1 0, 10, 0}\nsuper legal?\rO meu {STRVAR_1 0, 10, 0} é diferente dos\n{STRVAR_1 0, 10, 0} comuns.\rÉ tipo assim: o meu {STRVAR_1 0, 10, 0} está no\ntopo da porcentagem dos {STRVAR_1 0, 10, 0}.\rDeu para entender?
+
+[8] be9c293996
+Ah, é, outro dia derrubei um\n{STRVAR_1 0, 11, 0} selvagem.\rFoi moleza. Bom, fazer o quê, se a\ngente é tão forte?\rBeleza. Até mais!
+
+[9] fb99928e02
+Ah, é, vi um {STRVAR_1 0, 11, 0} selvagem!\nPensei em pegá-lo, mas não consegui!\rBom, acho que é assim mesmo. Não sou\nmuito bom em pegar Pokémon…
+
+[10] 83f4c92bed
+Vamos nos encontrar e batalhar!\nPrometo que desta vez vai\fser diferente!\rVou estar na {STRVAR_1 4, 3, 0}. Dê um\ngrito quando chegar.\rBeleza. Até mais!
+
+[11] c985b9bb63
+Por que está demorando, {STRVAR_1 3, 0, 0}?\rVamos logo batalhar! Estou esperando\nna {STRVAR_1 4, 3, 0}!
+
+[12] 466cb8de9a
+Estou estudando os golpes do\n{STRVAR_1 0, 10, 0} e bolando umas estratégias.\rQuando eu achar uma boa, a\ngente batalha!\rBeleza. Até mais!

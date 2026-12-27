@@ -1,0 +1,49 @@
+#! nomes dialogo tela=76
+
+[0] 7550d35a69
+Jose
+
+[1] cdf62fc20a
+Fiu! Fiiiiiu!\rQuando o meu FARFETCH’D vê uma coisa\nbonita, ele vai lá e pega.\rVocê gosta de coisas bonitas? Posso\ndividir, se ele pegar mais.\rQue tal a gente trocar números de\ntelefone? Eu ligo se ele achar algo.{YESNO 0}
+
+[2] 5c3d37571b
+Ligo assim que tiver uma coisa bonita.
+
+[3] eecef3fb9f
+Tem certeza? Bom, avise se mudar\nde ideia.
+
+[4] 165de3d64f
+Fiu! Fiiiiiu!\nVocê gosta de coisas bonitas?\rPosso dividir, se o FARFETCH’D for lá e\npegar mais.\rVocê me dá o seu número\nde telefone?{YESNO 0}
+
+[5] c8f9dca39b
+Fiu! Fiiiiiu!\rHã?\r…Ah, entendi. Pensei que o meu assobio\ntivesse atraído você até aqui.\rNão foi isso. Você só veio pelo\nFragmento de Estrela, né? Aqui está!\r
+
+[6] d7003f959a
+Fiu! Fiiiiiu!\r…Hã? Espere, não me diga que está\nligando daqui de perto?\rEntão por que não chega mais perto e\nfala pessoalmente?
+
+[7] 22e45edb01
+Ei, escute, o talo do meu {STRVAR_1 0, 10, 0}\ntem um cheirinho tão bom.\rEsse cheiro abre o meu apetite!\rA gente se vê!
+
+[8] 33b86b52c0
+Faz um tempo, o meu FARFETCH’D\nnocauteou um {STRVAR_1 0, 11, 0}. Você devia\fter visto como ele maneja aquele talo.\rIncrível! A gente se vê!
+
+[9] 95a1dc1d33
+Topei com um {STRVAR_1 0, 11, 0} selvagem…\rTentei pegá-lo, mas ele fugiu mais\nrápido do que eu esperava.\fFoi meio decepcionante.\rA gente se vê!
+
+[10] 94cec81778
+Quer batalhar de novo?\rPor algum motivo, o meu FARFETCH’D\nestá todo agitado, doido para lutar.\rEstou na {STRVAR_1 4, 3, 0}. Fique de\nolho para me achar, tá?
+
+[11] 1696756c56
+{STRVAR_1 3, 0, 0}, pode vir rápido?\nO FARFETCH’D está agitado.\rSe você demorar, ele é capaz de me\nbater com o talo!\r{STRVAR_1 4, 3, 0}! Por favor, venha\nassim que puder!
+
+[12] 1696756c56
+{STRVAR_1 3, 0, 0}, pode vir rápido?\nO FARFETCH’D está agitado.\rSe você demorar, ele é capaz de me\nbater com o talo!\r{STRVAR_1 4, 3, 0}! Por favor, venha\nassim que puder!
+
+[13] 4313b31d61
+Ainda não tenho o que prometi a você.\rLigo assim que tiver, então pode\nesperar mais um pouquinho?
+
+[14] 14cae910b4
+O meu FARFETCH’D estava com uma coisa\nbonita no bico.\rComo prometi, pode ficar com ela.\rVenha até a {STRVAR_1 4, 3, 0} e ela\né sua.
+
+[15] 85de1a15af
+O que houve? Não quer o presente?\rVenha até a {STRVAR_1 4, 3, 0} e ele\né seu.

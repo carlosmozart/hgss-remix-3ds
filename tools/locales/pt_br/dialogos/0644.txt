@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Whitney
+[1] Tipo, oi? Não estou ouvindo direito. A ligação deve estar ruim.|Tente ligar de outro lugar!
+[2] Alô... Tipo, e aí, tudo bem? Aqui está tudo ótimo... totalmente!|
+[3] Tem tantos Líderes de Ginásio mais fortes que eu... Tipo, preciso muito me esforçar mais e melhorar!
+[4] Sábado ao meio-dia quase sempre fico no tédio. Não tem nada para fazer... Tipo... Então me liga no sábado, tá?
+[5] É, estou no tédio! Nada para fazer! Ah, já sei! Quer batalhar comigo de novo?
+[6] Com certeza! Eu também quero muito batalhar!|Tipo, você sabe onde me achar... No Dojo de Luta, em Saffron.
+[7] Quê? Tipo, que chaaato...
+[8] Tipo, sério? Você tem mesmo tempo para batalhar comigo?|Não vá quebrar a promessa que fez a outra pessoa. Isso não é justo!
+[9] Estou esperando no Dojo de Luta, em Saffron. Promessa quebrada não tem perdão, entendeu?
+[10] Tipo, aqui é a Whitney. Tudo bem?|
+[11] Não esqueça que você prometeu me encontrar no Dojo de Luta, em Saffron. Você não vai me deixar esperando, vai?
+[12] Tipo, você já foi à Fazenda Moomoo, perto da Rota 39?|O meu fofo... Tipo, quer dizer, o meu MILTANK, está passando um tempo lá...
+[13] Tipo, preciso contar: estou com tanta fome... Sabe como é?|Não que eu seja comilona, nem nada! Na minha idade, isso é totalmente normal!
+[14] O mais legal da Elite dos Quatro? Hãã... Eu diria... o Bruno?|Não sou só eu. Todo mundo fala a mesma coisa, sério. Ele parece um homem e tanto...

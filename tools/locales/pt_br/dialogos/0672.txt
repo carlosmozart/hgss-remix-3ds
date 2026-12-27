@@ -1,0 +1,14 @@
+#! nomes dialogo tela=76
+[0] ~Erin
+[1] Fiquei com muita raiva de perder. Vou ter que treinar bem mais...|Este é o meu número. Sou a Erin, não esqueça! Quer batalhar comigo de novo?
+[2] Vou lembrar de ligar quando quiser batalhar de novo!
+[3] Ah... Que tristeza... Se quiser batalhar, venha ver a Erin... Sou eu!
+[4] Quero batalhar com você de novo. Vamos trocar números?
+[5] Ah... Perdi de novo! Quantas vezes já foram...?|Valeu por vir! Um presente para você!
+[6] O que foi? Espere, está mesmo me ligando daí, pertinho? Você tem medo de mim, por acaso? Por que não fala cara a cara?
+[7] O {V0, 10, 0} da Erin está bem mais forte que antes! Eu sei disso, porque a Erin sou eu!|Até mais. Tchauzinho!
+[8] E... e...|Acabei de batalhar, e a gente derrotou um {V0, 11, 0}!|Treinei os meus Pokémon direitinho!|Até mais. Tchauzinho!
+[9] Mas... mas...|Um {V0, 11, 0} selvagem fugiu de mim outra vez. Não é justo!|Até mais. Tchauzinho!
+[10] É a Erin. Quer batalhar comigo de novo? Vou esperar na {V4, 3, 0}!
+[11] Ei, {P}! Venha batalhar com a Erin! Vou esperar na {V4, 3, 0}!
+[12] Estou me esforçando para treinar os meus Pokémon! Volte para outra batalha!

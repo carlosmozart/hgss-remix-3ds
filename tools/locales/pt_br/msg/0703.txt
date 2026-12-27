@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] fb4b101b42
+Ian
+
+[1] 250d79cbf2
+Hmm. Se você viesse para a minha turma,\neu passaria a ser só o segundo melhor\faluno, né?\rQuero ficar mais forte antes que isso\naconteça. Então, troca números de\ftelefone comigo?\rAí a gente pode batalhar com os\nnossos Pokémon!{YESNO 0}
+
+[2] cfe090cd9c
+Legal. Ligo quando estiver pronto para\noutra batalha!\rVocê também pode me ligar!
+
+[3] 26b33fc9d5
+Espere… não me diga que você vai mesmo\nse transferir para a minha escola?!
+
+[4] 688fc11ba5
+Hmm. Se você viesse para a minha turma,\neu passaria a ser só o segundo melhor\faluno, né?\rAntes que isso aconteça, quero\nbatalhar mais com você para ficar bem\fmais forte! Vamos trocar números\fde telefone.\rAí a gente pode batalhar com os\nnossos Pokémon!{YESNO 0}
+
+[5] 805c3e51c8
+Quero lhe dar uma coisa como\nagradecimento por batalhar comigo!\fTome, uma Fruta!\r
+
+[6] e6d78c66e7
+Hm? Espere, onde você está? Tenho\nquase certeza de que está por perto.\rSe veio até aqui, pode chegar perto de\nmim, por favor!
+
+[7] e725b6cd24
+Sabe, aprendi muito vendo você\nbatalhar e venho praticando com o\fmeu {STRVAR_1 0, 10, 0}.\rGraças a você, a gente melhorou muito!\rMas, mesmo que a gente tenha ficado\nmais forte, você também deve ter\fficado, eu acho.\rEntão… quer dizer que ainda não vamos\nconseguir vencer você, eu acho!
+
+[8] 073b3f95e3
+Outro dia, usei as dicas que aprendi\nvendo você batalhar para derrubar um\f{STRVAR_1 0, 11, 0} selvagem!\rGraças a você, o meu Pokémon está bem\nmais forte!\rSe a gente se encontrar de\nnovo, tomara que você me mostre\fmais truques!
+
+[9] 284fb2c867
+Ei, ei, escute só!\rHá alguns dias, eu tentava pegar um\n{STRVAR_1 0, 11, 0} selvagem…\rFoi até o último instante, mas ele\nacabou fugindo!\rEu devia ter levado um montão de Poké\nBolas, eu sei…
+
+[10] 75d0114806
+Sabe, ultimamente ando com vontade de\nbatalhar com você de novo…\fO que me diz?\rTopa?\nEstou esperando na {STRVAR_1 4, 3, 0}!
+
+[11] 711a7a0c93
+Alô? A gente não combinou de batalhar\nna {STRVAR_1 4, 3, 0}?\rCom certeza você não esqueceu!\nVenha logo!
+
+[12] c63d41510e
+Ei, sabe por que eu sempre uso shorts?\rÉ porque são muito legais!\rSabe quando você rala o joelho e, de\nshorts, todo mundo vê os curativos?\fFico com cara de selvagem e perigoso!

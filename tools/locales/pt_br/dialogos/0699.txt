@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Kenny
+[1] O mesmo oponente, os mesmos Pokémon, mas o resultado da batalha é diferente toda vez!|Eu queria batalhar com você de novo. Vamos trocar números de telefone!
+[2] Assim que eu estiver pronto, ligo para você!
+[3] Entendi... Bom, por mim tudo bem. Sempre tenho a minha montanha!
+[4] Eu queria batalhar com você de novo. Vamos trocar números!
+[5] Que estranho... Estou ouvindo a sua voz tão bem...|Espere, você está por perto, né? Vamos falar pessoalmente!
+[6] Os Pokémon logo se afeiçoam a nós, Montanhistas, que amamos a natureza!|Não, não é só imaginação minha! Eu tenho provas! Sério, o meu {V0, 10, 0} nunca me desobedece!
+[7] Ei, escute só!|Ontem topei com um {V0, 11, 0} selvagem! No meio da natureza!|Claro que os meus Pokémon estavam em plena forma para a batalha. Foi ótimo. Tudo aconteceu tão naturalmente!|Como descrever essa sensação maravilhosa... Como pôr em palavras? Bom, por enquanto, que tal...|VIVAAAAA!
+[8] Há alguns dias, eu fazia uma trilha nas montanhas quando um {V0, 11, 0} selvagem pulou na minha frente.|Eu não estava nem um pouco preparado, e ele fugiu.|Dizem que nós, Montanhistas, apostamos a vida em estar prontos para tudo, então tenho que contar isso como um fracasso!
+[9] A gente precisa batalhar de novo, sem falta! É por isso que estamos conversando agora!|Acertei? Espero que sim! Vou esperar na {V4, 3, 0}!
+[10] A gente vai batalhar na {V4, 3, 0}, lembre-se. Estou aqui, esperando no meio da natureza!
+[11] É verdade... Passo quase o ano inteiro aqui na montanha...|Banho?|Na montanha não tem disso!|Em vez disso, procuro um rio de água corrente e me lavo nele.|É verdade! Há alguns dias, eu tomava banho no rio, e alguém me confundiu com um Nadador♂!

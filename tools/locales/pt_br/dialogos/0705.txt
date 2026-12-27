@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Gaven
+[1] Uau, que força a sua. Fazia tempo que eu não batalhava tão a sério.|Pode me dar o seu número de telefone?|Queria batalhar de novo depois de curar os meus Pokémon.
+[2] Como vencer você? Esse pensamento me atormenta o tempo todo...
+[3] Certo... Entendo... Mas, se mudar de ideia, é só chamar.
+[4] Pode me dar o seu número de telefone?|Queria batalhar de novo depois de curar os meus Pokémon.
+[6] Hã? Essa voz... Você está por perto, não está? Vamos falar pessoalmente.
+[7] O meu {V0, 10, 0} talvez seja melhor do que eu imaginava.|Duvido que eu veja um {V0, 10, 0} selvagem melhor que o meu.
+[8] Faz um tempo, tentei pegar um {V0, 11, 0} selvagem.|Ele conseguiu escapar.|Uma decisão errada pode levar ao fracasso total... Tome cuidado também.
+[9] Outro dia, derrotei um {V0, 11, 0} por muito pouco.|Nunca vi um {V0, 11, 0} selvagem ficar tão forte...|Não se deve baixar a guarda, nem contra um Pokémon que você já viu muitas vezes.
+[10] Vamos batalhar!|Vou esperar na {V4, 3, 0}. Avise quando estiver perto.
+[11,12] {P}, por que não está aqui?|Vou derrotar você na {V4, 3, 0}!
+[13] Sabe, não consigo esquecer a sua força...|Todo santo dia, fico obcecado com como vencer você...

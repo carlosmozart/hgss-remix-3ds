@@ -1,0 +1,43 @@
+#! nomes dialogo tela=76
+
+[0] 93a6742abd
+Alan
+
+[1] 027db82a25
+Quando ando lendo os livros da escola,\nfico olhando para baixo, então reparo\fnos itens pelo chão.\rDa próxima vez que achar algo, dou\npara você.\rMe dá o seu número de telefone?{YESNO 0}
+
+[2] 0284002e02
+Ligo assim que achar alguma coisa. Pode\ncontar com isso!
+
+[3] f9334ae2f2
+Ah… Achei que seria uma boa pausa ligar\npara você durante os estudos…
+
+[4] 24cad5e968
+Se eu achar algo, é seu. Então me\ndá o seu número de telefone?{YESNO 0}
+
+[5] 74947551fe
+Isto, isto! É seu! Tchã-ram!\r
+
+[6] d5041df72f
+Hã? Espere. Não me diga que está\npor perto?\rSerá que não percebeu porque também\nestava olhando para o chão?
+
+[7] c05f879e5c
+O meu {STRVAR_1 0, 10, 0} está ficando mais\nforte, exatamente como calculei!\rAliás, outro dia mesmo nocauteamos um\n{STRVAR_1 0, 11, 0} selvagem.\rEstudar antes deu certo!\rAté mais!
+
+[8] 3178a6fe3e
+O meu {STRVAR_1 0, 10, 0} está ficando mais\nforte, exatamente como calculei!\rAliás, ontem um {STRVAR_1 0, 11, 0} selvagem\nfugiu de mim.\rFoi um erro de cálculo meu…\rAté mais!
+
+[9] b6a946e209
+Estudei bastante desde aquela vez e\nmelhorei muito!\rEstou na {STRVAR_1 4, 3, 0}.\nPode vir batalhar?
+
+[10] 6de9735fb5
+Se a gente não batalhar logo, vou\nesquecer a minha estratégia!\rEstou esperando na {STRVAR_1 4, 3, 0}!
+
+[11] 9a8b1be59d
+Ainda não achei nada. Ligo se encontrar\nalguma coisa.
+
+[12] 4113fa5b1c
+He, he. Agora há pouco achei uma coisa\nmuito legal!\rVou dar para você. Pode vir buscar\nna {STRVAR_1 4, 3, 0}?
+
+[13] 2d06ea544a
+Tenho que fazer a lição de casa, então\npode vir buscar logo o seu presente?\rEstou esperando na {STRVAR_1 4, 3, 0}!

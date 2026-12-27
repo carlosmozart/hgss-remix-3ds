@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Misty
+[1] Pode repetir? Não estou ouvindo nada. Acho que a ligação está ruim.|Vá para outro lugar e ligue de novo, por favor!
+[2] Oi... Ah, oi! O que conta? Por aqui está tudo bem.|
+[3] Nós dois sabemos que há Líderes de Ginásio bem mais fortes que eu, né? É bom se preparar para suar.
+[4] Sinto muito, mas tenho um monte de coisa para fazer... Ando bem ocupada...|Bom, nas manhãs de quarta tenho um tempinho. Quer tentar ligar nesse horário?
+[5] Ah, oi, hoje estou livre! Vamos batalhar de novo?
+[6] Beleza! Então vejo você no Dojo de Luta, em Saffron!
+[7] Ah... Assim eu fico triste...
+[8] Não sei, não... Você só marcou comigo?|Já não tinha combinado alguma coisa com outra pessoa?
+[9] Estou esperando no Dojo de Luta, em Saffron. Se você me der um bolo, vou ficar triste.
+[10] Sim, aqui é a Misty... Oi, tudo bem?|
+[11] A gente combinou de se encontrar no Dojo de Luta, em Saffron.|Você se lembrou do nosso encontro? Estou esperando tanto por isso...
+[12] Ei, você já viajou por toda a região de Kanto? O que achou, perto de Johto? Tem muita paisagem linda aqui, né?|Eu amo principalmente o cabo da Rota 25!|Tenho tantas lembranças daquele litoral...|Que tipo de lembranças? Pfff! Até parece que vou contar!
+[13] Por falar nisso... Aquele sujeito estranho que apareceu no meu Ginásio esses dias...|Foi você quem o derrotou e o mandou embora, não foi?|Esqueci de agradecer!|Todo mundo no Ginásio ficou muito feliz. Muito obrigada!
+[14] Ei, ficou sabendo? Quem vence as seis pessoas da Rota 25 sem perder nenhuma vez pode fazer um pedido de amor verdadeiro!|Não sabia? Sério?|Bom, é porque acabei de inventar! Ha, ha, ha!

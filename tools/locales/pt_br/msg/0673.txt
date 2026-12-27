@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 2595f46fa8
+Torin
+
+[1] 31dc54aab9
+Sabe, vou praticar um montão para a\ngente batalhar de novo da próxima vez.\rIsso! Me dê o seu número para eu\npoder ligar!{YESNO 0}
+
+[2] 04327dce83
+Pronto, registro completo! Até mais!
+
+[3] 005575f243
+Que pena…
+
+[4] 08af5a50e0
+Ei! Você quer muito trocar números\nde telefone comigo, né?{YESNO 0}
+
+[5] 0b74517945
+Hã? Estou ouvindo o som de um moinho…\rIsso quer dizer que você está por\nperto, não está?\rEntão venha conversar direito!
+
+[6] fb9486ded7
+O meu {STRVAR_1 0, 10, 0} se esforça muito!\rTudo que aprendo na escola, ele me\najuda a revisar na hora.\rOs seus Pokémon escutam o que\nvocê diz?
+
+[7] ba54ab3ad5
+Ontem a gente batalhou com\num {STRVAR_1 0, 11, 0}!\rPraticamos tudo o que aprendi\nna escola!\rEm que escola você estuda? Sério, não é\nna minha? Não pode ser verdade, pode?
+
+[8] 164450a157
+Outro dia tentei pegar um {STRVAR_1 0, 11, 0},\nmas ele fugiu! Que decepção!\rE, para não esquecer essa decepção,\nanoto no caderno o nome do Pokémon\fque fugiu.\rO meu caderno está cheio de nomes\nde Pokémon!
+
+[9] 767d2cbafb
+Ei, venha batalhar comigo de novo. Vou\nesperar na {STRVAR_1 4, 3, 0}!
+
+[10] a4b207e34d
+Alô? Estou na {STRVAR_1 4, 3, 0}. A\ngente ia batalhar, não ia? Venha logo!
+
+[11] 11117129bc
+Hã? Você só me vê quando estou\nvoltando da escola?\rAcho que é mesmo…\rMas é que, na ida para a escola,\nestou sempre correndo para não\fchegar atrasado.\rAí não tenho tempo nenhum para\nbatalhas Pokémon!

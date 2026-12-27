@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Pryce
+[1] O quê? Não ouço você muito bem. Creio que a ligação está ruim.|Bem, se tem algo a me dizer, vá para outro lugar e tente ligar de novo.
+[2] Alô... Ah, olá, como vai? Eu vou bem, obrigado.|
+[3] Sabe, há Líderes de Ginásio mais fortes que eu por aí. Você deveria enfrentá-los. Não creio que perderia.
+[4] Costumo acordar bem cedo... Se vamos batalhar, a manhã é a minha melhor hora... Que tal me ligar na segunda de manhã?
+[5] Oh, que hora perfeita! Eu já começava a me entediar... Quer batalhar de novo?
+[6] A honestidade é uma virtude.|Então nos encontramos no Dojo de Luta, em Saffron, certo?
+[7] Entendo. Bem, se tem que ser assim...|Se mudar de ideia, me ligue.|Lembre-se: estou livre nas manhãs de segunda.
+[8] Hmm. Você tem mesmo tempo para me enfrentar agora?|Se tem planos com outras pessoas, deveria cuidar deles primeiro, não acha?
+[9] Muito bem, vejo você no Dojo de Luta, em Saffron. Não vou me atrasar. Não se preocupe!
+[10] Sim, aqui é o Pryce. Como vai?|
+[11] Marcamos uma batalha no Dojo de Luta, em Saffron. Você não esqueceu, não é? Estou lá à sua espera.
+[12] Como um dos meus filhos...|Não.|Você está mais para um dos meus netos...|É tão grande a diferença de idade entre mim e os Treinadores que me derrotam hoje em dia...|Mas o curioso é que, quando perco, não me sinto decepcionado.|Só me sinto feliz.|Feliz por Treinadores tão talentosos terem vindo me ver.|...Eu só queria contar isso a alguém, por isso liguei.|É só isso.
+[13] Sabe por que me chamam de Treinador do inverno? Lembra que o meu segundo nome é “Willow”, o salgueiro?|O salgueiro parece murchar no frio do inverno. Mas, na verdade, brota em dezenas de novos ramos.|O meu estilo de luta tem essa mesma força...|Está escrito em livros antigos. Você deveria procurar um dia.
+[14] Isso me lembra: você deteve a perfídia da Equipe Rocket, não foi?|Hunf... É um feito louvável e um dever à altura de quem conseguiu me derrotar.|Creio que ainda tenho várias coisas a aprender com você.|Espero ansioso por isso.

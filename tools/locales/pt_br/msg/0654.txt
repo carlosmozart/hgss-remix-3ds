@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 3755f3f206
+Jasmine
+
+[1] a844b4024b
+Alô? Não estou ouvindo muito bem…\nA ligação deve estar ruim…\rTente ligar de outro lugar, por favor.
+
+[2] 0ff851aa59
+Alô… Como vai? Eu estou bem, obrigada.\r
+
+[3] 1e2fe29788
+Há tantos Treinadores por aí bem mais\nfortes que eu…\fVocê deveria desafiá-los.
+
+[4] 3b4cc196ba
+Vejamos… Costumo estar livre às\nquartas, perto do meio-dia.\fPosso arranjar um tempinho…\rQue tal me ligar nesse horário…
+
+[5] 368a2260af
+A Amphy tem estado melhor. E eu também\nconsegui um tempo para mim.\rO que acha? Quer batalhar comigo\nde novo?{YESNO 0}
+
+[6] 38c551d450
+Certo… Bom, então vejo você em\nSaffron, no Dojo de Luta, está bem?
+
+[7] fd141e42cc
+Entendo…
+
+[8] bab75894ee
+Hã?\rAntes de batalhar comigo de novo, você\nnão tem outros compromissos?
+
+[9] 3f47d3cb2b
+Certo. Vou esperar no Dojo de Luta, em\nSaffron. Até lá.
+
+[10] 2aef1820db
+Aqui é a Jasmine. Pareço bem de saúde?\r
+
+[11] fa8642a997
+Você não esqueceu a promessa de me\nencontrar para uma batalha, esqueceu?\rAinda estou esperando você no Dojo de\nLuta, em Saffron…
+
+[12] 654dc9d483
+Você tem ido ao Farol?\rAndo tão ocupada… Quase não consigo ir\nlá ver a Amphy…\rMas… sempre que vejo as luzes do Farol\nà noite, eu penso: “Espero que você\festeja bem, Amphy.”
+
+[13] 509cb59235
+Hã… Faz tempo que quero perguntar uma\ncoisa… O que você achou do meu Ginásio?\fO clima era meio estranho?\rMas… quer dizer, o aço sempre parece\nfrio e pouco acolhedor. Eu queria que\fficasse pelo menos um pouquinho fofo.
+
+[14] 5c1b17a91b
+O Diretor Baoba, da Zona de Safári…\nEle veio uma vez ao meu Ginásio para\fse apresentar…\rEle fala de um jeito diferente, não é?\nOuvi dizer que isso se chama anástrofe…

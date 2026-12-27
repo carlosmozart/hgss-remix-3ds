@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Torin
+[1] Sabe, vou praticar um montão para a gente batalhar de novo da próxima vez.|Isso! Me dê o seu número para eu poder ligar!
+[2] Pronto, registro completo! Até mais!
+[3] Que pena...
+[4] Ei! Você quer muito trocar números de telefone comigo, né?
+[5] Hã? Estou ouvindo o som de um moinho...|Isso quer dizer que você está por perto, não está?|Então venha conversar direito!
+[6] O meu {V0, 10, 0} se esforça muito!|Tudo que aprendo na escola, ele me ajuda a revisar na hora.|Os seus Pokémon escutam o que você diz?
+[7] Ontem a gente batalhou com um {V0, 11, 0}!|Praticamos tudo o que aprendi na escola!|Em que escola você estuda? Sério, não é na minha? Não pode ser verdade, pode?
+[8] Outro dia tentei pegar um {V0, 11, 0}, mas ele fugiu! Que decepção!|E, para não esquecer essa decepção, anoto no caderno o nome do Pokémon que fugiu.|O meu caderno está cheio de nomes de Pokémon!
+[9] Ei, venha batalhar comigo de novo. Vou esperar na {V4, 3, 0}!
+[10] Alô? Estou na {V4, 3, 0}. A gente ia batalhar, não ia? Venha logo!
+[11] Hã? Você só me vê quando estou voltando da escola?|Acho que é mesmo...|Mas é que, na ida para a escola, estou sempre correndo para não chegar atrasado.|Aí não tenho tempo nenhum para batalhas Pokémon!

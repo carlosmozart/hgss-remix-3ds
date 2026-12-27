@@ -1,0 +1,175 @@
+#! nomes dialogo tela=76
+
+[0] b09e24940a
+Prof. Oak
+
+[1] 77a71b9c5d
+Alô, aqui é o Professor Oak…\rHmm… Que estranho. Conheço a sua voz,\n{STRVAR_1 3, 0, 0}, mas ao telefone ela fica\ftão diferente.
+
+[2] 77a71b9c5d
+Alô, aqui é o Professor Oak…\rHmm… Que estranho. Conheço a sua voz,\n{STRVAR_1 3, 0, 0}, mas ao telefone ela fica\ftão diferente.
+
+[3] c14748afdc
+Alô, aqui é o Professor Oak!\rVocê está pegando muitos Pokémon,\nnão é?
+
+[4] 20a57bdccf
+Alô, aqui é o Professor Oak!\nA sua Pokédex está ficando bem cheia!
+
+[5] 4d2537979d
+Alô, aqui é o Professor Oak!\rVocê avança em um ritmo incrível! Isso\nme lembra de quando eu era jovem!
+
+[6] f2d344e01d
+Alô, aqui é o Professor Oak!\rSe o cansaço bater, faça uma pausa.\nNão exagere!
+
+[7] c829282239
+Aqui é o Professor Oak…\rQuando gravo o meu programa de rádio,\ntenho que ir e voltar entre Kanto e\fJohto. Cansa um pouco…\rOh, mas deixe para lá! Você está indo\nmuito bem com a Pokédex!
+
+[8] 143ac4588d
+Alô, aqui é o Professor Oak!\rParece que você achou Pokémon que não\nsão de Johto nem de Kanto, não foi?\rVocê treina muito bem e está fazendo\ngrandes descobertas!
+
+[9] 78a665b793
+…Aqui é o Professor Oak. A pesquisa\ntem me tomado tanto tempo que quase\fnão durmo…\rOh, mas deixe para lá!\nA sua Pokédex avançou tanto. Mal posso\fesperar para vê-la!
+
+[10] fdf41911a8
+Alô, aqui é o Professor Oak!\rReparou que o seu círculo de amigos\ncresceu desde que você começou\fa Pokédex? Essa é a melhor parte\fdos Pokémon!
+
+[11] 330b5434f1
+Alô, aqui é o Professor Oak! Sabe,\nultimamente quase não vejo Treinadores\ftão maravilhosos quanto você!\rPreciso agradecer ao Professor Elm por\nnos apresentar!
+
+[12] f5d752e8f8
+Alô, aqui é o Professor Oak!\nOh, não precisa dizer nada! Sei melhor\fque ninguém o quanto você se esforça!\rPensei em lhe dar um presente como\nagradecimento… Bem, arranjei uma\fcoisa, mas esqueci completamente de\fentregar! Ha, ha, ha!\rOh, não se preocupe.\nSei que vai ser muito útil para você.\fÉ só vir aqui buscar!\rEspero você no meu Laboratório,\nem Pallet!\n
+
+[13] ab993fde6a
+Alô, aqui é o Professor Oak…\nOh, olá, {STRVAR_1 3, 0, 0}!\r
+
+[14] ab993fde6a
+Alô, aqui é o Professor Oak…\nOh, olá, {STRVAR_1 3, 0, 0}!\r
+
+[15] 7373241099
+E então, como vai a sua Pokédex?
+
+[16] 1a2285d888
+Sair
+
+[17] 5c239ce2b5
+Avaliar a Pokédex
+
+[18] c8dd930ec2
+Avaliar a Pokédex de Johto
+
+[19] e44225ebf3
+Avaliar a Pokédex Nacional
+
+[20] 6e98e76bdc
+Hmm, vejamos… Você viu {STRVAR_1 52, 5, 0} Pokémon e\npegou {STRVAR_1 52, 6, 0}! Muito bem!\r
+
+[21] cc39ffbdfd
+Mostre-me a sua Pokédex de novo\nquando quiser!
+
+[22] 500fbfeb73
+Uau! É uma Pokédex de Johto completa!\rGraças a você, {STRVAR_1 3, 0, 0}, a Pokédex\nde Johto está completa!\rUau… Você fez um trabalho incrível!
+
+[23] 500fbfeb73
+Uau! É uma Pokédex de Johto completa!\rGraças a você, {STRVAR_1 3, 0, 0}, a Pokédex\nde Johto está completa!\rUau… Você fez um trabalho incrível!
+
+[24] 3ab1c9576b
+Excelente!\nQue Pokédex Nacional impressionante!\rUau… Você atendeu às minhas\nexpectativas às mil maravilhas!\rNão, você as superou, {STRVAR_1 3, 0, 0}. Hoje\nvocê treina Pokémon como poucos!\rObrigado, {STRVAR_1 3, 0, 0}!
+
+[25] 3ab1c9576b
+Excelente!\nQue Pokédex Nacional impressionante!\rUau… Você atendeu às minhas\nexpectativas às mil maravilhas!\rNão, você as superou, {STRVAR_1 3, 0, 0}. Hoje\nvocê treina Pokémon como poucos!\rObrigado, {STRVAR_1 3, 0, 0}!
+
+[26] 1da4e398ff
+Você me surpreendeu mesmo!\rMas, como eu esperava, completou a\nPokédex de Johto. Sou muito grato!\rCom tanta determinação, aventuras\nainda mais emocionantes esperam por\fvocê no mundo dos Pokémon!
+
+[27] 56bd87ad12
+Você me surpreendeu de verdade!\rFoi muito além das minhas expectativas\nao completar a Pokédex Nacional!\rEstou sem palavras…!\rCom isso, o mundo dos Pokémon e dos\nTreinadores ficou mais vasto, mais\fprofundo e mais rico!\rAgora a pesquisa Pokémon não terá fim!
+
+[28] bc988b4211
+Procure Pokémon no mato!\r
+
+[29] c84d874f2f
+Bom. Vejo que você já sabe usar as\nPoké Bolas.\r
+
+[30] 20245fd931
+Você está melhorando, mas ainda tem um\nlongo caminho pela frente.\r
+
+[31] 3212bcbb9f
+Hmm, você está pegando Pokémon em um\nbom ritmo!\r
+
+[32] 8af3d813fe
+Dá para ver o seu esforço.\nA sua Pokédex está tomando forma.\r
+
+[33] ffdcc85d13
+Você os treina bem. Sabia que alguns\nPokémon não evoluem só com batalhas?\r
+
+[34] 2e95e8c8b9
+Você tem uma Vara de Pescar? Alguns\nPokémon só aparecem na pesca!\r
+
+[35] 4d1cd5201a
+Excelente! Parece que você leva jeito\npara colecionar!\r
+
+[36] 7134f8ed20
+Alguns Pokémon só aparecem em certas\nhoras do dia.\r
+
+[37] 0309abd51d
+A sua Pokédex está enchendo mesmo.\nContinue assim!\r
+
+[38] 9ff7b766bf
+Estou impressionado. Você não só pega\nPokémon, como também os faz evoluir.\r
+
+[39] 7357a0c89f
+Se aprender a usar bem as Poké Bolas\nespeciais do Kurt, vai pegar Pokémon\fcom mais facilidade!\r
+
+[40] 8c3c072bab
+Ao trocar Pokémon, você também troca\ninformações. Os amigos ajudam muito!\r
+
+[41] 16b4ad6f09
+Você está trocando os seus Pokémon? É\ndifícil fazer isto sem companhia!\r
+
+[42] 9413e5821a
+Uau! Você chegou a 200! A sua Pokédex\nestá ótima!\r
+
+[43] 719994dc9c
+Você achou tantos Pokémon!\nIsso ajudou muito os meus estudos!\r
+
+[44] b1e0a2857b
+Magnífico! Um dia você pode dar aulas\nsobre Pokémon como poucos!\r
+
+[45] 37c645f100
+A sua Pokédex é incrível! Já está em\nnível profissional!\r
+
+[46] 384f98f65f
+O objetivo pode estar longe, mas não\ndesista ainda! Siga em frente!\r
+
+[47] fccf770186
+Não se esqueça: alguns Pokémon só\naparecem em certas horas do dia!\r
+
+[48] 77754fc01c
+Se você quebrar pedras, alguns\nPokémon escondidos ali podem pular\fpara fora!\r
+
+[49] b4498598a6
+Que maravilha ter juntado tantos\nPokémon! O caminho é longo.\fContinue assim!\r
+
+[50] 7892f9ca1d
+Se usar Cabeçada em uma árvore, às\nvezes um Pokémon pode cair dela!\r
+
+[51] e5e3db317f
+Muitos Pokémon que não vivem em Johto\ngostam de se reunir na Zona de Safári.\r
+
+[52] 514007f087
+A música do rádio também pode\natrair Pokémon!\r
+
+[53] 0630b69db4
+Uau, você chegou tão longe…! Confesso\nque estou um pouco surpreso!\r
+
+[54] 6bc9de6f86
+Este é um momento decisivo! Não perca\no ânimo!\r
+
+[55] 491f9e4cb8
+Falta só um pouco! Espero muito\nde você!\r
+
+[56] fe502242b1
+Em todos os meus anos, nunca vi alguém\ntreinar de um jeito tão incrível!\r
+
+[57] ec746da06a
+E então, como vai a sua Pokédex?{YESNO 0}

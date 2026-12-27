@@ -1,0 +1,21 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+[0] Perfil de Treinador
+[1] Snap
+[2] Estamos sempre de olho em você! Está no ar o Perfil de Treinador!
+[3] Aquela cidade, esta cidade, aproximando as pessoas. É o Canal da Esquina.
+[4] Este menino ama o tipo Inseto!//Cheio de energia, ele corre pelo mato fechado para pegar Pokémon do tipo Inseto!//Nos morros e nos campos, faz o que quer. É o Caça-insetos!
+[5] Estas duas estão sempre juntas. Fazem aniversário no mesmo dia. Comem sempre juntas.//Será que você sabe quem é quem?//São as Gêmeas!
+[6] Voar majestoso pelo céu. Trocar a terra pelo ar livre.//Bater as asas com graça.//Cavalgar o vento e subir bem alto.//Um dia eu também quero voar lá!//É o Ornitólogo!
+[7] Cantando na cabana. Lá... Lá... Lá, lá, lá, lá...//O plano é um feriado de quatro dias e três noites.//Pescar no barco, caminhar nas montanhas e procurar EEVEE de leste a oeste.//É o Escoteiro!
+[8] Ela cumprimenta fazendo o sinal da paz e enche a caixa térmica de bebidas.//Sobe a montanha com um sorriso radiante, e dá para vê-la bem no horizonte.//Ah, não! Esqueceu a marmita!//A regra número um é proteger a natureza. É a Piqueniqueira!
+[9] Ele engoliu um pouco de mar sem querer, e agora o nariz arde.//Nada em volta das pedras, avança de peito, nada sem se cansar e... tem uma cãibra na perna!//Os pulmões se enchem fácil, mas é um dia de azar: está chovendo!//Coitado do Nadador!
+[10] Uma silhueta como a de Vênus. Um sorriso adorável e deslumbrante.//O apelido de “Sereia”.//Nada sem preocupação no começo da tarde. Está com fome, mas de dieta.//Quantos fãs animados!//Gotas de água nas covinhas.//Prefere brincar na água a passear. É a Nadadora!
+[11] Ele joga a linha na água fria, na esperança de pegar algo grande.//A linha dá um puxão. A boia afunda.//O que será que ele pegou? Animadas botas de borracha!//Coitado do Pescador!
+[12] O dia chegou ao fim, mas ainda está claro. Que estranho, você pensa.//Há um fogo intenso ardendo, e parece que vai queimá-lo.//Ele não precisa de vela. É um homem em chamas, que brinca com fogo sem cuidado.//É o Cospe-fogo!
+[13] Este Pokémon não é demais? A cauda tem um formato ótimo.//Quer trocar miniaturas? Quer ir lá em casa ver a minha coleção?//Ei! Esta marca está no lugar errado. Parece que caí em uma falsificação...//Mas é arte, de qualquer jeito!//É o Pokémaníaco!
+[14] Quebro dez telhas com um só golpe!//Tem gente que acha que sou só um brutamontes.//A palma da minha mão fica cheia de bolhas.//Nunca me esqueço de fazer a reverência e grito para me animar!//Sou o Faixa-preta!
+[15] Abraçar bem apertado, de rostinho colado.//Quero estar sempre com você, em meio a Pokémon maravilhosos.//Vou sussurrar o seu nome. É tanta felicidade que fico até com tontura.//Amo Pokémon! É o Pokéfã!
+[16] Um sujeito forte em um barco, avançando pelas ondas.//Dança, canta e se diverte à beça.//Mas, de volta à terra, é manso como um gatinho.//É o Marinheiro!
+[17] Já teve muito sucesso. Aprende repetindo sem parar.//Vive carregando cadernos por aí. Vai às aulas para crianças superdotadas.//Um maravilhoso Treinador Pokémon, o Estudante!
+[18] Ei, moleque, saia da minha frente! Se ficar aí parado, vai levar!//Sai da frente. Sai da frente. A minha moto vai passar!//O barulho é tanto que você vai tapar os ouvidos!//A gente faz fila e fecha a rua.//Vai lá. Tente parar a gente, os Motoqueiros!
+[19] Iorô... Iorô... Iorororô...//Ele canta bem alto, sem ligar para o que há em volta.//Um homem barbudo grita para o céu, lá da montanha distante.//Iorororô...//Fica tão feliz com o eco que volta. É o Montanhista!

@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 5b2970baf7
+Alfred
+
+[1] c789703e88
+Bem, agora que já nos conhecemos,\nvamos trocar números de telefone?{YESNO 0}
+
+[2] 5ff2a7a24f
+Que maravilha! Agora poderei ligar\nquando quiser.
+
+[3] 306924530c
+Entendo…\rComo era de se esperar, os jovens\npreferem passar o tempo com gente da\fmesma idade…
+
+[4] 06b0792081
+Você não quer mesmo trocar números\nde telefone comigo, quer?{YESNO 0}
+
+[5] b03a9117fe
+O que houve? Não estamos no mesmo\nandar neste momento?\rPor que não falamos pessoalmente?
+
+[6] 808648b5b3
+Que surpresa eu tive! Há alguns dias,\nrecebi um NOCTOWL em uma troca.\rAcontece que era o mesmo NOCTOWL que\neu tinha dado a outra pessoa em uma\ftroca, anos atrás!\rÉ como dizem: “tudo que vai, volta”.\nE ele voltou para mim.\rEste mundo é mesmo pequeno!
+
+[7] f8629837dd
+É um pouco decepcionante. Há alguns\ndias, recebi um NOCTOWL em uma troca.\rEra um NOCTOWL tão familiar…\rPensei que fosse aquele que eu mesmo\ntreinei, no começo!\rDe algum jeito, ele tinha achado o\ncaminho de volta… Fiquei tão comovido…\fMas, olhando de perto, vi que não era o\fNOCTOWL que eu pensava.\rEsse tipo de coisa não acontece de\nverdade neste mundo, não é?
+
+[8] b77b27b3a1
+Sabe, sempre que tento pegar um\nPokémon selvagem, ele acaba fugindo. Já\faconteceu tantas vezes.\rUns dias atrás, um RATTATA escapou\nde mim…\rQuando encontro uma pessoa ou um\nPokémon, sempre faço questão de tirar\fo chapéu e me apresentar como se deve,\fe é aí que eles fogem.\rOs RATTATA são criaturas\ntão mal-educadas…
+
+[9] e4f1a830ad
+Ha, ha, gostaria de batalhar de novo?\nAcho uma ótima ideia!\rEncontro você no {STRVAR_1 4, 3, 0}!
+
+[10] 171e3b6ac6
+Está tudo bem? Você se esqueceu do\nnosso compromisso?\rEstou esperando no {STRVAR_1 4, 3, 0}.\nAté já!
+
+[11] 3c61720360
+Assim, ligando para alguém jovem como\nvocê, a gente pode trocar informações.\rÉ assim que os Pokémon aproximam as\npessoas, não é?\rOs Pokémon são mesmo criaturas\nextraordinárias.

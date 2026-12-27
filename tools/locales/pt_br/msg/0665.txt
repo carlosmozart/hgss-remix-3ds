@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 3d73461400
+Bill
+
+[1] e171661697
+Alô, é {STRVAR_1 3, 0, 0}?\rIsso me lembra… Os telefones\ntransformam a voz em eletricidade para\flevá-la bem longe, não é?\rEntão, com essa tecnologia, daria para\ntransformar Pokémon em eletricidade e\fmandá-los para longe também, não?\rFoi com base nessa teoria que inventei o\nSistema de Armazenamento de Pokémon!\rBom, não é tão simples quanto um\ntelefone, mas deu para entender, né?
+
+[2] e171661697
+Alô, é {STRVAR_1 3, 0, 0}?\rIsso me lembra… Os telefones\ntransformam a voz em eletricidade para\flevá-la bem longe, não é?\rEntão, com essa tecnologia, daria para\ntransformar Pokémon em eletricidade e\fmandá-los para longe também, não?\rFoi com base nessa teoria que inventei o\nSistema de Armazenamento de Pokémon!\rBom, não é tão simples quanto um\ntelefone, mas deu para entender, né?
+
+[3] c4fb337304
+Quem fala?\r{STRVAR_1 3, 0, 0}, é você? Espere um segundo…\r… …\r
+
+[4] c4fb337304
+Quem fala?\r{STRVAR_1 3, 0, 0}, é você? Espere um segundo…\r… …\r
+
+[5] dd525ad4e9
+Bom, a Caixa do PC que você está usando\nagora se chama {STRVAR_1 11, 10, 0}.\rÉ um nome fácil de lembrar. Fácil de\nlembrar é sempre melhor.\rCerto, contando o espaço que resta em\n{STRVAR_1 11, 10, 0}, ainda cabem mais {STRVAR_1 52, 11, 0} Pokémon\fno PC.\r
+
+[6] d9c3078106
+Agora você está usando a Caixa do PC\nchamada {STRVAR_1 11, 10, 0}, certo?\rQue nome ótimo! Gostei muito.\rCerto, contando o espaço que resta em\n{STRVAR_1 11, 10, 0}, ainda cabem mais {STRVAR_1 52, 11, 0} Pokémon\fno PC.\r
+
+[7] c1c86c69d5
+Então a sua Caixa do PC se chama\n{STRVAR_1 11, 10, 0}, certo?\rNão é um nome comum. Sinto que você\nsabe reconhecer um bom nome…\rCerto, contando o espaço que resta em\n{STRVAR_1 11, 10, 0}, ainda cabem mais {STRVAR_1 52, 11, 0} Pokémon\fno PC.\r
+
+[8] 646d68d10f
+Ligue de novo quando quiser…
+
+[9] 029f49f270
+As suas Caixas do PC estão cheias!\rSe quiser pegar mais, vai ter que soltar\nalguns Pokémon.\r
+
+[10] 648d503e8b
+Olá, aqui é o Bill.\rSabe que as suas Caixas do PC estão\ncheias, né?\rVocê fez um ótimo trabalho\npegando Pokémon!\rSério, é maravilhoso. Tiro o chapéu!\rDito isso, você entende que, com as\nCaixas cheias assim, não dá para pegar\fmais Pokémon, né? Só para avisar.
+
+[11] 648d503e8b
+Olá, aqui é o Bill.\rSabe que as suas Caixas do PC estão\ncheias, né?\rVocê fez um ótimo trabalho\npegando Pokémon!\rSério, é maravilhoso. Tiro o chapéu!\rDito isso, você entende que, com as\nCaixas cheias assim, não dá para pegar\fmais Pokémon, né? Só para avisar.

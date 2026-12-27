@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 3b24490d16
+Bugsy
+
+[1] 44246ee7c1
+Hã? Não estou ouvindo direito! Acho que\na ligação está ruim.\rLigue de outro lugar!
+
+[2] 65430613ba
+Alô? Tudo bem? Eu estou ótimo,\ncomo sempre!\r
+
+[3] 01744842b3
+Tem tantos Líderes de Ginásio mais\nfortes que eu por aí.\rVocê quer visitar todos os Ginásios da\nregião, né? Que legal! Continue assim!
+
+[4] 37c52f2e8d
+Às quintas, perto do meio-dia, costumo\nestar livre. Se quiser rever os\fmeus Pokémon do tipo Inseto, ligue\fnesse horário!
+
+[5] 3be2d68b2c
+Ah, você ligou bem na hora!\nNão estou fazendo nada agora. Quer\fbatalhar de novo?{YESNO 0}
+
+[6] 8d965e3541
+Beleza!\rAté já, no Dojo de Luta, em Saffron!
+
+[7] 74dd5b5dc8
+Entendi… Bom, fazer o quê…
+
+[8] 3be0e097ee
+Hã? Que bom que você quer batalhar,\nmas não tem outros planos?\rCuide deles primeiro e depois me ligue.
+
+[9] 7f260d21c9
+Beleza, vou esperar você no Dojo de\nLuta, em Saffron! Quem chegar por\fúltimo perde!
+
+[10] 2a35bf3d12
+Sim, aqui é o Bugsy… O que manda?\r
+
+[11] 0ca6ecf874
+Ei, a gente não marcou de se encontrar\nno Dojo de Luta, em Saffron, para\fbatalhar? Você esqueceu, ou o quê?
+
+[12] 7e5bc42af6
+Sabe, toda criança adora Pokémon do\ntipo Inseto.\rMas, por algum motivo, conforme\ncrescem, as pessoas vão gostando cada\fvez menos deles.\rE você? Ainda gosta de Pokémon do\ntipo Inseto?\rEu, mesmo depois de crescer, nunca vou\ndeixar de gostar deles.\fDe jeito nenhum!
+
+[13] 6bdd8475f9
+O truque do meu Ginásio é bem\ndiferente, né?\rParece que foi muito difícil montar\naquilo… Mas, na verdade, foi bem fácil.\rPrimeiro a gente passou as cordas pelo\nGinásio, e depois os Pokémon ajudaram a\fterminar todo o resto!
+
+[14] 764101975c
+Acho que já comentei, mas você\nsabia que pesquiso os Pokémon do\ftipo Inseto?\rSão tantas espécies que é meio\ndifícil, sabe?\rE olha que estudo só os do tipo Inseto,\ne já é complicado assim.\rGente como o Professor Elm e o\nProfessor Oak, que estuda Pokémon de\ftodos os tipos, é demais, né?

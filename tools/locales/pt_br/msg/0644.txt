@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 275665aca5
+Whitney
+
+[1] 61f42dc6a3
+Tipo, oi? Não estou ouvindo direito.\nA ligação deve estar ruim.\rTente ligar de outro lugar!
+
+[2] 2bc9756b16
+Alô… Tipo, e aí, tudo bem? Aqui está\ntudo ótimo… totalmente!\r
+
+[3] 7adb4963b8
+Tem tantos Líderes de Ginásio mais\nfortes que eu… Tipo, preciso muito me\fesforçar mais e melhorar!
+
+[4] 92c90daf30
+Sábado ao meio-dia quase sempre fico no\ntédio. Não tem nada para fazer… Tipo…\fEntão me liga no sábado, tá?
+
+[5] f32ef88052
+É, estou no tédio! Nada para fazer!\nAh, já sei! Quer batalhar comigo\fde novo?{YESNO 0}
+
+[6] 1f265b2cff
+Com certeza! Eu também quero\nmuito batalhar!\rTipo, você sabe onde me achar… No Dojo\nde Luta, em Saffron.
+
+[7] 31102f60fa
+Quê? Tipo, que chaaato…
+
+[8] c57af99505
+Tipo, sério? Você tem mesmo tempo para\nbatalhar comigo?\rNão vá quebrar a promessa que fez a\noutra pessoa. Isso não é justo!
+
+[9] 51262ee148
+Estou esperando no Dojo de Luta, em\nSaffron. Promessa quebrada não tem\fperdão, entendeu?
+
+[10] decad5da5c
+Tipo, aqui é a Whitney. Tudo bem?\r
+
+[11] ae5aa68ca5
+Não esqueça que você prometeu me\nencontrar no Dojo de Luta, em Saffron.\fVocê não vai me deixar esperando, vai?
+
+[12] b7a578b59d
+Tipo, você já foi à Fazenda Moomoo,\nperto da Rota 39?\rO meu fofo… Tipo, quer dizer, o meu\nMILTANK, está passando um tempo lá…
+
+[13] 7610ed685d
+Tipo, preciso contar: estou com tanta\nfome… Sabe como é?\rNão que eu seja comilona, nem nada! Na\nminha idade, isso é totalmente normal!
+
+[14] 36390a8436
+O mais legal da Elite dos Quatro? Hãã…\nEu diria… o Bruno?\rNão sou só eu. Todo mundo fala a mesma\ncoisa, sério. Ele parece um homem\fe tanto…

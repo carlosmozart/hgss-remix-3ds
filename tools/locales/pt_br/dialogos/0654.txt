@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Jasmine
+[1] Alô? Não estou ouvindo muito bem... A ligação deve estar ruim...|Tente ligar de outro lugar, por favor.
+[2] Alô... Como vai? Eu estou bem, obrigada.|
+[3] Há tantos Treinadores por aí bem mais fortes que eu... Você deveria desafiá-los.
+[4] Vejamos... Costumo estar livre às quartas, perto do meio-dia. Posso arranjar um tempinho...|Que tal me ligar nesse horário...
+[5] A Amphy tem estado melhor. E eu também consegui um tempo para mim.|O que acha? Quer batalhar comigo de novo?
+[6] Certo... Bom, então vejo você em Saffron, no Dojo de Luta, está bem?
+[7] Entendo...
+[8] Hã?|Antes de batalhar comigo de novo, você não tem outros compromissos?
+[9] Certo. Vou esperar no Dojo de Luta, em Saffron. Até lá.
+[10] Aqui é a Jasmine. Pareço bem de saúde?|
+[11] Você não esqueceu a promessa de me encontrar para uma batalha, esqueceu?|Ainda estou esperando você no Dojo de Luta, em Saffron...
+[12] Você tem ido ao Farol?|Ando tão ocupada... Quase não consigo ir lá ver a Amphy...|Mas... sempre que vejo as luzes do Farol à noite, eu penso: “Espero que você esteja bem, Amphy.”
+[13] Hã... Faz tempo que quero perguntar uma coisa... O que você achou do meu Ginásio? O clima era meio estranho?|Mas... quer dizer, o aço sempre parece frio e pouco acolhedor. Eu queria que ficasse pelo menos um pouquinho fofo.
+[14] O Diretor Baoba, da Zona de Safári... Ele veio uma vez ao meu Ginásio para se apresentar...|Ele fala de um jeito diferente, não é? Ouvi dizer que isso se chama anástrofe...

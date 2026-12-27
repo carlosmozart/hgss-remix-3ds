@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Jose
+[1] Fiu! Fiiiiiu!|Quando o meu FARFETCH’D vê uma coisa bonita, ele vai lá e pega.|Você gosta de coisas bonitas? Posso dividir, se ele pegar mais.|Que tal a gente trocar números de telefone? Eu ligo se ele achar algo.
+[2] Ligo assim que tiver uma coisa bonita.
+[3] Tem certeza? Bom, avise se mudar de ideia.
+[4] Fiu! Fiiiiiu! Você gosta de coisas bonitas?|Posso dividir, se o FARFETCH’D for lá e pegar mais.|Você me dá o seu número de telefone?
+[5] Fiu! Fiiiiiu!|Hã?|...Ah, entendi. Pensei que o meu assobio tivesse atraído você até aqui.|Não foi isso. Você só veio pelo Fragmento de Estrela, né? Aqui está!
+[6] Fiu! Fiiiiiu!|...Hã? Espere, não me diga que está ligando daqui de perto?|Então por que não chega mais perto e fala pessoalmente?
+[7] Ei, escute, o talo do meu {V0, 10, 0} tem um cheirinho tão bom.|Esse cheiro abre o meu apetite!|A gente se vê!
+[8] Faz um tempo, o meu FARFETCH’D nocauteou um {V0, 11, 0}. Você devia ter visto como ele maneja aquele talo.|Incrível! A gente se vê!
+[9] Topei com um {V0, 11, 0} selvagem...|Tentei pegá-lo, mas ele fugiu mais rápido do que eu esperava. Foi meio decepcionante.|A gente se vê!
+[10] Quer batalhar de novo?|Por algum motivo, o meu FARFETCH’D está todo agitado, doido para lutar.|Estou na {V4, 3, 0}. Fique de olho para me achar, tá?
+[11,12] {P}, pode vir rápido? O FARFETCH’D está agitado.|Se você demorar, ele é capaz de me bater com o talo!|{V4, 3, 0}! Por favor, venha assim que puder!
+[13] Ainda não tenho o que prometi a você.|Ligo assim que tiver, então pode esperar mais um pouquinho?
+[14] O meu FARFETCH’D estava com uma coisa bonita no bico.|Como prometi, pode ficar com ela.|Venha até a {V4, 3, 0} e ela é sua.
+[15] O que houve? Não quer o presente?|Venha até a {V4, 3, 0} e ele é seu.

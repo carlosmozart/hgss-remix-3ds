@@ -1,0 +1,102 @@
+# As frases 6 a 18 e 19 a 31 são sorteadas e juntadas: "ao vê-lo pela primeira vez,
+# você não vai conseguir parar de rir!". Cada uma cabe em uma linha.
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+
+[0] d4e6c6aa4f
+Conversa Pokémon
+
+[1] a7d45b613b
+Mary e Oak
+
+[2] 17b31d0624
+Mary: Um alô para todos os fãs\nde Pokémon!\nCom vocês, o maior especialista em\nPokémon, o Professor Oak, e, claro, eu,\na Mary!
+
+[3] 796498a196
+Pokémon! Pokémon!\nCanal Pokémon…
+
+[4] 6586c78de5
+Professor Oak: Dá para ver {STRVAR_1 0, 1, 0}\npor aqui: {STRVAR_1 4, 0, 0}!
+
+[5] 5dad96686a
+Mary: {STRVAR_1 0, 1, 0}:\n{STRVAR_1 28, 2, 0}\n{STRVAR_1 28, 3, 0}
+
+[6] a8b5a9215a
+logo à primeira vista,
+
+[7] 9d6da89d95
+em tamanha quantidade,
+
+[8] 42f9a9ff7c
+sem nenhum motivo,
+
+[9] f65e6ba1a8
+só quando você está lá,
+
+[10] 929b17543e
+visto de cima ou de baixo,
+
+[11] 29aefd5033
+se ele andar ao seu lado,
+
+[12] f1030a4f79
+se você o chamar pelo nome,
+
+[13] acf476fee8
+visto de outro ângulo,
+
+[14] a795bcdcf1
+com aquele jeito de professor,
+
+[15] 5d72ae7984
+sem que você resista,
+
+[16] 7c01fd38da
+a qualquer hora,
+
+[17] 75be019e1f
+se você der uma cutucadinha,
+
+[18] 0db719b97f
+mais do que se espera,
+
+[19] 4fb0dafc1e
+vai fazer você rir sem parar!
+
+[20] 0435db7fdc
+vai deixar você à vontade.
+
+[21] 9aa05e70b9
+vai encher você de esperança.
+
+[22] a3e8b9505b
+vai prender o seu olhar.
+
+[23] 04bc675c3a
+vai cativar você!
+
+[24] aa67089e7b
+vai ser um grande amigo!
+
+[25] e1b8d57c56
+vai fazer todos admirarem você!
+
+[26] 9e3bfae130
+nunca vai deixar de surpreender!
+
+[27] d17d99ec2f
+vai dar muito charme a você.
+
+[28] 2a1efccf36
+vai parecer maravilhoso…
+
+[29] 1c2c1c04d7
+vai deixar você com estilo.
+
+[30] 7286696285
+vai causar uma sensação estranha…
+
+[31] 524ba395dd
+vai parecer um Pokémon bem típico.
+
+[32] d67d75d36b
+Mary: Notícia urgente!\nUm bando de {STRVAR_1 0, 1, 0} resolveu\naparecer neste lugar:\n{STRVAR_1 4, 0, 0}!\nSe você é Treinador e queria muito achar\n{STRVAR_1 0, 1, 0}, corra para lá:\n{STRVAR_1 4, 0, 0}!\nFim da notícia urgente!

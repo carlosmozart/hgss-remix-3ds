@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] c45c490707
+Kenji
+
+[1] c16713bed5
+A nossa batalha foi notável!\rDesejo algo que me faça lembrar\nde você!\rQuem sabe o seu número de telefone?\rO treino não me deixa conversar\nmuito, mas…{YESNO 0}
+
+[2] 5f06b11c60
+Preciso treinar mais para ser o\nmais poderoso!
+
+[3] 8edaa9bc24
+Se decidir que quer o meu número, venha\nme procurar.
+
+[4] f106ff779d
+O treino dificulta conversar. Mesmo\nassim, quer anotar o meu número?{YESNO 0}
+
+[5] 898edbfd57
+Hoje eu gostaria de agradecer a\nvocê, {STRVAR_1 3, 0, 0}!\rTenho treinado totalmente só… Fiquei\nfeliz por você se importar e ligar…\r{STRVAR_1 3, 0, 0}! Quero que fique com isto!\r
+
+[6] e61dc72f10
+A sua força não permite carregar\nmais nada! Vou guardar isto até você\fesvaziar a Bolsa!
+
+[7] 8985deaae1
+Perdão? Se está por perto, eu\napreciaria a gentileza de falar cara\fa cara!
+
+[8] c2a2f6d92e
+Você continua na sua jornada? Eu sigo\ndedicado ao meu treino. Uooooaaarrrgh!
+
+[9] 09612395f2
+Mil desculpas, mas não tenho tempo para\nconversar durante o treino!\rAmanhã terei tempo para conversar!\nYiiihah!
+
+[10] 3e62ba67b8
+Pretendo fazer uma pausa para o\nalmoço, então venha me visitar nessa\fhora! Aiiiyah!
+
+[11] cc6e4eb406
+Estou fazendo uma pausa na Rota 45!\nPor que não passa aqui?\fPodemos batalhar!
+
+[12] ae2b8b8302
+Descansei bem na pausa do almoço.\nAgora é hora de voltar ao\ftreino! Ooooryaah!

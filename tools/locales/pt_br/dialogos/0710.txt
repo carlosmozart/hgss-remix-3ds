@@ -1,0 +1,14 @@
+#! nomes dialogo tela=76
+[0] ~Walt
+[1] O que eu mais faço é cuspir fogo, mas quer trocar números de telefone?
+[2] Isso aí!|Não se preocupe. Eu paro de cuspir fogo enquanto a gente estiver ao telefone... então me ligue um dia!
+[3] Eu sabia que nós, Cospe-fogos, não somos muito queridos...
+[4] Ah! Quer cuspir fogo comigo?|...Ah, não quer.|Então quer trocar números de telefone, afinal?
+[5] Tudo bem. Prometo que não queimo você, então pode vir falar comigo pessoalmente.
+[6] Sabe, muita gente entende errado.|Pode parecer que nós, Cospe-fogos, usamos o fogo para ameaçar os nossos Pokémon no treino.|Mas não é nada disso! A gente treina os Pokémon normalmente! Não é, {V0, 10, 0}?|Cuspir fogo é só um passatempo!
+[7] Buoaaahbobobo!|O que acha? Descobri uma técnica nova para cuspir fogo!|Bom, por telefone não dá para ver...|Deixe para lá. Ontem peguei um {V0, 11, 0} selvagem.|Acho que logo vou começar a treiná-lo.
+[8] Você gosta de {V0, 11, 0}?|Eu... acho mais ou menos. Tem de tudo neste mundo.
+[9] Buoaaahbobobo! Hoje é um grande dia!|Você devia batalhar comigo de novo! Estou esperando e treinando na {V4, 3, 0}!
+[10] Já estou pronto, esperando você na {V4, 3, 0}, então venha logo!
+[11] Sabe como existem tantos tipos de Pokémon, né?|Cada tipo tem pontos fortes e fracos, então não é fácil dizer qual é o melhor.|Mas...|Eu só posso escolher o tipo Fogo! Buoaaahbobobo!!
+[12] Sabia que hoje tem Concurso de Captura de Insetos?|Não sou muito fã de Pokémon do tipo Inseto, mas o Parque Nacional nem fica tão longe da Rota 35... Acho que vou lá dar uma olhada.

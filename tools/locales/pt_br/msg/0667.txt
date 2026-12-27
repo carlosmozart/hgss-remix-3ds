@@ -1,0 +1,127 @@
+#! nomes dialogo tela=76
+
+[0] 96a2b7d194
+Baoba
+
+[1] 89bf10755b
+Tão de perto, acho que nunca fiz\nalgo assim!\rFalar ao telefone, quero dizer!
+
+[2] 0dbacd1ff9
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEsperar, eu fiz você, desculpe! Enfim\naberta, a Zona de Safári está!\rOnde ela fica, você sabe?\rO portão dentro da caverna, em\nCianwood, conhece?\rSe passar por ali e andar um pouco,\nlogo a Zona de Safári você verá!\rFora de mão, um pouco ela é, mas venha\nnos visitar!
+
+[3] 0dbacd1ff9
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEsperar, eu fiz você, desculpe! Enfim\naberta, a Zona de Safári está!\rOnde ela fica, você sabe?\rO portão dentro da caverna, em\nCianwood, conhece?\rSe passar por ali e andar um pouco,\nlogo a Zona de Safári você verá!\rFora de mão, um pouco ela é, mas venha\nnos visitar!
+
+[4] 29720c8842
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEsperar, eu fiz você, desculpe!\nNo próximo teste, enfim pensei.\rNa Zona de Safári, os detalhes eu dou.\nAté lá!
+
+[5] 29720c8842
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEsperar, eu fiz você, desculpe!\nNo próximo teste, enfim pensei.\rNa Zona de Safári, os detalhes eu dou.\nAté lá!
+
+[6] 86ae3e59a6
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEsperar, eu fiz você, desculpe! Em um\njeito novo de brincar, pensei!\rArrumação de Objetos, ele se chama!\rNa Zona de Safári, os detalhes eu dou.\nAté lá!
+
+[7] 86ae3e59a6
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEsperar, eu fiz você, desculpe! Em um\njeito novo de brincar, pensei!\rArrumação de Objetos, ele se chama!\rNa Zona de Safári, os detalhes eu dou.\nAté lá!
+
+[8] 4eb43b6ac5
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rObjetos novos, nós criamos.\rCom eles, muitos Pokémon diferentes\nvocê deve encontrar.\rO seu melhor, faça!
+
+[9] 4eb43b6ac5
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rObjetos novos, nós criamos.\rCom eles, muitos Pokémon diferentes\nvocê deve encontrar.\rO seu melhor, faça!
+
+[10] fa09a69b84
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rObjetos novos, nós criamos! Tantos\neles são agora!\rCom estes a mais, suficiente deve ser,\neu acho!\rVários objetos diferentes, tente pôr,\npara ver que Pokémon você encontra.
+
+[11] fa09a69b84
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rObjetos novos, nós criamos! Tantos\neles são agora!\rCom estes a mais, suficiente deve ser,\neu acho!\rVários objetos diferentes, tente pôr,\npara ver que Pokémon você encontra.
+
+[12] e0e5fc77f6
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEm um jeito novo de brincar, pensei!\nArrumação de Objetos, ele se chama!\r…Espere… Disso, eu já falei?\rBom, objetos novos para a Arrumação de\nObjetos, nós temos…\r…Disso também, eu já falei…\rBom, tudo bem! Se à Zona de Safári\nvocê vier, do que estou falando\fvai entender!\rAté lá!
+
+[13] e0e5fc77f6
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rEm um jeito novo de brincar, pensei!\nArrumação de Objetos, ele se chama!\r…Espere… Disso, eu já falei?\rBom, objetos novos para a Arrumação de\nObjetos, nós temos…\r…Disso também, eu já falei…\rBom, tudo bem! Se à Zona de Safári\nvocê vier, do que estou falando\fvai entender!\rAté lá!
+
+[14] 8cbfad8303
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rMudança nos Pokémon houve, parece.\nO lugar é este: {STRVAR_1 4, 10, 0}…\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[15] 8cbfad8303
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rMudança nos Pokémon houve, parece.\nO lugar é este: {STRVAR_1 4, 10, 0}…\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[16] c70c572206
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0}\fe {STRVAR_1 4, 11, 0}.\rSe objetos que combinam com a Área\nvocê puser, os Pokémon que moram\flá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[17] c70c572206
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0}\fe {STRVAR_1 4, 11, 0}.\rSe objetos que combinam com a Área\nvocê puser, os Pokémon que moram\flá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[18] 0045fc61af
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0}, {STRVAR_1 4, 11, 0}\fe {STRVAR_1 4, 12, 0}.\rSe objetos que combinam com a Área\nvocê puser, os Pokémon que moram\flá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[19] 0045fc61af
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0}, {STRVAR_1 4, 11, 0}\fe {STRVAR_1 4, 12, 0}.\rSe objetos que combinam com a Área\nvocê puser, os Pokémon que moram\flá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[20] 53f0cdafe6
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0},\f{STRVAR_1 4, 11, 0}, {STRVAR_1 4, 12, 0}\fe {STRVAR_1 4, 13, 0}.\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[21] 53f0cdafe6
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0},\f{STRVAR_1 4, 11, 0}, {STRVAR_1 4, 12, 0}\fe {STRVAR_1 4, 13, 0}.\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[22] d3259e5e2d
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0}, {STRVAR_1 4, 11, 0},\f{STRVAR_1 4, 12, 0}, {STRVAR_1 4, 13, 0}\fe {STRVAR_1 4, 14, 0}.\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[23] d3259e5e2d
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rOs lugares são estes:\n{STRVAR_1 4, 10, 0}, {STRVAR_1 4, 11, 0},\f{STRVAR_1 4, 12, 0}, {STRVAR_1 4, 13, 0}\fe {STRVAR_1 4, 14, 0}.\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[24] 591f6318c9
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[25] 591f6318c9
+Oh, olá, {STRVAR_1 3, 0, 0}! O Diretor Baoba,\naqui fala.\rUma pequena mudança nos Pokémon da\nZona de Safári houve, parece!\rCom os mesmos objetos na mesma Área,\ndepois de um tempo, os Pokémon que\fmoram lá mudam.\rSe a Área você tirar e depois refizer\ncom os mesmos objetos, os Pokémon de\fantes voltam. Preocupação, não tenha!
+
+[26] 0b6f027288
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rDesculpas, eu peço. Pronta, a Zona de\nSafári ainda não está. Um pouco mais de\fpaciência, por favor, tenha.\rMais tarde, eu ligo.
+
+[27] 0b6f027288
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rDesculpas, eu peço. Pronta, a Zona de\nSafári ainda não está. Um pouco mais de\fpaciência, por favor, tenha.\rMais tarde, eu ligo.
+
+[28] 0d49fcc91d
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rAberta, a Zona de Safári agora está!\nQuando quiser, venha!\rOnde ela fica, você sabe?\rO portão dentro da caverna, em\nCianwood, conhece?\rSe passar por ali e andar um pouco,\nlogo a Zona de Safári você verá!\rBom, até lá!
+
+[29] 0d49fcc91d
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rAberta, a Zona de Safári agora está!\nQuando quiser, venha!\rOnde ela fica, você sabe?\rO portão dentro da caverna, em\nCianwood, conhece?\rSe passar por ali e andar um pouco,\nlogo a Zona de Safári você verá!\rBom, até lá!
+
+[30] d244efdd90
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rUm GEODUDE na Zona de Safári, você\nconsegue pegar?\rO seu melhor, faça!
+
+[31] d244efdd90
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rUm GEODUDE na Zona de Safári, você\nconsegue pegar?\rO seu melhor, faça!
+
+[32] 6a7c73e053
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rDesculpe, no próximo desafio ainda\nestou pensando. Um pouco mais de\ftempo, pode me dar?
+
+[33] 6a7c73e053
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rDesculpe, no próximo desafio ainda\nestou pensando. Um pouco mais de\ftempo, pode me dar?
+
+[34] d397104c65
+Oh, olá, {STRVAR_1 3, 0, 0}! No próximo desafio,\nenfim pensei.\rNa Zona de Safári, os detalhes eu dou.\nAté lá!
+
+[35] d397104c65
+Oh, olá, {STRVAR_1 3, 0, 0}! No próximo desafio,\nenfim pensei.\rNa Zona de Safári, os detalhes eu dou.\nAté lá!
+
+[36] 4307dfd7e0
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rUm SANDSHREW na Área do Deserto, você\nconsegue pegar?\rO seu melhor, faça!
+
+[37] 4307dfd7e0
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rUm SANDSHREW na Área do Deserto, você\nconsegue pegar?\rO seu melhor, faça!
+
+[38] b753493c44
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rEm um jeito novo de brincar na Zona de\nSafári, estou pensando.\rSe uma ideia eu tiver, para você com\ncerteza ligo!
+
+[39] b753493c44
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rEm um jeito novo de brincar na Zona de\nSafári, estou pensando.\rSe uma ideia eu tiver, para você com\ncerteza ligo!
+
+[40] 607cb4219c
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rComo vai? Da Zona de Safári, gostando\nvocê está?\rMais tarde, com você eu falo…
+
+[41] 607cb4219c
+Alô? Oh, olá, {STRVAR_1 3, 0, 0}!\rComo vai? Da Zona de Safári, gostando\nvocê está?\rMais tarde, com você eu falo…

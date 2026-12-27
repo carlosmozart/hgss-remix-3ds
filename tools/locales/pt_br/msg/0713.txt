@@ -1,0 +1,34 @@
+#! nomes dialogo tela=76
+
+[0] c2b2999662
+Todd
+
+[1] 0fe3cfebe5
+A gente devia treinar mais os nossos\nPokémon e batalhar de novo!\rEntão tem que trocar números de\ntelefone. Não concorda?{YESNO 0}
+
+[2] 2774b6e10a
+Certo! Até mais!
+
+[3] dc14d48a36
+Ah, você não tem confiança de que me\nvence de novo?
+
+[4] 8ccfbb0b4f
+Hmm? Resolveu que quer o meu\nnúmero, afinal?{YESNO 0}
+
+[5] b738f0bcb9
+Hã? É impressão minha ou a sua voz está\nalta demais? Não me diga que… você está\fpor perto?
+
+[6] afafa7ad1c
+O meu {STRVAR_1 0, 10, 0} está cada vez mais\nparecido comigo. Está ficando mais fofo!\rE sabe do que mais? Agora a gente\nnocauteia {STRVAR_1 0, 11, 0} fácil.\rEu devia desafiar o Ginásio\nde Goldenrod.\rAté mais!
+
+[7] a97f36f263
+O meu {STRVAR_1 0, 10, 0} está cada vez mais\nparecido comigo. Está ficando mais fofo!\rE sabe do que mais? Por muito pouco não\nvencemos um {STRVAR_1 0, 11, 0}.\rAcho que o nível dos meus Pokémon ainda\nnão é alto o bastante…\rAté mais!
+
+[8] 875d687b9e
+Você já deve estar bem melhor, né?\rQue tal me mostrar a sua técnica em uma\nbatalha de verdade?\rVou esperar na {STRVAR_1 4, 3, 0}.
+
+[9] 1dfbc96052
+Onde você está? Vamos batalhar logo!\rVou esperar na {STRVAR_1 4, 3, 0}.
+
+[10] 08317d5574
+Alô!\rSabe, fui ao 5º andar da Loja de\nDepartamentos de Goldenrod tentar a\fsorte no sorteio. É tão emocionante!

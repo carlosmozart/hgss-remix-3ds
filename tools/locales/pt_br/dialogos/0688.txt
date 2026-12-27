@@ -1,0 +1,23 @@
+#! nomes dialogo tela=76
+[0] ~Brent
+[1] Aliás, você é Pokémaníaco de carteirinha... Dá para ver. É, sim.|Mas o seu conhecimento ainda é raso!|Você conhece o Bill? É um Pokémaníaco incrível. Eu o venero.|Vou ensinar tudo o que sei sobre o Bill, então me passe o seu número.
+[2] O Bill... é mais que incrível!|Ser um Pokémaníaco como ele um dia... Esse é o meu sonho.
+[3] Você vai se arrepender, com certeza...
+[4] Vou ensinar tudo o que sei sobre o Bill, então me passe o seu número.
+[6] Hã? Você gosta de falar por telefone com quem está perto?|Sabia que é assim que falo com a minha mãe quando estou em casa?
+[7] Ah, é, faz um tempo consegui um Pokémon raríssimo em uma troca.|Quer saber qual é? He, he, é segredo!|Então é isso.
+[8] Ah, é, derrubei um {V0, 11, 0} selvagem.|Não era raro o bastante para eu pegar.|Então é isso.
+[9] Ah, é, vi um Pokémon raro há cerca de uma hora.|Foi a primeira vez que vi um. Mas eu não tinha nenhuma Poké Bola...|Será que o Bill riria dos meus erros?|Então é isso.
+[10] Sabia...? Dizem que o pai do Bill é um grande Pokémaníaco.|Então é isso.
+[11] Sabia...? Parece que o avô do Bill não é Pokémaníaco.|Então é isso.
+[12] Sabia...? O Bill é de Goldenrod.|Então é isso.
+[13] Sabia...? Pelo visto, o Bill mora na Rota 25, em Kanto.|Então é isso.
+[14] Sabia...? Parece que o primeiro Pokémon que o Bill pegou foi um ABRA.|Então é isso.
+[15] Sabia...? Parece que a irmã mais nova do Bill não sabe piscar um olho só.|Então é isso.
+[16] Sabia...? Dizem que o Bill detesta leite e não consegue beber.|Então é isso.
+[17] Sabia...? Pelo visto, o Bill não é muito bom em batalhas.|Então é isso.
+[18] Sabia...? Parece que o Bill gosta da moça da Floricultura.|Então é isso.
+[19,20] Sabia...? Dizem que a mãe do Bill foi uma Moça de Quimono.|Então é isso.
+[21] Você está com tempo, como sempre, né? Que tal uma batalha?|É a chance de ver os meus Pokémon raros. Vai valer a pena!|Você sabe onde: {V4, 3, 0}.
+[22] Quer ver os meus Pokémon raros? Corra para a {V4, 3, 0}.
+[23] Queria saber do Bill?|Desculpe, mas agora não tenho tempo para você.|Ligo quando tiver. Muito grato!

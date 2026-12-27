@@ -1,0 +1,10 @@
+#! nomes dialogo tela=76
+[0] ~Bill
+[1,2] Alô, é {P}?|Isso me lembra... Os telefones transformam a voz em eletricidade para levá-la bem longe, não é?|Então, com essa tecnologia, daria para transformar Pokémon em eletricidade e mandá-los para longe também, não?|Foi com base nessa teoria que inventei o Sistema de Armazenamento de Pokémon!|Bom, não é tão simples quanto um telefone, mas deu para entender, né?
+[3,4] Quem fala?|{P}, é você? Espere um segundo...|... ...
+[5] Bom, a Caixa do PC que você está usando agora se chama {V11, 10, 0}.|É um nome fácil de lembrar. Fácil de lembrar é sempre melhor.|Certo, contando o espaço que resta em {V11, 10, 0}, ainda cabem mais {V52, 11, 0} Pokémon no PC.
+[6] Agora você está usando a Caixa do PC chamada {V11, 10, 0}, certo?|Que nome ótimo! Gostei muito.|Certo, contando o espaço que resta em {V11, 10, 0}, ainda cabem mais {V52, 11, 0} Pokémon no PC.
+[7] Então a sua Caixa do PC se chama {V11, 10, 0}, certo?|Não é um nome comum. Sinto que você sabe reconhecer um bom nome...|Certo, contando o espaço que resta em {V11, 10, 0}, ainda cabem mais {V52, 11, 0} Pokémon no PC.
+[8] Ligue de novo quando quiser...
+[9] As suas Caixas do PC estão cheias!|Se quiser pegar mais, vai ter que soltar alguns Pokémon.
+[10,11] Olá, aqui é o Bill.|Sabe que as suas Caixas do PC estão cheias, né?|Você fez um ótimo trabalho pegando Pokémon!|Sério, é maravilhoso. Tiro o chapéu!|Dito isso, você entende que, com as Caixas cheias assim, não dá para pegar mais Pokémon, né? Só para avisar.

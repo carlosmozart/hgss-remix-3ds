@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Clair
+[1] Alô? Alô? Alô? Alô? ...Acho que a ligação está ruim.|Pode tentar de novo de outro lugar?
+[2] Que bom ouvir você. Como vão as coisas? Eu estou bem.|
+[3] Há Líderes de Ginásio bem mais fortes que eu... Então endureça ou volte para casa!
+[4] Aonde quer chegar? Se quer batalhar comigo de novo, tudo bem. Sexta à noite, é pegar ou largar.|Ligue nesse horário... Talvez eu atenda...
+[5] Ora, ora, você ligou na hora certa! Quer batalhar de novo?|Por mim, pode ser.
+[6] Ha, ha, ha. É ótimo ver que você tem coragem.|Espero você no Dojo de Luta, em Saffron!
+[7] Mas o que é isso? Está zombando de mim?!
+[8] Então você quer batalhar comigo?|Será que tem tempo para me enfrentar como mereço?|Ouvi dizer que você prometeu encontrar outras pessoas. Acho que deveria honrar isso primeiro.
+[9] Espero você no Dojo de Luta, em Saffron... Não vá amarelar.
+[10] Sim, aqui é a Clair... Ah, oi. Como vai?|
+[11] Não esqueça que vamos nos encontrar no Dojo de Luta, em Saffron. É uma promessa que quero ver cumprida...
+[12] Esses dias, o pessoal da Rádio veio aqui querendo fazer uma matéria comigo.|Os meus fãs não vão querer perder!|Ah, não! Eu me confundi! É rádio! Toda aquela gente ouvindo, e ninguém vai ver o meu rosto deslumbrante!|E a TV? Por que nenhuma equipe de TV veio fazer uma matéria comigo?!
+[13] Ultimamente corre pela cidade o boato de que sou o último nome da moda.|Bom, se sou tão estilosa que não param de falar de mim, entendo perfeitamente.
+[14] Nossa, você tem uma vida bem corrida, não é? Mais até que a minha, se é que isso é possível.|Tenho o trabalho no Ginásio e ainda preciso ver o Ancião no santuário dos Domadores de Dragões.|O que acha? Você tem talento. Também poderia domar dragões. Não acha?

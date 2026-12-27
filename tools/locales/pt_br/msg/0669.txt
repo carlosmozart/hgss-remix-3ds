@@ -1,0 +1,67 @@
+#! nomes dialogo tela=76
+
+[0] 847761c5f1
+Tiffany
+
+[1] 888f81dea8
+Oi! Você também gosta de CLEFAIRY?\nEles são tão, tão fofos, né?\rAcho que vamos ter uma ótima amizade!\nQuero saber o seu número!\rVamos conversar sobre CLEFAIRY!{YESNO 0}
+
+[2] a9288be4f9
+O meu CLEFAIRY não é uma gracinha?
+
+[3] f10885c507
+Ah… Bom, tudo bem. Me procure se\nquiser conversar sobre CLEFAIRY.
+
+[4] 421032c17e
+Você não quer me dar o seu número?\nVamos conversar sobre CLEFAIRY!{YESNO 0}
+
+[5] 0c7bd60a53
+Ah, aí está você! Então isto é seu.\nÉ um Pokéboneco de CLEFAIRY!\r
+
+[6] fbe39bcf46
+Hã… Bom…\nÉ tão difícil assim falar comigo?\rQuer dizer, por telefone tudo bem, mas,\nse está tão perto, não precisa ficar\flonge. É só vir falar comigo.
+
+[7] 99c3a108c6
+{STRVAR_1 14, 4, 0}! Que horror.\nO meu CLEFAIRY…\rHã? É você, {STRVAR_1 3, 0, 0}?\rAh, desculpe! Eu estava com pressa e…\nTenho que ir! Tchauzinho!
+
+[8] 99c3a108c6
+{STRVAR_1 14, 4, 0}! Que horror.\nO meu CLEFAIRY…\rHã? É você, {STRVAR_1 3, 0, 0}?\rAh, desculpe! Eu estava com pressa e…\nTenho que ir! Tchauzinho!
+
+[9] 665b202115
+O meu {STRVAR_1 0, 10, 0} é uma gracinha,\nnão acha?\rSempre durmo ao lado dele: é tão\nfofinho e quentinho!\rAh, e faz um tempo tivemos que batalhar\ncom um {STRVAR_1 0, 11, 0} selvagem…\rO meu CLEFAIRY quase desmaiou! Não é\num horror?\rOdeio esses {STRVAR_1 0, 11, 0} malvados!\nTchauzinho!
+
+[10] b839bebb2f
+O meu {STRVAR_1 0, 10, 0} é uma gracinha,\nnão acha?\rSempre durmo ao lado dele: é tão\nfofinho e quentinho!\rAh, e faz um tempo tivemos que batalhar\ncom um {STRVAR_1 0, 11, 0} selvagem…\rO meu CLEFAIRY se assustou, então a\ngente fugiu o mais rápido que deu!\rNão consigo deixar de querer proteger\no meu CLEFAIRY.\rTchauzinho!
+
+[11] 28c7026e62
+Sei que é meio de surpresa, mas você\nquer batalhar?\rVou esperar com o CLEFAIRY\nna {STRVAR_1 4, 3, 0}.
+
+[12] 3f637a68bb
+O que houve? Não pode vir?\rO CLEFAIRY se cansou e dormiu. Não sei\nse consigo acordá-lo…\rPor favor, corra para\na {STRVAR_1 4, 3, 0}!
+
+[13] 0603ba04ad
+Eu adoro enfeitar o meu CLEFAIRY!
+
+[14] aa0872abf1
+Outro dia, na Loja de Departamentos\nde Goldenrod, achei uns Pokébonecos\ffofíssimos! Vou lhe dar um!\rVenha buscar na {STRVAR_1 4, 3, 0}.
+
+[15] 8014343075
+O que houve? Não pode vir?\rEste Pokéboneco também é tão\nfofo! Por favor, corra para\fa {STRVAR_1 4, 3, 0}!
+
+[16] 32807eef53
+Vovô
+
+[17] 1e3c573a02
+Vovó
+
+[18] 0967082f2a
+Mamãe
+
+[19] 3e7af64f8b
+Papai
+
+[20] 60a9e25012
+Mana
+
+[21] 022a3d560c
+Mano

@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] b936849e4e
+Doug
+
+[1] 817ba82b48
+A gente devia trocar números\nde telefone, para eu ensinar a\fvocê mais sobre as qualidades dos\fPokémon do tipo Inseto!{YESNO 0}
+
+[2] 4929ae71a4
+Pode crer. Valeu! Uma hora eu ligo!
+
+[3] a3c3c184a5
+Não diga uma coisa tão triste…
+
+[4] 1848fcb902
+Ah, resolveu trocar números de\ntelefone, afinal?{YESNO 0}
+
+[5] 3f9b8b6fe1
+Ah, aí está você!\rPensei em lhe dar uma Fruta, então\nfiquei esperando aqui!\rTome!\r
+
+[6] e90929d697
+Espere, quê?\rSe está por perto, esqueça o telefone.\nVenha falar pessoalmente!
+
+[7] f05fe53f88
+O meu {STRVAR_1 0, 10, 0} está crescendo bem,\nmodéstia à parte!\rOutro dia, em uma batalha contra um\n{STRVAR_1 0, 11, 0}, ele o nocauteou antes de\feu piscar!\rAntes mesmo de eu piscar! Incrível, né?
+
+[8] cff37c37c8
+Argh, desisto! O meu {STRVAR_1 0, 10, 0} ficou\nbem forte, sabe?\rAchei que ele nocautearia fácil\num {STRVAR_1 0, 11, 0}…\rMas, quando a gente olhou direito, viu\nque o nível dele era bem alto… Levamos\fuma surra de tudo que é lado…
+
+[9] 41ee5aad24
+Sabe, mais cedo, na beira da estrada,\num {STRVAR_1 0, 11, 0} pulou na minha frente!\rEu amo Pokémon, mas… bam! Que susto!\rQuer dizer, se vai pular na frente de\nalguém, devia pelo menos ter a decência\fde se apresentar antes!
+
+[10] a417f1977b
+Sabe, eu queria muito sentar e\nconversar com você sobre as qualidades\fdos Pokémon do tipo Inseto!\rO que acha?\nEstou na {STRVAR_1 4, 3, 0}. Que tal\fvir batalhar?
+
+[11] aa1e8f6fbf
+Vamos batalhar. Faz tempo que\na gente não batalha! Estou na\f{STRVAR_1 4, 3, 0}… Não esqueça!
+
+[12] 5da7a4cf4d
+Sabe, o meu pai era pesquisador e\nestudava os Pokémon do tipo Inseto.\rDesde que eu era pequeno, sempre teve\nPokémon do tipo Inseto espalhado pela\fcasa toda.\rFoi por isso que comecei a gostar\ntanto deles.\rJá a minha mãe… Bom, ela gritava muito.
+
+[13] 1246557abe
+Achei umas Frutas. Já tenho mais do que\npreciso, então vou lhe dar algumas!\rEstou na {STRVAR_1 4, 3, 0}.\nVenha buscar!
+
+[14] d3bc13e686
+Você quer Frutas, né?\rEu dou algumas se você vier me visitar\nna {STRVAR_1 4, 3, 0}!

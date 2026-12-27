@@ -1,0 +1,8 @@
+#! nomes dialogo tela=76
+[0] ~Kurt
+[1] Ah, oi, {V1, 0, 0}! Falar por telefone é meio esquisito. Venha conversar comigo!
+[2] Aqui é o Kurt! É {V1, 0, 0}, certo?
+[3] Olhe, transformei em Poké Bolas todas as Bolotas que você me deu.|São {V51, 11, 0}: {V8, 10, 0}! Venha buscar quando tiver tempo!
+[4] Você acabou de me pedir! Me dê pelo menos um dia!
+[5] Se me trouxer Bolotas, posso fazer Poké Bolas para você. Venha quando tiver tempo!
+[6] Ah, oi! O meu avô queria perguntar uma coisa a você! Vou passar para ele. Só um segundo!

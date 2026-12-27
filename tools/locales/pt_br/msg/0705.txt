@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] 9e249a053e
+Gaven
+
+[1] df08479032
+Uau, que força a sua. Fazia tempo que\neu não batalhava tão a sério.\rPode me dar o seu número de telefone?\rQueria batalhar de novo depois de\ncurar os meus Pokémon.{YESNO 0}
+
+[2] 6ed147c421
+Como vencer você? Esse pensamento me\natormenta o tempo todo…
+
+[3] 8ef57088a9
+Certo… Entendo… Mas, se mudar de ideia,\né só chamar.
+
+[4] 7662359182
+Pode me dar o seu número de telefone?\rQueria batalhar de novo depois de\ncurar os meus Pokémon.{YESNO 0}
+
+[6] dcf84dd32a
+Hã? Essa voz… Você está por perto, não\nestá? Vamos falar pessoalmente.
+
+[7] cbdd118f75
+O meu {STRVAR_1 0, 10, 0} talvez seja melhor do\nque eu imaginava.\rDuvido que eu veja um {STRVAR_1 0, 10, 0}\nselvagem melhor que o meu.
+
+[8] de1b9f6258
+Faz um tempo, tentei pegar um\n{STRVAR_1 0, 11, 0} selvagem.\rEle conseguiu escapar.\rUma decisão errada pode levar ao\nfracasso total… Tome cuidado também.
+
+[9] 4bf72a2de1
+Outro dia, derrotei um {STRVAR_1 0, 11, 0} por\nmuito pouco.\rNunca vi um {STRVAR_1 0, 11, 0} selvagem ficar\ntão forte…\rNão se deve baixar a guarda, nem\ncontra um Pokémon que você já viu\fmuitas vezes.
+
+[10] 327509c648
+Vamos batalhar!\rVou esperar na {STRVAR_1 4, 3, 0}.\nAvise quando estiver perto.
+
+[11] c0e627050e
+{STRVAR_1 3, 0, 0}, por que não está aqui?\rVou derrotar você\nna {STRVAR_1 4, 3, 0}!
+
+[12] c0e627050e
+{STRVAR_1 3, 0, 0}, por que não está aqui?\rVou derrotar você\nna {STRVAR_1 4, 3, 0}!
+
+[13] 3532e941fb
+Sabe, não consigo esquecer a\nsua força…\rTodo santo dia, fico obcecado com como\nvencer você…

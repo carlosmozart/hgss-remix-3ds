@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] c3f15d27bc
+Anthony
+
+[1] 637b22c716
+A propósito, sou Montanhista, então\nvivo em montanhas e cavernas.\rNão costumo ir à cidade.\rAposto que você passa por tudo que é\ncidade na sua jornada, né?\rSabe, se a gente trocasse números\nde telefone, poderia trocar todo\ftipo de informação, não é?{YESNO 0}
+
+[2] ec9d73ba6f
+Ligo quando pensar em uma boa história,\ndaquelas de aquecer o coração, tá?
+
+[3] 8683f8a5e2
+Que tristeza. Talvez eu acabe me\nisolando na montanha…
+
+[4] a19da761ca
+O que me diz? Quer trocar números\ncom outro aventureiro?{YESNO 0}
+
+[5] 13f230a97e
+Você está por perto e, mesmo assim,\nme liga?\rSou tão “deslumbrante” que você\nprecisa manter distância?
+
+[6] 47946ea0e5
+Outro dia, eu via o meu {STRVAR_1 0, 10, 0}\ncomer umas Frutas. Ele parecia gostar\ftanto que resolvi provar.\rNão sei se a gente devia comer aquilo,\nmas estava uma delícia!\rMuito bem! Juízo!
+
+[7] 4028f813a1
+Ultimamente, tenho topado com\n{STRVAR_1 0, 11, 0} selvagens com frequência. É\ffácil dar conta deles.\rMuito bem! Juízo!
+
+[8] 7b416c934d
+Ah, é, outro dia eu batalhava com um\n{STRVAR_1 0, 11, 0}… Ele fugiu quando me distraí\fcom uma Beldade que passava.\rAprenda com o meu erro: preste sempre\natenção no que está fazendo!\rMuito bem! Juízo!
+
+[9] 72f51f71f5
+Vamos lá, vamos batalhar agora mesmo!\rEstou na {STRVAR_1 4, 3, 0}. Se tiver\ndisposição, apareça!
+
+[10] 9e9c2cdbb4
+Alô! Você não esqueceu a nossa\nbatalha, esqueceu?\r{STRVAR_1 4, 3, 0}! Estou esperando!
+
+[11] 6ec09feecc
+Por que será que eu gosto tanto\nde montanhas…\rNão seria errado dizer que também\ngosto dos Pokémon que vivem nelas.\rMas aposto que o principal motivo é que\nsimplesmente gosto de montanhas.\rNão faço ideia do que passa na cabeça\nde um Nadador♂…

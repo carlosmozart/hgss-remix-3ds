@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 964d1ca629
+Kyle
+
+[1] 3140cd186d
+Para eu não esquecer como é\nbom batalhar com você, que tal\ftrocarmos números de telefone?{YESNO 0}
+
+[2] 321f81853d
+Que demais! Agora não esqueço você de\njeito nenhum!
+
+[3] 9300cd3767
+Entendi… Que pena…
+
+[4] e50817797c
+Ah! Vejo que mudou de ideia sobre\ntrocar números de telefone comigo!{YESNO 0}
+
+[5] 3644dea3cf
+Hm? Espere, deixe eu adivinhar.\nVocê está por perto, né?\rSe quer falar comigo, por que não\nfala pessoalmente?
+
+[6] ced93bb23e
+O meu {STRVAR_1 0, 10, 0} se esforça muito!\rFim do relatório!
+
+[7] be38449698
+Sabe… Ontem a gente venceu\num {STRVAR_1 0, 11, 0}!\rFim do relatório!
+
+[8] 4d6f8d896a
+Ah, não… Agora há pouco, um\n{STRVAR_1 0, 11, 0} fugiu…\rFim do relatório!
+
+[9] eee8ba77dd
+Você se lembra?\rDo momento da nossa primeira batalha!\rQuero batalhar com você de novo, para\nreviver aquela tensão!\rEstou esperando na {STRVAR_1 4, 3, 0}.
+
+[10] 212393b407
+Você se lembra? A gente combinou\nde batalhar!\rEstou esperando você na\n{STRVAR_1 4, 3, 0}, então venha logo!
+
+[11] 044c4bce34
+Então, finalmente… você resolveu\naprender com o melhor dos pescadores.\rQue ótimo. Eu ensino.\rPara começar… Olhe para a superfície\nda água. Respire fundo. Segure a vara e\fnão se mexa. Mire um ponto, em silêncio.\fE, VUUUUPT! Lance a linha!\rAo lançar a linha, segure firme, senão a\nVara de Pescar vai junto. Agarre bem!\rO anzol e a linha afundam na água,\ne você espera, assim mesmo, sem\fse mexer.\rBom, se o nariz coçar ou algo assim,\nacho que pode se mexer um pouquinho.\rE então, FISGA: morderam a isca! PUXE\na linha e tire da água!\rEntendeu? FISGA e PUXA! Se PUXAR sem\nFISGAR, vai pagar mico, sem pegar nada!\fBom, pode não ser um FISGA, pode ser\fum PLOP, ou um PLUFT, ou um TCHUF, ou\faté um TCHIBUM-TCHIBUM… …Hã? Acho que\fa liga… ção está ca… indo… Está…\fouvindo… Alô…? A…

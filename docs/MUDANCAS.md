@@ -21,6 +21,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | Bola Presenteada a cada 10 | A Premier Ball: uma para cada 10 Poké Bolas da mesma compra; era só uma | `premier_10` (nova) |
 | Everstone garantida | O pai ou a mãe que segura uma sempre passa a natureza ao ovo; era 50% | `everstone_sure` (nova) |
 | Bugs do original corrigidos | Batalha, IA e Pokégear; a lista está em [BUGS.md](BUGS.md#erros-corrigidos) | `bug_fixes` (nova) |
+| Velocidade do texto | Um jogo novo começa na rápida; o original começa na média. Muda em Opções. Um save que já existe fica com a velocidade dele | nova |
 | Aviso de bateria | Mensagem quando a bateria do 3DS está fraca | `battery_warn` |
 
 ## Opções, desligadas no início
@@ -46,7 +47,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | IVs e EVs no resumo | Valores exatos | `summary_ivs` |
 | Onde encontrar | Locais, horários e chances | `pg_find` |
 | Rastreador e contagem | Lendários errantes, chance de ovo, encontros e shiny | `tracker`, `hunt_stats` |
-| Texto rápido | Começa na velocidade original | `fast_text` |
+| Texto acelerado | Além da velocidade escolhida em Opções: 2x, 4x ou instantâneo | `fast_text` |
 | Painel de toque | Mapa, equipe, bolsa e telefone | `bottom_menu` |
 | Vitaminas até 252 | Em vez de 100. O menu avisa que o PKHeX pode acusar | `vitamin_max` (nova) |
 | Destiny Knot | Segurado por um dos pais, passa cinco IVs ao ovo, em vez de três | `destiny_knot` (nova) |

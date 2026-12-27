@@ -312,7 +312,10 @@ Pokédex estão conferidas no console.
         a tela de detalhe do golpe na batalha,
         o Relembrador de Golpes e o Castelo de Batalha.
   - [ ] Batalha por conexão e gravações (`0300`, `0638`).
-- [ ] Pokégear: telefone, rádio, mapa e cartões.
+- [x] Pokégear: telefone, rádio, mapa e cartões. Agenda, uma ligação, mapa e temas vistos no
+      Azahar; falta ver um programa de rádio e o registro de contatos. O dia da semana do
+      relógio é imagem em inglês.
+- [x] Pergunta da tela do nome (`0249`). As teclas UPPER, lower, BACK e OK são imagem em inglês.
 - [x] Pokédex (`0802`): lista, detalhes, área, tamanho, formas e busca, com a busca por
       altura e peso em metros e quilos (ajuste `9590`). As espécies não mudam de nome,
       então a ordem alfabética é a do jogo.
@@ -337,34 +340,31 @@ O maior volume. Segue a ordem do jogo, para testar jogando. Os códigos são os
 dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
 
 - [x] **1. New Bark a Violet:** T20, T21, T22, R29 a R31, R46 e Sprout Tower
-      (D15). Falta: telefonemas do Joey, do Wade e do Professor Oak, na etapa do
-      Pokégear.
+      (D15).
 - [x] **2. Azalea e Goldenrod:** T23, T25, R32 a R35, Union Cave (D25), Slowpoke
       Well (D26), Ilex Forest (D36), Ruins of Alph (D24), Radio Tower (D23) e
-      túnel de Goldenrod (D37). Falta: telefonemas, na etapa do Pokégear, e ver
-      no jogo as cenas da Equipe Rocket.
+      túnel de Goldenrod (D37). Falta ver no jogo as cenas da
+      Equipe Rocket.
 - [x] **3. Ecruteak, Olivine e Cianwood:** T27, T26, T24, R36 a R41, National
       Park (D22), Burned Tower (D18), Bell Tower (D17), farol (D27), Whirl
       Islands (D40), rotas de água W40 e W41, R47, R48, D48 e D50.
-      Falta: telefonemas, na etapa do Pokégear. O navio (P01) fica com Kanto.
 - [x] **4. Mahogany e Blackthorn:** T28, T29, T30, R42 a R45, Mt. Mortar (D38),
       loja e esconderijo Rocket (D35), Ice Path (D39), Dark Cave (D42) e
-      Dragon's Den (D44). Falta: telefonemas, na etapa do Pokégear.
+      Dragon's Den (D44).
 - [x] **5. Liga:** R26, R27, Tohjo Falls (D45), Victory Road (D43) e Indigo
       Plateau (T10), com o Hall da Fama, o portão da Liga (R22) e a cena do CELEBI
       com Giovanni. Falta: a rolagem dos créditos.
 - [x] **6. Kanto:** S.S. Aqua (P01), T01 a T09, T11, R01 a R25, R28, D01, D02,
       D10, D11, D46, rotas de água W19 a W21 e Mt. Silver (T31, D41).
       Com os treinadores e os menus de elevador, Cacos, bebidas e Fósseis.
-      Falta: telefonemas, na etapa do Pokégear.
 - [ ] **7. Atividades:** Safari Zone (D47), Pokéathlon (D49) e Battle Frontier
       (D31, D32).
 - [ ] **8. Eventos:** Sinjoh Ruins (D51), Embedded Tower (D52) e os demais.
 - [ ] **Textos comuns:** Centro Pokémon (`msg_0040`), placas, objetos.
 - [ ] **Treinadores:** `msg_0728` (1.717 textos, 15 mil palavras).
 - [ ] **Treinadores do Frontier:** `msg_0723` e `msg_0724`.
-- [ ] **Telefone:** Ethan e Lyra (`msg_0662`, `0663`) e os outros contatos.
-- [ ] **Rádio:** `msg_0412` a `0419`.
+- [x] **Telefone:** Ethan e Lyra (`msg_0662`, `0663`) e os outros contatos.
+- [x] **Rádio:** `msg_0412` a `0419`.
 - [ ] **Pokémon que segue o jogador:** `msg_0265` e relacionados.
 
 Regras do emerald3ds que continuam: "você" e tom informal; texto que serve para
@@ -591,4 +591,4 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Escolher a próxima parte da tradução: o Pokégear ou as atividades (Safári, Pokéathlon e Fronteira).
+2. Traduzir as atividades: Safári, Pokéathlon e Fronteira.

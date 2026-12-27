@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Huey
+[1] Legal! Fazia tempo que eu não perdia!|Ei, me dê o seu número de telefone.|Batalhar com você é divertido, então ligo quando ficar mais forte!
+[2] Ei, vamos batalhar de novo!
+[3] Pelo jeito, você é só um peixe pequeno...
+[4] Ei, me dê o seu número de telefone.|Batalhar com você é divertido, então ligo quando ficar mais forte!
+[5] Caramba! Que força, como sempre!|Já batalhei tantas vezes com você, {P}, e não venci nenhuma.|Comprei um montão de itens para fortalecer os meus Pokémon, mas não adiantou...|Só itens não resolvem. Deve ser isso...|Tome, fique com isto, {P}. Não vou mais precisar...
+[6] Nossa, quando você liga de dentro do Farol, a sua voz meio que ecoa. É bem legal!
+[7] Como estão os seus Pokémon? Os meus têm energia até demais.|Principalmente o {V0, 10, 0}.|É só ver outro Treinador que ele já parte para a batalha!|Às vezes é demais para mim! Até mais!
+[8] O meu {V0, 10, 0} parece mais durão do que nunca.|Parece mais durão até do que eu! Até mais!
+[9] Ei, desafio você para uma batalha! Não vai ser como da última vez!|Espero você no {V4, 3, 0}. Venha para cá já!
+[10] Ei, espero que você não tenha esquecido a nossa batalha!|{V4, 3, 0}! Venha logo! Estou esperando!
+[11] A gente tem que batalhar de novo um dia. Pode apostar que vou continuar desafiando você até vencer.

@@ -1,0 +1,43 @@
+#! nomes dialogo tela=76
+
+[0] 567b02c5e1
+Dana
+
+[1] cbb877cf42
+Você leva muito jeito com Pokémon!\rOs garotos me dão itens depois das\nbatalhas, mas às vezes é demais.\rDa próxima vez, posso dividir,\nse quiser. Me dá o seu número\fde telefone.{YESNO 0}
+
+[2] 2c6fcc9458
+Da próxima vez que um garoto me der\nalgo depois da batalha, eu divido\fcom você!\rSerá que isso soa ingrato?
+
+[3] a591e4da03
+Ah, não quer nada?\nMas é tudo de graça…
+
+[4] 1ebdb5df26
+Vou dividir os meus presentes com você.\rMe dá o seu número de telefone.{YESNO 0}
+
+[5] 38eec33bc8
+Oi! Veio buscar o seu presente?\rIsto vai alegrar o seu dia!\r
+
+[6] a96554767c
+Ei, me diga: não acha que uma garota ao\ntelefone tem o seu charme?\rNão?\rHa, ha, ha, você está por perto,\nnão está? Por que não vem aqui\ffalar pessoalmente?
+
+[7] 420ffecb07
+O meu {STRVAR_1 0, 10, 0} está cada vez mais\nbonito! Já tirei um montão de fotos!\rLevou só um segundo para derrotar um\n{STRVAR_1 0, 11, 0} selvagem.\r…Deve ser porque você me deu umas\ndicas de batalha da última vez!\rAté mais!
+
+[8] 8e9a0979c3
+O meu {STRVAR_1 0, 10, 0} está cada vez mais\nbonito! Já tirei um montão de fotos!\rQuer saber? Um {STRVAR_1 0, 11, 0} selvagem\nfugiu de mim outra vez.\rFoi por tão pouco! Sério, só mais um\npouquinho e eu teria…\rAté mais!
+
+[9] 0ad254d3f1
+Agora estou na {STRVAR_1 4, 3, 0}.\rSe estiver por perto, vamos batalhar!\nVou esperar você!
+
+[10] ef64ecac92
+Oi! Você não esqueceu a promessa de\nbatalhar comigo, esqueceu?\rEstou esperando na {STRVAR_1 4, 3, 0}!
+
+[11] d9bc83bb50
+Ah! Você queria um presente, né?\nGanhei um, mas quero ficar com este.\rPode esperar mais um pouco?
+
+[12] 9332be39c2
+Quer saber? Ganhei um presente bom!\nComo prometi, é seu!\rCom certeza você vai gostar.\nVenha buscar! Estou esperando\fna {STRVAR_1 4, 3, 0}!
+
+[13] 99be4bef84
+Alô?\rSe você não vier buscar o seu presente\nlogo, vou dar para outra pessoa.\rEstou esperando na {STRVAR_1 4, 3, 0}!

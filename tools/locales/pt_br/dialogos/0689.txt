@@ -1,0 +1,15 @@
+#! nomes dialogo tela=76
+[0] ~Alan
+[1] Quando ando lendo os livros da escola, fico olhando para baixo, então reparo nos itens pelo chão.|Da próxima vez que achar algo, dou para você.|Me dá o seu número de telefone?
+[2] Ligo assim que achar alguma coisa. Pode contar com isso!
+[3] Ah... Achei que seria uma boa pausa ligar para você durante os estudos...
+[4] Se eu achar algo, é seu. Então me dá o seu número de telefone?
+[5] Isto, isto! É seu! Tchã-ram!
+[6] Hã? Espere. Não me diga que está por perto?|Será que não percebeu porque também estava olhando para o chão?
+[7] O meu {V0, 10, 0} está ficando mais forte, exatamente como calculei!|Aliás, outro dia mesmo nocauteamos um {V0, 11, 0} selvagem.|Estudar antes deu certo!|Até mais!
+[8] O meu {V0, 10, 0} está ficando mais forte, exatamente como calculei!|Aliás, ontem um {V0, 11, 0} selvagem fugiu de mim.|Foi um erro de cálculo meu...|Até mais!
+[9] Estudei bastante desde aquela vez e melhorei muito!|Estou na {V4, 3, 0}. Pode vir batalhar?
+[10] Se a gente não batalhar logo, vou esquecer a minha estratégia!|Estou esperando na {V4, 3, 0}!
+[11] Ainda não achei nada. Ligo se encontrar alguma coisa.
+[12] He, he. Agora há pouco achei uma coisa muito legal!|Vou dar para você. Pode vir buscar na {V4, 3, 0}?
+[13] Tenho que fazer a lição de casa, então pode vir buscar logo o seu presente?|Estou esperando na {V4, 3, 0}!

@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Lt. Surge
+[1] What? Não ouço você muito bem. Será que a ligação está ruim?|Tente ligar de outro lugar.
+[2] Hello? Tudo certo? Eu estou ótimo!|
+[3] Não tem outros Treinadores que você queira enfrentar antes de mim?
+[4] Tempo livre? Costumo ter nas manhãs de sexta. Tente me ligar nesse horário!
+[5] Hey, você!|Batalhe comigo de novo! O que me diz?
+[6] All right!|Espero você no Dojo de Luta, em Saffron. Não se atrase!
+[7] I see... Você deve ter muito o que fazer.
+[8] Hmm... Bom, fico feliz que queira me enfrentar de novo, mas você não prometeu a outra pessoa?
+[9] Espero você no Dojo de Luta, em Saffron. Não esqueça! Come on!
+[10] Yo! Aqui é o Lt. Surge. Como vai?|
+[11] Hey, esqueceu que estou aqui no Dojo de Luta, em Saffron, à sua espera?|Acho que cheguei primeiro. Vou esperar!
+[12] Por que acha que pus tantas armadilhas no Ginásio de Vermilion?|That’s right! Para testar a inteligência dos Treinadores que vêm batalhar!|Batalhas Pokémon não são só força e resistência.|Quem equilibra força e inteligência tem tudo para virar um grande Treinador!
+[13] Quando eu lutava pelo meu país, ajudei a formar muitos Treinadores e ensinei tudo a eles.|But!|Quando você me conheceu, as suas habilidades já eram perfeitas!|Onde você treinou? Quem lhe ensinou a batalhar?|É tão estranho e incrível!
+[14] Venho estudando o jeito de falar daqui desde que virei Líder em Vermilion.|Mas ainda há tantas expressões que não entendo.|Hey, quer conversar mais comigo? A gente pode ensinar coisas novas um ao outro!

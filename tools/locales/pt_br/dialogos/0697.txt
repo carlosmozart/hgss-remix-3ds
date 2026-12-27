@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Kyle
+[1] Para eu não esquecer como é bom batalhar com você, que tal trocarmos números de telefone?
+[2] Que demais! Agora não esqueço você de jeito nenhum!
+[3] Entendi... Que pena...
+[4] Ah! Vejo que mudou de ideia sobre trocar números de telefone comigo!
+[5] Hm? Espere, deixe eu adivinhar. Você está por perto, né?|Se quer falar comigo, por que não fala pessoalmente?
+[6] O meu {V0, 10, 0} se esforça muito!|Fim do relatório!
+[7] Sabe... Ontem a gente venceu um {V0, 11, 0}!|Fim do relatório!
+[8] Ah, não... Agora há pouco, um {V0, 11, 0} fugiu...|Fim do relatório!
+[9] Você se lembra?|Do momento da nossa primeira batalha!|Quero batalhar com você de novo, para reviver aquela tensão!|Estou esperando na {V4, 3, 0}.
+[10] Você se lembra? A gente combinou de batalhar!|Estou esperando você na {V4, 3, 0}, então venha logo!
+[11] Então, finalmente... você resolveu aprender com o melhor dos pescadores.|Que ótimo. Eu ensino.|Para começar... Olhe para a superfície da água. Respire fundo. Segure a vara e não se mexa. Mire um ponto, em silêncio. E, VUUUUPT! Lance a linha!|Ao lançar a linha, segure firme, senão a Vara de Pescar vai junto. Agarre bem!|O anzol e a linha afundam na água, e você espera, assim mesmo, sem se mexer.|Bom, se o nariz coçar ou algo assim, acho que pode se mexer um pouquinho.|E então, FISGA: morderam a isca! PUXE a linha e tire da água!|Entendeu? FISGA e PUXA! Se PUXAR sem FISGAR, vai pagar mico, sem pegar nada! Bom, pode não ser um FISGA, pode ser um PLOP, ou um PLUFT, ou um TCHUF, ou até um TCHIBUM-TCHIBUM... ...Hã? Acho que a liga... ção está ca... indo... Está... ouvindo... Alô...? A...

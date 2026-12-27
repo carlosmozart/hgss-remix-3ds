@@ -265,6 +265,18 @@ Escolhas do projeto, sem forma oficial conhecida, salvo quando indicado.
 - LATIAS segue a regra das espécies: masculino, como os outros.
 - “A sílaba forte é o ‘Sa’” traduz a piada de “The accent is on the ‘a’”.
 
+## Pokégear
+
+- Programas de rádio: Senha da Buena, Conversa Pokémon, A Minissérie do Rádio, Aquela
+  Cidade Aquela Gente, Música Pokémon, Patrulha de Busca Pokémon, Perfil de Treinador.
+- Lugares e papéis: Ponte da Pepita (Nugget Bridge), Imitadora (Copycat), Casa Pokémon,
+  Portão de Recepção, Diretor do Pal Park, Artesão de Poké Bolas, Guarda do Safári,
+  Sr./Sra. Creche e Homem da Creche.
+- Itens citados: Pokéboneco de CLEFAIRY, Fragmento de Estrela, Pedra Brilho, Pedra
+  Crepúsculo, Pedra Alvorada, Pedra Oval.
+- Ethan e Lyra na agenda: Amizade de Infância, sem gênero. O Baoba mantém a fala invertida.
+- O símbolo de Pokédólar não existe na tabela de letras: use `$300`.
+
 ## Diferenças para o Emerald
 
 | Inglês | Emerald | Aqui | Motivo |

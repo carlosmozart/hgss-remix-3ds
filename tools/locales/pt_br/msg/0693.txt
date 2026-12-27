@@ -1,0 +1,43 @@
+#! nomes dialogo tela=76
+
+[0] fa9afa8d77
+Derek
+
+[1] 8d40207ca9
+Ei, vamos fazer amizade!\nAcho que ninguém que gosta de Pokémon\fpode ser má pessoa.\rVamos conversar sobre PIKACHU,\nSLOWPOKE, TENTACRUEL e um monte de\foutros Pokémon. Vai ser divertido!\fO que acha?\rMe dá o seu número de telefone?{YESNO 0}
+
+[2] 1628a8c9bc
+Pode deixar! Se surgir qualquer coisa\nsobre Pokémon, eu ligo!
+
+[3] 77c9260aa6
+Você… Aposto que nem gosta\nde Pokémon…
+
+[4] f9b9bbdae1
+Vamos conversar sobre Pokémon! Me\ndá o seu número de telefone?{YESNO 0}
+
+[5] f94438e99b
+Eu estava procurando você! Olhe, está\nvendo? É isto aqui!\rTenho certeza de que os seus Pokémon\ntambém vão amar o meu presente!\r
+
+[6] bbf7e8d515
+O que foi? Espere, você está perto de\nmim, não está?\rEu percebo.\rComo? Porque você emana uma aura de\ncarinho por Pokémon!\rSe está por perto, venha falar de\nPokémon comigo pessoalmente!
+
+[7] 6f1a5040d4
+Ei, escute só. O meu {STRVAR_1 0, 10, 0}\nabre um sorrisão quando aperto a\fbochecha dele.\rMas ele nunca sorri assim para mais\nninguém. Devo ser especial.\rAh, e agora mesmo o meu PIKACHU venceu\num {STRVAR_1 0, 11, 0} selvagem! Um {STRVAR_1 0, 11, 0}\fselvagem, estou falando!\rÉ, incrível, né?\rO meu PIKACHU é demais!\rO meu PIKACHU é o maior!\nA gente se fala.
+
+[8] 15fe901a69
+Ei, escute só. O meu {STRVAR_1 0, 10, 0}\nabre um sorrisão quando aperto a\fbochecha dele.\rMas ele nunca sorri assim para mais\nninguém. Devo ser especial.\rAh, e agora há pouco vi um {STRVAR_1 0, 11, 0}\nselvagem. Mas ele não era muito fofo,\fentão deixei para lá…\rPokémon tem que ser fofo. Senão, não\ntem graça.\rA gente se fala.
+
+[9] 2e7fadf6d3
+Como estão os seus Pokémon?\rVamos nos encontrar e nos gabar dos\nnossos Pokémon!
+
+[10] 7fc32f9e6c
+Quero lhe dar uma Pepita.\rO meu PIKACHU adora.\rTenho certeza de que os seus Pokémon\ntambém vão adorar!
+
+[11] 37ea7e4540
+O que houve? Estou esperando na\n{STRVAR_1 4, 3, 0}. Venha buscar isto\fquando quiser.
+
+[12] fdda3e7c22
+Você lembrou? O Concurso de Captura de\nInsetos é hoje.\rVocê vai, né?\rAcho que vou participar com o PIKACHU,\npara mostrar como ele é fofo.
+
+[13] 01bd1f15ac
+Hoje tem Concurso de Captura de\nInsetos no Parque Nacional.\rVocê vai, {STRVAR_1 3, 0, 0}?\nAinda estou decidindo.

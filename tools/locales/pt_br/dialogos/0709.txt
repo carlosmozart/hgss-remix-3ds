@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Aiden
+[1] Ei! Troque números de telefone comigo, meu chapa!
+[2] Me ligue um dia! Eu também ligo às vezes!
+[3] Nem vem!
+[4] Ei, ei! Desta vez, vamos trocar os nossos números, meu chapa!
+[5] Uá, ha, ha! {P}! Aqui está a Pedra Alvorada que você queria.|Tome.|...E, agora que já tem o que veio buscar, CAI FORA!
+[6] É perigoso falar ao telefone andando na Ciclovia, mas às vezes não tem jeito!|Se está por perto, vamos falar pessoalmente!
+[7] O meu {V0, 10, 0} ficou forte pra caramba!|Ele nocauteou um {V0, 11, 0} selvagem em, tipo, dois segundos! Uahahahahahahaha!|...Quê? Acha que estou exagerando?|Cale a boca! É a mais pura verdade!
+[8] O meu {V0, 10, 0} ficou incrivelmente forte!|Agora a gente pode ir pegar um {V0, 11, 0}!
+[9] Outro dia, encontrei um {V0, 11, 0} selvagem na estrada.|De repente, ele pula! Caí da moto para não bater nele!|Mas está tudo bem, mesmo com uns arranhões.|Tudo bem, porque eu gosto de ser legal com os Pokémon selvagens!
+[10] Ei! Agora estou na {V4, 3, 0}!|Não corra, não se esconda, só venha aqui e lute comigo!
+[11] Escute! Estou aqui, esperando na boa e velha {V4, 3, 0}!|É hora de outra batalha, limpa e justa, então não traga ninguém!|Espere... Traga os seus Pokémon! Sem Pokémon não dá para batalhar!
+[12] Você... Você tem um Pokémon do seu lado, né?|Isso... Isso é bem legal, não é?|Se você vivesse voando pela estrada a toda, como eu, não ia conseguir andar com o Pokémon do lado.|Para falar a verdade, fico com um pouco de inveja.
+[13] Ei! Achei uma coisa ótima!|Mostrei para alguém que entende disso. Disseram que é uma Pedra Alvorada.|Se quiser, estou na {V4, 3, 0}, então venha buscar!
+[14] Escute! Apresse o passo e venha pegar esta Pedra Alvorada! Na {V4, 3, 0}!

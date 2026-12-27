@@ -1,0 +1,10 @@
+#! nomes dialogo tela=76
+[0] ~Sra. Creche
+[1,2] Alô... Oh, olá. É você, {P}?|O que houve? Por que está ligando, se está aqui pertinho?
+[3,4] Alô... Oh, olá. É você, {P}?|
+[5] Os seus Pokémon estão muito bem.|
+[6] O seu {V0, 10, 0} já subiu uns {V52, 11, 0} níveis.|
+[7] O seu {V0, 12, 0} já subiu uns {V52, 13, 0} níveis.|
+[8] Podemos criar dois dos seus Pokémon.|Se quiser deixar mais um, passe aqui quando quiser.
+[9] Você devia passar aqui para ver os seus Pokémon.
+[10] Se quiser que a gente cuide dos seus Pokémon, passe aqui quando quiser.

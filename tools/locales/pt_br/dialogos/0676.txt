@@ -1,0 +1,15 @@
+#! nomes dialogo tela=76
+[0] ~Wilton
+[1] Ora, foi uma batalha bem interessante, não foi?|Quando pesco aqui, às vezes fisgo itens que as pessoas deixaram cair. Se eu achar alguma coisa, dou para você.|Me passa o seu número de telefone?
+[2] Se eu fisgar algo bom, pode deixar que aviso.
+[3] Tudo bem... Volte se mudar de ideia.
+[4] Se eu fisgar um item na pesca, ele é seu. Vamos trocar números?
+[5] Ah! Aqui está!|Olhe só! Fisguei uma Poké Bola!|Está meio coberta de algas. Não dá para ver que tipo de Poké Bola é, mas aposto que você sabe!
+[6] Shhh!!! O POLIWHIRL vai fugir!|Não precisa ligar, venha falar comigo pessoalmente, assim a gente pode cochichar!
+[7] O meu {V0, 10, 0} ficou impressionante! E eu também melhorei na pesca!|A gente venceu um {V0, 11, 0} selvagem... Sabe, eu me divirto mais pescando do que vencendo Pokémon selvagens.|Bom, até mais.
+[8] O meu {V0, 10, 0} ficou impressionante! E eu também melhorei na pesca!|Mas, faz um tempo, por pouco não fisgamos um {V0, 11, 0} selvagem. Era enorme, estou falando. Acredite.|Bom, até mais.
+[9] Estou pescando na {V4, 3, 0}, mas hoje nada morde a isca.|Me ajude a passar o tempo: venha batalhar.
+[10] Ai, ai... Eles não mordem mais a isca como antes na {V4, 3, 0}...|Você tem que vir batalhar!
+[11] Não, ainda não achei nada que valha a pena.|É preciso ter paciência.
+[12] Fisguei um item na pesca. Venha buscar na {V4, 3, 0}!
+[13] Não quer este item? Hein? Não sabe onde é?|{V4, 3, 0}... É só seguir de Mahogany para Blackthorn!

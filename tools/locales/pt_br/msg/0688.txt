@@ -1,0 +1,70 @@
+#! nomes dialogo tela=76
+
+[0] eeb23422bc
+Brent
+
+[1] af59017a0e
+Aliás, você é Pokémaníaco de\ncarteirinha… Dá para ver. É, sim.\rMas o seu conhecimento ainda é raso!\rVocê conhece o Bill? É um Pokémaníaco\nincrível. Eu o venero.\rVou ensinar tudo o que sei sobre o\nBill, então me passe o seu número.{YESNO 0}
+
+[2] 18bec73408
+O Bill… é mais que incrível!\rSer um Pokémaníaco como ele um dia…\nEsse é o meu sonho.
+
+[3] 7ac690a06a
+Você vai se arrepender, com certeza…
+
+[4] 84c89219b5
+Vou ensinar tudo o que sei sobre o\nBill, então me passe o seu número.{YESNO 0}
+
+[6] 0abe275883
+Hã? Você gosta de falar por telefone\ncom quem está perto?\rSabia que é assim que falo com a minha\nmãe quando estou em casa?
+
+[7] 1b3062c5cc
+Ah, é, faz um tempo consegui um Pokémon\nraríssimo em uma troca.\rQuer saber qual é? He, he, é segredo!\rEntão é isso.
+
+[8] 20081140dc
+Ah, é, derrubei um {STRVAR_1 0, 11, 0}\nselvagem.\rNão era raro o bastante para eu pegar.\rEntão é isso.
+
+[9] f7893a4613
+Ah, é, vi um Pokémon raro há cerca de\numa hora.\rFoi a primeira vez que vi um. Mas eu não\ntinha nenhuma Poké Bola…\rSerá que o Bill riria dos meus erros?\rEntão é isso.
+
+[10] 18de97fac6
+Sabia…? Dizem que o pai do Bill é um\ngrande Pokémaníaco.\rEntão é isso.
+
+[11] 6acddf8462
+Sabia…? Parece que o avô do Bill não\né Pokémaníaco.\rEntão é isso.
+
+[12] e0f1dcfcfe
+Sabia…? O Bill é de Goldenrod.\rEntão é isso.
+
+[13] 4ae0b06032
+Sabia…? Pelo visto, o Bill mora na Rota\n25, em Kanto.\rEntão é isso.
+
+[14] 0ff5d32baf
+Sabia…? Parece que o primeiro Pokémon\nque o Bill pegou foi um ABRA.\rEntão é isso.
+
+[15] 884cb10f3d
+Sabia…? Parece que a irmã mais nova do\nBill não sabe piscar um olho só.\rEntão é isso.
+
+[16] beb0f0f600
+Sabia…? Dizem que o Bill detesta leite e\nnão consegue beber.\rEntão é isso.
+
+[17] 91010f906f
+Sabia…? Pelo visto, o Bill não é muito\nbom em batalhas.\rEntão é isso.
+
+[18] 44807a8148
+Sabia…? Parece que o Bill gosta da moça\nda Floricultura.\rEntão é isso.
+
+[19] a31fdb7877
+Sabia…? Dizem que a mãe do Bill foi uma\nMoça de Quimono.\rEntão é isso.
+
+[20] a31fdb7877
+Sabia…? Dizem que a mãe do Bill foi uma\nMoça de Quimono.\rEntão é isso.
+
+[21] 4169bbb9be
+Você está com tempo, como sempre, né?\nQue tal uma batalha?\rÉ a chance de ver os meus Pokémon\nraros. Vai valer a pena!\rVocê sabe onde: {STRVAR_1 4, 3, 0}.
+
+[22] 7cbf8a9028
+Quer ver os meus Pokémon raros? Corra\npara a {STRVAR_1 4, 3, 0}.
+
+[23] fd6b3d0636
+Queria saber do Bill?\rDesculpe, mas agora não tenho tempo\npara você.\rLigo quando tiver. Muito grato!

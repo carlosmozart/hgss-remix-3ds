@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Ralph
+[1] Os jovens não pescam mais?|Posso ensinar você a pescar bem, se quiser trocar números de telefone comigo?
+[2] Que ótimo! Fico feliz de ter feito uma amizade mais jovem!
+[3] Ah...|Nem os meus próprios filhos me dão o número deles...|Acho que os jovens de hoje são assim mesmo.
+[4] Hm? Ah, então você quer a minha amizade, afinal?!
+[5] Se está por perto, vamos falar cara a cara!
+[6] Tenho passado mais tempo com o meu {V0, 10, 0} do que com os meus filhos. É meio triste, na verdade.|Ligue para a sua mãe de vez em quando também, viu?
+[7] Acabei de vencer um {V0, 11, 0} selvagem. Contei para o meu filho, mas ele riu e disse que faria o mesmo fácil, fácil.|Rapaz, como ele ficou metido...|Ligue para a sua mãe de vez em quando também, viu?
+[8] Ontem um {V0, 11, 0} selvagem escapou de mim na frente do meu filho. Fiquei para baixo, até ele dividir as Poké Bolas dele comigo.|Ha, ha, isso alegrou o meu dia!|Ligue para a sua mãe de vez em quando também, viu?
+[9] O que me diz de uma batalha comigo? Ótimo, você topou!|Para alguém tão jovem, você é bem agradável. {V4, 3, 0} é o lugar!
+[10] E aí, onde você está? Estou esperando você aparecer na {V4, 3, 0}.|Não se deve fazer os mais velhos esperarem!
+[11] Oi, como vai?|Eu estou uma maravilha, é claro!|Mas, quando digo “uma maravilha”, estou falando da pesca? Estou falando dos Pokémon? Qual dos dois?|Ha, ha, ha! Os dois, é claro!

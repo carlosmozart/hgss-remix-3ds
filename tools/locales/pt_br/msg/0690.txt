@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 6503b83db4
+Beverly
+
+[1] 6aa9470862
+O seu Pokémon é uma gracinha! Você ama\nPokémon, assim como eu!\rQuer trocar números de telefone?\nVamos conversar!\fVai ser tão divertido!{YESNO 0}
+
+[2] 1826f12e3f
+Para falar a verdade, eu quero um\nMARILL. Mas vou me virando com o meu\ffofo SNUBBULL.\rAh! Brincadeira! Brincadeira,\nSNUBBULL! Você é o Pokémon mais fofo\fde todos, de verdade!
+
+[3] d67dbba2ca
+Ah… Que decepção…
+
+[4] 66cc40814c
+Os Pokémon que estão com você são\numas gracinhas!\rA gente devia mesmo trocar números\nde telefone, não acha?{YESNO 0}
+
+[5] 12e7f70f1f
+Ah, desculpe a demora, {STRVAR_1 3, 0, 0}.\nTome, isto é para você.\r
+
+[6] 1fb1b3665f
+Vejamos… Você está no Parque Nacional,\nnão está?\rEntão devia vir falar comigo\npessoalmente, não acha?
+
+[7] 2d724c3472
+Arrumei o meu {STRVAR_1 0, 10, 0}, e ele ficou\nainda mais fofo do que antes!\rOutro dia, encontrei por acaso um\nSNUBBULL selvagem.\rO meu SNUBBULL, garanto, era muito mais\nfofo que o selvagem.\rPode esperar a minha ligação.
+
+[8] 41b734e2f0
+Arrumei o meu {STRVAR_1 0, 10, 0}, e ele ficou\nainda mais fofo do que antes!\rOutro dia, vi por acaso um MARILL\nselvagem. Ou foi o que pensei.\rOlhando de perto, era um {STRVAR_1 0, 11, 0}.\nFiquei bem aborrecida.\rPode esperar a minha ligação.
+
+[9] c308c194f9
+O meu marido arranjou umas Pepitas.\rSe quiser, pode ficar com uma, como\nagradecimento pela sua ajuda.\rVou estar no {STRVAR_1 4, 3, 0}.\nPor favor, venha me ver quando puder.
+
+[10] c0502d645f
+Como? Ah, a Pepita?\rTudo bem! Não precisa ter pressa.\nVenha me ver no {STRVAR_1 4, 3, 0}\fquando puder.
+
+[11] d213cf1c7e
+Os seus Pokémon estão em plena\nforma? Vamos conversar de novo\fsobre Pokémon.

@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 511326d086
+Reena
+
+[1] 4d1e17c118
+Nada mal… Alguma coisa certa você faz,\nse conseguiu me vencer, mesmo que por\fum golpe de sorte…\rGostei de você! Me dê o seu número!\rVocê pode treinar comigo!{YESNO 0}
+
+[2] 3b2bb86aba
+Não fique se achando só porque me\nvenceu! Foi sorte!
+
+[3] 2aa590d34a
+Não acredito! Você vai se arrepender!
+
+[4] 63e68154df
+Me dê o seu número de telefone!\rVocê vai treinar comigo!{YESNO 0}
+
+[6] ffbcc81ef1
+O que está dizendo? Você gosta mesmo\nda Rota 27?\rEu também, é claro!\rQuer dizer, eu estou sempre na\nRota 27!
+
+[7] cb178ce4ad
+Escute aqui…\nLembra do meu {STRVAR_1 0, 10, 0}?\rSim, exato. Aquele adorável\n{STRVAR_1 0, 10, 0}. Não concorda que ele\fcombina perfeitamente comigo?\rMuito bem, pode ir.
+
+[8] d3d98aa3db
+Se eu já enfrentei um {STRVAR_1 0, 11, 0}\nselvagem? Precisa perguntar?\rJá venci {STRVAR_1 0, 11, 0} em inúmeras\nocasiões!\rMuito bem, pode ir.
+
+[9] ba8058fa8d
+Se eu já falhei ao pegar um\nPokémon selvagem?\rPrecisa perguntar?\rEu nunca falharia ao pegar um\n{STRVAR_1 0, 11, 0} selvagem… Ah! Esqueça!
+
+[10] 54ce6db62b
+Nós vamos batalhar!\rO lugar será a {STRVAR_1 4, 3, 0}! Não\nme faça esperar! Entendeu?
+
+[11] 5110069ac5
+O que está fazendo?\rEu disse que o lugar era a\n{STRVAR_1 4, 3, 0}! Não tente fugir!
+
+[12] 24b951be49
+Não se orgulhe demais só porque calhou\nde me vencer… Foi sorte!

@@ -1,0 +1,80 @@
+#! nomes dialogo
+# Saudações dos telefonemas: {R} é o nome de quem está do outro lado da linha.
+[0] Alô. Aqui é {R}...|Bom dia, {P}!
+[1] Alô. Aqui é {R}...|Bom dia, {P}!
+[2] Alô. Aqui é {R}...|Como vai, {P}?
+[3] Alô. Aqui é {R}...|Como vai, {P}?
+[4] Alô. Aqui é {R}...|Boa noite, {P}!
+[5] Alô. Aqui é {R}...|Boa noite, {P}!
+[6] {P}, bom dia!|Aqui é {R}. Ainda na cama?
+[7] {P}, bom dia!|Aqui é {R}. Ainda na cama?
+[8] {P}, olá!|Aqui é {R}. Como vai?
+[9] {P}, olá!|Aqui é {R}. Como vai?
+[10] Boa noite, {P}!|Sou eu, {R}. Ainda de pé?
+[11] Boa noite, {P}!|Sou eu, {R}. Ainda de pé?
+[12] Alô? {R} falando.|Ah. Oi, {P}! Bom dia!
+[13] Alô? {R} falando.|Ah. Oi, {P}! Bom dia!
+[14] Alô? {R} falando.|Ah, oi, {P}!
+[15] Alô? {R} falando.|Ah, oi, {P}!
+[16] Alô? {R} falando.|Ah, oi, {P}! Boa noite!
+[17] Alô? {R} falando.|Ah, oi, {P}! Boa noite!
+[18] {P}, bom dia!|Aqui é {R}. Como vai?
+[19] {P}, bom dia!|Aqui é {R}. O dia não está lindo?
+[20] {P}, olá!|Aqui é {R}. O que anda fazendo?
+[21] {P}, olá!|Aqui é {R}. O que anda fazendo?
+[22] Boa noite, {P}!|Sou eu, {R}. Ainda de pé?
+[23] Boa noite, {P}!|Sou eu, {R}. Ainda de pé?
+[24] Aqui é {R}!|Bom dia, {P}!
+[25] Aqui é {R}!|Bom dia, {P}!
+[26] Aqui é {R}!|Boa tarde, {P}!
+[27] Aqui é {R}!|Boa tarde, {P}!
+[28] Aqui é {R}!|Boa noite, {P}!
+[29] Aqui é {R}!|Boa noite, {P}!
+[30] E aí!|Aqui é {R}, beleza?
+[31] E aí!|Aqui é {R}, beleza?
+[32] E aí!|Aqui é {R}, beleza?
+[33] E aí!|Aqui é {R}, beleza?
+[34] E aí!|Aqui é {R}, beleza?
+[35] E aí!|Aqui é {R}, beleza?
+[36] Sim? Aqui é {R}.|Ah, {P}. Bom dia.
+[37] Sim? Aqui é {R}.|Ah, {P}. Bom dia.
+[38] Sim? Aqui é {R}.|Ah, {P}. Olá.
+[39] Sim? Aqui é {R}.|Ah, {P}. Olá.
+[40] Sim? Aqui é {R}.|Ah, {P}, boa noite.
+[41] Sim? Aqui é {R}.|Ah, {P}, boa noite.
+[42] Olá, {P}. Bom dia.|Aqui é {R}. Acordei você?
+[43] Olá, {P}. Bom dia.|Aqui é {R}. Acordei você?
+[44] Oi, {P}.|Aqui é {R}. Como você está?
+[45] Oi, {P}.|Aqui é {R}. Como você está?
+[46] Oi, {P}.|Aqui é {R}. Ainda de pé?
+[47] Oi, {P}.|Aqui é {R}. Ainda de pé?
+[48] Aqui é {R}...|Ah, oi, bom dia.
+[49] Aqui é {R}...|Ah, oi, bom dia.
+[50] Aqui é {R}...|Ah, oi, boa tarde.
+[51] Aqui é {R}...|Ah, oi, boa tarde.
+[52] Aqui é {R}...|Boa noite, como vai?
+[53] Aqui é {R}...|Boa noite, como vai?
+[54] Aqui é {R}.|Ah, oi! Bom dia!
+[55] Aqui é {R}.|Ah, oi! Bom dia!
+[56] Aqui é {R}.|Ah, oi! Boa tarde, o que manda?
+[57] Aqui é {R}.|Ah, oi! Boa tarde, o que manda?
+[58] Aqui é {R}.|Boa noite! Como vai?
+[59] Aqui é {R}.|Boa noite! Como vai?
+[60] Aqui é {R}!|Bom dia!
+[61] Aqui é {R}!|Bom dia!
+[62] Aqui é {R}!|Boa tarde!
+[63] Aqui é {R}!|Boa tarde!
+[64] Aqui é {R}!|Boa noite!
+[65] Aqui é {R}!|Boa noite!
+[66] Ah, oi! Bom dia!|Aqui é {R}!
+[67] Ah, oi! Bom dia!|Aqui é {R}!
+[68] Ah, oi! Boa tarde, o que manda?|Aqui é {R}!
+[69] Ah, oi! Boa tarde, o que manda?|Aqui é {R}!
+[70] Boa noite! Como vai?|Aqui é {R}!
+[71] Boa noite! Como vai?|Aqui é {R}!
+[72] Bom dia!|Aqui é o Serviço de Administração do Sistema de Armazenamento de Pokémon.
+[73] Boa tarde!|Aqui é o Serviço de Administração do Sistema de Armazenamento de Pokémon.
+[74] Boa noite!|Aqui é o Serviço de Administração do Sistema de Armazenamento de Pokémon.
+[75] Aqui é {R}...|{P}! Que bela manhã, hein?
+[76] Aqui é {R}...|{P}! Que belo dia, hein?
+[77] Aqui é {R}...|{P}! Que belo luar, hein?

@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Bugsy
+[1] Hã? Não estou ouvindo direito! Acho que a ligação está ruim.|Ligue de outro lugar!
+[2] Alô? Tudo bem? Eu estou ótimo, como sempre!|
+[3] Tem tantos Líderes de Ginásio mais fortes que eu por aí.|Você quer visitar todos os Ginásios da região, né? Que legal! Continue assim!
+[4] Às quintas, perto do meio-dia, costumo estar livre. Se quiser rever os meus Pokémon do tipo Inseto, ligue nesse horário!
+[5] Ah, você ligou bem na hora! Não estou fazendo nada agora. Quer batalhar de novo?
+[6] Beleza!|Até já, no Dojo de Luta, em Saffron!
+[7] Entendi... Bom, fazer o quê...
+[8] Hã? Que bom que você quer batalhar, mas não tem outros planos?|Cuide deles primeiro e depois me ligue.
+[9] Beleza, vou esperar você no Dojo de Luta, em Saffron! Quem chegar por último perde!
+[10] Sim, aqui é o Bugsy... O que manda?|
+[11] Ei, a gente não marcou de se encontrar no Dojo de Luta, em Saffron, para batalhar? Você esqueceu, ou o quê?
+[12] Sabe, toda criança adora Pokémon do tipo Inseto.|Mas, por algum motivo, conforme crescem, as pessoas vão gostando cada vez menos deles.|E você? Ainda gosta de Pokémon do tipo Inseto?|Eu, mesmo depois de crescer, nunca vou deixar de gostar deles. De jeito nenhum!
+[13] O truque do meu Ginásio é bem diferente, né?|Parece que foi muito difícil montar aquilo... Mas, na verdade, foi bem fácil.|Primeiro a gente passou as cordas pelo Ginásio, e depois os Pokémon ajudaram a terminar todo o resto!
+[14] Acho que já comentei, mas você sabia que pesquiso os Pokémon do tipo Inseto?|São tantas espécies que é meio difícil, sabe?|E olha que estudo só os do tipo Inseto, e já é complicado assim.|Gente como o Professor Elm e o Professor Oak, que estuda Pokémon de todos os tipos, é demais, né?

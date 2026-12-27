@@ -1,0 +1,43 @@
+#! nomes dialogo tela=76
+
+[0] 52ca2ba19d
+Tully
+
+[1] 4299e7303b
+Ei, você também quer chegar ao topo\ndos Treinadores? Então estamos no\fmesmo barco!\rSe eu achar mais itens perto da água,\ndou alguns para você.\rÉ só me passar o seu número\nde telefone.{YESNO 0}
+
+[2] 000521c941
+Se eu achar algo bom, você vai\nficar sabendo.
+
+[3] e4d4912808
+É mesmo? Então vou ter que usar tudo\neu mesmo.
+
+[4] 3deb738064
+Se eu achar mais itens perto da água,\ndou alguns para você.\rÉ só me passar o seu número\nde telefone.{YESNO 0}
+
+[5] d8607902a6
+Ei, aí está você!\nUm presente, como prometi!\r
+
+[6] a09b4062cf
+Ei, se está por perto, venha conversar\ncomigo pessoalmente!
+
+[7] 1a9f4815c7
+O meu {STRVAR_1 0, 10, 0} cresceu de novo.\rQuando o peguei, era só deste\ntamanhinho, mas agora está bem maior.\rAh, é, nocauteei um {STRVAR_1 0, 11, 0}\nselvagem. Era enorme…\fDESTE tamanho, até.\rHe, acho que por telefone não dá\npara ver…\rBom, a gente se vê.
+
+[8] ed0c23a0e8
+O meu {STRVAR_1 0, 10, 0} cresceu de novo.\rQuando o peguei, era só deste\ntamanhinho, mas agora está bem maior.\rAh, é, deixei escapar um {STRVAR_1 0, 11, 0}\nselvagem. Era enorme…\fDESTE tamanho, até.\rHe, acho que por telefone não dá\npara ver…\rBom, a gente se vê.
+
+[9] 0c5e4d7e2f
+A gente devia marcar uma batalha!\rVou estar pescando na\n{STRVAR_1 4, 3, 0}. Se tiver tempo, dê\fuma passada.
+
+[10] 3e47b42feb
+Quê? Você se perdeu, por acaso? A\nnossa batalha é na {STRVAR_1 4, 3, 0}!
+
+[11] 72b76ad6c7
+Se achei algo bom? Não, ainda não.\rÉ como pescar: precisa de paciência.
+
+[12] 8ea4e80d87
+Peguei uma coisinha legal na beira da\nágua. Como prometi, é sua. Vou esperar\fna {STRVAR_1 4, 3, 0}.
+
+[13] 234034e5e5
+Tenho uma coisa boa para você. Corra\npara a {STRVAR_1 4, 3, 0}.

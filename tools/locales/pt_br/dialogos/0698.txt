@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Reena
+[1] Nada mal... Alguma coisa certa você faz, se conseguiu me vencer, mesmo que por um golpe de sorte...|Gostei de você! Me dê o seu número!|Você pode treinar comigo!
+[2] Não fique se achando só porque me venceu! Foi sorte!
+[3] Não acredito! Você vai se arrepender!
+[4] Me dê o seu número de telefone!|Você vai treinar comigo!
+[6] O que está dizendo? Você gosta mesmo da Rota 27?|Eu também, é claro!|Quer dizer, eu estou sempre na Rota 27!
+[7] Escute aqui... Lembra do meu {V0, 10, 0}?|Sim, exato. Aquele adorável {V0, 10, 0}. Não concorda que ele combina perfeitamente comigo?|Muito bem, pode ir.
+[8] Se eu já enfrentei um {V0, 11, 0} selvagem? Precisa perguntar?|Já venci {V0, 11, 0} em inúmeras ocasiões!|Muito bem, pode ir.
+[9] Se eu já falhei ao pegar um Pokémon selvagem?|Precisa perguntar?|Eu nunca falharia ao pegar um {V0, 11, 0} selvagem... Ah! Esqueça!
+[10] Nós vamos batalhar!|O lugar será a {V4, 3, 0}! Não me faça esperar! Entendeu?
+[11] O que está fazendo?|Eu disse que o lugar era a {V4, 3, 0}! Não tente fugir!
+[12] Não se orgulhe demais só porque calhou de me vencer... Foi sorte!

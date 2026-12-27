@@ -1,0 +1,61 @@
+#! nomes dialogo tela=76
+
+[0] 118d81a3c1
+Billy
+
+[1] df22c1e71e
+Estou pesquisando os Líderes de Ginásio\npara um trabalho da escola!\rDá para pegar o telefone dos Líderes e\nfalar com eles fora do Ginásio!\rEi, a gente devia trocar números\nde telefone!{YESNO 0}
+
+[2] 0de76dfcf1
+O lugar e o horário dos Líderes mudam,\nentão eu aviso você por telefone!
+
+[3] 87fd036c8e
+Hã? Você não quer saber nada sobre os\nLíderes de Ginásio?
+
+[4] a22572f429
+Eu sabia. Sabia que você ia querer\nsaber dos Líderes de Ginásio!{YESNO 0}
+
+[5] 1844f2c4d9
+Ei, você está por perto, né? Então a\ngente devia falar cara a cara!
+
+[6] 8220500f7d
+A Whitney gosta de relaxar no 5º andar\nda Loja de Departamentos de Goldenrod.
+
+[7] 850996593b
+A Janine leva o jantar do pai dela toda\nnoite. No fim da tarde, dá sempre para\fachá-la no Portão de Recepção da\fLiga Pokémon!
+
+[8] d1daab5c75
+Parece que o Falkner gosta de vir a\nCeladon às segundas.
+
+[9] ec4ce89af2
+Parece que a Misty adora a Rota 25!\rToda noite ela vai lá ver o pôr do sol!
+
+[10] 81366418c3
+A Sabrina gosta de visitar o porto de\nOlivine nas noites de sexta.\rEla aparece mesmo nos lugares mais\nestranhos, né?
+
+[11] dae80f61f7
+Acho que só devia contar isto a você…\rA verdade é que a Jasmine é\nmeio comilona!\rSe você for ao Café Olivine depois\ndo meio-dia, vai encontrá-la lá\fcom certeza!
+
+[12] 26283b3c08
+Sabia que o Blaine, o Líder do Ginásio\nde Cinnabar, tem muito carinho\fpela cidade?\rToda terça de manhã, ele se senta\nonde ficava o Ginásio de Cinnabar e\ffica pensando.
+
+[13] bf3e690361
+O Brock, o Líder do Ginásio de Pewter,\nadora pedras!\rTodo dia, depois do meio-dia, ele entra\nna Caverna DIGLETT.
+
+[14] 444328b438
+O Bugsy sai atrás de Pokémon do tipo\nInseto. Ele vai longe, até a Floresta\fViridian, em Kanto!
+
+[15] ecc117321a
+O Pryce é mesmo um homem de gosto\nrefinado, não acha?\rTodo dia, às sete da manhã, ele\nsai sozinho para contemplar o Lago\fda Fúria.
+
+[16] bbb52d0e71
+O Morty está sempre olhando para a\nTorre do Sino, né?\rEle só pensa nisso. A ponto de ter\nvirado Líder de Ginásio.
+
+[17] 421f2f0a5e
+Preciso mesmo treinar mais.\nVamos batalhar de novo, tá?\fVou esperar na {STRVAR_1 4, 3, 0}!
+
+[18] bf7914dc5a
+Tudo bem aí? A gente vai batalhar de\nnovo na {STRVAR_1 4, 3, 0}!\fVenha logo!
+
+[19] 11c577882f
+Se alguma coisa mudar com os Líderes de\nGinásio, pode deixar que eu ligo!

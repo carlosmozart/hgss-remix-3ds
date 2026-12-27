@@ -1,0 +1,25 @@
+#! nomes dialogo tela=76
+[0] ~Irwin
+[1] Nunca enfrentei ninguém tão bom!|Hã? Foi você quem salvou todos os SLOWPOKE?|Então está explicado por que não consegui vencer! Pode me dar o seu número?|Não quero perder nada do que você fizer daqui para a frente!
+[2] Uau! Puxa, valeu!|Agora posso ligar quando quiser, com ou sem novidade.|Sabe, só para bater papo!
+[3] Ah, mas... eu não sou perigoso!|Só quero ligar e conversar sobre tudo e sobre nada!
+[4] Você vai me dizer o seu número?
+[5] Hã? Espere, você não está por perto?
+[6,7] {P}, ficou sabendo?|A Torre de Rádio de Goldenrod foi tomada pela Equipe Rocket!|...Hã... O que é Equipe Rocket?
+[8,9] {P}, fiquei sabendo! Você derrotou a Whitney?|Tenho orgulho da nossa amizade! Depois eu ligo!
+[10,11] Eu vi, eu ouvi!|Você venceu o Morty, do Ginásio de Ecruteak! I-isso é incrível!|Na verdade, fui até a entrada do Ginásio torcer por você.|Sabia? Mas todo mundo lá tinha umas velas na cabeça, foi meio sinistro...|Aí fiquei com medo e voltei correndo para casa...|Depois eu ligo!
+[12,13] Ei, ouvi falar de você!|Você salvou aquele Pokémon do Farol, não foi?|{P}, eu queria que você viesse me ver quando eu ficasse de cama com gripe!|Depois eu ligo!
+[14,15] Ouvi, ouvi, ouvi!|Você destruiu o esconderijo da Equipe Rocket! Parece até coisa de filme!|Mas, hã... O que era mesmo a Equipe Rocket?|Eu estou totalmente por fora, né?
+[16,17] Ouvi, ouvi, ouvi!|Você libertou a Torre de Rádio com heroísmo! Você arrasa!|Eu só queria ter certeza de que você sabe que é demais!|Depois eu ligo!
+[18,19] Vi, vi, vi você, {P}! Vi você entrar na Toca do Dragão!|Tenho certeza de que passou! Ah, nada de modéstia! Você não falha!|Depois eu ligo!
+[20,21] Ontem fui até New Bark. Tinha uma mulher muito parecida com você, {P}.|Quê? Era a sua mãe? Ah, eu devia ter me apresentado!|Aposto que a sua mãe tem muito orgulho de tudo o que você conquistou.|Depois eu ligo!
+[22,23] Vi, vi, vi!|Você embarcando em um navio com passos firmes, {P}!|Não consigo esquecer como você fica bem com o mar ao fundo!|Odeio ter que desligar! Depois eu ligo!
+[24,25] Ouvi, ouvi!|Você ganhou um Passe do Trem Magnético!|Quando vi você partindo no navio, fiquei triste, porque a gente não ia se ver por um tempo.|Mas, com esse Passe, você volta rapidinho quando quiser! Que alívio!|Quê? Você pode Voar de volta quando quiser?|Como assim, Voar?|Depois eu ligo!
+[26,27] Vi, vi!|Você acordando o SNORLAX!|Eu estava olhando de longe, então não deu para ver direito o que você fez.|Você tocou uma flauta para acordá-lo?|Uau! Parece mágica! Depois eu ligo!
+[28,29] {P}, fiquei sabendo!|Você está causando o maior rebuliço lá em Kanto!|Deve ser uma glória só! Você arrasa!|Depois eu ligo!
+[30,31] Ouço falar de você em tudo que é lugar.|Só me resta suspirar, {P}. Como você ficou tão forte?|Agora, rumo ao campeonato mundial! Sempre vou torcer por você!|Depois eu ligo! ...Posso?
+[32,33] Estou sempre esperando para ver o que você vai fazer, {P}!
+[34,35,38] Ouvir as suas aventuras faz a minha alma vibrar! E como faz!
+[36,37] Sabe, toda vez que lembro das suas aventuras, {P}, eu me emociono tanto!
+[39] Que bom que você ligou!|Eu já ia ligar para você também! Acho que a gente combina!
+[40] Como você está?|O que está fazendo?|Onde você está?|Quantas Insígnias você tem agora?|Quanto dinheiro já guardou?|Como vai a sua mãe?|Já tem muitos Pokémon?|Será que amanhã vai fazer sol?|Aaaah, é tanta coisa para conversar! Assim não dá!

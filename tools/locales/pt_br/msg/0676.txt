@@ -1,0 +1,43 @@
+#! nomes dialogo tela=76
+
+[0] 68d638dc42
+Wilton
+
+[1] 7412e46af7
+Ora, foi uma batalha bem interessante,\nnão foi?\rQuando pesco aqui, às vezes fisgo itens\nque as pessoas deixaram cair. Se eu\fachar alguma coisa, dou para você.\rMe passa o seu número de telefone?{YESNO 0}
+
+[2] bcb50136c2
+Se eu fisgar algo bom, pode deixar\nque aviso.
+
+[3] aa80daa471
+Tudo bem… Volte se mudar de ideia.
+
+[4] f049e537e2
+Se eu fisgar um item na pesca, ele é\nseu. Vamos trocar números?{YESNO 0}
+
+[5] c170cb088f
+Ah! Aqui está!\rOlhe só! Fisguei uma Poké Bola!\rEstá meio coberta de algas. Não dá para\nver que tipo de Poké Bola é, mas aposto\fque você sabe!\r
+
+[6] e2d2c04e33
+Shhh!!! O POLIWHIRL vai fugir!\rNão precisa ligar, venha falar\ncomigo pessoalmente, assim a gente\fpode cochichar!
+
+[7] 778943efb1
+O meu {STRVAR_1 0, 10, 0} ficou impressionante!\nE eu também melhorei na pesca!\rA gente venceu um {STRVAR_1 0, 11, 0}\nselvagem…\fSabe, eu me divirto mais pescando do\fque vencendo Pokémon selvagens.\rBom, até mais.
+
+[8] 5e249339a5
+O meu {STRVAR_1 0, 10, 0} ficou impressionante!\nE eu também melhorei na pesca!\rMas, faz um tempo, por pouco não\nfisgamos um {STRVAR_1 0, 11, 0} selvagem. Era\fenorme, estou falando. Acredite.\rBom, até mais.
+
+[9] 0e3f830f13
+Estou pescando na {STRVAR_1 4, 3, 0},\nmas hoje nada morde a isca.\rMe ajude a passar o tempo:\nvenha batalhar.
+
+[10] 4017b5dbca
+Ai, ai… Eles não mordem mais a isca como\nantes na {STRVAR_1 4, 3, 0}…\rVocê tem que vir batalhar!
+
+[11] 46e43c4454
+Não, ainda não achei nada que valha\na pena.\rÉ preciso ter paciência.
+
+[12] 6ab5a6a73a
+Fisguei um item na pesca. Venha buscar\nna {STRVAR_1 4, 3, 0}!
+
+[13] 6d01ec111f
+Não quer este item? Hein? Não sabe\nonde é?\r{STRVAR_1 4, 3, 0}… É só seguir de\nMahogany para Blackthorn!

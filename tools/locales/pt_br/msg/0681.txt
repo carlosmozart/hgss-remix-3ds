@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] af37d2fbb4
+Rob
+
+[1] 7bec2dc414
+Vamos trocar números de telefone?{YESNO 0}
+
+[2] c138e358cc
+Ligue quando quiser batalhar!
+
+[3] 578cee70b9
+Eu estava pensando em lhe dar o que\nachasse por aqui…
+
+[4] 3d529ecbcc
+Quer trocar números de\ntelefone, afinal?{YESNO 0}
+
+[5] d25412660f
+Ah, aí está você!\rVou lhe dar esta Fruta que o meu\nPokémon achou. Aqui está!\r
+
+[6] 5f3d847431
+Tenho que dizer que é meio estranho\nfalar ao telefone com você aqui do lado.
+
+[7] e9b577e3d1
+O meu {STRVAR_1 0, 10, 0} está\nsempre treinando!\rEle não perde para nenhum {STRVAR_1 0, 11, 0}!
+
+[8] c0c720380b
+Ei! Psiu! Escute!\nUm {STRVAR_1 0, 11, 0} que encontrei agora há\fpouco simplesmente fugiu!\rQue decepção!\nE eu queria tanto pegá-lo!
+
+[9] 9063365c09
+Você já pegou algum {STRVAR_1 0, 11, 0}?\nDá sempre para achar por aqui.
+
+[10] 456fd26eee
+Quer batalhar com os Pokémon que\neu treinei?\rEstamos na {STRVAR_1 4, 3, 0}, então\ndê um grito quando estiver por perto!
+
+[11] 8c11b68368
+Onde você está agora? Perto da\n{STRVAR_1 4, 3, 0}? Não me diga que\fesqueceu que a gente ia batalhar!
+
+[12] 5859a5b5d7
+Andando pela floresta atrás de\nPokémon, cortei o dedo em uma folha!\rSangrou um pouco, mas estou bem.
+
+[13] e5e6d42ed4
+O meu Pokémon achou a Fruta de que ele\nmais gosta!\rEstamos na {STRVAR_1 4, 3, 0}, se\nvocê quiser!
+
+[14] 76dbfb78aa
+É… A gente quer muito lhe dar esta\nFruta… Estamos na {STRVAR_1 4, 3, 0},\fvenha buscar, por favor!

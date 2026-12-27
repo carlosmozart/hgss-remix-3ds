@@ -1,0 +1,17 @@
+#! nomes dialogo tela=76
+[0] ~Wade
+[1] Você é demais! Gostei! Eu procuro Pokémon aqui todo dia.|No mato alto, acho todo tipo de Fruta.|Se quiser, eu divido com você. Me dá o seu número de telefone?
+[2] Ligo assim que achar algo de que você possa gostar.
+[3] Tudo bem.|Se quiser o meu número, não precisa ter vergonha.
+[4] No mato alto, acho todo tipo de Fruta.|Se quiser, eu divido com você. Me dá o seu número de telefone?
+[5] Que bom ver você! Olha só! Foi isto que eu achei. É para você!
+[6] Você está por perto, né? Então venha falar pessoalmente!
+[7] Os seus Pokémon estão crescendo?|Os meus estão crescendo rápido até demais. Mal consigo acompanhar!|O {V0, 10, 0} é o que cresce mais rápido. Acho que vai ficar forte.|Até mais!
+[8] Ah, é, faz um tempo nocauteamos um {V0, 11, 0} selvagem com um golpe só.|Ele caiu tão fácil que fiquei com um pouco de pena do coitado.|Até mais!
+[9] Ah, é, um {V0, 11, 0} selvagem fugiu de mim no último segundo.|Sei que é um Pokémon comum...|Mas dá raiva ele ter fugido quando eu quase o peguei.|Até mais!
+[10] Está a fim de uma batalha Pokémon? Não vai ser como da última vez!|Vou estar na {V4, 3, 0}. Avise quando chegar.
+[11] Vamos batalhar logo!|Estou na {V4, 3, 0}. Por favor, venha assim que puder!
+[12] Hã? Frutas?|Desculpe, ainda não achei nenhuma. Ligo se achar. Pode esperar, por favor?
+[13] Achei todo tipo de Fruta. Se quiser, divido com você.|Vou esperar na {V4, 3, 0}.
+[14] Por que ainda não chegou?|Estou na {V4, 3, 0}. Por favor, venha assim que puder!
+[15,16] Hoje tem Concurso de Captura de Insetos no Parque Nacional. Você vai, {P}?|Ainda estou decidindo.

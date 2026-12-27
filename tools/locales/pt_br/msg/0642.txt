@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+
+[0] dc042f3743
+Bicicletaria
+
+[1] 9bd05fbf2a
+{STRVAR_1 3, 0, 0}… é você?\rVocê é demais, sabia?
+
+[2] 9bd05fbf2a
+{STRVAR_1 3, 0, 0}… é você?\rVocê é demais, sabia?
+
+[3] 0c6d98c933
+Ah, oi, aqui é da Bicicletaria!\nTenho vendido um monte de Bicicletas!\rÉ porque você anda por aí com ela,\nfazendo propaganda para mim!\rEu estava pensando em como agradecer\ne resolvi lhe dar de vez a Bicicleta que\fvocê está usando.\rÉ sua! Muito obrigado!

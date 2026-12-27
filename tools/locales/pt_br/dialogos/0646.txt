@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Erika
+[1] Perdão? Não ouço você muito bem... A ligação deve estar ruim.|Tente ligar de outro lugar!
+[2] Alô... Ah, olá, como vai? Aqui está tudo uma doçura!|
+[3] Há muitos Líderes de Ginásio bem mais fortes que eu. Nós precisamos nos esforçar mais!
+[4] As minhas manhãs de domingo são bem livres.|Tente me ligar nesse horário, sim?
+[5] Tenho um tempinho livre agora. Gostaria de marcar uma batalha?
+[6] Oba, que alegria! Agora tenho mais uma coisa boa para esperar.|Aguardo você no Dojo de Luta, em Saffron.
+[7] Ah, entendo...
+[8] Hã? Espere, você já não marcou compromissos demais antes de ligar?
+[9] Vou esperar no Dojo de Luta, em Saffron. Por favor, não se esqueça!
+[10] Aqui é a Erika. Como vai?|
+[11] Estou esperando no Dojo de Luta, em Saffron... Você não se esqueceu, não é?
+[12] Você gosta de plantas? Elas são tão delicadas.|A quantidade de água, o estado da terra, a temperatura, o tempo que muda... Todas essas coisinhas em que nem pensamos fazem uma diferença enorme.
+[13] Você gosta de adivinhar a sorte?|Eu... não gosto muito daquele jeito em que se arrancam as pétalas da flor...|Oh, mas não é que eu não goste da vidente de Lavender.
+[14] O que você faz nos dias de folga?|Eu gosto de cuidar das plantas do Ginásio: mudá-las de vaso e tirar o pó das flores e das folhas com um pincel. Isso me mantém bem ocupada...

@@ -1,0 +1,79 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+
+[0] 36211c2c8e
+A Minissérie do Rádio
+
+[1] 61b05b4200
+Drama Prateado
+
+[2] 8f9cc560de
+Novelas e documentários comigo, o seu\nApresentador de Variedades!
+
+[3] f142848f54
+O Canal de Variedades é um baú do\ntesouro cheio de risos e lágrimas!
+
+[4] 517ab802a7
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio 1: “Maximo, o Zangado”\n…Argh! Que raiva! Que raiva de tudo!\nNarrador: Este é o Maximo.\nEle é o líder da turma mais durona desta\ncidade, os “Soco Pesado”.\nMaximo: Todo dia é um tédio! As batalhas\nPokémon são um tédio!\nIsso me irrita tanto que vou jogar esta\npedra! Raaaaah!!\nNarrador: Clanc, clinc!\nMaximo: Argh! Que raiva!\nNarrador: Nesse instante, ele ouviu uma\nvoz estranha às suas costas…\n???: Ei, você. Pare com isso.\nNarrador: Era um velho misterioso.\nEle agarrou o Maximo pelo braço.\nAfinal, quem é esse velho…?\nNão perca o Episódio 2, “O Grito\ndo Velho”!
+
+[5] 716d560ff1
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio 2: “O Grito do Velho”\nVelho: Pare de tentar quebrar tudo.\nQuebrar pedras é impossível…\nLargue essas bobagens. O que você\nprecisa é… competir no Pokéathlon!\nNarrador: O velho misterioso, surgido\ndo nada, avançou de repente contra o\njovem Maximo…\nMaximo: Ei! Cuidado!\nNarrador: Vup, vup! Os golpes do velho\neram rápidos, mas os reflexos do jovem\nMaximo também…\nMaximo: Já disse para parar, velhote!\nVelho: …Hunf. Parece que você tem\ntalento para o Pokéathlon…\nPois treine comigo, e farei de você\num Pokéatleta!\nMaximo: E eu lá sei o que é esse troço?!\nNarrador: O Maximo se livrou do velho\nmisterioso e fugiu…\nNão perca o Episódio 3, “Emoções\nInesquecíveis”!
+
+[6] 3a8f1db0c5
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio 3: “Emoções Inesquecíveis”\nVelho: Você tem talento para competir no\nPokéathlon! Treine comigo e verá!\nNarrador: O jovem Maximo tinha fugido do\nvelho teimoso, mas não tirava aquelas\npalavras da cabeça.\nSozinho, ele andava pela\ncidade, pensativo.\nMaximo: Que droga! Por que me importo\ncom o que aquele velho diz?\nE o que raios é um “Pokéathlon”?\nNarrador: O Maximo chutou um rádio que\nalguém tinha deixado cair na rua.\nRádio: …Piii… Gagagagaga… Aqui… O atleta\nchegou… Gol! …É o novo recorde mundial!\nMaximo: M-mas o que é isso?\nNarrador: De repente, o Maximo se viu\nhipnotizado pela transmissão…\nNão perca o Episódio 4, “Sangue Quente”!
+
+[7] b7e8c1ba92
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio 4: “Sangue Quente”\nMaximo: I-isto é… o Pokéathlon!\nPor que estou pegando fogo por dentro?\nPor que me sinto febril, tremendo?\nNarrador: A transmissão da Rádio\nPokéathlon irrompeu do aparelho e\nprendeu a atenção do Maximo.\nMaximo: Era disso que aquele velho\nfalava? É isto?!\nNarrador: O Maximo saiu correndo para\nencontrar aquele velho estranho e mudar\nde vida. Porém…\nMaximo: Vocês!\nNarrador: Ali estavam os membros da\nturma do Maximo, os Soco Pesado…\nNão perca o Episódio 5, “Amigos\nde Verdade”!
+
+[8] e3c3efbd69
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio 5: “Amigos de Verdade”\nCapanga 23: Chefe! Vamos aprontar\nmais umas!\nNarrador: O Maximo enfim achara algo que\nqueria mesmo fazer, mas à sua frente\nestavam os velhos amigos…\nMaximo: Foi mal, não sou mais o cara que\neu era…\nCapanga 147: Hã?\nQue papo é esse, chefe?\nVai largar a gente, os seus melhores\namigos, para virar um santinho?\nNarrador: Bam! Pou! Claro que não era\numa luta justa: um contra 214.\nO jovem Maximo era, na verdade, o líder\nde um bando de 214 malfeitores…\n???: Ei! Parem com isso!\nNarrador: Quase desmaiando, o jovem\nMaximo ouviu o grito de uma voz\nvagamente familiar…\nNão perca o Episódio 6, “A Verdadeira\nFace do Velho”!
+
+[9] 9f452baf4b
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio 6: “A Verdadeira Face do Velho”\nVelho: Ora! Larguem essas chatices e vão\nsuar a camisa no Pokéathlon!\nAí, sim, vocês vão descobrir do que\nsão feitos!\nNarrador: O velho estranho que surgiu de\nrepente era o mesmo que tinha chamado o\nMaximo para o Pokéathlon…\nVelho: Não perco para garoto nenhum!\nPodem vir! Vou mostrar a vocês!\nNarrador: BAM! POU!\nMaximo: Não tem como aquele velho vencer\ntodos os meus antigos capangas, né…?\nNarrador: Era o que o Maximo pensava…\nMas então!\nOs membros dos “Soco Pesado” caíram\ncomo peças de dominó…\nMaximo: Isso… Isso é impossível… Afinal,\nquem é esse velho?!\nNão perca o Episódio 7, “O Meu\nVerdadeiro Eu”!
+
+[10] f7d24220dd
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio 7: “O Meu Verdadeiro Eu”\nVelho: Muito bem, levante-se! Você tem\nmesmo talento para o Pokéathlon!\nNarrador: O Maximo achou que os golpes\ndo velho tinham derrubado os seus 214\nantigos capangas.\nMas quem os nocauteou foi a força\nconjunta dos três Pokémon que o velho\ntrazia consigo.\nSem saber da verdade, o Maximo\nficou comovido.\nMaximo: Eu… Eu também quero competir no\nPokéathlon! Por favor, me ensine!\nVelho: Ha, ha…! O meu treinamento é\nmuito rigoroso!\nNarrador: Os olhos do Maximo brilhavam\nde emoção…\nMaximo: …Mas, me diga, o que é\num Pokéathlon?\nNarrador: O velho caiu para trás,\nsem acreditar…\nSeja como for, a lenda do jovem Maximo\nestá só começando…\nNão perca o episódio final, “O\nVerdadeiro Maximo”!
+
+[11] 703a00c735
+A Minissérie do Rádio:\nO Jovem Pokéatleta Maximo\nEpisódio final: “O Verdadeiro Maximo”\nMaximo: Muito bem, pessoal! Exercícios do\nPokéathlon! E… já!\nNarrador: Cinco anos se passaram desde\nque o Maximo conheceu o velho.\nO ingênuo Maximo virou um rapaz\nmuito responsável.\nDe vez em quando, ele se lembra daquele\nvelho e imagina o que andará fazendo…\nAluno 8: Por falar nisso, onde está o\nvelho agora, professor Maximo?\nMaximo: Ele partiu em uma jornada. Para\nachar outros delinquentes como vocês e\nmudar a vida deles.\nAluno 214: Do que você chamou a gente?!\nNarrador: Ninguém sabe onde o velho\nestranho procura delinquentes…\npara ajudá-los a achar o seu objetivo na\nvida… e a chegar ao topo!\n… …\nA Minissérie do Rádio: O Jovem Pokéatleta\nMaximo chega ao fim.
+
+[12] 8749a02d24
+Casos de Johto: Arquivo Número Um\nA nossa equipe viu! Ouviu!\nEm uma escavação nas ruínas, achamos\npainéis de pedra com uma escrita\nestranha gravada!\nSerá uma mensagem do passado? Ou só a\nbrincadeira de alguém?\nEste programa vai lançar luz sobre\nquestões assim com uma investigação\ncompleta.\nNão perca!
+
+[13] 0635d7d31f
+Casos de Johto: Arquivo Número Dois\nA nossa equipe viu! Ouviu!\nHá a sombra enorme de um Pokémon\nnadando em volta das Ilhas Redemoinho!\nSerá um Pokémon lendário?\nUma nova espécie?\nEste programa vai lançar luz sobre\nquestões assim com uma investigação\ncompleta.\nNão perca!
+
+[14] f54acd6b2f
+Casos de Johto: Arquivo Número Três\nA nossa equipe viu! Ouviu!\nOuvimos uma voz triste que vinha das\nCataratas Tohjo…\nSeria o som do vento? Ou o grito de um\nPokémon? Ouvimos errado?\nEste programa vai lançar luz sobre\nquestões assim com uma investigação\ncompleta.\nNão perca!
+
+[15] be58967d93
+Casos de Johto: Arquivo Número Quatro\nA nossa equipe viu! Ouviu!\nNo meio da noite, um Trem Magnético sem\ncondutor chegou à Estação de Goldenrod!\nSeria um trem fantasma? Ou só o reflexo\nde um trem?\nEste programa vai lançar luz sobre\nquestões assim com uma investigação\ncompleta.\nNão perca!
+
+[16] ff85cb1a7d
+Casos de Johto: Arquivo Número Cinco\nA nossa equipe viu! Ouviu!\nUma mulher graciosa, de quimono,\ndançava ao som de um sino no fundo da\nFloresta Ilex!\nSeria um fantasma? Um monstro?\nUm espectro? Uma aparição?\nOu uma nova espécie de Pokémon?\nEste programa vai lançar luz sobre\nquestões assim com uma investigação\ncompleta.\nNão perca!
+
+[17] 807011bbe9
+East: Por quê… Por que só fui conhecer\nvocê agora? Argh! Até o destino está\ncontra mim!\nWest: Oh, East!\nO que vamos fazer agora?\nNarrador: No instante em que os dedos\ndeles se tocaram no convés do navio, os\ncorações arderam de amor!\nNão perca o próximo episódio da Minissérie\ndo Rádio: Ondas de Amor!
+
+[18] 07f92edd28
+East: West, que lugar sossegado.\nNão é maravilhoso?\nWest: É, sim, East! Só nós dois e a\nnatureza! Que romântico!\nNarrador: Mas então… um som alarmante\nrasgou a bela atmosfera!\nBUAAAAAAAAAAAANNNN!!\nLá está! Nos trilhos do Trem Magnético\nda Rota 32, bem acima do jovem casal!\nNão perca o próximo episódio da Minissérie\ndo Rádio: Ondas de Amor!
+
+[19] e7f8c49c17
+East: …Hã? West, começou a chover!\nWest: É mesmo, East. Mas pode chover\nou até nevar: com você ao meu lado, nem\nme importo…\nEast: Fico feliz em ouvir isso.\nMas eu ficaria triste se você pegasse\num resfriado.\nOh! Tem uma caverna aqui!\nWest: Que sorte! Vamos entrar e nos\nabrigar da chuva!\nNarrador: E assim, de mãos dadas, o\njovem casal se abrigou na Caverna Union…\nNão perca o próximo episódio da Minissérie\ndo Rádio: Ondas de Amor!
+
+[20] 6ae1202293
+East: Sabe, West, em Ecruteak há um\ncaminho muito bonito, a “Trilha do Sino”.\nQuer ir até lá comigo?\nWest: Oh, East… se bem me lembro, para\nentrar lá é preciso ter a Insígnia do\nGinásio de Ecruteak…\nEast: O quê? Então vou ter que derrotar\no Morty primeiro? Acho meio difícil\npara mim…\nNarrador: Coitado do East! Ele é péssimo\nem batalhas Pokémon!\nNão perca o próximo episódio da Minissérie\ndo Rádio: Ondas de Amor!
+
+[21] 978c81552d
+West: Aaaah! East! S-socorro!\nNarrador: O jovem casal foi ao Lago da\nFúria. Sem querer, a West se sentou em\num GYARADOS, que agora nada pelo lago\ncom ela nas costas!\nEast: Ah, não! West!\nEu não sei nadar! E não tenho nenhum\nPokémon que saiba Surfar!\nNarrador: O East tenta chamar a atenção\ndo GYARADOS, mas ele nem escuta!\nLá vai ele com a West, cortando as ondas\ndo lago!\nA Minissérie do Rádio: Ondas de Amor!\nO amor deles vai durar para sempre!
+
+[22] 46325817a5
+Pario: Eu me rebelo contra a sociedade e\nando de Bicicleta, tentando ter estilo.\nMas o que conheço de verdade é\na Ciclovia.\nSubo a Ciclovia. Desço a Ciclovia.\nE depois subo a Ciclovia de novo.\nAfinal, andar nos trilhos qualquer um\nconsegue. Mas para viver de verdade…\nBam! Você precisa fazer algo grande…\nNão perca o episódio 2 da Minissérie\ndo Rádio: Estrada Delinquente,\n“Emoções Aceleradas”!
+
+[23] 52eb55a81a
+Pario: Deixei a minha terra e vim para\na região de Johto para ser o rebelde\nnúmero um.\nJá andei de Bicicleta por todas as rotas\nde Johto. O meu nome é Pario!\nHá rebeldes durões, bons de\nbatalha Pokémon.\nHá os que pedalam rápido.\nE há os que têm um topete de um metro!\nAinda há tantas barreiras para vencer!\nNão perca o episódio 3 da Minissérie\ndo Rádio: Estrada Delinquente, “Surge\numa Rival”!
+
+[24] c16d97a1f8
+Pario: O que acha? Não há ninguém por\naqui que me vença!\nOu seja, a partir de hoje, sou o rebelde\nnúmero um!\nGarota Estranha: Ha, ha, ha! Você tem\nmesmo muita energia…\nNarrador: De repente, surgiu uma\ngarota estranha…\nPario: Quem é você?!\nWest: Meu nome é West. Sou a líder dos\nrebeldes de Kanto. Já ouvi falar muito\nde você.\nPario, o líder de Johto…\nPario é você, certo?\nNarrador: Oh! Que reviravolta!\nNão perca o episódio final da Minissérie\ndo Rádio: Estrada Delinquente, “A Garota\nda Bicicleta”!
+
+[25] a0927207d5
+Pario: Você é a líder de Kanto?\nVamos batalhar!\nWest: Espere aí um minuto.\nSe é para batalhar, vamos até um de nós\nnão aguentar mais?\nAntes disso, você precisa saber: foi amor\nà primeira vista!\nQue tal nós dois…?\nPario: Ah, é… Bom, a verdade é que eu\ntambém amo você…\nNarrador: E assim, os dois que acabaram\nde se conhecer trocaram a vida de\nrebeldes pelo caminho do amor puro… mas\nisso já é outra história…\nA Minissérie do Rádio: Estrada\nDelinquente chega ao fim.

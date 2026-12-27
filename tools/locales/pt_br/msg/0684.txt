@@ -1,0 +1,52 @@
+#! nomes dialogo tela=76
+
+[0] 147f77c964
+Wade
+
+[1] d92c0bc4c8
+Você é demais! Gostei! Eu procuro\nPokémon aqui todo dia.\rNo mato alto, acho todo tipo de Fruta.\rSe quiser, eu divido com você. Me dá\no seu número de telefone?{YESNO 0}
+
+[2] 359fa80467
+Ligo assim que achar algo de que você\npossa gostar.
+
+[3] e63bd4247b
+Tudo bem.\rSe quiser o meu número, não precisa\nter vergonha.
+
+[4] e5018aef05
+No mato alto, acho todo tipo de Fruta.\rSe quiser, eu divido com você. Me dá\no seu número de telefone?{YESNO 0}
+
+[5] c5641b71a5
+Que bom ver você! Olha só! Foi isto que\neu achei. É para você!\r
+
+[6] 9eab2950aa
+Você está por perto, né? Então venha\nfalar pessoalmente!
+
+[7] d39c84e364
+Os seus Pokémon estão crescendo?\rOs meus estão crescendo rápido até\ndemais. Mal consigo acompanhar!\rO {STRVAR_1 0, 10, 0} é o que cresce mais\nrápido. Acho que vai ficar forte.\rAté mais!
+
+[8] cf2541fc8e
+Ah, é, faz um tempo nocauteamos um\n{STRVAR_1 0, 11, 0} selvagem com um golpe só.\rEle caiu tão fácil que fiquei com um\npouco de pena do coitado.\rAté mais!
+
+[9] 49e7b679a1
+Ah, é, um {STRVAR_1 0, 11, 0} selvagem fugiu de\nmim no último segundo.\rSei que é um Pokémon comum…\rMas dá raiva ele ter fugido quando eu\nquase o peguei.\rAté mais!
+
+[10] defae49f6e
+Está a fim de uma batalha Pokémon? Não\nvai ser como da última vez!\rVou estar na {STRVAR_1 4, 3, 0}. Avise\nquando chegar.
+
+[11] 22524ef71c
+Vamos batalhar logo!\rEstou na {STRVAR_1 4, 3, 0}.\nPor favor, venha assim que puder!
+
+[12] 1688064684
+Hã? Frutas?\rDesculpe, ainda não achei nenhuma. Ligo\nse achar. Pode esperar, por favor?
+
+[13] 3df5c11c02
+Achei todo tipo de Fruta. Se quiser,\ndivido com você.\rVou esperar na {STRVAR_1 4, 3, 0}.
+
+[14] c0759720ed
+Por que ainda não chegou?\rEstou na {STRVAR_1 4, 3, 0}.\nPor favor, venha assim que puder!
+
+[15] d2e978db01
+Hoje tem Concurso de Captura de\nInsetos no Parque Nacional.\fVocê vai, {STRVAR_1 3, 0, 0}?\rAinda estou decidindo.
+
+[16] d2e978db01
+Hoje tem Concurso de Captura de\nInsetos no Parque Nacional.\fVocê vai, {STRVAR_1 3, 0, 0}?\rAinda estou decidindo.

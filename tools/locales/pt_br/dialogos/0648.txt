@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Falkner
+[1] Quem é? Parece que você está debaixo d’água. Esta ligação está péssima. Mesmo.|Ligue de outro lugar, certo?
+[2] Alô... Certo, agora ouço você. É, estou em plena forma.|
+[3] Ainda há Líderes de Ginásio que você não enfrentou? Vá em frente! Não perca tempo!
+[4] Vejamos... Costumo estar livre nas manhãs de sábado. Por favor, me ligue nesse horário.
+[5] Eu estava torcendo por um convite! Vamos batalhar de novo, certo?
+[6] Excelente! Que bom ouvir isso. Mal posso esperar.|Vou aguardar no Dojo de Luta, em Saffron!
+[7] Claro, claro... Sei que a sua agenda é cheia...
+[8] Preciso dizer uma coisa... Antes de batalharmos de novo, que tal cumprir as promessas que você fez aos outros?
+[9] Estou esperando no Dojo de Luta, em Saffron! Foi uma promessa!
+[10] Olá, aqui é o Falkner. Como vai?|
+[11] Lembra do nosso encontro no Dojo de Luta, em Saffron? Você ainda está pensando nele, não está?
+[12] O meu pai me disse uma coisa quando eu era criança.|“Falkner, os Pokémon pássaro não voam só com as asas. Eles cruzam o céu porque é isso que querem, de todo o coração.”|É a cara do meu pai.
+[13] As plataformas do meu Ginásio estavam em mau estado quando você veio, não é?|Todo ano, fazemos uma faxina completa. É um desafio.|Mas os Pokémon pássaro nos ajudam, então damos conta.
+[14] Você já conversou com a Janine, de Fuchsia, não é?|Ela só sabe falar do pai, sabia? Não para nunca.|Respeitar o pai é bom, mas ter confiança em si é ainda melhor!|Você não acredita na sua própria capacidade?

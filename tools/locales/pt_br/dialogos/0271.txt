@@ -1,0 +1,41 @@
+# Telefone do Pokégear: menus, avisos da tela de baixo e classes da agenda.
+#! nomes dialogo tela=210
+[0] ~Ligar
+[1] ~Organizar
+[2,7,11,14,16] ~Sair
+[3] ~Classe
+[4] ~Alfabeto
+[5] ~Lugar
+[6] ~Mover
+[8] ~Guardar um pouco de dinheiro
+[9] ~Não guardar dinheiro
+[10] ~Avaliar a Pokédex
+[12] ~Avaliar a Pokédex de Johto
+[13,15] ~Avaliar a Pokédex Nacional
+[18] ~Sim
+[19] ~Não
+[20] ~Escolha o contato.
+[21] ~Escolha para onde mover.
+[22] ~O que você vai fazer?
+[23] ~Organizar por classe
+[24] ~Organizar por alfabeto
+[25] ~Organizar por lugar
+[26] ~Organizar à mão
+[27] ~Terminar de organizar
+[28] ~{V3, 0, 0}
+[29] ~{V14, 0, 0}
+[30] ~......
+[31] ~...... ......
+[32] ~...... ...... ......
+[33] ~Clique!
+[34] ~Clique! ......
+[35] ~Clique! ...... ......
+[36] ~Clique! ...... ...... ......
+[37] Este número está fora da área.
+[38] ~Professor Pokémon
+[39] ~Amizade de Infância
+[40] ~Artesão de Poké Bolas
+[41] ~Creche Pokémon
+[42] ~Radialista
+[43] ~Pokémaníaco
+[44] ~Guarda do Safári

@@ -1,0 +1,14 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+[0] Música Pokémon
+[1] Ben
+[2] Ben: Aqui é o seu DJ Ben, com o Canal de Música Pokémon!
+[3] Hoje é um domingo alegre!//Este ótimo álbum tem músicas famosas que sempre me trazem boas lembranças do meu melhor amigo!
+[4] Hoje é segunda, e você sabe o que isso quer dizer, né?//É hora de acordar os seus Pokémon com uma marcha!
+[5] Hoje é terça!//Hora de pôr os seus Pokémon para dormir com uma suave canção de ninar Pokémon!
+[6] Hoje é quarta, e você sabe o que isso quer dizer, né?//É hora de acordar os seus Pokémon com uma marcha!
+[7] Hoje é quinta!//Hora de pôr os seus Pokémon para dormir com uma suave canção de ninar Pokémon!
+[8] Hoje é sexta, e você sabe o que isso quer dizer, né?//É hora de acordar os seus Pokémon com uma marcha!
+[9] Hoje é sábado!//Hora de pôr os seus Pokémon para dormir com uma suave canção de ninar Pokémon!
+[10] A Música Pokémon de quarta é o Som de Hoenn, com um gostinho da região de Hoenn!//A música de Hoenn pode atrair um monte de Pokémon até você!
+[11] A Música Pokémon de quinta é o Som de Sinnoh, com o clima da região de Sinnoh!//A música de Sinnoh, o som da grande terra do norte, pode atrair um monte de Pokémon até você!
+[12] Hoje é domingo, e você sabe o que isso quer dizer, né?//É hora de acordar os seus Pokémon com uma marcha!

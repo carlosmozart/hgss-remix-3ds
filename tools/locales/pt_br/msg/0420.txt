@@ -1,0 +1,61 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+
+[0] 1ee8fe6e94
+Perfil de Treinador
+
+[1] 455673bbb8
+Snap
+
+[2] b435f6b647
+Estamos sempre de olho em você! Está no\nar o Perfil de Treinador!
+
+[3] 061f98b0ab
+Aquela cidade, esta cidade, aproximando\nas pessoas. É o Canal da Esquina.
+
+[4] 2917fa42d6
+Este menino ama o tipo Inseto!\nCheio de energia, ele corre pelo\nmato fechado para pegar Pokémon do\ntipo Inseto!\nNos morros e nos campos, faz o que quer.\nÉ o Caça-insetos!
+
+[5] 3628a09069
+Estas duas estão sempre juntas.\nFazem aniversário no mesmo dia. Comem\nsempre juntas.\nSerá que você sabe quem é quem?\nSão as Gêmeas!
+
+[6] eccbbdc7bb
+Voar majestoso pelo céu. Trocar a terra\npelo ar livre.\nBater as asas com graça.\nCavalgar o vento e subir bem alto.\nUm dia eu também quero voar lá!\nÉ o Ornitólogo!
+
+[7] fc24716af0
+Cantando na cabana. Lá… Lá…\nLá, lá, lá, lá…\nO plano é um feriado de quatro dias e\ntrês noites.\nPescar no barco, caminhar nas montanhas\ne procurar EEVEE de leste a oeste.\nÉ o Escoteiro!
+
+[8] 5f55afc2c9
+Ela cumprimenta fazendo o sinal da paz e\nenche a caixa térmica de bebidas.\nSobe a montanha com um sorriso radiante,\ne dá para vê-la bem no horizonte.\nAh, não! Esqueceu a marmita!\nA regra número um é proteger a\nnatureza. É a Piqueniqueira!
+
+[9] ec4bdd06ff
+Ele engoliu um pouco de mar sem querer, e\nagora o nariz arde.\nNada em volta das pedras, avança de\npeito, nada sem se cansar e… tem uma\ncãibra na perna!\nOs pulmões se enchem fácil, mas é um dia\nde azar: está chovendo!\nCoitado do Nadador!
+
+[10] ac55b7c230
+Uma silhueta como a de Vênus. Um sorriso\nadorável e deslumbrante.\nO apelido de “Sereia”.\nNada sem preocupação no começo da\ntarde. Está com fome, mas de dieta.\nQuantos fãs animados!\nGotas de água nas covinhas.\nPrefere brincar na água a passear.\nÉ a Nadadora!
+
+[11] f104429cd9
+Ele joga a linha na água fria, na\nesperança de pegar algo grande.\nA linha dá um puxão. A boia afunda.\nO que será que ele pegou? Animadas botas\nde borracha!\nCoitado do Pescador!
+
+[12] 72902eb330
+O dia chegou ao fim, mas ainda está claro.\nQue estranho, você pensa.\nHá um fogo intenso ardendo, e parece que\nvai queimá-lo.\nEle não precisa de vela. É um homem em\nchamas, que brinca com fogo sem cuidado.\nÉ o Cospe-fogo!
+
+[13] 561eca0b42
+Este Pokémon não é demais? A cauda tem\num formato ótimo.\nQuer trocar miniaturas? Quer ir lá em\ncasa ver a minha coleção?\nEi! Esta marca está no lugar errado.\nParece que caí em uma falsificação…\nMas é arte, de qualquer jeito!\nÉ o Pokémaníaco!
+
+[14] e029d1141a
+Quebro dez telhas com um só golpe!\nTem gente que acha que sou só\num brutamontes.\nA palma da minha mão fica cheia de bolhas.\nNunca me esqueço de fazer a reverência e\ngrito para me animar!\nSou o Faixa-preta!
+
+[15] bfc7cb949b
+Abraçar bem apertado, de\nrostinho colado.\nQuero estar sempre com você, em meio a\nPokémon maravilhosos.\nVou sussurrar o seu nome. É tanta\nfelicidade que fico até com tontura.\nAmo Pokémon! É o Pokéfã!
+
+[16] 6dcd17cd57
+Um sujeito forte em um barco, avançando\npelas ondas.\nDança, canta e se diverte à beça.\nMas, de volta à terra, é manso como\num gatinho.\nÉ o Marinheiro!
+
+[17] 9f0a45cbdb
+Já teve muito sucesso.\nAprende repetindo sem parar.\nVive carregando cadernos por aí. Vai às\naulas para crianças superdotadas.\nUm maravilhoso Treinador Pokémon,\no Estudante!
+
+[18] 5f4351b771
+Ei, moleque, saia da minha frente!\nSe ficar aí parado, vai levar!\nSai da frente. Sai da frente.\nA minha moto vai passar!\nO barulho é tanto que você vai tapar\nos ouvidos!\nA gente faz fila e fecha a rua.\nVai lá. Tente parar a gente,\nos Motoqueiros!
+
+[19] 53bc3e4a08
+Iorô… Iorô… Iorororô…\nEle canta bem alto, sem ligar para o que\nhá em volta.\nUm homem barbudo grita para o céu, lá da\nmontanha distante.\nIorororô…\nFica tão feliz com o eco que volta.\nÉ o Montanhista!

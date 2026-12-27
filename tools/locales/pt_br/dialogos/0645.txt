@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Janine
+[1] Como? Acho que não estou ouvindo bem. A ligação deve estar ruim.|Pode ligar de novo, de outro lugar?
+[2] Alô, alô, alô... Ah, oi, o que anda fazendo? Eu estou muito bem, obrigada!|
+[3] Muitos Líderes de Ginásio são bem mais fortes que eu. Só nos resta treinar mais!
+[4] As minhas tardes de segunda são bem livres. Pode me ligar nesse horário?
+[5] Agora ouço você direitinho. Olha, acabou de abrir uma folga na minha agenda. Quer marcar uma batalha?
+[6] Ótimo! Estou pegando fogo, pronta para lutar!|Espero você no Dojo de Luta, em Saffron!
+[7] Ah, entendi... Você tem medo de me enfrentar... Não, não é isso, né?
+[8] Tem certeza de que quer marcar uma batalha comigo?|A sua agenda não está meio cheia, com outros compromissos?
+[9] Espero você no Dojo de Luta, em Saffron! Vamos! Corra como o vento!
+[10] Aqui é a Janine. Como vai?|
+[11] Lembre-se: você prometeu me encontrar no Dojo de Luta, em Saffron. Estou pronta quando você quiser... tipo, agora!
+[12] Ei, posso falar do meu pai? Só se você quiser ouvir, claro.|Sério? Se eu não tomar cuidado, posso falar até cansar os seus ouvidos!
+[13] Sabe, treino com o meu pai desde pequena, para ser Líder de Ginásio.|Nunca nem pensei em seguir outro caminho.|O meu sonho é ser, um dia, uma Líder melhor que ele!
+[14] O Falkner, de Violet... Ele fala do pai o tempo todo!|Sério, ele é tão filhinho de papai! Uma hora vai ter que andar com as próprias pernas, né?|Como assim, olha quem fala? Ha, ha! Cuide da sua vida!

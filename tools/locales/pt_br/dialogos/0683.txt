@@ -1,0 +1,21 @@
+#! nomes dialogo tela=76
+[0] ~Billy
+[1] Estou pesquisando os Líderes de Ginásio para um trabalho da escola!|Dá para pegar o telefone dos Líderes e falar com eles fora do Ginásio!|Ei, a gente devia trocar números de telefone!
+[2] O lugar e o horário dos Líderes mudam, então eu aviso você por telefone!
+[3] Hã? Você não quer saber nada sobre os Líderes de Ginásio?
+[4] Eu sabia. Sabia que você ia querer saber dos Líderes de Ginásio!
+[5] Ei, você está por perto, né? Então a gente devia falar cara a cara!
+[6] A Whitney gosta de relaxar no 5º andar da Loja de Departamentos de Goldenrod.
+[7] A Janine leva o jantar do pai dela toda noite. No fim da tarde, dá sempre para achá-la no Portão de Recepção da Liga Pokémon!
+[8] Parece que o Falkner gosta de vir a Celadon às segundas.
+[9] Parece que a Misty adora a Rota 25!|Toda noite ela vai lá ver o pôr do sol!
+[10] A Sabrina gosta de visitar o porto de Olivine nas noites de sexta.|Ela aparece mesmo nos lugares mais estranhos, né?
+[11] Acho que só devia contar isto a você...|A verdade é que a Jasmine é meio comilona!|Se você for ao Café Olivine depois do meio-dia, vai encontrá-la lá com certeza!
+[12] Sabia que o Blaine, o Líder do Ginásio de Cinnabar, tem muito carinho pela cidade?|Toda terça de manhã, ele se senta onde ficava o Ginásio de Cinnabar e fica pensando.
+[13] O Brock, o Líder do Ginásio de Pewter, adora pedras!|Todo dia, depois do meio-dia, ele entra na Caverna DIGLETT.
+[14] O Bugsy sai atrás de Pokémon do tipo Inseto. Ele vai longe, até a Floresta Viridian, em Kanto!
+[15] O Pryce é mesmo um homem de gosto refinado, não acha?|Todo dia, às sete da manhã, ele sai sozinho para contemplar o Lago da Fúria.
+[16] O Morty está sempre olhando para a Torre do Sino, né?|Ele só pensa nisso. A ponto de ter virado Líder de Ginásio.
+[17] Preciso mesmo treinar mais. Vamos batalhar de novo, tá? Vou esperar na {V4, 3, 0}!
+[18] Tudo bem aí? A gente vai batalhar de novo na {V4, 3, 0}! Venha logo!
+[19] Se alguma coisa mudar com os Líderes de Ginásio, pode deixar que eu ligo!

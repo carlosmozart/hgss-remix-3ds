@@ -1,0 +1,4 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+[0] Aviso da Equipe Rocket
+[1] Equipe Rocket
+[2] ...Hã... hum. Testando! Testando, 1, 2, 3...//Nós somos a incrível Equipe Rocket!//Foram três anos, mas reerguemos e reorganizamos a equipe!//Temos o orgulho de anunciar a nossa volta!//Giovanni! O senhor está ouvindo?!//...Finalmente conseguimos!//Onde será que o chefe está?//Será que ele ouviu este aviso...

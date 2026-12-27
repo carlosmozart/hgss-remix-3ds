@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Jamie
+[1] Você batalha muito bem. A gente devia batalhar de novo um dia.|Desafiando alguém tão forte, acho que também posso melhorar.|E aí? Você me dá o seu número de telefone?
+[2] Vamos batalhar de novo um dia!
+[3] Que pena... Avise se mudar de ideia.
+[4] Desafiando alguém tão forte, acho que também posso melhorar.|E aí? Você me dá o seu número de telefone?
+[6] Hã? Você... não está por perto?|Por que não vem aqui falar cara a cara comigo?
+[7] Lembra do meu querido {V0, 10, 0}?|O {V0, 10, 0} corre muito rápido.|É emocionante montar nele quando dispara de verdade.|Tchauzinho!
+[8] Ah, você já viu um {V0, 11, 0}?|Acabei de enfrentar um... Era bem mais rápido do que eu esperava.|Levei um pequeno susto. Mas venci, claro.|Tchauzinho!
+[9] Ah, acabei de ver um {V0, 11, 0} selvagem. Eu ia tentar pegá-lo quando percebi que estava sem Poké Bolas.|Se você não conferir os itens, eles podem acabar na pior hora. Espero que aprenda com o meu erro.|Tchauzinho!
+[10] Quer batalhar? Desta vez eu vou vencer!|Vou esperar você perto da {V4, 3, 0}. Me procure, tá?
+[11,12] Hã... {P}? O que houve? Esqueceu o nosso trato?|{V4, 3, 0}. É lá que estou esperando.
+[13] Vamos batalhar de novo um dia!

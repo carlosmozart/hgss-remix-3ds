@@ -1,0 +1,236 @@
+# Saudações dos telefonemas: {R} é o nome de quem está do outro lado da linha.
+#! nomes dialogo
+
+[0] 62ff553dbf
+Alô. Aqui é {STRVAR_1 3, 1, 0}…\rBom dia, {STRVAR_1 3, 0, 0}!\r
+
+[1] 62ff553dbf
+Alô. Aqui é {STRVAR_1 3, 1, 0}…\rBom dia, {STRVAR_1 3, 0, 0}!\r
+
+[2] 001ffd4227
+Alô. Aqui é {STRVAR_1 3, 1, 0}…\rComo vai, {STRVAR_1 3, 0, 0}?\r
+
+[3] 001ffd4227
+Alô. Aqui é {STRVAR_1 3, 1, 0}…\rComo vai, {STRVAR_1 3, 0, 0}?\r
+
+[4] eec65e18d2
+Alô. Aqui é {STRVAR_1 3, 1, 0}…\rBoa noite, {STRVAR_1 3, 0, 0}!\r
+
+[5] eec65e18d2
+Alô. Aqui é {STRVAR_1 3, 1, 0}…\rBoa noite, {STRVAR_1 3, 0, 0}!\r
+
+[6] 44e4463152
+{STRVAR_1 3, 0, 0}, bom dia!\rAqui é {STRVAR_1 3, 1, 0}. Ainda na cama?\r
+
+[7] 44e4463152
+{STRVAR_1 3, 0, 0}, bom dia!\rAqui é {STRVAR_1 3, 1, 0}. Ainda na cama?\r
+
+[8] c2b4997c68
+{STRVAR_1 3, 0, 0}, olá!\rAqui é {STRVAR_1 3, 1, 0}. Como vai?\r
+
+[9] c2b4997c68
+{STRVAR_1 3, 0, 0}, olá!\rAqui é {STRVAR_1 3, 1, 0}. Como vai?\r
+
+[10] 309be24d0f
+Boa noite, {STRVAR_1 3, 0, 0}!\rSou eu, {STRVAR_1 3, 1, 0}. Ainda de pé?\r
+
+[11] 309be24d0f
+Boa noite, {STRVAR_1 3, 0, 0}!\rSou eu, {STRVAR_1 3, 1, 0}. Ainda de pé?\r
+
+[12] 89833576be
+Alô? {STRVAR_1 3, 1, 0} falando.\rAh. Oi, {STRVAR_1 3, 0, 0}! Bom dia!\r
+
+[13] 89833576be
+Alô? {STRVAR_1 3, 1, 0} falando.\rAh. Oi, {STRVAR_1 3, 0, 0}! Bom dia!\r
+
+[14] a0f3e84556
+Alô? {STRVAR_1 3, 1, 0} falando.\rAh, oi, {STRVAR_1 3, 0, 0}!\r
+
+[15] a0f3e84556
+Alô? {STRVAR_1 3, 1, 0} falando.\rAh, oi, {STRVAR_1 3, 0, 0}!\r
+
+[16] 65118d7609
+Alô? {STRVAR_1 3, 1, 0} falando.\rAh, oi, {STRVAR_1 3, 0, 0}! Boa noite!\r
+
+[17] 65118d7609
+Alô? {STRVAR_1 3, 1, 0} falando.\rAh, oi, {STRVAR_1 3, 0, 0}! Boa noite!\r
+
+[18] 6f1beb4133
+{STRVAR_1 3, 0, 0}, bom dia!\rAqui é {STRVAR_1 3, 1, 0}. Como vai?\r
+
+[19] b0fccea7e6
+{STRVAR_1 3, 0, 0}, bom dia!\rAqui é {STRVAR_1 3, 1, 0}. O dia não está lindo?\r
+
+[20] e05aeae227
+{STRVAR_1 3, 0, 0}, olá!\rAqui é {STRVAR_1 3, 1, 0}. O que anda fazendo?\r
+
+[21] e05aeae227
+{STRVAR_1 3, 0, 0}, olá!\rAqui é {STRVAR_1 3, 1, 0}. O que anda fazendo?\r
+
+[22] 309be24d0f
+Boa noite, {STRVAR_1 3, 0, 0}!\rSou eu, {STRVAR_1 3, 1, 0}. Ainda de pé?\r
+
+[23] 309be24d0f
+Boa noite, {STRVAR_1 3, 0, 0}!\rSou eu, {STRVAR_1 3, 1, 0}. Ainda de pé?\r
+
+[24] 746254c2ad
+Aqui é {STRVAR_1 3, 1, 0}!\rBom dia, {STRVAR_1 3, 0, 0}!\r
+
+[25] 746254c2ad
+Aqui é {STRVAR_1 3, 1, 0}!\rBom dia, {STRVAR_1 3, 0, 0}!\r
+
+[26] cfa7fa05b0
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa tarde, {STRVAR_1 3, 0, 0}!\r
+
+[27] cfa7fa05b0
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa tarde, {STRVAR_1 3, 0, 0}!\r
+
+[28] 5e0605f5ac
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa noite, {STRVAR_1 3, 0, 0}!\r
+
+[29] 5e0605f5ac
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa noite, {STRVAR_1 3, 0, 0}!\r
+
+[30] cdff6ab3e1
+E aí!\rAqui é {STRVAR_1 3, 1, 0}, beleza?\r
+
+[31] cdff6ab3e1
+E aí!\rAqui é {STRVAR_1 3, 1, 0}, beleza?\r
+
+[32] cdff6ab3e1
+E aí!\rAqui é {STRVAR_1 3, 1, 0}, beleza?\r
+
+[33] cdff6ab3e1
+E aí!\rAqui é {STRVAR_1 3, 1, 0}, beleza?\r
+
+[34] cdff6ab3e1
+E aí!\rAqui é {STRVAR_1 3, 1, 0}, beleza?\r
+
+[35] cdff6ab3e1
+E aí!\rAqui é {STRVAR_1 3, 1, 0}, beleza?\r
+
+[36] 4b7eb87995
+Sim? Aqui é {STRVAR_1 3, 1, 0}.\rAh, {STRVAR_1 3, 0, 0}. Bom dia.\r
+
+[37] 4b7eb87995
+Sim? Aqui é {STRVAR_1 3, 1, 0}.\rAh, {STRVAR_1 3, 0, 0}. Bom dia.\r
+
+[38] 134a8b68a1
+Sim? Aqui é {STRVAR_1 3, 1, 0}.\rAh, {STRVAR_1 3, 0, 0}. Olá.\r
+
+[39] 134a8b68a1
+Sim? Aqui é {STRVAR_1 3, 1, 0}.\rAh, {STRVAR_1 3, 0, 0}. Olá.\r
+
+[40] 8351b456a8
+Sim? Aqui é {STRVAR_1 3, 1, 0}.\rAh, {STRVAR_1 3, 0, 0}, boa noite.\r
+
+[41] 8351b456a8
+Sim? Aqui é {STRVAR_1 3, 1, 0}.\rAh, {STRVAR_1 3, 0, 0}, boa noite.\r
+
+[42] d729859b1e
+Olá, {STRVAR_1 3, 0, 0}. Bom dia.\rAqui é {STRVAR_1 3, 1, 0}. Acordei você?\r
+
+[43] d729859b1e
+Olá, {STRVAR_1 3, 0, 0}. Bom dia.\rAqui é {STRVAR_1 3, 1, 0}. Acordei você?\r
+
+[44] 5e56f18acc
+Oi, {STRVAR_1 3, 0, 0}.\rAqui é {STRVAR_1 3, 1, 0}. Como você está?\r
+
+[45] 5e56f18acc
+Oi, {STRVAR_1 3, 0, 0}.\rAqui é {STRVAR_1 3, 1, 0}. Como você está?\r
+
+[46] 14e9f71b4e
+Oi, {STRVAR_1 3, 0, 0}.\rAqui é {STRVAR_1 3, 1, 0}. Ainda de pé?\r
+
+[47] 14e9f71b4e
+Oi, {STRVAR_1 3, 0, 0}.\rAqui é {STRVAR_1 3, 1, 0}. Ainda de pé?\r
+
+[48] 9a92bb5893
+Aqui é {STRVAR_1 3, 1, 0}…\rAh, oi, bom dia.\r
+
+[49] 9a92bb5893
+Aqui é {STRVAR_1 3, 1, 0}…\rAh, oi, bom dia.\r
+
+[50] 6fdf6bfb76
+Aqui é {STRVAR_1 3, 1, 0}…\rAh, oi, boa tarde.\r
+
+[51] 6fdf6bfb76
+Aqui é {STRVAR_1 3, 1, 0}…\rAh, oi, boa tarde.\r
+
+[52] aeb0797527
+Aqui é {STRVAR_1 3, 1, 0}…\rBoa noite, como vai?\r
+
+[53] aeb0797527
+Aqui é {STRVAR_1 3, 1, 0}…\rBoa noite, como vai?\r
+
+[54] 062e6b4090
+Aqui é {STRVAR_1 3, 1, 0}.\rAh, oi! Bom dia!\r
+
+[55] 062e6b4090
+Aqui é {STRVAR_1 3, 1, 0}.\rAh, oi! Bom dia!\r
+
+[56] 6f39cf2b1a
+Aqui é {STRVAR_1 3, 1, 0}.\rAh, oi! Boa tarde, o que manda?\r
+
+[57] 6f39cf2b1a
+Aqui é {STRVAR_1 3, 1, 0}.\rAh, oi! Boa tarde, o que manda?\r
+
+[58] ff36316721
+Aqui é {STRVAR_1 3, 1, 0}.\rBoa noite! Como vai?\r
+
+[59] ff36316721
+Aqui é {STRVAR_1 3, 1, 0}.\rBoa noite! Como vai?\r
+
+[60] 87b34a2fb4
+Aqui é {STRVAR_1 3, 1, 0}!\rBom dia!\r
+
+[61] 87b34a2fb4
+Aqui é {STRVAR_1 3, 1, 0}!\rBom dia!\r
+
+[62] a83f5142a2
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa tarde!\r
+
+[63] a83f5142a2
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa tarde!\r
+
+[64] 99d1539639
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa noite!\r
+
+[65] 99d1539639
+Aqui é {STRVAR_1 3, 1, 0}!\rBoa noite!\r
+
+[66] d9c80cb6e5
+Ah, oi! Bom dia!\rAqui é {STRVAR_1 3, 1, 0}!\r
+
+[67] d9c80cb6e5
+Ah, oi! Bom dia!\rAqui é {STRVAR_1 3, 1, 0}!\r
+
+[68] ffcdfc3a3c
+Ah, oi! Boa tarde, o que manda?\rAqui é {STRVAR_1 3, 1, 0}!\r
+
+[69] ffcdfc3a3c
+Ah, oi! Boa tarde, o que manda?\rAqui é {STRVAR_1 3, 1, 0}!\r
+
+[70] 00146ed5d0
+Boa noite! Como vai?\rAqui é {STRVAR_1 3, 1, 0}!\r
+
+[71] 00146ed5d0
+Boa noite! Como vai?\rAqui é {STRVAR_1 3, 1, 0}!\r
+
+[72] 282dcad361
+Bom dia!\rAqui é o Serviço de Administração do\nSistema de Armazenamento de Pokémon.\r
+
+[73] f0fba0fd22
+Boa tarde!\rAqui é o Serviço de Administração do\nSistema de Armazenamento de Pokémon.\r
+
+[74] f90a9563fe
+Boa noite!\rAqui é o Serviço de Administração do\nSistema de Armazenamento de Pokémon.\r
+
+[75] 91588ef6c9
+Aqui é {STRVAR_1 3, 1, 0}…\r{STRVAR_1 3, 0, 0}! Que bela manhã, hein?\r
+
+[76] 172825dbe2
+Aqui é {STRVAR_1 3, 1, 0}…\r{STRVAR_1 3, 0, 0}! Que belo dia, hein?\r
+
+[77] 3e67f1e685
+Aqui é {STRVAR_1 3, 1, 0}…\r{STRVAR_1 3, 0, 0}! Que belo luar, hein?\r

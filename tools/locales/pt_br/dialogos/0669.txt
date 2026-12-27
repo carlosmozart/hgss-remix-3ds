@@ -1,0 +1,22 @@
+#! nomes dialogo tela=76
+[0] ~Tiffany
+[1] Oi! Você também gosta de CLEFAIRY? Eles são tão, tão fofos, né?|Acho que vamos ter uma ótima amizade! Quero saber o seu número!|Vamos conversar sobre CLEFAIRY!
+[2] O meu CLEFAIRY não é uma gracinha?
+[3] Ah... Bom, tudo bem. Me procure se quiser conversar sobre CLEFAIRY.
+[4] Você não quer me dar o seu número? Vamos conversar sobre CLEFAIRY!
+[5] Ah, aí está você! Então isto é seu. É um Pokéboneco de CLEFAIRY!
+[6] Hã... Bom... É tão difícil assim falar comigo?|Quer dizer, por telefone tudo bem, mas, se está tão perto, não precisa ficar longe. É só vir falar comigo.
+[7,8] {V14, 4, 0}! Que horror. O meu CLEFAIRY...|Hã? É você, {P}?|Ah, desculpe! Eu estava com pressa e... Tenho que ir! Tchauzinho!
+[9] O meu {V0, 10, 0} é uma gracinha, não acha?|Sempre durmo ao lado dele: é tão fofinho e quentinho!|Ah, e faz um tempo tivemos que batalhar com um {V0, 11, 0} selvagem...|O meu CLEFAIRY quase desmaiou! Não é um horror?|Odeio esses {V0, 11, 0} malvados! Tchauzinho!
+[10] O meu {V0, 10, 0} é uma gracinha, não acha?|Sempre durmo ao lado dele: é tão fofinho e quentinho!|Ah, e faz um tempo tivemos que batalhar com um {V0, 11, 0} selvagem...|O meu CLEFAIRY se assustou, então a gente fugiu o mais rápido que deu!|Não consigo deixar de querer proteger o meu CLEFAIRY.|Tchauzinho!
+[11] Sei que é meio de surpresa, mas você quer batalhar?|Vou esperar com o CLEFAIRY na {V4, 3, 0}.
+[12] O que houve? Não pode vir?|O CLEFAIRY se cansou e dormiu. Não sei se consigo acordá-lo...|Por favor, corra para a {V4, 3, 0}!
+[13] Eu adoro enfeitar o meu CLEFAIRY!
+[14] Outro dia, na Loja de Departamentos de Goldenrod, achei uns Pokébonecos fofíssimos! Vou lhe dar um!|Venha buscar na {V4, 3, 0}.
+[15] O que houve? Não pode vir?|Este Pokéboneco também é tão fofo! Por favor, corra para a {V4, 3, 0}!
+[16] ~Vovô
+[17] ~Vovó
+[18] ~Mamãe
+[19] ~Papai
+[20] ~Mana
+[21] ~Mano

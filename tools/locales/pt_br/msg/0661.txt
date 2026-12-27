@@ -1,0 +1,43 @@
+#! nomes dialogo tela=76
+
+[0] 379f83f895
+Sr. Creche
+
+[1] 5d2e224dfb
+Alô? Oh, olá. Como vai?\rEssa criançada de hoje liga até quando\nestá aqui pertinho…\rEu prefiro conversar cara a cara…
+
+[2] d5af8dc061
+Alô? Oh, é você!\r
+
+[3] 425a109cee
+Um dos seus Pokémon que estamos\ncriando está segurando um Ovo!\rAposto que você quer saber que tipo de\nOvo é, né? Venha buscá-lo!
+
+[4] 5e3b6b9e70
+Não estamos criando nenhum Pokémon\nseu agora…\r
+
+[5] 4aaa8b9d2b
+O seu {STRVAR_1 0, 10, 0} está ótimo.\r
+
+[6] 9c54c8bda4
+O seu {STRVAR_1 0, 10, 0} e o seu {STRVAR_1 0, 11, 0}\nestão ótimos.\r
+
+[7] 3f9f7f785d
+Os dois parecem se dar muito bem.\r
+
+[8] 42ae534621
+Os dois parecem se dar bem.\r
+
+[9] 63f2ccbe17
+Os dois não parecem gostar muito um\ndo outro.\r
+
+[10] 3b69c17972
+Os dois preferem brincar separados a\nbrincar juntos…\r
+
+[11] 6a79ac75b5
+Passe aqui quando quiser, ouviu?
+
+[12] b85f91b715
+Alô? Sou eu, o Homem da Creche.\rEstávamos criando o seu Pokémon e,\nminha nossa, que surpresa!\rO seu Pokémon estava segurando\num Ovo!\rNão sabemos como ele foi parar ali, mas\nestava com o seu Pokémon.\rAposto que você quer saber que tipo de\nOvo é, né? Venha buscá-lo!
+
+[13] 30d2f04d7a
+Alô? Sou eu, o Homem da Creche.\rO seu Pokémon está segurando um Ovo!\rAposto que você quer saber que tipo de\nOvo é, né? Venha buscá-lo!

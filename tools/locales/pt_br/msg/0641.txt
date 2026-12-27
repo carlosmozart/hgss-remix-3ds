@@ -1,0 +1,112 @@
+#! nomes dialogo tela=76
+
+[0] eee700bfea
+Buena
+
+[1] 07225d48dc
+Ei, é {STRVAR_1 3, 0, 0}? Se um dia passar aqui\npor perto, nada de vergonha, tá? Venha\fconversar comigo.
+
+[2] 07225d48dc
+Ei, é {STRVAR_1 3, 0, 0}? Se um dia passar aqui\npor perto, nada de vergonha, tá? Venha\fconversar comigo.
+
+[3] 22aa7e45fe
+Oi, aqui é a Buena…\rAh! Bom dia, {STRVAR_1 3, 0, 0}! Eu fico meio\naérea de manhã…\r
+
+[4] 22aa7e45fe
+Oi, aqui é a Buena…\rAh! Bom dia, {STRVAR_1 3, 0, 0}! Eu fico meio\naérea de manhã…\r
+
+[5] a65c4e60da
+Oi, aqui é a Buena…\rAh! Oi, {STRVAR_1 3, 0, 0}!\nVocê ouve o meu programa?\r
+
+[6] a65c4e60da
+Oi, aqui é a Buena…\rAh! Oi, {STRVAR_1 3, 0, 0}!\nVocê ouve o meu programa?\r
+
+[7] cab4b00dc7
+Oi, aqui é a Buena… Ah! Oi, {STRVAR_1 3, 0, 0}!\rAcabei de sair do trabalho. Olha, estou\nmorta de cansaço!\r
+
+[8] cab4b00dc7
+Oi, aqui é a Buena… Ah! Oi, {STRVAR_1 3, 0, 0}!\rAcabei de sair do trabalho. Olha, estou\nmorta de cansaço!\r
+
+[9] 2ccffc0ada
+Oi… Aqui é a Buena.\rNão posso atender agora.\rSe quiser bater papo, ouça o Senha\nda Buena no rádio e me ligue depois\fda meia-noite!
+
+[10] 0df49d923f
+Estou pensando em ir ao Salão de Jogos\namanhã. Faz tempo que não vou.\rSabe, tenho uma ótima estratégia para\njogar… Sempre me dou bem!\rHã? Nã-não, é segredo! Você vai ter\nque descobrir!\rAté mais!
+
+[11] 862d8e86f6
+Oi! Você usa o Pokégear para ouvir\nrádio, né?\rOuvi dizer que ele até mostra o mapa\nda região.\rO meu senso de direção é péssimo, então\no Pokégear seria útil…\rEnfim, valeu por ligar! Até!
+
+[12] 87da958ad4
+Está fazendo sol hoje?\rQuem fica tanto tempo na Torre de\nRádio, como eu, perde o contato com o\fmundo lá fora.\rÀs vezes é um tédio. Ligue de novo,\npor favor!
+
+[13] be19710d70
+Ah. Oi, {STRVAR_1 3, 0, 0}! Vai você como?\rAiai! Não é hora de fazer piadinha com\nos cumprimentos!\rA Torre de Rádio está com um\nproblemão! {STRVAR_1 3, 0, 0}, tome cuidado!
+
+[14] be19710d70
+Ah. Oi, {STRVAR_1 3, 0, 0}! Vai você como?\rAiai! Não é hora de fazer piadinha com\nos cumprimentos!\rA Torre de Rádio está com um\nproblemão! {STRVAR_1 3, 0, 0}, tome cuidado!
+
+[15] baab3324c2
+{STRVAR_1 3, 0, 0}! Oi, é a Buena! Acordei cedo\ne resolvi ligar!\r
+
+[16] baab3324c2
+{STRVAR_1 3, 0, 0}! Oi, é a Buena! Acordei cedo\ne resolvi ligar!\r
+
+[17] 4485d7b3aa
+{STRVAR_1 3, 0, 0}! Oi, é a Buena! Eu precisava\nbater papo com alguém!\r
+
+[18] 4485d7b3aa
+{STRVAR_1 3, 0, 0}! Oi, é a Buena! Eu precisava\nbater papo com alguém!\r
+
+[19] f96fa69ea5
+{STRVAR_1 3, 0, 0}! Oi, é a Buena! Não consegui\ndormir, então liguei.\r
+
+[20] f96fa69ea5
+{STRVAR_1 3, 0, 0}! Oi, é a Buena! Não consegui\ndormir, então liguei.\r
+
+[21] f755e0f9ff
+Outro dia, saí para comer com o DJ Ben!\nNão é o máximo?\rE tem mais: ele disse que a música do\nmeu programa é legal!\rAi, nossa! Tipo, o que eu faço?\r…Opa, preciso me arrumar para o\nprograma! Até mais!
+
+[22] fc829b7e37
+Sabe a recepcionista da Torre de Rádio?\rEla só diz “boas-vindas”.\rMas, na verdade, ela é a pessoa mais\ntagarela da Torre.\rEntão deve estar se segurando.\nNão é engraçado?\rAté mais!
+
+[23] 77b3641f23
+Você já ganhou a Loteria Pokémon, que\nacontece no térreo da Torre de Rádio?\rQuanto mais você troca Pokémon com\namigos diferentes, mais chances tem.
+
+[24] 9f6fd961f2
+Sabe, ontem à noite…\rEu estava tão estressada do trabalho\nque comi um monte de besteira!\rA Mary e eu combinamos de emagrecer…\nAssim não dá…\rHã? Quanto ela pesa?\nÉ segredo absoluto!\rA Mary pesa…\rAiai! M-Mary!\rHã… Hum… Eu… Desculpe, foi engano!
+
+[25] 60b4b8bf54
+Ontem, o Professor Oak veio ao estúdio\ngravar o programa dele.\rAí fui me apresentar. Acredita que ele\nouve o meu programa?\rTomara que ele venha amanhã de novo!
+
+[26] 1b5adbe09a
+…Cof, cof!\nHum, disgulbe, esdou gribada.\rBas sou brofissional e breciso\ndisfarçar, bra dinguém berceber quando\fesdou do ar.\rVou boubar a voz agora.\rA gente se fala. Aqui foi a Buena!
+
+[27] 478494b63e
+Oi! Foi você quem acertou o quiz da\nrecepção e ganhou o Cartão de Rádio,\fnão foi?\rAdivinha? Fui eu que fiz as perguntas!\n…Eram fáceis demais para você?\rBom, vamos conversar de novo!
+
+[28] 06e6f3eda1
+Fico muito feliz de ver mais gente\nparticipando do meu programa.\rMas, quando a senha foi PIKACHU, foi…\nhã… ufa… demais.\rO povo do Fã-Clube veio em peso,\ngritando “PIKACHU!” sem parar.\rEles faziam um barulhão.\rQuem ligou o rádio naquela hora deve\nter levado um susto!\rBom, de volta ao trabalho!\nVamos conversar de novo!
+
+[29] f41b0d2cbd
+Adivinha? O Diretor da Torre de Rádio\nadora TV!\rHá um tempo, um programa de moda na TV\ndisse que terno marrom estava em alta.\rAgora ele só usa terno marrom.\rMas é segredo que o nosso Diretor é fã\nde TV. Se encontrar com ele, nem pense\fem comentar!\rAh! Ele já vem vindo! Até!\nOuça o meu programa!
+
+[30] c98fdc45e4
+Me conta.\rQuando é que você relaxa mais?\nPara mim, é no estúdio, logo depois do\fprograma, com uma boa xícara de chá.\rÉ tão gostoso que vai me dando sono…\r…… …… ……\r…… …… ……Zzz\rOpa, cochilei só de pensar!\nQue, hã… vergonha!\rPor favor, esqueça isso! Até!
+
+[31] 2b4df0b441
+Me conta, qual foi o primeiro Pokémon\nque você pegou?\r…Ah, é?\rJá vi muitos Pokémon por aí, mas nunca\npeguei nenhum.\rUm dia eu devia tentar.\rSabia que o primeiro Pokémon da Mary\nfoi um DROWZEE? Não tem nada a ver com\fela, né?\rSó que o DROWZEE fazia ela dormir no\ntrabalho, então ela o trocou com um fã\fpor um MEOWTH.\rVamos falar de Pokémon de\nnovo! Tchauzinho!
+
+[32] fd3cb2e052
+Sabia…? O Ben ficou horas ao telefone\ncom o pessoal da rádio, falando de\fqual música Pokémon tocar em cada dia\fda semana.\rNo fim, o gosto do Ben meio que\nse impôs.\rEles aguentaram por um bom tempo a\nempolgação toda do Ben.\rDisseram que até gostaram!\nVamos conversar de novo!
+
+[33] 860bd194c7
+Logo vou fazer compras com a Mary.\nTomara que a Loja de Departamentos de\fGoldenrod esteja em promoção…\rAh, quem sabe você também vai com a\ngente! Até mais!
+
+[34] 3b99579be3
+Adivinha? Todo mundo da Torre de Rádio\nvai fazer uma viagem da empresa à Torre\fde Rádio de Lavender.\rGastar as férias em outra Torre\nde Rádio?\rEu preferia mil vezes ir à praia!\r{STRVAR_1 3, 0, 0}, divirta-se na sua jornada\npor nós dois!\rTchauzinho!
+
+[35] 3b99579be3
+Adivinha? Todo mundo da Torre de Rádio\nvai fazer uma viagem da empresa à Torre\fde Rádio de Lavender.\rGastar as férias em outra Torre\nde Rádio?\rEu preferia mil vezes ir à praia!\r{STRVAR_1 3, 0, 0}, divirta-se na sua jornada\npor nós dois!\rTchauzinho!
+
+[36] b366f735d6
+Ei, você não está visitando um monte de\nlugares para ajudar o Professor Elm?\rQue legal. Sério, que inveja.\rSe um dia eu tirasse férias, sairia\nviajando por aí, sem rumo.\rAh, não! Preciso voltar ao trabalho! A\ngente se fala!

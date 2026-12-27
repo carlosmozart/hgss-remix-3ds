@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 238bb65b1e
+Blaine
+
+[1] c9b7f9cf88
+Hã? Não estou ouvindo bem. A ligação\ndeve estar ruim.\rTente ligar de outro lugar!
+
+[2] ed133903c8
+Alô… Ah, oi, algum problema? Não precisa\nse preocupar comigo. Como vai você?\r
+
+[3] c013212ab0
+Já visitou todos os Ginásios? Ainda\nhá Líderes que você não enfrentou,\fnão há?
+
+[4] 6f3e11a256
+Terça, perto do meio-dia, não faço\nnada. Quando tiver um tempo, ligue para\fmim nesse horário.
+
+[5] 9d01b79772
+Uoooh!\rVocê ligou bem na hora!\nQuer batalhar comigo de novo? Vamos\flá, o que me diz?{YESNO 0}
+
+[6] 96c73f82f0
+Uoooh!\rValeu! Espero você no Dojo de Luta,\nem Saffron.
+
+[7] 3b48400923
+Uoooh! Que frieza!
+
+[8] f3403eee4e
+Olhe, fico feliz que queira me enfrentar\nde novo, mas você já não marcou com\foutra pessoa?
+
+[9] 85716f865c
+Uoooh! Espero você no Dojo de Luta,\nem Saffron.\n
+
+[10] 80845d439c
+Ei, aqui é o Blaine. Tudo bem?\r
+
+[11] 49ccb1824f
+A gente marcou uma batalha no Dojo de\nLuta, em Saffron, certo?\fEstou esperando você!
+
+[12] 73ce5c6115
+Sabe, mesmo quem perde o Ginásio, se\nempilhar pedra por pedra, um pouco\ftodo dia, cedo ou tarde ergue outro\fmuito bom no lugar!\rConstruir um novo Ginásio virou a missão\nda minha vida.
+
+[13] 98ff5a855e
+Fico grato por tantos Treinadores\nvirem a um Ginásio caseiro como o meu…\rAgradeço a você também, por ter vindo\nde tão longe só para me enfrentar!
+
+[14] 4b6ee84d8b
+Ando gostando muito das Ilhas Seafoam.\nO problema é na hora das compras: aqui\fnão tem loja nenhuma…

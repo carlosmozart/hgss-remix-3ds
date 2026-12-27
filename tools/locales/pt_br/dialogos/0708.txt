@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Parry
+[1] Puxa, que ataque o seu! Foi demais! A gente devia se encontrar de novo!|Que tal me dar o seu número?
+[2] Ligo quando der vontade de batalhar!
+[3] Não? Tudo bem. Um não bem dito é fácil de aceitar!|Vou estar aqui quando quiser a revanche.
+[4] Então quer registrar o meu número para uma revanche, hein?
+[5] Bom, você é mesmo especial.|Ah, se eu tivesse começado a treinar Pokémon um pouco mais jovem...|Quero que se esforce e vença por nós dois. Então fique com isto, tá?
+[6] Hum? Isso aí no fundo é um rio? Você está por perto!
+[7] Nada se compara ao meu {V0, 10, 0} agora.|É, a gente nocauteou um {V0, 11, 0} selvagem!|Até que foi bom, mas eu queria mesmo era pegá-lo...|Bom, me ligue de novo!
+[8] Nada se compara ao meu {V0, 10, 0} agora.|E ontem avistamos um {V0, 11, 0} selvagem.|A gente discutia se ia pegá-lo ou só ganhar experiência na batalha.|Aí apareceu outro sujeito e o pegou! Vê se pode!|Bom, me ligue de novo!
+[9] Você está pensando que gostaria de me enfrentar. Acertei ou não?|Isso! A gente se encontra na {V4, 3, 0}!
+[10] Você ainda não chegou à {V4, 3, 0}?|Esperar aqui não é problema, mas eu queria muito batalhar!
+[11] Você vai batalhar comigo de novo, né?

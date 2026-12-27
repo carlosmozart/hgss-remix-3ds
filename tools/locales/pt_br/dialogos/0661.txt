@@ -1,0 +1,15 @@
+#! nomes dialogo tela=76
+[0] ~Sr. Creche
+[1] Alô? Oh, olá. Como vai?|Essa criançada de hoje liga até quando está aqui pertinho...|Eu prefiro conversar cara a cara...
+[2] Alô? Oh, é você!|
+[3] Um dos seus Pokémon que estamos criando está segurando um Ovo!|Aposto que você quer saber que tipo de Ovo é, né? Venha buscá-lo!
+[4] Não estamos criando nenhum Pokémon seu agora...|
+[5] O seu {V0, 10, 0} está ótimo.|
+[6] O seu {V0, 10, 0} e o seu {V0, 11, 0} estão ótimos.|
+[7] Os dois parecem se dar muito bem.|
+[8] Os dois parecem se dar bem.|
+[9] Os dois não parecem gostar muito um do outro.|
+[10] Os dois preferem brincar separados a brincar juntos...|
+[11] Passe aqui quando quiser, ouviu?
+[12] Alô? Sou eu, o Homem da Creche.|Estávamos criando o seu Pokémon e, minha nossa, que surpresa!|O seu Pokémon estava segurando um Ovo!|Não sabemos como ele foi parar ali, mas estava com o seu Pokémon.|Aposto que você quer saber que tipo de Ovo é, né? Venha buscá-lo!
+[13] Alô? Sou eu, o Homem da Creche.|O seu Pokémon está segurando um Ovo!|Aposto que você quer saber que tipo de Ovo é, né? Venha buscá-lo!

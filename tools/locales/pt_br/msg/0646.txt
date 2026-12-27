@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] c13c1ef626
+Erika
+
+[1] bb611cffdc
+Perdão? Não ouço você muito bem…\nA ligação deve estar ruim.\rTente ligar de outro lugar!
+
+[2] b186d03681
+Alô… Ah, olá, como vai? Aqui está tudo\numa doçura!\r
+
+[3] 2a1522432e
+Há muitos Líderes de Ginásio bem mais\nfortes que eu. Nós precisamos nos\fesforçar mais!
+
+[4] 8a0ef37e7f
+As minhas manhãs de domingo são\nbem livres.\rTente me ligar nesse horário, sim?
+
+[5] 5e4b53ebb2
+Tenho um tempinho livre agora.\nGostaria de marcar uma batalha?{YESNO 0}
+
+[6] b42fd15da4
+Oba, que alegria! Agora tenho mais uma\ncoisa boa para esperar.\rAguardo você no Dojo de Luta,\nem Saffron.
+
+[7] b02a073e91
+Ah, entendo…
+
+[8] 7e663a9a1c
+Hã? Espere, você já não marcou\ncompromissos demais antes de ligar?
+
+[9] b3b618ca3a
+Vou esperar no Dojo de Luta, em\nSaffron. Por favor, não se esqueça!
+
+[10] 7b5ebf6b1f
+Aqui é a Erika. Como vai?\r
+
+[11] eee013afe7
+Estou esperando no Dojo de Luta, em\nSaffron… Você não se esqueceu, não é?
+
+[12] 1db6044ba7
+Você gosta de plantas?\nElas são tão delicadas.\rA quantidade de água, o estado da\nterra, a temperatura, o tempo que\fmuda… Todas essas coisinhas em que nem\fpensamos fazem uma diferença enorme.
+
+[13] 0f98b27eda
+Você gosta de adivinhar a sorte?\rEu… não gosto muito daquele jeito em\nque se arrancam as pétalas da flor…\rOh, mas não é que eu não goste da\nvidente de Lavender.
+
+[14] be66d03d25
+O que você faz nos dias de folga?\rEu gosto de cuidar das plantas do\nGinásio: mudá-las de vaso e tirar o pó\fdas flores e das folhas com um pincel.\fIsso me mantém bem ocupada…

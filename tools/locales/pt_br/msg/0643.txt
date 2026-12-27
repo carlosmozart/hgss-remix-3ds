@@ -1,0 +1,22 @@
+#! nomes dialogo tela=76
+
+[0] 46e42e76fe
+Kurt
+
+[1] eac7d9e80e
+Ah, oi, {STRVAR_1 1, 0, 0}!\nFalar por telefone é meio esquisito.\fVenha conversar comigo!
+
+[2] 6a7b3711db
+Aqui é o Kurt! É {STRVAR_1 1, 0, 0}, certo?\r
+
+[3] 8effb35a20
+Olhe, transformei em Poké Bolas todas\nas Bolotas que você me deu.\rSão {STRVAR_1 51, 11, 0}: {STRVAR_1 8, 10, 0}! Venha buscar\nquando tiver tempo!
+
+[4] bb8edae1e0
+Você acabou de me pedir! Me dê pelo\nmenos um dia!
+
+[5] 62d976c5c4
+Se me trouxer Bolotas, posso fazer\nPoké Bolas para você. Venha quando\ftiver tempo!
+
+[6] 381182b69f
+Ah, oi! O meu avô queria perguntar uma\ncoisa a você! Vou passar para ele.\fSó um segundo!\r

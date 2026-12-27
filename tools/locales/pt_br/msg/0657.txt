@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 19346cef8e
+Brock
+
+[1] 319841b92c
+Hã? Não ouço você. Acho que a ligação\nestá ruim.\rVá para outro lugar e ligue de novo!
+
+[2] a880f8deb6
+Alô… Tudo bem? Eu estou ótimo!\r
+
+[3] 25c8d80865
+Hmm… Eu gostaria de enfrentar você de\nnovo, mas acho que ainda há Ginásios\fque você não visitou, não há?
+
+[4] f0a78b2940
+No fim da tarde de sábado, posso\nfazer uma pausa. Se quiser, ligue\fnesse horário.
+
+[5] 894cd4820f
+Ei, você ligou bem na hora! Estou\nlivre agora. Quer batalhar comigo\fde novo?{YESNO 0}
+
+[6] 774194f3a3
+Isso, isso! Mal posso esperar!\rEncontro você no Dojo de Luta,\nem Saffron!\rNão vou estar no Ginásio de Pewter, tá?\nNão vá se confundir!
+
+[7] 14e32cab7f
+Ah, é… Bom, você também deve ter muito\no que fazer…
+
+[8] a185661f53
+É, eu gostaria muito de enfrentar\nvocê de novo… Mas você não marcou com\foutra pessoa?\rQuando cumprir o que combinou com os\noutros Treinadores, ligue de novo!
+
+[9] 4b1796e3d2
+Vou esperar você no Dojo de Luta,\nem Saffron.\fÉ uma promessa entre Treinadores!
+
+[10] 9f11caaa0e
+Aqui é o Brock. Ah, oi, como vai?\r
+
+[11] e3d1e58630
+A gente marcou uma batalha no Dojo de\nLuta, em Saffron, não foi? Você não\fesqueceu, né?
+
+[12] 0dca99019b
+Há pouco tempo houve um grande\nterremoto. Parte das paredes do meu\fGinásio desmoronou um pouco.\rBom, o meu Ginásio é famoso por esse\ntipo de coisa mesmo.\rEntão, ainda que as paredes caiam um\npouco, ninguém repara!
+
+[13] 87d07a394b
+Há tantos tipos de Pokémon no mundo.\nComo você deve imaginar, prefiro os do\ftipo Pedra.\rSão firmes e ásperos e, ao mesmo tempo,\nmeio quebradiços. Para quem os conhece\fbem, são até fofos.\rO que acha?
+
+[14] a0bb625399
+O Ginásio de cada cidade é diferente!\nO visual, os truques, tudo muda.\fÉ interessante!\rCada Líder que a Liga Pokémon escolhe\npara cuidar de um Ginásio decora do\fjeito que quiser.\rClaro, o visual do Ginásio de Pewter é o\nmeu orgulho!\rNão tem muitos truques, mas você há de\nconcordar que, ao entrar, ele tira o\ffôlego, né?

@@ -1,0 +1,40 @@
+#! nomes dialogo tela=76
+
+[0] 8593e525e7
+Erin
+
+[1] a959d5e33f
+Fiquei com muita raiva de perder.\nVou ter que treinar bem mais…\rEste é o meu número. Sou a Erin,\nnão esqueça! Quer batalhar comigo\fde novo?{YESNO 0}
+
+[2] 704f253a3e
+Vou lembrar de ligar quando quiser\nbatalhar de novo!
+
+[3] 51d2370e40
+Ah… Que tristeza… Se quiser batalhar,\nvenha ver a Erin… Sou eu!
+
+[4] b47af36553
+Quero batalhar com você de novo.\nVamos trocar números?{YESNO 0}
+
+[5] 1302a1cbe6
+Ah… Perdi de novo! Quantas vezes\njá foram…?\rValeu por vir! Um presente para você!\r
+
+[6] 1fa2ec5dd7
+O que foi? Espere, está mesmo me\nligando daí, pertinho? Você tem medo de\fmim, por acaso? Por que não fala cara\fa cara?
+
+[7] 750aaa7f8b
+O {STRVAR_1 0, 10, 0} da Erin está bem mais\nforte que antes! Eu sei disso, porque a\fErin sou eu!\rAté mais. Tchauzinho!
+
+[8] 5571dfd0fd
+E… e…\rAcabei de batalhar, e a gente derrotou\num {STRVAR_1 0, 11, 0}!\rTreinei os meus Pokémon direitinho!\rAté mais. Tchauzinho!
+
+[9] 7166e4ea47
+Mas… mas…\rUm {STRVAR_1 0, 11, 0} selvagem fugiu de mim\noutra vez. Não é justo!\rAté mais. Tchauzinho!
+
+[10] 2b4c548538
+É a Erin. Quer batalhar comigo de novo?\nVou esperar na {STRVAR_1 4, 3, 0}!
+
+[11] 1765f43160
+Ei, {STRVAR_1 3, 0, 0}!\nVenha batalhar com a Erin! Vou esperar\fna {STRVAR_1 4, 3, 0}!
+
+[12] 972cee051b
+Estou me esforçando para treinar os\nmeus Pokémon!\fVolte para outra batalha!

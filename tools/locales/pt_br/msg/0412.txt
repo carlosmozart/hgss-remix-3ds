@@ -1,0 +1,112 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+
+[0] 8a46c1ac02
+Comerciais
+
+[2] d67a91f255
+Comercial: Sempre onde você precisa!\nO Centro Pokémon do seu bairro!
+
+[3] 5c96b09a9d
+Comercial: Cheio de sorrisos!\nO seu alegre Poké Mart!
+
+[4] 5b938f6d93
+Comercial: O seu parceiro de aventura, o\nseu Pokégear… Pokégear… Pokégear!\nO Pokégear da Silph Co.\nLeve o nosso último modelo na sua\npróxima aventura!
+
+[5] ead7163ef8
+Comercial: Troque olhares com um\nTreinador e comece uma batalha intensa!\nMas não provoque quem não é Treinador.\nEsta foi uma mensagem da Liga Pokémon.
+
+[6] dee5502db5
+Comercial: É só virar o rosto e lá está\nele. O seu companheiro de sempre na\njornada da vida.\nO seu Pokémon está sempre ali\npara ajudar.\nEsta foi uma mensagem da Liga Pokémon.
+
+[7] f10abae32f
+Comercial: O tempo que corre devagar,\numa silhueta antiga…\nO suave balanço da Torre Sprout,\nem Violet…\nEla espera por você.\nUm oferecimento da Secretaria de Turismo\nde Johto.
+
+[8] 148bcdeedd
+Comercial: Uma mensagem antiga está\nsendo descoberta, agora mesmo, nas\nRuínas de Alph!\nUm oferecimento da Secretaria de Turismo\nde Johto.
+
+[9] d4dccc5eb4
+Comercial: Belos sons e danças\ngraciosas, juntos no Teatro de Dança\nde Ecruteak.\nUm oferecimento da Secretaria de Turismo\nde Johto.
+
+[10] 8c33b759d5
+Comercial: A luz da esperança brilha\nsobre as viagens de barco mais aflitas,\nno símbolo desta cidade portuária!\nVenha ver o Farol!\nUm oferecimento da Secretaria de Turismo\nde Johto.
+
+[11] 244edff190
+Comercial: Glub, glub! Que delícia!\nAprijuice! Aprijuice!\nCorra e chacoalhe, faça Aprijuice!\nGlub, glub! Beba tudo! Aprijuice!\nTodo mundo ama Aprijuice!\nSó para Pokémon!\nNada para humanos! Aprijuice!
+
+[12] 3a73580067
+Comercial: Um design refinado, uma\nsilhueta ágil. Uma nuvem de poeira que\nse levanta.\nCorra com os seus Pokémon usando os\nseus Tênis de Correr!
+
+[13] 77aed88c92
+Comercial: Um encontro do destino que\ncomeça no Centro Pokémon…\nUm laço entre duas pessoas…\nSuba a escada e você vai encontrá-la.\nA Sala União.
+
+[14] b171cea4fe
+Comercial: Um encontro do destino que\ncomeça no Centro Pokémon…\nUm laço entre duas pessoas…\nDesça a escada rolante e você\nvai encontrá-lo.\nO Clube Wi-Fi.
+
+[15] 5679f49427
+Comercial: O símbolo de Goldenrod, o\nTerminal Global!\nUm lugar para você conhecer o mundo e\npara o mundo conhecer você.\nE lá fica a Estação de Troca Global, onde\ndá para trocar Pokémon.
+
+[16] d9e8c4c72c
+Comercial: Venham todos, venham!\nSejam todos bem-vindos à Praça Wi-Fi,\nonde todo mundo se encontra!\nJogue com outras pessoas na Praça Wi-Fi!\nNa… Praça… Wi-Fi!
+
+[17] 9f256e9e0d
+Comercial: Se são produtos Pokémon que\nvocê quer, aqui tem de tudo.\nDe cima a baixo, um maravilhoso mundo\nde compras na Loja de Departamentos\nde Goldenrod.
+
+[18] b44dfb75a7
+Comercial: Entre uma batalha e outra,\nque tal uma pausa para relaxar no Salão\nde Jogos de Goldenrod?
+
+[19] d5df425c1d
+Comercial: Olá, ouvintes do nosso rádio.\nAqui é a Rede de Rádio de Johto.\nLevamos sonhos pelas ondas do ar.\nLá, lá, lá, Rádio Johto!
+
+[20] db52b62064
+Comercial: Vamos, vamos, vamos!\nVocê também não quer ver os seus\nPokémon vitoriosos?\nEntão vamos ao Pokéathlon!\nSão dez provas diferentes\npara competir!
+
+[21] 250639f6ec
+Comercial: Tá, tá, tá, tum, tum, tum,\ntá, tá!\nAmizade! Cooperação! Confiança!\nFé nas possibilidades!\nO suor que pinga é a prova do\nseu esforço!\n…\nO hino do Pokéathlon, “Acredite\nnos Pokémon!”\nEm breve nas lojas!
+
+[22] f917801c5c
+Comercial: Você anda pegando Pokémon do\ntipo Inseto?\nPois toda terça, quinta e sábado é dia de\nConcurso de Captura de Insetos!\nFãs de Pokémon do tipo Inseto,\nreúnam-se no Parque Nacional toda\nterça, quinta e sábado!\nAté lá!
+
+[23] 8c57fb2f48
+Comercial: Tum, tá, tá, tum, tum, tá, tá,\ntum, tum.\nPá, pá, pá, pá, tá, tum, pá, pá, pá, pá,\ntá, tum, Pokémon!\nPegue quantos Pokémon quiser, até\nacabarem as Poké Bolas, na Zona de\nSafári do Diretor Baoba… Baoba…
+
+[24] 511c1666a1
+Comercial: O famoso RageCandyBar\nde Mahogany!\nEles trabalham muito, todos os dias, para\nfazer estes famosos RageCandyBar!\nQue tal levar um para os amigos?\nRageCandyBar!
+
+[25] cbb5c798eb
+Comercial: Batalhas Pokémon\nextraordinárias, do tipo com que você\nsempre sonhou, só na Torre de Batalha.\nParticipe de batalhas do mais alto nível.\nVocê vai encarar o desafio só ou\nem dupla?
+
+[26] d5dffd07f8
+Comercial: Você conhece a verdadeira\nface da Torre de Batalha?\nPortas abertas para o planeta inteiro,\ncom Treinadores de toda parte à\nsua espera!\nAté onde você consegue ir?
+
+[27] f63502c5e3
+Comercial: Um lugar onde o seu Pokémon\nquerido pode ser o número um.\nA batalha de uma vida, no Palco\nde Batalha!\nSó você pode fazer o seu Pokémon\nbrilhar aqui!
+
+[28] bd9f0992d6
+Comercial: Junte Pontos do Castelo!\nAdministre os seus Pontos e use-os antes\nde cada luta no Castelo de Batalha!
+
+[29] 27abb8c85d
+Comercial: A sorte é volúvel e caprichosa\nno Arcade de Batalha!\nAcredite nos seus Pokémon e vá! Lute\ncontra o destino no Arcade de Batalha!\nO próximo passo vai levar você ao paraíso\nou à derrota?
+
+[30] c641d699f2
+Comercial: Você conhece as melhores\ntécnicas para tirar dos Pokémon todo\no potencial?\nA Fábrica de Batalha!\nQuem não conhece não vence! Até lá, na\nFábrica de Batalha!
+
+[31] 0b7011d084
+Comercial: Convidamos você para uma\nviagem rápida como um raio entre Olivine\ne Vermilion, em um barco que parece voar\nsobre a água!
+
+[32] 867ab549fe
+Comercial: Se você quer pedalar à\nvontade sob o céu de Kanto, que tal\na Ciclovia?\nEla espera por você na Rota 17.
+
+[33] bfed13f8e1
+Comercial: A Liga Pokémon espera por\nvocê, quando quiser nos desafiar.\nPara quem vem de Kanto, ficamos logo no\nfim da Rota 22.\nUm oferecimento da Liga Pokémon.
+
+[34] 3e4a07f3d9
+Comercial: O homem que reergueu\numa cidade devastada por uma\nerupção vulcânica.\nEsse homem é ninguém menos que Blaine!\nEle perdeu o Ginásio de Cinnabar, mas\nconseguiu reabri-lo nas Ilhas Seafoam!
+
+[35] f4ec90fd02
+Comercial: Olá, ouvintes do nosso rádio.\nAqui é a Rede de Rádio de Kanto.\nLevamos sonhos pelas ondas do ar.\nLá, lá, lá, Rádio Kanto!
+
+[36] f0f67a580d
+Comercial: A Silph Co. é uma empresa de\nalta tecnologia e inovação, dedicada\na melhorar a vida das pessoas e a\nconstruir um futuro maravilhoso.
+
+[37] 61d1eceae3
+Comercial: De Goldenrod a Saffron, uma\nchegada surpreendente de tão rápida e\numa viagem de alta qualidade!\nAnde no Trem Magnético, o transporte\ndo futuro!

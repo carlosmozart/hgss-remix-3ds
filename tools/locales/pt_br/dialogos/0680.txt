@@ -1,0 +1,33 @@
+#! nomes dialogo tela=76
+[0] ~Liz
+[1] Ah, é? Você está em uma grande jornada para conhecer o mundo? Que legal!|Vamos fazer amizade! Me dá o seu número de telefone?|Quero ouvir sobre tudo o que você viu!
+[2] Eu telefono se souber de algo interessante.
+[3] Ah... Você não quer a minha amizade?
+[4] Vamos fazer amizade! Me dá o seu número de telefone?|Quero ouvir sobre tudo o que você viu!
+[5] Se está por perto, venha falar pessoalmente!
+[6] Ah, você tem que ouvir esta.|O meu {V0, 10, 0} é uma gracinha! Está sempre querendo se esfregar em mim!|E... e... Hum...|Agora há pouco, vencemos um {V0, 11, 0} selvagem com um golpe só. Mas ficamos com pena dele.|Bom, depois eu ligo!
+[7] Ah, você tem que ouvir esta.|O meu {V0, 10, 0} é uma gracinha! Está sempre me olhando com aquela carinha!|E... e... Hã...|Acabamos de ver um {V0, 11, 0} lindo de morrer.|Mas eu estava ao telefone, e ele fugiu. A gente ficou com muita raiva!|Bom, depois eu ligo!
+[8] Escute, escute!|Eu estava ouvindo rádio nas Ruínas de Alph quando uma transmissão esquisita entrou no meio do programa. O que será que era? Que estranho!|Bom, depois eu ligo!
+[9] Escute, escute!|Você não acha o Falkner, do Ginásio de Violet, descolado e bonito?|Mas dizem que o pai dele, que está viajando para treinar, é ainda mais descolado e bonito que o Falkner.|Eu queria tanto conhecê-lo!|Bom, depois eu ligo!
+[10] Escute, escute!|Conhece o Earl, o professor da Escola Pokémon de Violet?|Eu o vi correndo e fazendo piruetas ao mesmo tempo. Foi hilário!|Bom, depois eu ligo!
+[11] Escute, escute!|As Moças de Quimono de Ecruteak não estudam só dança!|Elas também se esforçam para trazer de volta Pokémon lendários que não aparecem diante das pessoas há muito, muito tempo.|Não é incrível?|Bom, depois eu ligo!
+[12] Escute, escute!|Já ouviu falar do Leite Moomoo?|Vende na Fazenda Moomoo. Dizem que faz bem para a saúde e a beleza.|Quero muito provar. Aposto que é uma delícia!|Bom, depois eu ligo!
+[13] Escute, escute!|Em Goldenrod tem um Salão Pokémon de dois irmãos.|O mais velho é bom, mas o mais novo nem tanto.|Só que o mais novo cobra menos e, às vezes, trabalha melhor que o irmão.|Toda vez que vou lá, é uma dificuldade decidir com quem ir...|Bom, depois eu ligo!
+[14] Escute, escute!|A Whitney, do Ginásio de Goldenrod, começou a batalhar faz pouco tempo!|Mas a Liga Pokémon a escolheu como Líder de Ginásio! Aposto que ela tem um talento enorme.|Bom, depois eu ligo!
+[15] Escute, escute!|Você já participou de um Concurso de Captura de Insetos no Parque Nacional?|Eu participei uma vez, mas só consegui pegar um CATERPIE.|Mas adivinhe! Ganhei com esse CATERPIE. Não é o máximo?|Bom, depois eu ligo!
+[16] Escute, escute!|Vi uma {V14, 4, 0} linda!|Eu também queria virar uma {V14, 4, 0} linda.|Bom, depois eu ligo!
+[17] Escute, escute!|Hã... Hum... Opa! Esqueci o que ia dizer!|Bom, depois eu ligo!
+[18] Escute, escute!|Participei do sorteio no 5º andar da Loja de Departamentos de Goldenrod.|Por $300, você tem a chance de ganhar uma MT. É um ótimo negócio!|Mas tentei dez vezes e só ganhei Frutas! Acho que não tenho sorte para o prêmio principal.|Bom, depois eu ligo!
+[19] Oi! Você tem um tempinho livre?|Eu tenho tempo de sobra. Se puder, quer batalhar?|Vou esperar na {V4, 3, 0}. Avise quando chegar!
+[20] Estou com tempo demais sobrando! Vamos batalhar já!|Vou esperar na {V4, 3, 0}!
+[21] Oi, Tania. Tudo bem? É a Liz. Estou bem, mas morrendo de tédio!|Hã... Foi engano? Opa! Desculpe!
+[22] Escute, escute!|O meu {V0, 10, 0}... é... tão bonito... e... hi, hi... tão demais... sim... mas... muito... iiih! E... adorável... simplesmente lindo... Ah, é demais! Abraçar... Dormindo... Isso mesmo... bonito... Ai, ai... Tão bonzinho... fofo...|...Opa! Olha a hora! Falei demais!|Desculpe por tomar tanto do seu tempo! Eu adoro conversar!
+[23] ~Treinadora Ás
+[24] ~Beldade
+[25] ~Rocket
+[26] ~Professora
+[27] ~Nadadora♀
+[28] ~Moça Quimono
+[29] ~Esquiadora
+[30] ~Médium
+[31] ~Pokéfã

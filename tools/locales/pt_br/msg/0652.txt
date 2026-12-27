@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 2dc4cf9aff
+Lt. Surge
+
+[1] 4e95e4bef5
+What? Não ouço você muito bem.\nSerá que a ligação está ruim?\rTente ligar de outro lugar.
+
+[2] ee3549525d
+Hello? Tudo certo? Eu estou ótimo!\r
+
+[3] 1fed1b41b9
+Não tem outros Treinadores que você\nqueira enfrentar antes de mim?
+
+[4] 672b3931a2
+Tempo livre? Costumo ter nas manhãs de\nsexta. Tente me ligar nesse horário!
+
+[5] e6b871203f
+Hey, você!\rBatalhe comigo de novo!\nO que me diz?{YESNO 0}
+
+[6] b5b6b9e67b
+All right!\rEspero você no Dojo de Luta, em\nSaffron. Não se atrase!
+
+[7] c2f9a2bcee
+I see… Você deve ter muito o que fazer.
+
+[8] 91ed7ad2f3
+Hmm… Bom, fico feliz que queira me\nenfrentar de novo, mas você não\fprometeu a outra pessoa?
+
+[9] 18cefffd56
+Espero você no Dojo de Luta, em\nSaffron. Não esqueça! Come on!
+
+[10] dca8f8d025
+Yo! Aqui é o Lt. Surge. Como vai?\r
+
+[11] 06f4ec1df3
+Hey, esqueceu que estou aqui no Dojo\nde Luta, em Saffron, à sua espera?\rAcho que cheguei primeiro. Vou esperar!
+
+[12] 7a7a4ae7e9
+Por que acha que pus tantas armadilhas\nno Ginásio de Vermilion?\rThat’s right!\nPara testar a inteligência dos\fTreinadores que vêm batalhar!\rBatalhas Pokémon não são só força\ne resistência.\rQuem equilibra força e inteligência tem\ntudo para virar um grande Treinador!
+
+[13] d80f11fb65
+Quando eu lutava pelo meu país, ajudei\na formar muitos Treinadores e ensinei\ftudo a eles.\rBut!\rQuando você me conheceu, as suas\nhabilidades já eram perfeitas!\rOnde você treinou? Quem lhe ensinou\na batalhar?\rÉ tão estranho e incrível!
+
+[14] a6e22fa3db
+Venho estudando o jeito de falar daqui\ndesde que virei Líder em Vermilion.\rMas ainda há tantas expressões que\nnão entendo.\rHey, quer conversar mais comigo?\nA gente pode ensinar coisas novas um\fao outro!

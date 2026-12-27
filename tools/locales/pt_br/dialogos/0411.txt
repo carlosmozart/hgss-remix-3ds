@@ -1,0 +1,7 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+[0] Senha da Buena
+[1] Buena
+[2] Novela e documentário! Aqui é o seu Apresentador de Variedades!
+[3] O Canal de Variedades é um baú do tesouro cheio de risos e lágrimas!
+[4] Buena: Olá, pessoal! Aqui é a Buena!//Hora da senha de hoje!//A senha de hoje é...//{STRVAR_34 18, 0, 0}!//Não se esqueça!//Espero a sua visita na Torre de Rádio de Goldenrod!
+[5] Buena: Olá, pessoal! Aqui é a Buena!//Meus ouvintes queridos, vocês já foram à Torre de Rádio de Goldenrod pegar o seu Cartão Azul?//Guardem a senha que damos no programa e venham à Torre de Rádio de Goldenrod.//Quem me visitar no 1º andar e disser a senha ganha pontos no cartão!//Com bastante pontos, dá para trocar por prêmios ótimos!//Caprichem para juntar pontos, pessoal!

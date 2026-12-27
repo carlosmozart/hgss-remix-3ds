@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 5a2e1d59e2
+Chuck
+
+[1] 03eeeb3b7a
+Hã? Quê…? Não ouço você. A ligação deve\nestar ruim.\rVá para outro lugar e tente ligar\nde novo!
+
+[2] d07cf97abf
+Alô?! Ah, oi, desculpe a gritaria!\rEu estou ótimo!\r
+
+[3] 387e64c6a9
+Tem uns Líderes de Ginásio mais fortes\npor aí, sabia? Não desanime!\fSiga em frente!
+
+[4] b9b2658beb
+Vejamos… Quase toda quarta à noite\nestou livre. Ligue nesse horário, tá?
+
+[5] 97f3c6365c
+Ah, oi! Acabei de terminar o treino.\nQuer batalhar de novo?{YESNO 0}
+
+[6] 2f9685aefa
+Muito bem!\rVou esperar lá no Dojo de Luta,\nem Saffron!
+
+[7] 43c4053dcf
+Nãããããão! Que horror!
+
+[8] 77000c88c7
+Hmm… Você vai batalhar só comigo, né?\nNão tem outros planos?
+
+[9] 714744857c
+Vou esperar no Dojo de Luta, em\nSaffron. Prepare-se!
+
+[10] a0d1758263
+Opa! Aqui é o Chuck! Tudo certo?\r
+
+[11] 9a7d02abff
+Ei, a gente não marcou de se encontrar\nno Dojo de Luta, em Saffron?\fNão me diga que esqueceu! Vamos!\fEstou esperando!
+
+[12] 0a038ede20
+Sabe, todo dia passo um tempão\ntreinando debaixo de uma cachoeira.\rAcho que é por isso que ando brigando\ntanto com a minha esposa.\rPensei em levá-la em uma viagem para\npedir desculpas, mas nenhum lugar bom\fme vem à cabeça.\r…Já sei!\rVou levá-la às Cataratas Tohjo!\nO que acha?
+
+[13] 1a0a53a421
+Olhe, só vou dizer isto uma vez, mas eu…\rEu adoro doces. São a melhor coisa\ndo mundo.\rDepois do treino de cada dia, o que mais\nespero é comer um doce escondido da\fminha esposa.\rPor sorte, não tenho engordado muito…\rAh! Não conte para a minha esposa!\nPor favor!
+
+[14] daa208af6b
+Ultimamente a cachoeira do meu Ginásio\nanda com defei… Aaaaahh!\rBuuumchuááá chuááá chuááá chuááá\nchuááá chuááá chuááá…!\r…Arf, arf, arf. Desculpe. Enquanto a\ngente falava, o aparelho quebrou e\flevei um banho.\rLigo de volta quando as coisas se\nacalmarem por aqui!

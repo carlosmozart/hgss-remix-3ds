@@ -1,0 +1,54 @@
+#! nomes dialogo tela=76
+[0] ~Prof. Oak
+[1,2] Alô, aqui é o Professor Oak...|Hmm... Que estranho. Conheço a sua voz, {P}, mas ao telefone ela fica tão diferente.
+[3] Alô, aqui é o Professor Oak!|Você está pegando muitos Pokémon, não é?
+[4] Alô, aqui é o Professor Oak! A sua Pokédex está ficando bem cheia!
+[5] Alô, aqui é o Professor Oak!|Você avança em um ritmo incrível! Isso me lembra de quando eu era jovem!
+[6] Alô, aqui é o Professor Oak!|Se o cansaço bater, faça uma pausa. Não exagere!
+[7] Aqui é o Professor Oak...|Quando gravo o meu programa de rádio, tenho que ir e voltar entre Kanto e Johto. Cansa um pouco...|Oh, mas deixe para lá! Você está indo muito bem com a Pokédex!
+[8] Alô, aqui é o Professor Oak!|Parece que você achou Pokémon que não são de Johto nem de Kanto, não foi?|Você treina muito bem e está fazendo grandes descobertas!
+[9] ...Aqui é o Professor Oak. A pesquisa tem me tomado tanto tempo que quase não durmo...|Oh, mas deixe para lá! A sua Pokédex avançou tanto. Mal posso esperar para vê-la!
+[10] Alô, aqui é o Professor Oak!|Reparou que o seu círculo de amigos cresceu desde que você começou a Pokédex? Essa é a melhor parte dos Pokémon!
+[11] Alô, aqui é o Professor Oak! Sabe, ultimamente quase não vejo Treinadores tão maravilhosos quanto você!|Preciso agradecer ao Professor Elm por nos apresentar!
+[12] Alô, aqui é o Professor Oak! Oh, não precisa dizer nada! Sei melhor que ninguém o quanto você se esforça!|Pensei em lhe dar um presente como agradecimento... Bem, arranjei uma coisa, mas esqueci completamente de entregar! Ha, ha, ha!|Oh, não se preocupe. Sei que vai ser muito útil para você. É só vir aqui buscar!|Espero você no meu Laboratório, em Pallet!
+[13,14] Alô, aqui é o Professor Oak... Oh, olá, {P}!
+[15,57] E então, como vai a sua Pokédex?
+[16] Sair
+[17] Avaliar a Pokédex
+[18] Avaliar a Pokédex de Johto
+[19] Avaliar a Pokédex Nacional
+[20] Hmm, vejamos... Você viu {V52, 5, 0} Pokémon e pegou {V52, 6, 0}! Muito bem!
+[21] Mostre-me a sua Pokédex de novo quando quiser!
+[22,23] Uau! É uma Pokédex de Johto completa!|Graças a você, {P}, a Pokédex de Johto está completa!|Uau... Você fez um trabalho incrível!
+[24,25] Excelente! Que Pokédex Nacional impressionante!|Uau... Você atendeu às minhas expectativas às mil maravilhas!|Não, você as superou, {P}. Hoje você treina Pokémon como poucos!|Obrigado, {P}!
+[26] Você me surpreendeu mesmo!|Mas, como eu esperava, completou a Pokédex de Johto. Sou muito grato!|Com tanta determinação, aventuras ainda mais emocionantes esperam por você no mundo dos Pokémon!
+[27] Você me surpreendeu de verdade!|Foi muito além das minhas expectativas ao completar a Pokédex Nacional!|Estou sem palavras...!|Com isso, o mundo dos Pokémon e dos Treinadores ficou mais vasto, mais profundo e mais rico!|Agora a pesquisa Pokémon não terá fim!
+[28] Procure Pokémon no mato!
+[29] Bom. Vejo que você já sabe usar as Poké Bolas.
+[30] Você está melhorando, mas ainda tem um longo caminho pela frente.
+[31] Hmm, você está pegando Pokémon em um bom ritmo!
+[32] Dá para ver o seu esforço. A sua Pokédex está tomando forma.
+[33] Você os treina bem. Sabia que alguns Pokémon não evoluem só com batalhas?
+[34] Você tem uma Vara de Pescar? Alguns Pokémon só aparecem na pesca!
+[35] Excelente! Parece que você leva jeito para colecionar!
+[36] Alguns Pokémon só aparecem em certas horas do dia.
+[37] A sua Pokédex está enchendo mesmo. Continue assim!
+[38] Estou impressionado. Você não só pega Pokémon, como também os faz evoluir.
+[39] Se aprender a usar bem as Poké Bolas especiais do Kurt, vai pegar Pokémon com mais facilidade!
+[40] Ao trocar Pokémon, você também troca informações. Os amigos ajudam muito!
+[41] Você está trocando os seus Pokémon? É difícil fazer isto sem companhia!
+[42] Uau! Você chegou a 200! A sua Pokédex está ótima!
+[43] Você achou tantos Pokémon! Isso ajudou muito os meus estudos!
+[44] Magnífico! Um dia você pode dar aulas sobre Pokémon como poucos!
+[45] A sua Pokédex é incrível! Já está em nível profissional!
+[46] O objetivo pode estar longe, mas não desista ainda! Siga em frente!
+[47] Não se esqueça: alguns Pokémon só aparecem em certas horas do dia!
+[48] Se você quebrar pedras, alguns Pokémon escondidos ali podem pular para fora!
+[49] Que maravilha ter juntado tantos Pokémon! O caminho é longo. Continue assim!
+[50] Se usar Cabeçada em uma árvore, às vezes um Pokémon pode cair dela!
+[51] Muitos Pokémon que não vivem em Johto gostam de se reunir na Zona de Safári.
+[52] A música do rádio também pode atrair Pokémon!
+[53] Uau, você chegou tão longe...! Confesso que estou um pouco surpreso!
+[54] Este é um momento decisivo! Não perca o ânimo!
+[55] Falta só um pouco! Espero muito de você!
+[56] Em todos os meus anos, nunca vi alguém treinar de um jeito tão incrível!

@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 367384cb24
+Kay & Tia
+
+[1] bd691653d7
+Foi divertido batalhar com a gente, né?\rQue tal trocar números de telefone?\nAssim, se der vontade de batalhar\fde novo, é só ligar!{YESNO 0}
+
+[2] bbff1217da
+Pronto, agora você tem o nosso número,\ne a gente tem o seu.
+
+[3] 8524b3210f
+Ah? Mas… Bom, tudo bem.
+
+[4] a0acf58515
+Resolveu trocar números, afinal?{YESNO 0}
+
+[5] 2b0c272640
+Pronto, aqui está! É uma Pedra Oval.\r
+
+[6] d9758ab637
+Hã? Espere, você não está por perto?\rVocê gosta tanto assim de falar ao\ntelefone? Que passatempo estranho.
+
+[7] dde763cee7
+O nosso {STRVAR_1 0, 10, 0} está bem mais\nforte agora!\rOutro dia, a gente enfrentou um\n{STRVAR_1 0, 11, 0} e acabou antes de a\fgente perceber!\rAh, é, aliás, aqui é a Tia.
+
+[8] 815de4d487
+O nosso {STRVAR_1 0, 10, 0} está bem mais\nforte agora!\rOutro dia, a gente enfrentou um\n{STRVAR_1 0, 11, 0} e acabou antes de a\fgente perceber!\rAh, é, aliás, aqui é a Kay.
+
+[9] 69aa69c3e4
+Mais cedo, a gente viu um {STRVAR_1 0, 11, 0} na\nRota 15. Não foi, Tia?\rÉ, aí de repente surgiu um {STRVAR_1 0, 11, 0}\ndo nada. Não foi, Kay?\rÉ, e a surpresa foi tão grande que a\ngente fugiu. Não foi, Tia?\rFico pensando, Kay: se a gente tem\nPokémon, devia ter batalhado, né?\rÉ difícil saber quem é quem quando você\nfala com as duas ao telefone?
+
+[10] cf4959fe38
+A gente devia batalhar de novo, só\nnós três.\rEstamos na {STRVAR_1 4, 3, 0}, então\napareça quando puder.
+
+[11] 3d2ac60e69
+A gente não tinha combinado\noutra batalha?\rEstamos esperando na\n{STRVAR_1 4, 3, 0}, não esqueça, tá?
+
+[12] 860a3a1f92
+Já que estamos ao telefone, que tal\num quiz?\r…\rQuem está falando agora?\nA Kay ou a Tia?\r… … … … A resposta certa é…\rA Eleanor, do Fã-Clube Pokémon, que\nestá do lado das gêmeas!
+
+[13] 07af83a4d4
+Ei, a Tia achou uma Pedra Oval.\rA gente dá para você se vier nos\nencontrar na {STRVAR_1 4, 3, 0}.\fEntendeu?
+
+[14] 13f62be61b
+Estamos esperando na\n{STRVAR_1 4, 3, 0}. Vamos lhe dar uma\fPedra Oval…

@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 1c50949afa
+Clair
+
+[1] a15a28b0ec
+Alô? Alô? Alô? Alô? …Acho que a ligação\nestá ruim.\rPode tentar de novo de outro lugar?
+
+[2] f12bc192a6
+Que bom ouvir você. Como vão as coisas?\nEu estou bem.\r
+
+[3] 84bcd22302
+Há Líderes de Ginásio bem mais fortes\nque eu… Então endureça ou volte\fpara casa!
+
+[4] 16c4a688a3
+Aonde quer chegar? Se quer batalhar\ncomigo de novo, tudo bem.\fSexta à noite, é pegar ou largar.\rLigue nesse horário… Talvez eu atenda…
+
+[5] d23de18436
+Ora, ora, você ligou na hora certa!\nQuer batalhar de novo?\rPor mim, pode ser.{YESNO 0}
+
+[6] 96e7bf35fe
+Ha, ha, ha. É ótimo ver que você\ntem coragem.\rEspero você no Dojo de Luta,\nem Saffron!
+
+[7] 61009240a4
+Mas o que é isso? Está zombando\nde mim?!
+
+[8] a3cc53aaa7
+Então você quer batalhar comigo?\rSerá que tem tempo para me enfrentar\ncomo mereço?\rOuvi dizer que você prometeu encontrar\noutras pessoas. Acho que deveria\fhonrar isso primeiro.
+
+[9] 57e8c012a2
+Espero você no Dojo de Luta, em\nSaffron… Não vá amarelar.
+
+[10] 6820e3e5d5
+Sim, aqui é a Clair… Ah, oi. Como vai?\r
+
+[11] 960a7cdfff
+Não esqueça que vamos nos encontrar\nno Dojo de Luta, em Saffron.\fÉ uma promessa que quero ver cumprida…
+
+[12] 9824592fcc
+Esses dias, o pessoal da Rádio veio aqui\nquerendo fazer uma matéria comigo.\rOs meus fãs não vão querer perder!\rAh, não! Eu me confundi! É rádio! Toda\naquela gente ouvindo, e ninguém vai ver\fo meu rosto deslumbrante!\rE a TV? Por que nenhuma equipe de TV\nveio fazer uma matéria comigo?!
+
+[13] 1342f21627
+Ultimamente corre pela cidade o boato\nde que sou o último nome da moda.\rBom, se sou tão estilosa que não param\nde falar de mim, entendo perfeitamente.
+
+[14] 128264a556
+Nossa, você tem uma vida bem corrida,\nnão é? Mais até que a minha, se é que\fisso é possível.\rTenho o trabalho no Ginásio e ainda\npreciso ver o Ancião no santuário dos\fDomadores de Dragões.\rO que acha? Você tem talento. Também\npoderia domar dragões. Não acha?

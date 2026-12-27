@@ -1,0 +1,14 @@
+#! nomes dialogo tela=76
+[0] ~Kenji
+[1] A nossa batalha foi notável!|Desejo algo que me faça lembrar de você!|Quem sabe o seu número de telefone?|O treino não me deixa conversar muito, mas...
+[2] Preciso treinar mais para ser o mais poderoso!
+[3] Se decidir que quer o meu número, venha me procurar.
+[4] O treino dificulta conversar. Mesmo assim, quer anotar o meu número?
+[5] Hoje eu gostaria de agradecer a você, {P}!|Tenho treinado totalmente só... Fiquei feliz por você se importar e ligar...|{P}! Quero que fique com isto!
+[6] A sua força não permite carregar mais nada! Vou guardar isto até você esvaziar a Bolsa!
+[7] Perdão? Se está por perto, eu apreciaria a gentileza de falar cara a cara!
+[8] Você continua na sua jornada? Eu sigo dedicado ao meu treino. Uooooaaarrrgh!
+[9] Mil desculpas, mas não tenho tempo para conversar durante o treino!|Amanhã terei tempo para conversar! Yiiihah!
+[10] Pretendo fazer uma pausa para o almoço, então venha me visitar nessa hora! Aiiiyah!
+[11] Estou fazendo uma pausa na Rota 45! Por que não passa aqui? Podemos batalhar!
+[12] Descansei bem na pausa do almoço. Agora é hora de voltar ao treino! Ooooryaah!

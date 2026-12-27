@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 17e438324e
+Morty
+
+[1] c9b7f9cf88
+Hã? Não ouço você muito bem. A ligação\ndeve estar ruim.\rTente ligar de outro lugar!
+
+[2] f3e135300b
+Alô… O que conta de novo?\nEu estou ótimo.\r
+
+[3] 6069cd8a03
+Há Líderes de Ginásio mais fortes que\neu por aí. Todos esperam para torcer\fpor você!
+
+[4] 53919c650b
+É verdade… Se formos batalhar de novo,\ntem que ser quando eu estiver livre,\fcomo nas noites de terça.\rLigue para mim nesse horário.
+
+[5] 9984113c98
+Hoje estou totalmente livre. Que tal\numa batalha?{YESNO 0}
+
+[6] 4c97e18669
+Muito bem!\rVocê sabe onde fica o Dojo de Luta, em\nSaffron? Vou esperar lá.
+
+[7] 7742514016
+Entendo… Bom, você também tem os\nseus planos.
+
+[8] 6fee088367
+Ei! Antes de me enfrentar de novo,\nnão há mais ninguém com quem você\fprometeu batalhar?
+
+[9] bd93607354
+Estarei no Dojo de Luta, em Saffron.\nPrepare-se e me encontre lá!
+
+[10] 97a53cc6ac
+Aqui é o Morty! Como vai?\r
+
+[11] c5ca021e27
+Ei, a gente não marcou de se encontrar\nno Dojo de Luta, em Saffron?\fEu me lembrei! Você não esqueceu, né?
+
+[12] 691b67c9da
+Os Pokémon lendários Suicune, Entei e\nRaikou… De qual você gosta mais?\rAo contrário do Eusine, não me\ninteresso muito pelo Suicune.\rEntão eu diria o Entei… Mas não dá para\ndeixar o Raikou de fora… Hmm… Acho que\fnão consigo decidir.
+
+[13] 236267f61e
+Sabe, uma vez eu vi o Entei.\nBem de perto. Foi incrível.\rEle me olhou nos olhos. Nunca vou\nesquecer aquele olhar.\rEra como se enxergasse através de mim,\naté o fundo do meu coração…
+
+[14] 21364c3ccb
+Como tem passado?\nAconteceu algo interessante?\rEu sigo na mesma, só com os deveres de\nsempre do Ginásio.\rDesde que você passou por aqui, não\nveio mais nenhum Treinador forte\fde verdade.\rAcho que você é daqueles gênios que a\ngente raramente encontra.\rHa, ha, ha! Não é bajulação!

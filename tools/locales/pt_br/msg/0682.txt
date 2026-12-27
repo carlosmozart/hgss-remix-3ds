@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 8e0ad82765
+Josh
+
+[1] 2ce822633d
+Foi divertido batalhar com você!\nEu adoraria trocar números de\ftelefone. Por favor? Vamos lá,\fvamos trocar números!{YESNO 0}
+
+[2] 46eb16df4c
+Valeu! Vamos batalhar de novo um dia!\rÉ só me ligar quando quiser.
+
+[3] 85c733132c
+Ui!\rQuer dizer que você me acha tão fraco\nque nem conto como oponente?
+
+[4] 529bf3e643
+Eu faria qualquer coisa para ter o\nseu número!\rPor favor, vamos trocar números!{YESNO 0}
+
+[5] fee4c7e22a
+Ah, é. Esta é uma Pedra Brilho.\rTudo bem, sem vergonha! Pode ficar com\nela. Vamos!\r
+
+[6] 2ff4f3b9d2
+Hã? Tem algo estranho na sua voz… Não\nme diga que… você está aqui perto, né?\rSe já chegou tão perto, por que não\nvem falar pessoalmente?
+
+[7] 076d4d6efc
+Continuo peso-pena, como sempre…\rO meu companheiro de todas as horas, o\n{STRVAR_1 0, 10, 0}, está treinando muito!\rOutro dia, ele até nocauteou um\n{STRVAR_1 0, 11, 0} em menos de dois segundos!\rTá, tá, dois segundos é um pouco de\nexagero… Na verdade, foram cinco\fminutos e 37 segundos…
+
+[8] 91703c40cd
+O meu {STRVAR_1 0, 10, 0} ficou bem forte!\rBom, ficou forte, mas um {STRVAR_1 0, 11, 0}\nque ele enfrentava fugiu antes do fim\fda luta…\rA culpa foi do {STRVAR_1 0, 10, 0}, né?\rFoi minha?\rÉ, acho que é uma possibilidade!
+
+[9] ecb4755371
+Mais cedo, eu andava pensando na vida…\rDe repente, um {STRVAR_1 0, 11, 0} pulou na\nminha frente!\rLevei um baita susto, e aí ele fugiu!\rFiquei pensando: eu tinha combinado\numa troca com um amigo, então estava\fjustamente atrás de um {STRVAR_1 0, 11, 0}…\rQue pena…
+
+[10] c3982422a1
+Onde você está agora? Eu estou sempre\nna {STRVAR_1 4, 3, 0}.\rO que acha de batalhar comigo de novo?\nBoa ideia? Vou esperar!
+
+[11] e0fb4bbbca
+Estou esperando na {STRVAR_1 4, 3, 0}.\nNão esqueça!
+
+[12] 75bf390376
+Ah… Ah… Atchim!\rAh… Ah… Ah… Atchim!\rAh, não é nada. É que o meu Pokémon\npássaro começou a bater as asas do\fnada… então tem pó e outras coisas das\fasas voando na minha cara… Ah… Ah…\fAgora o meu nariz está coçando…\rAtchiiiim!
+
+[13] 85700c496c
+Outro dia, o meu Pokémon estava com\numa coisa no bico.\rPensei: “Mas o que é isso?”, e puxei…\nEra uma Pedra Brilho! Fiquei surpreso.\fVocê não ficaria?\r…Mas o que é uma Pedra Brilho?\rNão tenho o que fazer com ela, nem sei\nquanto vale… então vou dar para você!\rEspero você na {STRVAR_1 4, 3, 0}.\nVenha buscar!
+
+[14] ac5c108769
+Você quer uma Pedra Brilho, né? Estou\nna {STRVAR_1 4, 3, 0}. Venha buscar!

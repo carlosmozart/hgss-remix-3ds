@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] d18a761f96
+Falkner
+
+[1] e677dba5e0
+Quem é? Parece que você está\ndebaixo d’água. Esta ligação está\fpéssima. Mesmo.\rLigue de outro lugar, certo?
+
+[2] 7388485d93
+Alô… Certo, agora ouço você. É, estou\nem plena forma.\r
+
+[3] 849120a5d3
+Ainda há Líderes de Ginásio que você\nnão enfrentou? Vá em frente!\fNão perca tempo!
+
+[4] c1b00c6ade
+Vejamos… Costumo estar livre nas\nmanhãs de sábado. Por favor, me ligue\fnesse horário.
+
+[5] 8968794cb9
+Eu estava torcendo por um convite!\nVamos batalhar de novo, certo?{YESNO 0}
+
+[6] adc73e13f8
+Excelente! Que bom ouvir isso.\nMal posso esperar.\rVou aguardar no Dojo de Luta,\nem Saffron!
+
+[7] 01cf417df0
+Claro, claro… Sei que a sua agenda\né cheia…
+
+[8] b66c2c008c
+Preciso dizer uma coisa… Antes de\nbatalharmos de novo, que tal cumprir as\fpromessas que você fez aos outros?
+
+[9] b39f7fabec
+Estou esperando no Dojo de Luta, em\nSaffron! Foi uma promessa!
+
+[10] 0f159e9bcc
+Olá, aqui é o Falkner. Como vai?\r
+
+[11] ef97a6cc14
+Lembra do nosso encontro no Dojo de\nLuta, em Saffron? Você ainda está\fpensando nele, não está?
+
+[12] aa250590e9
+O meu pai me disse uma coisa quando eu\nera criança.\r“Falkner, os Pokémon pássaro não\nvoam só com as asas. Eles cruzam o\fcéu porque é isso que querem, de todo\fo coração.”\rÉ a cara do meu pai.
+
+[13] 4272ee4739
+As plataformas do meu Ginásio estavam\nem mau estado quando você veio, não é?\rTodo ano, fazemos uma faxina completa.\nÉ um desafio.\rMas os Pokémon pássaro nos ajudam,\nentão damos conta.
+
+[14] a5779689f9
+Você já conversou com a Janine, de\nFuchsia, não é?\rEla só sabe falar do pai, sabia?\nNão para nunca.\rRespeitar o pai é bom, mas ter\nconfiança em si é ainda melhor!\rVocê não acredita na sua\nprópria capacidade?

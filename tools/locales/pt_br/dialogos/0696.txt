@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Vance
+[1] Que força a sua! Mas não quero simplesmente ir embora de fininho...|Já sei! Me dá o seu número? Vamos nos encontrar para mais batalhas!
+[2] Não esqueça de vir me ver quando eu desafiar você!
+[3] A amizade de um Ornitólogo não é nada ruim, eu diria...|Não quer pensar melhor?
+[4] Quero enfrentar Treinadores fortes sempre que puder!|Me dá o seu número? Vamos nos encontrar para mais batalhas!
+[5] Você é forte demais, sério!|Valeu por me enfrentar tantas vezes. Aprendi um montão com você.|Já sei! Isto serve como agradecimento!
+[6] Você está por perto, né?|Por que não vem falar pessoalmente?
+[7] O meu {V0, 10, 0} ficou mais forte. Nós decolamos!|A gente vence fácil um {V0, 11, 0}!|...Hã? Você também? Que legal, né? Depois a gente se fala!
+[8] O meu {V0, 10, 0} ficou mais forte. Nós decolamos!|Mas escute só: um {V0, 11, 0} selvagem escapou da gente por pouco. Eu queria Voar atrás dele...|Depois a gente se fala!
+[9] Agora estou na {V4, 3, 0}. Sabe, onde a gente se conheceu?|Quer batalhar? Vou esperar aqui.
+[10,11] Ei, {P}! Rápido, rápido!|{V4, 3, 0}! Venha voando!
+[12] Vou esperar ansioso pela nossa próxima batalha!

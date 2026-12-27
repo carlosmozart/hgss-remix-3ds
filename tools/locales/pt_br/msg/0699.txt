@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 84dd2e3f22
+Kenny
+
+[1] 0f52f439ee
+O mesmo oponente, os mesmos Pokémon,\nmas o resultado da batalha é diferente\ftoda vez!\rEu queria batalhar com você\nde novo. Vamos trocar números\fde telefone!{YESNO 0}
+
+[2] 6c1fb4e66a
+Assim que eu estiver pronto, ligo\npara você!
+
+[3] 6d22b6e217
+Entendi… Bom, por mim tudo bem. Sempre\ntenho a minha montanha!
+
+[4] 6161574694
+Eu queria batalhar com você de\nnovo. Vamos trocar números!{YESNO 0}
+
+[5] 224f1a67ad
+Que estranho… Estou ouvindo a sua voz\ntão bem…\rEspere, você está por perto, né? Vamos\nfalar pessoalmente!
+
+[6] 5435577c6e
+Os Pokémon logo se afeiçoam a nós,\nMontanhistas, que amamos a natureza!\rNão, não é só imaginação minha! Eu\ntenho provas! Sério, o meu {STRVAR_1 0, 10, 0}\fnunca me desobedece!
+
+[7] b0af915920
+Ei, escute só!\rOntem topei com um {STRVAR_1 0, 11, 0}\nselvagem! No meio da natureza!\rClaro que os meus Pokémon estavam em\nplena forma para a batalha. Foi ótimo.\fTudo aconteceu tão naturalmente!\rComo descrever essa sensação\nmaravilhosa… Como pôr em palavras?\fBom, por enquanto, que tal…\rVIVAAAAA!
+
+[8] 08a0dbf567
+Há alguns dias, eu fazia uma trilha\nnas montanhas quando um {STRVAR_1 0, 11, 0}\fselvagem pulou na minha frente.\rEu não estava nem um pouco preparado,\ne ele fugiu.\rDizem que nós, Montanhistas, apostamos\na vida em estar prontos para tudo,\fentão tenho que contar isso como\fum fracasso!
+
+[9] a3f2e0df0b
+A gente precisa batalhar de novo,\nsem falta! É por isso que estamos\fconversando agora!\rAcertei? Espero que sim! Vou esperar\nna {STRVAR_1 4, 3, 0}!
+
+[10] 2af51d0859
+A gente vai batalhar na\n{STRVAR_1 4, 3, 0}, lembre-se. Estou\faqui, esperando no meio da natureza!
+
+[11] c01a489fda
+É verdade… Passo quase o ano inteiro\naqui na montanha…\rBanho?\rNa montanha não tem disso!\rEm vez disso, procuro um rio de água\ncorrente e me lavo nele.\rÉ verdade! Há alguns dias, eu tomava\nbanho no rio, e alguém me confundiu com\fum Nadador♂!

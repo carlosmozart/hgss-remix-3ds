@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Sabrina
+[1] Hã? Não ouço você muito bem. Será a nossa ligação?|Tente ligar de outro lugar.
+[2] Alô... Alguma novidade? Eu estou como sempre.|
+[3] Há Líderes de Ginásio mais fortes que eu, sabia? Assim não dá!
+[4] Acho que tenho um tempo livre aos domingos, perto do meio-dia.|Pode me ligar nesse horário?
+[5] Ah, maravilha! Tenho um tempo livre agora mesmo.|Quer batalhar de novo?
+[6] Eu sabia. É bem a sua cara.|Então vejo você no Dojo de Luta, em Saffron!
+[7] Entendo... Você tem o direito de recusar. Eu não devia ter criado esperanças. Mas ainda é um pouco decepcionante...
+[8] Você tem mesmo tempo para batalhar comigo?|Se combinou algo com outras pessoas, devia cumprir isso primeiro.
+[9] Vou esperar no Dojo de Luta, em Saffron. Não esqueça!
+[10] Sim, aqui é a Sabrina. Como vai?|
+[11] Tenho quase certeza de que marcamos um encontro no Dojo de Luta, em Saffron... Você esqueceu mesmo?
+[12] Vou contar um pouco sobre o treino de um Psíquico.|O poder psíquico é o poder de influenciar as pessoas.|Você fecha os olhos, limpa a mente dos pensamentos em excesso... e olha fixamente para o seu eu adormecido.|É só isso.|O verdadeiro Psíquico não é o que move coisas com a mente.|O segredo é controlar a própria mente.
+[13] Você... Você vai ficar ainda mais forte do que é agora, eu sei...|Vai derrotar todos os Treinadores à sua frente e um dia alcançar a glória radiante...|Eu só queria dizer isso. Até mais!
+[14] Você treina muito bem, com um bom equilíbrio entre inteligência, força e coração.|Mas, acima de tudo, é a força do seu coração que é especial.|O que acha de tentar de verdade, uma vez, estudar para ser Psíquico?|Aposto que, com esforço, você me superaria...

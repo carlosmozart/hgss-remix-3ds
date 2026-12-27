@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Doug
+[1] A gente devia trocar números de telefone, para eu ensinar a você mais sobre as qualidades dos Pokémon do tipo Inseto!
+[2] Pode crer. Valeu! Uma hora eu ligo!
+[3] Não diga uma coisa tão triste...
+[4] Ah, resolveu trocar números de telefone, afinal?
+[5] Ah, aí está você!|Pensei em lhe dar uma Fruta, então fiquei esperando aqui!|Tome!
+[6] Espere, quê?|Se está por perto, esqueça o telefone. Venha falar pessoalmente!
+[7] O meu {V0, 10, 0} está crescendo bem, modéstia à parte!|Outro dia, em uma batalha contra um {V0, 11, 0}, ele o nocauteou antes de eu piscar!|Antes mesmo de eu piscar! Incrível, né?
+[8] Argh, desisto! O meu {V0, 10, 0} ficou bem forte, sabe?|Achei que ele nocautearia fácil um {V0, 11, 0}...|Mas, quando a gente olhou direito, viu que o nível dele era bem alto... Levamos uma surra de tudo que é lado...
+[9] Sabe, mais cedo, na beira da estrada, um {V0, 11, 0} pulou na minha frente!|Eu amo Pokémon, mas... bam! Que susto!|Quer dizer, se vai pular na frente de alguém, devia pelo menos ter a decência de se apresentar antes!
+[10] Sabe, eu queria muito sentar e conversar com você sobre as qualidades dos Pokémon do tipo Inseto!|O que acha? Estou na {V4, 3, 0}. Que tal vir batalhar?
+[11] Vamos batalhar. Faz tempo que a gente não batalha! Estou na {V4, 3, 0}... Não esqueça!
+[12] Sabe, o meu pai era pesquisador e estudava os Pokémon do tipo Inseto.|Desde que eu era pequeno, sempre teve Pokémon do tipo Inseto espalhado pela casa toda.|Foi por isso que comecei a gostar tanto deles.|Já a minha mãe... Bom, ela gritava muito.
+[13] Achei umas Frutas. Já tenho mais do que preciso, então vou lhe dar algumas!|Estou na {V4, 3, 0}. Venha buscar!
+[14] Você quer Frutas, né?|Eu dou algumas se você vier me visitar na {V4, 3, 0}!

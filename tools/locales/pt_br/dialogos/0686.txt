@@ -1,0 +1,14 @@
+#! nomes dialogo tela=76
+[0] ~Hillary
+[1] Eu adoraria fazer mais aulas e revisões de batalha com você...|Já sei! Que tal trocarmos números de telefone?
+[2] Muito bem, espero falar com você de novo. Se surgir algo, ligo com certeza!
+[3] Ei, é para prestar atenção quando a Professora está falando!
+[4] Mudou de ideia sobre trocar números de telefone?
+[5] Sabe, tenho quase certeza de que acabei de ver você de relance...|Se está por perto, não deve falar pelo telefone. Deve vir falar comigo pessoalmente.
+[6] Ei!|Você tirou mais um zero na prova! Não presta atenção em nada do que digo na aula, não é? Acha mesmo que vence um Líder de Ginásio com esse tipo de...|Hã?|Você não é o Travis...|Ai, minha nossa! Mil desculpas!
+[7] Sabe, costumo usar o {V0, 10, 0}.|Não é gostoso batalhar com o seu Pokémon preferido?|Mas fica meio solitário usar sempre o mesmo Pokémon, vez após vez.|Às vezes gosto de passear com os Pokémon que acabei de pegar.|Também pode ser muito divertido, sabia?
+[8] Outro dia, eu estava enfrentando um {V0, 11, 0} na Rota 15. As pessoas pararam para ver e logo juntou uma multidão! Fiquei tão nervosa...|Estou acostumada a falar diante de uma turma de crianças... mas batalha Pokémon é outra coisa.|Não consigo ficar à vontade batalhando na frente de tanta gente!
+[9] Sabe... Isto fica só entre nós, certo?|Outro dia, eu tentava pegar um {V0, 11, 0}.|Eu me enganei, joguei a Poké Bola errada, e o Pokémon fugiu.|Ainda bem que nenhum aluno meu estava vendo. Mesmo assim, que vergonha.
+[10] A propósito, você gostaria de fazer aulas e revisões de batalha Pokémon, não gostaria?|Vamos ter outra batalha Pokémon!|Estou sempre na {V4, 3, 0}. Espero você lá!
+[11] Ei! Lembra que marcou um compromisso comigo?|Combinamos de nos encontrar na {V4, 3, 0} para uma batalha Pokémon, certo? Não esqueça!
+[12] É verdade... Se me perguntarem quem é mais fofo, os meus alunos ou os Pokémon, vai ser difícil decidir.|Pensando bem, para muitas crianças, o primeiro Pokémon é o mais fofo do mundo.|E nada que se diga muda essa opinião.

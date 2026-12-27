@@ -1,0 +1,23 @@
+#! nomes dialogo tela=76
+[0] ~Chad
+[1] Hã? Isso aí é uma Pokédex? Você conhece o Professor Oak?|Hã? Conhece? Que demais!|O meu sonho é ser pesquisador Pokémon, como o Professor Oak.|Por favor, você me dá o seu número de telefone?|A gente devia conversar sobre o Professor Oak.|Com certeza vai ser muito divertido!
+[2] Você ouve o Conversa Pokémon do Professor Oak, né?
+[3] Ah... Eu queria ter a chance de conhecer o Professor Oak...
+[4] Por favor, você me dá o seu número de telefone?|A gente devia conversar sobre o Professor Oak. Vai ser muito divertido!
+[5] Hã? Espere, você não está por perto? Gosta tanto assim de telefone?
+[6] Comecei há pouco a observar {V0, 10, 0} selvagens.|Tenho aprendido muita coisa nova com as minhas observações.|Eu queria logo ser pesquisador Pokémon, como o Professor Oak.|Até mais!
+[7] Ah, sim, faz um tempo consegui nocautear um {V0, 11, 0} selvagem.|Bom, com o tanto que estudo Pokémon todo dia, era inevitável.|Até mais!
+[8] Ah, sim, por pouco não peguei um {V0, 11, 0} selvagem, mas ele fugiu.|Faz tanto tempo que quero observar um {V0, 11, 0}. Puxa...|Até mais!
+[9] Você conhece o Blue?|É neto do Professor Oak e ex-Campeão da Liga Pokémon! Um Treinador Pokémon fora de série!|Até mais!
+[10] O Professor Oak tem uma neta chamada Daisy.|Quando ela está por perto, até o Pokémon mais feroz se acalma.|Até mais!
+[11] Todo mundo anda falando do Professor Elm.|Ele já foi assistente do grande Professor Oak!|Que demais! Que inveja!|Até mais!
+[12] O sonho do Professor Oak é montar uma Pokédex completa.|Que inveja de você, que participa desse projeto...|Até mais!
+[13] Conhece o Kurt, o artesão de Poké Bolas?|Ele e o Professor Oak se conhecem há muito tempo. Acho que gente incrível atrai gente incrível!|Até mais!
+[14] A Liga Pokémon é o grande ponto de encontro de todos os Treinadores que sonham em ser Campeões.|O Professor Oak é conselheiro da sede da Liga Pokémon.|Ele é mesmo um grande homem.|Até mais!
+[15] O Conversa Pokémon do Professor Oak é um programa de rádio popular, né?|Sabia que, no começo, ele ia recusar o programa?|Mas a energia e a insistência da Mary o convenceram. Então temos que agradecer à Mary!|Até mais!
+[16] Há muito tempo, o Professor Oak foi Treinador.|Mas, mais do que batalhar, ele achava interessantes os próprios Pokémon.|Então largou os treinos para se dedicar à pesquisa.|Até mais!
+[17] O Professor Oak tem uma neta chamada Daisy.|Todo dia, ela toma chá por uma hora, a partir das três da tarde.|Eu queria tomar chá com ela e conversar sobre o Professor Oak.|Até mais!
+[18,19] Sabia? O Professor Oak viajou pelo mundo todo quando era jovem.|Nas viagens, deve ter aprendido sobre os Pokémon naturalmente.|Que inveja... Eu também queria viajar e aprender...|Até mais!
+[20] Quer batalhar?|Tenho que batalhar de vez em quando para não enferrujar.|Vou estar na {V4, 3, 0}!
+[21] Você se lembra da nossa batalha?|O lugar é a {V4, 3, 0}. Venha logo, estou esperando.
+[22] Vou estudar tudo sobre Pokémon para o Professor Oak me aceitar como assistente!

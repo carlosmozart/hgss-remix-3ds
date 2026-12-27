@@ -1,0 +1,134 @@
+# Telefone do Pokégear: menus, avisos da tela de baixo e classes da agenda.
+#! nomes dialogo tela=210
+
+[0] 291a0a58df
+Ligar
+
+[1] adc4e96a47
+Organizar
+
+[2] 1a2285d888
+Sair
+
+[3] 768e0c1c69
+Classe
+
+[4] 5e2bef99e7
+Alfabeto
+
+[5] d219c68101
+Lugar
+
+[6] 76cdb95072
+Mover
+
+[7] 1a2285d888
+Sair
+
+[8] 98e1f47db4
+Guardar um pouco de dinheiro
+
+[9] b8124ca2d3
+Não guardar dinheiro
+
+[10] 139b71e1e3
+Avaliar a Pokédex
+
+[11] 1a2285d888
+Sair
+
+[12] a536806814
+Avaliar a Pokédex de Johto
+
+[13] 46de580f93
+Avaliar a Pokédex Nacional
+
+[14] 1a2285d888
+Sair
+
+[15] 46de580f93
+Avaliar a Pokédex Nacional
+
+[16] 1a2285d888
+Sair
+
+[18] 5397e0583f
+Sim
+
+[19] 816c52fd2b
+Não
+
+[20] ef15a54c21
+Escolha o contato.
+
+[21] 9e9c033008
+Escolha para onde mover.
+
+[22] ef5bc3b4ff
+O que você vai fazer?
+
+[23] f77ddcfb92
+Organizar por classe
+
+[24] d17d810593
+Organizar por alfabeto
+
+[25] e01625c56e
+Organizar por lugar
+
+[26] 962a1b68b6
+Organizar à mão
+
+[27] c88063f291
+Terminar de organizar
+
+[28] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[29] 24b5948936
+{STRVAR_1 14, 0, 0}
+
+[30] 93fcbf4c32
+……
+
+[31] 32330f0344
+…… ……
+
+[32] 8912835693
+…… …… ……
+
+[33] c04843c58f
+Clique!
+
+[34] 6f392fd132
+Clique! ……
+
+[35] bb7881ee04
+Clique! …… ……
+
+[36] 265eedb0a7
+Clique! …… …… ……
+
+[37] dab05e42d7
+Este número está fora da área.
+
+[38] 3aceed6d0d
+Professor Pokémon
+
+[39] b83c4a194f
+Amizade de Infância
+
+[40] 5f9b89ce12
+Artesão de Poké Bolas
+
+[41] a1fac20d3f
+Creche Pokémon
+
+[42] 8d66922776
+Radialista
+
+[43] f07646dfee
+Pokémaníaco
+
+[44] 38fb457f8a
+Guarda do Safári

@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 7a9fabbf5f
+Pryce
+
+[1] 5c0ad1bb33
+O quê? Não ouço você muito bem. Creio\nque a ligação está ruim.\rBem, se tem algo a me dizer, vá para\noutro lugar e tente ligar de novo.
+
+[2] e378453f3f
+Alô… Ah, olá, como vai?\nEu vou bem, obrigado.\r
+
+[3] 4e84b4ffa1
+Sabe, há Líderes de Ginásio mais\nfortes que eu por aí. Você deveria\fenfrentá-los. Não creio que perderia.
+
+[4] 6f8331439d
+Costumo acordar bem cedo… Se vamos\nbatalhar, a manhã é a minha melhor\fhora… Que tal me ligar na segunda\fde manhã?
+
+[5] b8714b00eb
+Oh, que hora perfeita!\nEu já começava a me entediar… Quer\fbatalhar de novo?{YESNO 0}
+
+[6] 9d807774ae
+A honestidade é uma virtude.\rEntão nos encontramos no Dojo de Luta,\nem Saffron, certo?
+
+[7] cdf8493add
+Entendo. Bem, se tem que ser assim…\rSe mudar de ideia, me ligue.\rLembre-se: estou livre nas manhãs\nde segunda.
+
+[8] ed5618957b
+Hmm. Você tem mesmo tempo para me\nenfrentar agora?\rSe tem planos com outras pessoas,\ndeveria cuidar deles primeiro,\fnão acha?
+
+[9] a21c398f5a
+Muito bem, vejo você no Dojo de Luta,\nem Saffron. Não vou me atrasar.\fNão se preocupe!
+
+[10] 3cdda457f3
+Sim, aqui é o Pryce. Como vai?\r
+
+[11] 11b5e09d25
+Marcamos uma batalha no Dojo de Luta,\nem Saffron. Você não esqueceu, não é?\fEstou lá à sua espera.
+
+[12] 1e8e81d992
+Como um dos meus filhos…\rNão.\rVocê está mais para um dos meus netos…\rÉ tão grande a diferença de idade entre\nmim e os Treinadores que me derrotam\fhoje em dia…\rMas o curioso é que, quando perco, não\nme sinto decepcionado.\rSó me sinto feliz.\rFeliz por Treinadores tão talentosos\nterem vindo me ver.\r…Eu só queria contar isso a alguém, por\nisso liguei.\rÉ só isso.
+
+[13] 06465909cb
+Sabe por que me chamam de Treinador do\ninverno? Lembra que o meu segundo nome\fé “Willow”, o salgueiro?\rO salgueiro parece murchar no frio do\ninverno. Mas, na verdade, brota em\fdezenas de novos ramos.\rO meu estilo de luta tem essa\nmesma força…\rEstá escrito em livros antigos.\nVocê deveria procurar um dia.
+
+[14] 232792c34d
+Isso me lembra: você deteve a perfídia\nda Equipe Rocket, não foi?\rHunf… É um feito louvável e um dever à\naltura de quem conseguiu me derrotar.\rCreio que ainda tenho várias coisas a\naprender com você.\rEspero ansioso por isso.

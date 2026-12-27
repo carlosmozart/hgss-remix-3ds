@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] f8a9289d92
+Tanner
+
+[1] 6c56a1a954
+Ei, que tal trocar números de\ntelefone antes de comer?{YESNO 0}
+
+[2] 2fd612f545
+O meu Pokégear está sempre à mão,\nentão, se você ligar, atendo rapidinho!\n
+
+[3] d0d7ab4457
+Não se preocupe!\rEu sou um Escoteiro muito gente boa…
+
+[4] 8921f83b35
+Resolveu trocar números\ncomigo, afinal?{YESNO 0}
+
+[5] 13667b7e25
+Isso! Ei, aí está você!\rGuardei isto só para você. Sem\nvergonha, pode pegar. É um presente!\r
+
+[6] 9ba4fe70dd
+Hm? Ah, você está logo ali?\rSe está tão perto, para que\ntelefonar? Hunf!
+
+[7] 5fcfcd2580
+Sabe, não tem nada de errado em encher\no Pokémon de carinho e deixá-lo morar\fna sua casa.\rMas eu prefiro sair para acampar com\no meu companheiro de todas as horas,\fo {STRVAR_1 0, 10, 0}. É por isso que ele é\ftão forte!\rIsso me lembra: outro dia nocauteamos\num {STRVAR_1 0, 11, 0} selvagem, pimba! Assim\fmesmo. Você devia ter visto…
+
+[8] 249b41f314
+Sobre treinar os seus Pokémon só para\npegar Pokémon selvagens mais fortes…\rNão é uma boa ideia sair jogando\nPoké Bolas por aí, tentando pegar\fqualquer coisa.\rÉ preciso criar um laço forte com os\nseus Pokémon.\rA minha relação com o {STRVAR_1 0, 10, 0} é um\nexemplo perfeito.\r…Bom, digo isso, mas outro dia um\n{STRVAR_1 0, 11, 0} selvagem escapou da gente\fpor pouco.\rPor mais que eu não queira pensar\nnisso, a ideia não sai da cabeça…
+
+[9] b6415cedc0
+Escute só! Mais cedo, encontramos um\n{STRVAR_1 0, 11, 0} selvagem!\rEle pulou na nossa frente quando a\ngente voltava do acampamento!\fQue surpresa!\rAcho que isso mostra que não se deve\nbaixar a guarda na natureza!
+
+[10] 2476e30bad
+Eu estava me preparando para cozinhar\ne comecei a pensar em você.\rAntes de eu sentar para comer, quer\nbatalhar de novo?\rEstou na {STRVAR_1 4, 3, 0}, então\ntraga os seus melhores Pokémon!
+
+[11] 03796db550
+Hã? O que está havendo?\nVocê se perdeu, por acaso?\rCalma… Estou bem no meio da\n{STRVAR_1 4, 3, 0}, então vai ser fácil\fme achar!
+
+[12] a1ea1eddf1
+Sabe a diferença entre fazer piquenique\ne acampar?\rÉ a música, claro!\rNo piquenique, a gente canta uma\nmusiquinha alegre e animada enquanto\fanda por morros e campos.\rNo acampamento, a gente canta baixinho\nmúsicas tristes, de dor e saudade,\fsentado olhando para a fogueira.\rQuê? Não acredita?\rEntão a gente devia acampar um dia e\nsentar em volta do fogo para ver que\ftipo de melodia dá vontade de cantar!
+
+[13] 874650e3e7
+Outro dia, eu cavava um buraco\npara a fogueira do jantar e achei um\fitem diferente!\rParece que o nome disto é Pedra Solar.\rVou dar para você. Estou esperando\nna {STRVAR_1 4, 3, 0}!
+
+[14] 94c7a84a28
+Ainda estou com a Pedra Solar que\nprometi a você!\rEstou esperando na {STRVAR_1 4, 3, 0},\nentão venha buscar assim que puder!

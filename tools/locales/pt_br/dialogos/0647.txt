@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Blue
+[1] Quê... Não dá para entender o que você diz! Esta ligação está péssima!|Ligue de um lugar melhor, tá?
+[2] Alô... Tanto faz... Não se preocupe comigo. Aqui está tudo ótimo!|
+[3] Ainda tem Líder de Ginásio que você não enfrentou? Mexa-se! Mostre iniciativa!
+[4] Se não for domingo à noite, não estou livre. Ligue nesse horário ou esqueça!
+[5] Eu estava mesmo procurando o que fazer! Quer batalhar comigo de novo?
+[6] Que seja! Não vou perder para você de novo, entendeu?|Espero você no Dojo de Luta, em Saffron.
+[7] Que seja. Parece que você também vive sem tempo.
+[8] Quê...? Ah, qual é... Você já não marcou com gente demais?
+[9] Estou esperando no Dojo de Luta, em Saffron. Vamos, mostre um pouco de iniciativa!
+[10] Aqui é o Blue.|
+[11] Lembra que a gente marcou uma batalha no Dojo de Luta, em Saffron? Quê...! Você esqueceu mesmo? Anda, não tenho o dia todo!
+[12] Quando olho para os Pokémon, tenho uma sensação estranha. Você também?|Tem os redondos, os quadrados, os que voam, os que nadam, os que pegam fogo, os que congelam, os brilhantes, os sombrios... São tantos tipos, e todos são Pokémon.|Quer dizer, com as pessoas é igual: não existe um tipo só...|Mas, quando a gente pensa nisso, é meio estranho.
+[13] Enfim, você é demais mesmo.|Viajar por conta própria, visitar cada Ginásio que aparece e vencer todos...|Bom, por conta própria, não... Os Pokémon estão com você!
+[14] Cara, um tal de Red me derrubou em um piscar de olhos.|Faz tempo que não o vejo... Onde será que ele está, e o que anda fazendo...|Pensando bem, você lembra um pouco o Red. É, lembra, sim.|Só... Só um pouquinho. Tanto faz...

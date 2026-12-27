@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Tanner
+[1] Ei, que tal trocar números de telefone antes de comer?
+[2] O meu Pokégear está sempre à mão, então, se você ligar, atendo rapidinho!
+[3] Não se preocupe!|Eu sou um Escoteiro muito gente boa...
+[4] Resolveu trocar números comigo, afinal?
+[5] Isso! Ei, aí está você!|Guardei isto só para você. Sem vergonha, pode pegar. É um presente!
+[6] Hm? Ah, você está logo ali?|Se está tão perto, para que telefonar? Hunf!
+[7] Sabe, não tem nada de errado em encher o Pokémon de carinho e deixá-lo morar na sua casa.|Mas eu prefiro sair para acampar com o meu companheiro de todas as horas, o {V0, 10, 0}. É por isso que ele é tão forte!|Isso me lembra: outro dia nocauteamos um {V0, 11, 0} selvagem, pimba! Assim mesmo. Você devia ter visto...
+[8] Sobre treinar os seus Pokémon só para pegar Pokémon selvagens mais fortes...|Não é uma boa ideia sair jogando Poké Bolas por aí, tentando pegar qualquer coisa.|É preciso criar um laço forte com os seus Pokémon.|A minha relação com o {V0, 10, 0} é um exemplo perfeito.|...Bom, digo isso, mas outro dia um {V0, 11, 0} selvagem escapou da gente por pouco.|Por mais que eu não queira pensar nisso, a ideia não sai da cabeça...
+[9] Escute só! Mais cedo, encontramos um {V0, 11, 0} selvagem!|Ele pulou na nossa frente quando a gente voltava do acampamento! Que surpresa!|Acho que isso mostra que não se deve baixar a guarda na natureza!
+[10] Eu estava me preparando para cozinhar e comecei a pensar em você.|Antes de eu sentar para comer, quer batalhar de novo?|Estou na {V4, 3, 0}, então traga os seus melhores Pokémon!
+[11] Hã? O que está havendo? Você se perdeu, por acaso?|Calma... Estou bem no meio da {V4, 3, 0}, então vai ser fácil me achar!
+[12] Sabe a diferença entre fazer piquenique e acampar?|É a música, claro!|No piquenique, a gente canta uma musiquinha alegre e animada enquanto anda por morros e campos.|No acampamento, a gente canta baixinho músicas tristes, de dor e saudade, sentado olhando para a fogueira.|Quê? Não acredita?|Então a gente devia acampar um dia e sentar em volta do fogo para ver que tipo de melodia dá vontade de cantar!
+[13] Outro dia, eu cavava um buraco para a fogueira do jantar e achei um item diferente!|Parece que o nome disto é Pedra Solar.|Vou dar para você. Estou esperando na {V4, 3, 0}!
+[14] Ainda estou com a Pedra Solar que prometi a você!|Estou esperando na {V4, 3, 0}, então venha buscar assim que puder!

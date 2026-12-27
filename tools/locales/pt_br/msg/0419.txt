@@ -1,0 +1,52 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+
+[0] 897f28d31e
+Patrulha de Busca Pokémon
+
+[1] 7de19cb6ad
+Narrador
+
+[2] c122054660
+O que a nossa equipe destemida\npresenciou?\nÉ a Patrulha de Busca Pokémon!
+
+[3] 6f897dab1f
+O Canal de Variedades é um baú do\ntesouro cheio de risos e lágrimas!
+
+[4] 418f71c46c
+No fim do dia, os esforços da patrulha\nforam em vão.\nEla teve que deixar a funda e escura\nCaverna Union.\n“Se ao menos a gente tivesse o Clarão!”,\nchorou o líder.\nNão perca a emocionante conclusão\ndo especial “A Caverna Mergulhada\nnas Trevas”!
+
+[5] 5ff49bcebe
+No fim do dia, os esforços da patrulha\nforam em vão.\nNão conseguimos achar nenhum UNOWN…\nNão perca a emocionante conclusão\ndo especial “Decifrando o Enigma\ndos UNOWN!”
+
+[6] 6575df2e2a
+O líder da patrulha olhou para o céu de\nJohto e gritou uma promessa.\n“Não vamos falhar de novo!”\nA voz se misturou aos tristes gritos dos\nSLOWPOKE, que ecoavam sem parar…\nUaaah… Uaaaaah…\nNão perca a emocionante conclusão\ndo especial “A Sombra que Sequestrou\nos SLOWPOKE!”
+
+[7] e943f51aa1
+A floresta era escura e sombria.\nOuvíamos as folhas secas estalando sob\nos nossos pés.\n“Líder, aqui não tem saída!”\n“Calma, vamos voltar pelo\nmesmo caminho.”\n“Cadê a saída?”\n“Vamos, a gente consegue!”\n“Vamos logo para casa…”\n“Cadê a sua coragem?\nPare de choramingar!”\n“Líder, nas suas costas…”\n“O quê?!”\n“Nas suas costas tem um Pokémon do\ntipo Inseto…”\n“Aaaaah!”\nNão perca a emocionante conclusão\ndo especial “A Grande Estratégia da\nFloresta Ilex!”
+
+[8] 77a7b85348
+O líder da patrulha olhou para o Lago da\nFúria e murmurou baixinho:\n“Não há chuva que não passe.”\nSegurando firme a Vara de Pescar\npartida em duas, ele voltou para\no quartel-general.\nNão perca a emocionante conclusão do\nespecial “Olhem! Um Gyarados Vermelho!”
+
+[9] c3fa98fe53
+O interior da caverna era coberto por um\ngelo grosso, igual a um congelador.\n“Aaaatchiiiim!”\nA patrulha tremia de frio e se juntou\nem volta da PONYTA em chamas para\nse aquecer.\nAssim, conseguiu vencer o frio…\nNão perca a emocionante conclusão\ndo especial “A Saída Gelada da Trilha\nde Gelo!”
+
+[10] 24b98d9940
+Em alto-mar, a patrulha tentava decifrar\no enigma, mas os seus pensamentos eram\nlevados pelo som das ondas em volta das\nIlhas Redemoinho.\nA sombra de um Pokémon enorme\nse agitava no mar violento, cheio\nde redemoinhos…\nNão perca a emocionante conclusão\ndo especial “A Lenda que Sumiu\nno Redemoinho!”
+
+[11] 60803d4467
+A floresta era mais clara do que se\nesperava. E havia tantos Treinadores lá.\n“Ei, um Caça-insetos!”\n“O quê?”\n“Ele nos desafiou para uma batalha!”\n“Então aceite o desafio!”\n“Mas a gente não tem nenhum Pokémon…”\n“Seu cabeça-oca!”\nNão perca a emocionante conclusão\ndo especial “A Patrulha da\nFloresta Viridian!”
+
+[12] 7a9456680e
+Disseram que havia Pokémon aqui, mas\nainda não vimos nenhum.\nViemos até o Monte da Lua, uma patrulha\nem busca de Pokémon.\nEstamos esperando há um bom tempo, e o\ndia de ver um Pokémon ainda não chegou…\nQuando veremos um? Que tipo de Pokémon\nvirá ao Monte da Lua?\nNão perca a emocionante conclusão do\nespecial “Boatos do Monte da Lua!”
+
+[13] d2493c1ae0
+Os membros da Patrulha de Busca\nPokémon andam de Bicicleta pela Rota\n17, cantando.\nPela cara deles, parecem relaxados,\npedalando à vontade.\nMas, na verdade, procuram os Pokémon\nda rota.\nNão perca a emocionante conclusão do\nespecial “A Pedalada da Ilusão!”
+
+[14] fa6f30d607
+A patrulha se perdeu!\nNeste mundo estranho, o que era\nem cima virou embaixo, e a esquerda\nvirou direita!\nDe repente, bem diante dos olhos da\npatrulha confusa, ele aparece!\nGIRATINA!\nHá pouquíssimos relatos de encontros\ncom este Pokémon.\nEle quase nunca aparece.\nMas, comparado aos poucos registros\nque existem, este GIRATINA tem uma\naparência diferente…\nNão perca a emocionante conclusão do\nespecial “O Estranho GIRATINA!”
+
+[15] 1028c0d87d
+A patrulha partiu em uma longa expedição\nà região de Sinnoh.\nO gigantesco Monte Coronet se ergue até\no céu, no meio de Sinnoh…\nDentro dele se estende um complexo\nsistema de cavernas…\nAlguns membros da patrulha as\natravessaram a duras penas, só para\nchegar a uma ponte quebrada.\nEles acharam que eram ruínas antigas.\nHavia uma sensação estranha no ar…\nNão perca a emocionante conclusão do\nespecial “Achamos! O Espaço da Ilusão!”
+
+[16] 20529c4324
+A patrulha estava no limite das\nforças quando chegou a Cerulean\npara descansar.\n“Olhem, que pôr do sol lindo…”\n“Líder! Olhe ali!”\nAlguém apontava para uma\ncaverna suspeita!\nA patrulha foi explorar e achou uma\nestranha sombra que tremulava…\nNão perca a emocionante conclusão do\nespecial “A Verdadeira Forma do Dono\nda Caverna!”

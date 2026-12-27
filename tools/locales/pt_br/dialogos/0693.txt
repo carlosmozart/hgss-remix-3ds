@@ -1,0 +1,15 @@
+#! nomes dialogo tela=76
+[0] ~Derek
+[1] Ei, vamos fazer amizade! Acho que ninguém que gosta de Pokémon pode ser má pessoa.|Vamos conversar sobre PIKACHU, SLOWPOKE, TENTACRUEL e um monte de outros Pokémon. Vai ser divertido! O que acha?|Me dá o seu número de telefone?
+[2] Pode deixar! Se surgir qualquer coisa sobre Pokémon, eu ligo!
+[3] Você... Aposto que nem gosta de Pokémon...
+[4] Vamos conversar sobre Pokémon! Me dá o seu número de telefone?
+[5] Eu estava procurando você! Olhe, está vendo? É isto aqui!|Tenho certeza de que os seus Pokémon também vão amar o meu presente!
+[6] O que foi? Espere, você está perto de mim, não está?|Eu percebo.|Como? Porque você emana uma aura de carinho por Pokémon!|Se está por perto, venha falar de Pokémon comigo pessoalmente!
+[7] Ei, escute só. O meu {V0, 10, 0} abre um sorrisão quando aperto a bochecha dele.|Mas ele nunca sorri assim para mais ninguém. Devo ser especial.|Ah, e agora mesmo o meu PIKACHU venceu um {V0, 11, 0} selvagem! Um {V0, 11, 0} selvagem, estou falando!|É, incrível, né?|O meu PIKACHU é demais!|O meu PIKACHU é o maior! A gente se fala.
+[8] Ei, escute só. O meu {V0, 10, 0} abre um sorrisão quando aperto a bochecha dele.|Mas ele nunca sorri assim para mais ninguém. Devo ser especial.|Ah, e agora há pouco vi um {V0, 11, 0} selvagem. Mas ele não era muito fofo, então deixei para lá...|Pokémon tem que ser fofo. Senão, não tem graça.|A gente se fala.
+[9] Como estão os seus Pokémon?|Vamos nos encontrar e nos gabar dos nossos Pokémon!
+[10] Quero lhe dar uma Pepita.|O meu PIKACHU adora.|Tenho certeza de que os seus Pokémon também vão adorar!
+[11] O que houve? Estou esperando na {V4, 3, 0}. Venha buscar isto quando quiser.
+[12] Você lembrou? O Concurso de Captura de Insetos é hoje.|Você vai, né?|Acho que vou participar com o PIKACHU, para mostrar como ele é fofo.
+[13] Hoje tem Concurso de Captura de Insetos no Parque Nacional.|Você vai, {P}? Ainda estou decidindo.

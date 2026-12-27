@@ -1,0 +1,37 @@
+#! nomes dialogo tela=76
+
+[0] 97aeff69ab
+Ralph
+
+[1] 84b72c3fe9
+Os jovens não pescam mais?\rPosso ensinar você a pescar\nbem, se quiser trocar números de\ftelefone comigo?{YESNO 0}
+
+[2] 8a99a5a98d
+Que ótimo! Fico feliz de ter feito uma\namizade mais jovem!
+
+[3] 8276a527d0
+Ah…\rNem os meus próprios filhos me dão o\nnúmero deles…\rAcho que os jovens de hoje são\nassim mesmo.
+
+[4] 1325a86e00
+Hm? Ah, então você quer a minha\namizade, afinal?!{YESNO 0}
+
+[5] 48c0b9ae3a
+Se está por perto, vamos falar cara\na cara!
+
+[6] 990ba00c6b
+Tenho passado mais tempo com o meu\n{STRVAR_1 0, 10, 0} do que com os meus filhos. É\fmeio triste, na verdade.\rLigue para a sua mãe de vez em quando\ntambém, viu?
+
+[7] be895d1366
+Acabei de vencer um {STRVAR_1 0, 11, 0}\nselvagem. Contei para o meu filho,\fmas ele riu e disse que faria o mesmo\ffácil, fácil.\rRapaz, como ele ficou metido…\rLigue para a sua mãe de vez em quando\ntambém, viu?
+
+[8] 6d7ef4347d
+Ontem um {STRVAR_1 0, 11, 0} selvagem escapou\nde mim na frente do meu filho.\fFiquei para baixo, até ele dividir as\fPoké Bolas dele comigo.\rHa, ha, isso alegrou o meu dia!\rLigue para a sua mãe de vez em quando\ntambém, viu?
+
+[9] 54ebce0b3b
+O que me diz de uma batalha comigo?\nÓtimo, você topou!\rPara alguém tão jovem, você é bem\nagradável. {STRVAR_1 4, 3, 0} é\fo lugar!
+
+[10] 2e5c592973
+E aí, onde você está? Estou esperando\nvocê aparecer na {STRVAR_1 4, 3, 0}.\rNão se deve fazer os mais\nvelhos esperarem!
+
+[11] 2271e38f11
+Oi, como vai?\rEu estou uma maravilha, é claro!\rMas, quando digo “uma maravilha”, estou\nfalando da pesca? Estou falando dos\fPokémon? Qual dos dois?\rHa, ha, ha! Os dois, é claro!

@@ -1,0 +1,40 @@
+#! nomes radio largura=222 maxlinhas=60 codigos=1340
+
+[0] 7e2c960a8b
+Música Pokémon
+
+[1] 41126fc032
+Ben
+
+[2] cba4c01f07
+Ben: Aqui é o seu DJ Ben, com o Canal de\nMúsica Pokémon!
+
+[3] acfcd7e3ca
+Hoje é um domingo alegre!\nEste ótimo álbum tem músicas famosas que\nsempre me trazem boas lembranças do meu\nmelhor amigo!
+
+[4] d2f115c0eb
+Hoje é segunda, e você sabe o que isso\nquer dizer, né?\nÉ hora de acordar os seus Pokémon com\numa marcha!
+
+[5] 0db816add0
+Hoje é terça!\nHora de pôr os seus Pokémon para dormir\ncom uma suave canção de ninar Pokémon!
+
+[6] f574d43984
+Hoje é quarta, e você sabe o que isso\nquer dizer, né?\nÉ hora de acordar os seus Pokémon com\numa marcha!
+
+[7] beba323977
+Hoje é quinta!\nHora de pôr os seus Pokémon para dormir\ncom uma suave canção de ninar Pokémon!
+
+[8] 907b8a1caf
+Hoje é sexta, e você sabe o que isso\nquer dizer, né?\nÉ hora de acordar os seus Pokémon com\numa marcha!
+
+[9] f1df310bb6
+Hoje é sábado!\nHora de pôr os seus Pokémon para dormir\ncom uma suave canção de ninar Pokémon!
+
+[10] 7a1c14b6ee
+A Música Pokémon de quarta é o Som\nde Hoenn, com um gostinho da região\nde Hoenn!\nA música de Hoenn pode atrair um monte\nde Pokémon até você!
+
+[11] b8e0b99009
+A Música Pokémon de quinta é o Som de\nSinnoh, com o clima da região de Sinnoh!\nA música de Sinnoh, o som da grande\nterra do norte, pode atrair um monte de\nPokémon até você!
+
+[12] a4a393289c
+Hoje é domingo, e você sabe o que isso\nquer dizer, né?\nÉ hora de acordar os seus Pokémon com\numa marcha!

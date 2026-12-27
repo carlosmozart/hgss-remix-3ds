@@ -1,0 +1,479 @@
+# 0662 (Ethan) e 0663 (Lyra) são quase iguais: ao mudar um, veja o outro.
+#! nomes dialogo
+
+[0] 2f8f37e09f
+Ethan
+
+[1] fca3b04040
+Ethan: Esqueci completamente! Vamos\ntrocar números de telefone!
+
+[2] dda15fa69f
+Ethan: Ligue quando quiser!\nA gente pode trocar informações\fsobre Pokémon!
+
+[3] 3abe7ad4a1
+O que foi, {STRVAR_1 3, 0, 0}?\rMesmo você estando pertinho, pelo\ntelefone parece longe. Se gritar,\ftalvez pareça mais perto!
+
+[4] 3f3cc72565
+Ah, {STRVAR_1 3, 0, 0}? Bom dia!\r
+
+[5] a8d59ac0d2
+Ah, {STRVAR_1 3, 0, 0}! Como vai?\r
+
+[6] a995f6e7ee
+{STRVAR_1 3, 0, 0}? Boa noite!\r
+
+[7] e0bd856a94
+Alô? Aqui é o Ethan… Bom dia!\r
+
+[8] 47a1fdcca1
+Alô? Aqui é o Ethan… Como vai?\r
+
+[9] 707a037551
+Alô? Aqui é o Ethan… Boa noite!\r
+
+[10] d67b606c2c
+Sabe, um Pokémon trombou com o\nmeu pai, e agora ele está com dor\fnas costas.\rParece que o Pokémon achou que era\nsó brincadeira…\rBom, não foi nada grave, ainda bem.\rA gente se fala depois!
+
+[11] d149eabadc
+Sempre que o MARILL se irrita, ele pula\nna água.\rOutro dia, pulou na banheira e espalhou\nágua para todo lado!\rBom, depois a gente conversa mais\nsobre Pokémon!
+
+[12] 74eacfa983
+Que ajuda o Centro Pokémon curar os\nnossos Pokémon de graça, né?\rQuando chego a uma cidade, a primeira\ncoisa que faço é procurar o Centro\fPokémon mais próximo.\rContinue assim, {STRVAR_1 3, 0, 0}!
+
+[13] b75336fa55
+Outro dia, levei um BULBASAUR para\npassear na Rota 1!\rParecia que ele estava adorando!
+
+[14] a192d4091d
+Sabe, eu queria saber como seria\npassear com um CHARMANDER pela Rota 2…\rOuvi dizer que os CHARMANDER gostam\nmuito de lá.
+
+[15] f47304b618
+Sabe, ouvi dizer que quem leva um\nSQUIRTLE para passear na Rota 3\fcostuma levar um tombo!
+
+[16] aa3a392dc9
+Por falar nisso… o Monte da Lua fica na\nRota 4, né?\rSe bem me lembro, os CLEFAIRY adoram o\nMonte da Lua!
+
+[17] aadbe09633
+Sabia que tem um Dojo de Luta em\nSaffron? Os Pokémon que estavam comigo\fficaram muito surpresos!
+
+[18] 97dae9697b
+Sabe, fui ao porto de Vermilion. Todos\nos meus Pokémon se divertiram muito a\fbordo do S.S. Aqua!
+
+[19] 593de7c855
+Sabe, levei um PORYGON para passear\nem Celadon… e ouvi um som estranho,\ftipo “Jijiji…”.\fParecia que ele tentava falar!
+
+[20] faccb79a56
+Sabe aquele homem chamado Sr.\nPsíquico, em Saffron?\rO que será que acontece se a gente\nlevar Pokémon do tipo Psíquico até lá?
+
+[21] 27e7a0d51d
+Ei, você já foi ao Túnel de Pedra?\rSe levar um ONIX, ele fica tão feliz!
+
+[22] 008276a582
+Ei, se um dia você puder ir à Usina de\nForça, leve um PIKACHU.\rÉ muito divertido!
+
+[23] ec47ce6c2b
+Ei, sabe a Caverna DIGLETT, perto da\nRota 11?\rE qual Pokémon levar para lá… Bom, acho\nque nem preciso dizer!
+
+[24] cce39f9245
+Onde você está agora? Na Rota 12?\rEntendi… Ah! Você devia visitar a Casa\nPokémon, em Lavender!
+
+[25] 9abf3607cd
+Onde você está agora? Na Rota 13?\rNão é ali que o caminho vira meio que\num labirinto?\rDeve ser por isso que os Pokémon de lá\nsempre parecem meio perdidos.
+
+[26] 8177eabc65
+Então você está pela Rota 14\nagora, né?\rTem um moinho enorme por ali, é muito\nbonito, não é?
+
+[27] 33ea4649af
+Onde você está agora? Na Rota 15?\rQue tal passar na casa do Diretor do\nPal Park, em Fuchsia?\rLá tem tantos AIPOM! É divertido!
+
+[28] 83fad062e9
+Você está na Rota 16 agora? Então está\nbem perto da Ciclovia, né?\rÉ tão gostoso correr com os Pokémon…\nmas claro que ali seria meio perigoso!
+
+[29] f61a9479e2
+Você está na Rota 17 agora? Quer dizer\nque… está na Ciclovia!\rÉ tão gostoso correr com os Pokémon…\nmas claro que ali seria meio perigoso!
+
+[30] 792b51a89c
+Você está na Rota 18 agora? Então está\nbem perto da Ciclovia, né?\rÉ tão gostoso correr com os Pokémon…\nmas claro que ali seria meio perigoso!
+
+[31] c4bb09ad26
+Sabe, sempre que passo pela Rota 19,\ndá vontade de brincar na água com os\fmeus Pokémon. Você também? Acho que\fseria tão divertido…
+
+[32] 982027d305
+Pensando bem… perto da água, os\nPokémon do tipo Fogo não parecem muito\fcontentes… Entendo como se sentem!
+
+[33] fb3207a2bb
+Sentar na Rota 21 com os seus Pokémon\ne ver o pôr do sol na praia…\fO que você acha? Para mim é estranho,\fporque parece mais programa de casal!
+
+[34] 72c6d16a0e
+Sabe, a Rota 22 é o caminho para a Liga\nPokémon, então aposto que os seus\fPokémon ficam bem nervosos ali, né?
+
+[35] a3ab75ee13
+Sabe, a ponte da Rota 24 é chamada de\n“Ponte da Pepita”.\rNão é o nome oficial, mas parece que\nmuita gente chama assim.\rA luz do sol reflete na água, então ali\né meio ofuscante…
+
+[36] 85a5664494
+Sabe, acho que a maioria dos Pokémon\nnunca viu a própria cara.\rSe você levá-los a uma poça da Rota 25\ne mostrar o reflexo deles, o que será\fque vão pensar…
+
+[37] 4109e78120
+Sabe, a Rota 26 tem tanta beleza\nnatural que deve ser um lugar\fmaravilhoso para os Pokémon.\rMas também é o caminho para a\nLiga Pokémon, então eles devem\fficar ansiosos.
+
+[38] 35ba68a6f5
+Sabe, ouvi dizer que às vezes os\nPokémon encontram coisas pela Rota 27.\rAcho uma boa ideia levar o Pokémon que\ntem mais amizade com você.
+
+[39] 65524a23a8
+A Rota 28 é a que leva ao Monte\nPrata, né?\rCom certeza os seus Pokémon também\nficam um pouco preocupados ali.
+
+[40] 9848f3615e
+Ah, é mesmo. Que tal levar um CHIKORITA\ncom você à Rota 29?\rAposto que ele vai se divertir muito!
+
+[41] b3ec180393
+Ah, é mesmo. Que tal levar um TOTODILE\ncom você à Rota 30?\rAposto que ele vai se divertir muito!
+
+[42] 962c03ce5f
+Sabe, aposto que seria muito\ninteressante levar um CYNDAQUIL com\fvocê à Rota 31!\rOuvi dizer que os CYNDAQUIL gostam\nmuito de lá!
+
+[43] 631658e527
+Ei, dá para achar UNOWN nas Ruínas\nde Alph, né? O que será que acontece\fse você já tiver um e passear com ele\fpelas ruínas?
+
+[44] 9b31ec92a2
+Sabe, está sempre chovendo na Rota 33.\nNão para nunca!\rDias de chuva me deixam meio para\nbaixo, mas sei que tem Pokémon que\fadora chuva!\r…Como o TOTODILE!
+
+[45] 7f053d465c
+Sabe, dizem que os FARFETCH’D têm um\nfascínio estranho pela Floresta Ilex.\fQuando estão lá, é como se nem ouvissem\fa gente.\rAcho que um dia vou levar um FARFETCH’D\npara ver com os meus próprios olhos.
+
+[46] 10c2b4130f
+Ei, sabia? Quando os Pokémon vão ao\nPokéathlon, ficam muito animados,\fpegando fogo!\rAcho que logo vou levar os meus\nPokémon lá também!
+
+[47] 7b451a7822
+Sabia que acontece uma coisa muito\ninteressante se você levar um\fSUDOWOODO à Rota 36?\rInteressante como? Bom, você vai ter\nque experimentar para ver!
+
+[48] ded1147e46
+Ei, você conheceu as gêmeas da\nRota 37?\rElas são tão fofas, e os Pokémon delas\nfazem o maior sucesso.
+
+[49] 08370fa65e
+Outro dia levei um TAUROS à Fazenda\nMoomoo. Foi um alvoroço tão grande que\feu não sabia o que fazer!
+
+[50] ff91245baf
+Sabe, você devia levar um MILTANK à\nRota 39.\rEle vai fazer tantos amigos por lá. Vai\nser muito divertido!
+
+[51] 94a38c7847
+Um dia você devia levar um POLIWAG à\nRota 40 para ver o que acontece!\rVai ver uma coisa interessante.\nIsso é certo!
+
+[52] 64bacb1533
+Sabe, os Pokémon do tipo Água amam\no mar…\rSó de ver os seus Pokémon se\ndivertindo, felizes da vida, você também\ffica feliz!
+
+[53] ba503f358a
+Está tudo bem? Sabe, a Rota 42 é\num caminho de montanha. Se levar um\fPokémon do tipo Pedra por ali, aposto\fque ele vai gostar.
+
+[54] b36410ddd2
+Sabe, se quiser ver um MAGIKARP todo\nanimado, leve-o ao Lago da Fúria e veja\fo que acontece!
+
+[55] 8e8457c283
+Agora você está… na Rota 44!\rAcertei? Isso aí!\rFaz bastante frio por aí, né?\nTenho pena dos Pokémon que sofrem com\fo frio…\rMas aposto que os do tipo Gelo se\nsentem em casa!
+
+[56] 8aeca836c0
+Sabe, tem aquele rio cheio de curvas\nperto da Rota 45.\fÉ um caminho divertido.\rFui lá outro dia, e os meus Pokémon se\ninteressaram muito pelo rio.\fNão paravam de olhar para ele.
+
+[57] cc335884d7
+Ei, sabe como tem muito mato alto na\nRota 46? Então, os Pokémon que estão\fcom você também ficam preocupados, sem\fsaber quando um Pokémon selvagem vai\fpular dali!
+
+[58] a7a49f1cc7
+Sabe, a Rota 47 tem uma vista natural\ntão bonita!\r…Aliás, já ouviu falar do DITTO?\rOs DITTO ficam cheios de energia perto\nda Rota 47. É meio estranho…
+
+[59] b96b91fed6
+Ei… Sabe aquele penhasco bem alto\nperto da Rota 48?\rQuando a gente anda por ali, os Pokémon\nque estão junto ficam com muito medo…\rEu? Eu… sempre tremo de medo!
+
+[60] 64190cecb1
+Onde você está agora? Pallet… Então\nestá perto da casa do Professor Oak!\rO Professor gosta muito de Pokémon.\rUm dia você devia levar um Pokémon ao\nLaboratório dele!
+
+[61] ca21be9c04
+Onde você está agora? Viridian? É aí\nque fica a Casa dos Treinadores, né?\rQuando os Pokémon vão lá, ficam\npegando fogo, sabia?
+
+[62] f4dcfe5bf2
+E aí, onde você está agora? Viridian?\nAh, você está em Pewter!\rEm Pewter tem um museu, né?\rDá para levar os Pokémon junto e fazer\num passeio divertido!
+
+[63] 9a3d519775
+E aí, onde você está agora?\nEm Cerulean, é?\rEntão… você conheceu a Líder do Ginásio\nde Cerulean, a Misty?\rAh, nada, não. Só curiosidade.
+
+[64] f2bf311f82
+Onde você está agora? Em Lavender? Foi\nbem longe, hein?\rNessa cidade tem um lugar chamado Casa\ndas Lembranças, onde ficam túmulos\fde Pokémon.\rQuem treina Pokémon devia ir lá pelo\nmenos uma vez, por respeito.
+
+[65] 810d6f61bf
+Onde você está agora? Em Vermilion?\rÉ aí que fica o Fã-Clube Pokémon, se\nbem me lembro!\rSe você tiver um BAYLEEF, leve-o lá\npara dar um oi!
+
+[66] 14d3141888
+E aí, onde você está agora?\nEm Celadon? Entendi…\rIsso me lembra: uma vez levei um\nTANGELA comigo a Celadon. Ele ficou tão\ffeliz… e aconteceu uma coisa!\rExperimente também e veja o\nque acontece!
+
+[67] 19d9577e25
+E aí, onde você está agora? Em Fuchsia?\nVocê aparece em cada lugar, hein?\rIsso me lembra: ouvi dizer que os\nTAUROS ficam muito agitados em Fuchsia!\rPor que será… Não entendo bem. Mas\naposto que seria interessante levar um\fpara ver o que acontece!
+
+[68] 3b0a8c8eee
+E aí, onde você está agora?\nEm Cinnabar? Foi bem longe, hein?\rVocê e os seus Pokémon olhando o\nmar, em uma cidade que foi soterrada\fpela lava…\rParece até a cena final de um filme!
+
+[69] 7e946da1ec
+Sabe, quando alguém que eu conheço foi\nao Planalto Índigo, os Pokémon ficaram\ftão animados que bufavam alto!
+
+[70] 78e8f64c95
+E aí, onde você está agora?\nAh, em Saffron?\rÉ aí que fica a casa da Imitadora, né?\rVocê devia levar um MIME JR. lá e ver o\nque acontece.\rAposto que é interessante!
+
+[71] c7f3536b81
+Onde você está agora? O que está\nfazendo em New Bark?\rVoltou para casa? Você devia mostrar\nos seus Pokémon para a sua mãe. Aposto\fque ela ficaria feliz!
+
+[72] 0c0fd6324b
+Onde você está? Em Cherrygrove?\nNão é aí que tem aquele caminho cheio de\fcurvas, uma maravilha?\rÉ tão gostoso correr com os Pokémon\npela praia, ouvindo o som das ondas!
+
+[73] edccfffd0f
+Onde você está? Em Violet?\nSe está em Violet, então… está perto da\fTorre Sprout!\rLeve um BELLSPROUT quando for lá! Ouvi\ndizer que eles dançam!\rSerá que é verdade…? Experimente e me\nconte, tá?
+
+[74] b93ec61eb8
+E aí, por onde você anda agora?\rEstá em… Cianwood!\rNão? Está em Azalea?\rO Ginásio de Azalea é demais, né?\nJá andou no SPINARAK?\rO que será que acontece se alguém\nlevar um SPINARAK de verdade\fàquele Ginásio?\rAcho que seria interessante!
+
+[75] eaea0902de
+E aí, onde você está agora?\rDeixe eu adivinhar… Cianwood!\rIsso! Acertei! Já que está em\nCianwood, tente passear com um KRABBY.\rComo é? Bom, experimente e veja você!
+
+[76] 6f4ed99dec
+E aí, onde você está agora?\nEm Goldenrod?\rSabe, se você olhar bem o Ginásio daí,\nele tem a forma de um CLEFAIRY.\rÉ verdade! Você devia levar um\nCLEFAIRY lá!\rAposto que, aconteça o que acontecer,\nvai ser a coisa mais fofa!
+
+[77] 981f8fb53a
+Sabe, quando falam de Olivine, eu só\npenso no Farol do porto!\rVocê devia levar um AMPHAROS lá e\nver o que acontece! Aposto que vai\fser brilhante…
+
+[78] f007b6726a
+E aí, onde você está agora?\nEm Ecruteak?\rVocê devia levar um PICHU ao Teatro de\nDança de Ecruteak!\rÉ um lugar tão maravilhoso. Sempre que\nestou lá, dá vontade de dançar!
+
+[79] ee3b5492a3
+Isso me lembra… você já pegou algum\nPokémon do tipo Gelo?\rEles adoram brincar no gelo. Parece que\nse divertem tanto!
+
+[80] e3d1e5708e
+Sabe, se for ao Lago da Fúria, vai ver\nquanta energia um MAGIKARP pode ter!\rSe tiver um MAGIKARP, leve-o lá e\nveja você!
+
+[81] e3e5665ec4
+Sabe, em Blackthorn tem alguém que faz\nos Pokémon esquecerem golpes. Quando\fisso acontece, eles não esquecem só\fo golpe: quase esquecem que estão\fsegurando um item.\rBom, na verdade eles não esquecem o\nitem, então não precisa se preocupar!
+
+[82] 4e29a3902a
+Sabe, nunca fui ao Monte Prata.\rAposto que é um lugar que deixa até os\nPokémon bem nervosos.
+
+[83] c66f27bd49
+E aí, onde você está agora?\nAh, no Parque Nacional! Também gosto\fmuito daí.\rPode ser só impressão minha, mas\nacho que os Pokémon do tipo Inseto\ftambém gostam!
+
+[84] 3bbd45dd09
+Então você está nas Ruínas de Alph?\rÉ aí que dá para achar UNOWN, né?\nJá pegou algum?\rSabe, se tiver um UNOWN, leve-o até aí.
+
+[85] 8570fa0f97
+E aí, onde você está agora? Na Zona\nde Safári?\rÉ meio longe para ir a pé, mas vale muito\na pena. Tem tantos Pokémon diferentes!
+
+[86] 261514326e
+Sabe, se um dia puder ir à Rota 1, leve\num BULBASAUR com você!\rEle vai se divertir tanto!
+
+[87] 71e8ca4184
+Sabe, se for para a Rota 2, leve um\nCHARMANDER com você…\rOuvi dizer que os CHARMANDER gostam\nmuito de lá.
+
+[88] 2b0a3892ed
+Ei, você já foi à Rota 3?\rOuvi dizer que quem leva um SQUIRTLE\npara lá costuma levar um tombo!
+
+[89] 03b4dfd0a9
+Sabe, o Monte da Lua fica na Rota 4.\rOuvi dizer que os CLEFAIRY adoram o\nMonte da Lua!
+
+[90] dba2c3ebc5
+Sabia que tem um Dojo de Luta\nem Saffron?\rÉ um lugar só para batalhas.\nTodos os Pokémon que estavam comigo\fficaram surpresos!
+
+[91] 97dae9697b
+Sabe, fui ao porto de Vermilion. Todos\nos meus Pokémon se divertiram muito a\fbordo do S.S. Aqua!
+
+[92] e9a3658f0a
+Você já foi a Celadon?\rSabe, levei um PORYGON para passear lá…\ne ouvi um som estranho, tipo “Jijiji…”.\fParecia que ele tentava falar!
+
+[93] faccb79a56
+Sabe aquele homem chamado Sr.\nPsíquico, em Saffron?\rO que será que acontece se a gente\nlevar Pokémon do tipo Psíquico até lá?
+
+[94] 1ec33fa0fb
+Ei, se um dia puder ir ao Túnel de\nPedra, leve um ONIX com você.\rEle fica tão feliz lá!
+
+[95] bb82c7ee46
+Ei, você já foi à Usina de Força?\rVocê devia levar um PIKACHU lá.\nÉ tão divertido!
+
+[96] 3168d76caf
+Você já foi à Caverna DIGLETT?\rE qual Pokémon levar para lá… Bom, acho\nque nem preciso dizer!
+
+[97] 0306c6b021
+Tem uma Casa Pokémon em Lavender.\nVocê devia levar os seus Pokémon lá.\fAcho que eles iam gostar.
+
+[98] 816da79569
+Ei, a Rota 13 é aquela que é meio que um\nlabirinto, né?\rDeve ser por isso que os Pokémon de lá\nsempre parecem meio perdidos.
+
+[99] c687e08318
+Ei, se ainda não foi à Rota 14, você\nprecisa ir lá ver!\rTem um moinho enorme por ali.\nÉ simplesmente impressionante…
+
+[100] 67cf300e98
+Você já foi à casa do Diretor do Pal\nPark, em Fuchsia?\rLá tem tantos AIPOM! É incrível!
+
+[101] 2d43bfdfaa
+Você já teve a chance de ir à Ciclovia?\rÉ tão gostoso correr com os Pokémon…\nmas claro que ali seria meio perigoso!
+
+[102] 2d43bfdfaa
+Você já teve a chance de ir à Ciclovia?\rÉ tão gostoso correr com os Pokémon…\nmas claro que ali seria meio perigoso!
+
+[103] 2d43bfdfaa
+Você já teve a chance de ir à Ciclovia?\rÉ tão gostoso correr com os Pokémon…\nmas claro que ali seria meio perigoso!
+
+[104] 2f9c73d8ca
+É tão gostoso brincar com os Pokémon à\nbeira da água!\rSe bem me lembro, dá para ver o mar da\nRota 19…
+
+[105] 982027d305
+Pensando bem… perto da água, os\nPokémon do tipo Fogo não parecem muito\fcontentes… Entendo como se sentem!
+
+[106] a4e10a5d1f
+Sabe, se for para a Rota 21, tenho\numa sugestão.\rVocê podia sentar com os seus Pokémon\ne ver o pôr do sol na praia…\rO que acha…? É mais programa de\ncasal, né?
+
+[107] 02dbbf2bb2
+A Rota 22 é o caminho para a Liga\nPokémon, né?\rAposto que os seus Pokémon ficam bem\nnervosos ali, hein?
+
+[108] 2dc3001f04
+Sabe, tem uma ponte bem grande na Rota\n24 chamada “Ponte da Pepita”.\rNão é o nome oficial, mas parece que\nmuita gente chama assim.\rA luz do sol reflete na água, então ali\né meio ofuscante…
+
+[109] bd751b7526
+Ei, sabe aquela poça grande da Rota 25?\nAcho que a maioria dos Pokémon nunca\fviu a própria cara.\rO que será que pensariam se vissem o\nreflexo deles naquela poça…
+
+[110] 5ddc0ee347
+Sabe, a Rota 26 tem tanta beleza\nnatural que deve ser um lugar\fmaravilhoso para os Pokémon.\rMas também é o caminho para a\nLiga Pokémon, então eles devem\fficar ansiosos.
+
+[111] 35ba68a6f5
+Sabe, ouvi dizer que às vezes os\nPokémon encontram coisas pela Rota 27.\rAcho uma boa ideia levar o Pokémon que\ntem mais amizade com você.
+
+[112] a6e51dccc7
+A Rota 28 é a que leva ao Monte\nPrata, certo?\rOs seus Pokémon devem se fazer de\nvalentes, mas aposto que ficam um\fpouco preocupados…
+
+[113] b1268317c8
+O que acha de levar um CHIKORITA com\nvocê à Rota 29?\rAposto que ele vai se divertir muito!
+
+[114] 55e037ede2
+O que acha de levar um TOTODILE com\nvocê à Rota 30?\rAposto que ele vai se divertir muito!
+
+[115] d475af0542
+O que acha de levar um CYNDAQUIL com\nvocê à Rota 31?\rAposto que ele vai se divertir muito!
+
+[116] bcb9895942
+Me contaram que dá para achar um\nPokémon chamado UNOWN nas Ruínas\fde Alph.\rSe for verdade… será que alguma coisa\nmuda se você já tiver um UNOWN e\flevá-lo com você às Ruínas de Alph…?
+
+[117] 9b31ec92a2
+Sabe, está sempre chovendo na Rota 33.\nNão para nunca!\rDias de chuva me deixam meio para\nbaixo, mas sei que tem Pokémon que\fadora chuva!\r…Como o TOTODILE!
+
+[118] 7f053d465c
+Sabe, dizem que os FARFETCH’D têm um\nfascínio estranho pela Floresta Ilex.\fQuando estão lá, é como se nem ouvissem\fa gente.\rAcho que um dia vou levar um FARFETCH’D\npara ver com os meus próprios olhos.
+
+[119] e53bf6ee05
+Ei, já ouviu falar do Pokéathlon?\nQuando os Pokémon vão lá, ficam\ftão animados!\rAcho que um dia vou levar os meus\nPokémon lá também!
+
+[120] 7b451a7822
+Sabia que acontece uma coisa muito\ninteressante se você levar um\fSUDOWOODO à Rota 36?\rInteressante como? Bom, você vai ter\nque experimentar para ver!
+
+[121] ded1147e46
+Ei, você conheceu as gêmeas da\nRota 37?\rElas são tão fofas, e os Pokémon delas\nfazem o maior sucesso.
+
+[122] 390d9b44ab
+Outro dia levei um TAUROS à Fazenda\nMoomoo, na Rota 39. Foi um alvoroço tão\fgrande que eu não sabia o que fazer!
+
+[123] faca44823d
+Sabe, se for à Rota 39, leve um MILTANK\ncom você.\rEle vai fazer tantos amigos por lá, vai\nser muito divertido!
+
+[124] 686df14433
+Sabe, se for para a Rota 40, leve\num POLIWAG com você e veja o\fque acontece!\rVai ver uma coisa interessante.\nIsso é certo!
+
+[125] a30bdfb8a2
+Outro dia fui me divertir na Rota 41.\nSabe, os Pokémon do tipo Água amam\fo mar…\rSó de ver os seus Pokémon felizes, se\ndivertindo, você também fica feliz!
+
+[126] eb784eea2d
+Sabe, a Rota 42 é um caminho de\nmontanha. Se levar um Pokémon do\ftipo Pedra por ali, aposto que ele\fvai gostar.
+
+[127] b36410ddd2
+Sabe, se quiser ver um MAGIKARP todo\nanimado, leve-o ao Lago da Fúria e veja\fo que acontece!
+
+[128] 64604dafe5
+Por falar na Rota 44, que lugar frio!\nTenho pena dos Pokémon que sofrem com\fo frio…\rMas aposto que os do tipo Gelo se\nsentem em casa!
+
+[129] 8aeca836c0
+Sabe, tem aquele rio cheio de curvas\nperto da Rota 45.\fÉ um caminho divertido.\rFui lá outro dia, e os meus Pokémon se\ninteressaram muito pelo rio.\fNão paravam de olhar para ele.
+
+[130] cc335884d7
+Ei, sabe como tem muito mato alto na\nRota 46? Então, os Pokémon que estão\fcom você também ficam preocupados, sem\fsaber quando um Pokémon selvagem vai\fpular dali!
+
+[131] d08a78f672
+Você já foi à Rota 47? A vista natural\nde lá é tão bonita!\r…Aliás, já ouviu falar do DITTO?\rOs DITTO ficam cheios de energia perto\nda Rota 47. É meio estranho…
+
+[132] db1293f9e0
+Sabe aquele penhasco bem alto perto da\nRota 47?\rQuando a gente anda por ali, os Pokémon\nque estão junto ficam com muito medo…\rEu? Eu… sempre tremo de medo!
+
+[133] f2f8b1a0b3
+O Professor Oak, de Pallet, gosta muito\nde Pokémon.\rUm dia você devia levar um Pokémon ao\nLaboratório dele!
+
+[134] 92716fbfd9
+Tem uma Casa dos Treinadores em\nViridian. Sabia?\rQuando os Pokémon vão lá, ficam\npegando fogo!
+
+[135] 53c3c21ff2
+Em Pewter tem um museu, né?\rDá para levar os Pokémon junto e fazer\num passeio divertido!
+
+[136] 77e8fc53bb
+Então… você conheceu a Líder do Ginásio\nde Cerulean, a Misty?\rAh, nada, não. Só curiosidade.
+
+[137] efed1a07bc
+Em Lavender tem um lugar chamado Casa\ndas Lembranças, onde ficam túmulos\fde Pokémon.\rQuem treina Pokémon devia ir lá pelo\nmenos uma vez, por respeito.
+
+[138] e4c0a571e2
+É em Vermilion que fica o Fã-Clube\nPokémon, se bem me lembro!\rSe você tiver um BAYLEEF, leve-o lá\npara dar um oi!
+
+[139] 53a64079f3
+Sabe, uma vez levei um TANGELA comigo\nao Ginásio de Celadon. Ele ficou tão\ffeliz, e aconteceu uma coisa!\rExperimente também e veja o\nque acontece!\n
+
+[140] 5b07573138
+Sabe, ouvi dizer que os TAUROS ficam\nmuito agitados em Fuchsia!\rPor que será… Não entendo bem. Mas\naposto que seria interessante levar um\fpara ver o que acontece!
+
+[141] ef97a93c66
+Você e os seus Pokémon em Cinnabar,\nolhando o mar, em uma cidade que foi\fsoterrada pela lava…\rParece até a cena final de um filme!
+
+[142] 4286b0887d
+Sabe, o Planalto Índigo fica bem perto\nda Liga Pokémon. Os seus Pokémon devem\fsoltar uns gritos para criar coragem!
+
+[143] 373320349e
+É em Saffron que fica a casa da\nImitadora, né?\rVocê devia levar um MIME JR. lá e ver o\nque acontece.\rAposto que é interessante!
+
+[144] c9a2c58257
+Se voltar para casa, em New Bark,\nmostre os seus Pokémon para a sua mãe.\fAposto que ela ficaria feliz!
+
+[145] 8e2baeb1c6
+Gosto muito daquele caminho cheio de\ncurvas de Cherrygrove.\rÉ tão gostoso correr com os Pokémon\npela praia, ouvindo o som das ondas!
+
+[146] 43e71fdca8
+Se você está em Violet, está perto da\nTorre Sprout!\rLeve um BELLSPROUT quando for lá! Ouvi\ndizer que eles dançam!\rSerá que é verdade…? Experimente e me\nconte, tá?
+
+[147] 9a83190009
+O Ginásio de Azalea é demais, não acha?\rJá andou no SPINARAK?\rO que será que acontece se alguém\nlevar um SPINARAK de verdade\fàquele Ginásio?\rAcho que seria interessante!
+
+[148] 499aed1325
+Se for a Cianwood, tente levar um\nKRABBY com você.\rComo é? Bom, experimente e veja você!
+
+[149] a34bcc8d53
+Sabia que, se você olhar bem o Ginásio\nde Goldenrod, ele tem a forma de\fum CLEFAIRY?\rÉ verdade! Você devia levar um\nCLEFAIRY lá!\rAposto que, aconteça o que acontecer,\nvai ser a coisa mais fofa!
+
+[150] 90c22f3b10
+Quando falam de Olivine, eu só penso no\nFarol do porto!\rVocê devia levar um AMPHAROS lá e\nver o que acontece! Aposto que vai\fser brilhante…
+
+[151] b123b83818
+Se você tiver um PICHU, leve-o ao\nTeatro de Dança de Ecruteak!\rÉ um lugar tão maravilhoso. Sempre que\nestou lá, dá vontade de dançar!
+
+[152] ee3b5492a3
+Isso me lembra… você já pegou algum\nPokémon do tipo Gelo?\rEles adoram brincar no gelo. Parece que\nse divertem tanto!
+
+[153] f37b0524b3
+Sabe, se for ao Lago da Fúria, vai ver\nquanta energia um MAGIKARP pode ter!
+
+[154] a9fd81538f
+Em Blackthorn tem alguém que faz os\nPokémon esquecerem golpes.\fMas, quando isso acontece, eles não\fesquecem só o golpe: esquecem também\fque estavam segurando um item.\rBom, isso parece bem improvável, então\nnão precisa se preocupar!
+
+[155] e09dd1a942
+Já ouviu falar de um lugar chamado\nMonte Prata?\rAinda não fui lá.\rAposto que é um lugar que deixa até os\nPokémon bem nervosos.
+
+[156] 916a99b810
+Sabia que tem um grande Concurso de\nCaptura de Insetos no Parque Nacional?\rÉ por isso que há tantos Pokémon do\ntipo Inseto por lá. Se você levasse os\fseus, aposto que eles iam adorar!
+
+[157] b9c6f91ef2
+Me contaram que dá para achar um\nPokémon chamado UNOWN nas Ruínas\fde Alph.\rSe for verdade… será que alguma coisa\nmuda se você já tiver um UNOWN e\flevá-lo com você às Ruínas de Alph…?
+
+[158] 2e18079d51
+A Zona de Safári é meio longe para ir a\npé, mas vale muito a pena. Tem tantos\fPokémon diferentes!

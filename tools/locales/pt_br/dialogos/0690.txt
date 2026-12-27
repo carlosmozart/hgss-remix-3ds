@@ -1,0 +1,13 @@
+#! nomes dialogo tela=76
+[0] ~Beverly
+[1] O seu Pokémon é uma gracinha! Você ama Pokémon, assim como eu!|Quer trocar números de telefone? Vamos conversar! Vai ser tão divertido!
+[2] Para falar a verdade, eu quero um MARILL. Mas vou me virando com o meu fofo SNUBBULL.|Ah! Brincadeira! Brincadeira, SNUBBULL! Você é o Pokémon mais fofo de todos, de verdade!
+[3] Ah... Que decepção...
+[4] Os Pokémon que estão com você são umas gracinhas!|A gente devia mesmo trocar números de telefone, não acha?
+[5] Ah, desculpe a demora, {P}. Tome, isto é para você.
+[6] Vejamos... Você está no Parque Nacional, não está?|Então devia vir falar comigo pessoalmente, não acha?
+[7] Arrumei o meu {V0, 10, 0}, e ele ficou ainda mais fofo do que antes!|Outro dia, encontrei por acaso um SNUBBULL selvagem.|O meu SNUBBULL, garanto, era muito mais fofo que o selvagem.|Pode esperar a minha ligação.
+[8] Arrumei o meu {V0, 10, 0}, e ele ficou ainda mais fofo do que antes!|Outro dia, vi por acaso um MARILL selvagem. Ou foi o que pensei.|Olhando de perto, era um {V0, 11, 0}. Fiquei bem aborrecida.|Pode esperar a minha ligação.
+[9] O meu marido arranjou umas Pepitas.|Se quiser, pode ficar com uma, como agradecimento pela sua ajuda.|Vou estar no {V4, 3, 0}. Por favor, venha me ver quando puder.
+[10] Como? Ah, a Pepita?|Tudo bem! Não precisa ter pressa. Venha me ver no {V4, 3, 0} quando puder.
+[11] Os seus Pokémon estão em plena forma? Vamos conversar de novo sobre Pokémon.

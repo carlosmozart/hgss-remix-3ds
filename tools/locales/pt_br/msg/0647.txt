@@ -1,0 +1,46 @@
+#! nomes dialogo tela=76
+
+[0] 7d44bc449c
+Blue
+
+[1] 4486c877f0
+Quê… Não dá para entender o que você\ndiz! Esta ligação está péssima!\rLigue de um lugar melhor, tá?
+
+[2] a2701dddcc
+Alô… Tanto faz… Não se preocupe\ncomigo. Aqui está tudo ótimo!\r
+
+[3] 62d4b64bba
+Ainda tem Líder de Ginásio que você não\nenfrentou? Mexa-se! Mostre iniciativa!
+
+[4] 170a833d71
+Se não for domingo à noite, não estou\nlivre. Ligue nesse horário ou esqueça!
+
+[5] 0a28a9d34b
+Eu estava mesmo procurando o\nque fazer! Quer batalhar comigo\fde novo?{YESNO 0}
+
+[6] bac47932b2
+Que seja! Não vou perder para você de\nnovo, entendeu?\rEspero você no Dojo de Luta,\nem Saffron.
+
+[7] a096092afb
+Que seja. Parece que você também vive\nsem tempo.
+
+[8] c88e9f78b0
+Quê…? Ah, qual é… Você já não marcou\ncom gente demais?
+
+[9] cd823ee69b
+Estou esperando no Dojo de Luta,\nem Saffron. Vamos, mostre um pouco\fde iniciativa!
+
+[10] 44c0a72b3c
+Aqui é o Blue.\r
+
+[11] 0e3851b0a7
+Lembra que a gente marcou uma batalha\nno Dojo de Luta, em Saffron? Quê…!\fVocê esqueceu mesmo? Anda, não tenho\fo dia todo!
+
+[12] 0a538dcfc2
+Quando olho para os Pokémon, tenho uma\nsensação estranha. Você também?\rTem os redondos, os quadrados, os\nque voam, os que nadam, os que pegam\ffogo, os que congelam, os brilhantes,\fos sombrios… São tantos tipos, e todos\fsão Pokémon.\rQuer dizer, com as pessoas é igual: não\nexiste um tipo só…\rMas, quando a gente pensa nisso, é\nmeio estranho.
+
+[13] 6b053c2f57
+Enfim, você é demais mesmo.\rViajar por conta própria, visitar cada\nGinásio que aparece e vencer todos…\rBom, por conta própria, não…\nOs Pokémon estão com você!
+
+[14] 556ca4bf16
+Cara, um tal de Red me derrubou em um\npiscar de olhos.\rFaz tempo que não o vejo… Onde será\nque ele está, e o que anda fazendo…\rPensando bem, você lembra um pouco o\nRed. É, lembra, sim.\rSó… Só um pouquinho. Tanto faz…

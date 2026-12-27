@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Rob
+[1] Vamos trocar números de telefone?
+[2] Ligue quando quiser batalhar!
+[3] Eu estava pensando em lhe dar o que achasse por aqui...
+[4] Quer trocar números de telefone, afinal?
+[5] Ah, aí está você!|Vou lhe dar esta Fruta que o meu Pokémon achou. Aqui está!
+[6] Tenho que dizer que é meio estranho falar ao telefone com você aqui do lado.
+[7] O meu {V0, 10, 0} está sempre treinando!|Ele não perde para nenhum {V0, 11, 0}!
+[8] Ei! Psiu! Escute! Um {V0, 11, 0} que encontrei agora há pouco simplesmente fugiu!|Que decepção! E eu queria tanto pegá-lo!
+[9] Você já pegou algum {V0, 11, 0}? Dá sempre para achar por aqui.
+[10] Quer batalhar com os Pokémon que eu treinei?|Estamos na {V4, 3, 0}, então dê um grito quando estiver por perto!
+[11] Onde você está agora? Perto da {V4, 3, 0}? Não me diga que esqueceu que a gente ia batalhar!
+[12] Andando pela floresta atrás de Pokémon, cortei o dedo em uma folha!|Sangrou um pouco, mas estou bem.
+[13] O meu Pokémon achou a Fruta de que ele mais gosta!|Estamos na {V4, 3, 0}, se você quiser!
+[14] É... A gente quer muito lhe dar esta Fruta... Estamos na {V4, 3, 0}, venha buscar, por favor!

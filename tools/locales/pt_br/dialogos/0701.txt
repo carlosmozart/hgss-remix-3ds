@@ -1,0 +1,16 @@
+#! nomes dialogo tela=76
+[0] ~Reese
+[1] Hoje eu não estava no meu melhor dia, só isso!|A gente devia trocar números de telefone, aí dá para batalhar de novo!
+[2] Da próxima vez, vou estar muito mais forte, prometo!
+[3] Vai só vencer e sair correndo? Que golpe baixo!
+[4] Hoje eu não estava no meu melhor dia, só isso!|A gente devia trocar números de telefone, aí dá para batalhar de novo!
+[5] Veio buscar a Pedra Crepúsculo? É esta aqui...|Nada de vergonha! Isto está ficando meio sem graça, então pegue logo!
+[6] Ei, ei... Eu dou tanto medo assim?|Você sabe que eu sei que você está na Ciclovia, né?|Se veio até aqui, podia pelo menos falar pessoalmente!
+[7] Bua, ha, ha, ha! O meu {V0, 10, 0} ficou tão mais forte. Você ficaria de queixo caído!|Outro dia, a gente derrubou um {V0, 11, 0} em cheio... BUM! Assim mesmo!|Agora nada assusta a gente... desde que o nível seja baixo!
+[8] O meu {V0, 10, 0} ficou bem mais forte, mas mesmo assim deixamos um {V0, 11, 0} selvagem fugir!|Quê, acha que ele escapou da gente? Nada disso! A gente DEIXOU ele fugir!
+[9] Outro dia, achamos um {V0, 11, 0} selvagem na beira da estrada!|Ele pulou do nada, e o susto foi tão grande que eu caí!|Se me machuquei?|Não, caí em cima do meu Pokémon, e ele amorteceu a queda!
+[10] Uau... Nem acredito em como estou fortão agora.|Vou mostrar os meus golpes na {V4, 3, 0}, então venha levar uma surra! Vou esperar!
+[11] Qual é?! Você não disse que vinha aqui aprender uma lição?!|Vamos! Estou esperando na {V4, 3, 0}, então venha logo!
+[12] Depois que a minha gangue de Motoqueiros apareceu na Ciclovia, o clima azedou...|Pelo menos, é o que andam dizendo.|Mas a gente não faz mal a ninguém!|Só desafia Treinadores fortes para batalhas Pokémon, só isso!|Gente como você, por exemplo!
+[13] Eu estava rodando no meio da noite e achei um negócio chamado Pedra Crepúsculo!|Você parece ter muito futuro, então quero lhe dar a pedra.|Se quiser, vou esperar na {V4, 3, 0}.
+[14] Sabe, tive um trabalhão para guardar esta Pedra Crepúsculo para você, e você nem quer!|Estou na {V4, 3, 0}, então venha quando quiser. Não... Venha agora!
