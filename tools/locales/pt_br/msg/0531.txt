@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] 6b259ee286
+Sabrina: Eu sabia que você viria…\rHá três anos, tive uma visão da sua\nchegada. Você quer a minha Insígnia.\rNão gosto de batalhar, mas, como Líder\nde Ginásio, é meu dever dar Insígnias a\fquem prova o seu valor.\rJá que é o que você deseja, vou\nmostrar os meus poderes psíquicos!\r
+
+[1] 262058091b
+Sabrina: O seu poder… Ele vai muito além\ndo que previ…\rTalvez não seja possível prever por\ncompleto o que o futuro reserva…\rCerto, você venceu. A Insígnia do\nPântano é sua.\r
+
+[2] 04bc0478bd
+{STRVAR_1 3, 0, 0} recebeu a Insígnia\ndo Pântano!
+
+[3] d380486b62
+Sabrina: Não consegui prever direito o\nseu poder. Isso quer dizer que ele está\falém da minha capacidade psíquica.\rVocê merece isto.\nAceite esta MT também!\r
+
+[4] 4209d106ea
+Sabrina: Ela contém Troca de\nHabilidade! O golpe troca as Habilidades\fdo usuário e do alvo.\rVocê vai ser uma lenda celebrada e\nquerida da Liga!
+
+[5] 78994a908e
+Sabrina: O amor pelos seus Pokémon\nesmagou a minha capacidade psíquica…\rAcho que a capacidade de amar também é\numa espécie de poder psíquico…
+
+[6] 0c0ee3d889
+E aí, futura lenda!\rCom a sua habilidade, nem preciso\ndizer como lidar com Pokémon do tipo\fPsíquico, né?\rEspero grandes coisas de você!\rBoa sorte!
+
+[7] 514c703166
+Mais uma batalha fantástica!
+
+[8] c6972705f1
+Ginásio Pokémon de Saffron
+
+[9] 54c66e0cc1
+Ginásio Pokémon de Saffron\rLíder: Sabrina\nQuem já venceu: {STRVAR_1 3, 0, 0}

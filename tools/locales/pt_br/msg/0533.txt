@@ -1,0 +1,109 @@
+#! nomes dialogo
+
+[0] 57480bbd50
+Olá!\rO Rei do Karatê, mestre do Dojo de\nLuta, está em uma caverna de Johto\fpara treinar mais.
+
+[1] 33a4e69b8b
+Olá!\rOs Líderes de Ginásio podem usar o Dojo\nenquanto o Rei do Karatê está fora.\rSe você registrar os telefones deles,\npode ligar.\rEles dizem que aceitam o seu\ndesafio com prazer, desde que não\festejam ocupados.
+
+[2] 537dbfb582
+“A luta pela vingança”
+
+[3] 4c55091b55
+“Uma fratura complicada”
+
+[4] 1c0d49d431
+Falkner: Oi! Eu estava esperando você!\rÉ um prazer poder batalhar com você\nde novo!\r
+
+[5] 0776821cbd
+Falkner: Hmm… Ainda falta muito para eu\nser o melhor…
+
+[6] 3ed001cf31
+Bugsy: Que bom ver você de novo!\rContemple a minha pesquisa\nsobre insetos!\r
+
+[7] cfbd97d815
+Bugsy: Você deve ter estudado muito\nsobre Pokémon!
+
+[8] 6aeaac4a72
+Whitney: Eu nunca quebro as minhas\npromessas! Vamos lá?\r
+
+[9] 4db7f773eb
+Whitney: Que força a sua!\nMas da próxima vez eu não perco!
+
+[10] eee70f94a0
+Chuck: Aí está você!\rProve o meu treinamento de 24 horas!\r
+
+[11] 3d2e05d3c4
+Chuck: Uá, há, há! Batalhar com você\nnunca é chato!
+
+[12] 198b401c9d
+Jasmine: Aqui estamos, como prometido…\nVamos começar?\r
+
+[13] 5c2287b1c2
+Jasmine: Você faz jus à fama…
+
+[14] 06112d081d
+Morty: Eu estava falando de você agora\nmesmo… Vamos batalhar!\r
+
+[15] 9faf097cc7
+Morty: Perdi de novo…\rTalvez você tenha algo mais do\nque força.
+
+[16] 0d077658f3
+Pryce: Finalmente.\rNão há necessidade de palavras. É pela\nbatalha Pokémon que nos comunicamos.\r
+
+[17] 20d35b654b
+Pryce: Hmm… Impressionante!
+
+[18] 4f02bc0c24
+Clair: …Você veio.\nAgora, vamos batalhar!\r
+
+[19] 3886deb30e
+Clair: Muito bem. …Agora, dê tudo de si!
+
+[20] c0ad8a0474
+Lt. Surge: Ei! A nossa promessa! Vamos\nbatalhar de novo!\r
+
+[21] fe174b56f4
+Lt. Surge: Ah, não! Que força! Mas um\ndia eu pago essa dívida.
+
+[22] 09dc3eed30
+Sabrina: Eu sabia que você viria! Tive\num pressentimento.\rO quê? A gente tinha combinado, então\nnão é surpresa?\r…Bem, talvez seja verdade.\r
+
+[23] 8373252e91
+Sabrina: Eu sei… que você vai me ligar\nde novo um dia.
+
+[24] b9ccce2e11
+Erika: Como vai? Que bom ver você\nde novo!\rEste lugar não combina nem um pouco\ncomigo, mas… vamos esquecer isso\fe batalhar!\r
+
+[25] f5f48ba5f1
+Erika: A sua força aumentou ainda mais…
+
+[26] be33520c56
+Misty: Então você está aqui… Não me\nfaça esperar!\rOuvi muita coisa boa sobre você desde a\nnossa última batalha.\rDeixe eu testar a sua força!\r
+
+[27] d3a5dfcacd
+Misty: Uau! Você fica mais forte a\ncada batalha!
+
+[28] 033b11b5fa
+Brock: Muito bem!\nHora de cumprir a nossa promessa!\fVamos a uma batalha Pokémon!\r
+
+[29] fe6399305e
+Brock: Perdi de novo… Não é à toa que\nvocê vive se aventurando por aí!
+
+[30] a44b6769cd
+Janine: Não posso usar as minhas\ntécnicas ninja, mas não vou deixar\fvocê vencer!\r
+
+[31] 41028422d1
+Janine: Hoje eu perdi, mas da próxima\nvez eu ganho!
+
+[32] 3adcf8ec5d
+Blaine: Você cumpre a sua palavra. Isso\né bom!\r
+
+[33] f6569d9972
+Blaine: Uááá!\rSe eu soubesse que este Dojo ia ficar\nlivre, nem teria precisado reconstruir\fo meu Ginásio.\rEspere! Teria, sim, não é?
+
+[34] 7330da58b9
+Blue: Ótimo! Obrigado por vir perder\npara mim!\r
+
+[35] 0a10df165a
+Blue: Rá, rá, rá! A minha tática de\nintimidação não assusta você nem\fum pouco!

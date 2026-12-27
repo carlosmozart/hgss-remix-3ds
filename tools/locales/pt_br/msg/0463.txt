@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] d3d28282d3
+…É, e o Ginásio de Cinnabar sumiu.\nFiquei pasmo.\r…Sim? Estou no telefone. Vá embora!
+
+[1] b897cb4bcb
+JIGGLYPUFF: Puu pupuu.
+
+[2] 7c8a79dfa5
+A maioria dos Pokémon fica com sono ao\nouvir um JIGGLYPUFF cantar.\rHá vários golpes que só podem ser\nusados enquanto um Pokémon dorme.
+
+[3] 386c3fcc22
+Ahh… Se eu tivesse um HAUNTER…\rSe você tiver um HAUNTER, troca\npelo meu XATU, né?{YESNO 0}
+
+[4] 0a4fae103a
+Que maravilha! Ganhei o dia!\rGraças a você, finalmente tenho o\nPokémon que eu procurava…\fdesde sempre!
+
+[5] ae9e0837d5
+Tem que ser um HAUNTER!\rHAUNTER!!
+
+[6] 4d957fa1fc
+Você nunca recusaria uma troca se\ntivesse um HAUNTER.\rQuer dizer que não tem um.\nSó pode ser isso…
+
+[7] 997ffe3bde
+O que está achando do incrível XATU que\neu lhe dei na troca?\rEle é incrível assim porque andava\ncomigo, que sou incrível!

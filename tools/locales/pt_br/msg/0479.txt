@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 76a88963fd
+Lavender é uma cidade pequena e\ntranquila ao pé das montanhas.\rFicou um pouco mais movimentada desde\nque construíram a Torre de Rádio.

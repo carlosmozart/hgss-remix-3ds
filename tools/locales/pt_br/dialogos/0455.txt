@@ -1,0 +1,4 @@
+[0] Onde é que se meteu o Líder do Ginásio de Viridian? Eu queria desafiá-lo...
+[1] O Líder do Ginásio de Viridian não depende de ninguém!|Ele diz que a sua filosofia é não perder para ninguém e não ter nenhum subordinado.|Isso só o deixa mais popular, e muita gente veio trabalhar para ele.
+[2] Ouvi dizer que o Ginásio de Cinnabar sumiu.|O que será que aconteceu com o Blaine, o Líder?
+[3] Meu sonho é ser Líder de Ginásio.

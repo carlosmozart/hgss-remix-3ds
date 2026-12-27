@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] ac5328e40d
+CLEFAIRY: Pip Pip!
+
+[1] f23c7ec26a
+Esta é a Praça do Monte da Lua.\rNão jogue lixo no chão. Use a lixeira!
+
+[2] 8437a5f9d6
+{STRVAR_1 3, 0, 0} achou {STRVAR_1 8, 1, 0}!
+
+[3] a38c165af2
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0} no\nbolso {COLOR 2}{STRVAR_1 31, 2, 0}{COLOR 0}.
+
+[4] 8f618b41fa
+{STRVAR_1 8, 0, 0}: achado!\rMas que pena! A Bolsa está cheia…
+
+[5] 38ee942e17
+Fechado por hoje.

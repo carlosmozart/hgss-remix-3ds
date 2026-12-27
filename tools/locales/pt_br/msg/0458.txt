@@ -1,0 +1,43 @@
+#! nomes dialogo
+
+[0] 5df77dd86d
+Olá, boas-vindas ao nosso Salão\nde Treino.\rUma vez por dia, você pode enfrentar\nos nossos melhores Treinadores e os\fPokémon favoritos deles.\rQuer participar?{YESNO 0}
+
+[2] dbb7b7bd94
+Tudo pronto! Pode entrar.\r
+
+[3] 0a21ba92d0
+Entendo… Volte outra vez.\r
+
+[4] 20e62ea440
+Quer sair?{YESNO 0}
+
+[5] 20bb6bb121
+Agradecemos a sua participação!\r
+
+[6] 3904d6dc42
+Entendi. Boa sorte!\r
+
+[7] e7f9b37135
+Oh, olá! Por aqui, por favor!\r
+
+[8] 696e9a7dfe
+Esta é a Casa dos Treinadores: o lugar\nde quem treina.\rO Pokéwalker traz os seus amigos\npara cá!\rVocê pode desafiar vários Treinadores\numa vez por dia.\rSe vencer, ganha Pontos de Batalha.\nMostre o seu melhor!\r
+
+[9] 84137c9c56
+Oh! Deixe eu pegar o seu Registro de\nBatalhas um instante.\rVamos ver… Abro esta parte aqui e\ntique, taque, tchunc ali!\rPronto!\rAgora você pode ver os seus Pontos de\nBatalha no Registro de Batalhas!\r
+
+[10] dd85a54ddc
+O Registro de Batalhas de {STRVAR_1 3, 0, 0}\nfoi melhorado.
+
+[11] 340646e4b0
+Você pode trocar os Pontos de Batalha\npor prêmios fabulosos na Fronteira de\fBatalha de Johto!\r
+
+[12] 0e06559f22
+Agora que está tudo pronto,\nquer treinar?{YESNO 0}
+
+[13] 13dc98d4ff
+Quer batalhar?{YESNO 0}
+
+[14] 0b1c2a5a04
+Até amanhã!

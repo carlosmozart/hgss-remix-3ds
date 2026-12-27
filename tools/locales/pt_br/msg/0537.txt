@@ -1,0 +1,79 @@
+#! nomes dialogo tela=88
+
+[0] f7f92c6e8a
+Boas-vindas. Esta é a sede da Silph Co.
+
+[1] 0ec1d959a2
+Ei, você! O elevador ali está quebrado.\rHá algo errado com a eletricidade, e ele\nnão funciona direito.\rQue pena que você veio à toa. Tome, um\npresente para você!\r
+
+[2] 8b22e66712
+É o mais novo produto da Silph Co. Ainda\nnão está à venda em lugar nenhum.
+
+[3] e631ab20a9
+Este elevador está quebrado.\rEle pode dar choque. Fique longe.
+
+[7] 9bfb3af467
+Steven: Nós nos vemos de novo! Você já\nfoi a Hoenn?\rÉ um lugar tão bonito, com o mar mais\nlímpido que se pode imaginar.\rVocê devia visitar um dia. Ei!\rQue tal trocarmos Pokémon?\rEstou procurando um FORRETRESS.\nPosso trocar o meu BELDUM por ele.{YESNO 0}
+
+[8] 2609e8a8a5
+Steven: Você troca um FORRETRESS\npelo meu BELDUM?{YESNO 0}
+
+[9] 6412993f8c
+Steven: Certo, vamos trocar!\r
+
+[10] 48f193180e
+Steven: Que pena.
+
+[11] f2db82ec33
+Steven: Quer dizer que você acha que\nisso é um FORRETRESS?
+
+[12] 598de47d59
+Steven: Não se vê FORRETRESS na região\nde Hoenn.\rÉ a primeira vez que vejo um de\nverdade. Muito obrigado!\rOh, olhe só a hora. Preciso mesmo ir.\r
+
+[13] d17dcfe438
+Steven: Parece que este Pokémon gosta\nmuito de você. Por acaso você gosta de\fPokémon do tipo Aço?\rTive um pressentimento.\nAquela textura única!\rOs corpos frios e brilhantes!\nSó os Pokémon do tipo Aço são assim!\rE, quando se trata da solidão e\nda nobreza que se sentem naquele\fcorpo robusto, que quase recusa um\fabraço, nada chega perto de BELDUM,\fdevo dizer…\rEm resumo, o meu METAGROSS é muito\nforte e incrível!\r…Oh, acho que me empolguei.\rFoi um prazer conversar com\nvocê. Adeus!\r
+
+[14] 58f78828ee
+Alô… A ligação está falhando… Acho que\ndepende do humor do meu pai.\rEntendo… Já estou indo. Até logo.\r
+
+[15] 38d568edc0
+Steven: Você é… Eu me lembro dos\nseus olhos.\rQuando vejo alguém com esse brilho no\nolhar, nunca esqueço.\r
+
+[16] d681a8591e
+Steven: Você tem uma Pokédex! Então\ntambém está em busca de Pokémon.\fDeixe-me ver…\rAcho que posso ajudar.\rDigamos que haja pedras na sua\nfrente. Que cor você escolheria?{YESNO 0}
+
+[17] 871e0e71e2
+PEDRA VERDE
+
+[18] 7ef1aa2982
+PEDRA VERMELHA
+
+[19] 6d3d6d429b
+PEDRA AZUL
+
+[20] 58c3723246
+Steven: Você escolheu bem! Vou lhe\ndar {STRVAR_1 0, 1, 0}!\r
+
+[21] 7e0d884e33
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 0, 1, 0}\nde Steven!
+
+[22] 67e308e90c
+Steven: Cuide bem dele. O seu carinho\npor ele vai me deixar muito feliz.\r
+
+[23] 274236c459
+Steven: Entendo…\nPela escolha que você fez, eu gostaria\fde lhe dar este Pokémon.\rSó que a sua equipe está completa.\rQue tal ir ao PC abrir espaço?\nVou esperar aqui.
+
+[24] d4aa1be4d4
+Steven: Vou perguntar de novo. Que\ncor você escolhe?{YESNO 0}
+
+[25] 7c9eca7b15
+Quer dar um apelido a {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[26] 5271ce1760
+Steven: Que belo nome você deu a ele!\r
+
+[27] 5860c84587
+SAIR
+
+[28] 456c8febf5
+Steven: Você parece ter muita cautela.\rQuer evitar que alguém lhe passe a\nperna? Você é mesmo melhor do que\feu pensava.

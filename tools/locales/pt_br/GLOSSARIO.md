@@ -13,7 +13,7 @@ em [Escolhas do projeto](#escolhas-do-projeto).
 
 ## Regras
 
-- **Caixa:** a de HGSS, com iniciais maiúsculas (Poção, Rota 29, Monte Silver), e
+- **Caixa:** a de HGSS, com iniciais maiúsculas (Poção, Rota 29, Monte Prata), e
   não a do Emerald (POÇÃO). Sugestão do roadmap; falta o autor confirmar.
 - **Não se traduzem:** espécies (ficam em maiúsculas, como no jogo: SLOWPOKE),
   personagens e o nome próprio dos lugares.
@@ -88,6 +88,8 @@ abreviadas, são os catálogos em `msg/`:
 | Level | Nível (Nv.) | |
 | Lighthouse (Olivine) | Farol | |
 | Mom | Mamãe | |
+| Mt. Moon | Monte da Lua | Pokémon Handbook; combina com Pedra da Lua. O anime usa "Mt. Lua" e o mangá, "Montanha da Lua" |
+| Mt. Silver | Monte Prata | a caverna é "Caverna Prata" |
 | Move Tutor | Tutor de Golpes | o oficial diz "Movimentos"; o jogo todo diz golpe |
 | National Park | Parque Nacional | |
 | Nickname | Apelido | |
@@ -231,6 +233,37 @@ Escolhas do projeto, sem forma oficial conhecida, salvo quando indicado.
 - O MAGIKARP do Guru da Pesca é medido em centímetros (`port/ajustes/9595_remix_magikarp.py`).
 - A Clair é orgulhosa e ríspida; o Pryce fala com calma, como um mais velho; o Mestre é
   cerimonioso.
+
+## Diálogos da Liga
+
+- Professor Oak fica assim, como nos outros projetos do autor (na dublagem é Professor Carvalho).
+- Escolhas do projeto: Portão de Recepção da Liga Pokémon, Viagem no Tempo (Time Travel), a
+  Meta Suprema de Todo Treinador.
+- Os irmãos da semana (Monica, Tuscany, Wesley, Arthur, Frieda, Santos, Sunny) ficam com os
+  nomes originais.
+- Batalhas: Individual, em Dupla, Múltipla.
+- Ao jogador não se diz “Campeão”: “conquistou a Liga”, “entrou no Hall da Fama”.
+
+## Diálogos de Kanto
+
+- Lugares: Navio Rápido S.S. Aqua, Usina de Força, Passagem Subterrânea, Túnel de Pedra, Cabo
+  Cerulean, Chalé do Mar, Dojo de Luta, Casa das Lembranças, Casa dos Treinadores. Silph Co. fica
+  em inglês.
+- Trem Magnético; Magnet Train Pass é Passe do Trem Magnético; S.S. Ticket, Bilhete S.S.
+- Pessoas: Imitadora (Copycat), Senhor Fuji, Senhor Psíquico, Tio Fúria, Rei do Karatê, Mestre da
+  Pesca (Fishing Dude). Steven, Eusine e os Líderes mantêm o nome.
+- Poké Doll é Pokéboneco; EXPN Card, Cartão EXPN; Poké Flute, Pokéflauta.
+- O Rocket estrangeiro fala com a ordem das palavras trocada na Rota 24 e sem conjugar os verbos no
+  Ginásio de Cerulean, como no inglês.
+- Medidas de fala convertidas: 340 mph vira 550 km/h.
+- Celadon: Condomínio Celadon, Loja de MTs, Presentes do Sábio (Wiseman Gifts), concurso de
+  comilança (eatathon). Os andares dos menus são TÉRREO, 1º ANDAR…, como nas falas.
+- Fuchsia: Pal Park e Pokéwalker ficam em inglês; Catching Show é Show de Captura; Park Ball,
+  Bola do Park. Cycling Road é Ciclovia; Silence Bridge, Ponte do Silêncio.
+- Casa dos Treinadores: Salão de Treino; Battle Points, Pontos de Batalha.
+- Torre Enterrada (Embedded Tower), Praça do Monte da Lua, Crasher Wake (nome mantido).
+- LATIAS segue a regra das espécies: masculino, como os outros.
+- “A sílaba forte é o ‘Sa’” traduz a piada de “The accent is on the ‘a’”.
 
 ## Diferenças para o Emerald
 

@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 39413d0734
+Rota 28\nMonte Prata a oeste

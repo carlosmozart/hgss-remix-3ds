@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] eee9a475d4
+Você ainda não capturou todos os seus\nPokémon, mas…\rQuer desistir do Show de Captura?
+
+[1] 7a32bb26b3
+Entendo…\rQue decepção ver você desistir.\nCompense da próxima vez!\r
+
+[2] 11f99bc861
+É assim que se fala, {STRVAR_1 3, 0, 0}! Gosto\nde ver que você não desiste!
+
+[3] 11f99bc861
+É assim que se fala, {STRVAR_1 3, 0, 0}! Gosto\nde ver que você não desiste!
+
+[4] d954ff2fef
+Din-dom! Parabéns!\r{STRVAR_1 3, 0, 0} conseguiu capturar todos\nos Pokémon!\r
+
+[5] 2b80cde1df
+Quer desistir?
+
+[6] a0f85be79d
+Vai começar a contagem!
+
+[7] f317d45479
+Três…
+
+[8] bd73124882
+Dois…
+
+[9] b51e86131c
+Um…
+
+[10] 06a5f1cb48
+Já!

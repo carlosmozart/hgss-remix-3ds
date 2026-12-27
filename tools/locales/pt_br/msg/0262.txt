@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] a6ee05877c
+Entendi.\rEntão você está brincando de\nesconde-esconde com a minha neta.\rSe ela está no navio, acho que não\npreciso me preocupar!
+
+[1] d5e32680d3
+Oh, olá…\rMinha neta ainda está sumida.\nSe estiver no navio, tudo bem.\rMas ela é uma criança cheia de energia\ne pode estar incomodando alguém. Isso\fme preocupa…
+
+[2] 21d094b60e
+Vovô, estou aqui!\rEu estava brincando de\nesconde-esconde com ele!\r
+
+[3] 9617e37489
+Vovô, estou aqui!\rEu estava brincando de\nesconde-esconde com ela!\r
+
+[4] f18a6da1bd
+O seu nome é {STRVAR_1 3, 0, 0}, não é? Soube\nque você distraiu a minha neta.\rQuero agradecer por isso.\nFique com isto.\r
+
+[5] f18a6da1bd
+O seu nome é {STRVAR_1 3, 0, 0}, não é? Soube\nque você distraiu a minha neta.\rQuero agradecer por isso.\nFique com isto.\r
+
+[6] dc1c218009
+O Navio Rápido S.S. Aqua chegou à\nCidade de Vermilion.
+
+[7] d389271599
+Estamos viajando pelo mundo.
+
+[8] f45234777e
+Eu me diverti muito!

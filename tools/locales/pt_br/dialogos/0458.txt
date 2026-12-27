@@ -1,0 +1,14 @@
+[0] Olá, boas-vindas ao nosso Salão de Treino.|Uma vez por dia, você pode enfrentar os nossos melhores Treinadores e os Pokémon favoritos deles.|Quer participar?
+[2] Tudo pronto! Pode entrar.
+[3] Entendo... Volte outra vez.
+[4] Quer sair?
+[5] Agradecemos a sua participação!
+[6] Entendi. Boa sorte!
+[7] Oh, olá! Por aqui, por favor!
+[8] Esta é a Casa dos Treinadores: o lugar de quem treina.|O Pokéwalker traz os seus amigos para cá!|Você pode desafiar vários Treinadores uma vez por dia.|Se vencer, ganha Pontos de Batalha. Mostre o seu melhor!
+[9] Oh! Deixe eu pegar o seu Registro de Batalhas um instante.|Vamos ver... Abro esta parte aqui e tique, taque, tchunc ali!|Pronto!|Agora você pode ver os seus Pontos de Batalha no Registro de Batalhas!
+[10] O Registro de Batalhas de {P} foi melhorado.
+[11] Você pode trocar os Pontos de Batalha por prêmios fabulosos na Fronteira de Batalha de Johto!
+[12] Agora que está tudo pronto, quer treinar?
+[13] Quer batalhar?
+[14] Até amanhã!

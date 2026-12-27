@@ -1,0 +1,10 @@
+[0] Você ainda não capturou todos os seus Pokémon, mas...|Quer desistir do Show de Captura?
+[1] Entendo...|Que decepção ver você desistir. Compense da próxima vez!
+[2,3] É assim que se fala, {P}! Gosto de ver que você não desiste!
+[4] Din-dom! Parabéns!|{P} conseguiu capturar todos os Pokémon!
+[5] Quer desistir?
+[6] Vai começar a contagem!
+[7] Três...
+[8] Dois...
+[9] Um...
+[10] Já!

@@ -1,0 +1,13 @@
+[3] Gerente: Meu amado gerador!|Continue mandando eletricidade para que Kanto tenha uma vida agradável!
+[4] Vamos ter que reforçar a segurança para que uma coisa dessas nunca mais aconteça!
+[5] O gerador está funcionando. Está sobrando eletricidade.
+[6] O gerador voltou a funcionar!
+[7] Desde que o gerador foi consertado, o Gerente está todo animado.
+[8] Muito bem! Enfim o Trem Magnético pode voltar a andar.
+[9] Eu coleciono Pokémon. Você tem um DUGTRIO?|Quer trocar pelo meu MAGNETON?
+[10] Eba! Consegui um DUGTRIO! Obrigado!
+[11] Hã? Isso não é um DUGTRIO. Que decepção...
+[12] Não quer trocar? Ahh...
+[13] Oi, como vai o meu antigo MAGNETON?
+[14] Lemas da equipe:|1. A eletricidade não é infinita.//2. Economize sempre que puder.//3. Cuidem uns dos outros.//4. É proibido ficar à toa.//5. Use sapatos com sola de borracha.//6. O Gerente é incrível.
+[15] Use a eletricidade com sabedoria//para uma vida clara e agradável.//           Usina de Força de Kanto

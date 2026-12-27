@@ -1,0 +1,6 @@
+[0] Também estou criando Pokémon. Eles são os meus guarda-costas.
+[1] A tecnologia é incrível!|Agora dá para trocar Pokémon com o exterior como se fosse e-mail.
+[2] Pallet//Um Começo Branco e Puro
+[3] Casa do Red
+[4] Laboratório de Pesquisa Pokémon do Oak
+[5] Casa do Blue

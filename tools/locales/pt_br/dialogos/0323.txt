@@ -1,0 +1,3 @@
+[0,1] Então você é {P}? O Professor Oak está esperando por você no laboratório dele, na Cidade de Pallet.|Ele também me entregou isto. É para você.
+[2] A Cinza Sagrada é um item incrível, que revive todos os Pokémon desmaiados!
+[3] Ao norte fica a Cidade de Pewter. Ao sul, a Cidade de Viridian.|Eu sei, eu sei. Pareço uma placa.

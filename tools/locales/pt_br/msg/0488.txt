@@ -1,0 +1,55 @@
+#! nomes dialogo
+
+[0] 6c32729ba9
+Eu sou o Presidente do Fã-Clube\nPokémon.\rJá criei mais de 150 Pokémon.\rSou muito exigente quando o assunto\né Pokémon.\rVocê veio só para ouvir falar dos\nmeus Pokémon?{YESNO 0}
+
+[1] 3a95ff8d0e
+Ótimo! Então escute só!\rEntão… a minha preciosa RAPIDASH…\rEla é… fofa… linda… esperta… adorável…\nirresistível… e ainda… incrível…\fNão acha? Oh, tão… selvagem… bela…\fgentil… Eu a adoro!\rUm abraço… Ela é quentinha e macia…\nOh, é… espetacular… cativante…\fsimplesmente divina… É o meu tesouro…\fOpa! Olhe só a hora! Prendi você aqui\fpor tempo demais!\rObrigado por me ouvir. Quero lhe dar\neste presente!\r
+
+[3] 0a44c63452
+É um Doce Raro, que deixa os Pokémon\nmais fortes.\rPrefiro fortalecer os meus Pokémon em\nbatalha, então fique com ele.
+
+[4] b45f8adc3b
+Olá, {STRVAR_1 3, 0, 0}!\rVeio me ouvir falar dos meus Pokémon\nde novo?\rNão? Oh… Eu tinha mais histórias\npara contar…
+
+[5] b45f8adc3b
+Olá, {STRVAR_1 3, 0, 0}!\rVeio me ouvir falar dos meus Pokémon\nde novo?\rNão? Oh… Eu tinha mais histórias\npara contar…
+
+[6] 8011be731b
+Que decepção…\rVolte se quiser me ouvir de novo!
+
+[7] eaa9b9617f
+Sua Bolsa está entupida.
+
+[8] da2384fc4a
+O nosso Presidente fala pelos cotovelos\nquando o assunto é Pokémon…
+
+[9] 47cfc52fa5
+Adoro o jeito como CLEFAIRY abre\nos braços!\rÉ tão adorável!
+
+[10] c0f3a1429f
+Eu adoro CLEFAIRY, mas nunca consegui\npegar um.\rEntão me contento com um Pokéboneco\nque achei.
+
+[11] 138d03fa7f
+Eu adoro CLEFAIRY, mas nunca consegui\npegar um. Então me contento com um\fPokéboneco que achei.\rO quê? A menina que perdeu este\nPokéboneco está triste…?!\rTudo bem. Você pode levar este\nPokéboneco de volta para a coitadinha?\rUm dia, vou fazer amizade com um\nCLEFAIRY de verdade!\r
+
+[12] cd4c672bcb
+{STRVAR_1 3, 0, 0} recebeu o Pokéboneco\nperdido!
+
+[13] a844e5c560
+Espere só. Vou fazer amizade com um\nCLEFAIRY de verdade.
+
+[14] 2557992f5f
+Olhe só o meu querido BAYLEEF!\rA folha na cabeça dele é tão fofa\ne elegante!
+
+[15] a8ee8d62fa
+É um CLEFAIRY! Hã?\rAh, é. É um Pokéboneco de CLEFAIRY.
+
+[16] bba6f0fbfc
+BAYLEEF: Li liif!
+
+[17] cae9edb345
+Vamos todos ouvir as outras pessoas\ncom educação.
+
+[18] ac9a8b0d5c
+Se alguém se gabar, gabe-se também!

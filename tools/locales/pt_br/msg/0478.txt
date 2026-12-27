@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 93a54a1851
+O Senhor Fuji mora aqui, sim, mas agora\nele saiu.\rDeve estar na Casa das Lembranças.
+
+[1] ebb01f5971
+Dá para acreditar?\rTem gente que enjoa de cuidar\ndos Pokémon.\rO vovô acolhe esses pobres Pokémon sem\nlar e cuida deles.
+
+[2] af4a07779e
+PSYDUCK: Gu-guwa?
+
+[3] 9dce3e77c4
+NIDORINO: Gyun!
+
+[4] fd310b4fe2
+PIDGEY: Pijji!

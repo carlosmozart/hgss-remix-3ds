@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] c21824809d
+Puxa! Eu me lembro de que não havia\nnada construído aqui quando subi\fa montanha.\rAs coisas mudam, e tudo vai ficando\nmais prático.\n
+
+[1] 383ba5a3ff
+Muita gente vem treinar na montanha.\nNunca se sabe que Pokémon selvagem vai\faparecer. É muito importante recuperar\fos seus Pokémon em um lugar como\feste. E não se esqueça de salvar o\fseu progresso!\n

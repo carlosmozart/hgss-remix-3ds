@@ -1,0 +1,3 @@
+[0] Dicas de Treinador|Olhe! Bem ali, do lado leste do poste.
+[1] Rota 13//Ponte do Silêncio ao norte
+[2] Lavender ao norte//Fuchsia a oeste

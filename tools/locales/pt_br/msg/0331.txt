@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] c287e5a23f
+Não tenha medo. Eu não sou uma\nmá pessoa.\rUm lugar como este… atrai gente ruim.\rUma hora, eles acabariam\ncausando problemas…\rÉ por isso que o Tio Fúria fica de olho\nnessas coisas…\rO eco da Passagem Subterrânea\né… incrível…
+
+[1] c98e094c0e
+Não tenha medo. Eu não sou uma\nmá pessoa.\rUm lugar como este… atrai gente ruim.\rUma hora, eles acabariam\ncausando problemas…\rSó de pensar, já fico furioso…\r
+
+[2] aed278c150
+Ahá! Isso é um Doce da Fúria!\rPosso ficar com ele? Por favor!{YESNO 0}\n
+
+[3] 5870619fe0
+{STRVAR_1 3, 0, 0} deu o Doce da Fúria ao homem\nda Passagem Subterrânea.\r
+
+[4] ca469aa57d
+Nhac!\rQue irritante!\rMas é tão bom!\rNhac, nhac!\rAargh! Que raiva!\rNhac, nhac!\rAargh…\r………………Ufa!\rEstou me sentindo bem melhor. Obrigado\npelo doce! Quero que fique com isto!\r
+
+[5] d40fd9b797
+A MT64 contém……\rtique-\ntaque\ftique-\ftaque\ftique-\ftaque\ftique-\ftaque\ftique…\f………………\f………………\r
+
+[6] 4ad6aa6c87
+{SIZE 200}Ca-Bum!!
+
+[7] 6178768032
+Um lugar como este… atrai gente ruim.\rUma hora, eles acabariam\ncausando problemas…\rÉ por isso que o Tio Fúria fica de olho\nnessas coisas…\rO eco da Passagem Subterrânea\né… incrível…
+
+[8] 768435c0c7
+Você vai comer tudo e não vai me dar\nnem um pedaço?!
+
+[9] 533be1e1b2
+Ahá! Obrigado!\r…Mas a sua Bolsa está cheia…\nAbra espaço e volte depois…

@@ -1,0 +1,17 @@
+[0] Eu sou o Presidente do Fã-Clube Pokémon.|Já criei mais de 150 Pokémon.|Sou muito exigente quando o assunto é Pokémon.|Você veio só para ouvir falar dos meus Pokémon?
+[1] Ótimo! Então escute só!|Então... a minha preciosa RAPIDASH...|Ela é... fofa... linda... esperta... adorável... irresistível... e ainda... incrível... Não acha? Oh, tão... selvagem... bela... gentil... Eu a adoro!|Um abraço... Ela é quentinha e macia... Oh, é... espetacular... cativante... simplesmente divina... É o meu tesouro... Opa! Olhe só a hora! Prendi você aqui por tempo demais!|Obrigado por me ouvir. Quero lhe dar este presente!
+[3] É um Doce Raro, que deixa os Pokémon mais fortes.|Prefiro fortalecer os meus Pokémon em batalha, então fique com ele.
+[4,5] Olá, {P}!|Veio me ouvir falar dos meus Pokémon de novo?|Não? Oh... Eu tinha mais histórias para contar...
+[6] Que decepção...|Volte se quiser me ouvir de novo!
+[7] Sua Bolsa está entupida.
+[8] O nosso Presidente fala pelos cotovelos quando o assunto é Pokémon...
+[9] Adoro o jeito como CLEFAIRY abre os braços!|É tão adorável!
+[10] Eu adoro CLEFAIRY, mas nunca consegui pegar um.|Então me contento com um Pokéboneco que achei.
+[11] Eu adoro CLEFAIRY, mas nunca consegui pegar um. Então me contento com um Pokéboneco que achei.|O quê? A menina que perdeu este Pokéboneco está triste...?!|Tudo bem. Você pode levar este Pokéboneco de volta para a coitadinha?|Um dia, vou fazer amizade com um CLEFAIRY de verdade!
+[12] {P} recebeu o Pokéboneco perdido!
+[13] Espere só. Vou fazer amizade com um CLEFAIRY de verdade.
+[14] Olhe só o meu querido BAYLEEF!|A folha na cabeça dele é tão fofa e elegante!
+[15] É um CLEFAIRY! Hã?|Ah, é. É um Pokéboneco de CLEFAIRY.
+[16] BAYLEEF: Li liif!
+[17] Vamos todos ouvir as outras pessoas com educação.
+[18] Se alguém se gabar, gabe-se também!

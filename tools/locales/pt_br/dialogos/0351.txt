@@ -1,0 +1,7 @@
+[0,5] Sabe qual é o Pokémon mais fofo do mundo? É CHANSEY, claro! É CHANSEY e ponto final!
+[1] Se me trouxer um CHANSEY, eu lhe dou uma coisa boa!
+[2] Esse Pokémon é... CHANSEY!|Quem diria que eu veria um CHANSEY tão de perto?|Aceite isto como prova da minha gratidão!
+[3] Se um CHANSEY segurar este Soco da Sorte, terá mais chance de dar acertos críticos!|Não é demais?!
+[4] Olá, CHANSEY encantador!
+[6] Eusine: {P}! De novo, não! Da próxima vez, eu chego primeiro!|Depois de segui-lo até aqui, começo a entender o que SUICUNE busca.|Para ser sincero, eu queria guardar esta informação para mim.|Mas quero ser honesto diante de SUICUNE!|Por isso, vou lhe dar uma pista. Parece que...|...SUICUNE prefere um lugar alto, perto da água... ...Em algum ponto ao norte.|Ainda não sei exatamente onde. Vai ser só você e eu!|Quem vai achá-lo primeiro? Eu desafio você!
+[7] Eusine: O que foi, {P}? Para ser sincero, eu queria guardar esta informação para mim.|Mas quero ser honesto diante de SUICUNE!|Por isso, vou lhe dar uma pista.|Parece que... ...SUICUNE prefere um lugar alto, perto da água... ...Em algum ponto ao norte.|Ainda não sei exatamente onde. Vai ser só você e eu!

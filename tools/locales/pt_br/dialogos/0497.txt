@@ -1,0 +1,19 @@
+[0] Falkner: De todos que treinam Pokémon por aí, o melhor só pode ser o meu pai.
+[1] Janine: Há! Você não sabe de nada!|O melhor do mundo é o Koga, da Elite dos Quatro! Ou seja... o meu pai!
+[2] Falkner: Você está enganada. Meu pai trata os Poké...
+[3] Janine: Pare com isso! Por que não admite logo que o meu pai é o verdadeiro Treinador?
+[4] Falkner: Você estava ouvindo, né? Concorda que o meu pai é melhor, certo?
+[5] Falkner: Concorda? Eu sabia!|Quer saber? Com certeza vamos gostar de conversar sobre o meu pai! Tome o meu telefone!
+[6] {P} registrou o Falkner no Pokégear!
+[7] Falkner: Se quiser saber mais do meu pai, me ligue no sábado de manhã!
+[8] Falkner: Não? Achei que você fosse mais inteligente.|Bom, tudo bem. Uma hora você muda de ideia.
+[9] Falkner: Então mudou de ideia? Agora acha que o meu pai é melhor?
+[10] Falkner: Ei, que tal tirarmos uma foto?
+[11] Falkner: Muito bem! Tudo pronto?
+[12] Falkner: Isso! Ficamos bem.
+[13] Falkner: Tudo bem. Tiro uma com o meu pai mesmo...
+[14] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.
+[15] Janine: Hunf!
+[16] Vim comprar uma Carta Floral para mandar à minha namorada.
+[17] Sabe de uma coisa?|A Carta Túnel finalmente chegou a esta loja!|Antes, ela só era vendida na Cidade de Violet.
+[18] Presentes que Dizem Tudo!//3º andar - Presentes do Sábio

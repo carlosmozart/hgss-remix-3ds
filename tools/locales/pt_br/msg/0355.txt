@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 5e54443883
+Descendo a Ciclovia, você chega à\nCidade de Fuchsia.
+
+[1] bce2b21370
+Olá, olá. Quer ouvir uma frase\nda moda?{YESNO 0}
+
+[2] a034e409a3
+Muito bem…\rO que está na moda dizer é…\r{STRVAR_1 28, 0, 0}!\rÉ esse tipo de coisa que está na moda.
+
+[3] 4bbad35347
+Ora, vamos! Com essa atitude, você vai\nficar para trás!
+
+[4] 75b445ec26
+Espero que você use as frases da moda\nde um jeito bem moderno.
+
+[5] 19b16159ab
+Olá, olá. Está usando as frases\nda moda?

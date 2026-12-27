@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 871292ad8c
+Rota 15\nLavender ao norte

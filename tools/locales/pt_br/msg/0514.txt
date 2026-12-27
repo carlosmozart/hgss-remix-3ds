@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] d7c1c3aabc
+Fufufufu… Desculpe a decepção…\rBrincadeira! Eu sou a verdadeira!\rJanine, do Ginásio de Fuchsia, sou eu!\r
+
+[1] 07ad1f695c
+Janine: Entendi… Você derrotou Koga,\nmeu pai, da Elite dos Quatro, para\fchegar aqui.\rNão é à toa que tem tanta força!\rA vitória é sua, sem dúvida…\nTome a Insígnia da Alma. Pode levar.\r
+
+[2] c877e82882
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da Alma\nde Janine!
+
+[3] 0af0bd200f
+Janine: Que força a sua!\nTenho um presente especial!\rÉ Golpe Envenenado, um golpe forte\ndo tipo Veneno, que pode envenenar\fa vítima.\r
+
+[4] 26d4fb0db2
+Janine: Vou me dedicar de verdade e\nmelhorar as minhas técnicas.\rQuero ficar muito melhor que o meu pai e\nque você!
+
+[5] 58d8b50cb8
+E aí, futura lenda! Opa! Dê uma boa\nolhada em volta.\rTodo mundo aqui se parece com a Líder\ndo Ginásio, Janine.\rQual deles é a Janine de verdade?
+
+[6] 52ea7093ef
+Foi uma ótima batalha! Johto está\nbem representada!
+
+[7] 576d361815
+Enganei você! Rá, rá, rá!\r
+
+[8] 55f6ea1e60
+E aí? Meu disfarce não estava perfeito?
+
+[9] ffa77e99bf
+Uá, rá, rá, rá!\rPode apostar! Eu sou a Janine!\r
+
+[10] b23f19d9aa
+Isso mesmo, eu sou um garoto! Qual\né o problema de um garoto se vestir\fde Janine?
+
+[11] b713e3accd
+Fufufu!\rEu sou a Janine, a Líder do Ginásio!\nEspere, não sou, não! Peguei você!\r
+
+[12] 576d361815
+Enganei você! Rá, rá, rá!\r
+
+[13] 48b400f007
+É tão divertido se vestir de Janine, a\nnossa ídola!
+
+[14] a2407dc1e1
+Eu sou a Janine! Como você soube que\nera eu? Vamos batalhar!\r
+
+[15] 5dbd254b83
+Ou não!\r
+
+[16] cd849e05ac
+Eu me sinto mais forte vestida\nde Janine.
+
+[17] f73b6677c2
+Ginásio Pokémon de Fuchsia
+
+[18] d8366ca8f6
+Ginásio Pokémon de Fuchsia\rLíder: Janine\nQuem já venceu: {STRVAR_1 3, 0, 0}

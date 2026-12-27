@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] f30563b0dd
+Que bom ver você na Liga Pokémon!\rPermita que eu me apresente. Eu sou\no Will.\rTreinei pelo mundo inteiro\rpara fortalecer os meus Pokémon do\ntipo Psíquico.\rE, finalmente, fui aceito na Elite\ndos Quatro. Só posso ficar cada vez\fmelhor! Perder não é uma opção!\r
+
+[1] 080ed9253c
+Mesmo derrotado, não vou mudar o\nmeu rumo.\rVou continuar batalhando até ficar\nacima de todos os Treinadores!\rAgora siga em frente e conheça\na verdadeira ferocidade da Elite\fdos Quatro.\r
+
+[2] 1b853d985b
+Mesmo derrotado, não vou mudar o\nmeu rumo.\rVou continuar batalhando até ficar\nacima de todos os Treinadores!\rAgora siga em frente e conheça\na verdadeira ferocidade da Elite\fdos Quatro.

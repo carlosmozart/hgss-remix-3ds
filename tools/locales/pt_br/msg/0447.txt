@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 67ec5c9829
+Oi!\rO Red está fora. E também não ligou,\nentão não faço ideia de onde ele está\fnem do que anda fazendo.\rDizem que falta de notícia é boa\nnotícia, mas eu me preocupo com ele.
+
+[1] 31a1777fe0
+Tenho medo de que o Red se machuque ou\nadoeça, mas ele é assim mesmo. Tenho\forgulho de que faça o que gosta.
+
+[2] dcc491a61c
+Há programas aqui que não passam\nem Johto…

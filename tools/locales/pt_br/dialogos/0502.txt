@@ -1,0 +1,2 @@
+[0] Use este elevador para ir ao terraço.
+[1] Este elevador vai direto do térreo ao 2º andar.

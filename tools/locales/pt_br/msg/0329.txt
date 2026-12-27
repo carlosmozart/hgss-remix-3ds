@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] c8e947e5ac
+A estrada está fechada até resolverem\no problema na Usina de Força.
+
+[1] 603971dfd3
+Passagem Subterrânea\rEste caminho sob a Cidade de Saffron\nliga as cidades de Cerulean e Vermilion.

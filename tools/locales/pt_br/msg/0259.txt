@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] ecef551277
+O Navio Rápido S.S. Aqua está a caminho\nda Cidade de Vermilion.\rAvisaremos quando chegarmos.
+
+[1] 3a407988b4
+O Navio Rápido S.S. Aqua está a caminho\nda Cidade de Olivine.\rAvisaremos quando chegarmos.
+
+[2] 3f937b49df
+O Navio Rápido S.S. Aqua chegou à\nCidade de Vermilion.\r
+
+[3] dc1c218009
+O Navio Rápido S.S. Aqua chegou à\nCidade de Vermilion.
+
+[4] ad59b4e673
+Hã? Já chegamos à Cidade de Vermilion.\r
+
+[5] 7396a3649c
+O Navio Rápido S.S. Aqua chegou à\nCidade de Olivine.\r
+
+[6] d6e8d69034
+O Navio Rápido S.S. Aqua chegou à\nCidade de Olivine.
+
+[7] 2f7fd620d8
+Opa! Desculpe. Eu estava com pressa!\rA minha neta sumiu!\rEla é só uma garotinha. Se você a vir,\nme avise, por favor!\r
+
+[8] 8f79a3ecdc
+Esta é a sua cabine.\rSe os seus Pokémon estiverem feridos,\ntire um cochilo na cama.\fIsso vai curá-los.
+
+[9] 20158f3f89
+Esta é a sua cabine.\rVocê pode curar os seus Pokémon\ntirando um cochilo na cama.\rO navio vai chegar enquanto\nvocê dorme.
+
+[10] 2fca63e6ff
+A maioria dos passageiros\ntreina Pokémon.\rEstão todos doidos para batalhar\nnas cabines.

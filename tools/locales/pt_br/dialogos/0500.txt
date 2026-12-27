@@ -1,0 +1,11 @@
+[0] Olá.|Para qual andar você quer ir?
+[1] Espero atender você de novo.
+[2] Pois não. Subindo.
+[3] Pois não. Descendo.
+[4] Hã... Já estamos nesse andar...
+[5] No térreo ficam o Atendimento e a entrada principal.
+[6] No 1º andar fica o Mercado do Treinador, com tudo o que você precisa.
+[7] No 2º andar fica a Loja de MTs, para fortalecer os seus Pokémon.
+[8] No 3º andar fica o Presentes do Sábio, com os presentes perfeitos.
+[9] No 4º andar fica a Coleção de Batalha, para aumentar os atributos.
+[10] No 5º andar fica o Terraço, para uma boa pausa.

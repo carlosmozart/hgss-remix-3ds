@@ -1,0 +1,23 @@
+[0] Já foi ao Ginásio de Pewter?|O Líder usa Pokémon do tipo Pedra.
+[1] À noite, os CLEFAIRY saem para brincar no Monte da Lua.|Mas não é toda noite.
+[2] Ah, você veio de Johto, tão longe?|Isso me traz lembranças.|Quando eu era jovem, fui treinar em Johto.|Você me lembra muito como eu era naquela época.|Tome. Quero que fique com este item que achei em Johto.
+[5] Ir a lugares novos e desconhecidos, ver gente nova... São as alegrias de viajar.
+[6] Steven: Parece que LATIOS foi atraído por ela num instante!
+[7] Steven: Parece que LATIAS foi atraído por ela num instante!
+[8] Sinto que LATIOS está cheio de espírito de luta!|Eu adoraria desafiá-lo, mas deixo para você!
+[9] Sinto que LATIAS está cheio de espírito de luta!|Eu adoraria desafiá-lo, mas deixo para você!
+[10] LATIOS: Shuaaaann!
+[11] LATIAS: Huaaaaann!
+[12] LATIOS voou para longe no céu...
+[13] LATIAS voou para longe no céu...
+[14] Steven: Impressionante! Que bela batalha!|Acho que você nem precisou dar tudo de si, e isso me assusta...
+[15] Faz tempo demais que estou longe da Liga Pokémon de Hoenn.|Tenho que me despedir.|..................|Oh, nem perguntei o seu nome. ...Mas desta vez não vou perguntar.|A nossa diversão vai ter que esperar a hora certa.
+[16] Steven: Impressionante! Que bela batalha!|Quando se recuperar, LATIOS vai voltar para compensar a derrota.
+[17] Steven: Impressionante! Que bela batalha!|Quando se recuperar, LATIAS vai voltar para compensar a derrota.
+[18] Steven: Entendo. Você prefere esconder de mim a sua verdadeira força. Ainda tem fôlego de sobra, e isso me assusta.
+[19] Steven: O quê? Não está com medo, está? Não se acanhe. Vá em frente.
+[20] Pewter//Entre Montanhas Escarpadas
+[21] Ginásio Pokémon de Pewter//Líder: Brock//O Treinador Firme como uma Rocha
+[22] Museu de Ciências de Pewter
+[23] Boas-vindas à Cidade de Pewter!
+[24] A porta está trancada...

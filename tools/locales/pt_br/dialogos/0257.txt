@@ -1,0 +1,3 @@
+[0,2] Boas-vindas ao S.S. Aqua!|O seu Bilhete... está aí. Pode passar, por favor.
+[1] Pilotar um navio todo dia cansa! Hoje ele não sai.|Ele parte para a Cidade de Olivine às quartas e domingos!
+[3] Você veio de Johto?|Que inveja! Ouvi dizer que lá há muitos Pokémon raros.

@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 4681af03cc
+Meu marido vive feliz com os Pokémon que\nconseguiu em trocas.\rE eu vivo feliz com um marido tão bom.
+
+[1] b978b6c7fd
+Ah… Como sou feliz…
+
+[2] dd9e817403
+KANGASKHAN: Garu garuu.
+
+[3] 322dc94828
+ZUBAT: Zuba zubaa.

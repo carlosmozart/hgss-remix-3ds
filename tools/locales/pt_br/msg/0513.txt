@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] df4fdef0b2
+Eu queria comprar lembranças da Zona\nde Safári, mas ela não está aberta!\rAchei que só hoje estivesse fechada,\nmas ela nem existe mais!\rPor essa eu não esperava.
+
+[1] e5bce19944
+A Zona de Safári foi para Johto…\rOuvi dizer que agora o filho do Guarda\nvai cuidar do Pal Park!
+
+[2] 63cce854a4
+Já foi ao Pal Park?\rO filho do Guarda da Zona de Safári\ncuida dele com a esposa.\rCuidar de parques deve ser coisa\nde família.

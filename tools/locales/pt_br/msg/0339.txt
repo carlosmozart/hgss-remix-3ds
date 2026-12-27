@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] d5cc3dcb24
+Já foi à Cidade de Lavender? Lá tem uma\nTorre de Rádio bem alta.

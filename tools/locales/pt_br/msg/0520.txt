@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 464f477eb8
+Tenho tanta pena do Blaine. Ele perdeu\no Ginásio…
+
+[1] 1a02817dd4
+Já faz um ano que o vulcão entrou\nem erupção.\rAinda bem que todos saíram a tempo.

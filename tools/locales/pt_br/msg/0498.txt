@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 4a6a2bb6c1
+Quero comprar itens que aumentam\nos atributos dos Pokémon, mas não\ftenho dinheiro…
+
+[1] de24d47e84
+Você conhece o PP Up?\rEle aumenta os PP máximos de um golpe.\rAchei que encontraria aqui, mas dizem\nque não está à venda… Droga!
+
+[2] 030c91f149
+Usar itens nos Pokémon os deixa\nfelizes.\fMas alguns itens eles detestam…
+
+[3] f088f97d97
+Revele o Potencial dos Pokémon!\n4º andar - Coleção de Batalha

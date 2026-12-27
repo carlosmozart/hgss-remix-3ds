@@ -1,0 +1,7 @@
+[0] Olá!|Estamos fazendo um concurso de comilança. Agora não podemos atender. Desculpe.
+[1] Arf... Arf... Nhac... Nhac... Arf... Arf... Nhac... Nhac...|Em concurso de comida, eu me garanto.|Mas não aguento comida quente. Se eu tiver que comer depressa, a minha boca... Quente, quente, quente!
+[2] Nhac, nhoc, nhac... (Por favor, não fale comigo agora!)|Nhac, nhoc, cof... (A comida vai sair da minha boca...)
+[3] Nhac, nhac, nhac... ...Quê? Este é o concurso de comilança?|Ai!|Achei que fosse o de comer mais rápido...
+[4,5] Croc... Croc...|Ainda cabe mais! Manda mais, chef!
+[6] Maylene: Nhac, nhac, nhac... Concurso de comilança!|Nunca sonhei com uma coisa tão maravilhosa.|Depois da dieta rígida do treino, consigo comer como um HIPPOWDON.|E quem vence ainda come de graça. É um sonho que virou realidade!
+[7] Concurso de Comilança! Sem limite de tempo! Uma batalha sem fim!|Quem comer mais não paga nada!

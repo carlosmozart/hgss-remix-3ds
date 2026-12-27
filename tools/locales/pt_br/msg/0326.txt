@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 5637b595b1
+Monte da Lua à frente.\rA Praça do Monte da Lua fica no caminho\ndo topo!
+
+[1] 8ec167d3a7
+Nunca se viu uma pedra como esta!\rSerá… um meteorito do espaço?
+
+[2] b71038d168
+Tocar o meteorito aumentou a\nVelocidade de um certo Pokémon.
+
+[3] 57d38251a1
+Tocar o meteorito aumentou\na capacidade de defesa de um\fcerto Pokémon.
+
+[4] a62ce1cb5e
+Tocar o meteorito aumentou\na capacidade de ataque de um\fcerto Pokémon.
+
+[5] f690c8615e
+Tocar o meteorito equilibrou os\natributos de um certo Pokémon.

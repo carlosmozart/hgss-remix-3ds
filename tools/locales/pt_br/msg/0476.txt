@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 1e5b862565
+O Repelente é indispensável para quem\nvai explorar cavernas.\rMas, mesmo gostando de explorar, ainda\nnão fui a todas elas.
+
+[1] 900153737d
+Ouvi falar de um artesão que faz Poké\nBolas sob medida em Azalea, uma cidade\fde Johto.\rEu queria ter algumas.

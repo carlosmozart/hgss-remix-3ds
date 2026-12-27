@@ -1,0 +1,8 @@
+[0] ...É, e o Ginásio de Cinnabar sumiu. Fiquei pasmo.|...Sim? Estou no telefone. Vá embora!
+[1] JIGGLYPUFF: Puu pupuu.
+[2] A maioria dos Pokémon fica com sono ao ouvir um JIGGLYPUFF cantar.|Há vários golpes que só podem ser usados enquanto um Pokémon dorme.
+[3] Ahh... Se eu tivesse um HAUNTER...|Se você tiver um HAUNTER, troca pelo meu XATU, né?
+[4] Que maravilha! Ganhei o dia!|Graças a você, finalmente tenho o Pokémon que eu procurava... desde sempre!
+[5] Tem que ser um HAUNTER!|HAUNTER!!
+[6] Você nunca recusaria uma troca se tivesse um HAUNTER.|Quer dizer que não tem um. Só pode ser isso...
+[7] O que está achando do incrível XATU que eu lhe dei na troca?|Ele é incrível assim porque andava comigo, que sou incrível!

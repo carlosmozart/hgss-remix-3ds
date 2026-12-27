@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 35b43abe9c
+A Equipe Rocket não está mais em Kanto.\nSó isso já me deixa feliz.
+
+[1] 0f6c668b22
+Estou pensando em fazer compras\nem Saffron.\rÉ só seguir a estrada do norte, e você\nchega lá rapidinho.

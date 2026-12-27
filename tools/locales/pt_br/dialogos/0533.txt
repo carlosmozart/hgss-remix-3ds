@@ -1,0 +1,36 @@
+[0] Olá!|O Rei do Karatê, mestre do Dojo de Luta, está em uma caverna de Johto para treinar mais.
+[1] Olá!|Os Líderes de Ginásio podem usar o Dojo enquanto o Rei do Karatê está fora.|Se você registrar os telefones deles, pode ligar.|Eles dizem que aceitam o seu desafio com prazer, desde que não estejam ocupados.
+[2] “A luta pela vingança”
+[3] “Uma fratura complicada”
+[4] Falkner: Oi! Eu estava esperando você!|É um prazer poder batalhar com você de novo!
+[5] Falkner: Hmm... Ainda falta muito para eu ser o melhor...
+[6] Bugsy: Que bom ver você de novo!|Contemple a minha pesquisa sobre insetos!
+[7] Bugsy: Você deve ter estudado muito sobre Pokémon!
+[8] Whitney: Eu nunca quebro as minhas promessas! Vamos lá?
+[9] Whitney: Que força a sua! Mas da próxima vez eu não perco!
+[10] Chuck: Aí está você!|Prove o meu treinamento de 24 horas!
+[11] Chuck: Uá, há, há! Batalhar com você nunca é chato!
+[12] Jasmine: Aqui estamos, como prometido... Vamos começar?
+[13] Jasmine: Você faz jus à fama...
+[14] Morty: Eu estava falando de você agora mesmo... Vamos batalhar!
+[15] Morty: Perdi de novo...|Talvez você tenha algo mais do que força.
+[16] Pryce: Finalmente.|Não há necessidade de palavras. É pela batalha Pokémon que nos comunicamos.
+[17] Pryce: Hmm... Impressionante!
+[18] Clair: ...Você veio. Agora, vamos batalhar!
+[19] Clair: Muito bem. ...Agora, dê tudo de si!
+[20] Lt. Surge: Ei! A nossa promessa! Vamos batalhar de novo!
+[21] Lt. Surge: Ah, não! Que força! Mas um dia eu pago essa dívida.
+[22] Sabrina: Eu sabia que você viria! Tive um pressentimento.|O quê? A gente tinha combinado, então não é surpresa?|...Bem, talvez seja verdade.
+[23] Sabrina: Eu sei... que você vai me ligar de novo um dia.
+[24] Erika: Como vai? Que bom ver você de novo!|Este lugar não combina nem um pouco comigo, mas... vamos esquecer isso e batalhar!
+[25] Erika: A sua força aumentou ainda mais...
+[26] Misty: Então você está aqui... Não me faça esperar!|Ouvi muita coisa boa sobre você desde a nossa última batalha.|Deixe eu testar a sua força!
+[27] Misty: Uau! Você fica mais forte a cada batalha!
+[28] Brock: Muito bem! Hora de cumprir a nossa promessa! Vamos a uma batalha Pokémon!
+[29] Brock: Perdi de novo... Não é à toa que você vive se aventurando por aí!
+[30] Janine: Não posso usar as minhas técnicas ninja, mas não vou deixar você vencer!
+[31] Janine: Hoje eu perdi, mas da próxima vez eu ganho!
+[32] Blaine: Você cumpre a sua palavra. Isso é bom!
+[33] Blaine: Uááá!|Se eu soubesse que este Dojo ia ficar livre, nem teria precisado reconstruir o meu Ginásio.|Espere! Teria, sim, não é?
+[34] Blue: Ótimo! Obrigado por vir perder para mim!
+[35] Blue: Rá, rá, rá! A minha tática de intimidação não assusta você nem um pouco!

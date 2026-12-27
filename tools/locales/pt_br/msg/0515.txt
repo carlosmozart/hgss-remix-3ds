@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 29af8809cd
+Ei! Você tem uma Pokédex!\nFoi o Professor Oak que lhe deu?
+
+[1] a0840c1f2f
+Levei um baita susto no Ginásio. Estava\ncheio de garotas idênticas.
+
+[2] 59cf2aff6b
+Eu sou a Janine! Abracadabra… Puf!\r
+
+[3] cfe8ad0f20
+Viu? Agora estou igualzinha a ela!\r…?\rHã? Não deu certo?

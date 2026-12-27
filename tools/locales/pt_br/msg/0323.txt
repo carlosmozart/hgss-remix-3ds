@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 061ffaf581
+Então você é {STRVAR_1 3, 0, 0}? O Professor\nOak está esperando por você no\flaboratório dele, na Cidade de Pallet.\rEle também me entregou isto.\nÉ para você.\r
+
+[1] 061ffaf581
+Então você é {STRVAR_1 3, 0, 0}? O Professor\nOak está esperando por você no\flaboratório dele, na Cidade de Pallet.\rEle também me entregou isto.\nÉ para você.\r
+
+[2] 83076a1265
+A Cinza Sagrada é um item incrível, que\nrevive todos os Pokémon desmaiados!
+
+[3] 89bb66c735
+Ao norte fica a Cidade de Pewter.\nAo sul, a Cidade de Viridian.\rEu sei, eu sei. Pareço uma placa.

@@ -1,0 +1,4 @@
+[0] Há um Pokémon dormindo no meio da estrada.|É uma ótima chance de capturá-lo, mas como se faz para acordá-lo?
+[1] Havia um Pokémon dormindo no meio da estrada. Mas parece que ele sumiu.
+[2] O Navio Rápido é um ótimo lugar para conhecer gente e batalhar.
+[3] Oh? Você tem umas Insígnias que eu nunca vi.|Ah, entendi. São de Johto.

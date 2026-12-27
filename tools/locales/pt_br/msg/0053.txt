@@ -1,0 +1,79 @@
+#! nomes dialogo
+
+[0] 1d94330300
+Blaine: Ei, você!\rO meu Ginásio na Ilha Cinnabar foi\nqueimado pela erupção!\rMas não vou desistir! Dê uma olhada\nnesta caverna.\rFizemos dela um Ginásio, e eu continuo\nsendo o Líder!\rSe conseguir me derrotar, eu lhe dou a\nInsígnia do Ginásio!\rTudo pronto? Lá vamos nós!\r
+
+[1] 0b23ca5648
+Blaine: Incrível. Eu me consumi até o\nfim… Tome a Insígnia do Vulcão!\r
+
+[2] 92a28a2399
+{STRVAR_1 3, 0, 0} recebeu a Insígnia do Vulcão\nde Blaine!
+
+[3] 7330b5e6fa
+Blaine: Tome, leve isto também.\nChama-se Superaquecer!\rTem uma pequena desvantagem, mas é\npoderoso e vale muito a pena!\r
+
+[4] 6042ed6b74
+Blaine: Desta vez perdi, mas na próxima\neu ganho.\rQuando eu reconstruir o Ginásio\nde Cinnabar, temos que fazer\fuma revanche.
+
+[5] 7323b0954c
+Blaine: Meus Pokémon do tipo Fogo vão\nficar ainda mais fortes! Espere só\fpara ver!
+
+[6] 1660d83b55
+Uau, um Ginásio em uma caverna destas?\nEu adoraria explorá-la.\r
+
+[7] 73c07394f9
+A amargura de hoje é o progresso\nde amanhã.
+
+[8] 368c6ef749
+A amargura de hoje é o progresso\nde amanhã.\r
+
+[9] 214e3d6c9f
+Estou reunindo registros de batalhas.\rPode me ajudar?\r
+
+[10] 6399a29b71
+Eu não esperava que você fosse tão\nforte! Afinal, quem é você?
+
+[11] 8e686fd1d1
+Eu não esperava que você fosse tão\nforte! Afinal, quem é você?\r
+
+[12] cbc9449d30
+Uh! Parece que vai ser fácil\nderrotar você!\r
+
+[13] 49fedef9f7
+Mil perdões! Não percebi a sua força.
+
+[14] 0aea334317
+Mil perdões! Não percebi a sua força.\r
+
+[15] 8e110ab4fc
+O jaleco branco é a vida de quem\npesquisa. Podemos morar em uma caverna\fdestas, mas nunca esquecemos de lavar\fa roupa.\r
+
+[16] 27e8d4f4b1
+Não sei por quê, mas este jaleco branco\nfaz eu me sentir mais inteligente.
+
+[17] 94bb7c3b7c
+Não sei por quê, mas este jaleco branco\nfaz eu me sentir mais inteligente.\r
+
+[18] b74e04921b
+O Blaine pode ter perdido o Ginásio, mas\nnunca desiste. É a persistência dele\fque me motiva!\r
+
+[19] 3f72396ea8
+Junto com o Blaine, vamos reconstruir o\nnosso Ginásio!
+
+[20] 701f2a18db
+Junto com o Blaine, vamos reconstruir o\nnosso Ginásio!\r
+
+[21] a0d11459fc
+Perdemos o Ginásio na Ilha Cinnabar e\nficamos sem rumo até virmos para cá.\r
+
+[22] 02d5efb3fe
+Quando somos derrotados, nós\nnos afastamos…\rNão acha que somos muito honestos?\rNunca nos confunda com os Cientistas\nque ajudam gente ruim.
+
+[23] 957c005093
+Quando somos derrotados, nós\nnos afastamos…\rNão acha que somos muito honestos?\rNunca nos confunda com os Cientistas\nque ajudam gente ruim.\r
+
+[24] f5706bcb9a
+E aí, futura lenda!\rEste Ginásio está cheio de Treinadores,\ne as pedras da reconstrução\fatrapalham o caminho. Não vai ser fácil\fchegar ao Blaine!\rMas mantenha a calma e derrote um\npor um. Com certeza você vai achar\fo caminho!
+
+[25] f0d3b01966
+Um Líder que reconstrói o Ginásio\ne alguém que veio de Johto só\fpara desafiá-lo…\rEu testemunhei uma batalha ardente!

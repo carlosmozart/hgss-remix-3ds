@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] bd876c6e2a
+Senhor Fuji: Boas-vindas.\rHmm… Parece que você cria os seus\nPokémon com carinho e amor.\rQuem ama os Pokémon vem aqui prestar\nhomenagem a eles.\rPor favor, homenageie os espíritos\ndos Pokémon.\rTenho certeza de que eles vão\nficar felizes.
+
+[1] a28311a18b
+Acho que há outros lugares de descanso\nde Pokémon aqui.\rHá muitas câmaras em que só o Senhor\nFuji pode entrar.
+
+[2] a2e41863e7
+Vim com a minha mãe visitar os Pokémon\nque descansam aqui…
+
+[3] 57506e8235
+O Pokémon que viveu tanto\ntempo comigo…\rEu nem o tratava como um Pokémon!\nAmava como se fosse um neto…

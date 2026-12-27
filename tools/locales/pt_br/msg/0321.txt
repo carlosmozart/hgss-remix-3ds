@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 980a9f0898
+Esta é a Caverna DIGLETT.

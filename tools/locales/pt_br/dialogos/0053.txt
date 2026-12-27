@@ -1,0 +1,20 @@
+[0] Blaine: Ei, você!|O meu Ginásio na Ilha Cinnabar foi queimado pela erupção!|Mas não vou desistir! Dê uma olhada nesta caverna.|Fizemos dela um Ginásio, e eu continuo sendo o Líder!|Se conseguir me derrotar, eu lhe dou a Insígnia do Ginásio!|Tudo pronto? Lá vamos nós!
+[1] Blaine: Incrível. Eu me consumi até o fim... Tome a Insígnia do Vulcão!
+[2] {P} recebeu a Insígnia do Vulcão de Blaine!
+[3] Blaine: Tome, leve isto também. Chama-se Superaquecer!|Tem uma pequena desvantagem, mas é poderoso e vale muito a pena!
+[4] Blaine: Desta vez perdi, mas na próxima eu ganho.|Quando eu reconstruir o Ginásio de Cinnabar, temos que fazer uma revanche.
+[5] Blaine: Meus Pokémon do tipo Fogo vão ficar ainda mais fortes! Espere só para ver!
+[6] Uau, um Ginásio em uma caverna destas? Eu adoraria explorá-la.
+[7,8] A amargura de hoje é o progresso de amanhã.
+[9] Estou reunindo registros de batalhas.|Pode me ajudar?
+[10,11] Eu não esperava que você fosse tão forte! Afinal, quem é você?
+[12] Uh! Parece que vai ser fácil derrotar você!
+[13,14] Mil perdões! Não percebi a sua força.
+[15] O jaleco branco é a vida de quem pesquisa. Podemos morar em uma caverna destas, mas nunca esquecemos de lavar a roupa.
+[16,17] Não sei por quê, mas este jaleco branco faz eu me sentir mais inteligente.
+[18] O Blaine pode ter perdido o Ginásio, mas nunca desiste. É a persistência dele que me motiva!
+[19,20] Junto com o Blaine, vamos reconstruir o nosso Ginásio!
+[21] Perdemos o Ginásio na Ilha Cinnabar e ficamos sem rumo até virmos para cá.
+[22,23] Quando somos derrotados, nós nos afastamos...|Não acha que somos muito honestos?|Nunca nos confunda com os Cientistas que ajudam gente ruim.
+[24] E aí, futura lenda!|Este Ginásio está cheio de Treinadores, e as pedras da reconstrução atrapalham o caminho. Não vai ser fácil chegar ao Blaine!|Mas mantenha a calma e derrote um por um. Com certeza você vai achar o caminho!
+[25] Um Líder que reconstrói o Ginásio e alguém que veio de Johto só para desafiá-lo...|Eu testemunhei uma batalha ardente!

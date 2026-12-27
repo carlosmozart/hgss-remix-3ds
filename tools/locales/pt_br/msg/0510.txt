@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] 8c1344be22
+Olá!\rEstamos fazendo um concurso de\ncomilança. Agora não podemos\fatender. Desculpe.
+
+[1] 042ded02ff
+Arf… Arf… Nhac… Nhac… Arf… Arf…\nNhac… Nhac…\rEm concurso de comida, eu me garanto.\rMas não aguento comida quente.\nSe eu tiver que comer depressa, a minha\fboca… Quente, quente, quente!\r
+
+[2] cccd12e340
+Nhac, nhoc, nhac… (Por favor, não fale\ncomigo agora!)\rNhac, nhoc, cof… (A comida vai sair da\nminha boca…)\r
+
+[3] 9a650417c6
+Nhac, nhac, nhac… …Quê?\nEste é o concurso de comilança?\rAi!\rAchei que fosse o de comer mais rápido…\r
+
+[4] e34ead3dcf
+Croc… Croc…\rAinda cabe mais! Manda mais, chef!\r
+
+[5] e34ead3dcf
+Croc… Croc…\rAinda cabe mais! Manda mais, chef!\r
+
+[6] 01112dd9d4
+Maylene: Nhac, nhac, nhac… Concurso\nde comilança!\rNunca sonhei com uma coisa\ntão maravilhosa.\rDepois da dieta rígida do treino,\nconsigo comer como um HIPPOWDON.\rE quem vence ainda come de graça. É um\nsonho que virou realidade!\r
+
+[7] e0ccbf3eec
+Concurso de Comilança! Sem limite de\ntempo! Uma batalha sem fim!\rQuem comer mais não paga nada!

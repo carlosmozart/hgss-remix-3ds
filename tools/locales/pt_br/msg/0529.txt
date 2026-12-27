@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] 7492f59850
+A nossa cidade apareceu em um programa\nde rádio.\rÉ bom ouvir elogios à cidade da gente,\nmas dá um pouco de vergonha também.
+
+[1] e57bc0fb74
+Fui ao Ginásio louco para batalhar…\rE acabei entrando no Ginásio desativado\nao lado. Rapaz, que vergonha.
+
+[2] 5230e20569
+Esta é a casa da menina Imitadora.\rEla é tão boa em imitar o jeito de falar\ndos outros que confunde quem conversa\fcom ela.
+
+[3] 05894441cf
+A menina Imitadora parecia triste.\rEla disse que perdeu o seu querido\nPokéboneco de CLEFAIRY.
+
+[4] c93245159d
+Entrar em um beco pela primeira vez me\ndá um friozinho na barriga.
+
+[5] 7e37701f88
+Nhac… Nhoc…\rO gerente da Usina de Força era técnico\nde consertos em uma fabriquinha.\rNhoc… Nhoc…\rDe tanto trabalhar, ele foi subindo até\nvirar o gerente da Usina de Força.\fNhoc… Glup…\rImpressionante, não acha?\nAaah, estou cheio!
+
+[6] 48cb0423d9
+Esta é a Silph Co., famosa pelos seus\nprodutos Pokémon.\rNo passado, a Equipe Rocket quis tomar\na empresa por causa disso.
+
+[7] 585d33da4f
+Em Viridian há um lugar chamado Casa\ndos Treinadores, onde se reúne gente\fde toda parte.
+
+[8] 84439ed1c3
+Você veio de Johto?\rDá para voltar para casa num instante\ncom o Trem Magnético.
+
+[9] a1ef7eb7cd
+Linha Kanto-Johto do Trem Magnético\nEstação da Cidade de Saffron
+
+[10] ca4cc4bd5c
+Saffron\nA Brilhante Cidade Grande
+
+[11] e21c74903e
+Todos São Bem-vindos!\nDojo de Luta
+
+[12] ff9406b43f
+Ginásio Pokémon de Saffron\nLíder: Sabrina\rA Mestra dos Pokémon do Tipo Psíquico!
+
+[13] b16ff8bde2
+Silph Co.\nEdifício de Escritórios
+
+[14] b744f8a592
+Não Me Chame de Tio Psíquico!\nCasa do Senhor Psíquico

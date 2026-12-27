@@ -1,0 +1,3 @@
+[0,1] Ei, você aí. Pode procurar o meu colega?|Ele está de folga em algum canto, aquele imprestável!|Eu queria ir atrás dele, mas estou de guarda e não posso sair daqui.
+[2] Valeu! Dei uma bela bronca nele para ele parar de enrolar!
+[6] Oh, você me achou!|É melhor eu voltar para o vovô!

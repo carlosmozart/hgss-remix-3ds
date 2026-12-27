@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] fb45bd80ae
+Há um Pokémon dormindo no meio\nda estrada.\rÉ uma ótima chance de capturá-lo, mas\ncomo se faz para acordá-lo?
+
+[1] 47d83bb3d7
+Havia um Pokémon dormindo no meio da\nestrada. Mas parece que ele sumiu.
+
+[2] fd9b44231e
+O Navio Rápido é um ótimo lugar para\nconhecer gente e batalhar.
+
+[3] 6dde691b51
+Oh? Você tem umas Insígnias que eu\nnunca vi.\rAh, entendi. São de Johto.

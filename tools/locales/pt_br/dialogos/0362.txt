@@ -1,0 +1,9 @@
+[0] Ah, não!|Escondido eu estava, mas você me achou rapidinho!|Só eu de outro país sou...|Mas! Nada de grande negócio, tá?|Pensei eu: se parar a energia, pânico grande e azar para povo daqui vai ser!|Segredo a minha missão é, então contar para você eu não vou!|Mas! Se batalha contra mim você ganhar, homem eu vou ser e meu segredo a você contar. Entendeu? Batalha começar vamos!
+[2] Tá. O meu segredo a você contar eu vou.|Peça da Máquina roubada por mim foi. No Ginásio da Cerulean eu escondi.|Perto da boia ela está. No Ginásio procure você.|Mas de mim não se esqueça! Derrotar você Equipe Rocket vai.|Da Johto virão eles, meus aliados, sim. Vingança terão.
+[3] ...|O que você diz? Equipe Rocket tchau, tchauzinho? Que acabou você diz?|Ah, não! O que agora fazer devo eu?|...Tá.|Para o meu país voltar eu vou.|Equipe Rocket lá eu farei. Adeus! Até mais!
+[4] Quem é esse cara de preto? Se metendo entre mim e a minha namorada...!
+[5] Enfim, sós. Você não vai nos atrapalhar, né?
+[6] Pode deixar a gente em paz?|Está rolando uma química entre nós, e finalmente está dando certo.
+[7] Q-quem é você?
+[8] Qual é a daquele cara? “Cerulean... perto da boia”, a “Peça da Máquina”? Do que ele estava falando?
+[9] Pode ir andando. Obrigada. Não precisa estragar esta química.

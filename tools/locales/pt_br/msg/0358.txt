@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 876abd5327
+Rota 18\nFuchsia a leste

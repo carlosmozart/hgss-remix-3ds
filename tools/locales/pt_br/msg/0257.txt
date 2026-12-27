@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] a02e7686d4
+Boas-vindas ao S.S. Aqua!\rO seu Bilhete… está aí. Pode passar,\npor favor.\r
+
+[1] 7a6a9cc43b
+Pilotar um navio todo dia cansa! Hoje\nele não sai.\rEle parte para a Cidade de Olivine às\nquartas e domingos!
+
+[2] 37df5d1b59
+Boas-vindas ao S.S. Aqua!\rO seu Bilhete… está aí. Pode passar,\npor favor.
+
+[3] 1d946528eb
+Você veio de Johto?\rQue inveja! Ouvi dizer que lá há muitos\nPokémon raros.

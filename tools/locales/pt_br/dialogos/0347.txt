@@ -1,0 +1,2 @@
+[0] Olá! De passagem?|Já viu a Caverna DIGLETT? Normalmente, dá para ir por ela até a Rota 2, mas há um SNORLAX dormindo na entrada. Alguém precisa acordá-lo!
+[1] Olá! De passagem?|Já foi à Caverna DIGLETT? Agora que o SNORLAX dorminhoco se foi, dá para ir por ela até a Rota 2!

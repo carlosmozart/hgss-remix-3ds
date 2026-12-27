@@ -1,0 +1,21 @@
+[0] Eu sou o Diretor do Jogo!|Completar a Pokédex é difícil, mas não desista!|Você consegue! É sério!
+[1] Uau, você conseguiu! Completou a Pokédex de Johto!|Impressionante! Estou pasmo! Você merece uma recompensa! É sério!
+[2] Uau! Excelente! Você completou a Pokédex! Parabéns!|É coisa de gênio do século! É sério!|A Game Freak vai lhe dar um prêmio para provar que é verdade!
+[3] Aposto que foi um longo caminho até completar a Pokédex.|Lembre-se: o mais precioso de tudo foi o tempo que você passou andando por aí para completá-la.|Falei uma coisa profunda! É sério!
+[4] Eu sou o Artista Gráfico! Sou um mestre dos pixels!
+[5] Eu sou o Programador!|Controlo o mundo dos jogos com a ponta dos dedos!
+[6] Eu sou o Projetista! Tenho ótimas ideias!|O lugar onde você está agora não é exceção! Rá, rá, rá!
+[7] Eu sou o Compositor! Faço as músicas.|Se você juntar as oito Insígnias de Kanto e me mostrar, vai ganhar uma coisa legal.
+[8] Eu sou o Compositor! Faço as músicas.|Uau, você já juntou todas as Insígnias de Kanto! Que ótimo!|Vou lhe dar uma coisa legal por isso.
+[10] O GB é uma coisa retangular, com tela em preto e branco, em que a gente jogava os primeiros Pokémon... Ah, não! Esse era o Game Boy!|Ligue o Sons do GB e você vai ouvir uns sons nostálgicos.|É um aparelho cheio de maravilhas! Experimente em vários lugares!|Em alguns não dá para ouvir as músicas clássicas...|Mas é a vida!
+[11] Acho o Sons do GB incrível! Até os lugares construídos há pouco têm músicas clássicas ótimas.|Contemple toda a minha paixão!|...Eu disse “contemple”? O que estou dizendo?|Enfim, experimente em vários lugares!|Em alguns não dá para ouvir as músicas clássicas...|Mas é a vida!
+[12] Lyra: Oi, {P}!
+[13] Ethan: Ei, {P}!
+[14] Lyra: Adivinhe só!|Aquele Compositor ali me mostrou uma coisa legal.|É uma máquina retrô de alta tecnologia para ouvir as músicas do Game Boy!|Ele disse que dá uma a quem juntar todas as Insígnias de Kanto.|Que tal tentar, {P}? Até mais!
+[15] Ethan: Adivinhe só!|Aquele Compositor ali me mostrou uma coisa legal.|É uma máquina retrô de alta tecnologia para ouvir as músicas do Game Boy!|Ele disse que dá uma a quem juntar todas as Insígnias de Kanto.|Que tal tentar, {P}? Até mais!
+[16] Game Freak//Sala de Desenvolvimento
+[17] Este elevador vai direto do 1º andar ao terraço.
+[18] É o programa do jogo.|Mexer nele pode estragar tudo. Não toque!
+[19] Há adesivos de Pokémon por toda a mesa!
+[20] Há muitos álbuns de fotos e livros sobre mitos!
+[21] O que você acha?|Eu sou o Presidente daqui.|Estamos refazendo um jogo antigo, mas é um baita desafio.|Os fãs antigos não querem que a gente mexa nas boas lembranças deles... mas não faz sentido só repetir a mesma coisa, né?|Queremos fazer algo que traga lembranças e, ao mesmo tempo, seja todo novo!|Estou neste ramo há 20 anos, mas criar um jogo é sempre um desafio gratificante!

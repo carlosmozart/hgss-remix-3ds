@@ -1,0 +1,91 @@
+#! nomes dialogo
+
+[0] 22f7fd09bf
+Boas-vindas!\rSó para avisar: todas as peças\ngrandes foram para exposições em\foutros museus.\rEntão, por enquanto, a entrada\né grátis!\rPode entrar.
+
+[1] d64675bb3e
+Você sabia que dá para extrair Pokémon\nde Fósseis?\rSe um dia precisar, deixe comigo!\r
+
+[2] 3f8ea2001f
+Volte se quiser extrair algum Pokémon.
+
+[3] 6331ea2074
+Vou extraí-lo para você.\rVolte daqui a pouco!
+
+[4] 5f7789145e
+Olá!\rExtraí um Pokémon do seu Fóssil!\rEle se chama {STRVAR_1 0, 0, 0}.\nCuide bem dele!\r
+
+[5] bde6cdc162
+Opa! Sua equipe está completa.\rQue tal ir ao PC abrir espaço para ele?
+
+[6] 4c9b62eafd
+Ei! Você não tem nenhum Fóssil.\rOuvi dizer que às vezes se acham\nFósseis ao quebrar pedras nas Ruínas\fde Alph e em outros lugares.
+
+[7] b15ed86b1f
+Quer extrair o Pokémon deste\nFóssil: {STRVAR_1 8, 0, 0}?{YESNO 0}
+
+[8] 39be0cbf00
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 0, 1, 0}!
+
+[9] 5c84982126
+Quer dar um apelido a {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[10] 046498bd71
+Dizem que caíram meteoritos perto da\nCidade de Pewter.\rAdoraríamos expô-los aqui no\nmuseu, mas…\rParece que esses meteoritos emitem\numa energia estranha e não podem\fser levados…
+
+[11] 75538dd2b0
+Há dois lugares que eu amo! Um são as\nRuínas de Alph, em Johto…\rO outro é o Museu de Pewter!\nÉ tão silencioso que me acalma.\rSente a admirável história daqui se\naproximando de mansinho?
+
+[12] 2f5f64a94a
+Devo ser grato por ter vivido tanto.\rNunca pensei que veria os ossos de\num dragão!
+
+[13] e4eb789ff0
+………………\rTodas aquelas estrelas brilhando\nà noite são pedras que nunca\fvou conhecer…
+
+[14] 42d4caa37b
+Steven: Quem se dedica àquilo em que\nacredita se destaca na multidão.\rMas a minha paixão não é menor que\na sua.\r
+
+[15] bcb47cf9bc
+Uau! Isso que você tem…!\r
+
+[16] b8bc43a14e
+Esta pedra é… tão misteriosa!\rParece que algo brilha lá dentro…\nÉ uma pedra modesta… mas que esconde\falgo maravilhoso!\rVocê devia mostrá-la a especialistas.\r
+
+[17] 9435a61361
+{STRVAR_1 3, 0, 0} entregou a Pedra Enigma\nao pesquisador!\r
+
+[18] 27ecadae1e
+Vou examiná-la.\nPode esperar um segundo?\r
+
+[19] ac935b4758
+Agradeço a paciência! Demorou um\npouco, mas confirmei!\rIsto é um Orbe que contém a chamada\n{COLOR 2}Joia da Alma{COLOR 0}.\r
+
+[20] baa2a6c35a
+A Joia da Alma não é uma coisa comum, e\né raro ver uma. Eu adoraria estudá-la\fde perto.
+
+[21] afdb3281b3
+Steven: Dizem que a Joia da Alma é\no espírito solidificado de LATIAS\fe LATIOS.\rEla tem o poder de despertar o\nverdadeiro potencial dos dois.\rDizem que os espíritos desses Pokémon e\na Joia da Alma chamam um pelo outro…\rSó uma coisa me intriga: o lugar onde\nela foi achada. Por que Kanto?\r
+
+[22] a9efc3b629
+Fibroso e retorcido… Será o Fóssil de\numa planta?
+
+[23] db442a9ba8
+É um Fóssil curvo e afiado. Será…\no Fóssil de um carnívoro?
+
+[24] 61e1c8d718
+É achatado e parece duro. Será…\numa parte que protegia o corpo?
+
+[25] 6e82229cca
+Há alguma coisa dentro da resina de\nárvore endurecida!\rSe der para tirá-la, será que se extrai\num Pokémon de tempos antigos…?
+
+[26] ce8ebf53ec
+Pequenos ossos foram montados e\nformam uma espécie de Pokémon!
+
+[27] 1d49259e90
+Há palavras gravadas na pedra áspera…\r“Objeto não identificado achado no\nMonte da Lua. Possivelmente, uma pedra\fda lua.”
+
+[28] f59d91b682
+Há livros grossos e muito folheados!\r“Princípios da Extração de Fósseis”\n“Manual de Arqueologia”\f“Pokémon Perdidos”\f“Ancestrais dos Pokémon”\f“Amizades entre Pessoas e Pokémon”\f“Cuidados na Terra Fértil de Kanto”
+
+[29] ccfde7b39c
+O nosso museu expõe principalmente\nFósseis e peças de Kanto.\rConheça os Pokémon extintos pelo que\nrestou deles e viaje no tempo até o\fmundo antigo.

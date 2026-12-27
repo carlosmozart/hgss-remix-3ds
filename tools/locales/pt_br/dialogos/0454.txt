@@ -1,0 +1,10 @@
+[0] Blue: E aí! Finalmente chegou, hein?|Em Cinnabar eu não estava no clima, mas agora estou pronto para batalhar com você.|...|Quer dizer que você venceu todos os Ginásios de Johto?|Rá, rá, rá! Há! Os Ginásios de Johto são tão ruins assim?|Ei, não esquente. Batalhando, já vou saber qual é a sua.
+[1] Blue: Não acredito!|Como é que eu fui perder para você?|...|Tch, tá bom... Tome, leve. É a Insígnia da Terra.
+[2] {P} recebeu a Insígnia da Terra de Blue!
+[3] Blue: Com essa Insígnia, você pode usar o golpe de MO Escalada! Tome!|Leve isto também!
+[4] Blue: Ela contém Truque de Agilidade!|Por um tempo, os Pokémon mais lentos agem antes dos mais rápidos.|É um golpe cheio de truques, né? Daí o nome!
+[5] Blue: ...|Tá certo, eu me enganei. Você é para valer. Treina muito bem.|Mas um dia eu vou vencer você. Não se esqueça disso!
+[6,8] E aí, futura lenda!|O chão daqui é instável, então é melhor guardar os seus Pokémon... agora!|O Líder do Ginásio é o cara que enfrentou o Campeão há três anos.|Ele não é moleza. Dê tudo de si!
+[7] Rapaz, que força a sua...|Foi uma batalha inspiradora. Até me fez chorar.
+[9] Ginásio Pokémon de Viridian
+[10] Ginásio Pokémon de Viridian|Líder: Blue//Quem já venceu: {P}

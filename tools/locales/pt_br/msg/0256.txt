@@ -1,0 +1,43 @@
+#! nomes dialogo
+
+[0] 32c32f9049
+Certo! Só faltava você embarcar.\r
+
+[1] 242a07bc86
+Hã? Parece que o navio não vai sair\ntão cedo.
+
+[2] 113f679fd6
+Se eu voltar são e salvo desta viagem e\nder os meus primeiros passos em Olivine,\fvocê vai morar lá comigo?\rPor favor! Eu imploro!
+
+[3] d2353a5351
+Ele só trabalha em um navio de passeio.\nTem mania de exagerar.\r
+
+[4] 78c554ebd7
+Sabrina: De repente… me deu vontade de\nver o mar…\rTalvez seja divertido trocar telefones\ncom você…\rQuer o meu?{YESNO 0}
+
+[5] a08e62ebb2
+{STRVAR_1 3, 0, 0} registrou a Sabrina\nno Pokégear!
+
+[6] c38a9e3acf
+Sabrina: Acho que posso cumprir a\npromessa se você me ligar aos domingos,\fperto do meio-dia.
+
+[7] 378ce2fb55
+Sabrina: Entendo… Achei que a gente\nfaria uma boa amizade.
+
+[8] f3ed685c63
+Sabrina: Agora você quer o meu\ntelefone? Vejo nos seus olhos…{YESNO 0}
+
+[9] 02bf5806fc
+Sabrina: É você…\rQue tal uma foto aqui, com esta\nagradável brisa do mar?{YESNO 0}
+
+[10] 50cc90352e
+Sabrina: Tudo pronto?\r
+
+[11] 42b9bb616f
+Sabrina: Acho que ficou boa.
+
+[12] 162dff7faf
+Sabrina: Entendo… Achei que você\nficaria bem na foto…
+
+[13] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

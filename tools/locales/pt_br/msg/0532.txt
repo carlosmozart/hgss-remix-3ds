@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] e2f86bf76b
+Como são os Centros Pokémon de Johto?\r…Ah, entendi. Então não são muito\ndiferentes dos de Kanto.\rAí eu vou pedir ao meu amigo de Johto\nque pegue um MARILL e troque comigo!
+
+[1] ceef6d7c73
+Acabei de vir pelo Túnel de Pedra. Havia\numa confusão na Usina de Força.
+
+[2] 261df4b032
+Nem toda aventura tem mares\ne montanhas!\rO dia a dia também pode ser\numa aventura!\r…A propósito, ouvi falarem de uma\ncaverna em Cerulean.\rVocê sabe de alguma coisa?
+
+[3] cbe3761878
+A sede da Silph Co. e a estação do\nTrem Magnético: é o que há para ver\fem Saffron.

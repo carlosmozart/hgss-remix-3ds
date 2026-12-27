@@ -1,0 +1,17 @@
+[0] {SIZE 200}Tum!{SIZE 100}
+[1] Ops! Eu muito desculpa! Você não machucou, tá? Eu muito ocupado. Sem tempo para falar com você. Não bom para mim se alguém ver.
+[2] Ah, não! Você já me viu! Eu fazer erro grande!
+[3] Ei, você! Esquecer que me viu, tá? Você não viu, não ouviu, não sabe nada, tá? Tchau! Tchau, tchauzinho!
+[4] Desculpe, volto daqui a um tempo.//Misty, Líder do Ginásio
+[5] Já que a Misty saiu, a gente também vai sair.//Treinadores do Ginásio
+[6] Ginásio Pokémon de Cerulean
+[7] Ginásio Pokémon de Cerulean|Líder: Misty//Quem já venceu: {P}
+[8] Misty: Eu estava esperando você, sua peste!|Você pode ter muitas Insígnias de Johto, mas é melhor não me subestimar.|Meus Pokémon do tipo Água são fortes!
+[9] Misty: Você é mesmo demais...|Eu admito que você tem habilidade...|Tome. É a Insígnia da Cascata.
+[10] {P} recebeu a Insígnia da Cascata de Misty!
+[11] Misty: Tome mais uma lembrança desta batalha. Pode pegar!
+[12] Misty: Ela contém o golpe Pulso d’Água.|Às vezes, ele confunde o inimigo.|Se você derrotou tanta gente desde Johto, com certeza vai fazer bom uso dele.
+[13] Misty: Há muitos Treinadores fortes em Johto?|Um dia, vou sair em jornada para batalhar com Treinadores fortes!
+[14] E aí, futura lenda!|Como a Misty saiu, eu também fui me divertir. He, he, he.
+[15] Uh, você me mostrou a força que tem.|Como sempre, foi uma ótima batalha!
+[16] ...!|{P} pegou o item preto que estava ao lado da piscina.|É a Peça de uma máquina!

@@ -1,0 +1,4 @@
+[0] Ao norte de Lavender fica o Túnel de Pedra.|Passe por ele para chegar à Usina de Força.
+[1] Há um programa de rádio que toca música de Pokéflauta.|Oh? Ah, o seu rádio precisa de um Cartão EXPN para sintonizá-lo.
+[2] Se a Usina de Força não funciona, o Trem Magnético também não anda...|E a Estação de Rádio também não consegue transmitir...
+[3] O Diretor da Estação de Rádio estava todo feliz.|Ele disse que voltaram ao ar porque a Usina de Força está funcionando direitinho de novo.

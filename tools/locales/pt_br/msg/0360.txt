@@ -1,0 +1,76 @@
+#! nomes dialogo
+
+[0] af30316f69
+Liga Pokémon\nEntrada da Estrada da Vitória
+
+[1] 23b0bfcbf7
+Parece que CELEBI fez você viajar no\ntempo… para o passado!\r
+
+[2] 37c4841ac9
+{STRVAR_1 3, 0, 0}: Você me disse… que era o\nnúmero um do mundo!\rVai desistir?\rO que você vai fazer agora?\r
+
+[3] 6aed62339d
+{STRVAR_1 3, 0, 0}: Número um em quê?\rJuntar tanta gente só para ser\nderrotado por uma simples criança!\r
+
+[4] 7a9cfa37ac
+{STRVAR_1 3, 0, 0}: Eu não entendo você!\rNada do que você diz faz sentido!\r
+
+[5] e61919fd5d
+{STRVAR_1 3, 0, 0}: Eu não quero\nentender você!\rNunca vou ser como você.\rUm covarde quando está sozinho e um\ntirano na frente de outros covardes!\rEu vou ser forte!\rVou ser um homem mais forte, e\ncompletamente sozinho!\r
+
+[6] abc83fc36f
+{SIZE 200}Sozinho!{SIZE 100}\r
+
+[7] 72c544ebf7
+{STRVAR_1 3, 0, 0}: …O que está olhando?\r
+
+[8] 468e1331cd
+………………\rÉ preciso reconhecer a derrota antes\nde seguir em frente…\rVou seguir sozinho… por enquanto…\rPara um dia formar uma organização\nmais forte!\r
+
+[9] 2a2b6220f5
+É juntando o potencial de muitos que se\ncria um poder enorme… Uma organização\fé isso…\rEssa é a força de uma organização!\rEu falhei… em aproveitar ao máximo o\npotencial dos meus subordinados…!\rMas um dia você vai ver a minha volta e\na da minha {COLOR 1}Equipe Rocket{COLOR 0}!\r
+
+[10] 30485c61ac
+……………… Um dia, você vai entender.\r
+
+[11] 07af83d3bf
+Ethan: Onde a gente está…?\r
+
+[12] 92f5a5f4ae
+Lyra: Onde a gente está…?\r
+
+[13] 816d73316d
+Ethan: A Floresta Ilex sumiu!\r…Não, não é isso. Parece que a gente\nfoi parar em outro lugar…?\r
+
+[14] 43f0fe75c4
+Lyra: A Floresta Ilex sumiu!\r…Não, não é isso. Parece que a gente\nfoi parar em outro lugar…?\r
+
+[15] d34b2114f2
+{STRVAR_1 3, 0, 0}, tem alguma coisa estranha!\rOuvi o rádio falar de uma data de três\nanos atrás!\r
+
+[16] d34b2114f2
+{STRVAR_1 3, 0, 0}, tem alguma coisa estranha!\rOuvi o rádio falar de uma data de três\nanos atrás!\r
+
+[17] d12a2519b4
+Aquele ali… é mesmo… CELEBI?\rIsso explica tudo!\nSó pode ter sido CELEBI!\rO meu avô me contou que CELEBI viaja\npelo tempo com um poder místico\fchamado {COLOR 1}Viagem no Tempo{COLOR 0}!\rCELEBI deve ter levado a gente de\nvolta no tempo! De verdade!\r
+
+[18] d12a2519b4
+Aquele ali… é mesmo… CELEBI?\rIsso explica tudo!\nSó pode ter sido CELEBI!\rO meu avô me contou que CELEBI viaja\npelo tempo com um poder místico\fchamado {COLOR 1}Viagem no Tempo{COLOR 0}!\rCELEBI deve ter levado a gente de\nvolta no tempo! De verdade!\r
+
+[19] 3eb4f9d439
+{STRVAR_1 3, 0, 0}, tem mais alguém aqui além da\ngente! Vamos descobrir quem é!\r
+
+[20] 3eb4f9d439
+{STRVAR_1 3, 0, 0}, tem mais alguém aqui além da\ngente! Vamos descobrir quem é!\r
+
+[21] 4b9a7fb71b
+Ethan: Quem ele pensa que é?\nNão precisava disso!\rMas do que eles estavam falando?\nA volta da {COLOR 1}Equipe Rocket{COLOR 0}…?\rDizem que uma criança expulsou a\nEquipe Rocket da região de Kanto há\ftrês anos.\rEntão a gente voltou mesmo três anos!\r
+
+[22] 3deac303a3
+Lyra: Quem ele pensa que é?\nNão precisava disso!\rMas do que eles estavam falando?\nA volta da {COLOR 1}Equipe Rocket{COLOR 0}…?\rDizem que uma criança expulsou a\nEquipe Rocket da região de Kanto há\ftrês anos.\rEntão a gente voltou mesmo três anos!\r
+
+[23] c9ac99c312
+Ah, não! Está acontecendo de novo…!\rÉ a {COLOR 1}Viagem no Tempo{COLOR 0} de CELEBI!\r
+
+[24] c9ac99c312
+Ah, não! Está acontecendo de novo…!\rÉ a {COLOR 1}Viagem no Tempo{COLOR 0} de CELEBI!\r

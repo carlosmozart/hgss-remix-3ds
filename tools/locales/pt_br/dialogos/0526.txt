@@ -1,0 +1,2 @@
+[0] Eu sou Karen, da Elite dos Quatro.|Você é {P}? Que divertido. Eu adoro Pokémon do tipo Sombrio.|Sou conhecida pelas minhas táticas avassaladoras.|Acha que aguenta? Pelo menos tente me divertir.|Vamos lá.
+[1,2] Pokémon fortes.|Pokémon fracos.|Isso é só a visão egoísta das pessoas.|Quem treina de verdade deve tentar vencer com os Pokémon de que mais gosta.|Gostei do seu estilo. Você entende o que é importante.|Vá em frente. O Campeão está esperando.

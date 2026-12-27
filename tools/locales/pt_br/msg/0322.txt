@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 9027e4f28a
+Minha nossa pepita! Faz muito tempo que\nnão recebo visita.\rEstou doido de alegria!\nComo você brilha feito uma Pepita, tome\fum presentinho.\r
+
+[2] b939f06d7c
+É uma Pepita.\rNão tenho nenhuma pepita de sabedoria\npara dar, então vai essa mesmo!

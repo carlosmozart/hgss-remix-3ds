@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] a843cbae40
+Boas-vindas!\rFique à vontade para conhecer\neste andar.
+
+[1] 75314072e0
+Desculpe, mas só dá para visitar\no térreo.\rDesde que uma quadrilha tomou a Torre\nde Rádio de Johto, tivemos que reforçar\fa segurança.
+
+[2] 3009612d7f
+Muita gente trabalha duro aqui na Torre\nde Rádio.\rDevem estar fazendo o melhor para\ntransmitir bons programas.
+
+[3] 0c9a0578a8
+Ah, não, não, não!\rEstamos fora do ar desde que a Usina de\nForça parou.\rTodo o meu esforço para criar esta\nestação vai por água abaixo se eu não\fpuder transmitir. Vou à falência!
+
+[4] 436a0a11e4
+Ah! Então foi você, {STRVAR_1 3, 0, 0}, quem\nresolveu o problema da Usina de Força?\rGraças a você, não perdi o emprego.\nVocê salvou a minha vida! Por favor,\faceite isto como agradecimento.\r
+
+[5] 436a0a11e4
+Ah! Então foi você, {STRVAR_1 3, 0, 0}, quem\nresolveu o problema da Usina de Força?\rGraças a você, não perdi o emprego.\nVocê salvou a minha vida! Por favor,\faceite isto como agradecimento.\r
+
+[6] edfd13b829
+O Diretor instalou o Cartão EXPN no\nPokégear de {STRVAR_1 3, 0, 0}!\rO Pokégear de {STRVAR_1 3, 0, 0} foi melhorado!
+
+[7] c353660e67
+Com isso, você pode sintonizar ainda\nmais programas de rádio aqui em Kanto.\fGá, há, há, há!
+
+[8] 96553379cd
+Olá! Eu sou o grande Diretor Musical!\rHã? O seu Pokégear não sintoniza os\nmeus programas de música.\rQue infelicidade!\rSe você o melhorar com o Cartão EXPN,\nvai conseguir. Não fique sem o seu!
+
+[9] 8719062e3b
+Olá! Eu sou o grande Diretor Musical!\rSou o responsável pelas belas melodias\nque vão ao ar.\rNão fique por fora. Pegue a sua música\nno ar!
+
+[10] 0b16982dc5
+Térreo: Recepção\n1º andar: Vendas\f2º andar: Pessoal\f3º andar: Produção\f4º andar: Sala do Diretor\n
+
+[11] 46ecfebc7d
+Anime os Pokémon com o Suave Som\nda Pokéflauta.\rO programa da Pokéflauta só pega na\nregião de Kanto.\rTente sintonizar na parte de cima\ndo rádio!

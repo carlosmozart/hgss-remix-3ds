@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[3] 8228c669d2
+Gerente: Meu amado gerador!\rContinue mandando eletricidade para\nque Kanto tenha uma vida agradável!
+
+[4] b168501250
+Vamos ter que reforçar a segurança\npara que uma coisa dessas nunca\fmais aconteça!
+
+[5] b585541a9e
+O gerador está funcionando.\nEstá sobrando eletricidade.
+
+[6] 9e33d617ea
+O gerador voltou a funcionar!
+
+[7] e2390daec2
+Desde que o gerador foi consertado, o\nGerente está todo animado.
+
+[8] 376d6e2262
+Muito bem! Enfim o Trem Magnético pode\nvoltar a andar.
+
+[9] b0ad582fb2
+Eu coleciono Pokémon.\nVocê tem um DUGTRIO?\rQuer trocar pelo meu MAGNETON?{YESNO 0}
+
+[10] 09edd35b00
+Eba! Consegui um DUGTRIO! Obrigado!
+
+[11] 3672ab1000
+Hã? Isso não é um DUGTRIO.\nQue decepção…
+
+[12] 871043394b
+Não quer trocar? Ahh…
+
+[13] 5559af8da5
+Oi, como vai o meu antigo MAGNETON?
+
+[14] 522199459f
+Lemas da equipe:\r1. A eletricidade não é infinita.\n2. Economize sempre que puder.\f3. Cuidem uns dos outros.\f4. É proibido ficar à toa.\f5. Use sapatos com sola de borracha.\f6. O Gerente é incrível.
+
+[15] cae1ffe4a9
+Use a eletricidade com sabedoria\npara uma vida clara e agradável.\fUsina de Força de Kanto

@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 0367438baf
+Fuá, há, há, há!\rEu sou Koga, da Elite dos Quatro. Vivo\nnas sombras: sou um ninja!\rO meu estilo intrincado vai confundir e\ndestruir você!\rConfusão, sono, veneno…\rPrepare-se para ser vítima das minhas\ntécnicas sinistras!\rFuá, há, há, há!\rPokémon não é só força bruta.\nLogo você vai ver!\r
+
+[1] 4bdb4a8dbd
+Usei contra você tudo o que eu tinha.\nMas o meu esforço foi em vão.\rPreciso afiar as minhas habilidades.\rVá para a próxima sala e ponha as suas\nà prova!\r
+
+[2] 5738fa719d
+Usei contra você tudo o que eu tinha.\nMas o meu esforço foi em vão.\rPreciso afiar as minhas habilidades.\rVá para a próxima sala e ponha as suas\nà prova!

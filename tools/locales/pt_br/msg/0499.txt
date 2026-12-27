@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] 079d31bda3
+Uma máquina de bebidas com roleta\nde prêmios…\rGanhar algo de graça deixa a gente\nfeliz, mesmo que custe só $200.\rA felicidade não vem do preço\ndas coisas.\rEla depende do coração de quem recebe…
+
+[1] 729b0bf891
+Ahh! Aqui não tem jogos!\nEu queria jogar…
+
+[2] f0104fe889
+Descanse nas Máquinas de Bebidas\n5º andar - Terraço
+
+[3] 4c2f1fcc22
+É uma máquina de bebidas. O que você\nquer beber?{YESNO 0}
+
+[4] e8c890e240
+Clang!\rCaiu uma lata: {STRVAR_1 8, 0, 0}!\r
+
+[5] 753a66b910
+Clang!\rBônus!\nCaiu mais uma lata: {STRVAR_1 8, 0, 0}!\r
+
+[6] 7c96998b66
+O dinheiro não dá…
+
+[7] a6ac58786a
+Você decidiu não comprar bebida.

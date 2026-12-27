@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 413e491b63
+Rota 1\nPallet ao sul

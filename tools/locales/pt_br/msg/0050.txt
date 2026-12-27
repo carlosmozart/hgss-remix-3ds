@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] f23c7ec26a
+Esta é a Praça do Monte da Lua.\rNão jogue lixo no chão. Use a lixeira!
+
+[1] 38ee942e17
+Fechado por hoje.

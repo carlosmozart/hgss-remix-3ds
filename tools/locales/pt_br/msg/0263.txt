@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 65c23ffa41
+Ei, você aí.\nPode procurar o meu colega?\rEle está de folga em algum canto,\naquele imprestável!\rEu queria ir atrás dele, mas estou de\nguarda e não posso sair daqui.\r
+
+[1] 91d48445b5
+Ei, você aí.\nPode procurar o meu colega?\rEle está de folga em algum canto,\naquele imprestável!\rEu queria ir atrás dele, mas estou de\nguarda e não posso sair daqui.
+
+[2] a7f78f2073
+Valeu! Dei uma bela bronca nele para\nele parar de enrolar!
+
+[6] c9e04bea72
+Oh, você me achou!\rÉ melhor eu voltar para o vovô!\r

@@ -1,0 +1,15 @@
+[0] {P}: Oi! Você gosta de Pokémon?|{P}: Hã, não, eu é que perguntei.|{P}: Hein? Que gente estranha!
+[1] {P}: Oi. Você deve gostar de Pokémon.|{P}: Não, eu não. Eu perguntei a você.|{P}: Como é? Que gente esquisita!
+[2] Imitadora: Hmm? Parar de imitar? Mas é o meu passatempo favorito!
+[3,4] {P}: Oi! Ouvi dizer que você perdeu o seu querido Pokéboneco.|{P}: Se eu achar, você me dá um Passe do Trem Magnético?|{P}: Vou procurar para você.|{P}: Acha que perdeu quando foi à Cidade de Vermilion?
+[5] Imitadora: Como é?|Não sou eu que decido o que você vai fazer?|Mas estou tão preocupada... E se alguém achar?
+[6] Imitadora: Eba! É o meu Pokéboneco de CLEFAIRY!|Está vendo o rasgo na costura do braço direito? É a prova!|Tá bom. Vou lhe dar este Passe do Trem Magnético, como prometi!
+[8] Imitadora: É só mostrar na catraca para entrar no Trem Magnético.|O homem da ferrovia me deu isso quando derrubaram a nossa casa antiga para fazer a estação.
+[9,10] {P}: Oi! Adorei o Passe do Trem Magnético!|{P}: Como é?|{P}: É tão divertido assim imitar tudo o que eu faço?
+[11] Imitadora: Pode apostar! É um barato!
+[12] Este Pokéboneco é igualzinho ao de verdade...|Ai! Ele se mexeu! É um BANETTE de verdade!
+[13] BANETTE: Hi, hi!
+[14] É um Pokéboneco que parece uma flor... É um Pokéboneco de CHERRIM!
+[15] É um Pokéboneco que parece um nariz... É um Pokéboneco de NOSEPASS!
+[16] É um CLEFAIRY! Hã?|Ah, é. É um Pokéboneco de CLEFAIRY.
+[17] É um Pokéboneco de CLEFAIRY.|Há um rasgo na costura do braço direito.

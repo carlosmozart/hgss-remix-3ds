@@ -1,0 +1,2 @@
+[0] {R}: Ei, {P}! Você também está em Kanto?|Alguns Treinadores daqui são fortes, então é fácil treinar os meus Pokémon!|{P}! Eu sei que você é forte...|Mas... não consigo deixar de desafiar você!
+[1] {R}: Ainda não treinei o bastante...?|Meus Pokémon são tão fracos que me dá raiva...|Mas sinto que eles melhoram a cada batalha...|.................. Tch!|Ainda são fracos demais! Preciso treiná-los mais...|Já sei! Vou levá-los à Toca do Dragão! Até mais, {P}!

@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] c73380cc65
+Ao sul fica a Cidade de Pallet. É lá que\nmora o Professor Oak, um pesquisador\fde Pokémon muito respeitado.

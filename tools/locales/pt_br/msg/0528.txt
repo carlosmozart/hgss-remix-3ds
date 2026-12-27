@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] b2ff5341e9
+Lance: Faz muito tempo que não\nvenho aqui.\rÉ aqui que homenageamos os Campeões da\nLiga por toda a eternidade.\rOs seus corajosos Pokémon também\nsão registrados.\rHoje, vimos nascer uma nova lenda\nda Liga:\ralguém que sente compaixão e confiança\npor todos os Pokémon.\rAlguém que venceu com perseverança\ne determinação.\rAlguém que tem tudo para alcançar\na grandeza!\r{STRVAR_1 3, 0, 0}, permita que eu registre\nvocê e os seus parceiros no Hall\fda Fama!\r
+
+[1] b2ff5341e9
+Lance: Faz muito tempo que não\nvenho aqui.\rÉ aqui que homenageamos os Campeões da\nLiga por toda a eternidade.\rOs seus corajosos Pokémon também\nsão registrados.\rHoje, vimos nascer uma nova lenda\nda Liga:\ralguém que sente compaixão e confiança\npor todos os Pokémon.\rAlguém que venceu com perseverança\ne determinação.\rAlguém que tem tudo para alcançar\na grandeza!\r{STRVAR_1 3, 0, 0}, permita que eu registre\nvocê e os seus parceiros no Hall\fda Fama!\r

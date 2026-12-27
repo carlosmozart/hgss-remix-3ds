@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 9ca8690500
+Quem busca poder escala o Monte Prata,\napesar dos muitos perigos…\rCom os seus Pokémon de confiança, deve\nsentir que pode ir a qualquer lugar…

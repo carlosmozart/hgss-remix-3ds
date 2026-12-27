@@ -1,0 +1,10 @@
+[0] Lt. Surge: Oh, eba! Você tem o Pokémon que eu mais amo: PIKACHU!|Excelente! Vou lhe dar o meu telefone!
+[1] {P} registrou o Lt. Surge no Pokégear!
+[2] Lt. Surge: Me ligue na sexta de manhã!|Podemos ter uma batalha eletrizante!
+[3] Lt. Surge: Ah, não! Que decepção!
+[4] Lt. Surge: Ahá! Agora você quer o meu telefone, né?
+[5] Lt. Surge: Oh! Quem diria ver você em um lugar destes?|Dá para sentir a energia elétrica em volta da Usina de Força.|Que tal pegar um PIKACHU na Floresta Viridian e trazer aqui?
+[6] Um Pokémon grande está encarando você...!
+[7] ZAPDOS: Rorrrrrkum!
+[8] Usina de Força de Kanto
+[9] Túnel de Pedra

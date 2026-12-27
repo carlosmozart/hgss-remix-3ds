@@ -1,0 +1,18 @@
+[0] Um monte de DIGLETT brotou do chão! Que surpresa!
+[1] Brock: Lugares apertados e cercados de pedra trazem paz, não acha?|A propósito, quer trocar telefones?
+[2] {P} registrou o Brock no Pokégear!
+[3] Brock: Eu adoraria ter uma batalha Pokémon com você! Me ligue nas noites de sábado!
+[4] Brock: Entendo... Que decepção. Eu adoraria ter uma batalha Pokémon com você...
+[5] Brock: Podemos trocar telefones?
+[6] Brock: Ei, você! Que tal tirar uma foto comigo?
+[7] Brock: Beleza! Fique ao meu lado e relaxe!
+[8] Brock: Isso! Mais uma ótima lembrança!
+[9] Brock: Bom... Tudo bem.
+[10] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.
+[11,12] Brock: Oi, {P}! Já viu um Pokémon chamado BONSLY?|Dizem que ele só nasce de Ovo...|Está difícil achar um. Se por acaso você tiver um BONSLY, troca pelo meu RHYHORN?
+[13] Brock: Muito bem! Vamos trocar!
+[14] Brock: Achei que você poderia ter um, mas não é tão fácil assim...|Se achar um, lembre-se de trocar comigo, tá?
+[15] Brock: Estou procurando um BONSLY. Quer dizer que você troca pelo meu RHYHORN?
+[16] Brock: Obrigado! Eu estava procurando BONSLY!|O RHYHORN que lhe dei sabe o golpe Presa Trovejante! Eu o treinei desde o Ovo.|Tenho muito orgulho dele, porque consegue derrubar Pokémon do tipo Água, que costumam ser difíceis para ele.|Cuide bem dele por mim!
+[17] Brock: Aquele RHYHORN que lhe dei sabe Presa Trovejante! Eu o treinei desde o Ovo.|Tenho muito orgulho dele, porque consegue derrubar Pokémon do tipo Água, que costumam ser difíceis para ele.|Cuide bem dele por mim!
+[18] Brock: Ei, espere aí! Isso não é um BONSLY!

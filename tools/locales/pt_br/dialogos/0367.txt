@@ -1,0 +1,3 @@
+[0] Há algo escrito aqui. Quer ler?
+[1] Aos meus irmãos e irmãs:|Temos orgulho de servir a quem treina Pokémon.|Quando alguém que treina falar com vocês, deem algo útil.|Com amor,//Monica|Quer continuar lendo?
+[2] Segunda, Monica//Rota 40|Terça, Tuscany//Rota 29|Quarta, Wesley//Lago da Fúria|Quinta, Arthur//Rota 36|Sexta, Frieda//Rota 32|Sábado, Santos//Cidade de Blackthorn|Domingo, Sunny//Rota 37

@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] 6e72d729e7
+Ei, você! Acabei de tomar um café duplo\ne estou ligadão!\rPreciso conversar com alguém, então\nvai ser com você!\rPosso não parecer grande coisa agora,\nmas já fui craque em capturar Pokémon.\rVocê acredita?{YESNO 0}
+
+[1] d0a36a95fd
+Ótimo, ótimo. É, eu era fora de série,\npode acreditar!
+
+[2] ea59965a04
+O quê? Que petulância!\rSe eu fosse um pouco mais jovem, você\nia ver só. Hunf!
+
+[3] d8220cecae
+Este Ginásio não tinha Líder…\rUm rapaz de Pallet assumiu o posto, mas\nele vive fora.
+
+[4] 62ead8a69b
+E aí? Conseguiu enfrentar o Líder?
+
+[5] 8421ffd932
+Uáááá! Devo ter cochilado no sol.\r…Sonhei que um DROWZEE comia o\nmeu sonho.\rEsquisito, né? Hã? O que é isto?\rDe onde veio esta MT? Que arrepio!\nTome, pode ficar com esta MT.\r
+
+[6] b6f065f749
+A MT85 contém Devorador de\nSonhos… …Zzzzz…
+
+[7] 19cbf9d099
+Ouvi dizer que há muitos itens no chão\nda Floresta Viridian.
+
+[8] f5eadabc98
+Viridian\nA Cidade do Verde Eterno
+
+[9] e7c674ebde
+Ginásio Pokémon de Viridian\nLíder: …\rO resto do texto está ilegível…
+
+[10] 0530e44abd
+Boas-vindas à Cidade de Viridian, a\nPorta do Planalto Índigo!
+
+[11] ed37659836
+Casa dos Treinadores\nO Clube das Melhores Batalhas

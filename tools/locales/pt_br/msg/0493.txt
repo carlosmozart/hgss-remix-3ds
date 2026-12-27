@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] ed1cb6f06d
+Esse seu Pokégear… é legal demais!\rÉ o… modelo mais novo?
+
+[1] a330851d2e
+A Erika é mestra em Pokémon do\ntipo Planta.\rSe você se descuidar, vai pagar caro.
+
+[2] 7d0ebfefe2
+O Salão de Jogos desta cidade era da\nEquipe Rocket…\rMas, quando ela foi expulsa, um ricaço\nque adora jogos reformou o Salão só\fpor diversão.

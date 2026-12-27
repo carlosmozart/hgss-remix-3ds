@@ -1,0 +1,12 @@
+[0] Ei, você! Acabei de tomar um café duplo e estou ligadão!|Preciso conversar com alguém, então vai ser com você!|Posso não parecer grande coisa agora, mas já fui craque em capturar Pokémon.|Você acredita?
+[1] Ótimo, ótimo. É, eu era fora de série, pode acreditar!
+[2] O quê? Que petulância!|Se eu fosse um pouco mais jovem, você ia ver só. Hunf!
+[3] Este Ginásio não tinha Líder...|Um rapaz de Pallet assumiu o posto, mas ele vive fora.
+[4] E aí? Conseguiu enfrentar o Líder?
+[5] Uáááá! Devo ter cochilado no sol.|...Sonhei que um DROWZEE comia o meu sonho.|Esquisito, né? Hã? O que é isto?|De onde veio esta MT? Que arrepio! Tome, pode ficar com esta MT.
+[6] A MT85 contém Devorador de Sonhos... ...Zzzzz...
+[7] Ouvi dizer que há muitos itens no chão da Floresta Viridian.
+[8] Viridian//A Cidade do Verde Eterno
+[9] Ginásio Pokémon de Viridian//Líder: ...|O resto do texto está ilegível...
+[10] Boas-vindas à Cidade de Viridian, a Porta do Planalto Índigo!
+[11] Casa dos Treinadores//O Clube das Melhores Batalhas

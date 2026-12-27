@@ -1,0 +1,5 @@
+[0] O Senhor Fuji mora aqui, sim, mas agora ele saiu.|Deve estar na Casa das Lembranças.
+[1] Dá para acreditar?|Tem gente que enjoa de cuidar dos Pokémon.|O vovô acolhe esses pobres Pokémon sem lar e cuida deles.
+[2] PSYDUCK: Gu-guwa?
+[3] NIDORINO: Gyun!
+[4] PIDGEY: Pijji!

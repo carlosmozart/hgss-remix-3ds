@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] bec5182663
+Capitão, brinca comigo, por favor?\rQue tédio! Quero brincar mais!\r
+
+[1] 1d7826317e
+Uau, você vai brincar comigo?\rVamos brincar de esconde-esconde! Eu\nme escondo, então feche os olhos!\r
+
+[2] 1d7826317e
+Uau, você vai brincar comigo?\rVamos brincar de esconde-esconde! Eu\nme escondo, então feche os olhos!\r
+
+[3] 1d7826317e
+Uau, você vai brincar comigo?\rVamos brincar de esconde-esconde! Eu\nme escondo, então feche os olhos!\r
+
+[4] 75043f41b4
+Esta menininha não para de me pedir\npara brincar.\rAi! Não puxe a minha orelha, por favor!
+
+[5] 175be8791e
+Obrigado por brincar com ela.\rVocê pode achar que ser Capitão é\nfácil, mas dá muito trabalho.\rAquela pequena passageira saiu da sala.\rEla não tem como sair do navio, então\ndeve estar escondida por aqui.
+
+[6] 38dd5e7eb5
+O que está achando da viagem no\nS.S. Aqua?\rEle praticamente patina sobre\nas ondas.
+
+[7] 503d264723
+Há quanto tempo. Como vão as coisas?\rO S.S. Aqua está mais suave do\nque nunca!\rA propósito, achei esta coisa misteriosa\nquando fui a Sinnoh outro dia.\rJá que nos reencontramos, eu gostaria\nque ficasse com você.\r
+
+[8] 5caf47ae18
+Sua Bolsa está cheia.\rVocê deve gostar muito deste\nitem: {STRVAR_1 8, 1, 0}!

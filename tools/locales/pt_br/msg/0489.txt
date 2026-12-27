@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 9d2e108cbb
+Você conhece o Trem Magnético?\rÉ uma ferrovia que liga Kanto e Johto.
+
+[1] 8e82156e63
+Saffron! Saffron! Quero ir à Cidade de\nSaffron para ver o Trem Magnético.\rTrem Magnético!

@@ -1,0 +1,8 @@
+[0] Entendi.|Então você está brincando de esconde-esconde com a minha neta.|Se ela está no navio, acho que não preciso me preocupar!
+[1] Oh, olá...|Minha neta ainda está sumida. Se estiver no navio, tudo bem.|Mas ela é uma criança cheia de energia e pode estar incomodando alguém. Isso me preocupa...
+[2] Vovô, estou aqui!|Eu estava brincando de esconde-esconde com ele!
+[3] Vovô, estou aqui!|Eu estava brincando de esconde-esconde com ela!
+[4,5] O seu nome é {P}, não é? Soube que você distraiu a minha neta.|Quero agradecer por isso. Fique com isto.
+[6] O Navio Rápido S.S. Aqua chegou à Cidade de Vermilion.
+[7] Estamos viajando pelo mundo.
+[8] Eu me diverti muito!

@@ -1,0 +1,6 @@
+[0] CLEFAIRY: Pip Pip!
+[1] Esta é a Praça do Monte da Lua.|Não jogue lixo no chão. Use a lixeira!
+[2] {P} achou {V8, 1, 0}!
+[3] {P} guardou {V8, 1, 0} no bolso {COLOR 2}{V31, 2, 0}{COLOR 0}.
+[4] {V8, 0, 0}: achado!|Mas que pena! A Bolsa está cheia...
+[5] Fechado por hoje.

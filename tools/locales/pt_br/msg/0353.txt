@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 611e86b40a
+A oeste, a Ciclovia. A leste, a Ponte\ndo Silêncio.\rVenha de onde vier, todo mundo passa\npor este portão com um sorriso no\frosto, por causa da bela paisagem.\rCom você não é diferente!

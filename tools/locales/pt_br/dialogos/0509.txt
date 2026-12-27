@@ -1,0 +1,36 @@
+#! nomes dialogo tela=112
+[0] Eu queria o PORYGON, mas faltaram 100 Fichas...
+[1] Ufa...|Preciso ficar calmo e controlado...|Não posso perder a cabeça. Se eu passar o tempo todo jogando aqui, vai dar problema em casa.
+[2] Eu despertei e percebi o meu potencial!|E que potencial despertou em mim? Quer saber qual é o meu poder oculto?|É um poder que me deixa ver o Poder Oculto dos Pokémon.|Eu sei de que tipo o golpe vai ser quando eles o aprenderem.|E aí, quer que eu use o meu poder oculto?|Vou dizer de que tipo será o Poder Oculto do seu Pokémon.
+[3] Vou dizer de que tipo será o Poder Oculto do seu Pokémon.|É o meu próprio poder oculto que me deixa fazer isso.
+[4] Se este Pokémon aprendesse Poder Oculto, o golpe seria do tipo {V15, 0, 0}.
+[5] O Poder Oculto deste Pokémon é do tipo {V15, 0, 0}.
+[6] Se quiser saber, é só pedir, e eu ativo o meu poder oculto.
+[7] Um golpe que um Ovo possa aprender?! Isso é totalmente impossível.
+[8] Ah, não. Este Pokémon nem consegue aprender o golpe Poder Oculto.
+[9,18] Boas-vindas!|Trocamos as suas Fichas por prêmios fabulosos!
+[10] Certo. Junte Fichas e volte sempre!
+[11] Sinto muito! Você precisa de mais Fichas.
+[12] Quer trocar as Fichas por {V8, 0, 0}?
+[13] Aqui está!
+[14] Sinto muito. Você não pode levar mais.
+[15] Sua equipe está completa! Abra espaço antes de voltar.
+[16] Quer trocar as Fichas por {V0, 1, 0}?
+[17] {P} recebeu {V0, 1, 0}!
+[19] Você guardou {V8, 0, 0} no bolso {V18, 1, 0}!
+[20] ~SAIR
+[21] ~MÁQUINA TÉCNICA
+[22] ~ITENS PARA SEGURAR
+[23] ~Resistência//2.000 Fichas
+[24] ~Time Duplo//4.000 Fichas
+[25] ~Poder Oculto//6.000 Fichas
+[26] ~Psíquico//10.000 Fichas
+[27] ~Girobola//10.000 Fichas
+[28] ~Gigaimpacto//15.000 Fichas
+[29] ~Lenço de Seda//1.000 Fichas
+[30] ~Lente Ampla//1.000 Fichas
+[31] ~Lente de Zoom//1.000 Fichas
+[32] ~Metrônomo//1.000 Fichas
+[33] ~MR. MIME{CURSOR_X 90}3.333 Fichas
+[34] ~EEVEE{CURSOR_X 90}6.666 Fichas
+[35] ~PORYGON{CURSOR_X 90}9.999 Fichas

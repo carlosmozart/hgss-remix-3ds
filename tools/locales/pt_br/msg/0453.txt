@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 83b59e7a60
+O Líder do Ginásio daqui é demais.
+
+[1] 9035682057
+Já foi a Cinnabar?\rÉ uma ilha bem ao sul daqui.

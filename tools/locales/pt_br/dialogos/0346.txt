@@ -1,0 +1,4 @@
+[0] Rota 11//Caverna DIGLETT a oeste
+[1] Caverna DIGLETT
+[2] Há um Pokémon grande dormindo em paz. Ele parece tão contente!
+[3] ...!|SNORLAX arregalou os olhos!

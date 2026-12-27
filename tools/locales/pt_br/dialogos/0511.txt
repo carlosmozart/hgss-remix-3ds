@@ -1,0 +1,13 @@
+[0] Eu sou o Senhor Jogo!|Meu coração bate forte quando alguém se diverte com o meu jogo de Fichas!|É para isso que eu vivo! Você parece uma ótima companhia!|Por que não joga o meu jogo de Fichas? Se juntar muitas Fichas, pode ganhar prêmios fabulosos.
+[3] Muito bem! Aqui está a sua Sacola de Moedas!
+[4] Mostre como você joga e faça o meu coração bater forte!
+[5] Quando você joga o meu jogo de Fichas, o seu coração e o meu batem forte juntos, sabia?
+[6] Eu sou o Senhor Jogo!|Meu coração bate forte quando alguém se diverte com o meu jogo de Fichas!|É para isso que eu vivo! Vamos, jogue! Faça o meu coração bater forte!
+[7] Vamos, jogue o meu jogo de Fichas! Faça o meu coração bater forte!
+[8] Que emoção! Nada como assistir a um jogo de Fichas!|Ah! Eu quase ia esquecendo!|Você pode trocar as Fichas por prêmios no prédio ao lado.
+[9] Você voltou para jogar o meu jogo de Fichas?
+[10] Parece que é preciso ter uma Sacola de Moedas para jogar...
+[11] Senhor Jogo: Arrá! Você deve ter vindo jogar o meu jogo de Fichas!|Venha cá, e eu lhe dou uma Sacola de Moedas!
+[12] Senhor Jogo: Mostre como você joga e faça o meu coração bater forte!
+[13] Senhor Jogo: Hã?|Que tal se sentar na minha frente e me mostrar como você joga?
+[14] E aí, futura lenda! Também está no jogo de Fichas?|Estou tentando ganhar o Pokémon do prêmio, mas esse jogo é difícil de vencer!

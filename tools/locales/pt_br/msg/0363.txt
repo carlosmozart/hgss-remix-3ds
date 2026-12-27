@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] 4f548f4777
+Misty: Ahh! Por que você tinha que\naparecer logo agora?\rSabe como se chama gente como você?\rPeste! Você ouviu bem: peste!\r…\r…Oh? Essas Insígnias… São dos Ginásios\nde Johto?\rSe você tem oito, deve ser muito forte.\rTá certo. Venha ao Ginásio de Cerulean.\nVai ser um prazer enfrentar você.\rEu sou Misty, a Líder do Ginásio\nde Cerulean.\r
+
+[1] 2dbee84428
+Misty: Eu adoro o pôr do sol daqui!\nEle me dá coragem para seguir em\ffrente, sabe?\rIsso!\rQue tal trocarmos telefones?{YESNO 0}
+
+[2] da365646d2
+{STRVAR_1 3, 0, 0} registrou a Misty\nno Pokégear!
+
+[3] 192b760c29
+Misty: Se quiser batalhar comigo de\nnovo, me ligue na quarta de manhã!
+
+[4] 88c802b52f
+Misty: Que pena!
+
+[5] 80134e18ed
+Misty: Então você quer o\nmeu telefone?{YESNO 0}
+
+[6] dc3cf78f7f
+Misty: Ah! Você tem um Pokémon do\ntipo Água bem legal! Posso tirar uma\ffoto com ele?{YESNO 0}
+
+[7] caa5013ccc
+Misty: É isso aí!\rQuero ver um sorrisão!\r
+
+[8] 25e20e7dac
+Misty: Ficamos ótimos! Eu gosto muito\nmesmo de Pokémon do tipo Água!
+
+[9] c56683afe1
+Misty: Que decepção…
+
+[10] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.
+
+[11] 500a56c380
+Você enfrentou uma batalha a mais do\nque esperava, mas venceu mesmo assim.\rComo prometido, você ganhou um prêmio.\r
+
+[13] 49cdac00cb
+Mas, depois de ver como você batalha,\nquero ver como me saio. Que tal? Deixe\feu enfrentar você.\r
+
+[14] 5d39fca939
+Nunca tive uma batalha tão maravilhosa!\rVocê e os seus Pokémon são\nmuito fortes!
+
+[15] 36c75cb19b
+Chalé do Mar\nCasa do Bill
+
+[16] e594ca8fac
+Eusine: Puf, puf… Eu… não sou páreo\npara você. …Como eu previa.\r……………… …Vá em frente.\rDesde que vi você na Torre Queimada, na\nCidade de Ecruteak, eu meio que sabia\fque SUICUNE escolheria você.\r
+
+[17] 54b88464f4
+Eusine: Olhe só! SUICUNE está\nesperando por você! Estava à espera\fde uma batalha com alguém digno, a quem\fpudesse se confiar!
+
+[18] e1daf41e34
+Eusine: {STRVAR_1 3, 0, 0}… Vocês dois são\nmesmo incríveis…\rNunca vi uma batalha tão intensa! Não\nme arrependo de nada…\rAdeus, SUICUNE! Adeus… {STRVAR_1 3, 0, 0}!\r
+
+[19] 37134c7265
+Eusine: {STRVAR_1 3, 0, 0}… Não há do que\nse envergonhar.\rNinguém pode zombar de você só por ter\nfugido de SUICUNE.\rÉ que SUICUNE é um Pokémon incrível\ndemais. Só isso. Enfim, SUICUNE se foi\fde novo. Voltei à estaca zero…\r

@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] c82412b340
+Iáááááá!\rSinto uma sombra sinistra pairando\nsobre você. Leve isto para espantá-la!\r
+
+[1] 4bd23787b3
+Você corria um perigo mortal, mas agora\ntem proteção.
+
+[2] 457a473668
+A minha avó tem mania de espantar o que\nela acha que são maus espíritos.\fDesculpe o susto que ela deu em você.

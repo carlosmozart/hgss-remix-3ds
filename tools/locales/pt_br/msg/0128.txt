@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 1f938b2910
+Pode parar aí.\r…Você vai desafiar a Liga Pokémon?\rA Estrada da Vitória termina aqui,\ncom certeza.\rMas você reparou…? Não viu ninguém que\ntreinasse de verdade no caminho, viu?\rCara, eram todos uns covardes!\rBom, se você chegou até aqui, é porque\nnão é como eles.\rMas!\rA sua jornada acaba aqui!\rPorque… aqui e agora…\neu vou esmagar você!\r
+
+[1] d8adf615ad
+………………\rAinda não desisti de chegar ao topo\nentre os Treinadores…\rVou descobrir por que não consigo\nvencer e ficar mais forte…\rQuando conseguir, vou desafiar você.\rE vou vencer com todo o meu poder.\n…Hunf! Continue se esforçando até lá.\r

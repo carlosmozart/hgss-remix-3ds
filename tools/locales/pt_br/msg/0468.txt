@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] ad97fb0c88
+Você vai topar com muitos Treinadores\nno caminho para o Cabo Cerulean.\rEles querem ver como se saem uns\ncontra os outros.
+
+[1] d7b15bfa03
+A Misty é praticamente a única pessoa\nda cidade que vence o pessoal do\fCabo Cerulean.

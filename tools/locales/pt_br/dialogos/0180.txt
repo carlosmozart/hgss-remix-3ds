@@ -1,0 +1,19 @@
+#! nomes tela=200
+[0] ~O Hall da Fama!
+[1] ~{V0, 0, 0} ♂
+[2] ~{V0, 0, 0} ♀
+[3] ~{V0, 0, 0}
+[4] ~{V1, 0, 0}
+[5] ~Nv. {V52, 0, 0}
+[6] ~TO/{V3, 0, 0}
+[7] ~Encontrado em//{V4, 0, 0}.
+[8] ~Chocado em//{V4, 0, 0}.
+[9] ~Obtido em uma//troca por conexão.
+[10] ~Veio da região//de Kanto.
+[11] ~Veio da região//de Hoenn.
+[12] ~Veio de uma//terra distante.
+[13] ~Obtido em um//encontro do destino.
+[14] ~Veio da região//de Sinnoh.
+[15] ~Recebido em//{V4, 0, 0}.
+[16] ~Parabéns pela conquista da Liga!
+[17] ~{V3, 0, 0} ID: {V54, 1, 0} Tempo: {V52, 2, 0}:{V51, 3, 0}

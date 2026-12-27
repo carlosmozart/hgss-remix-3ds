@@ -1,0 +1,4 @@
+[0] Aonde você vai com os seus Pokémon?|À Liga Pokémon?|Será que eles têm lealdade suficiente para você vencer?|Deixe-me ver...
+[1] Ah! O seu Pokémon confia muito em você.|É bom ver alguém que treina com carinho.|Tome. Um presente para a sua jornada.
+[2] A MT37 é a Tempestade de Areia.|É um golpe que causa dano tanto ao seu Pokémon quanto ao do inimigo.|Mas alguns Pokémon, como os dos tipos Pedra, Terra e Aço, não sofrem dano.|Há outros jeitos de evitar o dano. Descubra quais são.
+[3] Se ele não aprender a confiar mais em você, o caminho pode ser difícil.|A confiança é o laço que une os Pokémon a quem os treina.

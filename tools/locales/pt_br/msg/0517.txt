@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 4bb53291c3
+Meu avô está na casa do meu irmão Bill,\nno Cabo Cerulean.
+
+[1] 28c41a6430
+Vi uns Pokémon esquisitos e lentos\nna Ciclovia.

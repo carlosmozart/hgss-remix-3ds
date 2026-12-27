@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] ada0bede7a
+Que sorte achar um lugar para\ndescansar bem na hora em que\fprecisava, né?\rNada de cerimônia! Eu adoro ver as\npessoas sorrirem. Deixe os seus\fPokémon descansarem aqui!\r
+
+[1] 269502eb57
+Pronto! Os seus Pokémon estão ótimos!\nContinue assim!
+
+[2] 0826324ee3
+CHANSEY: Ch-Chansey!

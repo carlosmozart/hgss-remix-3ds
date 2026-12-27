@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 32c32f9049
+Certo! Só faltava você embarcar.\r
+
+[1] 41ae8d30f8
+Hã? Hoje o navio não vai a lugar nenhum.

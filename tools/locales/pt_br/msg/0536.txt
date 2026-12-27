@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 90e28a8743
+Chegamos a Saffron! Saffron! A sílaba\nforte é o “Sa”!\r

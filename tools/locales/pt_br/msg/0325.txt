@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 873d7b4c5d
+Além das árvores que formam um\nlabirinto, a Floresta Viridian tem muitas\fsubidas e descidas.\rÉ por isso que é tão fácil se perder\npor aqui.

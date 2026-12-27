@@ -1,0 +1,17 @@
+[0] Hmm? Veio ver o meu neto? O nome dele é Bill.|Ele está em Johto. Faz alguma coisa com PCs, então estou cuidando da casa.
+[1,7] Ah, o meu neto falou de um Pokémon azul e redondo, com folhas crescendo na cabeça.
+[2] O Bill me falou de um Pokémon muito leal a quem o treina. É do tipo Fogo e dizem que sabe Rugir muito bem.
+[3] Você conhece aquele Pokémon de olhos grandes e redondos?|O que canta uma canção de ninar com uma voz fofa!
+[4,10] Você conhece aquele Pokémon popularíssimo?|O Pokémon de corpo amarelo e bochechas bem vermelhas...|Eu adoraria ver como ele é antes de evoluir.
+[5] Ouvi dizer que há um Pokémon azul e redondo em Johto.|O Bill me contou que a ponta da cauda dele serve de boia.|A barriga dele é branca. Só a barriga. Eu adoraria ver como ele é.
+[6] O meu neto Bill me falou de um Pokémon de língua comprida.|Ele disse que há marcas em forma de anel na frente das pernas dele!
+[8] Você conhece um Pokémon do mar que tem uma esfera vermelha no corpo? Sabe, aquele em forma de estrela?|Ouvi dizer que ele aparece à noite. Eu gostaria muito de vê-lo.
+[9] Ouvi falar de um Pokémon fofo que tem seis caudas.|Eu adoraria abraçar um Pokémon fofo assim.
+[11] Se você tiver esse Pokémon, posso vê-lo, por favor?
+[12] Você vai me mostrar? Quanta bondade a sua!
+[13] Você não tem? Que pena...
+[14] Hm?|Não é o Pokémon de que me falaram...
+[15] Uau! O nome desse Pokémon é {V0, 0, 0}!|É um Pokémon maravilhoso! Como prova da minha gratidão, quero lhe dar isto!
+[16] Venha me visitar de novo.
+[17] Obrigado por me mostrar tantos Pokémon fofos. Gostei muito.|Que bom que vivi tantos anos.
+[18] Há uma máquina empoeirada debaixo do pano... Ninguém a usa há algum tempo.

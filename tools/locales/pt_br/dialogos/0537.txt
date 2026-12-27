@@ -1,0 +1,27 @@
+#! nomes dialogo tela=88
+[0] Boas-vindas. Esta é a sede da Silph Co.
+[1] Ei, você! O elevador ali está quebrado.|Há algo errado com a eletricidade, e ele não funciona direito.|Que pena que você veio à toa. Tome, um presente para você!
+[2] É o mais novo produto da Silph Co. Ainda não está à venda em lugar nenhum.
+[3] Este elevador está quebrado.|Ele pode dar choque. Fique longe.
+[7] Steven: Nós nos vemos de novo! Você já foi a Hoenn?|É um lugar tão bonito, com o mar mais límpido que se pode imaginar.|Você devia visitar um dia. Ei!|Que tal trocarmos Pokémon?|Estou procurando um FORRETRESS. Posso trocar o meu BELDUM por ele.
+[8] Steven: Você troca um FORRETRESS pelo meu BELDUM?
+[9] Steven: Certo, vamos trocar!
+[10] Steven: Que pena.
+[11] Steven: Quer dizer que você acha que isso é um FORRETRESS?
+[12] Steven: Não se vê FORRETRESS na região de Hoenn.|É a primeira vez que vejo um de verdade. Muito obrigado!|Oh, olhe só a hora. Preciso mesmo ir.
+[13] Steven: Parece que este Pokémon gosta muito de você. Por acaso você gosta de Pokémon do tipo Aço?|Tive um pressentimento. Aquela textura única!|Os corpos frios e brilhantes! Só os Pokémon do tipo Aço são assim!|E, quando se trata da solidão e da nobreza que se sentem naquele corpo robusto, que quase recusa um abraço, nada chega perto de BELDUM, devo dizer...|Em resumo, o meu METAGROSS é muito forte e incrível!|...Oh, acho que me empolguei.|Foi um prazer conversar com você. Adeus!
+[14] Alô... A ligação está falhando... Acho que depende do humor do meu pai.|Entendo... Já estou indo. Até logo.
+[15] Steven: Você é... Eu me lembro dos seus olhos.|Quando vejo alguém com esse brilho no olhar, nunca esqueço.
+[16] Steven: Você tem uma Pokédex! Então também está em busca de Pokémon. Deixe-me ver...|Acho que posso ajudar.|Digamos que haja pedras na sua frente. Que cor você escolheria?
+[17] ~PEDRA VERDE
+[18] ~PEDRA VERMELHA
+[19] ~PEDRA AZUL
+[20] Steven: Você escolheu bem! Vou lhe dar {V0, 1, 0}!
+[21] {P} recebeu {V0, 1, 0} de Steven!
+[22] Steven: Cuide bem dele. O seu carinho por ele vai me deixar muito feliz.
+[23] Steven: Entendo... Pela escolha que você fez, eu gostaria de lhe dar este Pokémon.|Só que a sua equipe está completa.|Que tal ir ao PC abrir espaço? Vou esperar aqui.
+[24] Steven: Vou perguntar de novo. Que cor você escolhe?
+[25] Quer dar um apelido a {V0, 1, 0}?
+[26] Steven: Que belo nome você deu a ele!
+[27] ~SAIR
+[28] Steven: Você parece ter muita cautela.|Quer evitar que alguém lhe passe a perna? Você é mesmo melhor do que eu pensava.

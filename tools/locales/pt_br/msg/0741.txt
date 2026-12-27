@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 75d9d9e92a
+A praia da Rota 19 está fechada por\ntempo indeterminado por causa da\ferupção do vulcão de Cinnabar.\rSerá que o pessoal de Cinnabar\nestá bem…?
+
+[1] fde368c6fc
+Que bom saber que nenhum morador de\nCinnabar se feriu na erupção!

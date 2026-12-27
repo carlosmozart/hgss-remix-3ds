@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 210b9a4448
+Há algo escrito aqui. Quer ler?{YESNO 0}
+
+[1] 00c0753034
+Aos meus irmãos e irmãs:\rTemos orgulho de servir a quem\ntreina Pokémon.\rQuando alguém que treina falar com\nvocês, deem algo útil.\rCom amor,\nMonica\rQuer continuar lendo?{YESNO 0}
+
+[2] 984c164e7a
+Segunda, Monica\nRota 40\rTerça, Tuscany\nRota 29\rQuarta, Wesley\nLago da Fúria\rQuinta, Arthur\nRota 36\rSexta, Frieda\nRota 32\rSábado, Santos\nCidade de Blackthorn\rDomingo, Sunny\nRota 37

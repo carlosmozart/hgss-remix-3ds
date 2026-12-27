@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] d49eca5721
+Rota 12\nLavender ao norte
+
+[1] e20a75f9ee
+Ponto de Pesca\rChama-se Ponte do Silêncio porque\ntodos andam na ponta dos pés para não\fassustar os Pokémon do tipo Água.\n\n
+
+[2] 4787f25e79
+Há um Pokémon grande dormindo em paz.\nEle parece tão contente!
+
+[3] 0e8e9c8417
+…!\rSNORLAX arregalou os olhos!\r

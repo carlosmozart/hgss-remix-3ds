@@ -1,0 +1,2 @@
+[0] Eu sou o Mestre da Pesca, o mais velho dos Irmãos Pescadores.|Você já conheceu o Guru da Pesca, no Lago da Fúria?|Ele sonha em ver o maior MAGIKARP do mundo.|Se não se importar, pode mostrar a ele os MAGIKARP que você pescar?|Quem sabe você não pega o MAGIKARP dos sonhos dele?
+[1] Você achou algo entre as páginas...|É uma foto de umas pessoas pescando... Elas são idênticas!

@@ -1,0 +1,46 @@
+#! nomes dialogo
+
+[0] c47dfb5a33
+Lt. Surge: Ei, tampinha!\rMe desafiar pode não ser muito esperto,\nmas é preciso ter coragem!\rQuando o assunto é Pokémon do tipo\nElétrico, eu sou o número um!\rNunca perdi no campo de batalha.\rVou eletrocutar você como faço com\ntodos os meus inimigos!\r
+
+[1] ca91adae7c
+Lt. Surge: Aaargh! Que força!\rTá certo. Você leva a Insígnia\ndo Trovão!\r
+
+[2] 61df956def
+{STRVAR_1 3, 0, 0} recebeu a Insígnia do\nTrovão de Lt. Surge!
+
+[3] a941a644b6
+Lt. Surge: A Insígnia do Trovão combina\ncom quem me derrotou!\fCuide bem dela, certo?\rTem mais uma coisa. Tome uma ótima MT!\r
+
+[4] 2ad217c469
+Lt. Surge: Essa MT contém Onda de\nChoques… Zzzap!\rUse e ataque como um relâmpago!\rSe for para o norte, você vai ver uma\ncidade grande chamada Saffron!
+
+[5] 2a233c9d01
+Lt. Surge: Ei! Continua firme na luta?\rSe for para o norte, você vai ver uma\ncidade grande chamada Saffron!
+
+[6] 4ba5b843f6
+E aí, futura lenda! Desta vez você\ndeu sorte.\rAs armadilhas deste Ginásio ficaram um\nbom tempo quebradas.\rMas agora voltaram a funcionar!\nPor que sorte, você pergunta…\rPorque assim dá para treinar melhor!\rDecida-se e vá enfrentar o Lt. Surge!
+
+[7] d329ddbed5
+Ufa! Que luta eletrizante! Meus nervos\nficaram até formigando.
+
+[8] 03dfab5a56
+Nada! Aqui só tem lixo.
+
+[9] 3cacabaf1d
+… Oh, você achou um botão secreto no\nfundo da lixeira! É melhor apertar.
+
+[10] c71e7976e2
+Nada! Aqui só tem lixo. Ah, não! A cerca\nelétrica se trancou de novo!
+
+[11] ca77bd7c0a
+A primeira cerca elétrica\nfoi destrancada!
+
+[12] e5f0606c3f
+A segunda cerca elétrica\nfoi destrancada!\rAgora as cercas elétricas sumiram, e o\ncaminho até o Líder está livre!
+
+[13] a34fa31f35
+Ginásio Pokémon de Vermilion
+
+[14] 9ad579c03d
+Ginásio Pokémon de Vermilion\rLíder: Lt. Surge\nQuem já venceu: {STRVAR_1 3, 0, 0}

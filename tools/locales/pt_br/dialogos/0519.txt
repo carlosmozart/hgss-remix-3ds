@@ -1,0 +1,21 @@
+[0] Quem é você?|Meu nome é Blue. Já fui o Campeão de Kanto.|Foi por pouco tempo, por causa do Red... Enfim, dê uma boa olhada em volta...
+[1] Blue: Um vulcão entra em erupção e, assim, sem mais nem menos, uma cidade inteira some.|A gente pode passar a vida ganhando e perdendo batalhas Pokémon, mas basta a natureza se mexer um pouquinho para acabar com tudo em um segundo...|É assim que é... Mas, enfim, eu continuo treinando Pokémon.|Se vejo alguém forte, me dá vontade de batalhar.
+[2] Se quer batalhar comigo... para valer, venha ao Ginásio de Viridian.
+[3] Vou estar esperando!
+[4] Se quer batalhar comigo... para valer, me mostre quantas Insígnias de Kanto você tem.|... {V50, 0, 0}...|Ainda é cedo para você me enfrentar...
+[5] Blue: Você é demais! Derrotou o Red!? Que incrível!|Vamos tirar uma foto!
+[6] Blue: É isso aí!
+[7] Blue: Valeu pela bela foto!
+[8] Blue: Ah, bom...
+[9,19] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.
+[10] Blaine: Não vou desistir até o dia em que reconstruir o Ginásio de Cinnabar!|Que tal trocarmos telefones?
+[11] {P} registrou o Blaine no Pokégear!
+[12] Blaine: Hmmm... Dá para batalharmos nas noites de terça!
+[13] Blaine: Oh... que decepção!
+[14] Blaine: Vamos trocar telefones?
+[15] Blaine: Oh, é você! Ei, quer tirar uma foto comigo bem aqui?
+[16] Blaine: Isso, fique ao meu lado!
+[17] Blaine: Oh, é uma bela foto!
+[18] Blaine: Nããão!
+[20] Há um aviso aqui...|O Ginásio de Cinnabar se mudou para as Ilhas Seafoam.//           Blaine
+[21] Ilha Cinnabar//A Cidade Devastada do Passado

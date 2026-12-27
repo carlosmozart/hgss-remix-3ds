@@ -1,0 +1,16 @@
+[0] Só pode passar quem já provou o seu valor.|Oh! As oito Insígnias de Johto! Por favor, pode passar!
+[1,2] Este caminho leva ao Monte Prata.|Lá fora há Pokémon fortes de dar medo. Você ainda não está à altura deles.
+[3] Este caminho leva ao Monte Prata.|Lá fora há Pokémon fortes de dar medo.|Mas você deve se sair bem. Só tome cuidado.
+[4] Hã? Este caminho leva a Kanto... Mas, infelizmente, ele está fechado por enquanto.
+[5] Pode parar aí!|Este caminho leva a Kanto... Mas, infelizmente, ele está fechado por enquanto.
+[6] A oeste, o Monte Prata. A leste, a região de Kanto.|Ao norte, a Elite dos Quatro! Mas isso você já deve saber, já que derrotou o Campeão!
+[7] Janine: Estou levando o almoço para o meu pai.|A Elite dos Quatro não descansa nem de dia, nem de noite. É um trabalho tão duro, sabia?|Ei! Quer trocar telefones?
+[8] {P} registrou a Janine no Pokégear!
+[9] Janine: Se quiser batalhar, ligue para mim na segunda, perto do meio-dia!
+[10] Janine: Você não parece ter medo, mas tem, não tem?
+[11] Janine: Agora você quer o meu telefone, não quer?
+[12] Janine: Já levei o almoço do meu pai e agora estou voltando para casa.|Quer tirar uma foto comigo?
+[13] Janine: Será que você consegue sair tão bem quanto eu na foto?
+[14] Janine: Não acha que a foto ficou ótima?
+[15] Janine: Que pena!
+[16] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

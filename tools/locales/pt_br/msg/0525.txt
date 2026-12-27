@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] ee47c28bd1
+Eu sou Bruno, da Elite dos Quatro.\rSempre treino até o limite porque\nacredito no nosso potencial.\rFoi assim que ficamos fortes. Será que\nvocê aguenta o nosso poder?\rHm? Não vejo medo em você.\nVejo determinação. Perfeito para\fuma batalha!\rVamos lá, {STRVAR_1 3, 0, 0}?\rVocê vai se curvar diante do nosso\npoder esmagador!\rHu, rá!\r
+
+[1] 36f8f8de68
+Eu perdi e não tenho o direito de\ndizer nada… Vá enfrentar o seu\fpróximo desafio!\r
+
+[2] 4ee4789c1d
+Eu perdi e não tenho o direito de\ndizer nada… Vá enfrentar o seu\fpróximo desafio!

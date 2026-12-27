@@ -1,0 +1,8 @@
+[0] Este elevador é só para a Game Freak.|Escolha o andar aonde quer ir.
+[1] Volte sempre.
+[2] Subindo.
+[3] Descendo.
+[4] Já estamos nesse andar.
+[5] Você chegou ao térreo.
+[6] Você chegou ao 2º andar: Game Freak.
+[7] Você chegou ao terraço.

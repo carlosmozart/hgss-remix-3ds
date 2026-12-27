@@ -1,0 +1,11 @@
+[0] Boas-vindas!|Fique à vontade para conhecer este andar.
+[1] Desculpe, mas só dá para visitar o térreo.|Desde que uma quadrilha tomou a Torre de Rádio de Johto, tivemos que reforçar a segurança.
+[2] Muita gente trabalha duro aqui na Torre de Rádio.|Devem estar fazendo o melhor para transmitir bons programas.
+[3] Ah, não, não, não!|Estamos fora do ar desde que a Usina de Força parou.|Todo o meu esforço para criar esta estação vai por água abaixo se eu não puder transmitir. Vou à falência!
+[4,5] Ah! Então foi você, {P}, quem resolveu o problema da Usina de Força?|Graças a você, não perdi o emprego. Você salvou a minha vida! Por favor, aceite isto como agradecimento.
+[6] O Diretor instalou o Cartão EXPN no Pokégear de {P}!|O Pokégear de {P} foi melhorado!
+[7] Com isso, você pode sintonizar ainda mais programas de rádio aqui em Kanto. Gá, há, há, há!
+[8] Olá! Eu sou o grande Diretor Musical!|Hã? O seu Pokégear não sintoniza os meus programas de música.|Que infelicidade!|Se você o melhorar com o Cartão EXPN, vai conseguir. Não fique sem o seu!
+[9] Olá! Eu sou o grande Diretor Musical!|Sou o responsável pelas belas melodias que vão ao ar.|Não fique por fora. Pegue a sua música no ar!
+[10] Térreo: Recepção//1º andar: Vendas//2º andar: Pessoal//3º andar: Produção//4º andar: Sala do Diretor
+[11] Anime os Pokémon com o Suave Som da Pokéflauta.|O programa da Pokéflauta só pega na região de Kanto.|Tente sintonizar na parte de cima do rádio!

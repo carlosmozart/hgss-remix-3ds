@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 005b46c749
+Eu sou o Mestre da Pesca, o mais velho\ndos Irmãos Pescadores.\rVocê já conheceu o Guru da Pesca, no\nLago da Fúria?\rEle sonha em ver o maior MAGIKARP\ndo mundo.\rSe não se importar, pode mostrar a ele\nos MAGIKARP que você pescar?\rQuem sabe você não pega o MAGIKARP dos\nsonhos dele?
+
+[1] fccf5b46e2
+Você achou algo entre as páginas…\rÉ uma foto de umas pessoas pescando…\nElas são idênticas!

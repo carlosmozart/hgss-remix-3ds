@@ -1,0 +1,9 @@
+[0] Brock: Uau, não é sempre que aparece um desafio vindo de Johto.|Eu sou Brock, o Líder do Ginásio de Pewter. Sou especialista em Pokémon do tipo Pedra.|Meus Pokémon resistem à maioria dos ataques físicos.|Vai ser difícil causar algum dano.|Pode vir!
+[1] Brock: Os ataques poderosos dos seus Pokémon superaram a minha resistência de pedra...|Você tem mais força do que eu esperava... Vamos, pegue esta Insígnia.
+[2] {P} recebeu a Insígnia da Rocha de Brock!
+[3,4] Brock: Gostei muito da nossa batalha, {P}! Vou lhe dar também o golpe Deslize de Pedras.|Às vezes, ele faz o inimigo hesitar.
+[5] Brock: O mundo é enorme. Ainda há muita gente forte como você.|Espere só para ver.|Eu também vou ficar muito mais forte.
+[6] E aí, futura lenda! Você está... uma pedreira.|Está enfrentando os Líderes de Ginásio de Kanto?|São pessoas fortes e dedicadas, como os Líderes de Johto.
+[7] E aí, futura lenda! Esse Ginásio não deu muito trabalho.|O seu jeito de comandar foi inspirador. Falo sério.
+[8] Ginásio Pokémon de Pewter
+[9] Ginásio Pokémon de Pewter|Líder: Brock//Quem já venceu: {P}

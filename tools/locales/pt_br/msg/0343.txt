@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 0a51ebbc29
+Rota 10\nTúnel de Pedra à frente

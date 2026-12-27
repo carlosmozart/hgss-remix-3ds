@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 2ec85b0cb5
+Você é de Johto, não é? O que está\nachando de Kanto? É bom aqui, não\facha? Quantas cidades já visitou? Já foi\fà Cidade de Cerulean? A vista do Cabo\fCerulean é mesmo incrível, não é? É um\fbom lugar para namorar. Você já pensou\fem alguém?\r………………\rDesculpe, será que estou\nsendo indiscreta?

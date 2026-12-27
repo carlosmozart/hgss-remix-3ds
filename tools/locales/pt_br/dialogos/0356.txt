@@ -1,0 +1,2 @@
+[0] A Ciclovia começa aqui. É só descida, então é pura emoção.|Há quem prefira transportes práticos e modernos, como o Navio Rápido e o Trem Magnético. Mas você prefere a Bicicleta, né?
+[1] Você! Pare aí mesmo!|Só se entra na Ciclovia de Bicicleta!

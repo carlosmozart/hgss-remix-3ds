@@ -1,0 +1,23 @@
+[0] ...|Não sei por que você veio até aqui.|De qualquer forma, já aviso que este não é um lugar para crianças.
+[1] Esse seu olhar...|Lembra a criança que ficou diante de mim há três anos... Os mesmos olhos...|...|Estou a caminho da Cidade de Goldenrod para atender ao chamado e me juntar à minha equipe. Vai ficar no meu caminho?
+[2] ...Aqui é a Torre de Rádio. Aqui é a Torre de Rádio. Temos o prazer de anunciar a volta da Equipe Rocket. ...Giovanni? ...Está nos ouvindo? Enfim conseguimos! ...
+[3] Meus antigos companheiros precisam de mim...|Não vamos repetir o fracasso de três anos atrás!|A {COLOR 1}Equipe Rocket{COLOR 0} vai renascer, e eu vou dominar o mundo!
+[4] Giovanni: Como isso é possível...?|Os últimos três anos foram em vão...?|Como uma criança consegue destruir o meu sonho mais uma vez?|O precioso sonho da Equipe Rocket virou pouco mais que uma ilusão...
+[5] ... ...Ei! Aonde foi o Giovanni? Será que ele está ouvindo a nossa transmissão...? ...
+[6] Giovanni: Guarde as minhas palavras.|Não saber medir a própria força mostra que você ainda é só uma criança.
+[7] Ethan: Hã?|É o cara que a gente viu agora há pouco discutindo com aquele menino!
+[8] Lyra: Hã?|É o cara que a gente viu agora há pouco discutindo com aquele menino!
+[9] Ethan: Há três anos...? Cidade de Goldenrod...?
+[10] Lyra: Há três anos...? Cidade de Goldenrod...?
+[11,12] Será que era ele que o rádio estava chamando? Giovanni, o chefe deles?
+[13,14] Está ouvindo, {P}? O rádio está dizendo uma coisa estranha!|A Equipe Rocket ocupou a Torre de Rádio da Cidade de Goldenrod!|Não pode ser! {P}, você já resolveu esse caso!
+[15] Ethan: Eles não param de chamar o chefe. Que pena, nem sabem que ele não vai.|Depois disso, {P}, você vai derrotar todos eles!|...Espere aí!|{P}, você ainda está aqui. Então quem vai derrotar a Equipe Rocket...?
+[16] Lyra: Eles não param de chamar o chefe. Que pena, nem sabem que ele não vai.|Depois disso, {P}, você vai derrotar todos eles!|...Espere aí!|{P}, você ainda está aqui. Então quem vai derrotar a Equipe Rocket...?
+[17,18] De novo, não...! Já chega! Por favor, quero voltar para o meu tempo!
+[19] CELEBI está viajando pelo tempo! Está voltando para antes do começo desta estranha aventura...
+[20] Há um rádio que não funciona mais...
+[21] Não dá para ligar o rádio. Giovanni deve tê-lo deixado aqui...
+[22,23] CELEBI...!|Ele precisa melhorar, ou a gente nunca vai conseguir voltar para o nosso tempo!
+[24] Ethan usou Máximo Reviver em CELEBI!
+[25] Lyra usou Máximo Reviver em CELEBI!
+[26,27] A {COLOR 1}Viagem no Tempo{COLOR 0}......!|É isso! Por favor, leve a gente para o nosso tempo!

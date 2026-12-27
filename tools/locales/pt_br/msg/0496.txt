@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 3cac07076f
+Não consigo decidir em qual Pokémon\nusar esta MT…
+
+[1] 7ff0f2f2c7
+Xi! Troquei meu Pokémon sem tirar a\nMelhora dele.
+
+[2] 09048219f5
+Isso! Finalmente vou ter um PORYGON!\rSou péssimo no jogo de Fichas, nunca\nconsegui juntar o bastante…\r…Hã?\rTroquei o PORYGON, e ele virou\noutro Pokémon!
+
+[3] a8e875e016
+A Loja de MTs vende alguns\ngolpes raros.
+
+[4] 5c89f1132b
+Deixe os Seus Pokémon Mais Fortes!\n2º andar - Loja de MTs

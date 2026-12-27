@@ -1,0 +1,23 @@
+[0] O Porto de Vermilion é a porta de Kanto para o mar.|Navios de luxo do mundo inteiro atracam aqui.
+[1] Meu Pokémon está preparando o terreno para a obra.|Mas não tenho dinheiro para começar o projeto.
+[2] MACHOP: Guooh gogogoh!
+[3] Há oito Ginásios em Kanto.|Aquele prédio grande é o Ginásio Pokémon de Vermilion.
+[4] Gente muito habilidosa se reúne em Kanto. Os Líderes de Ginásio são especialmente fortes.|Não vai ser fácil derrotá-los.
+[5] Já começou a juntar as Insígnias de Kanto?|Não acha que o pessoal daqui é forte?
+[6] Acho que logo você termina a sua conquista dos Ginásios de Kanto.|Me avise se conseguir as oito Insígnias.
+[7] Parabéns! Você conseguiu todas as Insígnias de Kanto.|Tenho uma recompensa pelo seu esforço.
+[8,9] O PP Máximo é um item poderoso, que eleva ao máximo os PP de um golpe. Ele pode mudar o seu jeito de batalhar!
+[10] Vermilion//O Porto do Pôr do Sol Deslumbrante
+[11] Ginásio Pokémon de Vermilion//Líder: Lt. Surge|O Americano Relâmpago
+[12] Fã-Clube Pokémon//Todos os Fãs de Pokémon São Bem-vindos!
+[13] Entrada do Porto de Vermilion
+[14] Eusine: Foi por pouco! Achei que ia encurralar SUICUNE em uma emboscada aqui...|Mas correr sobre a água... está além de mim.|Ainda assim, começo a ver um padrão. SUICUNE prefere a água! Isso quer dizer...
+[15] Desculpe, {P}! Preciso ir!
+[16] Oi! Meu nome é Steven. Sou o Campeão da região de Hoenn.|Nós já nos vimos... antes?|Não, não é possível. É que as pessoas que enfrentei parecem ter todas o mesmo olhar.|Principalmente as que me deram batalhas difíceis...
+[17] Steven: A propósito, já ouviu falar de um Pokémon chamado LATIAS?|Estou investigando por que LATIAS, um Pokémon de Hoenn, resolveu deixar Hoenn e vir para cá.
+[18] Steven: A propósito, já ouviu falar de um Pokémon chamado LATIOS?|Estou investigando por que LATIOS, um Pokémon de Hoenn, resolveu deixar Hoenn e vir para cá.
+[19] LATIAS é um Pokémon muito ligado à Joia da Alma, um Orbe que parece uma pedra preciosa.|Se LATIAS está agora em Kanto, dá para supor que isso tem a ver com a Joia da Alma.
+[20] LATIOS é um Pokémon muito ligado à Joia da Alma, um Orbe que parece uma pedra preciosa.|Se LATIOS está agora em Kanto, dá para supor que isso tem a ver com a Joia da Alma.
+[21] LATIAS é um Pokémon que viaja grandes distâncias.|Vai ser difícil achá-lo sem uma máquina para rastreá-lo.|Mas quem treina Pokémon sempre vai se sentir atraído por ele, não acha?
+[22] LATIOS é um Pokémon que viaja grandes distâncias.|Vai ser difícil achá-lo sem uma máquina para rastreá-lo.|Mas quem treina Pokémon sempre vai se sentir atraído por ele, não acha?
+[23] Steven: Preciso ir. Que os nossos caminhos se cruzem de novo.

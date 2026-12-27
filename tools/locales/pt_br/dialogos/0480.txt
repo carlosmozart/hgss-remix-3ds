@@ -1,0 +1,9 @@
+[0] Olá, olá! Eu sou o Avaliador de Nomes oficial!|Quer que eu avalie os apelidos dos seus Pokémon?
+[1] Qual apelido devo avaliar?
+[2] {V1, 0, 0}, é? É um apelido decente!|Mas que tal eu dar a ele um nome muito melhor? O que acha?
+[3] Muito bem! Então, qual vai ser o novo apelido?
+[4] Pronto! De agora em diante, este Pokémon se chama {V1, 0, 0}!|É um nome muito melhor que o de antes! Não concorda?
+[5] Está bem. Como quiser.|Volte se mudar de ideia.
+[6] Pronto! De agora em diante, este Pokémon se chama {V1, 0, 0}!|Parece igual ao de antes? Impressão sua!|Este é melhor. Que sorte a sua!
+[7] Hmm. {V1, 0, 0}, é?|Esse é um nome impecável!|Cuide bem de {V1, 0, 0}!
+[8] Hã... Isso é só um Ovo!

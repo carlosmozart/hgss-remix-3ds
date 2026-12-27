@@ -1,0 +1,4 @@
+[0] Como são os Centros Pokémon de Johto?|...Ah, entendi. Então não são muito diferentes dos de Kanto.|Aí eu vou pedir ao meu amigo de Johto que pegue um MARILL e troque comigo!
+[1] Acabei de vir pelo Túnel de Pedra. Havia uma confusão na Usina de Força.
+[2] Nem toda aventura tem mares e montanhas!|O dia a dia também pode ser uma aventura!|...A propósito, ouvi falarem de uma caverna em Cerulean.|Você sabe de alguma coisa?
+[3] A sede da Silph Co. e a estação do Trem Magnético: é o que há para ver em Saffron.

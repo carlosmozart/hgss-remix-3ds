@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] bbf2e27c87
+Há uma Torre de Rádio grande na Cidade\nde Lavender.
+
+[1] af8112fe33
+Quero ficar mais forte, mas ainda não\nsou bom…\rUm dia você me ensina?

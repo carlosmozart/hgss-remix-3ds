@@ -1,0 +1,82 @@
+#! nomes dialogo tela=150
+
+[0] 705903e50e
+Na Liga Pokémon, a Elite dos Quatro\nvai testar você. É preciso vencer\ftodos eles.\rSe perder, tem que começar tudo\nde novo!
+
+[1] c797e60033
+Algumas pessoas desanimam de repente e\nvão embora.\rMeu ABRA pode levar você para\ncasa. Mas…\rUltimamente todo mundo volta usando\nVoar… Eu me sinto deixado de lado.\fAposto que o meu ABRA também.
+
+[2] 2d85df096e
+ABRA: Aabra…
+
+[3] ff8bbd46a8
+{STRVAR_1 3, 0, 0}: Pode parar aí.\rVocê vai desafiar a Liga Pokémon agora?\rPois pode desistir.\rTreinei tanto os meus Pokémon que você\nnem vai reconhecê-los. Eles vão acabar\fcom você.\rAqui e agora! Eu desafio você!\r
+
+[4] 86e70711f3
+{STRVAR_1 3, 0, 0}: …Ah, não…\nAinda não consigo vencer, mesmo depois\fde tanto treinamento…\rEu… eu preciso acreditar mais nos\nmeus Pokémon…\r…Não foi nada. Desculpe ter ficado\nno caminho.\rNão esqueça de descansar os seus\nPokémon antes de desafiar o Campeão!\r
+
+[5] c1f0e15e22
+Ao passar por esta porta, você vai\nenfrentar a Elite dos Quatro.\rEles são muito fortes! Depois de\nentrar, não dá para sair. Tudo pronto?\fTenha coragem e vá com tudo!\r
+
+[6] 3af14cc992
+Ao passar por esta porta, você vai\nenfrentar a Elite dos Quatro.\rEles são muito fortes! Depois de\nentrar, não dá para sair. Tudo pronto?\fTenha coragem e vá com tudo!
+
+[7] 75d7122424
+Qual ranking você quer ver?{YESNO 0}
+
+[8] 63bb666245
+RANKING DO GRUPO
+
+[9] 9aca35744d
+RANKING GLOBAL
+
+[10] 5860c84587
+SAIR
+
+[11] c62c5d6f68
+Que tipo de ranking você quer ver?{YESNO 0}
+
+[12] 4e546bd297
+REGISTROS DE POKéMON
+
+[13] cabd75bafb
+REG. DA TORRE DE BATALHA
+
+[14] 5860c84587
+SAIR
+
+[15] 1b1e9f1965
+Qual registro você quer ver?{YESNO 0}
+
+[16] 85a2bcfc29
+POKéMON\nDERROTADOS
+
+[17] aa7a9a2cff
+POKéMON\nCAPTURADOS
+
+[18] 7b84bc9871
+OVOS DE\nPOKéMON
+
+[19] 578e568626
+ENCONTROS\nNA PESCA
+
+[20] 155d89ab57
+BATALHAS\nINDIVIDUAIS
+
+[21] 83f4a4c078
+BATALHAS\nEM DUPLA
+
+[22] a435afde8f
+BATALHAS\nMÚLTIPLAS
+
+[23] bb446c6403
+MÚLTIPLAS\nPOR CONEXÃO
+
+[24] f8520d7d32
+SALA DE\nBATALHA WI-FI
+
+[25] d382c088a7
+SEQ. MÉDIA\nDE VITÓRIAS
+
+[26] dad39ba788
+VOLTAR

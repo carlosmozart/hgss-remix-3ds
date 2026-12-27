@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 7d15d9fd2a
+{STRVAR_1 3, 1, 0}: Ei, {STRVAR_1 3, 0, 0}! Você também\nestá em Kanto?\rAlguns Treinadores daqui são fortes,\nentão é fácil treinar os meus Pokémon!\r{STRVAR_1 3, 0, 0}! Eu sei que você é forte…\rMas… não consigo deixar de\ndesafiar você!\r
+
+[1] 3f17e522eb
+{STRVAR_1 3, 1, 0}: Ainda não treinei\no bastante…?\rMeus Pokémon são tão fracos que me\ndá raiva…\rMas sinto que eles melhoram a\ncada batalha…\r……………… Tch!\rAinda são fracos demais!\nPreciso treiná-los mais…\rJá sei! Vou levá-los à Toca do Dragão!\nAté mais, {STRVAR_1 3, 0, 0}!\r

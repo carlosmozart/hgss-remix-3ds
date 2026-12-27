@@ -1,0 +1,16 @@
+[0] Um dos membros da Elite dos Quatro já foi o Líder do Ginásio de Fuchsia.
+[1] A filha do Koga virou a Líder do Ginásio depois que ele entrou para a Elite dos Quatro.
+[2] A Zona de Safári ficou um tempo fechada.|Quando fui ver, já tinha se mudado para Johto. Que tristeza...|Era a principal atração desta cidade.
+[3] Fuchsia//A Cidade de Tudo o que Acontece e Passa
+[4] Ginásio Pokémon de Fuchsia//Líder: Janine//A Mestra Ninja Venenosa
+[5] Há um aviso aqui...|A Zona de Safári está fechada. No lugar dela, temos o Pal Park.
+[6] Casa do Guarda do Pal Park
+[7] Caco por Fruta! Caco por Fruta!|Ô, ô! Eu troco Fruta por Caco, viu?|Se me trouxer Caco, eu dou três Frutas, visse?
+[8] Caco por Fruta! Caco por Fruta!|Ô, ô! Eu troco Fruta por Caco, viu?|Se me trouxer Caco, eu dou três Frutas, visse?|Que Caco cê vai trocar por Fruta?
+[9] Tem mais Caco pra trocar por Fruta?
+[10] Ô, ô! Volte quando mudar de ideia, viu?
+[11] Eu dou o pacote de Frutas E pelo Caco Vermelho, viu?
+[12] Eu dou o pacote de Frutas F pelo Caco Azul, viu?
+[13] Eu dou o pacote de Frutas G pelo Caco Amarelo, viu?
+[14] Eu dou o pacote de Frutas H pelo Caco Verde, viu?
+[15] Cê já tem Fruta demais desse pacote.|Volte quando precisar de mais, viu?

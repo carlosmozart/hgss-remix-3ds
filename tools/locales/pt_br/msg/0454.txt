@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] 0663ba0004
+Blue: E aí! Finalmente chegou, hein?\rEm Cinnabar eu não estava no clima,\nmas agora estou pronto para batalhar\fcom você.\r…\rQuer dizer que você venceu todos os\nGinásios de Johto?\rRá, rá, rá! Há! Os Ginásios de Johto\nsão tão ruins assim?\rEi, não esquente. Batalhando, já vou\nsaber qual é a sua.\r
+
+[1] 7047838fa9
+Blue: Não acredito!\rComo é que eu fui perder para você?\r…\rTch, tá bom… Tome, leve. É a Insígnia\nda Terra.\r
+
+[2] 0731da2b5a
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da Terra\nde Blue!
+
+[3] b6da3959b3
+Blue: Com essa Insígnia, você pode usar\no golpe de MO Escalada! Tome!\rLeve isto também!\r
+
+[4] 057c61c05d
+Blue: Ela contém Truque de Agilidade!\rPor um tempo, os Pokémon mais lentos\nagem antes dos mais rápidos.\rÉ um golpe cheio de truques, né?\nDaí o nome!
+
+[5] 55dd123454
+Blue: …\rTá certo, eu me enganei. Você é para\nvaler. Treina muito bem.\rMas um dia eu vou vencer você. Não se\nesqueça disso!
+
+[6] 0e4f1a5aa3
+E aí, futura lenda!\rO chão daqui é instável, então é melhor\nguardar os seus Pokémon… agora!\rO Líder do Ginásio é o cara que\nenfrentou o Campeão há três anos.\rEle não é moleza. Dê tudo de si!
+
+[7] 9ce603135f
+Rapaz, que força a sua…\rFoi uma batalha inspiradora.\nAté me fez chorar.
+
+[8] 5c3b7456d1
+E aí, futura lenda!\rO chão daqui é instável, então é melhor\nguardar os seus Pokémon… agora!\rO Líder do Ginásio é o cara que\nenfrentou o Campeão há três anos.\rEle não é moleza. Dê tudo de si!\r
+
+[9] fb7335c48a
+Ginásio Pokémon de Viridian
+
+[10] eca5dd35d5
+Ginásio Pokémon de Viridian\rLíder: Blue\nQuem já venceu: {STRVAR_1 3, 0, 0}

@@ -1,0 +1,139 @@
+#! nomes dialogo
+
+[0] fdd3116220
+Boas-vindas ao Pal Park!\rÉ aqui que Treinadores de primeira,\npara quem a Zona de Safári é pouco, vêm\fmostrar as suas técnicas de captura.\r…Oh?\rSerá que… Ah, é você, {STRVAR_1 3, 0, 0}!\rMeu pai me falou de você! Dizem que\nvocê tem um talento e tanto!\rSeria uma honra se participasse do\nnosso Show de Captura.{YESNO 0}
+
+[1] fdd3116220
+Boas-vindas ao Pal Park!\rÉ aqui que Treinadores de primeira,\npara quem a Zona de Safári é pouco, vêm\fmostrar as suas técnicas de captura.\r…Oh?\rSerá que… Ah, é você, {STRVAR_1 3, 0, 0}!\rMeu pai me falou de você! Dizem que\nvocê tem um talento e tanto!\rSeria uma honra se participasse do\nnosso Show de Captura.{YESNO 0}
+
+[2] a8f9c1fa43
+Isso! Você aceitou participar!\nNão vamos perder tempo!\rVou explicar como funciona o Pal\nPark. O que quer saber?{YESNO 0}
+
+[3] 082049ba0e
+No Pal Park, você captura seis Pokémon\nenquanto marcamos o tempo.\rPara o desafio, você recebe seis Poké\nBolas especiais.\rQuem participa precisa trazer os seis\nPokémon que serão capturados.\rSe não trouxer os seis Pokémon, não\npode participar do Show de Captura.\r…Quer saber mais alguma coisa?{YESNO 0}
+
+[4] 0c54c298fb
+No começo do Show de Captura, você\nrecebe seis Bolas do Park.\rUse as Bolas do Park para capturar os\nseis Pokémon que você trouxe.\r…Quer saber mais alguma coisa?{YESNO 0}
+
+[5] 0f87dbad55
+Insira um jogo Pokémon Ruby, Sapphire,\nEmerald, FireRed ou LeafGreen de Game\fBoy Advance na entrada de Game Pak.\rSeis dos Pokémon capturados nele\npodem migrar do Game Pak para o cartão\fde DS, se você ligar o DS e escolher\f“MIGRAR DO…”.\rAtenção: não é possível inserir um\nGame Pak de GBA em um Nintendo DSi\fpara migrar.\r…Quer saber mais alguma coisa?{YESNO 0}
+
+[6] 65fafa038b
+Quer participar de um Show de\nCaptura agora?{YESNO 0}
+
+[7] 59a8955480
+Ahh, que pena.\rBom, é só me chamar de novo se\nquiser participar.
+
+[8] 5c9e17e621
+Olá, {STRVAR_1 3, 0, 0}!\rVeio participar de um Show\nde Captura?{YESNO 0}
+
+[9] 5c9e17e621
+Olá, {STRVAR_1 3, 0, 0}!\rVeio participar de um Show\nde Captura?{YESNO 0}
+
+[10] 793c818fea
+Certo, aqui estão as suas Bolas\ndo Park!\r{STRVAR_1 3, 0, 0} recebeu seis Bolas do Park.\rO recorde atual é de {STRVAR_1 3, 1, 0}, com\n{STRVAR_1 53, 2, 0} pontos.\rEntão, pode ir, {STRVAR_1 3, 0, 0}.\rDeslumbre a gente com uma captura\nde mestre!\r
+
+[11] 793c818fea
+Certo, aqui estão as suas Bolas\ndo Park!\r{STRVAR_1 3, 0, 0} recebeu seis Bolas do Park.\rO recorde atual é de {STRVAR_1 3, 1, 0}, com\n{STRVAR_1 53, 2, 0} pontos.\rEntão, pode ir, {STRVAR_1 3, 0, 0}.\rDeslumbre a gente com uma captura\nde mestre!\r
+
+[12] 1652ea9340
+Opa, espere. Você não tem Pokémon\nsuficientes para um Show de Captura.\rÉ preciso trazer seis Pokémon\npara participar.\rFaça alguns Pokémon migrarem de Hoenn\nou de outra região!
+
+[13] a8f9c1fa43
+Isso! Você aceitou participar!\nNão vamos perder tempo!\rVou explicar como funciona o Pal\nPark. O que quer saber?{YESNO 0}
+
+[14] b29b7cbb3e
+Que pena que você teve que desistir.\nVou recolher as Bolas do Park\fque sobraram.\rDa próxima vez, fique até capturar os\nseis Pokémon.
+
+[15] abac3a109a
+Oh, as suas Caixas do PC estão cheias.\nNão cabem mais seis Pokémon.\rMesmo que os capture, você não vai\npoder ficar com eles.\rAbra espaço em uma Caixa do PC e volte\npara o seu Show de Captura.
+
+[16] aeb62f0c2a
+Parabéns!\nOs seis Pokémon foram capturados!\rO público adorou o seu Show de Captura.\rMuito bem, vamos à tão esperada\npontuação deste show!\r… …\rPontos de Captura: {STRVAR_1 53, 0, 0}!\rPontos de Tempo: {STRVAR_1 53, 1, 0}!\rPontos de Tipo: {STRVAR_1 53, 2, 0}!\rO total é…\r… …\r{STRVAR_1 53, 3, 0} pontos!\r
+
+[17] c65fe30c6b
+Uau! É um recorde fora de série!\nMeus parabéns!\r
+
+[18] be52b1d6eb
+Bom! É um recorde decente.\nMandou bem!\r
+
+[19] d50c8e46f1
+Quer colocar todos os Pokémon\ncapturados nas Caixas do PC?{YESNO 0}
+
+[20] 7b6bef010d
+Pronto! Os seus Pokémon estão\nnas Caixas.\rAgora você precisa salvar o jogo.\r
+
+[21] e6946d0348
+Oh, então pode ser divertido tentar\ncapturar os seis de novo, para fazer\fmais pontos.\rSe quiser outro Show de Captura, é só\nnos procurar!
+
+[22] af3db91fce
+Se quiser outro Show de Captura, venha\nnos ver de novo!\r
+
+[23] 68f5625418
+É hora do seu prêmio! Aqui está!\r
+
+[24] decc0da544
+Quer fazer outro Show de Captura\ncom os mesmos Pokémon?{YESNO 0}
+
+[25] 36ce65efc7
+O recorde atual é de {STRVAR_1 3, 1, 0}, com\n{STRVAR_1 53, 2, 0} pontos. Será que você supera?
+
+[26] 86eb1b77df
+Oh! Você passou de 2.000 pontos!\nEntão, merece isto!\r
+
+[27] 59b7e154fc
+Continue tentando fazer mais pontos!
+
+[28] bb4255b141
+Oh! Você passou de 2.500 pontos!\nEntão, merece isto!\r
+
+[29] 2ba3fa61fb
+Oh! Você passou de 3.000 pontos!\nEntão, merece isto!\r
+
+[30] 71d56efbc6
+Oh! Você fez 3.500 pontos!\nEntão, merece isto!\r
+
+[31] e1014eae0a
+É um recorde inacreditável!\nEstou sem palavras!
+
+[32] 233f3e0cd3
+Sua Bolsa está cheia. Volte mais tarde.
+
+[33] 6204b4f8a4
+Já ouvi gente reclamar que os Pokémon\nraros demoram mais a aparecer.\rSerá que é mais fácil começar\npelos comuns?
+
+[34] ba35a17ed1
+Oh, eu? Não, eu nunca capturo Pokémon.\nMas adoro os Shows de Captura.\rGosto principalmente de ver os Pokémon\nde Johto e de Hoenn.\rAs regiões aonde nunca fui são\ntão misteriosas.
+
+[35] 69eee4fddd
+Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rPreciso coroar você com esta… Coroa.\rAh, antes que entenda errado, é um\nAcessório para Pokémon.\r
+
+[36] 4ee1efe75e
+Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rNão posso deixar de lhe dar esta Tiara.\rAh, antes que entenda errado, é um\nAcessório para Pokémon.\r
+
+[37] 64bf3c8a38
+Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rGostaria que ficasse com este Cenário,\n“Fundo do Mar”.\rUse-o quando for enfeitar os seus\nPokémon com Acessórios.\r
+
+[38] b46ec5be98
+Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rGostaria que ficasse com este\nCenário, “Subterrâneo”.\rUse-o quando for enfeitar os seus\nPokémon com Acessórios.\r
+
+[39] 899e3aec31
+Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rGostaria que ficasse com este\nCenário, “Céu”.\rUse-o quando for enfeitar os seus\nPokémon com Acessórios.\r
+
+[40] 9f158baae3
+Além do Pokéathlon e da Zona de Safári,\nainda há a Fronteira de Batalha e o\fPal Park…\rAs outras pessoas trabalham tanto…\nQue sonho… Esta região faz o meu\fcoração palpitar.
+
+[41] bb4f629b01
+Vim ver o Show de Captura\nde {STRVAR_1 3, 0, 0}…\rUau, {STRVAR_1 3, 0, 0}! Você existe mesmo?
+
+[42] 2343f4f5f2
+Oi, {STRVAR_1 3, 0, 0}! O seu Show de Captura\nfoi demais! Quero ser como você\fquando crescer!
+
+[43] ce547135ba
+{STRVAR_1 3, 0, 0}, sempre há uma próxima vez!
+
+[44] ead151a573
+Meu filho é muito seu fã, {STRVAR_1 3, 0, 0}.\nVocê tem… tanta fama assim?
+
+[45] 21cfe70824
+Se quer ver Pokémon raros, nada como\nos Shows de Captura do Pal Park!

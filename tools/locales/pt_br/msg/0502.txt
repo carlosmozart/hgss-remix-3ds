@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] e47b4b1217
+Use este elevador para ir ao terraço.
+
+[1] 4b9e397c26
+Este elevador vai direto do térreo ao\n2º andar.

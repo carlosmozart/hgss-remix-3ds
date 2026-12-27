@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] d3a1e9a877
+Comecei a treinar Pokémon há pouco\ntempo. Foi meu filho quem me incentivou.\rEstou impressionado com a variedade de\nitens úteis.
+
+[1] aa4afb25e9
+Meu pai está sofrendo para decorar\nos nomes dos itens e para que\feles servem…
+
+[2] c4355c0987
+Itens de Primeira para Treinadores!\n1º andar - Mercado do Treinador
+
+[3] a666c0b154
+Wake: Hmm… Hmm… Hummm…\r
+
+[4] 2e59c1843f
+Wake: Rá! Esta é uma senhora máscara…\r
+
+[5] 91030eb047
+Wake: Hã? Está falando comigo?\rVocê está de olho… na minha máscara de\nCrasher Wake?\rNão, não, não!\nDela eu nunca me separo!\r…Hã? Não é isso? Quer a outra máscara?\rHmm. Tá bom.\r
+
+[6] fe470861a8
+Wake: O quê? Ainda não basta?\rVocê negocia bem para a sua idade… Está\nbem, leve esta também!\r
+
+[7] 78b8f467fb
+Wake: …\rArrr, tá bom, tá bom! Vou lhe dar\ntambém esta aqui, que é preciosa!\r
+
+[8] fc2fe9025b
+Wake: Tudo certo. Já paguei por você.\rSão presentes de quem melhor usa\nmáscaras. Não faça cerimônia.\fRá, rá, rá!\r
+
+[9] 874be481a6
+Wake: Hmm… Hmm… Hummm…\rRá! Esta é uma senhora máscara…

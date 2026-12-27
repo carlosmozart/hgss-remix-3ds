@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 60240c0c70
+Você está juntando as Insígnias dos\nGinásios de Kanto?

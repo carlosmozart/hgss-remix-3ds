@@ -1,0 +1,10 @@
+[0] Sabrina: Eu sabia que você viria...|Há três anos, tive uma visão da sua chegada. Você quer a minha Insígnia.|Não gosto de batalhar, mas, como Líder de Ginásio, é meu dever dar Insígnias a quem prova o seu valor.|Já que é o que você deseja, vou mostrar os meus poderes psíquicos!
+[1] Sabrina: O seu poder... Ele vai muito além do que previ...|Talvez não seja possível prever por completo o que o futuro reserva...|Certo, você venceu. A Insígnia do Pântano é sua.
+[2] {P} recebeu a Insígnia do Pântano!
+[3] Sabrina: Não consegui prever direito o seu poder. Isso quer dizer que ele está além da minha capacidade psíquica.|Você merece isto. Aceite esta MT também!
+[4] Sabrina: Ela contém Troca de Habilidade! O golpe troca as Habilidades do usuário e do alvo.|Você vai ser uma lenda celebrada e querida da Liga!
+[5] Sabrina: O amor pelos seus Pokémon esmagou a minha capacidade psíquica...|Acho que a capacidade de amar também é uma espécie de poder psíquico...
+[6] E aí, futura lenda!|Com a sua habilidade, nem preciso dizer como lidar com Pokémon do tipo Psíquico, né?|Espero grandes coisas de você!|Boa sorte!
+[7] Mais uma batalha fantástica!
+[8] Ginásio Pokémon de Saffron
+[9] Ginásio Pokémon de Saffron|Líder: Sabrina//Quem já venceu: {P}

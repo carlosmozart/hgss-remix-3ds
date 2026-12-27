@@ -1,0 +1,15 @@
+[0] Lt. Surge: Ei, tampinha!|Me desafiar pode não ser muito esperto, mas é preciso ter coragem!|Quando o assunto é Pokémon do tipo Elétrico, eu sou o número um!|Nunca perdi no campo de batalha.|Vou eletrocutar você como faço com todos os meus inimigos!
+[1] Lt. Surge: Aaargh! Que força!|Tá certo. Você leva a Insígnia do Trovão!
+[2] {P} recebeu a Insígnia do Trovão de Lt. Surge!
+[3] Lt. Surge: A Insígnia do Trovão combina com quem me derrotou! Cuide bem dela, certo?|Tem mais uma coisa. Tome uma ótima MT!
+[4] Lt. Surge: Essa MT contém Onda de Choques... Zzzap!|Use e ataque como um relâmpago!|Se for para o norte, você vai ver uma cidade grande chamada Saffron!
+[5] Lt. Surge: Ei! Continua firme na luta?|Se for para o norte, você vai ver uma cidade grande chamada Saffron!
+[6] E aí, futura lenda! Desta vez você deu sorte.|As armadilhas deste Ginásio ficaram um bom tempo quebradas.|Mas agora voltaram a funcionar! Por que sorte, você pergunta...|Porque assim dá para treinar melhor!|Decida-se e vá enfrentar o Lt. Surge!
+[7] Ufa! Que luta eletrizante! Meus nervos ficaram até formigando.
+[8] Nada! Aqui só tem lixo.
+[9] ... Oh, você achou um botão secreto no fundo da lixeira! É melhor apertar.
+[10] Nada! Aqui só tem lixo. Ah, não! A cerca elétrica se trancou de novo!
+[11] A primeira cerca elétrica foi destrancada!
+[12] A segunda cerca elétrica foi destrancada!|Agora as cercas elétricas sumiram, e o caminho até o Líder está livre!
+[13] Ginásio Pokémon de Vermilion
+[14] Ginásio Pokémon de Vermilion|Líder: Lt. Surge//Quem já venceu: {P}

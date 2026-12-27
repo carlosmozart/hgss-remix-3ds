@@ -1,0 +1,7 @@
+[0] Uma cama confortável! Hora de dormir...
+[1] Ah, que descanso! Energias renovadas!
+[2] O Navio Rápido S.S. Aqua chegou à Cidade de Olivine.
+[3] O Navio Rápido S.S. Aqua chegou à Cidade de Vermilion.
+[4] Zzz... Zzz...|O-o quê? Estou acordado, é claro...|Zzz... Zzz...
+[5] O quê? Está dizendo que eu dormi? Mais respeito!|Um tripulante em serviço jamais seria tão descuidado a ponto de cochilar em um lugar destes!|Que insinuação ofensiva! Eu desafio você!
+[6] Perder para você me acordou. Vou me emendar e trabalhar duro.|Pode guardar segredo do meu cochilo? Por favor, não conte ao Capitão.

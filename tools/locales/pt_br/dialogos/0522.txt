@@ -1,0 +1,27 @@
+#! nomes dialogo tela=150
+[0] Na Liga Pokémon, a Elite dos Quatro vai testar você. É preciso vencer todos eles.|Se perder, tem que começar tudo de novo!
+[1] Algumas pessoas desanimam de repente e vão embora.|Meu ABRA pode levar você para casa. Mas...|Ultimamente todo mundo volta usando Voar... Eu me sinto deixado de lado. Aposto que o meu ABRA também.
+[2] ABRA: Aabra...
+[3] {P}: Pode parar aí.|Você vai desafiar a Liga Pokémon agora?|Pois pode desistir.|Treinei tanto os meus Pokémon que você nem vai reconhecê-los. Eles vão acabar com você.|Aqui e agora! Eu desafio você!
+[4] {P}: ...Ah, não... Ainda não consigo vencer, mesmo depois de tanto treinamento...|Eu... eu preciso acreditar mais nos meus Pokémon...|...Não foi nada. Desculpe ter ficado no caminho.|Não esqueça de descansar os seus Pokémon antes de desafiar o Campeão!
+[5,6] Ao passar por esta porta, você vai enfrentar a Elite dos Quatro.|Eles são muito fortes! Depois de entrar, não dá para sair. Tudo pronto? Tenha coragem e vá com tudo!
+[7] Qual ranking você quer ver?
+[8] ~RANKING DO GRUPO
+[9] ~RANKING GLOBAL
+[10] ~SAIR
+[11] Que tipo de ranking você quer ver?
+[12] ~REGISTROS DE POKéMON
+[13] ~REG. DA TORRE DE BATALHA
+[14] ~SAIR
+[15] Qual registro você quer ver?
+[16] ~POKéMON//DERROTADOS
+[17] ~POKéMON//CAPTURADOS
+[18] ~OVOS DE//POKéMON
+[19] ~ENCONTROS//NA PESCA
+[20] ~BATALHAS//INDIVIDUAIS
+[21] ~BATALHAS//EM DUPLA
+[22] ~BATALHAS//MÚLTIPLAS
+[23] ~MÚLTIPLAS//POR CONEXÃO
+[24] ~SALA DE//BATALHA WI-FI
+[25] ~SEQ. MÉDIA//DE VITÓRIAS
+[26] ~VOLTAR

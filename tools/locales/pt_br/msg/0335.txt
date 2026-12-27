@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 3b8a7ce2d8
+Boas-vindas à Cidade de Saffron, o lar\ndo Trem Magnético!\r…É o que eu diria normalmente, mas o\nTrem Magnético está parado.\rEle está sem eletricidade porque há\nalgo errado na Usina de Força.
+
+[1] ef2c2a1857
+O Trem Magnético é o que há de mais\nfamoso em Saffron.

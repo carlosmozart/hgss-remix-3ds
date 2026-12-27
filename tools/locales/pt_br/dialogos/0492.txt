@@ -1,0 +1,7 @@
+[0] Erika: Olá... Que tempo lindo, não acha?|Está tão agradável... Receio acabar cochilando...|Meu nome é Erika. Sou a Líder do Ginásio de Celadon.|...Oh? Você veio de Johto? Que bom...|Oh. Perdão, não percebi que você queria me desafiar.|Eu sei.|Tenho praticado não só arranjos de flores, mas também batalhas Pokémon.|Não vou perder.
+[1] Erika: Oh! Admito a derrota...|A sua força é notável... Vou lhe dar a Insígnia do Arco-Íris...
+[2] {P} recebeu a Insígnia do Arco-Íris.
+[3] Erika: Foi uma disputa encantadora. Fiquei inspirada.|Por favor, aceite esta MT19 como lembrança especial.|É Gigadreno. Um golpe maravilhoso, que cura o seu Pokémon com metade do dano que causa.|É mesmo um golpe apavorante.
+[4] Erika: A derrota deixa um gosto amargo...|Mas saber que há gente tão forte me anima a melhorar...
+[5] Ginásio Pokémon de Celadon
+[6] Ginásio Pokémon de Celadon|Líder: Erika//Quem já venceu: {P}

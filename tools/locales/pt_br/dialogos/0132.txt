@@ -1,0 +1,5 @@
+[0] Bugsy: Vim a Kanto procurar Pokémon do tipo Inseto, para ficar mais forte com eles!|Ei, que tal trocarmos telefones?
+[1] {P} registrou o Bugsy no Pokégear!
+[2] Bugsy: Podemos batalhar nas quintas, na hora do almoço! Me ligue!
+[3] Bugsy: Ah, bom... Tudo bem...
+[4] Bugsy: Pode me dar o seu telefone?

@@ -1,0 +1,15 @@
+[0] A nossa cidade apareceu em um programa de rádio.|É bom ouvir elogios à cidade da gente, mas dá um pouco de vergonha também.
+[1] Fui ao Ginásio louco para batalhar...|E acabei entrando no Ginásio desativado ao lado. Rapaz, que vergonha.
+[2] Esta é a casa da menina Imitadora.|Ela é tão boa em imitar o jeito de falar dos outros que confunde quem conversa com ela.
+[3] A menina Imitadora parecia triste.|Ela disse que perdeu o seu querido Pokéboneco de CLEFAIRY.
+[4] Entrar em um beco pela primeira vez me dá um friozinho na barriga.
+[5] Nhac... Nhoc...|O gerente da Usina de Força era técnico de consertos em uma fabriquinha.|Nhoc... Nhoc...|De tanto trabalhar, ele foi subindo até virar o gerente da Usina de Força. Nhoc... Glup...|Impressionante, não acha? Aaah, estou cheio!
+[6] Esta é a Silph Co., famosa pelos seus produtos Pokémon.|No passado, a Equipe Rocket quis tomar a empresa por causa disso.
+[7] Em Viridian há um lugar chamado Casa dos Treinadores, onde se reúne gente de toda parte.
+[8] Você veio de Johto?|Dá para voltar para casa num instante com o Trem Magnético.
+[9] Linha Kanto-Johto do Trem Magnético//Estação da Cidade de Saffron
+[10] Saffron//A Brilhante Cidade Grande
+[11] Todos São Bem-vindos!//Dojo de Luta
+[12] Ginásio Pokémon de Saffron//Líder: Sabrina|A Mestra dos Pokémon do Tipo Psíquico!
+[13] Silph Co.//Edifício de Escritórios
+[14] Não Me Chame de Tio Psíquico!//Casa do Senhor Psíquico

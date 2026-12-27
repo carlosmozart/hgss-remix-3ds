@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 211d04560a
+A Ciclovia começa aqui. É só descida,\nentão é pura emoção.\rHá quem prefira transportes práticos\ne modernos, como o Navio Rápido e o\fTrem Magnético. Mas você prefere a\fBicicleta, né?
+
+[1] df5018a689
+Você! Pare aí mesmo!\rSó se entra na Ciclovia de Bicicleta!\r

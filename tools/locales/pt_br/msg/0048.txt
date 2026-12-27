@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] b1be9d3431
+Quando o sol se põe, os CLEFAIRY saem\npara brincar.
+
+[1] 547d9238c6
+A subida deve ter cansado você. Que\ntal se abastecer?{YESNO 0}

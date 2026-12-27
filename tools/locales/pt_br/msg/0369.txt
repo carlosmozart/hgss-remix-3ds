@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] a7cd0d276c
+Ei!\r
+
+[1] 8f73eb0553
+Sabe o que você acabou de fazer?\rVocê deu o seu primeiro passo em Kanto.\rVeja no mapa do seu Pokégear.
+
+[2] 7041ce623d
+Cataratas Tohjo\rO Elo entre Kanto e Johto
+
+[3] 04c24ce3a1
+New Bark a oeste\nRota 26 a leste

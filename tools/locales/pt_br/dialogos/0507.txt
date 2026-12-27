@@ -1,0 +1,7 @@
+[0] Condomínio Celadon//Este elevador vai direto ao terraço.|Quer ir ao terraço?
+[1] Condomínio Celadon//Este elevador vai direto ao 1º andar.|Quer ir ao 1º andar?
+[2] Volte sempre.
+[3] Subindo ao terraço.
+[4] Descendo ao 1º andar.
+[5] Você chegou ao terraço.
+[6] Você chegou ao 1º andar.

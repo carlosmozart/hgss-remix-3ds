@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 41d33e8fe6
+A Ciclovia começa aqui!\rAproveite a descida de Bicicleta!

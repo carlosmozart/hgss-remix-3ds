@@ -1,0 +1,7 @@
+[0] Capitão, brinca comigo, por favor?|Que tédio! Quero brincar mais!
+[1,2,3] Uau, você vai brincar comigo?|Vamos brincar de esconde-esconde! Eu me escondo, então feche os olhos!
+[4] Esta menininha não para de me pedir para brincar.|Ai! Não puxe a minha orelha, por favor!
+[5] Obrigado por brincar com ela.|Você pode achar que ser Capitão é fácil, mas dá muito trabalho.|Aquela pequena passageira saiu da sala.|Ela não tem como sair do navio, então deve estar escondida por aqui.
+[6] O que está achando da viagem no S.S. Aqua?|Ele praticamente patina sobre as ondas.
+[7] Há quanto tempo. Como vão as coisas?|O S.S. Aqua está mais suave do que nunca!|A propósito, achei esta coisa misteriosa quando fui a Sinnoh outro dia.|Já que nos reencontramos, eu gostaria que ficasse com você.
+[8] Sua Bolsa está cheia.|Você deve gostar muito deste item: {V8, 1, 0}!

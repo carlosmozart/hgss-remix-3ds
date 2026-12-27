@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] efb37b06b1
+Olhe! Eu tenho um GYARADOS!\rCriei aos poucos, desde que era um\nMAGIKARP. Ele finalmente evoluiu!
+
+[1] fab41f7818
+Havia um velho esquisito que\nvendia MAGIKARP.\rAquele menino comprou um e cuidou dele\npor muito tempo!

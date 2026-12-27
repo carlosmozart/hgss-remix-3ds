@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] f75373c378
+Olá.\rPara qual andar você quer ir?{YESNO 0}
+
+[1] fd2cdb975b
+Espero atender você de novo.
+
+[2] 15170ccd89
+Pois não. Subindo.\r
+
+[3] 20e6368e57
+Pois não. Descendo.\r
+
+[4] b9fb288b69
+Hã… Já estamos nesse andar…
+
+[5] 422e375ac6
+No térreo ficam o Atendimento e a\nentrada principal.
+
+[6] b02e794bb4
+No 1º andar fica o Mercado do\nTreinador, com tudo o que você precisa.
+
+[7] c701483585
+No 2º andar fica a Loja de MTs, para\nfortalecer os seus Pokémon.
+
+[8] 004f708e75
+No 3º andar fica o Presentes do Sábio,\ncom os presentes perfeitos.
+
+[9] 74cde80f91
+No 4º andar fica a Coleção de Batalha,\npara aumentar os atributos.
+
+[10] 31b5ba23c7
+No 5º andar fica o Terraço, para uma\nboa pausa.

@@ -1,0 +1,19 @@
+[0] A Usina de Força de Kanto?|Fica perto do fim da Rota 9, a estrada que sai daqui para o leste.|Acho que houve algum acidente por lá.
+[1] Você está juntando todos os tipos de Pokémon?|Deve ser um baita desafio, mas também parece divertido.
+[2] O cabo ao norte é um bom lugar para namorar.|As garotas gostam!|Cá entre nós... a Misty, a Líder do Ginásio, às vezes fica lá no cabo.|Acho que não tenho chance!
+[3] SLOWBRO: Yarah?
+[4] SLOWBRO está cheio de espírito de luta!
+[5] SLOWBRO e eu formamos uma dupla incrível!|SLOWBRO, me mostre o seu Psíquico!|...! O Psíquico do SLOWBRO bate forte!
+[6] Um sujeito suspeito acabou de me perguntar como se chega à Usina de Força.|Ele disse que é preciso manter “...sigilo”.|O que será que isso quer dizer?
+[7] Um sujeito suspeito entrou escondido no Ginásio! O que será que ele quer com a Misty?
+[8] Vi um cara suspeito, de preto, indo para o Cabo.
+[9] Sou muito fã da Misty, do Ginásio de Cerulean.
+[10] Ouvi dizer que há uma caverna aqui com Pokémon terrivelmente fortes. Foi por isso que vim.
+[11] Ué?|O meu Achador de Itens está reagindo...
+[12] Esta é... a famosa Caverna Cerulean!|Pokémon terrivelmente fortes vivem aqui. Só quem derrotou os oito Líderes de Ginásio de Kanto pode desafiá-la.
+[13] Cerulean//A Cidade da Lagoa Florida
+[14] Ginásio Pokémon de Cerulean//Líder: Misty|A Sereia Moleca
+[15] A Loja que Lançou a Moda das Bicicletas|Loja de Bicicletas de Cerulean//Matriz
+[16] Há um aviso aqui...|Vamos acabar com os roubos e deixar a cidade mais amiga e alegre!//Polícia de Cerulean
+[17] Rota 24 à frente//Cabo Cerulean a leste
+[18] Está trancada...

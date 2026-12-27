@@ -1,0 +1,2 @@
+[0] Você conhece o Trem Magnético?|É uma ferrovia que liga Kanto e Johto.
+[1] Saffron! Saffron! Quero ir à Cidade de Saffron para ver o Trem Magnético.|Trem Magnético!

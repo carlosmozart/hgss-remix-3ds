@@ -1,0 +1,2 @@
+[0] Eu sou Bruno, da Elite dos Quatro.|Sempre treino até o limite porque acredito no nosso potencial.|Foi assim que ficamos fortes. Será que você aguenta o nosso poder?|Hm? Não vejo medo em você. Vejo determinação. Perfeito para uma batalha!|Vamos lá, {P}?|Você vai se curvar diante do nosso poder esmagador!|Hu, rá!
+[1,2] Eu perdi e não tenho o direito de dizer nada... Vá enfrentar o seu próximo desafio!

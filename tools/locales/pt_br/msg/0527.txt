@@ -1,0 +1,37 @@
+#! nomes dialogo
+
+[0] f91a525c38
+Lance: Eu estava esperando você.\r{STRVAR_1 3, 0, 0}!\rEu sabia que, com a sua habilidade, você\nacabaria chegando até mim.\rAgora, palavras não são\nmais necessárias.\rVamos batalhar para decidir quem de nós\né mais forte.\rComo o Treinador mais poderoso e\nCampeão da Liga Pokémon…\rEu, Lance, o mestre dos dragões,\naceito o seu desafio!\r
+
+[1] f91a525c38
+Lance: Eu estava esperando você.\r{STRVAR_1 3, 0, 0}!\rEu sabia que, com a sua habilidade, você\nacabaria chegando até mim.\rAgora, palavras não são\nmais necessárias.\rVamos batalhar para decidir quem de nós\né mais forte.\rComo o Treinador mais poderoso e\nCampeão da Liga Pokémon…\rEu, Lance, o mestre dos dragões,\naceito o seu desafio!\r
+
+[2] 8ff10cd008
+…Ufa.\rO seu poder agora é de verdade,\n{STRVAR_1 3, 0, 0}.\rOs seus Pokémon responderam à sua\nnatureza forte e correta.\rVocê e os seus Pokémon vão continuar\nficando cada vez mais fortes juntos.\r
+
+[3] 8ff10cd008
+…Ufa.\rO seu poder agora é de verdade,\n{STRVAR_1 3, 0, 0}.\rOs seus Pokémon responderam à sua\nnatureza forte e correta.\rVocê e os seus Pokémon vão continuar\nficando cada vez mais fortes juntos.\r
+
+[4] 27f6e666bf
+……!\r
+
+[5] c1165e72bc
+Mary: Ah, não! Já acabou! Professor\nOak, se o senhor não fosse tão lento…\r
+
+[6] 2278a040a5
+Professor Oak: Ah, {STRVAR_1 3, 0, 0}!\nHá quanto tempo. Você está mesmo com\fum ar mais imponente.\rA sua conquista da Liga é simplesmente\nfantástica!\rForam a sua dedicação, a confiança e o\namor pelos seus Pokémon que tornaram\fisto possível.\rOs seus Pokémon também\nforam extraordinários.\rEles acreditaram em você e, por isso,\nnão desistiram.\rMeus parabéns, {STRVAR_1 3, 0, 0}!\r
+
+[7] 2278a040a5
+Professor Oak: Ah, {STRVAR_1 3, 0, 0}!\nHá quanto tempo. Você está mesmo com\fum ar mais imponente.\rA sua conquista da Liga é simplesmente\nfantástica!\rForam a sua dedicação, a confiança e o\namor pelos seus Pokémon que tornaram\fisto possível.\rOs seus Pokémon também\nforam extraordinários.\rEles acreditaram em você e, por isso,\nnão desistiram.\rMeus parabéns, {STRVAR_1 3, 0, 0}!\r
+
+[8] 9f6e906b6d
+Mary: Vamos entrevistar quem acabou de\nconquistar a Liga!\r
+
+[9] b89694a109
+Lance: Isto aqui está ficando um pouco\nbarulhento demais…\r{STRVAR_1 3, 0, 0}, você pode vir comigo?\r
+
+[10] b89694a109
+Lance: Isto aqui está ficando um pouco\nbarulhento demais…\r{STRVAR_1 3, 0, 0}, você pode vir comigo?\r
+
+[11] 7574649f3e
+Mary: Ei, esperem! Ainda não fizemos\na entrevista!

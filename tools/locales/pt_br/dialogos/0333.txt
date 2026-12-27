@@ -1,0 +1,3 @@
+[0] Iáááááá!|Sinto uma sombra sinistra pairando sobre você. Leve isto para espantá-la!
+[1] Você corria um perigo mortal, mas agora tem proteção.
+[2] A minha avó tem mania de espantar o que ela acha que são maus espíritos. Desculpe o susto que ela deu em você.

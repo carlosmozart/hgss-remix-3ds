@@ -1,0 +1,70 @@
+#! nomes dialogo
+
+[0] d9822627b4
+Já foi ao Ginásio de Pewter?\rO Líder usa Pokémon do tipo Pedra.
+
+[1] 5202e9a398
+À noite, os CLEFAIRY saem para brincar\nno Monte da Lua.\rMas não é toda noite.
+
+[2] e6173f7e85
+Ah, você veio de Johto, tão longe?\rIsso me traz lembranças.\rQuando eu era jovem, fui treinar\nem Johto.\rVocê me lembra muito como eu era\nnaquela época.\rTome. Quero que fique com este item que\nachei em Johto.\r
+
+[5] fb32af8168
+Ir a lugares novos e desconhecidos,\nver gente nova… São as alegrias\fde viajar.
+
+[6] ba1062dbbd
+Steven: Parece que LATIOS foi atraído\npor ela num instante!\r
+
+[7] f11be8074b
+Steven: Parece que LATIAS foi atraído\npor ela num instante!\r
+
+[8] 5c9080b638
+Sinto que LATIOS está cheio de espírito\nde luta!\rEu adoraria desafiá-lo, mas deixo\npara você!
+
+[9] 1402894185
+Sinto que LATIAS está cheio de espírito\nde luta!\rEu adoraria desafiá-lo, mas deixo\npara você!
+
+[10] 51afda40a8
+LATIOS: Shuaaaann!\r
+
+[11] 95edcd0736
+LATIAS: Huaaaaann!\r
+
+[12] f7e12e4bc6
+LATIOS voou para longe no céu…\r
+
+[13] aad8ac3c18
+LATIAS voou para longe no céu…\r
+
+[14] 529aab42ce
+Steven: Impressionante!\nQue bela batalha!\rAcho que você nem precisou dar tudo de\nsi, e isso me assusta…\r
+
+[15] 695df33ba0
+Faz tempo demais que estou longe da\nLiga Pokémon de Hoenn.\rTenho que me despedir.\r………………\rOh, nem perguntei o seu nome.\n…Mas desta vez não vou perguntar.\rA nossa diversão vai ter que esperar a\nhora certa.\r
+
+[16] ddf0956773
+Steven: Impressionante!\nQue bela batalha!\rQuando se recuperar, LATIOS vai voltar\npara compensar a derrota.\r
+
+[17] 7d1218c4a2
+Steven: Impressionante!\nQue bela batalha!\rQuando se recuperar, LATIAS vai voltar\npara compensar a derrota.\r
+
+[18] 2a79cfed7d
+Steven: Entendo.\nVocê prefere esconder de mim a sua\fverdadeira força. Ainda tem fôlego de\fsobra, e isso me assusta.\r
+
+[19] 1d8c93b07f
+Steven: O quê? Não está com medo,\nestá? Não se acanhe. Vá em frente.
+
+[20] a3a9dddbdb
+Pewter\nEntre Montanhas Escarpadas
+
+[21] 8146f5fda8
+Ginásio Pokémon de Pewter\nLíder: Brock\fO Treinador Firme como uma Rocha
+
+[22] b08ff70a6a
+Museu de Ciências de Pewter
+
+[23] 4bd5bbe900
+Boas-vindas à Cidade de Pewter!
+
+[24] a419ae6efa
+A porta está trancada…

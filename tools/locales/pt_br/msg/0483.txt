@@ -1,0 +1,73 @@
+#! nomes dialogo
+
+[0] 008e34a6df
+O Porto de Vermilion é a porta de Kanto\npara o mar.\rNavios de luxo do mundo inteiro\natracam aqui.
+
+[1] d0ab810b20
+Meu Pokémon está preparando o terreno\npara a obra.\rMas não tenho dinheiro para começar\no projeto.
+
+[2] 642529976f
+MACHOP: Guooh gogogoh!
+
+[3] ae85a28d75
+Há oito Ginásios em Kanto.\rAquele prédio grande é o Ginásio\nPokémon de Vermilion.
+
+[4] ebc55feed2
+Gente muito habilidosa se reúne em\nKanto. Os Líderes de Ginásio são\fespecialmente fortes.\rNão vai ser fácil derrotá-los.
+
+[5] 1f3d8d6a10
+Já começou a juntar as Insígnias\nde Kanto?\rNão acha que o pessoal daqui é forte?
+
+[6] d33dc2b2ce
+Acho que logo você termina a sua\nconquista dos Ginásios de Kanto.\rMe avise se conseguir as oito Insígnias.
+
+[7] abb97437a7
+Parabéns! Você conseguiu todas as\nInsígnias de Kanto.\rTenho uma recompensa pelo seu esforço.\r
+
+[8] defc9de53c
+O PP Máximo é um item poderoso, que\neleva ao máximo os PP de um golpe. Ele\fpode mudar o seu jeito de batalhar!
+
+[9] defc9de53c
+O PP Máximo é um item poderoso, que\neleva ao máximo os PP de um golpe. Ele\fpode mudar o seu jeito de batalhar!
+
+[10] 5e726436a3
+Vermilion\nO Porto do Pôr do Sol Deslumbrante
+
+[11] 665f814d7b
+Ginásio Pokémon de Vermilion\nLíder: Lt. Surge\rO Americano Relâmpago
+
+[12] afec95e716
+Fã-Clube Pokémon\nTodos os Fãs de Pokémon\fSão Bem-vindos!
+
+[13] b2f72581d3
+Entrada do Porto de Vermilion
+
+[14] 85be77400b
+Eusine: Foi por pouco!\nAchei que ia encurralar SUICUNE em uma\femboscada aqui…\rMas correr sobre a água… está além\nde mim.\rAinda assim, começo a ver um padrão.\nSUICUNE prefere a água!\fIsso quer dizer…\r
+
+[15] 9ebe1f303b
+Desculpe, {STRVAR_1 3, 0, 0}! Preciso ir!\r
+
+[16] ceb7da32b7
+Oi! Meu nome é Steven. Sou o Campeão da\nregião de Hoenn.\rNós já nos vimos… antes?\rNão, não é possível. É que as pessoas\nque enfrentei parecem ter todas o\fmesmo olhar.\rPrincipalmente as que me deram\nbatalhas difíceis…\r
+
+[17] c8a48f49d0
+Steven: A propósito, já ouviu falar de\num Pokémon chamado LATIAS?\rEstou investigando por que LATIAS,\num Pokémon de Hoenn, resolveu deixar\fHoenn e vir para cá.\r
+
+[18] d5a4e51c6b
+Steven: A propósito, já ouviu falar de\num Pokémon chamado LATIOS?\rEstou investigando por que LATIOS,\num Pokémon de Hoenn, resolveu deixar\fHoenn e vir para cá.\r
+
+[19] cbab5f2cae
+LATIAS é um Pokémon muito ligado à\nJoia da Alma, um Orbe que parece uma\fpedra preciosa.\rSe LATIAS está agora em Kanto, dá para\nsupor que isso tem a ver com a Joia\fda Alma.\r
+
+[20] 20be786270
+LATIOS é um Pokémon muito ligado à\nJoia da Alma, um Orbe que parece uma\fpedra preciosa.\rSe LATIOS está agora em Kanto, dá para\nsupor que isso tem a ver com a Joia\fda Alma.\r
+
+[21] 597ef2b932
+LATIAS é um Pokémon que viaja\ngrandes distâncias.\rVai ser difícil achá-lo sem uma máquina\npara rastreá-lo.\rMas quem treina Pokémon sempre vai se\nsentir atraído por ele, não acha?\r
+
+[22] bcd81fc0c9
+LATIOS é um Pokémon que viaja\ngrandes distâncias.\rVai ser difícil achá-lo sem uma máquina\npara rastreá-lo.\rMas quem treina Pokémon sempre vai se\nsentir atraído por ele, não acha?\r
+
+[23] 0490ba62b8
+Steven: Preciso ir. Que os nossos\ncaminhos se cruzem de novo.\r

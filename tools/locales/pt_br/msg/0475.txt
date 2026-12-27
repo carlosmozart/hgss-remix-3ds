@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] c19d387ec3
+Que prédio, hein? É a Torre de Rádio\nde Kanto.
+
+[1] 57bda23d1d
+Kanto tem muitos bons programas\nde rádio.
+
+[2] 5f57fcbe5b
+Vem gente de todo canto prestar\nhomenagem aos espíritos dos Pokémon.
+
+[3] 04c0069938
+É preciso uma Pokéflauta para acordar\num Pokémon que dorme. Quem treina\fPokémon tem que saber disso!
+
+[4] c85140df2a
+Lavender\nA Cidade Nobre
+
+[5] 135ccb9272
+Estação de Rádio de Kanto\nOs Seus Programas Favoritos\fno Ar 24 Horas por Dia!
+
+[6] 40e56f140d
+Lar Voluntário de Pokémon de Lavender
+
+[7] e003cde418
+Casa das Lembranças\nQue os Espíritos dos Pokémon Descansem\fem Paz

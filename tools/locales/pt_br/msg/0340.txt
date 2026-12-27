@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] d0ab7b06fd
+Rota 9\nTúnel de Pedra a leste

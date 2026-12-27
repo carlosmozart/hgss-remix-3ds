@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 81206ba4a4
+NIDORAN♂, dê a pata!
+
+[1] 9fd5d56bd2
+NIDORAN♂: Gau gau!

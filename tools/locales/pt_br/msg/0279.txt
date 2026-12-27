@@ -415,7 +415,7 @@ Lago da Fúria
 Blackthorn
 
 [137] 0b2f317a4b
-Monte Silver
+Monte Prata
 
 [138] 798d99021d
 Pallet
@@ -598,7 +598,7 @@ Rota 48
 Caverna DIGLETT
 
 [198] 210b4534ea
-Monte Moon
+Monte da Lua
 
 [199] ea7424583f
 Caverna Cerulean
@@ -661,7 +661,7 @@ Trilha de Gelo
 Ilhas Redemoinho
 
 [219] c6114ca4f1
-Caverna Silver
+Caverna Prata
 
 [220] 34eb6da31a
 Caverna Escura

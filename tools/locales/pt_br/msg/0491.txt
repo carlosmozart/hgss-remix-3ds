@@ -1,0 +1,109 @@
+#! nomes dialogo
+
+[0] 44e71224f7
+Este é o meu fiel amigo, POLIWRATH.\rSerá que um dia ele vira um\nPokémon Sapo?
+
+[1] 9e5b713a0c
+POLIWRATH: Poli poli!
+
+[2] 3479227d24
+Minha nossa!\nVocê estava me encarando?\rMe viu sair do Salão de Jogos com uma\npilha de Fichas… E sorrindo por dentro?\fViu, não viu?
+
+[3] 8da0b51a80
+Há pouco tempo, os GRIMER começaram a\naparecer. Está vendo o lago na frente\fda casa?\rTambém tem GRIMER lá. De onde será que\neles vieram?\rAi, ai…
+
+[4] 437ae1ab26
+Há, há! Este Ginásio é ótimo! Está cheio\nde Treinadoras fortes!
+
+[5] e2bcbb5187
+Vou contar um segredo!\rNo Condomínio Celadon, há lugares aonde\nsó se chega pelo elevador do 1º andar!
+
+[6] 3be92b4f7a
+Aquele restaurante está fazendo um\nconcurso de comilança.\rDizem que este ano veio uma ótima\nconcorrente da região de Sinnoh.
+
+[7] 63d898e648
+A Loja de Departamentos de Celadon\ntem a maior variedade de itens! Dá para\fcomprar o que você quiser!\r…Estou parecendo vendedora?
+
+[8] 260faf07de
+Adoro lugares assim, cheios de prédios!\rOuvi dizer que Johto também tem uma\ncidade com muitos prédios altos,\fchamada Goldenrod. Eu adoraria ir lá\fum dia.
+
+[9] 6006c3ac66
+Erika: Oi, Jasmine. Ouvi dizer que a\nWhitney, do Ginásio de Goldenrod, falou\fque você é simples demais e devia se\farrumar mais. É verdade?\r
+
+[10] 8d3e8eabf7
+Jasmine: É…\rEstou pensando em participar daquele\nConcurso em Sinnoh, para tentar ser\fmais animada…\r
+
+[11] b44420d16d
+Erika: E como foi?\r
+
+[12] cfcb2a457c
+Jasmine: Não tive coragem de ir\nao Concurso.\r
+
+[13] 65661ec1c4
+Erika: Ah, entendi…\rEntão que tal experimentar uma roupa\nbem deslumbrante?\r
+
+[14] c89c9d1a4f
+Jasmine: Ah, sim! Assim talvez eu tenha\ncoragem de entrar no Concurso!\r
+
+[15] 862f566555
+Erika: Que tal um traje azul-claro bem\nchique, com uma capa por cima?\r
+
+[16] f111238b4a
+Jasmine: Quê? Que vergonha!\r
+
+[17] 81a7fcf5c5
+Erika: Entendi. Você acha a Clair, de\nBlackthorn, um pouco vergonhosa…\fSó estou anotando.\r
+
+[18] 04f22e95c4
+Jasmine: Ah, não! Erika, não foi isso\nque eu quis dizer!
+
+[19] 25ea4abe72
+Erika: Olá, {STRVAR_1 3, 0, 0}.\rGostaria de trocar telefones?{YESNO 0}
+
+[20] 2b24b0048b
+{STRVAR_1 3, 0, 0} registrou a Erika\nno Pokégear!
+
+[21] 875dfcf559
+Erika: Costumo estar livre nos domingos\nde manhã.\rLigue por volta desse horário.
+
+[22] 993c82664f
+Erika: Oh, que pena…
+
+[23] b1e43e4494
+Erika: Gostaria de trocar\ntelefones?{YESNO 0}
+
+[24] 322a3a5bfc
+Erika: Olá! Que bom ver você aqui.\rO que acha de tirar uma foto comigo?{YESNO 0}
+
+[25] a7aaa363cb
+Erika: Agora, capriche na pose.\r
+
+[26] 2a56657849
+Erika: Muito bem. Ficou ótima!
+
+[27] 993c82664f
+Erika: Oh, que pena…
+
+[28] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.
+
+[29] dc36a8b8f2
+Jasmine: Graças a você, a Amphy\nestá bem.
+
+[30] 894ade556b
+Celadon\nA Cidade das Cores do Arco-Íris
+
+[31] efedfd6225
+Ginásio Pokémon de Celadon\nLíder: Erika\fA Princesa Amante da Natureza!
+
+[32] ec4dc24c76
+Ache o que você precisa na\nLoja de Departamentos de Celadon!
+
+[33] 5b282fc2a2
+Condomínio Celadon
+
+[34] d35142dd91
+Salão de Jogos de Celadon\nDiversão para Todos
+
+[35] 70d50e705f
+Dicas de Treinador\rA Guarda Esp. protege o Pokémon de\ngolpes que reduzem atributos durante\fa batalha.\rCompre seus itens na Loja de\nDepartamentos de Celadon!

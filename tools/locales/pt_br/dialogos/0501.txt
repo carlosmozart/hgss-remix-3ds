@@ -1,0 +1,5 @@
+[0] Precisa de algo? Eu sou a síndica do condomínio.|Aqui é bem seguro, então não tenho muito o que fazer.|Gosto de passear com os meus Pokémon para me distrair.|...Aliás, temos dois elevadores aqui. Não vá se confundir.
+[1] MEOWTH: Miau!
+[2] CLEFAIRY: Clef cleff!
+[3] NIDORAN♀: Kya kyaoo!
+[4] Use este elevador para ir ao 2º andar.

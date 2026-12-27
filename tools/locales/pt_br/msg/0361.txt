@@ -1,0 +1,52 @@
+#! nomes dialogo
+
+[0] c0401e2aae
+Só pode passar quem já provou o\nseu valor.\rOh! As oito Insígnias de Johto!\nPor favor, pode passar!
+
+[1] d4ccf429cb
+Este caminho leva ao Monte Prata.\rLá fora há Pokémon fortes de dar medo.\nVocê ainda não está à altura deles.
+
+[2] 07fd7c9765
+Este caminho leva ao Monte Prata.\rLá fora há Pokémon fortes de dar medo.\nVocê ainda não está à altura deles.\r
+
+[3] 533923192a
+Este caminho leva ao Monte Prata.\rLá fora há Pokémon fortes de dar medo.\rMas você deve se sair bem.\nSó tome cuidado.
+
+[4] 859c1b537e
+Hã? Este caminho leva a Kanto…\nMas, infelizmente, ele está fechado\fpor enquanto.
+
+[5] 1f2c6cbbe8
+Pode parar aí!\rEste caminho leva a Kanto…\nMas, infelizmente, ele está fechado\fpor enquanto.\r
+
+[6] f607fe9285
+A oeste, o Monte Prata. A leste, a\nregião de Kanto.\rAo norte, a Elite dos Quatro! Mas isso\nvocê já deve saber, já que derrotou\fo Campeão!
+
+[7] 7f12f50a90
+Janine: Estou levando o almoço para o\nmeu pai.\rA Elite dos Quatro não descansa nem\nde dia, nem de noite. É um trabalho tão\fduro, sabia?\rEi! Quer trocar telefones?{YESNO 0}
+
+[8] 0011bcc610
+{STRVAR_1 3, 0, 0} registrou a Janine\nno Pokégear!
+
+[9] 2ac191c8a7
+Janine: Se quiser batalhar, ligue para\nmim na segunda, perto do meio-dia!
+
+[10] 0802aa92e3
+Janine: Você não parece ter medo, mas\ntem, não tem?
+
+[11] c6bef3e16a
+Janine: Agora você quer o meu\ntelefone, não quer?{YESNO 0}
+
+[12] 92e7778504
+Janine: Já levei o almoço do meu pai e\nagora estou voltando para casa.\rQuer tirar uma foto comigo?{YESNO 0}
+
+[13] 1fb8ddd1a1
+Janine: Será que você consegue sair\ntão bem quanto eu na foto?\r
+
+[14] ee563c2c81
+Janine: Não acha que a foto ficou ótima?
+
+[15] ca8396ac4e
+Janine: Que pena!
+
+[16] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.

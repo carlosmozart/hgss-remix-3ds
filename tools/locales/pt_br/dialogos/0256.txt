@@ -1,0 +1,14 @@
+[0] Certo! Só faltava você embarcar.
+[1] Hã? Parece que o navio não vai sair tão cedo.
+[2] Se eu voltar são e salvo desta viagem e der os meus primeiros passos em Olivine, você vai morar lá comigo?|Por favor! Eu imploro!
+[3] Ele só trabalha em um navio de passeio. Tem mania de exagerar.
+[4] Sabrina: De repente... me deu vontade de ver o mar...|Talvez seja divertido trocar telefones com você...|Quer o meu?
+[5] {P} registrou a Sabrina no Pokégear!
+[6] Sabrina: Acho que posso cumprir a promessa se você me ligar aos domingos, perto do meio-dia.
+[7] Sabrina: Entendo... Achei que a gente faria uma boa amizade.
+[8] Sabrina: Agora você quer o meu telefone? Vejo nos seus olhos...
+[9] Sabrina: É você...|Que tal uma foto aqui, com esta agradável brisa do mar?
+[10] Sabrina: Tudo pronto?
+[11] Sabrina: Acho que ficou boa.
+[12] Sabrina: Entendo... Achei que você ficaria bem na foto...
+[13] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.

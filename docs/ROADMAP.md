@@ -350,10 +350,13 @@ dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
 - [x] **4. Mahogany e Blackthorn:** T28, T29, T30, R42 a R45, Mt. Mortar (D38),
       loja e esconderijo Rocket (D35), Ice Path (D39), Dark Cave (D42) e
       Dragon's Den (D44). Falta: telefonemas, na etapa do Pokégear.
-- [ ] **5. Liga:** R26, R27, Tohjo Falls (D45), Victory Road (D43) e Indigo
-      Plateau (T10).
-- [ ] **6. Kanto:** S.S. Aqua (P01), T01 a T09, T11, R01 a R25, R28, D01, D02,
+- [x] **5. Liga:** R26, R27, Tohjo Falls (D45), Victory Road (D43) e Indigo
+      Plateau (T10), com o Hall da Fama, o portão da Liga (R22) e a cena do CELEBI
+      com Giovanni. Falta: a rolagem dos créditos.
+- [x] **6. Kanto:** S.S. Aqua (P01), T01 a T09, T11, R01 a R25, R28, D01, D02,
       D10, D11, D46, rotas de água W19 a W21 e Mt. Silver (T31, D41).
+      Com os treinadores e os menus de elevador, Cacos, bebidas e Fósseis.
+      Falta: telefonemas, na etapa do Pokégear.
 - [ ] **7. Atividades:** Safari Zone (D47), Pokéathlon (D49) e Battle Frontier
       (D31, D32).
 - [ ] **8. Eventos:** Sinjoh Ruins (D51), Embedded Tower (D52) e os demais.
@@ -588,5 +591,4 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Escolher a próxima parte da tradução: a Liga (rotas 26 e 27, Estrada da Vitória e Planalto
-   Índigo) ou o Pokégear.
+2. Escolher a próxima parte da tradução: o Pokégear ou as atividades (Safári, Pokéathlon e Fronteira).

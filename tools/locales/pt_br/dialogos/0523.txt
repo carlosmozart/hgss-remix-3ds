@@ -1,0 +1,2 @@
+[0] Que bom ver você na Liga Pokémon!|Permita que eu me apresente. Eu sou o Will.|Treinei pelo mundo inteiro|para fortalecer os meus Pokémon do tipo Psíquico.|E, finalmente, fui aceito na Elite dos Quatro. Só posso ficar cada vez melhor! Perder não é uma opção!
+[1,2] Mesmo derrotado, não vou mudar o meu rumo.|Vou continuar batalhando até ficar acima de todos os Treinadores!|Agora siga em frente e conheça a verdadeira ferocidade da Elite dos Quatro.

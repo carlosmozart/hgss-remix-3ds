@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] 78ab8efa7d
+Condomínio Celadon\nEste elevador vai direto ao terraço.\rQuer ir ao terraço?{YESNO 0}
+
+[1] 20404f50da
+Condomínio Celadon\nEste elevador vai direto ao 1º andar.\rQuer ir ao 1º andar?{YESNO 0}
+
+[2] 268879b411
+Volte sempre.
+
+[3] b0ea9f521c
+Subindo ao terraço.\r
+
+[4] a98897c221
+Descendo ao 1º andar.\r
+
+[5] b847dab1e9
+Você chegou ao terraço.\r
+
+[6] 545002117c
+Você chegou ao 1º andar.\r

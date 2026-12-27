@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] db2d910bfe
+Onde é que se meteu o Líder do Ginásio\nde Viridian? Eu queria desafiá-lo…
+
+[1] 6954d1d03b
+O Líder do Ginásio de Viridian não\ndepende de ninguém!\rEle diz que a sua filosofia é não\nperder para ninguém e não ter\fnenhum subordinado.\rIsso só o deixa mais popular, e muita\ngente veio trabalhar para ele.
+
+[2] b20642a903
+Ouvi dizer que o Ginásio de\nCinnabar sumiu.\rO que será que aconteceu com o Blaine,\no Líder?
+
+[3] 451f75d3bc
+Meu sonho é ser Líder de Ginásio.

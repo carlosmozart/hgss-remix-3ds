@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] eb9d5747fd
+Ouvi dizer que há um sujeito suspeito à\nespreita por aí.\rSe ele for um ladrão, não vou tolerar.
+
+[1] ce417e950b
+Já fomos assaltados uma vez.
+
+[2] 90e701dbb4
+DIGLETT: Dug dug.

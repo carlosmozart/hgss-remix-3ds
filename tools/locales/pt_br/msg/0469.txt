@@ -1,0 +1,52 @@
+#! nomes dialogo
+
+[0] c14c713416
+{SIZE 200}Tum!{SIZE 100}\r
+
+[1] 4a82ffd41a
+Ops! Eu muito desculpa! Você não\nmachucou, tá? Eu muito ocupado.\fSem tempo para falar com você. Não bom\fpara mim se alguém ver.\r
+
+[2] 520c753d3f
+Ah, não! Você já me viu!\nEu fazer erro grande!\r
+
+[3] 22a36476bf
+Ei, você! Esquecer que me viu, tá? Você\nnão viu, não ouviu, não sabe nada, tá?\fTchau! Tchau, tchauzinho!\r
+
+[4] a972e3efdf
+Desculpe, volto daqui a um tempo.\nMisty, Líder do Ginásio
+
+[5] 2d6cbce6a3
+Já que a Misty saiu, a gente também\nvai sair.\fTreinadores do Ginásio
+
+[6] 3f164acc06
+Ginásio Pokémon de Cerulean
+
+[7] 4ddd3f9c93
+Ginásio Pokémon de Cerulean\rLíder: Misty\nQuem já venceu: {STRVAR_1 3, 0, 0}
+
+[8] 7d147d0398
+Misty: Eu estava esperando você,\nsua peste!\rVocê pode ter muitas Insígnias de\nJohto, mas é melhor não me subestimar.\rMeus Pokémon do tipo Água são fortes!\r
+
+[9] 36f21f05d7
+Misty: Você é mesmo demais…\rEu admito que você tem habilidade…\rTome. É a Insígnia da Cascata.\r
+
+[10] be9fd367bc
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da\nCascata de Misty!
+
+[11] 75c791b11a
+Misty: Tome mais uma lembrança desta\nbatalha. Pode pegar!\r
+
+[12] d74f087aef
+Misty: Ela contém o golpe Pulso d’Água.\rÀs vezes, ele confunde o inimigo.\rSe você derrotou tanta gente desde\nJohto, com certeza vai fazer bom\fuso dele.
+
+[13] 013b832fb5
+Misty: Há muitos Treinadores fortes\nem Johto?\rUm dia, vou sair em jornada para\nbatalhar com Treinadores fortes!
+
+[14] c6f92c8d91
+E aí, futura lenda!\rComo a Misty saiu, eu também fui me\ndivertir. He, he, he.
+
+[15] 5ecd502d51
+Uh, você me mostrou a força que tem.\rComo sempre, foi uma ótima batalha!
+
+[16] 5f656828f2
+…!\r{STRVAR_1 3, 0, 0} pegou o item preto que\nestava ao lado da piscina.\rÉ a Peça de uma máquina!\r

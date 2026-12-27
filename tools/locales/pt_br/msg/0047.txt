@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] 057e090425
+Um monte de DIGLETT brotou do chão!\nQue surpresa!
+
+[1] 9c29d264c7
+Brock: Lugares apertados e cercados\nde pedra trazem paz, não acha?\rA propósito, quer trocar telefones?{YESNO 0}\n
+
+[2] aa0a5b5c61
+{STRVAR_1 3, 0, 0} registrou o Brock\nno Pokégear!
+
+[3] 568b39bbe9
+Brock: Eu adoraria ter uma batalha\nPokémon com você! Me ligue nas noites\fde sábado!
+
+[4] c4a4861ab9
+Brock: Entendo… Que decepção.\nEu adoraria ter uma batalha Pokémon\fcom você…
+
+[5] f3ddf37d24
+Brock: Podemos trocar telefones?{YESNO 0}
+
+[6] f64126994f
+Brock: Ei, você! Que tal tirar uma\nfoto comigo?{YESNO 0}
+
+[7] fba2aa230a
+Brock: Beleza! Fique ao meu lado\ne relaxe!\r
+
+[8] 63088cf5c2
+Brock: Isso! Mais uma ótima lembrança!
+
+[9] cc3ec627b6
+Brock: Bom… Tudo bem.
+
+[10] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.
+
+[11] 15ffb8a6da
+Brock: Oi, {STRVAR_1 3, 0, 0}!\nJá viu um Pokémon chamado BONSLY?\rDizem que ele só nasce de Ovo…\rEstá difícil achar um. Se por acaso\nvocê tiver um BONSLY, troca pelo\fmeu RHYHORN?{YESNO 0}
+
+[12] b77be8886f
+Brock: Oi, {STRVAR_1 3, 0, 0}!\nJá viu um Pokémon chamado BONSLY?\rDizem que ele só nasce de Ovo…\rEstá difícil achar um. Se por acaso\nvocê tiver um BONSLY, troca pelo\fmeu RHYHORN?{YESNO 0}
+
+[13] b658aaba2c
+Brock: Muito bem! Vamos trocar!\r
+
+[14] fcf93fa3cc
+Brock: Achei que você poderia ter um,\nmas não é tão fácil assim…\rSe achar um, lembre-se de trocar\ncomigo, tá?
+
+[15] e3bd70abcb
+Brock: Estou procurando um BONSLY.\nQuer dizer que você troca pelo\fmeu RHYHORN?{YESNO 0}
+
+[16] 2f63bcae44
+Brock: Obrigado!\nEu estava procurando BONSLY!\rO RHYHORN que lhe dei sabe o golpe\nPresa Trovejante! Eu o treinei desde\fo Ovo.\rTenho muito orgulho dele, porque\nconsegue derrubar Pokémon do tipo\fÁgua, que costumam ser difíceis\fpara ele.\rCuide bem dele por mim!
+
+[17] 655bc57231
+Brock: Aquele RHYHORN que lhe dei sabe\nPresa Trovejante! Eu o treinei desde\fo Ovo.\rTenho muito orgulho dele, porque\nconsegue derrubar Pokémon do tipo\fÁgua, que costumam ser difíceis\fpara ele.\rCuide bem dele por mim!\n\n
+
+[18] 1eb8dd4ba0
+Brock: Ei, espere aí!\nIsso não é um BONSLY!

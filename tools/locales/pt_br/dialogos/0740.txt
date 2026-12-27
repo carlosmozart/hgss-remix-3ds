@@ -1,0 +1,6 @@
+[0] Já tirei a rocha que atrapalhava, mas ainda deve demorar um pouco para nivelar o chão...
+[1] A obra na estrada finalmente acabou.|Agora posso voltar a pescar.
+[2] Desculpe. Esta estrada está fechada para obras.|Se quiser ir a Cinnabar, é melhor sair de Pallet para o sul.
+[3] Estou todo suado. Hora de nadar!
+[4] Rota 19//Fuchsia - Ilhas Seafoam
+[5] O que diz este aviso?|Tome cuidado se for nadar até as Ilhas Seafoam.//Polícia de Fuchsia

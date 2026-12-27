@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 4f72b9c961
+Você pensa bastante antes de dar nome\naos seus Pokémon?\rUm bom apelido deixa as trocas ainda\nmais divertidas.
+
+[1] 21b07ae4fb
+Estes são Speary, um SPEAROW, e\nRattey, um RATTATA.
+
+[2] 9195c958e2
+Speary: Ch-chun!
+
+[3] 8e6015760b
+Rattey: Kikiii!

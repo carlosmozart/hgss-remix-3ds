@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] dddd8c3d72
+É um Wii! O Wii também faz muito sucesso\nem Kanto!
+
+[1] d99ddc458d
+Parece que ninguém o usa há\nmuito tempo…

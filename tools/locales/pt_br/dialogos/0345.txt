@@ -1,0 +1,19 @@
+[0] Um ladrão invadiu a Usina de Força... Onde é que este mundo vai parar?
+[1] Acabei de receber notícias de Cerulean. Parece que há um sujeito suspeito rondando por lá.
+[2,3] Posso contar com a sua ajuda?|O sujeito suspeito estava perto do Ginásio de Cerulean...
+[4] Alguém fugiu com uma peça essencial do gerador.|Sem ela, o gerador novo não serve para nada!
+[5] Esta Usina de Força já esteve abandonada.|Nós a pusemos para funcionar de novo, para alimentar o Trem Magnético.
+[6] O Gerente da Usina de Força está mais à frente.|Mas, desde que estragaram o gerador, ele anda triste e, às vezes, furioso...|Às vezes cai na gargalhada, de puro desespero. Já passamos por cada uma...
+[7] O Trem Magnético gasta muita eletricidade.|Ele não anda se o gerador novo não estiver funcionando.
+[8] Eu coleciono Pokémon. Você tem um DUGTRIO?|Quer trocar pelo meu MAGNETON?
+[9] Eba! Consegui um DUGTRIO! Obrigado!
+[10] Hã? Isso não é um DUGTRIO. Que decepção...
+[11] Não quer trocar? Ahh...
+[12] Oi, como vai o meu antigo MAGNETON?
+[13] Gerente: E-e-eu vou explodir alguma coisa!|Quem teria a ousadia de roubar uma peça do gerador?|Passei tanto tempo consertando! Se eu pegar esse sujeito, ele vai ver só do que a minha Carga de Raio é capaz!
+[14] Gerente: Ah! Isso! Essa coisa com você...|Não é a peça que roubaram do meu amado gerador?|Você achou? Muito obrigado!|Agora é só... encaixar esta peça aqui...
+[15] Gerente: Vrrrrrrum!|Isso, está funcionando! Vrrrum, vrrrum!
+[16] Gerente: Uá, há, há! Obrigado!|Tome! Fique com esta MT como recompensa!
+[17] Gerente: A MT57 é a minha Carga de Raio!|Ela dispara raios e, às vezes, também aumenta o Ataque Especial!
+[18] Lemas da equipe:|1. A eletricidade não é infinita.//2. Economize sempre que puder.//3. Cuidem uns dos outros.//4. É proibido ficar à toa.//5. Use sapatos com sola de borracha.//6. O Gerente é incrível.
+[19] Use a eletricidade com sabedoria//para uma vida clara e agradável.//           Usina de Força de Kanto

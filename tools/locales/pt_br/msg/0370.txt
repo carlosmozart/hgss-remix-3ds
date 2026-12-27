@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 936b479d4d
+Aonde você vai com os seus Pokémon?\rÀ Liga Pokémon?\rSerá que eles têm lealdade suficiente\npara você vencer?\rDeixe-me ver…\r
+
+[1] d694f70935
+Ah! O seu Pokémon confia muito em você.\rÉ bom ver alguém que treina\ncom carinho.\rTome. Um presente para a sua jornada.\r
+
+[2] a036d5690d
+A MT37 é a Tempestade de Areia.\rÉ um golpe que causa dano tanto ao seu\nPokémon quanto ao do inimigo.\rMas alguns Pokémon, como os dos tipos\nPedra, Terra e Aço, não sofrem dano.\rHá outros jeitos de evitar o dano.\nDescubra quais são.
+
+[3] 77654aaaec
+Se ele não aprender a confiar mais em\nvocê, o caminho pode ser difícil.\rA confiança é o laço que une os Pokémon\na quem os treina.

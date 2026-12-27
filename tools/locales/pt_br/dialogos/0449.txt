@@ -1,0 +1,13 @@
+[0] Daisy: Oi! Meu irmão mais novo é o Líder do Ginásio da Cidade de Viridian.|Mas ele vive saindo da cidade, e isso atrapalha quem quer desafiá-lo.
+[1] Daisy: Oi! Chegou em boa hora. Eu ia tomar um chá.|Quer me acompanhar?|Oh, parece que os seus Pokémon estão um pouco sujinhos.|Cuidar do pelo ajuda a deixá-los mais bonitos e amigáveis.|Quer que eu cuide de um deles?
+[2] Daisy: De qual eu devo cuidar?
+[3] {V0, 0, 0} parece contente.
+[4] Daisy: Pronto! Acabei.|Viu? Não ficou bonito? É um Pokémon tão fofo.
+[5] Daisy: Sempre tomo chá a esta hora. Venha me acompanhar.
+[6] Daisy: Não quer que eu cuide de nenhum? Tudo bem, vamos só tomar chá.
+[7] Daisy: Oh, desculpe. Não dá mesmo para cuidar de um Ovo.
+[8] Daisy: Você gosta mesmo de cuidar dos Pokémon! Ei! Quer o telefone do meu irmão mais novo?|Ele é o Líder do Ginásio da Cidade de Viridian. Você já o desafiou?|Quer registrá-lo?
+[9] {P} registrou o Blue no Pokégear!
+[10] Daisy: Ligue para ele quando tiver vontade.|Ele às vezes é convencido demais, mas também precisa de companhia.|Ele disse que nunca tem planos nas noites de domingo... Hi, hi!
+[11] Daisy: Sério? Não quer? Entendo... Que decepção.
+[12] Daisy: Quer registrar o telefone do meu irmão mais novo?

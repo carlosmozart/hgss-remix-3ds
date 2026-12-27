@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] ee776eaa2e
+Não abre!\rEstá trancada…
+
+[1] d8dc879269
+O aviso está rasgado. Não dá para ler…

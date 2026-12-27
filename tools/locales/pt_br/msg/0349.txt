@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] ccec5cadf9
+Eu sou o irmão mais novo do Guru\nda Pesca.\rParece que você gosta de pescar.\nAcertei ou acertei? Dizem que tenho\folho bom!{YESNO 0}
+
+[1] c021dfb02e
+Isso, isso. Como eu pensava!\rTome, já que você gosta de pescar!\nÉ uma Supervara.\r
+
+[2] eca33baa9b
+Tente pescar onde houver água.\rLembre-se: cada Vara pega\nPokémon diferentes.
+
+[3] ac7c3af2ae
+Hã? Meus próprios olhos me enganaram?

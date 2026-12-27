@@ -1,0 +1,15 @@
+[0] Boas-vindas ao Navio Rápido S.S. Aqua.|...Só que a equipe de manutenção do motor está de folga, e não sabemos quando vamos partir...
+[1] Boas-vindas ao Navio Rápido S.S. Aqua. Posso ver o seu Bilhete S.S.?
+[2] {P} procurou o Bilhete S.S. para mostrar...|...Mas cadê o Bilhete?!
+[3] Sinto muito...|Mais uma pessoa sem Bilhete não faria muita diferença, eu acho.|Mas regra é regra. Desculpe aí.
+[4] {P} mostrou o Bilhete S.S.
+[5] Certo, você tem o Bilhete!|Vamos partir logo. Suba a bordo, rápido!
+[6] O quê? Você já me mostrou o Bilhete.
+[7] Boas-vindas ao S.S. Aqua!|O seu Bilhete... está aí. Pode passar, por favor.
+[8] Pilotar um navio todo dia cansa! Hoje ele não sai.|Ele parte para a Cidade de Vermilion às segundas e sextas!
+[9,10] Professor Oak: Olá! Você está começando a ter a postura de quem conquistou a Liga, {P}!|É hora de a sua Pokédex ficar à sua altura. Deixe-me ver a sua Pokédex um instante.|Vou melhorá-la com o Modo Nacional.
+[11] A Pokédex de {P} ganhou o Modo Nacional!
+[12] Professor Oak: Não vai ser fácil completar a Pokédex Nacional...|Mas tenho certeza de que você vai se esforçar de verdade por nós!
+[13] Oh, como o tempo voa!|Tenho um programa para gravar na Torre de Rádio de Goldenrod.|Você deve estar indo para Kanto.|Se passar pela Cidade de Pallet, faça uma visita ao meu Laboratório de Pesquisa Pokémon!
+[14] O S.S. Aqua é movido a jato. Ele desliza sobre a água!
+[15] Você já foi a Kanto?|Ouvi dizer que lá há muitos Pokémon raros.|Que emoção. Eu adoraria visitar!

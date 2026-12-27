@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] eba8d3e965
+Boas-vindas à Casa dos Treinadores, o\nlugar mais novo e animado de Viridian. Só\fentra quem treina Pokémon.\rLá embaixo, você pode batalhar com os\nmelhores dos melhores.
+
+[1] 149a680a48
+Viridian é a cidade mais próxima do\nPlanalto Índigo.\rConstruíram este lugar porque muita\ngente passa por aqui a caminho de lá.
+
+[2] dd3e4fa339
+Lá embaixo há batalhas de treino.\rEu adoraria ver como batalha alguém\nde Johto.
+
+[3] 689fd9b1f1
+Você anda por toda parte e enfrenta\ntodo tipo de gente.\rIsso não serve só para treinar os\nPokémon. É também uma chance de viver\fmuitas experiências.\rAposto que o Campeão que veio de Pallet\npassou por todas as cidades de Kanto.
+
+[4] 443c5126ad
+Ufa…\rEstou dando um tempo das\nbatalhas Pokémon.
+
+[5] 3182d7d588
+As batalhas de treino acontecem no\nSalão de Treino, lá embaixo.\rQuem tem habilidade está convidado\na participar.\rComunique-se com os seus amigos pelo\nPokéwalker para trazê-los para cá!\rMas atenção: depois que você desce,\nnão dá mais para trazê-los!
+
+[6] 9b6aa8b4fb
+Regras da Casa dos Treinadores\r1. Você pode desafiar vários\nTreinadores uma vez por dia.\r2. Todo Pokémon acima do Nível 50 fica\nno Nível 50 durante a batalha.\r3. Não é permitido usar itens da Bolsa.\r4.\nDepois, os seus Pokémon se recuperam,\fe o item que seguravam volta.\r5. As batalhas não rendem experiência.\r6. Em vez disso, você ganha Pontos\nde Batalha!\rQuem tem habilidade está convidado\na participar.
+
+[7] e7ecb42721
+…O que é isto?\nAnotações de estratégia?\rA letra parece rastro de ONIX… Não dá\npara ler nada…

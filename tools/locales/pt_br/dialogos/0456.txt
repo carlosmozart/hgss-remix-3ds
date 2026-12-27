@@ -1,0 +1,4 @@
+[0] Você pensa bastante antes de dar nome aos seus Pokémon?|Um bom apelido deixa as trocas ainda mais divertidas.
+[1] Estes são Speary, um SPEAROW, e Rattey, um RATTATA.
+[2] Speary: Ch-chun!
+[3] Rattey: Kikiii!

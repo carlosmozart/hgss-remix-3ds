@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 745a7127ca
+A minha filha gosta de imitar as\npessoas. Por isso, ganhou o apelido de\fImitadora por aqui.
+
+[1] cd498e06c8
+A minha filha é única…\rEla fazia amigos, mas as imitações\nacabavam assustando todos eles…\fEla tem poucos amigos.
+
+[2] bb72b41178
+Há pouco tempo, ela perdeu o\nPokéboneco que um menino lhe deu há\ftrês anos.\rDesde então, ela ficou melhor ainda\nnas imitações…
+
+[3] b2c09b0acc
+BLISSEY: Bliisii!

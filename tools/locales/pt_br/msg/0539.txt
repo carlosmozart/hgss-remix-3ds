@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 97286c0239
+A eletricidade de ROTOM afetou o\nelevador, e agora ele funciona!\r
+
+[1] b0f4603d1a
+… Parece que o elevador não funciona. É\nmelhor seguir em frente…\r

@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] c5f48f8a1e
+Sabe qual é o Pokémon mais fofo do\nmundo? É CHANSEY, claro! É CHANSEY e\fponto final!\r
+
+[1] 09ef6c08df
+Se me trouxer um CHANSEY, eu lhe dou\numa coisa boa!
+
+[2] e1edd4b361
+Esse Pokémon é… CHANSEY!\rQuem diria que eu veria um CHANSEY tão\nde perto?\rAceite isto como prova da\nminha gratidão!\r
+
+[3] aba2508e94
+Se um CHANSEY segurar este Soco\nda Sorte, terá mais chance de dar\facertos críticos!\rNão é demais?!
+
+[4] 1174bc773d
+Olá, CHANSEY encantador!
+
+[5] e461464f3b
+Sabe qual é o Pokémon mais fofo do\nmundo? É CHANSEY, claro! É CHANSEY e\fponto final!
+
+[6] d0b1178ef7
+Eusine: {STRVAR_1 3, 0, 0}! De novo, não!\nDa próxima vez, eu chego primeiro!\rDepois de segui-lo até aqui, começo a\nentender o que SUICUNE busca.\rPara ser sincero, eu queria guardar\nesta informação para mim.\rMas quero ser honesto diante\nde SUICUNE!\rPor isso, vou lhe dar uma pista.\nParece que…\r…SUICUNE prefere um lugar alto, perto\nda água… …Em algum ponto ao norte.\rAinda não sei exatamente onde. Vai ser\nsó você e eu!\rQuem vai achá-lo primeiro?\nEu desafio você!
+
+[7] 70df43ebae
+Eusine: O que foi, {STRVAR_1 3, 0, 0}?\nPara ser sincero, eu queria guardar\festa informação para mim.\rMas quero ser honesto diante\nde SUICUNE!\rPor isso, vou lhe dar uma pista.\rParece que… …SUICUNE prefere um lugar\nalto, perto da água… …Em algum ponto\fao norte.\rAinda não sei exatamente onde. Vai ser\nsó você e eu!

@@ -1,0 +1,8 @@
+[0] Que prédio, hein? É a Torre de Rádio de Kanto.
+[1] Kanto tem muitos bons programas de rádio.
+[2] Vem gente de todo canto prestar homenagem aos espíritos dos Pokémon.
+[3] É preciso uma Pokéflauta para acordar um Pokémon que dorme. Quem treina Pokémon tem que saber disso!
+[4] Lavender//A Cidade Nobre
+[5] Estação de Rádio de Kanto//Os Seus Programas Favoritos//no Ar 24 Horas por Dia!
+[6] Lar Voluntário de Pokémon de Lavender
+[7] Casa das Lembranças//Que os Espíritos dos Pokémon Descansem em Paz

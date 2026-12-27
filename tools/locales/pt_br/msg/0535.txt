@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] c638a91d4f
+Que problema!\rA máquina da Usina de Força quebrou, e\nnão estamos recebendo eletricidade!\rNão sei quanto tempo vai levar até o\nTrem Magnético voltar a andar.
+
+[1] b8897ae1d8
+Graças a quem fez a Usina de Força\nfuncionar, o Trem Magnético voltou!\rOs passageiros precisam passar pela\ncatraca para a verificação automática…\r
+
+[2] 518eb81d63
+…Bip!\rSinto muito, mas é preciso ter um Passe\ndo Trem Magnético para embarcar…\r
+
+[3] e1ffa338df
+Os passageiros precisam passar pela\ncatraca para a verificação automática…\r
+
+[4] a3b6e835ad
+Plim… fuip! Aqui está o seu Passe\nde volta.\rEste trem vai partir para a Cidade\nde Goldenrod.
+
+[5] 1942c0167a
+Aproveite esta viagem atraente\ne magnética!
+
+[6] 49862126e9
+Chegamos a Saffron! Saffron! A sílaba\nforte é o “Sa”!
+
+[7] 88323009f7
+Aproveite esta viagem atraente\ne magnética!\r
+
+[8] 48c42adc6c
+O Trem Magnético é um trem\nsupermoderno que usa eletricidade e\fímãs para atingir velocidades incríveis.\rMas, sem eletricidade, ele é só uma\ncaixa de ferro.
+
+[9] 67f599d07b
+Ufa…\rQuantas vezes já fui e voltei entre\nKanto e Johto?
+
+[10] 35baa193e2
+Antes de construírem a estação do Trem\nMagnético, havia uma casa aqui.\rUma menina chamada de Imitadora\nmorava nela.
+
+[11] 4546bc885f
+Oi.\nVocê tem um Passe do Trem Magnético?\rEu tenho.\rTodo mundo em Saffron que anda no Trem\nMagnético tem um Passe.
+
+[12] 81edcd7107
+Lt. Surge: Oh! Nunca esperei ver você\nem um lugar destes! Que coincidência!\rSinto uma grande energia elétrica em\nvolta da estação do Trem Magnético!\rVocê tinha um PIKACHU, não\ntinha? Que tal trocar pelo meu\fPIKACHU francês?{YESNO 0}
+
+[13] 9bdf11dd6a
+Lt. Surge: O meu PIKACHU pelo seu\nPIKACHU, o que acha?
+
+[14] 2c468da6a3
+Lt. Surge: Uau! Eletrizante!\nVamos trocar agora!\r
+
+[15] 35929049f9
+Lt. Surge: Que choque! Quero dividir\ncom você o que sinto pelo PIKACHU!\rEstou aqui quando quiser, é só trazer\num PIKACHU, tá?
+
+[16] c13c37ddcd
+Lt. Surge: É isso! Estou nas nuvens! A\ngente se vê por aí. Tchau!\r
+
+[17] 3dcd4585a1
+Lt. Surge: O quê?\nNão é esse o Pokémon!\rNão troco o meu PIKACHU por nada que\nnão seja um PIKACHU.
+
+[18] d1b5007310
+Pedimos que mantenha os seus Pokémon\ncomportados ou nas Poké Bolas, para\fque não lambam o rosto dos outros\fpassageiros. Obrigado.

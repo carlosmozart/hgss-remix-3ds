@@ -1,0 +1,6 @@
+[0] Descendo a Ciclovia, você chega à Cidade de Fuchsia.
+[1] Olá, olá. Quer ouvir uma frase da moda?
+[2] Muito bem...|O que está na moda dizer é...|{V28, 0, 0}!|É esse tipo de coisa que está na moda.
+[3] Ora, vamos! Com essa atitude, você vai ficar para trás!
+[4] Espero que você use as frases da moda de um jeito bem moderno.
+[5] Olá, olá. Está usando as frases da moda?

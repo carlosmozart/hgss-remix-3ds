@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 07ddca788c
+Ilhas Seafoam\r…Alguém pôs um aviso embaixo da placa!\rO Ginásio de Cinnabar agora fica aqui.\nLíder: Blaine
+
+[1] 161e0f4387
+Ilhas Seafoam

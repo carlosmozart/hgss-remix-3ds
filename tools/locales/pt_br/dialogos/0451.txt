@@ -1,0 +1,45 @@
+[0,1] Professor Oak: Ah, {P}! Que bom que você veio de tão longe até Kanto.|O que achou dos Treinadores daqui? São fortes, hein?
+[3] Se estiver por perto, venha me visitar de novo.
+[4,5] Você nunca deixa de me surpreender!|Completar a Pokédex Nacional foi muito além do que eu esperava!|Vou guardar com carinho, pela vida toda, o dia em que conheci você!
+[6,7] Professor Oak: Essas Insígnias são...|Uau! Além de conquistar a Liga em Johto, você juntou todas as Insígnias de Kanto! Muito bem!|Hmm... Não foi à toa que senti algo especial quando nos conhecemos.|Vamos fazer o seguinte, {P}.|Vou providenciar para que você possa ir ao Monte Prata.|O Monte Prata é uma montanha enorme, lar de muitos Pokémon selvagens.|É perigoso demais para a maioria, então a entrada é proibida.|Mas podemos abrir uma exceção no seu caso, {P}.|Vá ao Portão de Recepção da Liga Pokémon.|De lá, dá para chegar ao Monte Prata.
+[8] Professor Oak: Hmm? Você não está juntando as Insígnias de Kanto?|Os Líderes de Ginásio de Kanto são tão fortes quanto os que você enfrentou em Johto. Recomendo que os desafie.
+[9,10] Professor Oak: Ah, você está juntando as Insígnias de Kanto.|Imagino que seja difícil, mas a experiência com certeza vai ajudar.|Venha me ver quando tiver todas. Vou ter um presente para você. Continue assim, {P}!
+[11,12] Professor Oak: Oh, {P}! O que traz você aqui?
+[13] Professor Oak: Os Pokémon lendários que aparecem no mito de Hoenn?|Você deve estar falando de KYOGRE e GROUDON!
+[14] Professor Oak: A Torre Enterrada deve ser a ruína que tem ligação com o mito de Hoenn. Se for assim, o outro deve estar por perto.|Dizem que KYOGRE e GROUDON deram forma aos mares e às terras!|E que, onde os dois estão, o outro Pokémon também aparece... Tudo isso é bem possível!
+[15,16] Professor Oak: Não é difícil imaginar que o Orbe Vermelho faça GROUDON aparecer na Torre Enterrada...|Porém, segundo o Sr. Pokémon, GROUDON não se mostra a quem tem coração dourado, só a quem tem espírito prateado e brilhante.|Talvez seja difícil para você conseguir isso sem ajuda, {P}.|Mas, se conseguir um GROUDON que veio da Torre Enterrada,|venha me mostrar os dois Pokémon lendários!|Aí eu conto o resto do mito de Hoenn!
+[17,18] Professor Oak: Não é difícil imaginar que o Orbe Azul faça KYOGRE aparecer na Torre Enterrada...|Porém, segundo o Sr. Pokémon, KYOGRE não se mostra a quem tem espírito prateado e brilhante, só a quem tem coração dourado.|Talvez seja difícil para você conseguir isso sem ajuda, {P}.|Mas, se conseguir um KYOGRE que veio da Torre Enterrada,|venha me mostrar os dois Pokémon lendários!|Aí eu conto o resto do mito de Hoenn!
+[19,20] Professor Oak: Você conseguiu, {P}! Capturou KYOGRE e GROUDON! Certo! Quero confiar isto a você!
+[21] Professor Oak: Parece o Orbe que o Sr. Pokémon lhe deu, não parece?|Ele se chama Orbe Verde. Tem ligação com RAYQUAZA.|Conta a lenda que a batalha entre GROUDON e KYOGRE deu forma às terras e aos mares de Hoenn.|Dizem que erupções vulcânicas e ondas gigantes mudaram por completo o relevo de lá.|Mas então RAYQUAZA desceu para pôr fim à batalha.|É um Pokémon que reina nos céus!|Se a Torre Enterrada tem ligação com KYOGRE e GROUDON,|ir até lá com esse Orbe Verde com certeza vai fazer algo acontecer.
+[22] Professor Oak: Vá à Torre Enterrada com o Orbe Verde!
+[23] Professor Oak: Você conseguiu capturar RAYQUAZA!|A grande força do Orbe Verde deve tê-lo atraído até lá!|Às vezes, os Pokémon sentem uma forte atração por certos Orbes e Pedras. Ninguém sabe por quê.|Talvez memórias de tempos antigos... de quando este planeta nasceu... e os Pokémon também... os façam agir assim.
+[24,25] Professor Oak: Olá, {P}! O estudo dos Pokémon nunca termina.|É uma alegria tão pura buscar a perfeição!|A propósito...|Hmm? Esses Pokémon! Estavam na Torre Enterrada?|São KYOGRE e GROUDON, os Pokémon do mito de Hoenn!|Nunca sonhei que você capturaria Pokémon assim...|Você provou o seu valor! Parabéns!|Quero confiar isto a você, {P}!
+[26] Professor Oak: Tome, leve isto!
+[28] Professor Oak: Ei! Que tal tirar uma foto comigo, para variar?
+[29] Professor Oak: Quer? Ótimo! Tudo pronto?
+[30] Professor Oak: Isso! É uma boa lembrança!
+[31] Professor Oak: Sério? Não precisa ter vergonha...
+[32] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.
+[33] O programa de rádio do Professor, Conversa Pokémon, passa aqui e em Johto também.|O Professor Oak é tão... demais!
+[34] {P}, graças ao seu trabalho com a Pokédex, a pesquisa do Professor está indo bem.
+[35] Então você é {P}?|...Cá entre nós, o programa do Professor, Conversa Pokémon, não é ao vivo!
+[36] Há muitos livros. A maioria está com a capa gasta.
+[37,38] Há um e-mail no PC.|...|Olá, Professor Oak! Como vai a sua pesquisa?|Eu... vou indo bem.|Ouvi dizer que {P} está ganhando fama.|É o que se comenta por aí. Fico muito feliz com isso.//           Elm, de New Bark 8-)
+[39,40] Professor Oak: Olá, {P}. Que bom ver você. Tenho ouvido falar muito de você.|A sua Pokédex deve estar quase completa, não?|Por todo o seu esforço, quero lhe dar uma coisa.
+[41] Professor Oak: Rá, rá!|O que está atrás de mim... Você já deve ter adivinhado.|Sim, é um Pokémon!
+[42] Professor Oak: Não é comum vê-los em Kanto. Escolha um, e ele será seu!|...Vamos!
+[43] Então você quer CHARMANDER, o Pokémon de Fogo?
+[44] Então você escolheu SQUIRTLE, o Pokémon de Água?
+[45] Então você vai de BULBASAUR, o Pokémon de Planta?
+[46] Este Pokémon é cheio de energia!
+[47] Não precisa ter pressa. Pense com calma.
+[48] {P} recebeu {V0, 1, 0} do Professor Oak!
+[49] Quer dar um apelido a {V0, 1, 0}?
+[50] O apelido vai ser {V1, 1, 0}?
+[51] Hã? Você não tem espaço para ele agora.|Volte quando abrir espaço.
+[52] Professor Oak: Se um Pokémon selvagem aparecer, o seu Pokémon pode batalhar com ele.|Com ele ao seu lado, você deve conseguir chegar à próxima cidade...|O que estou dizendo? Você já sabe tudo isso! Rá, rá, rá!
+[53] Professor Oak: Não há mais nada que eu possa fazer por você.|Aproveite o resto da jornada com esse novo Pokémon!
+[54] Este é o Pokémon do Professor Oak. {R} não deve roubá-lo como antes...
+[55] Professor Oak: Que bom ver você! Era isto que eu queria lhe dar!
+[56] Professor Oak: Essa Máquina Oculta contém o golpe Escalada!|Ao ensiná-lo a um Pokémon, você pode subir paredões com degraus entalhados.
+[57] Com Escalada, você pode subir paredões com degraus entalhados.|Você vai descobrir todo tipo de coisa nova!

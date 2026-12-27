@@ -1,0 +1,3 @@
+[0] Ouvi dizer que há um sujeito suspeito à espreita por aí.|Se ele for um ladrão, não vou tolerar.
+[1] Já fomos assaltados uma vez.
+[2] DIGLETT: Dug dug.

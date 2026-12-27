@@ -1,0 +1,4 @@
+[0] Ei!
+[1] Sabe o que você acabou de fazer?|Você deu o seu primeiro passo em Kanto.|Veja no mapa do seu Pokégear.
+[2] Cataratas Tohjo|O Elo entre Kanto e Johto
+[3] New Bark a oeste//Rota 26 a leste

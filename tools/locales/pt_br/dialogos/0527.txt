@@ -1,0 +1,8 @@
+[0,1] Lance: Eu estava esperando você.|{P}!|Eu sabia que, com a sua habilidade, você acabaria chegando até mim.|Agora, palavras não são mais necessárias.|Vamos batalhar para decidir quem de nós é mais forte.|Como o Treinador mais poderoso e Campeão da Liga Pokémon...|Eu, Lance, o mestre dos dragões, aceito o seu desafio!
+[2,3] ...Ufa.|O seu poder agora é de verdade, {P}.|Os seus Pokémon responderam à sua natureza forte e correta.|Você e os seus Pokémon vão continuar ficando cada vez mais fortes juntos.
+[4] ......!
+[5] Mary: Ah, não! Já acabou! Professor Oak, se o senhor não fosse tão lento...
+[6,7] Professor Oak: Ah, {P}! Há quanto tempo. Você está mesmo com um ar mais imponente.|A sua conquista da Liga é simplesmente fantástica!|Foram a sua dedicação, a confiança e o amor pelos seus Pokémon que tornaram isto possível.|Os seus Pokémon também foram extraordinários.|Eles acreditaram em você e, por isso, não desistiram.|Meus parabéns, {P}!
+[8] Mary: Vamos entrevistar quem acabou de conquistar a Liga!
+[9,10] Lance: Isto aqui está ficando um pouco barulhento demais...|{P}, você pode vir comigo?
+[11] Mary: Ei, esperem! Ainda não fizemos a entrevista!

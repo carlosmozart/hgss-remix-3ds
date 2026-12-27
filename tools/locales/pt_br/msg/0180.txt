@@ -1,0 +1,55 @@
+#! nomes tela=200
+
+[0] cbaebb633d
+O Hall da Fama!
+
+[1] 70179a78a9
+{STRVAR_1 0, 0, 0} ♂
+
+[2] efe16c6368
+{STRVAR_1 0, 0, 0} ♀
+
+[3] 594cf1f8b1
+{STRVAR_1 0, 0, 0}
+
+[4] b14a41eeb9
+{STRVAR_1 1, 0, 0}
+
+[5] 22d9ae7527
+Nv. {STRVAR_1 52, 0, 0}
+
+[6] fb9108f9e7
+TO/{STRVAR_1 3, 0, 0}
+
+[7] 5bd7c91d6a
+Encontrado em\n{STRVAR_1 4, 0, 0}.
+
+[8] 2258e7dffc
+Chocado em\n{STRVAR_1 4, 0, 0}.
+
+[9] b50a0ced61
+Obtido em uma\ntroca por conexão.
+
+[10] d464722aa6
+Veio da região\nde Kanto.
+
+[11] 6f1a4539e6
+Veio da região\nde Hoenn.
+
+[12] cbbe4cbd95
+Veio de uma\nterra distante.
+
+[13] 50bafd0e45
+Obtido em um\nencontro do destino.
+
+[14] 1e731ef33a
+Veio da região\nde Sinnoh.
+
+[15] 1ba3181b66
+Recebido em\n{STRVAR_1 4, 0, 0}.
+
+[16] f626ee7d93
+Parabéns pela conquista da Liga!
+
+[17] 3610ac3705
+{STRVAR_1 3, 0, 0} ID: {STRVAR_1 54, 1, 0} Tempo: {STRVAR_1 52, 2, 0}:{STRVAR_1 51, 3, 0}

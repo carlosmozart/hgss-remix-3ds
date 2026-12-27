@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 27a04747f3
+Eu sou Karen, da Elite dos Quatro.\rVocê é {STRVAR_1 3, 0, 0}? Que divertido.\nEu adoro Pokémon do tipo Sombrio.\rSou conhecida pelas minhas\ntáticas avassaladoras.\rAcha que aguenta? Pelo menos tente\nme divertir.\rVamos lá.\r
+
+[1] b3a813e791
+Pokémon fortes.\rPokémon fracos.\rIsso é só a visão egoísta das pessoas.\rQuem treina de verdade deve tentar\nvencer com os Pokémon de que\fmais gosta.\rGostei do seu estilo. Você entende o\nque é importante.\rVá em frente.\nO Campeão está esperando.\r
+
+[2] bf2b085b84
+Pokémon fortes.\rPokémon fracos.\rIsso é só a visão egoísta das pessoas.\rQuem treina de verdade deve tentar\nvencer com os Pokémon de que\fmais gosta.\rGostei do seu estilo. Você entende o\nque é importante.\rVá em frente.\nO Campeão está esperando.

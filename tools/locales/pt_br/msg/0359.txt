@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 86e32e3583
+Daqui para lá, a Ciclovia é só subida.\nÉ um belo desafio.\rMas pode ser interessante subir uma\nvez, pedalando com toda a força.
+
+[1] c6d601e931
+Ei, você!\rA Ciclovia é só para ciclistas.\nPara seguir, você precisa estar\fde Bicicleta!\r

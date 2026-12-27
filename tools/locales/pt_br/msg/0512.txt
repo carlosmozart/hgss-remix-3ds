@@ -1,0 +1,49 @@
+#! nomes dialogo
+
+[0] e7eb44dade
+Um dos membros da Elite dos Quatro já\nfoi o Líder do Ginásio de Fuchsia.
+
+[1] 9a7a009ec9
+A filha do Koga virou a Líder do Ginásio\ndepois que ele entrou para a Elite\fdos Quatro.
+
+[2] 36b7213ae8
+A Zona de Safári ficou um\ntempo fechada.\rQuando fui ver, já tinha se mudado para\nJohto. Que tristeza…\rEra a principal atração desta cidade.
+
+[3] 9a0842c071
+Fuchsia\nA Cidade de Tudo o que Acontece\fe Passa
+
+[4] dfe575d67c
+Ginásio Pokémon de Fuchsia\nLíder: Janine\fA Mestra Ninja Venenosa
+
+[5] 5c5b48e8ce
+Há um aviso aqui…\rA Zona de Safári está fechada. No lugar\ndela, temos o Pal Park.
+
+[6] f794b9e1c4
+Casa do Guarda do Pal Park
+
+[7] 082e6c09f7
+Caco por Fruta! Caco por Fruta!\rÔ, ô! Eu troco Fruta por Caco, viu?\rSe me trouxer Caco, eu dou três\nFrutas, visse?\r
+
+[8] 2141ccd54e
+Caco por Fruta! Caco por Fruta!\rÔ, ô! Eu troco Fruta por Caco, viu?\rSe me trouxer Caco, eu dou três\nFrutas, visse?\rQue Caco cê vai trocar por Fruta?{YESNO 0}
+
+[9] e0830db231
+Tem mais Caco pra trocar por Fruta?{YESNO 0}
+
+[10] 71f95bd0b7
+Ô, ô! Volte quando mudar de ideia, viu?\r
+
+[11] 647592fa91
+Eu dou o pacote de Frutas E pelo Caco\nVermelho, viu?\r
+
+[12] 09e2328773
+Eu dou o pacote de Frutas F pelo Caco\nAzul, viu?\r
+
+[13] e0a669c218
+Eu dou o pacote de Frutas G pelo Caco\nAmarelo, viu?\r
+
+[14] b1dc2fe172
+Eu dou o pacote de Frutas H pelo Caco\nVerde, viu?\r
+
+[15] ef56aaf15c
+Cê já tem Fruta demais desse pacote.\rVolte quando precisar de mais, viu?\r

@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 599c4ec0a9
+Meu avô fechou a Zona de Safári e, como\nsobrou o terreno, meu pai resolveu\fabrir o Pal Park!\rParece que capturar e soltar Pokémon é\ncoisa de família.
+
+[1] ae4feff6bb
+AIPOM: Pom Pom…?
+
+[2] a537f0036d
+AIPOM: Pom Pom!
+
+[3] add8d07957
+AIPOM: Pommm…

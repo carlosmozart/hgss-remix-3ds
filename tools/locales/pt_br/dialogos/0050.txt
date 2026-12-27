@@ -1,0 +1,2 @@
+[0] Esta é a Praça do Monte da Lua.|Não jogue lixo no chão. Use a lixeira!
+[1] Fechado por hoje.

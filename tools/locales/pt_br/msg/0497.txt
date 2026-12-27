@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] 14e4bad8e2
+Falkner: De todos que treinam Pokémon\npor aí, o melhor só pode ser o meu pai.\r
+
+[1] 6999e3a95d
+Janine: Há! Você não sabe de nada!\rO melhor do mundo é o Koga, da Elite dos\nQuatro! Ou seja… o meu pai!\r
+
+[2] 2c65a848ed
+Falkner: Você está enganada. Meu pai\ntrata os Poké…\r
+
+[3] ee0e320cd5
+Janine: Pare com isso!\nPor que não admite logo que o meu pai é\fo verdadeiro Treinador?\r
+
+[4] 4fca22ade5
+Falkner: Você estava ouvindo,\nné? Concorda que o meu pai é\fmelhor, certo?{YESNO 0}
+
+[5] e466d8c441
+Falkner: Concorda? Eu sabia!\rQuer saber? Com certeza vamos gostar\nde conversar sobre o meu pai! Tome o\fmeu telefone!\r
+
+[6] add2f9e8cd
+{STRVAR_1 3, 0, 0} registrou o Falkner\nno Pokégear!
+
+[7] 4faef69731
+Falkner: Se quiser saber mais do meu\npai, me ligue no sábado de manhã!
+
+[8] 49c7698ca3
+Falkner: Não? Achei que você fosse\nmais inteligente.\rBom, tudo bem. Uma hora você muda\nde ideia.
+
+[9] 89116bd2e0
+Falkner: Então mudou de ideia?\nAgora acha que o meu pai é melhor?{YESNO 0}
+
+[10] 0ab65f415a
+Falkner: Ei, que tal tirarmos\numa foto?{YESNO 0}
+
+[11] 92e8ffa929
+Falkner: Muito bem! Tudo pronto?\r
+
+[12] 3bf5d86400
+Falkner: Isso! Ficamos bem.
+
+[13] 68f60066ce
+Falkner: Tudo bem. Tiro uma com o meu\npai mesmo…
+
+[14] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.
+
+[15] d5105acba7
+Janine: Hunf!
+
+[16] ff66f26466
+Vim comprar uma Carta Floral para\nmandar à minha namorada.
+
+[17] 2c16a30629
+Sabe de uma coisa?\rA Carta Túnel finalmente chegou a\nesta loja!\rAntes, ela só era vendida na Cidade\nde Violet.
+
+[18] c283e13ff5
+Presentes que Dizem Tudo!\n3º andar - Presentes do Sábio

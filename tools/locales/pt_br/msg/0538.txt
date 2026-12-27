@@ -1,0 +1,109 @@
+#! nomes dialogo tela=88
+
+[0] 061c090ee2
+{STRVAR_1 0, 0, 0} entrou no motor.\r{STRVAR_1 0, 0, 0} está tentando\naprender {STRVAR_1 6, 1, 0}!\rMas {STRVAR_1 0, 0, 0} não pode aprender mais\nde quatro golpes.\rQuer apagar um golpe para dar lugar\na {STRVAR_1 6, 1, 0}?{YESNO 0}
+
+[1] 96981e11cb
+Desistir de aprender o\ngolpe {STRVAR_1 6, 1, 0}?{YESNO 0}
+
+[2] 01f5770711
+{STRVAR_1 0, 0, 0} não aprendeu\n{STRVAR_1 6, 1, 0}!\r{STRVAR_1 0, 0, 0} saiu do motor.
+
+[3] a22da97a9f
+O golpe {STRVAR_1 6, 1, 0} será\nesquecido. Tudo bem?{YESNO 0}
+
+[4] f3249e3243
+1,{PAUSE 20} 2 e…{PAUSE 20} …{PAUSE 20} …{PAUSE 20} Puf!
+
+[5] 74a6092d34
+{STRVAR_1 1, 0, 0} esqueceu como\nusar {STRVAR_1 6, 1, 0}!\rE…
+
+[6] bf5ea3e425
+{STRVAR_1 1, 0, 0} aprendeu {STRVAR_1 6, 1, 0}!
+
+[7] f4c50c98b2
+Qual ROTOM você escolhe?\r
+
+[8] 308b22d6cb
+Um Ovo não pode entrar em um motor.
+
+[9] a1336222a0
+Esse Pokémon não pode entrar em\num motor.
+
+[10] f361826bf6
+{STRVAR_1 0, 0, 0} entrou no motor.\r
+
+[11] 5df210f780
+{STRVAR_1 0, 0, 0} saiu do motor.\r
+
+[12] 88561f1181
+Qual ROTOM deve voltar à\nforma original?{YESNO 0}
+
+[13] 460a8f2726
+Oh? Parece que ROTOM quer voltar à\nforma original.\rQuer chamá-lo de volta do motor?{YESNO 0}
+
+[14] 0ce24cd808
+CHAMAR
+
+[15] 8fff039853
+SIM
+
+[16] a0509b7780
+NÃO
+
+[17] 150c830e79
+Esse ROTOM não entrou em\nnenhum motor.
+
+[18] a62f0656b3
+Havia um aparelho aqui. Aquele com o\nmotor de formato estranho.
+
+[19] 1507c40f04
+CANCELAR
+
+[20] 1c1942370f
+É um forno de micro-ondas. Ele tem um\nmotor de formato estranho.\r
+
+[21] 430b0b09ef
+É um forno de micro-ondas. Ele tem um\nmotor de formato estranho.\rOh? Parece que ROTOM quer entrar\nno motor.\rQuer deixar?{YESNO 0}
+
+[22] 507cbf12f5
+ROTOM desistiu, a contragosto, de\nentrar no motor do micro-ondas…
+
+[23] 0e7dd740cb
+É uma geladeira. Ela tem um motor de\nformato estranho.\r
+
+[24] 1c862247ec
+É uma geladeira. Ela tem um motor de\nformato estranho.\rOh? Parece que ROTOM quer entrar\nno motor.\rQuer deixar?{YESNO 0}
+
+[25] ab8dea63b3
+ROTOM desistiu, a contragosto, de\nentrar no motor da geladeira…
+
+[26] 578766ff9d
+É uma máquina de lavar. Ela tem um\nmotor de formato estranho.\r
+
+[27] 7075ca0ecb
+É uma máquina de lavar. Ela tem um\nmotor de formato estranho.\rOh? Parece que ROTOM quer entrar\nno motor.\rQuer deixar?{YESNO 0}
+
+[28] df075e7077
+ROTOM desistiu, a contragosto, de\nentrar no motor da máquina de lavar…
+
+[29] 96b169bda9
+É um ventilador. Ele tem um motor de\nformato estranho.\r
+
+[30] 9e46a5e73f
+É um ventilador. Ele tem um motor de\nformato estranho.\rOh? Parece que ROTOM quer entrar\nno motor.\rQuer deixar?{YESNO 0}
+
+[31] 8d9a264fb7
+ROTOM desistiu, a contragosto, de\nentrar no motor do ventilador…
+
+[32] 9d4c34677a
+É um cortador de grama. Ele tem um\nmotor de formato estranho.\r
+
+[33] e25cbfdaae
+É um cortador de grama. Ele tem um\nmotor de formato estranho.\rOh? Parece que ROTOM quer entrar\nno motor.\rQuer deixar?{YESNO 0}
+
+[34] d590c4eaad
+ROTOM desistiu, a contragosto, de\nentrar no motor do cortador de grama…
+
+[35] d21155e6d3
+Há um caderno misterioso aqui. Não dá\npara saber de quando ele é.\r“Foi por puro acaso que obtive\ninformações sobre o Pokémon ROTOM.\r“É notável: ROTOM consegue entrar em\nmotores especiais e se fundir a eles.\r“Hoje se sabe que ROTOM pode ficar\ndentro de um motor por tempo\fquase indefinido.\r“Mas ele sai ao entrar em uma Sala de\nUnião ou em um Clube Wi-Fi.\r“ROTOM também sai do motor se for\ndeixado na Creche.\r“ROTOM também pode esquecer certos\ngolpes ao sair de um motor.\r“Este Pokémon exige observação e\nanálise exaustivas.\r“Para que todo o mérito seja meu,\nminha pesquisa sobre ROTOM deve ficar\fem segredo.\r“Vão me venerar como o gênio\ncientífico Char…”\rO resto do caderno está em branco.

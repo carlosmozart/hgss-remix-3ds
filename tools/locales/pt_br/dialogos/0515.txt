@@ -1,0 +1,4 @@
+[0] Ei! Você tem uma Pokédex! Foi o Professor Oak que lhe deu?
+[1] Levei um baita susto no Ginásio. Estava cheio de garotas idênticas.
+[2] Eu sou a Janine! Abracadabra... Puf!
+[3] Viu? Agora estou igualzinha a ela!|...?|Hã? Não deu certo?

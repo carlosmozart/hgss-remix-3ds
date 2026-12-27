@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] 0cbf47d3e8
+Brock: Uau, não é sempre que aparece\num desafio vindo de Johto.\rEu sou Brock, o Líder do Ginásio de\nPewter. Sou especialista em Pokémon do\ftipo Pedra.\rMeus Pokémon resistem à maioria dos\nataques físicos.\rVai ser difícil causar algum dano.\rPode vir!\r
+
+[1] 07e507c4f2
+Brock: Os ataques poderosos dos seus\nPokémon superaram a minha resistência\fde pedra…\rVocê tem mais força do que eu\nesperava… Vamos, pegue esta Insígnia.\r
+
+[2] a7bbdcc088
+{STRVAR_1 3, 0, 0} recebeu a Insígnia da Rocha\nde Brock!
+
+[3] 23b7efd42c
+Brock: Gostei muito da nossa batalha,\n{STRVAR_1 3, 0, 0}! Vou lhe dar também o golpe\fDeslize de Pedras.\rÀs vezes, ele faz o inimigo hesitar.\r
+
+[4] 23b7efd42c
+Brock: Gostei muito da nossa batalha,\n{STRVAR_1 3, 0, 0}! Vou lhe dar também o golpe\fDeslize de Pedras.\rÀs vezes, ele faz o inimigo hesitar.\r
+
+[5] 4133933417
+Brock: O mundo é enorme. Ainda há muita\ngente forte como você.\rEspere só para ver.\rEu também vou ficar muito mais forte.
+
+[6] feab16c440
+E aí, futura lenda! Você está…\numa pedreira.\rEstá enfrentando os Líderes de Ginásio\nde Kanto?\rSão pessoas fortes e dedicadas, como\nos Líderes de Johto.
+
+[7] 716c3e2759
+E aí, futura lenda! Esse Ginásio não deu\nmuito trabalho.\rO seu jeito de comandar foi inspirador.\nFalo sério.
+
+[8] 2e0b177344
+Ginásio Pokémon de Pewter
+
+[9] 25e14a9ba8
+Ginásio Pokémon de Pewter\rLíder: Brock\nQuem já venceu: {STRVAR_1 3, 0, 0}

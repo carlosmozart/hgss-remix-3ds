@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] c6b2e95bec
+Já tirei a rocha que atrapalhava,\nmas ainda deve demorar um pouco para\fnivelar o chão…
+
+[1] 91f252a9e9
+A obra na estrada finalmente acabou.\rAgora posso voltar a pescar.
+
+[2] 7d63ae2d45
+Desculpe. Esta estrada está fechada\npara obras.\rSe quiser ir a Cinnabar, é melhor sair\nde Pallet para o sul.
+
+[3] 27d1fe4511
+Estou todo suado. Hora de nadar!
+
+[4] 67fcef8b26
+Rota 19\nFuchsia - Ilhas Seafoam
+
+[5] 10f9476de1
+O que diz este aviso?\rTome cuidado se for nadar até as\nIlhas Seafoam.\fPolícia de Fuchsia

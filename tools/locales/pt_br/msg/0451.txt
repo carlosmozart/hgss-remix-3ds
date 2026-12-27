@@ -1,0 +1,169 @@
+#! nomes dialogo
+
+[0] 02d1e265cf
+Professor Oak: Ah, {STRVAR_1 3, 0, 0}! Que bom\nque você veio de tão longe até Kanto.\rO que achou dos Treinadores daqui? São\nfortes, hein?\r
+
+[1] 02d1e265cf
+Professor Oak: Ah, {STRVAR_1 3, 0, 0}! Que bom\nque você veio de tão longe até Kanto.\rO que achou dos Treinadores daqui? São\nfortes, hein?\r
+
+[3] 694e690bf8
+Se estiver por perto, venha me visitar\nde novo.
+
+[4] 3e2c78b5fa
+Você nunca deixa de me surpreender!\rCompletar a Pokédex Nacional foi muito\nalém do que eu esperava!\rVou guardar com carinho, pela vida\ntoda, o dia em que conheci você!\r
+
+[5] 3e2c78b5fa
+Você nunca deixa de me surpreender!\rCompletar a Pokédex Nacional foi muito\nalém do que eu esperava!\rVou guardar com carinho, pela vida\ntoda, o dia em que conheci você!\r
+
+[6] d49400047d
+Professor Oak: Essas Insígnias são…\rUau! Além de conquistar a Liga em\nJohto, você juntou todas as Insígnias\fde Kanto! Muito bem!\rHmm… Não foi à toa que senti algo\nespecial quando nos conhecemos.\rVamos fazer o seguinte, {STRVAR_1 3, 0, 0}.\rVou providenciar para que você possa ir\nao Monte Prata.\rO Monte Prata é uma montanha enorme,\nlar de muitos Pokémon selvagens.\rÉ perigoso demais para a maioria, então\na entrada é proibida.\rMas podemos abrir uma exceção no seu\ncaso, {STRVAR_1 3, 0, 0}.\rVá ao Portão de Recepção da\nLiga Pokémon.\rDe lá, dá para chegar ao Monte Prata.
+
+[7] d49400047d
+Professor Oak: Essas Insígnias são…\rUau! Além de conquistar a Liga em\nJohto, você juntou todas as Insígnias\fde Kanto! Muito bem!\rHmm… Não foi à toa que senti algo\nespecial quando nos conhecemos.\rVamos fazer o seguinte, {STRVAR_1 3, 0, 0}.\rVou providenciar para que você possa ir\nao Monte Prata.\rO Monte Prata é uma montanha enorme,\nlar de muitos Pokémon selvagens.\rÉ perigoso demais para a maioria, então\na entrada é proibida.\rMas podemos abrir uma exceção no seu\ncaso, {STRVAR_1 3, 0, 0}.\rVá ao Portão de Recepção da\nLiga Pokémon.\rDe lá, dá para chegar ao Monte Prata.
+
+[8] d7b49491cd
+Professor Oak: Hmm? Você não está\njuntando as Insígnias de Kanto?\rOs Líderes de Ginásio de Kanto são tão\nfortes quanto os que você enfrentou em\fJohto. Recomendo que os desafie.\r
+
+[9] 8c36879455
+Professor Oak: Ah, você está juntando\nas Insígnias de Kanto.\rImagino que seja difícil, mas a\nexperiência com certeza vai ajudar.\rVenha me ver quando tiver todas.\nVou ter um presente para você.\fContinue assim, {STRVAR_1 3, 0, 0}!\r
+
+[10] 8c36879455
+Professor Oak: Ah, você está juntando\nas Insígnias de Kanto.\rImagino que seja difícil, mas a\nexperiência com certeza vai ajudar.\rVenha me ver quando tiver todas.\nVou ter um presente para você.\fContinue assim, {STRVAR_1 3, 0, 0}!\r
+
+[11] 85afc37590
+Professor Oak: Oh, {STRVAR_1 3, 0, 0}! O que\ntraz você aqui?\r
+
+[12] 85afc37590
+Professor Oak: Oh, {STRVAR_1 3, 0, 0}! O que\ntraz você aqui?\r
+
+[13] f90297b2f6
+Professor Oak: Os Pokémon lendários\nque aparecem no mito de Hoenn?\rVocê deve estar falando de KYOGRE\ne GROUDON!\r
+
+[14] 65058d8afe
+Professor Oak: A Torre Enterrada deve\nser a ruína que tem ligação com o mito\fde Hoenn. Se for assim, o outro deve\festar por perto.\rDizem que KYOGRE e GROUDON deram forma\naos mares e às terras!\rE que, onde os dois estão, o outro\nPokémon também aparece… Tudo isso é\fbem possível!\r
+
+[15] a099396edc
+Professor Oak: Não é difícil imaginar\nque o Orbe Vermelho faça GROUDON\faparecer na Torre Enterrada…\rPorém, segundo o Sr.\nPokémon, GROUDON não se mostra a quem\ftem coração dourado, só a quem tem\fespírito prateado e brilhante.\rTalvez seja difícil para você conseguir\nisso sem ajuda, {STRVAR_1 3, 0, 0}.\rMas, se conseguir um GROUDON que veio\nda Torre Enterrada,\rvenha me mostrar os dois\nPokémon lendários!\rAí eu conto o resto do mito de Hoenn!\r
+
+[16] a099396edc
+Professor Oak: Não é difícil imaginar\nque o Orbe Vermelho faça GROUDON\faparecer na Torre Enterrada…\rPorém, segundo o Sr.\nPokémon, GROUDON não se mostra a quem\ftem coração dourado, só a quem tem\fespírito prateado e brilhante.\rTalvez seja difícil para você conseguir\nisso sem ajuda, {STRVAR_1 3, 0, 0}.\rMas, se conseguir um GROUDON que veio\nda Torre Enterrada,\rvenha me mostrar os dois\nPokémon lendários!\rAí eu conto o resto do mito de Hoenn!\r
+
+[17] ac8e93bdc4
+Professor Oak: Não é difícil imaginar\nque o Orbe Azul faça KYOGRE aparecer\fna Torre Enterrada…\rPorém, segundo o Sr.\nPokémon, KYOGRE não se mostra a quem\ftem espírito prateado e brilhante, só a\fquem tem coração dourado.\rTalvez seja difícil para você conseguir\nisso sem ajuda, {STRVAR_1 3, 0, 0}.\rMas, se conseguir um KYOGRE que veio da\nTorre Enterrada,\rvenha me mostrar os dois\nPokémon lendários!\rAí eu conto o resto do mito de Hoenn!\r
+
+[18] ac8e93bdc4
+Professor Oak: Não é difícil imaginar\nque o Orbe Azul faça KYOGRE aparecer\fna Torre Enterrada…\rPorém, segundo o Sr.\nPokémon, KYOGRE não se mostra a quem\ftem espírito prateado e brilhante, só a\fquem tem coração dourado.\rTalvez seja difícil para você conseguir\nisso sem ajuda, {STRVAR_1 3, 0, 0}.\rMas, se conseguir um KYOGRE que veio da\nTorre Enterrada,\rvenha me mostrar os dois\nPokémon lendários!\rAí eu conto o resto do mito de Hoenn!\r
+
+[19] b85190d47d
+Professor Oak: Você conseguiu,\n{STRVAR_1 3, 0, 0}! Capturou KYOGRE e\fGROUDON! Certo! Quero confiar isto\fa você!\r
+
+[20] b85190d47d
+Professor Oak: Você conseguiu,\n{STRVAR_1 3, 0, 0}! Capturou KYOGRE e\fGROUDON! Certo! Quero confiar isto\fa você!\r
+
+[21] 66b06aebbc
+Professor Oak: Parece o Orbe que o Sr.\nPokémon lhe deu, não parece?\rEle se chama Orbe Verde. Tem ligação\ncom RAYQUAZA.\rConta a lenda que a batalha entre\nGROUDON e KYOGRE deu forma às terras e\faos mares de Hoenn.\rDizem que erupções vulcânicas e ondas\ngigantes mudaram por completo o relevo\fde lá.\rMas então RAYQUAZA desceu para pôr fim\nà batalha.\rÉ um Pokémon que reina nos céus!\rSe a Torre Enterrada tem ligação com\nKYOGRE e GROUDON,\rir até lá com esse Orbe Verde com\ncerteza vai fazer algo acontecer.\r
+
+[22] d92365650b
+Professor Oak: Vá à Torre Enterrada\ncom o Orbe Verde!\r
+
+[23] 0631c6dd25
+Professor Oak: Você conseguiu\ncapturar RAYQUAZA!\rA grande força do Orbe Verde deve\ntê-lo atraído até lá!\rÀs vezes, os Pokémon sentem uma forte\natração por certos Orbes e Pedras.\fNinguém sabe por quê.\rTalvez memórias de tempos antigos…\nde quando este planeta nasceu… e os\fPokémon também… os façam agir assim.\r
+
+[24] 23b5fbaf39
+Professor Oak: Olá, {STRVAR_1 3, 0, 0}!\nO estudo dos Pokémon nunca termina.\rÉ uma alegria tão pura buscar\na perfeição!\rA propósito…\rHmm? Esses Pokémon!\nEstavam na Torre Enterrada?\rSão KYOGRE e GROUDON, os Pokémon do\nmito de Hoenn!\rNunca sonhei que você capturaria\nPokémon assim…\rVocê provou o seu valor! Parabéns!\rQuero confiar isto a você, {STRVAR_1 3, 0, 0}!\r
+
+[25] 23b5fbaf39
+Professor Oak: Olá, {STRVAR_1 3, 0, 0}!\nO estudo dos Pokémon nunca termina.\rÉ uma alegria tão pura buscar\na perfeição!\rA propósito…\rHmm? Esses Pokémon!\nEstavam na Torre Enterrada?\rSão KYOGRE e GROUDON, os Pokémon do\nmito de Hoenn!\rNunca sonhei que você capturaria\nPokémon assim…\rVocê provou o seu valor! Parabéns!\rQuero confiar isto a você, {STRVAR_1 3, 0, 0}!\r
+
+[26] d76c1ecd48
+Professor Oak: Tome, leve isto!\r
+
+[28] ffa6f09d3c
+Professor Oak: Ei! Que tal tirar uma\nfoto comigo, para variar?{YESNO 0}
+
+[29] e35dcff488
+Professor Oak: Quer? Ótimo!\nTudo pronto?\r
+
+[30] cec96f033d
+Professor Oak: Isso!\nÉ uma boa lembrança!
+
+[31] 79eac4afc0
+Professor Oak: Sério? Não precisa\nter vergonha…
+
+[32] c8a27d4a3d
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.\n
+
+[33] ec551944a9
+O programa de rádio do Professor,\nConversa Pokémon, passa aqui e em\fJohto também.\rO Professor Oak é tão… demais!
+
+[34] f576e4b311
+{STRVAR_1 3, 0, 0}, graças ao seu trabalho\ncom a Pokédex, a pesquisa do Professor\festá indo bem.
+
+[35] c035f6e0b2
+Então você é {STRVAR_1 3, 0, 0}?\r…Cá entre nós, o programa do\nProfessor, Conversa Pokémon, não é\fao vivo!
+
+[36] 4f2b9a614b
+Há muitos livros. A maioria está com a\ncapa gasta.
+
+[37] 7c13a6a1c3
+Há um e-mail no PC.\r…\rOlá, Professor Oak!\nComo vai a sua pesquisa?\rEu… vou indo bem.\rOuvi dizer que {STRVAR_1 3, 0, 0} está\nganhando fama.\rÉ o que se comenta por aí. Fico muito\nfeliz com isso.\fElm, de New Bark 8-)
+
+[38] 7c13a6a1c3
+Há um e-mail no PC.\r…\rOlá, Professor Oak!\nComo vai a sua pesquisa?\rEu… vou indo bem.\rOuvi dizer que {STRVAR_1 3, 0, 0} está\nganhando fama.\rÉ o que se comenta por aí. Fico muito\nfeliz com isso.\fElm, de New Bark 8-)
+
+[39] 1cb0e1ce0b
+Professor Oak: Olá, {STRVAR_1 3, 0, 0}. Que\nbom ver você. Tenho ouvido falar muito\fde você.\rA sua Pokédex deve estar quase\ncompleta, não?\rPor todo o seu esforço, quero lhe dar\numa coisa.\r
+
+[40] 1cb0e1ce0b
+Professor Oak: Olá, {STRVAR_1 3, 0, 0}. Que\nbom ver você. Tenho ouvido falar muito\fde você.\rA sua Pokédex deve estar quase\ncompleta, não?\rPor todo o seu esforço, quero lhe dar\numa coisa.\r
+
+[41] c6b5db7f9a
+Professor Oak: Rá, rá!\rO que está atrás de mim… Você já deve\nter adivinhado.\rSim, é um Pokémon!\r
+
+[42] bee464840a
+Professor Oak: Não é comum vê-los em\nKanto. Escolha um, e ele será seu!\r…Vamos!
+
+[43] 76a4dc707a
+Então você quer CHARMANDER, o\nPokémon de Fogo?{YESNO 0}
+
+[44] c599fdada5
+Então você escolheu SQUIRTLE, o\nPokémon de Água?{YESNO 0}
+
+[45] a2f56b3a3d
+Então você vai de BULBASAUR, o\nPokémon de Planta?{YESNO 0}
+
+[46] 06089a4e9a
+Este Pokémon é cheio de energia!\r
+
+[47] b19c66de88
+Não precisa ter pressa.\nPense com calma.
+
+[48] 3b7fab28f3
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 0, 1, 0} do\nProfessor Oak!
+
+[49] abb3f7186b
+Quer dar um apelido a {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[50] 611473cd68
+O apelido vai ser {STRVAR_1 1, 1, 0}?{YESNO 0}
+
+[51] 26e3d3d650
+Hã? Você não tem espaço para\nele agora.\rVolte quando abrir espaço.
+
+[52] 2e034e598c
+Professor Oak: Se um Pokémon selvagem\naparecer, o seu Pokémon pode batalhar\fcom ele.\rCom ele ao seu lado, você deve\nconseguir chegar à próxima cidade…\rO que estou dizendo? Você já sabe tudo\nisso! Rá, rá, rá!
+
+[53] d8452e7935
+Professor Oak: Não há mais nada que eu\npossa fazer por você.\rAproveite o resto da jornada com esse\nnovo Pokémon!
+
+[54] 89b99bac5a
+Este é o Pokémon do Professor Oak.\n{STRVAR_1 3, 1, 0} não deve roubá-lo\fcomo antes…
+
+[55] 52b3fb68a7
+Professor Oak: Que bom ver você! Era\nisto que eu queria lhe dar!\r
+
+[56] 520566d44f
+Professor Oak: Essa Máquina Oculta\ncontém o golpe Escalada!\rAo ensiná-lo a um Pokémon, você pode\nsubir paredões com degraus entalhados.\r
+
+[57] 69661dcb93
+Com Escalada, você pode subir paredões\ncom degraus entalhados.\rVocê vai descobrir todo tipo de\ncoisa nova!

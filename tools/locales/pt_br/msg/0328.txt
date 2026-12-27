@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 5637b595b1
+Monte da Lua à frente.\rA Praça do Monte da Lua fica no caminho\ndo topo!

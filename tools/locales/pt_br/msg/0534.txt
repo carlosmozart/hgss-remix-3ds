@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] a3592ec40a
+…\r…\r…\r…Já sei!\rVocê queria isto!\r
+
+[1] b8b8b41fec
+A MT29 é Psíquico.\rÀs vezes, reduz a Def. Esp. do alvo.

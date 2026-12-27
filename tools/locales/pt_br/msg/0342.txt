@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] f98dfb0300
+Um Centro Pokémon perto de uma\ncaverna? Que beleza.
+
+[1] e5999da766
+Da última vez que passei pela Usina de\nForça, ouvi alguém gritar: “Ah, não,\fdeve ser um ladrão!”\rAcho que era a voz do Gerente.
+
+[2] 9c83ccdf2d
+Ouvi dizer que a Equipe Rocket\nvoltou em Johto, mas se desfez logo\fem seguida.\rEu não sabia de nada disso.
+
+[3] 639f18732b
+Daqui não dá para ver, mas há uma Usina\nde Força ao sul deste Centro Pokémon!

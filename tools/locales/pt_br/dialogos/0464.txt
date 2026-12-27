@@ -1,0 +1,30 @@
+[0] Boas-vindas!|Só para avisar: todas as peças grandes foram para exposições em outros museus.|Então, por enquanto, a entrada é grátis!|Pode entrar.
+[1] Você sabia que dá para extrair Pokémon de Fósseis?|Se um dia precisar, deixe comigo!
+[2] Volte se quiser extrair algum Pokémon.
+[3] Vou extraí-lo para você.|Volte daqui a pouco!
+[4] Olá!|Extraí um Pokémon do seu Fóssil!|Ele se chama {V0, 0, 0}. Cuide bem dele!
+[5] Opa! Sua equipe está completa.|Que tal ir ao PC abrir espaço para ele?
+[6] Ei! Você não tem nenhum Fóssil.|Ouvi dizer que às vezes se acham Fósseis ao quebrar pedras nas Ruínas de Alph e em outros lugares.
+[7] Quer extrair o Pokémon deste Fóssil: {V8, 0, 0}?
+[8] {P} recebeu {V0, 1, 0}!
+[9] Quer dar um apelido a {V0, 1, 0}?
+[10] Dizem que caíram meteoritos perto da Cidade de Pewter.|Adoraríamos expô-los aqui no museu, mas...|Parece que esses meteoritos emitem uma energia estranha e não podem ser levados...
+[11] Há dois lugares que eu amo! Um são as Ruínas de Alph, em Johto...|O outro é o Museu de Pewter! É tão silencioso que me acalma.|Sente a admirável história daqui se aproximando de mansinho?
+[12] Devo ser grato por ter vivido tanto.|Nunca pensei que veria os ossos de um dragão!
+[13] ..................|Todas aquelas estrelas brilhando à noite são pedras que nunca vou conhecer...
+[14] Steven: Quem se dedica àquilo em que acredita se destaca na multidão.|Mas a minha paixão não é menor que a sua.
+[15] Uau! Isso que você tem...!
+[16] Esta pedra é... tão misteriosa!|Parece que algo brilha lá dentro... É uma pedra modesta... mas que esconde algo maravilhoso!|Você devia mostrá-la a especialistas.
+[17] {P} entregou a Pedra Enigma ao pesquisador!
+[18] Vou examiná-la. Pode esperar um segundo?
+[19] Agradeço a paciência! Demorou um pouco, mas confirmei!|Isto é um Orbe que contém a chamada {COLOR 2}Joia da Alma{COLOR 0}.
+[20] A Joia da Alma não é uma coisa comum, e é raro ver uma. Eu adoraria estudá-la de perto.
+[21] Steven: Dizem que a Joia da Alma é o espírito solidificado de LATIAS e LATIOS.|Ela tem o poder de despertar o verdadeiro potencial dos dois.|Dizem que os espíritos desses Pokémon e a Joia da Alma chamam um pelo outro...|Só uma coisa me intriga: o lugar onde ela foi achada. Por que Kanto?
+[22] Fibroso e retorcido... Será o Fóssil de uma planta?
+[23] É um Fóssil curvo e afiado. Será... o Fóssil de um carnívoro?
+[24] É achatado e parece duro. Será... uma parte que protegia o corpo?
+[25] Há alguma coisa dentro da resina de árvore endurecida!|Se der para tirá-la, será que se extrai um Pokémon de tempos antigos...?
+[26] Pequenos ossos foram montados e formam uma espécie de Pokémon!
+[27] Há palavras gravadas na pedra áspera...|“Objeto não identificado achado no Monte da Lua. Possivelmente, uma pedra da lua.”
+[28] Há livros grossos e muito folheados!|“Princípios da Extração de Fósseis”//“Manual de Arqueologia”//“Pokémon Perdidos”//“Ancestrais dos Pokémon”//“Amizades entre Pessoas e Pokémon”//“Cuidados na Terra Fértil de Kanto”
+[29] O nosso museu expõe principalmente Fósseis e peças de Kanto.|Conheça os Pokémon extintos pelo que restou deles e viaje no tempo até o mundo antigo.

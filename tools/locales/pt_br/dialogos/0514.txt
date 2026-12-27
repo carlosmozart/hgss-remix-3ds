@@ -1,0 +1,18 @@
+[0] Fufufufu... Desculpe a decepção...|Brincadeira! Eu sou a verdadeira!|Janine, do Ginásio de Fuchsia, sou eu!
+[1] Janine: Entendi... Você derrotou Koga, meu pai, da Elite dos Quatro, para chegar aqui.|Não é à toa que tem tanta força!|A vitória é sua, sem dúvida... Tome a Insígnia da Alma. Pode levar.
+[2] {P} recebeu a Insígnia da Alma de Janine!
+[3] Janine: Que força a sua! Tenho um presente especial!|É Golpe Envenenado, um golpe forte do tipo Veneno, que pode envenenar a vítima.
+[4] Janine: Vou me dedicar de verdade e melhorar as minhas técnicas.|Quero ficar muito melhor que o meu pai e que você!
+[5] E aí, futura lenda! Opa! Dê uma boa olhada em volta.|Todo mundo aqui se parece com a Líder do Ginásio, Janine.|Qual deles é a Janine de verdade?
+[6] Foi uma ótima batalha! Johto está bem representada!
+[7,12] Enganei você! Rá, rá, rá!
+[8] E aí? Meu disfarce não estava perfeito?
+[9] Uá, rá, rá, rá!|Pode apostar! Eu sou a Janine!
+[10] Isso mesmo, eu sou um garoto! Qual é o problema de um garoto se vestir de Janine?
+[11] Fufufu!|Eu sou a Janine, a Líder do Ginásio! Espere, não sou, não! Peguei você!
+[13] É tão divertido se vestir de Janine, a nossa ídola!
+[14] Eu sou a Janine! Como você soube que era eu? Vamos batalhar!
+[15] Ou não!
+[16] Eu me sinto mais forte vestida de Janine.
+[17] Ginásio Pokémon de Fuchsia
+[18] Ginásio Pokémon de Fuchsia|Líder: Janine//Quem já venceu: {P}

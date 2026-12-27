@@ -1,0 +1,35 @@
+[0] Este é o meu fiel amigo, POLIWRATH.|Será que um dia ele vira um Pokémon Sapo?
+[1] POLIWRATH: Poli poli!
+[2] Minha nossa! Você estava me encarando?|Me viu sair do Salão de Jogos com uma pilha de Fichas... E sorrindo por dentro? Viu, não viu?
+[3] Há pouco tempo, os GRIMER começaram a aparecer. Está vendo o lago na frente da casa?|Também tem GRIMER lá. De onde será que eles vieram?|Ai, ai...
+[4] Há, há! Este Ginásio é ótimo! Está cheio de Treinadoras fortes!
+[5] Vou contar um segredo!|No Condomínio Celadon, há lugares aonde só se chega pelo elevador do 1º andar!
+[6] Aquele restaurante está fazendo um concurso de comilança.|Dizem que este ano veio uma ótima concorrente da região de Sinnoh.
+[7] A Loja de Departamentos de Celadon tem a maior variedade de itens! Dá para comprar o que você quiser!|...Estou parecendo vendedora?
+[8] Adoro lugares assim, cheios de prédios!|Ouvi dizer que Johto também tem uma cidade com muitos prédios altos, chamada Goldenrod. Eu adoraria ir lá um dia.
+[9] Erika: Oi, Jasmine. Ouvi dizer que a Whitney, do Ginásio de Goldenrod, falou que você é simples demais e devia se arrumar mais. É verdade?
+[10] Jasmine: É...|Estou pensando em participar daquele Concurso em Sinnoh, para tentar ser mais animada...
+[11] Erika: E como foi?
+[12] Jasmine: Não tive coragem de ir ao Concurso.
+[13] Erika: Ah, entendi...|Então que tal experimentar uma roupa bem deslumbrante?
+[14] Jasmine: Ah, sim! Assim talvez eu tenha coragem de entrar no Concurso!
+[15] Erika: Que tal um traje azul-claro bem chique, com uma capa por cima?
+[16] Jasmine: Quê? Que vergonha!
+[17] Erika: Entendi. Você acha a Clair, de Blackthorn, um pouco vergonhosa... Só estou anotando.
+[18] Jasmine: Ah, não! Erika, não foi isso que eu quis dizer!
+[19] Erika: Olá, {P}.|Gostaria de trocar telefones?
+[20] {P} registrou a Erika no Pokégear!
+[21] Erika: Costumo estar livre nos domingos de manhã.|Ligue por volta desse horário.
+[22,27] Erika: Oh, que pena...
+[23] Erika: Gostaria de trocar telefones?
+[24] Erika: Olá! Que bom ver você aqui.|O que acha de tirar uma foto comigo?
+[25] Erika: Agora, capriche na pose.
+[26] Erika: Muito bem. Ficou ótima!
+[28] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.
+[29] Jasmine: Graças a você, a Amphy está bem.
+[30] Celadon//A Cidade das Cores do Arco-Íris
+[31] Ginásio Pokémon de Celadon//Líder: Erika//A Princesa Amante da Natureza!
+[32] Ache o que você precisa na//Loja de Departamentos de Celadon!
+[33] Condomínio Celadon
+[34] Salão de Jogos de Celadon//Diversão para Todos
+[35] Dicas de Treinador|A Guarda Esp. protege o Pokémon de golpes que reduzem atributos durante a batalha.|Compre seus itens na Loja de Departamentos de Celadon!

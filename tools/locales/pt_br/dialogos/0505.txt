@@ -1,0 +1,4 @@
+[0] Vou contar uma história de arrepiar...
+[1] Pensando bem, ela não dá tanto medo com a luz do dia.|Volte depois que o sol se puser, tá?
+[2] Era uma vez um menininho que ganhou uma Bicicleta nova... Ele quis testá-la na mesma hora...|Estava se divertindo tanto que nem viu que já tinha escurecido...|Ao voltar para casa naquela noite escura feito breu, a Bicicleta de repente foi ficando lenta!|Os pedais ficaram pesados!|A Bicicleta começou a escorregar para trás, como se alguém a puxasse!|Era como se ela fosse amaldiçoada e quisesse arrastá-lo para o além!|...|...|Aaaaaaah!|O menino estava subindo a Ciclovia!|...Tã-dã, tchan!|Por ter ouvido com tanta paciência, você pode levar este item: o Talismã de Feitiço!
+[3] O Talismã de Feitiço aumenta a força dos golpes do tipo Fantasma.|Ele não deixa a Bicicleta lenta, pode ficar sem medo!

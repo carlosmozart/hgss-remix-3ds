@@ -1,0 +1,61 @@
+#! nomes dialogo
+
+[0] 6a546cc583
+Um ladrão invadiu a Usina de Força…\nOnde é que este mundo vai parar?
+
+[1] cd8926fe35
+Acabei de receber notícias de Cerulean.\nParece que há um sujeito suspeito\frondando por lá.\r
+
+[2] feffdbeec0
+Posso contar com a sua ajuda?\rO sujeito suspeito estava perto do\nGinásio de Cerulean…\r
+
+[3] 9d509c6757
+Posso contar com a sua ajuda?\rO sujeito suspeito estava perto do\nGinásio de Cerulean…
+
+[4] 74f155fc2a
+Alguém fugiu com uma peça essencial\ndo gerador.\rSem ela, o gerador novo não serve\npara nada!
+
+[5] e8ddbed8b4
+Esta Usina de Força já\nesteve abandonada.\rNós a pusemos para funcionar de novo,\npara alimentar o Trem Magnético.
+
+[6] 5b8776ff77
+O Gerente da Usina de Força está mais\nà frente.\rMas, desde que estragaram o gerador,\nele anda triste e, às vezes, furioso…\rÀs vezes cai na gargalhada, de puro\ndesespero. Já passamos por cada uma…
+
+[7] 088f6e9ca8
+O Trem Magnético gasta\nmuita eletricidade.\rEle não anda se o gerador novo não\nestiver funcionando.
+
+[8] b0ad582fb2
+Eu coleciono Pokémon.\nVocê tem um DUGTRIO?\rQuer trocar pelo meu MAGNETON?{YESNO 0}
+
+[9] 09edd35b00
+Eba! Consegui um DUGTRIO! Obrigado!
+
+[10] 3672ab1000
+Hã? Isso não é um DUGTRIO.\nQue decepção…
+
+[11] 871043394b
+Não quer trocar? Ahh…
+
+[12] 5559af8da5
+Oi, como vai o meu antigo MAGNETON?
+
+[13] f7f0b412d2
+Gerente: E-e-eu vou explodir\nalguma coisa!\rQuem teria a ousadia de roubar uma peça\ndo gerador?\rPassei tanto tempo consertando!\nSe eu pegar esse sujeito, ele vai ver só\fdo que a minha Carga de Raio é capaz!
+
+[14] 8f3658e5bd
+Gerente: Ah! Isso!\nEssa coisa com você…\rNão é a peça que roubaram do meu\namado gerador?\rVocê achou? Muito obrigado!\rAgora é só… encaixar esta peça aqui…\r
+
+[15] b01dd3cf32
+Gerente: Vrrrrrrum!\rIsso, está funcionando!\nVrrrum, vrrrum!\r
+
+[16] d1c9adbb92
+Gerente: Uá, há, há! Obrigado!\rTome!\nFique com esta MT como recompensa!\r
+
+[17] 64fc4ec0be
+Gerente: A MT57 é a minha Carga\nde Raio!\rEla dispara raios e, às vezes, também\naumenta o Ataque Especial!
+
+[18] 522199459f
+Lemas da equipe:\r1. A eletricidade não é infinita.\n2. Economize sempre que puder.\f3. Cuidem uns dos outros.\f4. É proibido ficar à toa.\f5. Use sapatos com sola de borracha.\f6. O Gerente é incrível.
+
+[19] cae1ffe4a9
+Use a eletricidade com sabedoria\npara uma vida clara e agradável.\fUsina de Força de Kanto

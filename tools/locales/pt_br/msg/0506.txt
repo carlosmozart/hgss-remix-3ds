@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] 1123c1e0ab
+Este elevador é só para a Game Freak.\rEscolha o andar aonde quer ir.{YESNO 0}
+
+[1] 268879b411
+Volte sempre.
+
+[2] 6e60fcd2b6
+Subindo.\r
+
+[3] 0a2159142c
+Descendo.\r
+
+[4] 6769199acb
+Já estamos nesse andar.
+
+[5] dfff7da16d
+Você chegou ao térreo.\r
+
+[6] add8916f18
+Você chegou ao 2º andar: Game Freak.\r
+
+[7] b847dab1e9
+Você chegou ao terraço.\r

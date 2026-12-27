@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 3e01a74d5c
+Olá, olá! Eu sou o Avaliador de\nNomes oficial!\rQuer que eu avalie os apelidos dos\nseus Pokémon?{YESNO 0}
+
+[1] b02b798b3c
+Qual apelido devo avaliar?
+
+[2] d74e1f83ad
+{STRVAR_1 1, 0, 0}, é? É um apelido decente!\rMas que tal eu dar a ele um nome\nmuito melhor? O que acha?{YESNO 0}
+
+[3] eea8b5361f
+Muito bem! Então, qual vai ser o\nnovo apelido?\r
+
+[4] de63a41d0a
+Pronto! De agora em diante, este\nPokémon se chama {STRVAR_1 1, 0, 0}!\rÉ um nome muito melhor que o de antes!\nNão concorda?
+
+[5] a116e13619
+Está bem. Como quiser.\rVolte se mudar de ideia.
+
+[6] dd3a527eac
+Pronto! De agora em diante, este\nPokémon se chama {STRVAR_1 1, 0, 0}!\rParece igual ao de antes?\nImpressão sua!\rEste é melhor. Que sorte a sua!
+
+[7] e7d04d76aa
+Hmm. {STRVAR_1 1, 0, 0}, é?\rEsse é um nome impecável!\rCuide bem de {STRVAR_1 1, 0, 0}!
+
+[8] d11b903345
+Hã… Isso é só um Ovo!

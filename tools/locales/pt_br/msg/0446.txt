@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 0b1481c052
+Também estou criando Pokémon. Eles são\nos meus guarda-costas.
+
+[1] 614f836175
+A tecnologia é incrível!\rAgora dá para trocar Pokémon com o\nexterior como se fosse e-mail.
+
+[2] 72e3e786e0
+Pallet\nUm Começo Branco e Puro
+
+[3] a8a0142e6c
+Casa do Red
+
+[4] 8130912ebc
+Laboratório de Pesquisa Pokémon do Oak
+
+[5] cbe1ce27fe
+Casa do Blue

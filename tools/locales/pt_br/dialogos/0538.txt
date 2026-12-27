@@ -1,0 +1,37 @@
+#! nomes dialogo tela=88
+[0] {V0, 0, 0} entrou no motor.|{V0, 0, 0} está tentando aprender {V6, 1, 0}!|Mas {V0, 0, 0} não pode aprender mais de quatro golpes.|Quer apagar um golpe para dar lugar a {V6, 1, 0}?
+[1] Desistir de aprender o golpe {V6, 1, 0}?
+[2] {V0, 0, 0} não aprendeu {V6, 1, 0}!|{V0, 0, 0} saiu do motor.
+[3] O golpe {V6, 1, 0} será esquecido. Tudo bem?
+[4] 1,{PAUSE 20} 2 e...{PAUSE 20} ...{PAUSE 20} ...{PAUSE 20} Puf!
+[5] {V1, 0, 0} esqueceu como usar {V6, 1, 0}!|E...
+[6] {V1, 0, 0} aprendeu {V6, 1, 0}!
+[7] Qual ROTOM você escolhe?
+[8] Um Ovo não pode entrar em um motor.
+[9] Esse Pokémon não pode entrar em um motor.
+[10] {V0, 0, 0} entrou no motor.
+[11] {V0, 0, 0} saiu do motor.
+[12] Qual ROTOM deve voltar à forma original?
+[13] Oh? Parece que ROTOM quer voltar à forma original.|Quer chamá-lo de volta do motor?
+[14] ~CHAMAR
+[15] ~SIM
+[16] ~NÃO
+[17] Esse ROTOM não entrou em nenhum motor.
+[18] Havia um aparelho aqui. Aquele com o motor de formato estranho.
+[19] ~CANCELAR
+[20] É um forno de micro-ondas. Ele tem um motor de formato estranho.
+[21] É um forno de micro-ondas. Ele tem um motor de formato estranho.|Oh? Parece que ROTOM quer entrar no motor.|Quer deixar?
+[22] ROTOM desistiu, a contragosto, de entrar no motor do micro-ondas...
+[23] É uma geladeira. Ela tem um motor de formato estranho.
+[24] É uma geladeira. Ela tem um motor de formato estranho.|Oh? Parece que ROTOM quer entrar no motor.|Quer deixar?
+[25] ROTOM desistiu, a contragosto, de entrar no motor da geladeira...
+[26] É uma máquina de lavar. Ela tem um motor de formato estranho.
+[27] É uma máquina de lavar. Ela tem um motor de formato estranho.|Oh? Parece que ROTOM quer entrar no motor.|Quer deixar?
+[28] ROTOM desistiu, a contragosto, de entrar no motor da máquina de lavar...
+[29] É um ventilador. Ele tem um motor de formato estranho.
+[30] É um ventilador. Ele tem um motor de formato estranho.|Oh? Parece que ROTOM quer entrar no motor.|Quer deixar?
+[31] ROTOM desistiu, a contragosto, de entrar no motor do ventilador...
+[32] É um cortador de grama. Ele tem um motor de formato estranho.
+[33] É um cortador de grama. Ele tem um motor de formato estranho.|Oh? Parece que ROTOM quer entrar no motor.|Quer deixar?
+[34] ROTOM desistiu, a contragosto, de entrar no motor do cortador de grama...
+[35] Há um caderno misterioso aqui. Não dá para saber de quando ele é.|“Foi por puro acaso que obtive informações sobre o Pokémon ROTOM.|“É notável: ROTOM consegue entrar em motores especiais e se fundir a eles.|“Hoje se sabe que ROTOM pode ficar dentro de um motor por tempo quase indefinido.|“Mas ele sai ao entrar em uma Sala de União ou em um Clube Wi-Fi.|“ROTOM também sai do motor se for deixado na Creche.|“ROTOM também pode esquecer certos golpes ao sair de um motor.|“Este Pokémon exige observação e análise exaustivas.|“Para que todo o mérito seja meu, minha pesquisa sobre ROTOM deve ficar em segredo.|“Vão me venerar como o gênio científico Char...”|O resto do caderno está em branco.

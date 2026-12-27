@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] 73e034fe17
+Hmm? Veio ver o meu neto? O nome dele\né Bill.\rEle está em Johto. Faz alguma coisa com\nPCs, então estou cuidando da casa.\r
+
+[1] d91f40611d
+Ah, o meu neto falou de um Pokémon\nazul e redondo, com folhas crescendo\fna cabeça.\r
+
+[2] 0a4a8c592d
+O Bill me falou de um Pokémon muito leal\na quem o treina. É do tipo Fogo e dizem\fque sabe Rugir muito bem.\r
+
+[3] 77debc7f40
+Você conhece aquele Pokémon de olhos\ngrandes e redondos?\rO que canta uma canção de ninar com\numa voz fofa!\r
+
+[4] ffe67ee5fc
+Você conhece aquele Pokémon\npopularíssimo?\rO Pokémon de corpo amarelo e bochechas\nbem vermelhas…\rEu adoraria ver como ele é antes\nde evoluir.\r
+
+[5] 0e7196d229
+Ouvi dizer que há um Pokémon azul e\nredondo em Johto.\rO Bill me contou que a ponta da cauda\ndele serve de boia.\rA barriga dele é branca. Só a barriga.\nEu adoraria ver como ele é.\r
+
+[6] 80a90fc03d
+O meu neto Bill me falou de um Pokémon\nde língua comprida.\rEle disse que há marcas em forma de\nanel na frente das pernas dele!\r
+
+[7] d91f40611d
+Ah, o meu neto falou de um Pokémon\nazul e redondo, com folhas crescendo\fna cabeça.\r
+
+[8] 12745e66da
+Você conhece um Pokémon do mar que tem\numa esfera vermelha no corpo? Sabe,\faquele em forma de estrela?\rOuvi dizer que ele aparece à noite.\nEu gostaria muito de vê-lo.\r
+
+[9] f8c5a1fc83
+Ouvi falar de um Pokémon fofo que tem\nseis caudas.\rEu adoraria abraçar um Pokémon\nfofo assim.\r
+
+[10] ffe67ee5fc
+Você conhece aquele Pokémon\npopularíssimo?\rO Pokémon de corpo amarelo e bochechas\nbem vermelhas…\rEu adoraria ver como ele é antes\nde evoluir.\r
+
+[11] 0d3ac8b4a7
+Se você tiver esse Pokémon, posso\nvê-lo, por favor?{YESNO 0}
+
+[12] 144d9a3aa3
+Você vai me mostrar? Quanta bondade\na sua!\r
+
+[13] a92bc1c247
+Você não tem? Que pena…
+
+[14] dc723ce29d
+Hm?\rNão é o Pokémon de que me falaram…
+
+[15] 50280c843e
+Uau! O nome desse Pokémon\né {STRVAR_1 0, 0, 0}!\rÉ um Pokémon maravilhoso! Como prova\nda minha gratidão, quero lhe dar isto!\r
+
+[16] c453ad4226
+Venha me visitar de novo.
+
+[17] 68e2e5c211
+Obrigado por me mostrar tantos\nPokémon fofos. Gostei muito.\rQue bom que vivi tantos anos.
+
+[18] a3557a1420
+Há uma máquina empoeirada debaixo do\npano… Ninguém a usa há algum tempo.

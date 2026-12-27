@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 573b6d77e1
+Ao norte de Lavender fica o Túnel\nde Pedra.\rPasse por ele para chegar à Usina\nde Força.
+
+[1] eceacd173e
+Há um programa de rádio que toca música\nde Pokéflauta.\rOh? Ah, o seu rádio precisa de um\nCartão EXPN para sintonizá-lo.
+
+[2] 3c542adaea
+Se a Usina de Força não funciona, o\nTrem Magnético também não anda…\rE a Estação de Rádio também não\nconsegue transmitir…
+
+[3] caed85dd54
+O Diretor da Estação de Rádio estava\ntodo feliz.\rEle disse que voltaram ao ar porque\na Usina de Força está funcionando\fdireitinho de novo.

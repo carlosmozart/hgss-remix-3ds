@@ -1,0 +1,64 @@
+#! nomes dialogo
+
+[0] 890d779599
+Eu sou o Diretor do Jogo!\rCompletar a Pokédex é difícil, mas\nnão desista!\rVocê consegue! É sério!
+
+[1] b7aaaf78e2
+Uau, você conseguiu! Completou a\nPokédex de Johto!\rImpressionante! Estou pasmo!\nVocê merece uma recompensa! É sério!\r
+
+[2] b2167aa3cb
+Uau! Excelente! Você completou a\nPokédex! Parabéns!\rÉ coisa de gênio do século! É sério!\rA Game Freak vai lhe dar um prêmio para\nprovar que é verdade!\r
+
+[3] d7525e4f65
+Aposto que foi um longo caminho até\ncompletar a Pokédex.\rLembre-se: o mais precioso de tudo foi\no tempo que você passou andando por aí\fpara completá-la.\rFalei uma coisa profunda! É sério!
+
+[4] 836fa562af
+Eu sou o Artista Gráfico! Sou um mestre\ndos pixels!
+
+[5] f6f2d83e34
+Eu sou o Programador!\rControlo o mundo dos jogos com a ponta\ndos dedos!
+
+[6] c48c5f0561
+Eu sou o Projetista!\nTenho ótimas ideias!\rO lugar onde você está agora não é\nexceção! Rá, rá, rá!
+
+[7] 4be5936ef5
+Eu sou o Compositor! Faço as músicas.\rSe você juntar as oito Insígnias de\nKanto e me mostrar, vai ganhar uma\fcoisa legal.
+
+[8] 56a441c8d9
+Eu sou o Compositor! Faço as músicas.\rUau, você já juntou todas as Insígnias\nde Kanto! Que ótimo!\rVou lhe dar uma coisa legal por isso.\r
+
+[10] 676f1771e1
+O GB é uma coisa retangular, com tela\nem preto e branco, em que a gente\fjogava os primeiros Pokémon… Ah, não!\fEsse era o Game Boy!\rLigue o Sons do GB e você vai ouvir uns\nsons nostálgicos.\rÉ um aparelho cheio de maravilhas!\nExperimente em vários lugares!\rEm alguns não dá para ouvir as\nmúsicas clássicas…\rMas é a vida!
+
+[11] c3d35f857e
+Acho o Sons do GB incrível!\nAté os lugares construídos há pouco\ftêm músicas clássicas ótimas.\rContemple toda a minha paixão!\r…Eu disse “contemple”?\nO que estou dizendo?\rEnfim, experimente em vários lugares!\rEm alguns não dá para ouvir as\nmúsicas clássicas…\rMas é a vida!
+
+[12] 15ad3f2f51
+Lyra: Oi, {STRVAR_1 3, 0, 0}!\r
+
+[13] 9000849743
+Ethan: Ei, {STRVAR_1 3, 0, 0}!\r
+
+[14] 812ce0c5a4
+Lyra: Adivinhe só!\rAquele Compositor ali me mostrou uma\ncoisa legal.\rÉ uma máquina retrô de alta tecnologia\npara ouvir as músicas do Game Boy!\rEle disse que dá uma a quem juntar\ntodas as Insígnias de Kanto.\rQue tal tentar, {STRVAR_1 3, 0, 0}? Até mais!\r
+
+[15] 9536342a24
+Ethan: Adivinhe só!\rAquele Compositor ali me mostrou uma\ncoisa legal.\rÉ uma máquina retrô de alta tecnologia\npara ouvir as músicas do Game Boy!\rEle disse que dá uma a quem juntar\ntodas as Insígnias de Kanto.\rQue tal tentar, {STRVAR_1 3, 0, 0}? Até mais!\r
+
+[16] 60e8df3fe1
+Game Freak\nSala de Desenvolvimento
+
+[17] 0e6f7b9d8e
+Este elevador vai direto do 1º andar\nao terraço.
+
+[18] 13473958e2
+É o programa do jogo.\rMexer nele pode estragar tudo.\nNão toque!
+
+[19] a4a5c32591
+Há adesivos de Pokémon por toda\na mesa!
+
+[20] 5abaa87538
+Há muitos álbuns de fotos e livros\nsobre mitos!
+
+[21] d58c52701e
+O que você acha?\rEu sou o Presidente daqui.\rEstamos refazendo um jogo antigo, mas\né um baita desafio.\rOs fãs antigos não querem que a gente\nmexa nas boas lembranças deles…\fmas não faz sentido só repetir a mesma\fcoisa, né?\rQueremos fazer algo que traga\nlembranças e, ao mesmo tempo, seja\ftodo novo!\rEstou neste ramo há 20 anos,\nmas criar um jogo é sempre um\fdesafio gratificante!

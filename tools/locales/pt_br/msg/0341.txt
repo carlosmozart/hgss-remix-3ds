@@ -1,0 +1,31 @@
+#! nomes dialogo
+
+[0] a1a01f3f1e
+Lt. Surge: Oh, eba! Você tem o Pokémon\nque eu mais amo: PIKACHU!\rExcelente!\nVou lhe dar o meu telefone!{YESNO 0}
+
+[1] 1c4b8c9a46
+{STRVAR_1 3, 0, 0} registrou o Lt.\nSurge no Pokégear!
+
+[2] c63f533b6e
+Lt. Surge: Me ligue na sexta de manhã!\rPodemos ter uma batalha eletrizante!
+
+[3] 071985560d
+Lt. Surge: Ah, não! Que decepção!
+
+[4] 352ce4a6f4
+Lt. Surge: Ahá! Agora você quer o\nmeu telefone, né?{YESNO 0}
+
+[5] d6351025b9
+Lt. Surge: Oh! Quem diria ver você em\num lugar destes?\rDá para sentir a energia elétrica em\nvolta da Usina de Força.\rQue tal pegar um PIKACHU na Floresta\nViridian e trazer aqui?
+
+[6] 80c558102b
+Um Pokémon grande está encarando\nvocê…!\r
+
+[7] 771bb777ae
+ZAPDOS: Rorrrrrkum!\r
+
+[8] a99d5d09ef
+Usina de Força de Kanto
+
+[9] 7e2683a550
+Túnel de Pedra

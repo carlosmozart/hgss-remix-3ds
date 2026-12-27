@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] ab3a86c26e
+A Usina de Força de Kanto?\rFica perto do fim da Rota 9, a estrada\nque sai daqui para o leste.\rAcho que houve algum acidente por lá.
+
+[1] 1fe057c196
+Você está juntando todos os tipos\nde Pokémon?\rDeve ser um baita desafio, mas também\nparece divertido.
+
+[2] 001afca50d
+O cabo ao norte é um bom lugar\npara namorar.\rAs garotas gostam!\rCá entre nós… a Misty, a Líder do\nGinásio, às vezes fica lá no cabo.\rAcho que não tenho chance!
+
+[3] 7630f20b3b
+SLOWBRO: Yarah?
+
+[4] 381c8c5143
+SLOWBRO está cheio de espírito de luta!
+
+[5] 514dfd57a0
+SLOWBRO e eu formamos uma\ndupla incrível!\rSLOWBRO, me mostre o seu Psíquico!\r…! O Psíquico do SLOWBRO bate forte!
+
+[6] d5008004ae
+Um sujeito suspeito acabou de me\nperguntar como se chega à Usina\fde Força.\rEle disse que é preciso\nmanter “…sigilo”.\rO que será que isso quer dizer?
+
+[7] d85497029b
+Um sujeito suspeito entrou escondido\nno Ginásio! O que será que ele quer com\fa Misty?
+
+[8] 7a4f3efe92
+Vi um cara suspeito, de preto, indo\npara o Cabo.
+
+[9] 841ba68e6f
+Sou muito fã da Misty, do Ginásio\nde Cerulean.
+
+[10] cba5b4a8fc
+Ouvi dizer que há uma caverna aqui com\nPokémon terrivelmente fortes. Foi por\fisso que vim.\r
+
+[11] b7d0715cad
+Ué?\rO meu Achador de Itens está reagindo…
+
+[12] 595fc06bc0
+Esta é… a famosa Caverna Cerulean!\rPokémon terrivelmente fortes vivem\naqui. Só quem derrotou os oito Líderes\fde Ginásio de Kanto pode desafiá-la.
+
+[13] 5a379a21f1
+Cerulean\nA Cidade da Lagoa Florida
+
+[14] 25bbdb50de
+Ginásio Pokémon de Cerulean\nLíder: Misty\rA Sereia Moleca
+
+[15] 6d8117ae85
+A Loja que Lançou a Moda das Bicicletas\rLoja de Bicicletas de Cerulean\nMatriz
+
+[16] 59b458e967
+Há um aviso aqui…\rVamos acabar com os roubos e deixar a\ncidade mais amiga e alegre!\fPolícia de Cerulean
+
+[17] 76d382a1c8
+Rota 24 à frente\nCabo Cerulean a leste
+
+[18] 85ddd397d1
+Está trancada…

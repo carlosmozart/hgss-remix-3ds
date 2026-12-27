@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 5ad9d58e0a
+Para batalhar, prefiro mil vezes usar\nos Pokémon que venho criando, mesmo\rque sejam mais fracos que\nalguns recém-capturados.
+
+[1] a8e62e8116
+O Trem Magnético passa dos 550 km/h.\nEle vai de Kanto a Johto em quase nada\fde tempo.\rFicou bem mais fácil ir a Johto.

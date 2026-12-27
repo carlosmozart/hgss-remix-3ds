@@ -1,0 +1,18 @@
+[0] Que problema!|A máquina da Usina de Força quebrou, e não estamos recebendo eletricidade!|Não sei quanto tempo vai levar até o Trem Magnético voltar a andar.
+[1] Graças a quem fez a Usina de Força funcionar, o Trem Magnético voltou!|Os passageiros precisam passar pela catraca para a verificação automática...
+[2] ...Bip!|Sinto muito, mas é preciso ter um Passe do Trem Magnético para embarcar...
+[3] Os passageiros precisam passar pela catraca para a verificação automática...
+[4] Plim... fuip! Aqui está o seu Passe de volta.|Este trem vai partir para a Cidade de Goldenrod.
+[5,7] Aproveite esta viagem atraente e magnética!
+[6] Chegamos a Saffron! Saffron! A sílaba forte é o “Sa”!
+[8] O Trem Magnético é um trem supermoderno que usa eletricidade e ímãs para atingir velocidades incríveis.|Mas, sem eletricidade, ele é só uma caixa de ferro.
+[9] Ufa...|Quantas vezes já fui e voltei entre Kanto e Johto?
+[10] Antes de construírem a estação do Trem Magnético, havia uma casa aqui.|Uma menina chamada de Imitadora morava nela.
+[11] Oi. Você tem um Passe do Trem Magnético?|Eu tenho.|Todo mundo em Saffron que anda no Trem Magnético tem um Passe.
+[12] Lt. Surge: Oh! Nunca esperei ver você em um lugar destes! Que coincidência!|Sinto uma grande energia elétrica em volta da estação do Trem Magnético!|Você tinha um PIKACHU, não tinha? Que tal trocar pelo meu PIKACHU francês?
+[13] Lt. Surge: O meu PIKACHU pelo seu PIKACHU, o que acha?
+[14] Lt. Surge: Uau! Eletrizante! Vamos trocar agora!
+[15] Lt. Surge: Que choque! Quero dividir com você o que sinto pelo PIKACHU!|Estou aqui quando quiser, é só trazer um PIKACHU, tá?
+[16] Lt. Surge: É isso! Estou nas nuvens! A gente se vê por aí. Tchau!
+[17] Lt. Surge: O quê? Não é esse o Pokémon!|Não troco o meu PIKACHU por nada que não seja um PIKACHU.
+[18] Pedimos que mantenha os seus Pokémon comportados ou nas Poké Bolas, para que não lambam o rosto dos outros passageiros. Obrigado.

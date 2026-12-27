@@ -1,0 +1,21 @@
+[0] Liga Pokémon//Entrada da Estrada da Vitória
+[1] Parece que CELEBI fez você viajar no tempo... para o passado!
+[2] {P}: Você me disse... que era o número um do mundo!|Vai desistir?|O que você vai fazer agora?
+[3] {P}: Número um em quê?|Juntar tanta gente só para ser derrotado por uma simples criança!
+[4] {P}: Eu não entendo você!|Nada do que você diz faz sentido!
+[5] {P}: Eu não quero entender você!|Nunca vou ser como você.|Um covarde quando está sozinho e um tirano na frente de outros covardes!|Eu vou ser forte!|Vou ser um homem mais forte, e completamente sozinho!
+[6] {SIZE 200}Sozinho!{SIZE 100}
+[7] {P}: ...O que está olhando?
+[8] ..................|É preciso reconhecer a derrota antes de seguir em frente...|Vou seguir sozinho... por enquanto...|Para um dia formar uma organização mais forte!
+[9] É juntando o potencial de muitos que se cria um poder enorme... Uma organização é isso...|Essa é a força de uma organização!|Eu falhei... em aproveitar ao máximo o potencial dos meus subordinados...!|Mas um dia você vai ver a minha volta e a da minha {COLOR 1}Equipe Rocket{COLOR 0}!
+[10] .................. Um dia, você vai entender.
+[11] Ethan: Onde a gente está...?
+[12] Lyra: Onde a gente está...?
+[13] Ethan: A Floresta Ilex sumiu!|...Não, não é isso. Parece que a gente foi parar em outro lugar...?
+[14] Lyra: A Floresta Ilex sumiu!|...Não, não é isso. Parece que a gente foi parar em outro lugar...?
+[15,16] {P}, tem alguma coisa estranha!|Ouvi o rádio falar de uma data de três anos atrás!
+[17,18] Aquele ali... é mesmo... CELEBI?|Isso explica tudo! Só pode ter sido CELEBI!|O meu avô me contou que CELEBI viaja pelo tempo com um poder místico chamado {COLOR 1}Viagem no Tempo{COLOR 0}!|CELEBI deve ter levado a gente de volta no tempo! De verdade!
+[19,20] {P}, tem mais alguém aqui além da gente! Vamos descobrir quem é!
+[21] Ethan: Quem ele pensa que é? Não precisava disso!|Mas do que eles estavam falando? A volta da {COLOR 1}Equipe Rocket{COLOR 0}...?|Dizem que uma criança expulsou a Equipe Rocket da região de Kanto há três anos.|Então a gente voltou mesmo três anos!
+[22] Lyra: Quem ele pensa que é? Não precisava disso!|Mas do que eles estavam falando? A volta da {COLOR 1}Equipe Rocket{COLOR 0}...?|Dizem que uma criança expulsou a Equipe Rocket da região de Kanto há três anos.|Então a gente voltou mesmo três anos!
+[23,24] Ah, não! Está acontecendo de novo...!|É a {COLOR 1}Viagem no Tempo{COLOR 0} de CELEBI!

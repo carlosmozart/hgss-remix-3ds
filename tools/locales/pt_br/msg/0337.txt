@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 3fa8560c50
+Soube do acidente na Usina de Força?\rEla fica a leste, perto da Cidade\nde Lavender.
+
+[1] 6a84fa49ba
+Levo a sério o meu trabalho de guarda.\nEi! Você tem uma Pokédex. Certo.\fPode passar.

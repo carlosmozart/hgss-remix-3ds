@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] b2b5978d90
+Erika: Olá… Que tempo lindo, não acha?\rEstá tão agradável…\nReceio acabar cochilando…\rMeu nome é Erika. Sou a Líder do Ginásio\nde Celadon.\r…Oh? Você veio de Johto? Que bom…\rOh. Perdão, não percebi que você queria\nme desafiar.\rEu sei.\rTenho praticado não só arranjos de\nflores, mas também batalhas Pokémon.\rNão vou perder.\r
+
+[1] 486d0ecc51
+Erika: Oh! Admito a derrota…\rA sua força é notável… Vou lhe dar a\nInsígnia do Arco-Íris…\r
+
+[2] 60fc2d9f07
+{STRVAR_1 3, 0, 0} recebeu a Insígnia\ndo Arco-Íris.
+
+[3] b257d3abce
+Erika: Foi uma disputa encantadora.\nFiquei inspirada.\rPor favor, aceite esta MT19 como\nlembrança especial.\rÉ Gigadreno. Um golpe maravilhoso, que\ncura o seu Pokémon com metade do dano\fque causa.\rÉ mesmo um golpe apavorante.\r
+
+[4] ab6d8ab19f
+Erika: A derrota deixa um\ngosto amargo…\rMas saber que há gente tão forte me\nanima a melhorar…
+
+[5] 8238d66eff
+Ginásio Pokémon de Celadon
+
+[6] 94558dd966
+Ginásio Pokémon de Celadon\rLíder: Erika\nQuem já venceu: {STRVAR_1 3, 0, 0}

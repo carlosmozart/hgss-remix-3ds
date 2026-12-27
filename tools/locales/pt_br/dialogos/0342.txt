@@ -1,0 +1,4 @@
+[0] Um Centro Pokémon perto de uma caverna? Que beleza.
+[1] Da última vez que passei pela Usina de Força, ouvi alguém gritar: “Ah, não, deve ser um ladrão!”|Acho que era a voz do Gerente.
+[2] Ouvi dizer que a Equipe Rocket voltou em Johto, mas se desfez logo em seguida.|Eu não sabia de nada disso.
+[3] Daqui não dá para ver, mas há uma Usina de Força ao sul deste Centro Pokémon!

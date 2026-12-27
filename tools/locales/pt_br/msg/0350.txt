@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 9dc10789a9
+Dicas de Treinador\rOlhe! Bem ali, do lado leste do poste.
+
+[1] a7012486b9
+Rota 13\nPonte do Silêncio ao norte
+
+[2] 8eb721cecf
+Lavender ao norte\nFuchsia a oeste

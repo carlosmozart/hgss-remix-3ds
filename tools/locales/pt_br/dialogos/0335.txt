@@ -1,0 +1,2 @@
+[0] Boas-vindas à Cidade de Saffron, o lar do Trem Magnético!|...É o que eu diria normalmente, mas o Trem Magnético está parado.|Ele está sem eletricidade porque há algo errado na Usina de Força.
+[1] O Trem Magnético é o que há de mais famoso em Saffron.

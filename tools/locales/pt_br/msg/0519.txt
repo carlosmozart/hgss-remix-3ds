@@ -1,0 +1,67 @@
+#! nomes dialogo
+
+[0] 8fb511f308
+Quem é você?\rMeu nome é Blue. Já fui o Campeão\nde Kanto.\rFoi por pouco tempo, por causa do Red…\nEnfim, dê uma boa olhada em volta…\r
+
+[1] 5035a81d98
+Blue: Um vulcão entra em erupção e,\nassim, sem mais nem menos, uma cidade\finteira some.\rA gente pode passar a vida ganhando e\nperdendo batalhas Pokémon, mas basta\fa natureza se mexer um pouquinho para\facabar com tudo em um segundo…\rÉ assim que é… Mas, enfim, eu continuo\ntreinando Pokémon.\rSe vejo alguém forte, me dá vontade\nde batalhar.\r
+
+[2] 5dd5221336
+Se quer batalhar comigo… para valer,\nvenha ao Ginásio de Viridian.\r
+
+[3] ed948ba6f9
+Vou estar esperando!\r
+
+[4] 8f15064fa9
+Se quer batalhar comigo… para valer,\nme mostre quantas Insígnias de Kanto\fvocê tem.\r… {STRVAR_1 50, 0, 0}…\rAinda é cedo para você me enfrentar…
+
+[5] 94f3d30b20
+Blue: Você é demais! Derrotou o Red!?\nQue incrível!\rVamos tirar uma foto!{YESNO 0}
+
+[6] 8d73cb904a
+Blue: É isso aí!\r
+
+[7] 38b4766148
+Blue: Valeu pela bela foto!
+
+[8] 0feb8506fc
+Blue: Ah, bom…
+
+[9] e06d00392f
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.
+
+[10] b24b593cd7
+Blaine: Não vou desistir até o dia em\nque reconstruir o Ginásio de Cinnabar!\rQue tal trocarmos telefones?{YESNO 0}
+
+[11] f78f720fc7
+{STRVAR_1 3, 0, 0} registrou o Blaine\nno Pokégear!
+
+[12] e811b68aae
+Blaine: Hmmm… Dá para batalharmos nas\nnoites de terça!
+
+[13] 76ba10dbf6
+Blaine: Oh… que decepção!
+
+[14] 01fa764329
+Blaine: Vamos trocar telefones?{YESNO 0}
+
+[15] eba5183659
+Blaine: Oh, é você! Ei, quer tirar\numa foto comigo bem aqui?{YESNO 0}
+
+[16] 4c1489ea2d
+Blaine: Isso, fique ao meu lado!\r
+
+[17] e142993e51
+Blaine: Oh, é uma bela foto!
+
+[18] 049a262efb
+Blaine: Nããão!
+
+[19] af3e64f19e
+Seu Álbum de Fotos está cheio.\rApague algumas fotos pelo PC.
+
+[20] 65541b78b1
+Há um aviso aqui…\rO Ginásio de Cinnabar se mudou para as\nIlhas Seafoam.\fBlaine
+
+[21] 133bb1b0f3
+Ilha Cinnabar\nA Cidade Devastada do Passado

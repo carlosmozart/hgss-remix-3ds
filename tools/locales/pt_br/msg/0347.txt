@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 91fb30c3a1
+Olá! De passagem?\rJá viu a Caverna DIGLETT? Normalmente,\ndá para ir por ela até a Rota 2, mas há\fum SNORLAX dormindo na entrada. Alguém\fprecisa acordá-lo!
+
+[1] bf578b6fe7
+Olá! De passagem?\rJá foi à Caverna DIGLETT? Agora que o\nSNORLAX dorminhoco se foi, dá para ir\fpor ela até a Rota 2!

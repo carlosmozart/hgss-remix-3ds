@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 1a9b2f8fb0
+Rota 26\nPortão de Recepção da Liga Pokémon
+
+[1] 2321a71431
+Estrada da Vitória ao norte\nRota 27 ao sul

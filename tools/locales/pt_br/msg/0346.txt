@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 60631f2b29
+Rota 11\nCaverna DIGLETT a oeste
+
+[1] 376070eba5
+Caverna DIGLETT
+
+[2] 6ea4d9f2ed
+Há um Pokémon grande dormindo em paz.\nEle parece tão contente!
+
+[3] 0e8e9c8417
+…!\rSNORLAX arregalou os olhos!\r

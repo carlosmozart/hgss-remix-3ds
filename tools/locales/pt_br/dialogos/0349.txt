@@ -1,0 +1,4 @@
+[0] Eu sou o irmão mais novo do Guru da Pesca.|Parece que você gosta de pescar. Acertei ou acertei? Dizem que tenho olho bom!
+[1] Isso, isso. Como eu pensava!|Tome, já que você gosta de pescar! É uma Supervara.
+[2] Tente pescar onde houver água.|Lembre-se: cada Vara pega Pokémon diferentes.
+[3] Hã? Meus próprios olhos me enganaram?

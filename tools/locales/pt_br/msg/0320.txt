@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 2f1bc76865
+Rota 2\nPewter ao norte

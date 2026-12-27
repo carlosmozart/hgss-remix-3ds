@@ -1,0 +1,52 @@
+#! nomes dialogo
+
+[0] 586f15d24e
+{STRVAR_1 3, 0, 0}: Oi! Você gosta de Pokémon?\r{STRVAR_1 3, 0, 0}: Hã, não, eu é\nque perguntei.\r{STRVAR_1 3, 0, 0}: Hein? Que gente estranha!\r
+
+[1] e9d8bcb05a
+{STRVAR_1 3, 0, 0}: Oi. Você deve gostar\nde Pokémon.\r{STRVAR_1 3, 0, 0}: Não, eu não. Eu perguntei\na você.\r{STRVAR_1 3, 0, 0}: Como é?\nQue gente esquisita!\r
+
+[2] e1d8b2932a
+Imitadora: Hmm? Parar de imitar? Mas é\no meu passatempo favorito!\r
+
+[3] 197d8b93e3
+{STRVAR_1 3, 0, 0}: Oi! Ouvi dizer que você\nperdeu o seu querido Pokéboneco.\r{STRVAR_1 3, 0, 0}: Se eu achar, você me dá um\nPasse do Trem Magnético?\r{STRVAR_1 3, 0, 0}: Vou procurar para você.\r{STRVAR_1 3, 0, 0}: Acha que perdeu quando foi\nà Cidade de Vermilion?\r
+
+[4] 197d8b93e3
+{STRVAR_1 3, 0, 0}: Oi! Ouvi dizer que você\nperdeu o seu querido Pokéboneco.\r{STRVAR_1 3, 0, 0}: Se eu achar, você me dá um\nPasse do Trem Magnético?\r{STRVAR_1 3, 0, 0}: Vou procurar para você.\r{STRVAR_1 3, 0, 0}: Acha que perdeu quando foi\nà Cidade de Vermilion?\r
+
+[5] a3e3d3b7f4
+Imitadora: Como é?\rNão sou eu que decido o que você\nvai fazer?\rMas estou tão preocupada…\nE se alguém achar?\r
+
+[6] da5d64ccbf
+Imitadora: Eba! É o meu Pokéboneco\nde CLEFAIRY!\rEstá vendo o rasgo na costura do braço\ndireito? É a prova!\rTá bom. Vou lhe dar este Passe do Trem\nMagnético, como prometi!\r
+
+[8] 584db5696f
+Imitadora: É só mostrar na catraca\npara entrar no Trem Magnético.\rO homem da ferrovia me deu isso quando\nderrubaram a nossa casa antiga para\ffazer a estação.
+
+[9] 176ec69bc1
+{STRVAR_1 3, 0, 0}: Oi! Adorei o Passe do\nTrem Magnético!\r{STRVAR_1 3, 0, 0}: Como é?\r{STRVAR_1 3, 0, 0}: É tão divertido assim imitar\ntudo o que eu faço?\r
+
+[10] 176ec69bc1
+{STRVAR_1 3, 0, 0}: Oi! Adorei o Passe do\nTrem Magnético!\r{STRVAR_1 3, 0, 0}: Como é?\r{STRVAR_1 3, 0, 0}: É tão divertido assim imitar\ntudo o que eu faço?\r
+
+[11] 231d60cba6
+Imitadora: Pode apostar! É um barato!\r
+
+[12] ba8b91f5c0
+Este Pokéboneco é igualzinho ao\nde verdade…\rAi! Ele se mexeu!\nÉ um BANETTE de verdade!
+
+[13] 3d63c2e533
+BANETTE: Hi, hi!
+
+[14] 482580672d
+É um Pokéboneco que parece uma flor… É\num Pokéboneco de CHERRIM!
+
+[15] dbc706d35d
+É um Pokéboneco que parece um nariz… É\num Pokéboneco de NOSEPASS!
+
+[16] a8ee8d62fa
+É um CLEFAIRY! Hã?\rAh, é. É um Pokéboneco de CLEFAIRY.
+
+[17] deaea41f8f
+É um Pokéboneco de CLEFAIRY.\rHá um rasgo na costura do\nbraço direito.

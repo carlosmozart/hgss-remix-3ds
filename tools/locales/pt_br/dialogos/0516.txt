@@ -1,0 +1,42 @@
+[0,1] Boas-vindas ao Pal Park!|É aqui que Treinadores de primeira, para quem a Zona de Safári é pouco, vêm mostrar as suas técnicas de captura.|...Oh?|Será que... Ah, é você, {P}!|Meu pai me falou de você! Dizem que você tem um talento e tanto!|Seria uma honra se participasse do nosso Show de Captura.
+[2,13] Isso! Você aceitou participar! Não vamos perder tempo!|Vou explicar como funciona o Pal Park. O que quer saber?
+[3] No Pal Park, você captura seis Pokémon enquanto marcamos o tempo.|Para o desafio, você recebe seis Poké Bolas especiais.|Quem participa precisa trazer os seis Pokémon que serão capturados.|Se não trouxer os seis Pokémon, não pode participar do Show de Captura.|...Quer saber mais alguma coisa?
+[4] No começo do Show de Captura, você recebe seis Bolas do Park.|Use as Bolas do Park para capturar os seis Pokémon que você trouxe.|...Quer saber mais alguma coisa?
+[5] Insira um jogo Pokémon Ruby, Sapphire, Emerald, FireRed ou LeafGreen de Game Boy Advance na entrada de Game Pak.|Seis dos Pokémon capturados nele podem migrar do Game Pak para o cartão de DS, se você ligar o DS e escolher “MIGRAR DO...”.|Atenção: não é possível inserir um Game Pak de GBA em um Nintendo DSi para migrar.|...Quer saber mais alguma coisa?
+[6] Quer participar de um Show de Captura agora?
+[7] Ahh, que pena.|Bom, é só me chamar de novo se quiser participar.
+[8,9] Olá, {P}!|Veio participar de um Show de Captura?
+[10,11] Certo, aqui estão as suas Bolas do Park!|{P} recebeu seis Bolas do Park.|O recorde atual é de {V3, 1, 0}, com {V53, 2, 0} pontos.|Então, pode ir, {P}.|Deslumbre a gente com uma captura de mestre!
+[12] Opa, espere. Você não tem Pokémon suficientes para um Show de Captura.|É preciso trazer seis Pokémon para participar.|Faça alguns Pokémon migrarem de Hoenn ou de outra região!
+[14] Que pena que você teve que desistir. Vou recolher as Bolas do Park que sobraram.|Da próxima vez, fique até capturar os seis Pokémon.
+[15] Oh, as suas Caixas do PC estão cheias. Não cabem mais seis Pokémon.|Mesmo que os capture, você não vai poder ficar com eles.|Abra espaço em uma Caixa do PC e volte para o seu Show de Captura.
+[16] Parabéns! Os seis Pokémon foram capturados!|O público adorou o seu Show de Captura.|Muito bem, vamos à tão esperada pontuação deste show!|... ...|Pontos de Captura: {V53, 0, 0}!|Pontos de Tempo: {V53, 1, 0}!|Pontos de Tipo: {V53, 2, 0}!|O total é...|... ...|{V53, 3, 0} pontos!
+[17] Uau! É um recorde fora de série! Meus parabéns!
+[18] Bom! É um recorde decente. Mandou bem!
+[19] Quer colocar todos os Pokémon capturados nas Caixas do PC?
+[20] Pronto! Os seus Pokémon estão nas Caixas.|Agora você precisa salvar o jogo.
+[21] Oh, então pode ser divertido tentar capturar os seis de novo, para fazer mais pontos.|Se quiser outro Show de Captura, é só nos procurar!
+[22] Se quiser outro Show de Captura, venha nos ver de novo!
+[23] É hora do seu prêmio! Aqui está!
+[24] Quer fazer outro Show de Captura com os mesmos Pokémon?
+[25] O recorde atual é de {V3, 1, 0}, com {V53, 2, 0} pontos. Será que você supera?
+[26] Oh! Você passou de 2.000 pontos! Então, merece isto!
+[27] Continue tentando fazer mais pontos!
+[28] Oh! Você passou de 2.500 pontos! Então, merece isto!
+[29] Oh! Você passou de 3.000 pontos! Então, merece isto!
+[30] Oh! Você fez 3.500 pontos! Então, merece isto!
+[31] É um recorde inacreditável! Estou sem palavras!
+[32] Sua Bolsa está cheia. Volte mais tarde.
+[33] Já ouvi gente reclamar que os Pokémon raros demoram mais a aparecer.|Será que é mais fácil começar pelos comuns?
+[34] Oh, eu? Não, eu nunca capturo Pokémon. Mas adoro os Shows de Captura.|Gosto principalmente de ver os Pokémon de Johto e de Hoenn.|As regiões aonde nunca fui são tão misteriosas.
+[35] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Preciso coroar você com esta... Coroa.|Ah, antes que entenda errado, é um Acessório para Pokémon.
+[36] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Não posso deixar de lhe dar esta Tiara.|Ah, antes que entenda errado, é um Acessório para Pokémon.
+[37] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Gostaria que ficasse com este Cenário, “Fundo do Mar”.|Use-o quando for enfeitar os seus Pokémon com Acessórios.
+[38] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Gostaria que ficasse com este Cenário, “Subterrâneo”.|Use-o quando for enfeitar os seus Pokémon com Acessórios.
+[39] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Gostaria que ficasse com este Cenário, “Céu”.|Use-o quando for enfeitar os seus Pokémon com Acessórios.
+[40] Além do Pokéathlon e da Zona de Safári, ainda há a Fronteira de Batalha e o Pal Park...|As outras pessoas trabalham tanto... Que sonho... Esta região faz o meu coração palpitar.
+[41] Vim ver o Show de Captura de {P}...|Uau, {P}! Você existe mesmo?
+[42] Oi, {P}! O seu Show de Captura foi demais! Quero ser como você quando crescer!
+[43] {P}, sempre há uma próxima vez!
+[44] Meu filho é muito seu fã, {P}. Você tem... tanta fama assim?
+[45] Se quer ver Pokémon raros, nada como os Shows de Captura do Pal Park!

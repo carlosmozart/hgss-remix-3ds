@@ -1,0 +1,9 @@
+[0] O Navio Rápido S.S. Aqua está a caminho da Cidade de Vermilion.|Avisaremos quando chegarmos.
+[1] O Navio Rápido S.S. Aqua está a caminho da Cidade de Olivine.|Avisaremos quando chegarmos.
+[2,3] O Navio Rápido S.S. Aqua chegou à Cidade de Vermilion.
+[4] Hã? Já chegamos à Cidade de Vermilion.
+[5,6] O Navio Rápido S.S. Aqua chegou à Cidade de Olivine.
+[7] Opa! Desculpe. Eu estava com pressa!|A minha neta sumiu!|Ela é só uma garotinha. Se você a vir, me avise, por favor!
+[8] Esta é a sua cabine.|Se os seus Pokémon estiverem feridos, tire um cochilo na cama. Isso vai curá-los.
+[9] Esta é a sua cabine.|Você pode curar os seus Pokémon tirando um cochilo na cama.|O navio vai chegar enquanto você dorme.
+[10] A maioria dos passageiros treina Pokémon.|Estão todos doidos para batalhar nas cabines.

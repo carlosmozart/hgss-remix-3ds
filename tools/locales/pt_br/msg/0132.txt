@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] cabf21cf5b
+Bugsy: Vim a Kanto procurar Pokémon\ndo tipo Inseto, para ficar mais forte\fcom eles!\rEi, que tal trocarmos telefones?{YESNO 0}
+
+[1] 59b632cbe5
+{STRVAR_1 3, 0, 0} registrou o Bugsy\nno Pokégear!
+
+[2] 961cf2ed3e
+Bugsy: Podemos batalhar nas quintas,\nna hora do almoço! Me ligue!
+
+[3] d890ab633f
+Bugsy: Ah, bom… Tudo bem…
+
+[4] 79fc58575a
+Bugsy: Pode me dar o seu telefone?{YESNO 0}

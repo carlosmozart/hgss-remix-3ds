@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[0] f52f2884c8
+Daisy: Oi! Meu irmão mais novo é o Líder\ndo Ginásio da Cidade de Viridian.\rMas ele vive saindo da cidade, e isso\natrapalha quem quer desafiá-lo.
+
+[1] 3e963195cf
+Daisy: Oi! Chegou em boa hora.\nEu ia tomar um chá.\rQuer me acompanhar?\rOh, parece que os seus Pokémon estão\num pouco sujinhos.\rCuidar do pelo ajuda a deixá-los mais\nbonitos e amigáveis.\rQuer que eu cuide de um deles?{YESNO 0}
+
+[2] d3b72765ae
+Daisy: De qual eu devo cuidar?\r
+
+[3] 57dcbdb09b
+{STRVAR_1 0, 0, 0} parece contente.
+
+[4] 982a5954aa
+Daisy: Pronto! Acabei.\rViu? Não ficou bonito? É um Pokémon\ntão fofo.
+
+[5] ca19522630
+Daisy: Sempre tomo chá a esta hora.\nVenha me acompanhar.
+
+[6] ab2c3a2d44
+Daisy: Não quer que eu cuide de nenhum?\nTudo bem, vamos só tomar chá.
+
+[7] 65ea05bb2c
+Daisy: Oh, desculpe. Não dá mesmo para\ncuidar de um Ovo.
+
+[8] 45426bf923
+Daisy: Você gosta mesmo de cuidar dos\nPokémon! Ei! Quer o telefone do meu\firmão mais novo?\rEle é o Líder do Ginásio da Cidade de\nViridian. Você já o desafiou?\rQuer registrá-lo?{YESNO 0}
+
+[9] db56ffec8a
+{STRVAR_1 3, 0, 0} registrou o Blue\nno Pokégear!
+
+[10] 3278eed5fb
+Daisy: Ligue para ele quando\ntiver vontade.\rEle às vezes é convencido demais, mas\ntambém precisa de companhia.\rEle disse que nunca tem planos nas\nnoites de domingo… Hi, hi!
+
+[11] 3e1e103df0
+Daisy: Sério? Não quer? Entendo…\nQue decepção.
+
+[12] 14ec3884eb
+Daisy: Quer registrar o telefone do\nmeu irmão mais novo?{YESNO 0}

@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 0b2f317a4b
+Monte Prata

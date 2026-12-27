@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 566ad45a69
+Ao longo de muitos anos, os DIGLETT\ncavaram um túnel enorme. Ele vai até\fuma cidade distante.

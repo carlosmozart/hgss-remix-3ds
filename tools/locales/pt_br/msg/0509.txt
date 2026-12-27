@@ -1,0 +1,109 @@
+#! nomes dialogo tela=112
+
+[0] 0f3b4d4fe6
+Eu queria o PORYGON, mas faltaram\n100 Fichas…
+
+[1] 20e9ae71a9
+Ufa…\rPreciso ficar calmo e controlado…\rNão posso perder a cabeça. Se eu\npassar o tempo todo jogando aqui, vai\fdar problema em casa.
+
+[2] 79bb38f0ce
+Eu despertei e percebi o meu potencial!\rE que potencial despertou em mim? Quer\nsaber qual é o meu poder oculto?\rÉ um poder que me deixa ver o Poder\nOculto dos Pokémon.\rEu sei de que tipo o golpe vai ser\nquando eles o aprenderem.\rE aí, quer que eu use o meu\npoder oculto?\rVou dizer de que tipo será o Poder\nOculto do seu Pokémon.{YESNO 0}
+
+[3] a88ecd6045
+Vou dizer de que tipo será o Poder\nOculto do seu Pokémon.\rÉ o meu próprio poder oculto que me\ndeixa fazer isso.{YESNO 0}
+
+[4] 86a04611a7
+Se este Pokémon aprendesse\nPoder Oculto, o golpe seria do\ftipo {STRVAR_1 15, 0, 0}.
+
+[5] 0f44f04b94
+O Poder Oculto deste Pokémon é do\ntipo {STRVAR_1 15, 0, 0}.
+
+[6] 3d55b2b041
+Se quiser saber, é só pedir, e eu ativo\no meu poder oculto.
+
+[7] 1679b123c6
+Um golpe que um Ovo possa aprender?!\nIsso é totalmente impossível.
+
+[8] 5a000f1591
+Ah, não. Este Pokémon nem consegue\naprender o golpe Poder Oculto.
+
+[9] ff9032a253
+Boas-vindas!\rTrocamos as suas Fichas por\nprêmios fabulosos!{YESNO 0}
+
+[10] de3bf80046
+Certo. Junte Fichas e volte sempre!
+
+[11] 514211ad61
+Sinto muito! Você precisa de\nmais Fichas.{YESNO 0}
+
+[12] 2cd30d89e6
+Quer trocar as Fichas\npor {STRVAR_1 8, 0, 0}?{YESNO 0}
+
+[13] 995b9a116c
+Aqui está!\r
+
+[14] 11ca056b6b
+Sinto muito. Você não pode levar mais.\r
+
+[15] e5e4d5e369
+Sua equipe está completa! Abra espaço\nantes de voltar.
+
+[16] 47c0bd2b45
+Quer trocar as Fichas\npor {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[17] 32a841e423
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 0, 1, 0}!{YESNO 0}
+
+[18] 2606dc2eb5
+Boas-vindas!\rTrocamos as suas Fichas por\nprêmios fabulosos!{YESNO 0}
+
+[19] 1a293c9234
+Você guardou {STRVAR_1 8, 0, 0} no\nbolso {STRVAR_1 18, 1, 0}!{YESNO 0}
+
+[20] 1507c40f04
+SAIR
+
+[21] 1f05318e4a
+MÁQUINA TÉCNICA
+
+[22] b081382a4d
+ITENS PARA SEGURAR
+
+[23] ea613fb5a3
+Resistência\n2.000 Fichas
+
+[24] 739e559272
+Time Duplo\n4.000 Fichas
+
+[25] 573d19455e
+Poder Oculto\n6.000 Fichas
+
+[26] 44f0b98757
+Psíquico\n10.000 Fichas
+
+[27] 73212eb8a8
+Girobola\n10.000 Fichas
+
+[28] dc76be2225
+Gigaimpacto\n15.000 Fichas
+
+[29] b1ed047499
+Lenço de Seda\n1.000 Fichas
+
+[30] bd67c5b642
+Lente Ampla\n1.000 Fichas
+
+[31] 0eec80c8f6
+Lente de Zoom\n1.000 Fichas
+
+[32] 00110bb8d8
+Metrônomo\n1.000 Fichas
+
+[33] 2e499cd439
+MR. MIME{CURSOR_X 90}3.333 Fichas
+
+[34] 9a3c1f2d02
+EEVEE{CURSOR_X 90}6.666 Fichas
+
+[35] a9b7c5ac4e
+PORYGON{CURSOR_X 90}9.999 Fichas

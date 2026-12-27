@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] c5f8719540
+Muitas cidades de Johto têm uma longa\nhistória. Eu adoraria visitar!

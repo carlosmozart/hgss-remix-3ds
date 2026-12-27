@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[0] 3aa8d67d6a
+Eu sou o Senhor Jogo!\rMeu coração bate forte quando alguém\nse diverte com o meu jogo de Fichas!\rÉ para isso que eu vivo! Você parece\numa ótima companhia!\rPor que não joga o meu jogo de\nFichas? Se juntar muitas Fichas,\fpode ganhar prêmios fabulosos.{YESNO 0}
+
+[3] 3723a27bfc
+Muito bem! Aqui está a sua Sacola\nde Moedas!\r
+
+[4] 322322e7d2
+Mostre como você joga e faça o meu\ncoração bater forte!\r
+
+[5] ae06e99b88
+Quando você joga o meu jogo de Fichas,\no seu coração e o meu batem forte\fjuntos, sabia?
+
+[6] ef99281c63
+Eu sou o Senhor Jogo!\rMeu coração bate forte quando alguém\nse diverte com o meu jogo de Fichas!\rÉ para isso que eu vivo! Vamos, jogue!\nFaça o meu coração bater forte!
+
+[7] eba1c0e487
+Vamos, jogue o meu jogo de Fichas! Faça\no meu coração bater forte!
+
+[8] 925a0ed714
+Que emoção! Nada como assistir a um\njogo de Fichas!\rAh! Eu quase ia esquecendo!\rVocê pode trocar as Fichas por prêmios\nno prédio ao lado.
+
+[9] 0c20ef4e57
+Você voltou para jogar o meu jogo\nde Fichas?
+
+[10] 5ee1697068
+Parece que é preciso ter uma Sacola de\nMoedas para jogar…\r
+
+[11] 5732a4ded7
+Senhor Jogo: Arrá! Você deve ter vindo\njogar o meu jogo de Fichas!\rVenha cá, e eu lhe dou uma Sacola\nde Moedas!
+
+[12] 112b6d9f41
+Senhor Jogo: Mostre como você joga e\nfaça o meu coração bater forte!\r
+
+[13] 8c6ad2fb39
+Senhor Jogo: Hã?\rQue tal se sentar na minha frente e me\nmostrar como você joga?
+
+[14] c06016f864
+E aí, futura lenda! Também está no jogo\nde Fichas?\rEstou tentando ganhar o Pokémon\ndo prêmio, mas esse jogo é difícil\fde vencer!

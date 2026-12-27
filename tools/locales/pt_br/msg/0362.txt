@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 033ba036a0
+Ah, não!\rEscondido eu estava, mas você me\nachou rapidinho!\rSó eu de outro país sou…\rMas! Nada de grande negócio, tá?\rPensei eu: se parar a energia, pânico\ngrande e azar para povo daqui vai ser!\rSegredo a minha missão é, então contar\npara você eu não vou!\rMas! Se batalha contra mim você\nganhar, homem eu vou ser e meu segredo\fa você contar. Entendeu?\fBatalha começar vamos!\r
+
+[2] fb6564b995
+Tá. O meu segredo a você contar\neu vou.\rPeça da Máquina roubada por mim foi. No\nGinásio da Cerulean eu escondi.\rPerto da boia ela está. No Ginásio\nprocure você.\rMas de mim não se esqueça! Derrotar\nvocê Equipe Rocket vai.\rDa Johto virão eles, meus aliados, sim.\nVingança terão.\r
+
+[3] 95984dca7c
+…\rO que você diz? Equipe Rocket tchau,\ntchauzinho? Que acabou você diz?\rAh, não! O que agora fazer devo eu?\r…Tá.\rPara o meu país voltar eu vou.\rEquipe Rocket lá eu farei. Adeus!\nAté mais!\r
+
+[4] 5785cc1cdd
+Quem é esse cara de preto? Se metendo\nentre mim e a minha namorada…!
+
+[5] a0dcc0e938
+Enfim, sós.\nVocê não vai nos atrapalhar, né?
+
+[6] 805b6ffaa1
+Pode deixar a gente em paz?\rEstá rolando uma química entre nós, e\nfinalmente está dando certo.
+
+[7] 0361fa3df3
+Q-quem é você?
+
+[8] 9a0191d074
+Qual é a daquele cara? “Cerulean…\nperto da boia”, a “Peça da Máquina”? Do\fque ele estava falando?
+
+[9] 7107cd8da0
+Pode ir andando. Obrigada. Não precisa\nestragar esta química.

@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 6908678c93
+Vou contar uma história de arrepiar…\r
+
+[1] 8becae00a9
+Pensando bem, ela não dá tanto medo\ncom a luz do dia.\rVolte depois que o sol se puser, tá?
+
+[2] 0e5705c401
+Era uma vez um menininho que ganhou\numa Bicicleta nova… Ele quis testá-la na\fmesma hora…\rEstava se divertindo tanto que nem viu\nque já tinha escurecido…\rAo voltar para casa naquela noite\nescura feito breu, a Bicicleta de\frepente foi ficando lenta!\rOs pedais ficaram pesados!\rA Bicicleta começou a escorregar para\ntrás, como se alguém a puxasse!\rEra como se ela fosse amaldiçoada e\nquisesse arrastá-lo para o além!\r…\r…\rAaaaaaah!\rO menino estava subindo a Ciclovia!\r…Tã-dã, tchan!\rPor ter ouvido com tanta paciência,\nvocê pode levar este item: o Talismã\fde Feitiço!\r
+
+[3] cc7f8aad49
+O Talismã de Feitiço aumenta a força dos\ngolpes do tipo Fantasma.\rEle não deixa a Bicicleta lenta, pode\nficar sem medo!

@@ -1,0 +1,19 @@
+[0] Misty: Ahh! Por que você tinha que aparecer logo agora?|Sabe como se chama gente como você?|Peste! Você ouviu bem: peste!|...|...Oh? Essas Insígnias... São dos Ginásios de Johto?|Se você tem oito, deve ser muito forte.|Tá certo. Venha ao Ginásio de Cerulean. Vai ser um prazer enfrentar você.|Eu sou Misty, a Líder do Ginásio de Cerulean.
+[1] Misty: Eu adoro o pôr do sol daqui! Ele me dá coragem para seguir em frente, sabe?|Isso!|Que tal trocarmos telefones?
+[2] {P} registrou a Misty no Pokégear!
+[3] Misty: Se quiser batalhar comigo de novo, me ligue na quarta de manhã!
+[4] Misty: Que pena!
+[5] Misty: Então você quer o meu telefone?
+[6] Misty: Ah! Você tem um Pokémon do tipo Água bem legal! Posso tirar uma foto com ele?
+[7] Misty: É isso aí!|Quero ver um sorrisão!
+[8] Misty: Ficamos ótimos! Eu gosto muito mesmo de Pokémon do tipo Água!
+[9] Misty: Que decepção...
+[10] Seu Álbum de Fotos está cheio.|Apague algumas fotos pelo PC.
+[11] Você enfrentou uma batalha a mais do que esperava, mas venceu mesmo assim.|Como prometido, você ganhou um prêmio.
+[13] Mas, depois de ver como você batalha, quero ver como me saio. Que tal? Deixe eu enfrentar você.
+[14] Nunca tive uma batalha tão maravilhosa!|Você e os seus Pokémon são muito fortes!
+[15] Chalé do Mar//Casa do Bill
+[16] Eusine: Puf, puf... Eu... não sou páreo para você. ...Como eu previa.|.................. ...Vá em frente.|Desde que vi você na Torre Queimada, na Cidade de Ecruteak, eu meio que sabia que SUICUNE escolheria você.
+[17] Eusine: Olhe só! SUICUNE está esperando por você! Estava à espera de uma batalha com alguém digno, a quem pudesse se confiar!
+[18] Eusine: {P}... Vocês dois são mesmo incríveis...|Nunca vi uma batalha tão intensa! Não me arrependo de nada...|Adeus, SUICUNE! Adeus... {P}!
+[19] Eusine: {P}... Não há do que se envergonhar.|Ninguém pode zombar de você só por ter fugido de SUICUNE.|É que SUICUNE é um Pokémon incrível demais. Só isso. Enfim, SUICUNE se foi de novo. Voltei à estaca zero...

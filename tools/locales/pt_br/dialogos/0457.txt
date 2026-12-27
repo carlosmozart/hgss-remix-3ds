@@ -1,0 +1,8 @@
+[0] Boas-vindas à Casa dos Treinadores, o lugar mais novo e animado de Viridian. Só entra quem treina Pokémon.|Lá embaixo, você pode batalhar com os melhores dos melhores.
+[1] Viridian é a cidade mais próxima do Planalto Índigo.|Construíram este lugar porque muita gente passa por aqui a caminho de lá.
+[2] Lá embaixo há batalhas de treino.|Eu adoraria ver como batalha alguém de Johto.
+[3] Você anda por toda parte e enfrenta todo tipo de gente.|Isso não serve só para treinar os Pokémon. É também uma chance de viver muitas experiências.|Aposto que o Campeão que veio de Pallet passou por todas as cidades de Kanto.
+[4] Ufa...|Estou dando um tempo das batalhas Pokémon.
+[5] As batalhas de treino acontecem no Salão de Treino, lá embaixo.|Quem tem habilidade está convidado a participar.|Comunique-se com os seus amigos pelo Pokéwalker para trazê-los para cá!|Mas atenção: depois que você desce, não dá mais para trazê-los!
+[6] Regras da Casa dos Treinadores|1. Você pode desafiar vários Treinadores uma vez por dia.|2. Todo Pokémon acima do Nível 50 fica no Nível 50 durante a batalha.|3. Não é permitido usar itens da Bolsa.|4. Depois, os seus Pokémon se recuperam, e o item que seguravam volta.|5. As batalhas não rendem experiência.|6. Em vez disso, você ganha Pontos de Batalha!|Quem tem habilidade está convidado a participar.
+[7] ...O que é isto? Anotações de estratégia?|A letra parece rastro de ONIX... Não dá para ler nada...

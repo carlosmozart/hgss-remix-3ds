@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 68566085ab
+Precisa de algo? Eu sou a síndica\ndo condomínio.\rAqui é bem seguro, então não tenho\nmuito o que fazer.\rGosto de passear com os meus Pokémon\npara me distrair.\r…Aliás, temos dois elevadores aqui. Não\nvá se confundir.
+
+[1] 2a4c7ba310
+MEOWTH: Miau!
+
+[2] a0a5dcce1d
+CLEFAIRY: Clef cleff!
+
+[3] 1aa54dddf7
+NIDORAN♀: Kya kyaoo!
+
+[4] 284fe5e1ae
+Use este elevador para ir ao 2º andar.

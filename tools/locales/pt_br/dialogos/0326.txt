@@ -1,0 +1,6 @@
+[0] Monte da Lua à frente.|A Praça do Monte da Lua fica no caminho do topo!
+[1] Nunca se viu uma pedra como esta!|Será... um meteorito do espaço?
+[2] Tocar o meteorito aumentou a Velocidade de um certo Pokémon.
+[3] Tocar o meteorito aumentou a capacidade de defesa de um certo Pokémon.
+[4] Tocar o meteorito aumentou a capacidade de ataque de um certo Pokémon.
+[5] Tocar o meteorito equilibrou os atributos de um certo Pokémon.

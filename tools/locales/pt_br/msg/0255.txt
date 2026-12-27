@@ -1,0 +1,49 @@
+#! nomes dialogo
+
+[0] 9dc88e1872
+Boas-vindas ao Navio Rápido S.S. Aqua.\r…Só que a equipe de manutenção do\nmotor está de folga, e não sabemos\fquando vamos partir…
+
+[1] 72163de4a9
+Boas-vindas ao Navio Rápido S.S. Aqua.\nPosso ver o seu Bilhete S.S.?\r
+
+[2] 7d51dd2bab
+{STRVAR_1 3, 0, 0} procurou o Bilhete S.S.\npara mostrar…\r…Mas cadê o Bilhete?!\r
+
+[3] 5861114162
+Sinto muito…\rMais uma pessoa sem Bilhete não faria\nmuita diferença, eu acho.\rMas regra é regra. Desculpe aí.
+
+[4] 7a882eab4f
+{STRVAR_1 3, 0, 0} mostrou o Bilhete S.S.\r
+
+[5] b18de15248
+Certo, você tem o Bilhete!\rVamos partir logo.\nSuba a bordo, rápido!\r
+
+[6] 1d28bd6f32
+O quê? Você já me mostrou o Bilhete.
+
+[7] a02e7686d4
+Boas-vindas ao S.S. Aqua!\rO seu Bilhete… está aí. Pode passar,\npor favor.\r
+
+[8] 8c0503a90e
+Pilotar um navio todo dia cansa! Hoje\nele não sai.\rEle parte para a Cidade de Vermilion às\nsegundas e sextas!
+
+[9] 84c39c1717
+Professor Oak: Olá!\nVocê está começando a ter a postura de\fquem conquistou a Liga, {STRVAR_1 3, 0, 0}!\rÉ hora de a sua Pokédex ficar à sua\naltura. Deixe-me ver a sua Pokédex\fum instante.\rVou melhorá-la com o Modo Nacional.\r
+
+[10] b10232e920
+Professor Oak: Olá!\nVocê está começando a ter a postura de\fquem conquistou a Liga, {STRVAR_1 3, 0, 0}!\rÉ hora de a sua Pokédex ficar à sua\naltura. Deixe-me ver a sua Pokédex\fum instante.\rVou melhorá-la com o Modo Nacional.\r
+
+[11] 12e5dd2828
+A Pokédex de {STRVAR_1 3, 0, 0} ganhou o\nModo Nacional!
+
+[12] f4a8898876
+Professor Oak: Não vai ser fácil\ncompletar a Pokédex Nacional…\rMas tenho certeza de que você vai se\nesforçar de verdade por nós!\r
+
+[13] 0706b7df99
+Oh, como o tempo voa!\rTenho um programa para gravar na\nTorre de Rádio de Goldenrod.\rVocê deve estar indo para Kanto.\rSe passar pela Cidade de Pallet, faça\numa visita ao meu Laboratório de\fPesquisa Pokémon!\r
+
+[14] 3ff72ba4cd
+O S.S. Aqua é movido a jato. Ele desliza\nsobre a água!
+
+[15] 98e652b2be
+Você já foi a Kanto?\rOuvi dizer que lá há muitos\nPokémon raros.\rQue emoção. Eu adoraria visitar!

@@ -1,0 +1,13 @@
+#! nomes dialogo tela=200
+
+[0] 6befff88d8
+Olá! Boas-vindas à Loja de\nDepartamentos de Celadon!\rO painel com os andares fica na parede,\nao lado do elevador.
+
+[1] 43df186953
+Esta loja de departamentos é da mesma\nrede que a da Cidade de Goldenrod.\rAs duas foram reformadas ao\nmesmo tempo.
+
+[2] e82246338c
+É a minha primeira vez aqui.\nÉ tão grande… Tenho medo de me perder.
+
+[3] 91b219c053
+T - Atendimento\n1º - Mercado do Treinador\f2º - Loja de MTs\f3º - Presentes do Sábio\f4º - Coleção de Batalha\f5º - Terraço

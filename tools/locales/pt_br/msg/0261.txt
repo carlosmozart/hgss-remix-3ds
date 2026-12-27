@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] 731693d718
+Uma cama confortável! Hora de dormir…\r
+
+[1] 8a050533fc
+Ah, que descanso! Energias renovadas!\r
+
+[2] d6e8d69034
+O Navio Rápido S.S. Aqua chegou à\nCidade de Olivine.
+
+[3] dc1c218009
+O Navio Rápido S.S. Aqua chegou à\nCidade de Vermilion.
+
+[4] 56a5220e8b
+Zzz… Zzz…\rO-o quê? Estou acordado, é claro…\rZzz… Zzz…
+
+[5] ee084e9f28
+O quê? Está dizendo que eu dormi?\nMais respeito!\rUm tripulante em serviço jamais seria\ntão descuidado a ponto de cochilar em\fum lugar destes!\rQue insinuação ofensiva!\nEu desafio você!\r
+
+[6] 343174ae4a
+Perder para você me acordou. Vou me\nemendar e trabalhar duro.\rPode guardar segredo do meu cochilo?\nPor favor, não conte ao Capitão.\r

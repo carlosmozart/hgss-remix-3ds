@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] 30aea2273c
+Há um aviso!\r…Treinadores mal-educados andam\nbatalhando na Passagem Subterrânea.\rDevido às crescentes reclamações dos\nmoradores, a Passagem Subterrânea\festá fechada por tempo indeterminado.\fAssinado: Polícia de Celadon
+
+[1] ee776eaa2e
+Não abre!\rEstá trancada…
