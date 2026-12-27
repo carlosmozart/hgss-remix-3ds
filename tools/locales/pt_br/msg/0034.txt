@@ -1,0 +1,78 @@
+# As 25 naturezas, no feminino ("Natureza Tímida").
+# Nomes oficiais do Brasil, os mesmos do Pokémon Emerald 3DS em português.
+#! largura=76 unicos
+
+[0] a82a6f7a96
+Esforçada
+
+[1] 2610122394
+Carente
+
+[2] 41e8b63557
+Valente
+
+[3] 90b06efb2e
+Firme
+
+[4] dcce9d69c2
+Sapeca
+
+[5] 19e07430ee
+Audaciosa
+
+[6] 64ca5aea77
+Dócil
+
+[7] c3f873fa57
+Relaxada
+
+[8] a7f92120e3
+Rebelde
+
+[9] 45ce90f4c0
+Negligente
+
+[10] 8342875367
+Tímida
+
+[11] 06e27642e7
+Agitada
+
+[12] b74a208848
+Séria
+
+[13] ddd3bf5204
+Alegre
+
+[14] 90ba804980
+Ingênua
+
+[15] 254c159afb
+Modesta
+
+[16] 17538a96b8
+Tranquila
+
+[17] fe73d79fdc
+Quieta
+
+[18] 6e7aabc482
+Envergonhada
+
+[19] 3a4e097f84
+Rabugenta
+
+[20] 7930bf9fc2
+Calma
+
+[21] 2700cc1525
+Gentil
+
+[22] 772958d3e1
+Atrevida
+
+[23] a22ffcf91e
+Cuidadosa
+
+[24] 735224ad8a
+Peculiar

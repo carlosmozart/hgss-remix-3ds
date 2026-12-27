@@ -1,0 +1,23 @@
+# Avisos da tela inicial.
+#! largura=192
+
+[0] ee76a64986
+Um Pokémon Ranger mandou uma\nMensagem de Recrutamento.\n\nVocê pode receber um {COLOR 1}Ovo de\nMANAPHY{COLOR 0} do Pokémon Ranger!\n\nNa próxima tela, escolha\n{COLOR 1}CONECTAR AO POKéMON RANGER{COLOR 0}.\nToque na tela para avançar.
+
+[1] 645e4549df
+Um sinal de Presente Misterioso\nfoi encontrado!\n\nVocê pode receber um\nPresente Misterioso!\n\nNa próxima tela, escolha\n{COLOR 1}PRESENTE MISTERIOSO{COLOR 0}.\nToque na tela para avançar.
+
+[2] 202a3d10a0
+Um Pokémon Ranger mandou uma\nMensagem de Recrutamento.\n\nMas, para se comunicar com ele,\nvocê precisa avançar na aventura\ne conseguir uma Pokédex.\n\nToque na tela para avançar.
+
+[3] 27a4d92c9b
+Um sinal de Presente Misterioso\nfoi encontrado.\n\nMas, para receber o presente,\nvocê precisa avançar na aventura\ne conseguir uma Pokédex.\n\nToque na tela para avançar.
+
+[5] 02a0376cd8 largura=240
+ {COLOR 1}AVISO!{COLOR 0} Já existe um jogo salvo.\n Se começar uma aventura agora,\n não será possível salvá-la.
+
+[6] 8cd423e243
+Começar a aventura
+
+[7] 41bb29a871
+Voltar ao menu

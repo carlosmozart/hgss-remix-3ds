@@ -1,0 +1,91 @@
+#! nomes dialogo
+
+[0] 79da9eaa34
+Mamãe
+
+[1] 434fa0682e
+Alô? {STRVAR_1 3, 0, 0}?\rEstou tão acostumada com a sua voz,\nmas no telefone parece até outra\fpessoa. É tão estranho…
+
+[2] 434fa0682e
+Alô? {STRVAR_1 3, 0, 0}?\rEstou tão acostumada com a sua voz,\nmas no telefone parece até outra\fpessoa. É tão estranho…
+
+[3] 622ef10b02
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho?\nParece bem difícil.\rMas sei que você não desiste,\n{STRVAR_1 3, 0, 0}. Vai dar tudo certo, né?
+
+[4] d8dd4afc99
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! O Professor Elm não\nestava esperando você?
+
+[5] 395ebaace5
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! E aí, como vai a\ntarefa do Professor Elm?\rSei que você não desiste.\nVai dar tudo certo!
+
+[6] 60bc9fb002
+Alô?\rOi, {STRVAR_1 3, 0, 0}! Se já terminou a tarefa,\nvolte para casa, meu bem.
+
+[7] c54f728e3c
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! O que foi? Está se\ndando bem com seus Pokémon?\rSabe, descobri que, quando a gente dá\ncarinho aos Pokémon, eles retribuem.\r
+
+[8] dc271bdc85
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho?\nEstá na Cidade de Cherrygrove?\rSabe, é bem pertinho… Que tal dar uma\npassada em casa?\r
+
+[9] c0ba4512b8
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho? Ah,\nvocê está na Cidade de Violet…\rNão é aí que fica a Torre Sprout? Já foi\ndar uma olhada?\r
+
+[10] 8876163ecb
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho? Ah,\nvocê está na Cidade de Azalea…\rNão é aí que fica o Poço dos SLOWPOKE?\nJá foi dar uma olhada?\r
+
+[11] b1086fad8f
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho? Ah,\nvocê está na Cidade de Cianwood…\rNão é aí que estão construindo a Zona\nde Safári? Já abriu?\r
+
+[12] e3cacb11dd
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho? Ah,\nvocê está na Cidade de Goldenrod…\rNão é aí que fica a Torre de Rádio?\nJá foi dar uma olhada?\r
+
+[13] be3c20f19b
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho? Ah,\nvocê está na Cidade de Olivine…\rNão é aí que fica aquele Farol grandão?\nJá foi dar uma olhada?\r
+
+[14] 0112c82d61
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho? Ah,\nvocê está na Cidade de Ecruteak…\rNão é aí que fica a Torre do Sino? Já foi\ndar uma olhada?\r
+
+[15] 3f40b53df3
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho?\nUau, você está aí? {STRVAR_1 4, 2, 0}?\rBoa sorte na sua aventura Pokémon!\r
+
+[16] 637e57738d
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho?\rUau, você está aí? {STRVAR_1 4, 2, 0}?\rBom, sou sua mãe e sei que você dá o\nmelhor de si em qualquer lugar!\r
+
+[17] 4f4ab3fbe2
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Que voz feliz! Assim\neu fico bem mais tranquila!\r
+
+[18] c7c782e2e3
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho?\nParece bem difícil.\rMas sei que você não desiste,\n{STRVAR_1 3, 0, 0}. Vai dar tudo certo, né?\r
+
+[19] f90a835e5e
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Muito trabalho?\rVocê está em Kanto?!\nUau, que maravilha, {STRVAR_1 3, 0, 0}!\r
+
+[20] 14650f2d8c
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Está participando\ndo Pokéathlon? Dê o seu melhor!\fA mamãe está torcendo por você!\r
+
+[21] 4bf8db71be
+Você ainda não foi buscar as coisas que\ncomprei para você, né?\rNão se esqueça de ir ao Poké Mart e\nfalar com o entregador.
+
+[22] 3414f5140b
+Alô?\r…{STRVAR_1 3, 0, 0}?\rO Professor Elm me contou que você saiu\nem uma longa viagem.\rPodia ter me avisado… E o seu dinheiro?\nQuer que eu guarde?
+
+[23] 7852ca9b7c
+Aliás, você já juntou ${STRVAR_1 55, 10, 0}. Quer\ncontinuar guardando?
+
+[24] 4075e733de
+Aliás, {STRVAR_1 3, 0, 0}, você já juntou\n${STRVAR_1 55, 10, 0}. Quer voltar a guardar?
+
+[25] 68069a392e
+Certo. Vou guardar o seu dinheiro.\r{STRVAR_1 3, 0, 0}, continue assim!\nEstou torcendo por você, meu amor!
+
+[26] 6439509f54
+Certo. Não vou guardar o seu dinheiro.\r{STRVAR_1 3, 0, 0}, continue assim!\nEstou torcendo por você, meu amor!
+
+[27] 2e290a88d2
+É importante guardar dinheiro.
+
+[28] eb9f4225ea
+Oh, {STRVAR_1 3, 0, 0}, você não está\nguardando dinheiro. Quer começar?{YESNO 0}
+
+[29] e22bc3d137
+Alô?\rOh, oi, {STRVAR_1 3, 0, 0}! Como vai?\rAchei uma coisa útil nas compras e\ncomprei com o seu dinheiro. Desculpe!\rMas pedi que o entregador levasse até\nvocê. Passe no Poké Mart ou na Loja de\fDepartamentos mais perto para pegar!\fSei que vai ser útil!

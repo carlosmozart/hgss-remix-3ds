@@ -1,0 +1,91 @@
+#! nomes dialogo tela=54
+
+[0] 37de679ee0
+Earl, eu sou! Maravilhosos são os\nPokémon, sim!\rEnsinar eu vou você a treinar melhor!\rO que você quer saber?\nVencer batalhas você quer?{YESNO 0}
+
+[1] de83965534
+Bom! Ensinar, eu vou! Na batalha,\nPokémon no topo da lista, o que anda\fcom você, sai primeiro!\rMudar a ordem da lista, a batalha\nfacilitar pode!\rMais de mim você quer ouvir?{YESNO 0}
+
+[2] 64aced8135
+Então, saber como criar bem os\nPokémon você quer?{YESNO 0}
+
+[3] 7b4b5725f1
+Ótimo! Ensinar, eu vou! Se na batalha o\nPokémon entra, mesmo por pouco tempo,\fPontos de Exp. ele ganha.\rPokémon fraco na frente ponha, e na\nbatalha troque rápido!\rAssim, Pokémon fraco muito forte\nfica! Mais de mim você quer ouvir?{YESNO 0}
+
+[4] fcdc2fdabb
+Então, saber como batalhar bem\nvocê quer?{YESNO 0}
+
+[5] 263a4024a3
+Ótimo! Ensinar, eu vou! Pokémon têm\npontos bons e ruins, porque muitos\ftipos há.\rPokémon de nível alto nem sempre\nvence, se ruim o tipo é.\rPokémon de tipo bom contra o inimigo,\nvocê escolhe. Batalha esperta, isso é!
+
+[6] a71efa7d15
+Oh! Que inteligência você tem! Mais nada\na ensinar eu tenho!\rCom carinho os Pokémon tratar\nvocê deve!
+
+[7] 1a3ef37b85
+Estou anotando a aula do professor.\rÉ melhor copiar o que está na\nlousa também.
+
+[8] 2a30f8fe33
+Troquei meu melhor Pokémon com o\ngaroto do meu lado.
+
+[9] ea23e7a9ac
+Hein? O Pokémon que acabei de receber\nestá segurando alguma coisa!
+
+[10] a4a14f2d9e
+…Algumas Frutas recuperam a saúde de\num Pokémon.\rOs Pokémon podem segurar muitos\noutros itens…\rComo é difícil tomar notas…
+
+[11] b1d7b678e5
+Os Pokémon têm uma coisa\nchamada Habilidade!\rParece que cada espécie tem as suas\npróprias Habilidades.\rDizem que elas são bem úteis\nnas batalhas!
+
+[12] 3c260e4537
+A lousa explica as mudanças de status\ndos Pokémon nas batalhas.\r
+
+[13] dca6ae2dc0
+Ler sobre o quê?{YESNO 0}
+
+[14] d4594a4ad3
+Envenenado, o Pokémon perde PS\naos poucos.\rO veneno continua depois da batalha e\ntira PS enquanto você anda.\fPara curar, use um Antídoto.\r
+
+[15] b75dc2a04d
+A paralisia reduz a Velocidade e pode\nimpedir os movimentos.\rEla continua depois da batalha. Use uma\nCura de Paralisia.\r
+
+[16] cd55b3e2f1
+Dormindo, o Pokémon só usa certos\ngolpes, como Ataque Sonâmbulo e Ronco.\rEle não acorda sozinho depois da\nbatalha. Use um Despertar.\r
+
+[17] 5a3297f1a3
+A queimadura tira PS aos poucos e\ntambém reduz o Ataque.\rEla continua depois da batalha.\nPara curar, use um Antiqueimadura.\r
+
+[18] 42f09de44b
+Congelado, o Pokémon não consegue\nfazer nada.\rEle continua assim depois da batalha.\nUse um Descongelante.\r
+
+[19] 8f250be059
+É o caderno deste aluno…\r“Os Pokémon são capturados com Poké\nBolas. A equipe pode ter até seis.”\rContinuar lendo?{YESNO 0}
+
+[20] 1dba244b30
+“Antes de lançar uma Poké Bola,\nenfraqueça o alvo.”\r“Um Pokémon envenenado ou queimado é\nmais fácil de capturar.”\rContinuar lendo?{YESNO 0}
+
+[21] 9f62ede8e6
+“Alguns golpes causam confusão.\nUm Pokémon confuso pode atacar a\fsi mesmo.”\r“Sair da batalha acaba com\na confusão.”\rContinuar lendo?{YESNO 0}
+
+[22] 98db86de39
+“Quem captura Pokémon e os\nusa em batalhas é chamado de\fTreinador Pokémon.”\r“Os Treinadores devem visitar\nos Ginásios Pokémon e vencer\foutros Treinadores.”\rA próxima página está… em branco!\r
+
+[23] c19c54c2d6
+Garoto: He, he, he… Ainda não escrevi\nmais nada…
+
+[24] b8eaf34112
+VENENO
+
+[25] 5dcbf9e51a
+PARALISIA
+
+[26] 76995f08e2
+SONO
+
+[27] 9bce6e4365
+QUEIMADO
+
+[28] d3737a6efb
+CONGELADO
+
+[29] bb1b38004d
+SAIR

@@ -1,0 +1,1484 @@
+# Categorias da Pokédex: AllGenWiki, encurtadas como no emerald3ds quando não cabem.
+#! fonte=4 largura=140
+
+[0] 0a6e138202
+Pokémon ?????
+
+[1] 37a0b1a02f
+Pokémon Semente
+
+[2] 37a0b1a02f
+Pokémon Semente
+
+[3] 37a0b1a02f
+Pokémon Semente
+
+[4] 459f27de6c
+Pokémon Lagarto
+
+[5] 48c2423893
+Pokémon Chama
+
+[6] 48c2423893
+Pokémon Chama
+
+[7] c08ba38bb8
+Pokémon Tartaruga
+
+[8] d5babbca39
+Pokémon Tartarugão
+
+[9] 93bd156e8b
+Pokémon Marisco
+
+[10] e84f6cf588
+Pokémon Verme
+
+[11] 6ae31d7132
+Pokémon Casulo
+
+[12] 8cc5ce5496
+Pokémon Borboleta
+
+[13] f853387a8e
+Pokémon Taturana
+
+[14] 6ae31d7132
+Pokémon Casulo
+
+[15] 65cd578e22
+Pokémon Vespa
+
+[16] 3f224546df
+Pokémon Passarinho
+
+[17] 643b134a44
+Pokémon Pássaro
+
+[18] 643b134a44
+Pokémon Pássaro
+
+[19] 679fb0f7db
+Pokémon Rato
+
+[20] 679fb0f7db
+Pokémon Rato
+
+[21] 3f224546df
+Pokémon Passarinho
+
+[22] 1d1565db27
+Pokémon Bico
+
+[23] bb86e42a67
+Pokémon Cobra
+
+[24] 02ac157063
+Pokémon Cobra
+
+[25] 679fb0f7db
+Pokémon Rato
+
+[26] 679fb0f7db
+Pokémon Rato
+
+[27] 679fb0f7db
+Pokémon Rato
+
+[28] 679fb0f7db
+Pokémon Rato
+
+[29] eb76d472c4
+Pokémon Ferrão
+
+[30] eb76d472c4
+Pokémon Ferrão
+
+[31] 757d310660
+Pokémon Broca
+
+[32] eb76d472c4
+Pokémon Ferrão
+
+[33] eb76d472c4
+Pokémon Ferrão
+
+[34] 757d310660
+Pokémon Broca
+
+[35] 2cb9dcadf5
+Pokémon Fada
+
+[36] 2cb9dcadf5
+Pokémon Fada
+
+[37] 702166be5b
+Pokémon Raposa
+
+[38] 702166be5b
+Pokémon Raposa
+
+[39] 63926efba9
+Pokémon Balão
+
+[40] 63926efba9
+Pokémon Balão
+
+[41] efe79c6653
+Pokémon Morcego
+
+[42] efe79c6653
+Pokémon Morcego
+
+[43] 5b761881ce
+Pokémon Erva Daninha
+
+[44] 5b761881ce
+Pokémon Erva Daninha
+
+[45] 19685de985
+Pokémon Flor
+
+[46] 21f6a7e8a7
+Pokémon Cogumelo
+
+[47] 21f6a7e8a7
+Pokémon Cogumelo
+
+[48] 5803d08f05
+Pokémon Inseto
+
+[49] c894fa90de
+Pokémon Mariposa
+
+[50] a966b8c3e1
+Pokémon Toupeira
+
+[51] a966b8c3e1
+Pokémon Toupeira
+
+[52] ec81c54af2
+Pokémon Arranhador
+
+[53] 06e95fb6c5
+Pokémon Gato Chique
+
+[54] 1fd669bb7a
+Pokémon Pato
+
+[55] 1fd669bb7a
+Pokémon Pato
+
+[56] 4131db1568
+Pokémon Porco-macaco
+
+[57] 4131db1568
+Pokémon Porco-macaco
+
+[58] f89ad514d4
+Pokémon Cachorrinho
+
+[59] 0325b6ef7e
+Pokémon Lendário
+
+[60] 7869699e6d
+Pokémon Girino
+
+[61] 7869699e6d
+Pokémon Girino
+
+[62] 7869699e6d
+Pokémon Girino
+
+[63] a118722088
+Pokémon Psi
+
+[64] a118722088
+Pokémon Psi
+
+[65] a118722088
+Pokémon Psi
+
+[66] 49e10f577a
+Pokémon Superpoder
+
+[67] 49e10f577a
+Pokémon Superpoder
+
+[68] 49e10f577a
+Pokémon Superpoder
+
+[69] 19685de985
+Pokémon Flor
+
+[70] c6932d4bc2
+Pokémon Papa-moscas
+
+[71] c6932d4bc2
+Pokémon Papa-moscas
+
+[72] 76511064fd
+Pokémon Água-viva
+
+[73] 76511064fd
+Pokémon Água-viva
+
+[74] e09e71c637
+Pokémon Pedra
+
+[75] e09e71c637
+Pokémon Pedra
+
+[76] f0dba7bb4a
+Pokémon Megaton
+
+[77] 5d4139af96
+Pokémon Cavalo Ígneo
+
+[78] 5d4139af96
+Pokémon Cavalo Ígneo
+
+[79] a368b41ccf
+Pokémon Pateta
+
+[80] 1cee4b88aa
+Pokémon Ermitão
+
+[81] f5cd5c884c
+Pokémon Ímã
+
+[82] f5cd5c884c
+Pokémon Ímã
+
+[83] dd2d07c078
+Pokémon Pato Bravo
+
+[84] 2ca3851ec3
+Pokémon Ave Gêmea
+
+[85] 8c26393ce3
+Pokémon Ave Tripla
+
+[86] d28f489986
+Pokémon Leão-marinho
+
+[87] d28f489986
+Pokémon Leão-marinho
+
+[88] 1ad8f2b9d5
+Pokémon Lodo
+
+[89] 1ad8f2b9d5
+Pokémon Lodo
+
+[90] c299b2d104
+Pokémon Bivalve
+
+[91] c299b2d104
+Pokémon Bivalve
+
+[92] 6267cee0b4
+Pokémon Gás
+
+[93] 6267cee0b4
+Pokémon Gás
+
+[94] e77f941a99
+Pokémon Sombra
+
+[95] 1cd68e1c42
+Pokémon Cobra Pétrea
+
+[96] 870327e1ff
+Pokémon Hipnose
+
+[97] 870327e1ff
+Pokémon Hipnose
+
+[98] 3e0ca8fd94
+Pokémon Caranguejo
+
+[99] c75a93866c
+Pokémon Pinça
+
+[100] 771d51ac9d
+Pokémon Bola
+
+[101] 771d51ac9d
+Pokémon Bola
+
+[102] 7288cf8339
+Pokémon Ovo
+
+[103] e1f7561d13
+Pokémon Coco
+
+[104] 1abada84e0
+Pokémon Solitário
+
+[105] 99f0ee8d22
+Pokémon Guarda-ossos
+
+[106] 8bcb2d35b1
+Pokémon Chutador
+
+[107] cdfa0e408b
+Pokémon Socador
+
+[108] b599c1c250
+Pokémon Lambão
+
+[109] e9d169f361
+Pokémon Gás Venenoso
+
+[110] e9d169f361
+Pokémon Gás Venenoso
+
+[111] 1bb9cff483
+Pokémon Espinhos
+
+[112] 757d310660
+Pokémon Broca
+
+[113] 7288cf8339
+Pokémon Ovo
+
+[114] 3b14bbf697
+Pokémon Cipó
+
+[115] 4df5299485
+Pokémon Mãe
+
+[116] 897221d861
+Pokémon Dragão
+
+[117] 897221d861
+Pokémon Dragão
+
+[118] dc8084db1a
+Pokémon Dourado
+
+[119] dc8084db1a
+Pokémon Dourado
+
+[120] 5e474097f2
+Pokémon Estrela
+
+[121] 3b7989b1a8
+Pokémon Misterioso
+
+[122] c99bdc2212
+Pokémon Barreira
+
+[123] 8a20a9104c
+Pokémon Louva-a-deus
+
+[124] 819700a393
+Pokémon Forma Humana
+
+[125] 4c867e10f2
+Pokémon Elétrico
+
+[126] ffdb93a673
+Pokémon Cospe-fogo
+
+[127] e842036d44
+Pokémon Escaravelho
+
+[128] 53ac127f8a
+Pokémon Touro Bravo
+
+[129] 2dd9900068
+Pokémon Peixe
+
+[130] 9b1ee44ea5
+Pokémon Atroz
+
+[131] 69e7f93d8f
+Pokémon Transporte
+
+[132] ef142f1b6d
+Pokémon Metamorfo
+
+[133] 3f56efa24a
+Pokémon Evolução
+
+[134] f470f62388
+Pokémon Borbulhante
+
+[135] 3d243bae41
+Pokémon Relâmpago
+
+[136] 48c2423893
+Pokémon Chama
+
+[137] bf901a84f5
+Pokémon Virtual
+
+[138] 0c9b556c1d
+Pokémon Espiral
+
+[139] 0c9b556c1d
+Pokémon Espiral
+
+[140] 93bd156e8b
+Pokémon Marisco
+
+[141] 93bd156e8b
+Pokémon Marisco
+
+[142] e039ee4308
+Pokémon Fóssil
+
+[143] 5f4972c99f
+Pokémon Dorminhoco
+
+[144] 89af9df173
+Pokémon Congelante
+
+[145] 4c867e10f2
+Pokémon Elétrico
+
+[146] 48c2423893
+Pokémon Chama
+
+[147] 897221d861
+Pokémon Dragão
+
+[148] 897221d861
+Pokémon Dragão
+
+[149] 897221d861
+Pokémon Dragão
+
+[150] ad7f1e379c
+Pokémon Genético
+
+[151] 0a61239d8b
+Pokémon Nova Espécie
+
+[152] 52e7fb2d1e
+Pokémon Folha
+
+[153] 52e7fb2d1e
+Pokémon Folha
+
+[154] 9bc5b30419
+Pokémon Erva
+
+[155] 2515058079
+Pokémon Rato de Fogo
+
+[156] fc27ceca8f
+Pokémon Vulcão
+
+[157] fc27ceca8f
+Pokémon Vulcão
+
+[158] c4afa5c339
+Pokémon Mandibulão
+
+[159] c4afa5c339
+Pokémon Mandibulão
+
+[160] c4afa5c339
+Pokémon Mandibulão
+
+[161] cc99d39f07
+Pokémon Vigia
+
+[162] 7173ec59b6
+Pokémon Corpo Longo
+
+[163] 1c9559ba26
+Pokémon Coruja
+
+[164] 1c9559ba26
+Pokémon Coruja
+
+[165] 8eea8fbe98
+Pokémon 5 Estrelas
+
+[166] 8eea8fbe98
+Pokémon 5 Estrelas
+
+[167] 9f040bd2e3
+Pokémon Cospe-teia
+
+[168] 435709aa5d
+Pokémon Perna Longa
+
+[169] efe79c6653
+Pokémon Morcego
+
+[170] 16a32da7ad
+Pokémon Pescador
+
+[171] c3647fa22d
+Pokémon Luz
+
+[172] 9938bef7bc
+Pokémon Ratinho
+
+[173] 5e474097f2
+Pokémon Estrela
+
+[174] 63926efba9
+Pokémon Balão
+
+[175] 8bb5294b48
+Pokémon Ouriço
+
+[176] a7d146a543
+Pokémon Felicidade
+
+[177] 3f224546df
+Pokémon Passarinho
+
+[178] 22f5fe818e
+Pokémon Místico
+
+[179] 5209b9c0d6
+Pokémon Lã
+
+[180] 5209b9c0d6
+Pokémon Lã
+
+[181] c3647fa22d
+Pokémon Luz
+
+[182] 19685de985
+Pokémon Flor
+
+[183] c86664b03d
+Pokémon Rato d’Água
+
+[184] e438e78a04
+Pokémon Coelho d’Água
+
+[185] 7a28091638
+Pokémon Imitação
+
+[186] a27a3c25ab
+Pokémon Sapo
+
+[187] 0d4844b146
+Pokémon Algodoeiro
+
+[188] 0d4844b146
+Pokémon Algodoeiro
+
+[189] 0d4844b146
+Pokémon Algodoeiro
+
+[190] 87846839ec
+Pokémon Cauda Longa
+
+[191] 37a0b1a02f
+Pokémon Semente
+
+[192] 53657a62e0
+Pokémon Sol
+
+[193] bca0209994
+Pokémon Asa Cristal
+
+[194] 59ca855257
+Pokémon Peixe de Água
+
+[195] 59ca855257
+Pokémon Peixe de Água
+
+[196] 53657a62e0
+Pokémon Sol
+
+[197] 9081dfa115
+Pokémon Luar
+
+[198] 14a335ec1c
+Pokémon Escuridão
+
+[199] a54fe3a1e9
+Pokémon Real
+
+[200] e85ce75182
+Pokémon Guincho
+
+[201] 9ede2db899
+Pokémon Símbolo
+
+[202] 5341546d77
+Pokémon Paciente
+
+[203] 3a8a6e7e67
+Pokémon Pescoçudo
+
+[204] 774a175d5e
+Pokémon Bicho-cesto
+
+[205] 774a175d5e
+Pokémon Bicho-cesto
+
+[206] a03c212ca1
+Pokémon Cobra-terra
+
+[207] 332ca659f9
+Pokémon Escorpião
+
+[208] 8c18be2e02
+Pokémon Cobra de Aço
+
+[209] 2cb9dcadf5
+Pokémon Fada
+
+[210] 2cb9dcadf5
+Pokémon Fada
+
+[211] 63926efba9
+Pokémon Balão
+
+[212] c75a93866c
+Pokémon Pinça
+
+[213] 5e4148306c
+Pokémon Fungo
+
+[214] 33140e607f
+Pokémon Chifre Único
+
+[215] 47bdea70a6
+Pokémon Garra Afiada
+
+[216] 6c86a7feed
+Pokémon Ursinho
+
+[217] 7a1b938b6f
+Pokémon Hibernante
+
+[218] c7e7f21a8f
+Pokémon Lava
+
+[219] c7e7f21a8f
+Pokémon Lava
+
+[220] c07c2f2214
+Pokémon Porco
+
+[221] 3a03bdac5e
+Pokémon Suíno
+
+[222] 2d663d7815
+Pokémon Coral
+
+[223] 5c80ae7a4b
+Pokémon Jato
+
+[224] 5c80ae7a4b
+Pokémon Jato
+
+[225] f0206b979e
+Pokémon Entregador
+
+[226] 57b30aae5e
+Pokémon Pipa
+
+[227] 069b83bb16
+Pokémon Ave de Aço
+
+[228] 201e03434b
+Pokémon Sombrio
+
+[229] 201e03434b
+Pokémon Sombrio
+
+[230] 897221d861
+Pokémon Dragão
+
+[231] 052aebf8f7
+Pokémon Nariz Longo
+
+[232] 83df867ccf
+Pokémon Armadura
+
+[233] bf901a84f5
+Pokémon Virtual
+
+[234] fe4c5603ed
+Pokémon Chifrão
+
+[235] a51dc8ed21
+Pokémon Pintor
+
+[236] 8e725253b5
+Pokémon Brigão
+
+[237] ee3324a51b
+Pokémon Bananeira
+
+[238] 9d8af80f7f
+Pokémon Beijo
+
+[239] 4c867e10f2
+Pokémon Elétrico
+
+[240] c84f20a11f
+Pokémon Brasa Viva
+
+[241] e7377949d2
+Pokémon Vaca Leiteira
+
+[242] a7d146a543
+Pokémon Felicidade
+
+[243] 9b4e6fb094
+Pokémon Trovão
+
+[244] fc27ceca8f
+Pokémon Vulcão
+
+[245] b3f00ca5e6
+Pokémon Aurora
+
+[246] d9fd8cf571
+Pokémon Pele Rochosa
+
+[247] d2e0d232ac
+Pokémon Casco Duro
+
+[248] 83df867ccf
+Pokémon Armadura
+
+[249] c186dafa27
+Pokémon Mergulhador
+
+[250] 685e027d74
+Pokémon Arco-íris
+
+[251] 7da2370385
+Pokémon Viajante
+
+[252] 84e9331f1e
+Pokémon Lagartixa
+
+[253] 84e9331f1e
+Pokémon Lagartixa
+
+[254] 1b68aec6ba
+Pokémon Floresta
+
+[255] 35d3a8bdff
+Pokémon Pintinho
+
+[256] ac34a52a28
+Pokémon Ave Jovem
+
+[257] a06889701f
+Pokémon Chama
+
+[258] 5f06e2bfc4
+Pokémon Peixe de Lama
+
+[259] 5f06e2bfc4
+Pokémon Peixe de Lama
+
+[260] 5f06e2bfc4
+Pokémon Peixe de Lama
+
+[261] 88abfe43da
+Pokémon Mordida
+
+[262] 88abfe43da
+Pokémon Mordida
+
+[263] ed0bb83507
+Pokémon Guaxininho
+
+[264] 1ac3a20514
+Pokémon Investida
+
+[265] e84f6cf588
+Pokémon Verme
+
+[266] 6ae31d7132
+Pokémon Casulo
+
+[267] 8cc5ce5496
+Pokémon Borboleta
+
+[268] 6ae31d7132
+Pokémon Casulo
+
+[269] c894fa90de
+Pokémon Mariposa
+
+[270] 354cd453d9
+Pokémon Alga
+
+[271] c1d26629e5
+Pokémon Alegre
+
+[272] 59927cd91b
+Pokémon Tranquilo
+
+[273] a2eff88811
+Pokémon Bolota
+
+[274] 7b4ac16f50
+Pokémon Astuto
+
+[275] f3ae908e7a
+Pokémon Perverso
+
+[276] 6681d2ec6c
+Pokémon Andorinha
+
+[277] b3f3239445
+Pokémon Andorinha
+
+[278] 3914fcf4f2
+Pokémon Gaivota
+
+[279] 93365298ce
+Pokémon Ave Aquática
+
+[280] 82039491ec
+Pokémon Sentimento
+
+[281] 9386649f36
+Pokémon Emoção
+
+[282] 5f7d928c09
+Pokémon Abraço
+
+[283] 1f9cba98c2
+Pokémon Patinador
+
+[284] 279c555abb
+Pokémon Globo Ocular
+
+[285] 21f6a7e8a7
+Pokémon Cogumelo
+
+[286] 21f6a7e8a7
+Pokémon Cogumelo
+
+[287] 1e06e81ba1
+Pokémon Preguiçoso
+
+[288] 03b184a1aa
+Pokémon Símio Bravo
+
+[289] 31d5173bee
+Pokémon Preguiçoso
+
+[290] b40e929d8c
+Pokémon Aprendiz
+
+[291] 941b7e1d70
+Pokémon Ninja
+
+[292] df109b631b
+Pokémon Casca Vazia
+
+[293] 01813824b2
+Pokémon Sussurro
+
+[294] b074acb1e8
+Pokémon Vozão
+
+[295] 16b2cded7a
+Pokémon Barulhão
+
+[296] e4bfd6e480
+Pokémon Garra
+
+[297] d9248a93f3
+Pokémon Empurrão
+
+[298] 72866d7475
+Pokémon Bolinhas
+
+[299] 656c632d2c
+Pokémon Bússola
+
+[300] 5b1d6615b4
+Pokémon Gatinho
+
+[301] 18993fd1ec
+Pokémon Refinado
+
+[302] 14a335ec1c
+Pokémon Escuridão
+
+[303] ecc155c2f9
+Pokémon Enganador
+
+[304] 6fba1f6f1f
+Pokémon Blindado
+
+[305] 6fba1f6f1f
+Pokémon Blindado
+
+[306] 6fba1f6f1f
+Pokémon Blindado
+
+[307] 95c7eb7dcb
+Pokémon Meditação
+
+[308] 95c7eb7dcb
+Pokémon Meditação
+
+[309] 3d243bae41
+Pokémon Relâmpago
+
+[310] d2d0f06f4f
+Pokémon Descarga
+
+[311] 885f18e408
+Pokémon Torcedor
+
+[312] 885f18e408
+Pokémon Torcedor
+
+[313] 483e0bb262
+Pokémon Vaga-lume
+
+[314] 483e0bb262
+Pokémon Vaga-lume
+
+[315] 0b1fe85288
+Pokémon Espinho
+
+[316] c3a7959ca8
+Pokémon Estômago
+
+[317] 6c6e55b10a
+Pokémon Bolsa Tóxica
+
+[318] ee2e8f40e8
+Pokémon Feroz
+
+[319] c8a0071131
+Pokémon Brutal
+
+[320] fa639cc797
+Pokémon Baleia Bola
+
+[321] 354c592aa3
+Pokémon Baleia Boia
+
+[322] 7d5f079299
+Pokémon Dormente
+
+[323] bb8f1f0510
+Pokémon Erupção
+
+[324] 6619715896
+Pokémon Carvão
+
+[325] 5d588f65d8
+Pokémon Pula-pula
+
+[326] 9c3f650a79
+Pokémon Manipulador
+
+[327] d7f30b7d4f
+Pokémon Panda Pintado
+
+[328] 26f9cf5d0f
+Pokémon Formiga-leão
+
+[329] 4d1ddc1c12
+Pokémon Vibração
+
+[330] 22f5fe818e
+Pokémon Místico
+
+[331] c095f73fd4
+Pokémon Cacto
+
+[332] 0567cf7293
+Pokémon Espantalho
+
+[333] e2b44c4a34
+Pokémon Ave Felpuda
+
+[334] 1d1a5d8ca1
+Pokémon Cantarola
+
+[335] 0c0ab76990
+Pokémon Gato Furão
+
+[336] e3fd49bf1b
+Pokémon Víbora
+
+[337] 668e4ed46e
+Pokémon Meteorito
+
+[338] 668e4ed46e
+Pokémon Meteorito
+
+[339] f365f3f084
+Pokémon Bigodes
+
+[340] f365f3f084
+Pokémon Bigodes
+
+[341] 873c30b7dc
+Pokémon Valentão
+
+[342] b86ceff929
+Pokémon Malandro
+
+[343] 08f90f5df0
+Pokémon Estatueta
+
+[344] 08f90f5df0
+Pokémon Estatueta
+
+[345] c6b8c00870
+Pokémon Lírio do Mar
+
+[346] 2e7e067d1d
+Pokémon Craca
+
+[347] 495145a049
+Pokémon Camarão
+
+[348] 26d1478c29
+Pokémon Couraça
+
+[349] 2dd9900068
+Pokémon Peixe
+
+[350] f45af663de
+Pokémon Terno
+
+[351] 65a6857a98
+Pokémon Clima
+
+[352] 4eb5bb5ffd
+Pokémon Troca de Cor
+
+[353] a09f88d690
+Pokémon Marionete
+
+[354] b5355e49e8
+Pokémon Marionete
+
+[355] 8c3b0d4052
+Pokémon Réquiem
+
+[356] 95b9da1f6b
+Pokémon Aceno
+
+[357] 95f241d244
+Pokémon Fruta
+
+[358] 0b08c8e43b
+Pokémon Sino de Vento
+
+[359] 5a0ae62531
+Pokémon Desastre
+
+[360] 8781769ae6
+Pokémon Brilhante
+
+[361] 7dcd038fc2
+Pokémon Gorro Nevado
+
+[362] a45ab2d5fc
+Pokémon Rosto
+
+[363] 40aa711d45
+Pokémon Palmas
+
+[364] 7b189e9b1a
+Pokémon Rolamento
+
+[365] d9df8771f0
+Pokémon Quebra-gelo
+
+[366] c299b2d104
+Pokémon Bivalve
+
+[367] 63d4c5e4fa
+Pokémon Abissal
+
+[368] 28fd5ae4de
+Pokémon Mar do Sul
+
+[369] ccb85bc9a2
+Pokémon Longevidade
+
+[370] 559849e083
+Pokémon Encontro
+
+[371] 3a51ac4f3d
+Pokémon Cabeça Dura
+
+[372] 4c87e5bb71
+Pokémon Resistência
+
+[373] 897221d861
+Pokémon Dragão
+
+[374] efe27dd655
+Pokémon Bola de Aço
+
+[375] 7d55b5da1a
+Pokémon Garra de Aço
+
+[376] 8f27337527
+Pokémon Perna de Aço
+
+[377] 2479fcfad4
+Pokémon Pico Rochoso
+
+[378] 46e18d1f58
+Pokémon Iceberg
+
+[379] be731d8161
+Pokémon Ferro
+
+[380] 37e8198261
+Pokémon Eon
+
+[381] 37e8198261
+Pokémon Eon
+
+[382] d8966a0c05
+Pokémon Bacia do Mar
+
+[383] a10b01892d
+Pokémon Continente
+
+[384] ad07f6ee37
+Pokémon Altíssimo
+
+[385] ef0779d591
+Pokémon Desejo
+
+[386] 71cf25a717
+Pokémon DNA
+
+[387] a7b105e91d
+Pokémon Folhinha
+
+[388] 4b14c51960
+Pokémon Bosque
+
+[389] a10b01892d
+Pokémon Continente
+
+[390] b2c5965305
+Pokémon Chimpanzé
+
+[391] 4f82ff16d8
+Pokémon Brincalhão
+
+[392] 48c2423893
+Pokémon Chama
+
+[393] 74da9ca915
+Pokémon Pinguim
+
+[394] 74da9ca915
+Pokémon Pinguim
+
+[395] ce70267410
+Pokémon Imperador
+
+[396] 023c437384
+Pokémon Estorninho
+
+[397] 023c437384
+Pokémon Estorninho
+
+[398] 74e24eb7d7
+Pokémon Predador
+
+[399] 46a74dd7f8
+Pokémon Rato Gordo
+
+[400] 3b41f372b6
+Pokémon Castor
+
+[401] 14d4a502a1
+Pokémon Grilo
+
+[402] 14d4a502a1
+Pokémon Grilo
+
+[403] 0b0446b846
+Pokémon Clarão
+
+[404] 564fb14b4c
+Pokémon Faísca
+
+[405] 885c57b7a1
+Pokémon Olhos Acesos
+
+[406] f32c919d46
+Pokémon Botão
+
+[407] 634b67c658
+Pokémon Buquê
+
+[408] 90f1cb7f15
+Pokémon Cabeçada
+
+[409] 90f1cb7f15
+Pokémon Cabeçada
+
+[410] 7b1f91ecf6
+Pokémon Escudo
+
+[411] 7b1f91ecf6
+Pokémon Escudo
+
+[412] 774a175d5e
+Pokémon Bicho-cesto
+
+[413] 774a175d5e
+Pokémon Bicho-cesto
+
+[414] 271870c091
+Pokémon Mariposa
+
+[415] b9cb788557
+Pokémon Abelhinha
+
+[416] cb28279fee
+Pokémon Colmeia
+
+[417] a97d47213b
+Pokémon Eletroesquilo
+
+[418] a623ad1d14
+Pokémon Doninha
+
+[419] a623ad1d14
+Pokémon Doninha
+
+[420] ecdd9000c5
+Pokémon Cereja
+
+[421] 5b354f4e18
+Pokémon Floração
+
+[422] 359e345c7d
+Pokémon Lesma do Mar
+
+[423] 359e345c7d
+Pokémon Lesma do Mar
+
+[424] 87846839ec
+Pokémon Cauda Longa
+
+[425] 63926efba9
+Pokémon Balão
+
+[426] 5145706d0c
+Pokémon Dirigível
+
+[427] f4f5a0e7b9
+Pokémon Coelho
+
+[428] f4f5a0e7b9
+Pokémon Coelho
+
+[429] 5de551e4e8
+Pokémon Mágico
+
+[430] 11099b3915
+Pokémon Chefão
+
+[431] 8836617373
+Pokémon Felino
+
+[432] 5dfa1c8f63
+Pokémon Gato Tigre
+
+[433] b670dc9448
+Pokémon Sino
+
+[434] bfb1725d0a
+Pokémon Gambá
+
+[435] bfb1725d0a
+Pokémon Gambá
+
+[436] 4ae8857cd8
+Pokémon Bronze
+
+[437] f1a48b6f53
+Pokémon Sino de Metal
+
+[438] 73b26af5c3
+Pokémon Bonsai
+
+[439] c647013ab1
+Pokémon Mímico
+
+[440] e4db6399a5
+Pokémon Casinha
+
+[441] 83e923efbc
+Pokémon Nota Musical
+
+[442] 57d3992468
+Pokémon Proibido
+
+[443] 82b5d9cf82
+Pokémon Tubarão
+
+[444] 94ecc99d6b
+Pokémon Caverna
+
+[445] e771279070
+Pokémon Mach
+
+[446] 013908d42b
+Pokémon Comilão
+
+[447] c066fe4609
+Pokémon Emanação
+
+[448] a56760bb40
+Pokémon Aura
+
+[449] 34c3bfa63c
+Pokémon Hipopótamo
+
+[450] 65e80f0478
+Pokémon Peso Pesado
+
+[451] 8afafdfbc1
+Pokémon Escorpião
+
+[452] 3aafcd8bbc
+Pokémon Escorpião
+
+[453] ad50e80689
+Pokémon Boca Tóxica
+
+[454] ad50e80689
+Pokémon Boca Tóxica
+
+[455] 02fa764d9a
+Pokémon Caça-Insetos
+
+[456] 9b62111866
+Pokémon Peixe Alado
+
+[457] 0bbb72b27f
+Pokémon Neon
+
+[458] 57b30aae5e
+Pokémon Pipa
+
+[459] dce6161446
+Pokémon Árvore Gélida
+
+[460] dce6161446
+Pokémon Árvore Gélida
+
+[461] 47bdea70a6
+Pokémon Garra Afiada
+
+[462] 8ae3418193
+Pokémon Magnético
+
+[463] b599c1c250
+Pokémon Lambão
+
+[464] 757d310660
+Pokémon Broca
+
+[465] 3b14bbf697
+Pokémon Cipó
+
+[466] 5fd9dc8602
+Pokémon Raio
+
+[467] 4d008f517f
+Pokémon Explosão
+
+[468] c85bc81cfa
+Pokémon Júbilo
+
+[469] 4470ed9746
+Pokémon Libélula Ogra
+
+[470] cb8c047e50
+Pokémon Verdejante
+
+[471] 5ad6447e26
+Pokémon Neve Fresca
+
+[472] d721574d55
+Pokémon Escorpião
+
+[473] 6e6daa1c42
+Pokémon Presa Dupla
+
+[474] bf901a84f5
+Pokémon Virtual
+
+[475] 1b38f4f82e
+Pokémon Lâmina
+
+[476] 656c632d2c
+Pokémon Bússola
+
+[477] 1534edcf53
+Pokémon Agarrador
+
+[478] 7829a70eb8
+Pokémon Terra Nevada
+
+[479] 5285dd8dfd
+Pokémon Plasma
+
+[480] db60bbaa4a
+Pokémon Conhecimento
+
+[481] 9386649f36
+Pokémon Emoção
+
+[482] 06e0776613
+Pokémon Determinação
+
+[483] 4a17f80a15
+Pokémon Temporal
+
+[484] eaaba82d9c
+Pokémon Espacial
+
+[485] 7576e86843
+Pokémon Domo de Lava
+
+[486] b22679fccd
+Pokémon Colossal
+
+[487] 2ec16e052d
+Pokémon Renegado
+
+[488] b4c0317853
+Pokémon Lunar
+
+[489] bf75ad27b2
+Pokémon Flutuante
+
+[490] 78c89c8def
+Pokémon Navegante
+
+[491] 2f88ff76b6
+Pokémon Breu
+
+[492] 6f63e1b132
+Pokémon Gratidão
+
+[493] 076165a104
+Pokémon Alfa

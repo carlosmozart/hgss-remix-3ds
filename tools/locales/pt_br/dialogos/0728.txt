@@ -1,0 +1,52 @@
+[0,3] ...Hunf! Até que você vai bem para alguém tão fraco.
+[1] ...Hunf! Está feliz por ter vencido?
+[2] ...Hunf! Que perda de tempo.
+[9,13,17] Você tem muita coragem de aparecer aqui...
+[10,14,18] Que ridículo. Não tem como eu perder para alguém fraco como você!
+[11,15,19] ...Hunf! Pokémon inúteis!|Escute aqui. Você só venceu porque meus Pokémon eram fracos.
+[12,16,20] ...Hunf! Eu sabia que você estava mentindo.
+[83,107] O vento finalmente está a nosso favor!
+[84,108] Ainda podemos voar!
+[85,109] Entendi... Vou me retirar com dignidade.
+[131] Ora, ora!|Você se acha grande coisa? Vamos ver o que acontece se levar uns empurrões aqui em cima. Será que tropeça e cai?|Aqui a gente treina dia e noite para dominar os Pokémon pássaros.|Pode vir!
+[132] Aaargh!
+[133] A habilidade do Falkner é para valer!|Não fique se achando!
+[134] Nem acredito em como isto aqui é alto! Mas daqui de cima dá para sentir como é ser um Pokémon pássaro!|Vamos ver se você está à altura do Falkner!
+[135] Não pode ser verdade!
+[136] Você começou a treinar agora e nem liga para esta altura toda... É impressionante!
+[645] Acabei de perder, então estou procurando mais Pokémon.|Espera! Você parece fácil de vencer! Vem, vamos batalhar!
+[646] Oh... Não tenho mais Pokémon que possam lutar.
+[647] Eu sabia: com poucos Pokémon, a batalha fica mais difícil! Preciso capturar mais Pokémon!
+[648] Eu estava esperando! Vamos batalhar agora!
+[649] Você treina Pokémon, certo? Então tem que batalhar!
+[650] Que estranho. Da outra vez, eu ganhei.
+[651] É muito difícil virar um bom Treinador. Vou batalhar com outras pessoas para melhorar.
+[652] Em vez de um Pokémon inseto, achei alguém para batalhar!
+[653] Argh! Você é forte demais!
+[654] Fiquei sem Poké Bolas enquanto capturava Pokémon.|Eu devia ter comprado mais...
+[655] Capturei um monte de Pokémon. Deixa eu batalhar com você!
+[656,1612,1613,1614] Aaaaah...
+[657] Dá para capturar Pokémon mesmo com seis na equipe.|O novo vai sozinho para a sua Caixa.
+[658] Eu estava esperando você. Vamos batalhar!
+[1615,1616,1617] Não... Fiquei sem Pokémon que possam lutar.
+[1026] Nós protegemos esta torre.|Aqui, expressamos nossa gratidão e nosso respeito por todos os Pokémon.
+[1027] M-muito obrigado!
+[1028] Todos os seres vivos coexistem ajudando uns aos outros.|Devemos ser sempre gratos por isso.
+[1029] Por mais que a gente batalhe, a torre continua firme.
+[1030] Lutei com força, mas sou fraco demais.
+[1031] O pilar flexível protege a torre, até dos terremotos.
+[1032] Eu treino para encontrar a iluminação nos Pokémon!
+[1033] Que surra este pequenino me deu!
+[1034] Quando os Pokémon ficam mais fortes, o Treinador também fica.|Não, espere. Quando o Treinador fica mais forte, os Pokémon também ficam.
+[1035] Deixe-me ver quanto você confia nos seus Pokémon.
+[1036] Sim, a sua confiança é verdadeira!
+[1037] Falta pouco para chegar ao Ancião.
+[1038] Eu balanço como as folhas ao vento...
+[1039] Oh, como sou fraco!
+[1040] Tentei imitar os movimentos suaves de BELLSPROUT na batalha...|Mas não treinei o bastante.
+[1041] A MT do Ancião ilumina até a escuridão mais profunda.
+[1042] O que brilha é a minha careca!
+[1043] Que haja luz na sua jornada.
+[1044] Que bom que você veio!|A Torre Sprout é um lugar de treinamento. Aqui, pessoas e Pokémon testam seus laços para construir juntos um futuro brilhante. Eu sou o teste final.|Deixe-me ver os laços entre você e os seus Pokémon!
+[1045] Ah, excelente!
+[1046] Você e os seus Pokémon saberão usar bem este golpe.|Leve esta MT com o golpe Clarão.

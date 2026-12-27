@@ -1,0 +1,28 @@
+#! nomes dialogo
+
+[0] 6773724432
+Ancião: Você mostrou do que é capaz, e\né mesmo muito bom…\rTome esta Máquina Técnica.\rMas você devia se importar mais com os\nseus Pokémon.\rO jeito como você os trata é\nduro demais…\rLembre-se: os Pokémon não são armas\nde guerra…\r
+
+[1] 15c04e82a2
+{STRVAR_1 3, 0, 0}: …\r…Hunf! Ele se diz o Ancião, mas não foi\npáreo para mim.\rÉ claro. Quem vive dizendo para ser\n“bonzinho” com os Pokémon…\fnão consegue me vencer.\rEu só ligo para Pokémon fortes, que\nvencem sempre.\rO resto não significa nada para mim.\r
+
+[2] 74e7eaf1a4
+{STRVAR_1 3, 0, 0} usou uma Corda de Fuga!
+
+[3] 7b575433d1
+Que bom que você veio!\rA Torre Sprout é um lugar de\ntreinamento. Aqui, pessoas e Pokémon\ftestam seus laços para construir\fjuntos um futuro brilhante. Eu sou o\fteste final.\rDeixe-me ver os laços entre você e os\nseus Pokémon!\r
+
+[4] 24b4489682
+Hmmm… Que jeito elegante de batalhar.\rVocê está à altura do Falkner.\rE deve saber usar bem isto aqui…\rÉ uma Máquina Técnica com o golpe\nClarão. Leve-a com você!\r
+
+[5] ae7cea43db
+Com Clarão, um Pokémon ilumina qualquer\ncaverna, por mais escura que seja.\rVocê pode ensiná-lo a BELLSPROUT,\npor exemplo…
+
+[6] 86dbbc6ba7
+Espero que você aprenda e cresça\nnessa viagem.
+
+[7] 3e13fe63f8
+É uma pintura impressionante de\num BELLSPROUT.
+
+[8] 5db0722e5a
+Uma estátua de Pokémon… Tem um ar\nmuito nobre.

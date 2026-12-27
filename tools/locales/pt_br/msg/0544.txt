@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 638e88131b
+Oi, {STRVAR_1 3, 0, 0}!\rMeu marido vive tão ocupado… Tomara\nque ele esteja bem.\rQuando se empolga com a pesquisa sobre\nos Pokémon, esquece até de comer.
+
+[1] 638e88131b
+Oi, {STRVAR_1 3, 0, 0}!\rMeu marido vive tão ocupado… Tomara\nque ele esteja bem.\rQuando se empolga com a pesquisa sobre\nos Pokémon, esquece até de comer.
+
+[2] 58444cab3c
+Quando eu crescer, vou ajudar o papai!\rVou ser um grande Professor Pokémon!
+
+[3] 833431c2c5
+“Pokémon. De onde eles vêm?\nPara onde vão?\rPor que ninguém nunca viu um\nPokémon nascer?\rEu quero saber! Vou dedicar a minha\rvida ao estudo dos Pokémon!”\r…\rÉ um trecho da pesquisa do\nProfessor Elm.

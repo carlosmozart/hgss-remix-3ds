@@ -1,0 +1,17 @@
+# Sabor de que o Pokémon não gosta: "Fruta Figy é picante demais para X!".
+#! largura=90 unicos
+
+[0] f396f958b6
+picante demais
+
+[1] 2933428445
+seca demais
+
+[2] 91b301e965
+doce demais
+
+[3] 5132e0677c
+amarga demais
+
+[4] f371d3f154
+azeda demais

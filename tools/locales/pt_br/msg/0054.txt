@@ -1,0 +1,16 @@
+#! nomes dialogo
+
+[0] 029016de1c
+Só quem chega ao topo recebe um\ngolpe maravilhoso.
+
+[1] ea3c763b2f
+A Torre Sprout foi construída há muito\ntempo para o treinamento dos Pokémon.
+
+[2] 65faca14c8
+Um BELLSPROUT de mais de 30 metros…\rDizem que foi ele que virou o pilar\ncentral daqui.
+
+[3] 5ef7202ebe
+Está vendo o pilar balançar?\rÉ que há gente treinando lá em cima.
+
+[4] c906661b44
+Uma estátua de Pokémon…\rTem um ar muito nobre.

@@ -1,0 +1,131 @@
+# Equipe na batalha. Um texto centralizado mais largo que a janela some da tela.
+#! largura=216 nomes
+
+[6] b02f592763 largura=176
+Escolha um Pokémon.
+
+[7] 0758c59be4 largura=176
+Usar em qual Pokémon?
+
+[15] 149b8de2b0 largura=96 fonte=4
+TROCAR
+
+[18] 1450844d24 largura=88 fonte=4
+RESUMO
+
+[19] 9eb7ff9fde largura=88 fonte=4
+VER GOLPES
+
+[20] 5ec7b60ad8 largura=96
+Sem item
+
+[23] 99f42451a1 largura=32
+Nv.
+
+[25] 512addaaec largura=88
+PRÓX. NV.
+
+[28] 5200bdfc01 largura=16
+PS
+
+[32] df86d4b6db largura=48
+ATAQUE
+
+[34] d4f6d85456 largura=48
+DEFESA
+
+[36] 4881ee79a1 largura=48
+AT. ESP.
+
+[38] 3b0727a5ad largura=48
+DF. ESP.
+
+[40] 265ffc5673 largura=48
+VELOC.
+
+[48] c2b6b521a7 largura=64
+PODER
+
+[51] 3d61db27cf largura=64
+PRECISÃO
+
+[53] 762258cf78 largura=96
+CATEGORIA
+
+[54] 4dccad92ea largura=64
+FÍSICO
+
+[55] 7168833cc8 largura=64
+STATUS
+
+[56] 461de1e98a largura=64
+ESPECIAL
+
+[58] 7b025f3e0b largura=96 fonte=4
+ESQUECER
+
+[59] 1507c40f04 largura=96 fonte=4
+VOLTAR
+
+[60] b1158bfc63 largura=120
+Golpes de MO não\npodem ser\nesquecidos agora.
+
+[76] ed07b29fcd
+{STRVAR_1 1, 0, 0} já está\nna batalha!
+
+[77] 512b320c47
+{STRVAR_1 1, 0, 0} não tem\nmais energia para lutar!
+
+[78] 160bd20f2a
+{STRVAR_1 1, 0, 0} não pode\nser trocado!
+
+[79] 72eac13dde
+Um Ovo não pode lutar!
+
+[80] 4b13daacea
+Você não pode trocar um Pokémon\nde {STRVAR_1 3, 0, 0} por um dos seus!
+
+[81] 181bb6b85c
+Não vai ter efeito nenhum.
+
+[82] b013ef5e53
+{STRVAR_1 1, 0, 0} recuperou\n{STRVAR_1 52, 1, 0} PS.
+
+[83] ec1a4db539
+{STRVAR_1 1, 0, 0} se curou do\nenvenenamento.
+
+[84] 54d5259ea7
+{STRVAR_1 1, 0, 0} se curou da\nparalisia.
+
+[85] cf29cf86f1
+{STRVAR_1 1, 0, 0} se curou da\nqueimadura.
+
+[86] 5903957fb7
+{STRVAR_1 1, 0, 0} descongelou.
+
+[87] 81863b9650
+Os PP foram recuperados.
+
+[88] d91133c1f0
+{STRVAR_1 1, 0, 0} se recuperou\ndo desmaio!
+
+[89] 9a5b5600b8
+{STRVAR_1 1, 0, 0} recuperou\na saúde.
+
+[90] a36df7f786
+{STRVAR_1 1, 0, 0} saiu da\nconfusão.
+
+[91] 62f5dc4a87
+{STRVAR_1 1, 0, 0} se curou da\npaixão.
+
+[92] 5178777448
+{STRVAR_1 1, 0, 0} acordou.
+
+[93] 3f0e39b570
+{STRVAR_1 1, 0, 0} já foi\nescolhido.
+
+[94] e428a8083d
+Recuperar qual golpe?
+
+[95] 87805f34cd
+O efeito de {STRVAR_1 6, 1, 0} impede\no uso do item em {STRVAR_1 1, 0, 0}!

@@ -1,0 +1,1211 @@
+# Fitas: nomes (0 a 79) e descrições em duas linhas.
+#! largura=232 maxlinhas=2
+
+[0] 814dd44ca3 largura=168
+Fita de Campeão
+
+[1] da6f777d61 largura=168
+Fita de Estilo
+
+[2] 8623db3609 largura=168
+Fita de Estilo Super
+
+[3] 32c16099e7 largura=168
+Fita de Estilo Hiper
+
+[4] 5d667bbee6 largura=168
+Fita de Estilo Mestre
+
+[5] a8daca934c largura=168
+Fita de Beleza
+
+[6] c469363a5f largura=168
+Fita de Beleza Super
+
+[7] 9d416ce098 largura=168
+Fita de Beleza Hiper
+
+[8] 3832397520 largura=168
+Fita de Beleza Mestre
+
+[9] 5c47b22cfc largura=168
+Fita de Fofura
+
+[10] 96dc6e72d5 largura=168
+Fita de Fofura Super
+
+[11] 9d77518df9 largura=168
+Fita de Fofura Hiper
+
+[12] 600c7ac518 largura=168
+Fita de Fofura Mestre
+
+[13] ca6a39534c largura=168
+Fita de Esperteza
+
+[14] ad0cbcde35 largura=168
+Fita de Esperteza Super
+
+[15] 6065a9b8f4 largura=168
+Fita de Esperteza Hiper
+
+[16] 987b560090 largura=168
+Fita de Esperteza Mestre
+
+[17] 9ae0b67805 largura=168
+Fita de Força
+
+[18] 4f969d39d9 largura=168
+Fita de Força Super
+
+[19] 7c727527a7 largura=168
+Fita de Força Hiper
+
+[20] 8c2822029a largura=168
+Fita de Força Mestre
+
+[21] fbe52b4088 largura=168
+Fita da Vitória
+
+[22] 0f70846b05 largura=168
+Fita do Triunfo
+
+[23] 24f7946088 largura=168
+Fita de Artista
+
+[24] 23c2f50e25 largura=168
+Fita do Esforço
+
+[25] d144475309 largura=168
+Fita do Mar
+
+[26] e92bd95c15 largura=168
+Fita da Terra
+
+[27] 50dac735c6 largura=168
+Fita do Céu
+
+[28] 09a47f9d9f largura=168
+Fita do País
+
+[29] 389f1eea99 largura=168
+Fita Nacional
+
+[30] adb5c88cde largura=168
+Fita do Planeta
+
+[31] 47d58a092e largura=168
+Fita do Mundo
+
+[32] 6aad9fc524 largura=168
+Fita de Campeão de Sinnoh
+
+[33] da6f777d61 largura=168
+Fita de Estilo
+
+[34] 30c043754e largura=168
+Fita de Estilo Grande
+
+[35] 4946407c70 largura=168
+Fita de Estilo Ultra
+
+[36] 5d667bbee6 largura=168
+Fita de Estilo Mestre
+
+[37] a8daca934c largura=168
+Fita de Beleza
+
+[38] f9c1e53ac9 largura=168
+Fita de Beleza Grande
+
+[39] 2da4a200cd largura=168
+Fita de Beleza Ultra
+
+[40] 3832397520 largura=168
+Fita de Beleza Mestre
+
+[41] 5c47b22cfc largura=168
+Fita de Fofura
+
+[42] 2f0b448396 largura=168
+Fita de Fofura Grande
+
+[43] 3063554f25 largura=168
+Fita de Fofura Ultra
+
+[44] 600c7ac518 largura=168
+Fita de Fofura Mestre
+
+[45] ca6a39534c largura=168
+Fita de Esperteza
+
+[46] 85eaee13d5 largura=168
+Fita de Esperteza Grande
+
+[47] 95be0e252f largura=168
+Fita de Esperteza Ultra
+
+[48] 987b560090 largura=168
+Fita de Esperteza Mestre
+
+[49] 9ae0b67805 largura=168
+Fita de Força
+
+[50] b09e381d07 largura=168
+Fita de Força Grande
+
+[51] 56c460d818 largura=168
+Fita de Força Ultra
+
+[52] 8c2822029a largura=168
+Fita de Força Mestre
+
+[53] d2809f26f0 largura=168
+Fita de Capacidade
+
+[54] 9de2a8f9d3 largura=168
+Fita de Grande Capacidade
+
+[55] 541910ec60 largura=168
+Fita de Capacidade Dupla
+
+[56] 30473c458a largura=168
+Fita de Capacidade Múltipla
+
+[57] 66f1ec6b10 largura=168
+Fita de Capacidade em Par
+
+[58] 41158cb858 largura=168
+Fita de Capacidade Mundial
+
+[59] c0a5f3c0a6 largura=168
+Fita do Alerta
+
+[60] 1ca8207b13 largura=168
+Fita do Choque
+
+[61] 3950aa1604 largura=168
+Fita da Tristeza
+
+[62] 56649158dd largura=168
+Fita do Descuido
+
+[63] 0eef2b8160 largura=168
+Fita do Relaxamento
+
+[64] 309544c0ba largura=168
+Fita da Soneca
+
+[65] fa4761e540 largura=168
+Fita do Sorriso
+
+[66] 8a3b8226c7 largura=168
+Fita Deslumbrante
+
+[67] 73347a163f largura=168
+Fita Real
+
+[68] 3fc50afb3a largura=168
+Fita Real Deslumbrante
+
+[69] 33383d08ca largura=168
+Fita da Pegada
+
+[70] 242922782f largura=168
+Fita do Recorde
+
+[71] e4264d191e largura=168
+Fita da História
+
+[72] ea5b7dc713 largura=168
+Fita da Lenda
+
+[73] ca2c3c39d6 largura=168
+Fita Vermelha
+
+[74] 71db5aef35 largura=168
+Fita Verde
+
+[75] 822a4d5e43 largura=168
+Fita Azul
+
+[76] 13d6a91be1 largura=168
+Fita do Festival
+
+[77] 235e2fa33f largura=168
+Fita do Carnaval
+
+[78] 7774d60b75 largura=168
+Fita Clássica
+
+[79] 4e5225f3ea largura=168
+Fita Premier
+
+[80] be4b31c38f
+Por vencer a Liga Pokémon e entrar no\nHall da Fama em outra região.
+
+[81] 30b7eb05d4
+Concurso de Estilo de Hoenn\nVencedor: Nível Normal!
+
+[82] 5814269163
+Concurso de Estilo de Hoenn\nVencedor: Nível Super!
+
+[83] 5602775244
+Concurso de Estilo de Hoenn\nVencedor: Nível Hiper!
+
+[84] 329a66c6e6
+Concurso de Estilo de Hoenn\nVencedor: Nível Mestre!
+
+[85] 8df80c1dc2
+Concurso de Beleza de Hoenn\nVencedor: Nível Normal!
+
+[86] 061863c59b
+Concurso de Beleza de Hoenn\nVencedor: Nível Super!
+
+[87] 6068cef163
+Concurso de Beleza de Hoenn\nVencedor: Nível Hiper!
+
+[88] 87279d49f1
+Concurso de Beleza de Hoenn\nVencedor: Nível Mestre!
+
+[89] 6541b6b533
+Concurso de Fofura de Hoenn\nVencedor: Nível Normal!
+
+[90] 929de287bc
+Concurso de Fofura de Hoenn\nVencedor: Nível Super!
+
+[91] 8c3f9d2d09
+Concurso de Fofura de Hoenn\nVencedor: Nível Hiper!
+
+[92] 12e73f0395
+Concurso de Fofura de Hoenn\nVencedor: Nível Mestre!
+
+[93] ee160f08f6
+Concurso de Esperteza de Hoenn\nVencedor: Nível Normal!
+
+[94] cc9cf81be0
+Concurso de Esperteza de Hoenn\nVencedor: Nível Super!
+
+[95] 91a5e3355a
+Concurso de Esperteza de Hoenn\nVencedor: Nível Hiper!
+
+[96] df6180a3fc
+Concurso de Esperteza de Hoenn\nVencedor: Nível Mestre!
+
+[97] 4d238c5764
+Concurso de Força de Hoenn\nVencedor: Nível Normal!
+
+[98] b4e3e07cd9
+Concurso de Força de Hoenn\nVencedor: Nível Super!
+
+[99] 09d3383121
+Concurso de Força de Hoenn\nVencedor: Nível Hiper!
+
+[100] 35da54c09d
+Concurso de Força de Hoenn\nVencedor: Nível Mestre!
+
+[101] 461c767c90
+Por vencer o desafio de Nv. 50\nda Torre de Batalha de Hoenn.
+
+[102] 4910e47384
+Por vencer o desafio de Nv. 100\nda Torre de Batalha de Hoenn.
+
+[103] ad68f89606
+Por ser escolhido como modelo\nde retrato em Hoenn.
+
+[104] d94e524af5
+Por ser muito esforçado.
+
+[105] 38d808ef56
+Por vencer a Liga de Sinnoh e entrar\nno Hall da Fama.
+
+[106] ec8c54ef6a
+Super Concurso: Estilo\nVencedor: Nível Normal!
+
+[107] 1c651d6960
+Super Concurso: Estilo\nVencedor: Nível Grande!
+
+[108] cef0e56c15
+Super Concurso: Estilo\nVencedor: Nível Ultra!
+
+[109] a2bbf431b6
+Super Concurso: Estilo\nVencedor: Nível Mestre!
+
+[110] ec0fbf9e61
+Super Concurso: Beleza\nVencedor: Nível Normal!
+
+[111] 27294c3fcf
+Super Concurso: Beleza\nVencedor: Nível Grande!
+
+[112] 245edf64f0
+Super Concurso: Beleza\nVencedor: Nível Ultra!
+
+[113] 2068654565
+Super Concurso: Beleza\nVencedor: Nível Mestre!
+
+[114] 9b6896b52a
+Super Concurso: Fofura\nVencedor: Nível Normal!
+
+[115] 9a0cd6f6be
+Super Concurso: Fofura\nVencedor: Nível Grande!
+
+[116] 71e619935a
+Super Concurso: Fofura\nVencedor: Nível Ultra!
+
+[117] 0e4b27c50b
+Super Concurso: Fofura\nVencedor: Nível Mestre!
+
+[118] 281cfc69a9
+Super Concurso: Esperteza\nVencedor: Nível Normal!
+
+[119] 4784d6e96e
+Super Concurso: Esperteza\nVencedor: Nível Grande!
+
+[120] 5b46017815
+Super Concurso: Esperteza\nVencedor: Nível Ultra!
+
+[121] 0e7cecb2e0
+Super Concurso: Esperteza\nVencedor: Nível Mestre!
+
+[122] 01d0140219
+Super Concurso: Força\nVencedor: Nível Normal!
+
+[123] 468c3bb5bf
+Super Concurso: Força\nVencedor: Nível Grande!
+
+[124] b642096d27
+Super Concurso: Força\nVencedor: Nível Ultra!
+
+[125] e23f3798fa
+Super Concurso: Força\nVencedor: Nível Mestre!
+
+[126] 44fb6619ae
+Por vencer o Magnata da Torre\nna Torre de Batalha.
+
+[127] 44fb6619ae
+Por vencer o Magnata da Torre\nna Torre de Batalha.
+
+[128] 475bd17731
+Por completar o desafio em Dupla\nda Torre de Batalha.
+
+[129] e7484622f0
+Por completar o desafio Múltiplo\nda Torre de Batalha.
+
+[130] f983f90a50
+Por completar o desafio Múltiplo\nem Conexão da Torre de Batalha.
+
+[131] f13f03639a
+Por completar o desafio da\nTorre de Batalha Wi-Fi.
+
+[132] 18ffdf0aaa
+Lembra um acontecimento animador\nque gerou energia vital.
+
+[133] 338f994d31
+Lembra um acontecimento emocionante\nque deixou a vida mais divertida.
+
+[134] c3540f1d67
+Lembra uma tristeza que deu\nmais sabor à vida.
+
+[135] fc7457d3c7
+Lembra um descuido que ajudou\na decidir os rumos da vida.
+
+[136] cb8fafdd2b
+Lembra um acontecimento refrescante\nque deu mais brilho à vida.
+
+[137] 7e80a87697
+Lembra um sono profundo que\ndeixou a vida mais tranquila.
+
+[138] 31fdb67ced
+Lembra que sorrir melhora\na qualidade de vida.
+
+[139] 59dd1170a2
+Uma Fita extraordinariamente\nbela e extravagante.
+
+[140] 9cebfbcc14
+Uma Fita majestosa, com um\nar de nobreza.
+
+[141] 1b218b341a
+Uma Fita bela e majestosa,\no auge do luxo.
+
+[142] 5f6002cdc7
+Dada ao Pokémon que tem uma\npegada de primeira.
+
+[143] 3a2066cc40
+Por alcançar um recorde\nincrível.
+
+[144] 925e1da7dc
+Por alcançar um recorde\nhistórico.
+
+[145] cc21b8ddd9
+Por alcançar um recorde\nlendário.
+
+[146] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[147] b00a384783
+Torneio Regional 2003\nFita de campeão
+
+[148] 5cde33079f
+Torneio Nacional 2003\nFita de campeão
+
+[149] a666b973a1
+Copa Mundial 2003\nFita de campeão
+
+[150] aba8faa5f6
+Torneio Regional 2003\nFita de vice-campeão
+
+[151] eea3e84436
+Torneio Nacional 2003\nFita de vice-campeão
+
+[152] 84bcc2b19d
+Copa Mundial 2003\nFita de vice-campeão
+
+[153] 6564bce97a
+Torneio Regional 2003\nFita de semifinalista
+
+[154] 429b917da1
+Torneio Nacional 2003\nFita de semifinalista
+
+[155] 0971f3a1ca
+Copa Mundial 2003\nFita de semifinalista
+
+[156] 5cdb74c17e
+Torneio Regional 2004\nFita de campeão
+
+[157] 235fe789e9
+Torneio Nacional 2004\nFita de campeão
+
+[158] b4a1808ac1
+Copa Mundial 2004\nFita de campeão
+
+[159] e161a8a4f2
+Torneio Regional 2004\nFita de vice-campeão
+
+[160] fdbbc93b7c
+Torneio Nacional 2004\nFita de vice-campeão
+
+[161] 926d703286
+Copa Mundial 2004\nFita de vice-campeão
+
+[162] 2854e03a3e
+Torneio Regional 2004\nFita de semifinalista
+
+[163] bfdedff842
+Torneio Nacional 2004\nFita de semifinalista
+
+[164] 6514c3fcfb
+Copa Mundial 2004\nFita de semifinalista
+
+[165] 4db8ff4714
+Torneio Regional 2005\nFita de campeão
+
+[166] 0b9fd0af2e
+Torneio Nacional 2005\nFita de campeão
+
+[167] 8b6737f66d
+Copa Mundial 2005\nFita de campeão
+
+[168] 5b8bfa2201
+Torneio Regional 2005\nFita de vice-campeão
+
+[169] bc443ff5d2
+Torneio Nacional 2005\nFita de vice-campeão
+
+[170] cbbcce5c9b
+Copa Mundial 2005\nFita de vice-campeão
+
+[171] 42b276ab13
+Torneio Regional 2005\nFita de semifinalista
+
+[172] fb9f8ec232
+Torneio Nacional 2005\nFita de semifinalista
+
+[173] 0e0835bf4a
+Copa Mundial 2005\nFita de semifinalista
+
+[174] a5ed161482
+Copa Batalha Pokémon\nFita de campeão
+
+[175] 067988936f
+Copa Batalha Pokémon\nFita de vice-campeão
+
+[176] 685b2a09ea
+Copa Batalha Pokémon\nFita de semifinalista
+
+[177] f905aececc
+Copa Batalha Pokémon\nFita de participação
+
+[178] 33331d9bb1
+Liga Pokémon\nFita de campeão
+
+[179] 607cf825e0
+Liga Pokémon\nFita de vice-campeão
+
+[180] f3908a8856
+Liga Pokémon\nFita de semifinalista
+
+[181] 7325d6fb42
+Liga Pokémon\nFita de participação
+
+[182] 85476c5829
+Copa Advance\nFita de campeão
+
+[183] e2a367697a
+Copa Advance\nFita de vice-campeão
+
+[184] a89b47c66d
+Copa Advance\nFita de semifinalista
+
+[185] e10689f4db
+Copa Advance\nFita de participação
+
+[186] 6b5e8fa236
+Torneio Pokémon\nFita de participação
+
+[187] 038d70302d
+Evento Pokémon\nFita de participação
+
+[188] 1d9341a266
+Festival Pokémon\nFita de participação
+
+[189] fffba03676
+Por superar desafios difíceis.
+
+[190] 9b05763294
+Por superar todos os desafios\ndifíceis.
+
+[191] 2eb289dd22
+Por vencer 100 batalhas\nseguidas.
+
+[192] c1b27dff68
+Por vencer a Torre das Trevas.
+
+[193] ed389806cd
+Por vencer a Torre Vermelha.
+
+[194] 8eeb31fa24
+Por vencer a Torre Ferro Negro.
+
+[195] 90af13e6a0
+Por vencer a Torre Final.
+
+[196] 42076b493f
+Por criar uma nova lenda.
+
+[197] ec58a07b9f
+Centro Pokémon de Tóquio\nFita comemorativa
+
+[198] 2a21cd521a
+Centro Pokémon de Osaka\nFita comemorativa
+
+[199] 2a7ac7fdf7
+Centro Pokémon de Nagoya\nFita comemorativa
+
+[200] 8966cabfa7
+Nintendo World de Nova York\nFita comemorativa
+
+[201] 637a8b1baa
+Fita do Verão
+
+[202] 765434a9a0
+Fita do Inverno
+
+[203] cdbcf6989a
+Fita da Primavera
+
+[204] b3ce2dc1f1
+Fita Sempre-Verde
+
+[205] d59661ed2d
+Fita de Data Especial
+
+[206] f6282aec86
+Fita do Trabalhador
+
+[207] 62b04a784f
+Fita dos Muitos Amigos
+
+[208] d1f04823a2
+Fita Cheia de Energia
+
+[209] 48e63de271
+Uma Fita comemorativa de um\nPokémon amado.
+
+[210] a848a462a0
+Uma Fita que mostra o amor\npelos Pokémon.
+
+[211] adda297409
+Centro Pokémon de Sapporo\nFita comemorativa
+
+[212] 3277211ed6
+Centro Pokémon de Yokohama\nFita comemorativa
+
+[213] 3e008ed0f2
+Centro Pokémon de Fukuoka\nFita comemorativa
+
+[214] fc64a2dc7e
+Fã-Clube de Pokémon\nFita especial
+
+[215] c8731622c2
+Fã-Clube de Pokémon\nFita Wi-Fi
+
+[216] 315acfdd0d
+Evento Mundial Wi-Fi\nFita comemorativa
+
+[217] 71fd20f192
+Presente Mundial Wi-Fi\nFita especial
+
+[218] d24ef9b714
+Presente Mundial Simultâneo\nFita especial
+
+[219] f738fec302
+Inauguração do Centro Pokémon\nFita comemorativa
+
+[220] 76ca6cc0b1
+Inauguração do POKéPARK\nFita comemorativa
+
+[221] b1a84e12e7
+Fita especial do POKéPARK
+
+[222] 7a6922f2dc
+Concerto Pokémon\nFita comemorativa
+
+[223] 53ba6657db
+Liga Pokémon 2006\nFita de campeão
+
+[224] 163f95109a
+Liga Pokémon 2006\nFita de vice-campeão
+
+[225] 6b84da5ad5
+Liga Pokémon 2006\nFita de semifinalista
+
+[226] b082f64c23
+Liga Pokémon 2006\nFita de participação
+
+[227] b3b5972990
+Liga Pokémon 2007\nFita de campeão
+
+[228] 6aed423ce8
+Liga Pokémon 2007\nFita de vice-campeão
+
+[229] de0774cfeb
+Liga Pokémon 2007\nFita de semifinalista
+
+[230] 6972bad52c
+Liga Pokémon 2007\nFita de participação
+
+[231] 09033f4219
+Liga Pokémon 2008\nFita de campeão
+
+[232] 09c78e6991
+Liga Pokémon 2008\nFita de vice-campeão
+
+[233] 941d999dd6
+Liga Pokémon 2008\nFita de semifinalista
+
+[234] c6fd2fe22a
+Liga Pokémon 2008\nFita de participação
+
+[235] 6d84a48dd9
+Liga Pokémon 2009\nFita de campeão
+
+[236] f8da73b406
+Liga Pokémon 2009\nFita de vice-campeão
+
+[237] f4a0342cdb
+Liga Pokémon 2009\nFita de semifinalista
+
+[238] a4ecabba9b
+Liga Pokémon 2009\nFita de participação
+
+[239] c0ffe08cf7
+Liga Pokémon 2010\nFita de campeão
+
+[240] 21ae6c255b
+Liga Pokémon 2010\nFita de vice-campeão
+
+[241] 079f558387
+Liga Pokémon 2010\nFita de semifinalista
+
+[242] ceb16e7cfb
+Liga Pokémon 2010\nFita de participação
+
+[243] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[244] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[245] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[246] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[247] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[248] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[249] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[250] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[251] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[252] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[253] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[254] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[255] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[256] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[257] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[258] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[259] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[260] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[261] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[262] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[263] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[264] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[265] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[266] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[267] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[268] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[269] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[270] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[271] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[272] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[273] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[274] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[275] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[276] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[277] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[278] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[279] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[280] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[281] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[282] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[283] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[284] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[285] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[286] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[287] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[288] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[289] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[290] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[291] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[292] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[293] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[294] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[295] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[296] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[297] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[298] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[299] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[300] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[301] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[302] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[303] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[304] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[305] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[306] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[307] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[308] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[309] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[310] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[311] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[312] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[313] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[314] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[315] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[316] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[317] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[318] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[319] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[320] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[321] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[322] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[323] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[324] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[325] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[326] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[327] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[328] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[329] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[330] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[331] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[332] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[333] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[334] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[335] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[336] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[337] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[338] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[339] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[340] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[341] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[342] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[343] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[344] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[345] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[346] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[347] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[348] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[349] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[350] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[351] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[352] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[353] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[354] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[355] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[356] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[357] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[358] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[359] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[360] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[361] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[362] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[363] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[364] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[365] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[366] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[367] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[368] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[369] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[370] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[371] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[372] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[373] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[374] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[375] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[376] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[377] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[378] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[379] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[380] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[381] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[382] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[383] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[384] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[385] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[386] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[387] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[388] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[389] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[390] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[391] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[392] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[393] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[394] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[395] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[396] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[397] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[398] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[399] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[400] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[401] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.
+
+[402] 604b68e295
+Fita comemorativa obtida\nnuma Zona Misteriosa.

@@ -1,0 +1,25 @@
+[0] Você começou a treinar agora, não é? Dá para ver!|Tudo bem! Todo mundo já foi novato um dia!|Se quiser, posso ensinar umas coisinhas. Então tá! Venha comigo!
+[1] Oh... Desculpe. Esqueci que você está sem os Tênis de Correr!|Vou tentar ir o mais devagar possível. Venha atrás de mim!
+[2] Este é um Centro Pokémon. Aqui curam seus Pokémon num instante.|Você vai precisar muito dele, então é bom conhecer.
+[3] Este é um Poké Mart. Vende Poké Bolas para capturar Pokémon selvagens e outros itens úteis.
+[4] Por aqui se sai para a Rota 30.|É lá que os Treinadores põem os Pokémon para batalhar.|Um pouco mais adiante, fica a casa do Sr. Pokémon.
+[5] Este é o mar, como você pode ver.|Alguns Pokémon só são encontrados na água.
+[6] Pronto... Esta é a minha casa!|Pelo esforço de me acompanhar, vou lhe dar meus Tênis de Correr! Ainda estão quentinhos!|... ...|Peguei você, hein? Calma, estes são novinhos em folha!
+[7] {P} recebeu os Tênis de Correr do Vovô Guia!
+[8] As instruções dizem: “Toque no botão de correr na tela de toque.”|E também: “Ou corra segurando o Botão B.”
+[9] ...Uf... Uf... Cheguei a tempo...|Esqueci uma coisa. Este é mais um presente meu!|Tome.
+[10] O Vovô Guia pôs o Cartão do Mapa no Pokégear de {P}!
+[11] Agora o Pokégear de {P} mostra o Mapa da Cidade!
+[12] Escolha o Pokégear na tela de toque e depois o ícone do Mapa da Cidade.|Você verá o mapa da região onde está!|O Pokégear fica mais útil a cada Cartão que ganha.|Boa sorte na sua viagem!
+[13] ...|Você ganhou um Pokémon no Laboratório. Que desperdício.|É um Pokémon bom demais para alguém fraco como você.|... Não entendeu o que estou dizendo?|Pois eu também tenho um bom Pokémon. Vou mostrar!
+[14] ...|Quer saber quem eu sou? ...|Eu vou ser o maior Treinador Pokémon do mundo.
+[15] Devolve isso! É o meu Cartão de Treinador!|Essa não! Você viu o meu nome...
+[16] Falou com o velhinho perto do Centro Pokémon?|Ele põe um Mapa de Johto no seu Pokégear.
+[17] Com um Pokémon do lado, qualquer passeio é divertido.
+[18] A casa do Sr. Pokémon ainda fica mais adiante.|Você iria correndo, se tivesse Tênis de Correr.|Mas cuidado com os Treinadores e os Pokémon selvagens!|O barulho da corrida chama a atenção deles.
+[19] Batalhei com os Treinadores da estrada. Meus Pokémon perderam.|Estão em frangalhos! Tenho que levá-los a um Centro Pokémon.
+[20] Um Pokémon que eu capturei tinha um item. Acho que é Água Mística.|Eu não preciso. Você quer?
+[21] Bom, vou voltar à minha pescaria.
+[22] Você não tem espaço para isto.
+[23] Cherrygrove//A Cidade das Flores Perfumadas
+[24] Casa do Vovô Guia//O Velhinho Ligeirinho e Cheio de Energia

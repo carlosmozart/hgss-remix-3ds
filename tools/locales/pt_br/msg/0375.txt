@@ -1,0 +1,40 @@
+#! nomes dialogo
+
+[0] 8320cd8d51
+Vai, RATTATA!\rInvestida!\r
+
+[1] 19ecf8f807
+O quê? Esta é uma batalha importante!\nMe deixa em paz!\r
+
+[2] e8855c1e7f
+Um Pokémon só pode usar um golpe\nenquanto o golpe tiver PP.\rSe os PP acabarem, ele não pode mais\nusar aquele golpe.\rAí você deve levar o Pokémon ao\nCentro Pokémon.
+
+[3] e8855c1e7f
+Um Pokémon só pode usar um golpe\nenquanto o golpe tiver PP.\rSe os PP acabarem, ele não pode mais\nusar aquele golpe.\rAí você deve levar o Pokémon ao\nCentro Pokémon.
+
+[4] ecec477eb0
+Eu não sou Treinador.\rMas, se cruzar o olhar com um deles,\nprepare-se para batalhar.
+
+[5] 1f050daee5
+Ei, você aí!\rComo é que não reparou na minha casa,\nque chama tanta atenção?\fPode parar aí!\r
+
+[6] bf1efbbaf4
+Seguindo esse caminho para o norte,\nvocê verá a casa do Sr. Pokémon.\rMas, antes de ir, deixe-me terminar o\nque tenho a dizer.\rVocê tem… alguma Bolota? As árvores\nde Bolotas dão uma por dia. Eu também\ftenho uma dessas árvores!\rAs Bolotas são incríveis. Dá para fazer\nPoké Bolas e outras coisas.\rSão muito úteis.\rAcho que é o destino, porque tenho uma\ncoisa para você!\r
+
+[8] b48094f9f0
+Com essa Caixa de Bolotas, dá para\nlevar um montão delas.\rVocê vai juntar uma bela coleção\nde Bolotas!\r
+
+[9] 783d7d5639
+Rota 30\nCherrygrove ao sul
+
+[10] ce73be650d
+Casa do Sr. Pokémon\nSiga em Frente!
+
+[11] 958ffd4eff
+Casa do Sr. Pokémon
+
+[12] 7adadd919a
+Dicas para Treinadores\rNão roube o Pokémon dos outros!\rAs Poké Bolas só devem ser lançadas em\nPokémon selvagens!
+
+[13] 6166e07116
+Oh! Você está com os Tênis de Correr.\rCom eles, parece que a gente voa,\nnão é?\rMas cuidado com os Treinadores e os\nPokémon selvagens!\rO barulho da corrida chama a\natenção deles.

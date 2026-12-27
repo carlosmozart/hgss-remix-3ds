@@ -1,0 +1,549 @@
+# Nomes por extenso dos golpes abreviados em 0750.txt (índice e hash de lá).
+# A ferramenta monta com eles as frases "X usou Y!" da batalha.
+#! largura=216
+
+[2] dce0121a91
+Golpe de Caratê
+
+[4] 1bafdca62e
+Soco de Cometa
+
+[6] 25cdefe2ac
+Dia de Pagamento
+
+[14] 2e9f1fff5c
+Dança das Espadas
+
+[17] 59e0352113
+Ataque de Asa
+
+[21] 1edb76c021
+Pancada Brusca
+
+[22] 0e1275fa54
+Chicote de Vinha
+
+[27] 67ca8d8970
+Chute Rolante
+
+[28] 73c3a1fe05
+Ataque de Areia
+
+[30] b1eb6fd44f
+Ataque de Chifre
+
+[31] b3b442ae4e
+Ataque Furioso
+
+[34] 6fee68d180
+Pancada Corporal
+
+[39] 156cbf6442
+Chicote de Cauda
+
+[40] b44f445909
+Ferrão Venenoso
+
+[42] a9d9213340
+Míssil de Espinhos
+
+[49] fa16aca77b
+Explosão Sônica
+
+[55] 1fbaa895c8
+Revólver d’Água
+
+[58] 22dab8cf47
+Raio Congelante
+
+[60] 5a1946cc46
+Feixe Psíquico
+
+[61] 6a4b01de3a
+Jato de Bolhas
+
+[68] f4018045cf
+Contra-atacar
+
+[69] db402e2d84
+Arremesso Sísmico
+
+[78] 434fd46bc2
+Pó Atordoante
+
+[80] f604531721
+Dança das Pétalas
+
+[82] 10674633fd
+Ira do Dragão
+
+[83] 6b4a92e284
+Chama Furacão
+
+[86] 439f6cac55
+Onda de Trovão
+
+[88] 32281f3097
+Lançamento de Rocha
+
+[98] cbe2f3a4fb
+Ataque Rápido
+
+[101] 595395f9d0
+Sombra Noturna
+
+[108] ab03688ba3
+Cortina de Fumaça
+
+[109] dce2078e26
+Raio da Confusão
+
+[111] 5e3900b286
+Espiral de Defesa
+
+[116] d0bcfd1c13
+Focalizar Energia
+
+[119] 97cd706bb4
+Ataque Espelhado
+
+[124] 1e8722e8e1
+Ataque de Lama
+
+[125] eb6aa33b54
+Bastão de Osso
+
+[126] 8daa04ebb7
+Rajada de Fogo
+
+[131] c3bbefcb1b
+Canhão de Espinhos
+
+[137] 608ca64f74
+Olhar Penetrante
+
+[138] 6fca328e77
+Devorador de Sonhos
+
+[143] 0c522ab407
+Ataque do Céu
+
+[146] de964752d3
+Soco Estonteante
+
+[151] 34a75c94cd
+Armadura Ácida
+
+[152] a9eb84b000
+Martelo Caranguejo
+
+[154] 9014aaf7e1
+Golpes de Fúria
+
+[157] 1aa252843f
+Deslize de Pedras
+
+[170] c20f04cd76
+Leitura Mental
+
+[177] 9a880d3989
+Explosão Aérea
+
+[178] 59d63ef97a
+Esporo de Algodão
+
+[180] 997befeb40
+Ataque Rancoroso
+
+[184] f459f2a2f9
+Face Assustadora
+
+[185] 225568df08
+Ataque Dissimulado
+
+[187] 37f5442a5f
+Tambor Máximo
+
+[188] 95737dff04
+Bomba de Lodo
+
+[194] b6baeca821
+Laço do Destino
+
+[195] c186f1cac8
+Canção do Perecer
+
+[198] 1e58ea8492
+Fúria de Ossos
+
+[201] d8bacad21e
+Tempestade de Areia
+
+[206] 4bcde5f86a
+Corte Artificial
+
+[208] a2b2fc80bf
+Leite da Cura
+
+[210] 488b26221b
+Cortador de Fúria
+
+[214] ac8b14d69a
+Ataque Sonâmbulo
+
+[220] 01bd06bc69
+Divisão de Dor
+
+[225] 2f88fe7b07
+Sopro do Dragão
+
+[231] fb67fc8584
+Cauda de Ferro
+
+[232] 5b619f0034
+Garra de Metal
+
+[233] 058743c050
+Lançamento Vital
+
+[238] f71136c52f
+Golpe Cruzado
+
+[240] 3af27e5421
+Dança da Chuva
+
+[243] 088500bd18
+Casaco Espelhado
+
+[244] 3539756e1e
+Carga Psíquica
+
+[245] 10b6f982f2
+Velocidade Extrema
+
+[257] acd7ffdb29
+Onda de Calor
+
+[264] 7ab4a793c0
+Soco Concentrado
+
+[265] 12d2720238
+Essência Salgada
+
+[267] 7493c5201d
+Poder da Natureza
+
+[285] 365fb02fb9
+Troca de Habilidade
+
+[290] d92321bae6
+Poder Secreto
+
+[292] 2ce632d718
+Golpe de Braço
+
+[294] b62f5b86f1
+Cauda Ardente
+
+[295] 70f3b11dd2
+Purga de Esplendor
+
+[296] 661f1a3b3d
+Bola de Névoa
+
+[297] e530866e99
+Dança das Penas
+
+[298] 127a62f879
+Dança da Confusão
+
+[299] 6c0c8754e6
+Chute Labareda
+
+[300] b503009b63
+Campo de Lama
+
+[302] d377e42b37
+Braço de Agulha
+
+[305] bf8e2652fc
+Presa Venenosa
+
+[306] 70b82d69b6
+Garra Esmagadora
+
+[307] effaa11097
+Queimadura Explosiva
+
+[309] a34bc38212
+Meteoro Esmagador
+
+[311] e43a27eea7
+Esfera Climática
+
+[313] dd52096d19
+Lágrimas Falsas
+
+[314] 6e9857fb48
+Cortador de Ar
+
+[317] a18ad0d3e2
+Tumba de Rochas
+
+[318] 035806f447
+Vento Prateado
+
+[320] 9b98d985b5
+Assobio da Grama
+
+[322] e1835fb7b7
+Poder Cósmico
+
+[323] 444f1603cc
+Jato Aquático
+
+[324] 32968cb1a6
+Feixe Sinalizador
+
+[326] 1920e7f326
+Extrassensorial
+
+[327] b70c3bde9b
+Direto Celeste
+
+[328] 3ca03a1c1d
+Fosso de Areia
+
+[330] dad7549865
+Água Barrenta
+
+[331] ac790931da
+Projétil de Semente
+
+[333] 3bab8bf0b9
+Lança Congelada
+
+[334] c947ab9a22
+Defesa de Ferro
+
+[337] 9b6680cac3
+Garra de Dragão
+
+[342] 25b456f8cd
+Cauda Venenosa
+
+[344] 15ef1f2c57
+Investida Trovão
+
+[346] 4af0cf8d8e
+Esporte Aquático
+
+[348] b1fea1d262
+Lâmina de Folha
+
+[349] f544197902
+Dança do Dragão
+
+[350] 0b14072214
+Explosão de Rocha
+
+[351] dd4f20a661
+Onda de Choques
+
+[354] da9001688e
+Impulso Psíquico
+
+[357] 54eacd9b34
+Olho Milagroso
+
+[358] 49dc2cdf0f
+Tapa do Despertar
+
+[359] 590837bd63
+Braço de Martelo
+
+[361] 3c6ca13eb6
+Desejo de Cura
+
+[366] d9d7e3d085
+Vento de Cauda
+
+[368] 476d1d8dc9
+Explosão Metálica
+
+[375] da9276300c
+Mudança de Estado
+
+[377] 1eb87dfbbd
+Bloqueio de Cura
+
+[379] d41045b419
+Truque de Troca
+
+[380] ab37f29d14
+Ácido Gástrico
+
+[381] 80fa3d59bd
+Cântico da Sorte
+
+[384] 042378c7c2
+Troca de Força
+
+[385] 1722f526f5
+Troca de Defesa
+
+[387] 0ebb89199f
+Último Recurso
+
+[388] 263452a64a
+Semente da Preocupação
+
+[389] 301400cbac
+Soco Enganador
+
+[390] 9b923b11d3
+Espinhos Tóxicos
+
+[391] 80c61a3cd4
+Troca de Coração
+
+[393] 95da235872
+Levitação Magnética
+
+[394] addd66cf98
+Blitz de Labaredas
+
+[395] 0748c55d4c
+Palma da Força
+
+[397] 9e5c72f351
+Polidor de Rocha
+
+[398] 7efc9cf618
+Golpe Envenenado
+
+[400] f29913796d
+Talho Noturno
+
+[402] 2cfabcad84
+Bomba de Sementes
+
+[405] 3eba784614
+Zumbido de Inseto
+
+[406] 7b426ec0ff
+Pulso do Dragão
+
+[407] da34b41b25
+Investida do Dragão
+
+[408] 9d2c5f71d7
+Gema Poderosa
+
+[410] 7c8a472e68
+Onda de Vácuo
+
+[411] 797764300b
+Explosão Focalizada
+
+[412] 89acd839e3
+Bola de Energia
+
+[413] 41fab891d4
+Pássaro Bravo
+
+[414] 4fe8b7d92a
+Poder da Terra
+
+[415] 26cf01df46
+Hora da Troca
+
+[417] b0c6b5fafa
+Trama Maldosa
+
+[421] 1ad6b697a2
+Garra Sombria
+
+[422] 93ebae7605
+Presa Trovejante
+
+[424] fae94135ae
+Presas de Fogo
+
+[425] 081d7b7b52
+Furtividade nas Sombras
+
+[426] 1281a33bce
+Bomba de Lama
+
+[427] 1a9ee3a032
+Corte Psíquico
+
+[429] 30cb5f0bd6
+Tiro no Espelho
+
+[430] 45c7983b84
+Canhão de Flash
+
+[433] a22068ec27
+Truque de Agilidade
+
+[434] cb248b28fc
+Meteoro do Dragão
+
+[436] abe9a85fd9
+Chuva de Lava
+
+[437] 392f4c18e6
+Tempestade de Folhas
+
+[438] 06a409a281
+Chicote Poderoso
+
+[439] 3e6d8d86bd
+Demolidor de Pedras
+
+[441] 1842ef09c4
+Tiro de Sujeira
+
+[442] f056c7bbed
+Cabeça de Ferro
+
+[444] ea929ef2e4
+Gume de Pedra
+
+[452] f00e04e953
+Martelo de Madeira
+
+[454] 1789c20062
+Ordem de Ataque
+
+[455] e66a90eb6b
+Ordem de Defesa
+
+[456] 93ee5f71e9
+Ordem de Cura
+
+[459] 41a4e38a59
+Rugido do Tempo
+
+[460] b78e7b6e71
+Laceração Espacial
+
+[462] 1183e827f4
+Aperto Esmagador
+
+[463] aff4c498df
+Tempestade de Magma
+
+[464] 0bc7386930
+Vácuo da Escuridão
+
+[465] a7019f638f
+Semente Ofuscante
+
+[466] 0dc028631a
+Vento Ominoso
+
+[467] b3d2cf37f5
+Força das Sombras

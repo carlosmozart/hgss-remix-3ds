@@ -1,0 +1,58 @@
+#! nomes dialogo
+
+[0] b3640b051c
+Lyra: {STRVAR_1 3, 0, 0}!\rO Professor Elm estava procurando\nvocê. Já passou no laboratório dele?
+
+[1] 8edb35db23
+Ethan: {STRVAR_1 3, 0, 0}!\rO Professor Elm estava procurando\nvocê. Já passou no laboratório dele?
+
+[2] b54fedca6a
+Lyra: Meu MARILL é muito fofo…\nMas {STRVAR_1 0, 1, 0} também é uma\fgraça, {STRVAR_1 3, 0, 0}!
+
+[3] b51d10b713
+Ethan: Meu MARILL é muito legal…\nMas {STRVAR_1 0, 1, 0} também é bem\fmaneiro, {STRVAR_1 3, 0, 0}!
+
+[4] fe8f31a8fd
+MARILL: Cururuuum.
+
+[5] 14044ef9b9
+Lyra: Não é curioso como sair com um\nPokémon deixa tudo bem mais divertido?\r{STRVAR_1 3, 0, 0}! Vá a vários lugares e fale\ncom seus Pokémon!\rAposto que você vai descobrir muita\ncoisa sobre eles!
+
+[6] bc9a8a68cf
+Ethan: Não é curioso como sair com um\nPokémon deixa tudo bem mais divertido?\r{STRVAR_1 3, 0, 0}! Vá a vários lugares e fale\ncom seus Pokémon!\rAposto que você vai descobrir muita\ncoisa sobre eles!
+
+[7] f499b83fd1
+Lyra: Oi, {STRVAR_1 3, 0, 0}! Como vão seus\nPokémon? Não se esqueça de falar com…\rO que é isso? Seu Pokémon está\nsegurando uma folha…\rSerá uma Folha Brilhante?\nDiz a lenda que só um Pokémon com um\flaço muito forte com as pessoas acha\fuma folha dessas…\rAntigamente, quem juntava cinco delas\nfazia uma linda coroa…\rUau! Eu sabia que você ia conseguir,\n{STRVAR_1 3, 0, 0}! Me mostre quando\fachar outra!
+
+[8] a5e97fcada
+Ethan: Oi, {STRVAR_1 3, 0, 0}! Como vão seus\nPokémon? Não se esqueça de falar com…\rO que é isso? Seu Pokémon está\nsegurando uma folha…\rSerá uma Folha Brilhante?\nDiz a lenda que só um Pokémon com um\flaço muito forte com as pessoas acha\fuma folha dessas…\rAntigamente, quem juntava cinco delas\nfazia uma linda coroa…\rUau! Eu sabia que você ia conseguir,\n{STRVAR_1 3, 0, 0}! Me mostre quando\fachar outra!
+
+[9] 24370bc4f6
+Lyra: Oi, {STRVAR_1 3, 0, 0}!\nComo vai o Pokémon que anda com você?\rFale com ele de vez em quando durante a\ncaminhada, para a amizade crescer!\r… Oh!\rVocê achou uma Folha Brilhante! Deixa\neu ver!\rRá! O total de folhas é…\r{STRVAR_1 50, 1, 0}!\rÉ isso aí! Continue assim. O que falta\npara a coroa: {STRVAR_1 50, 2, 0}!
+
+[10] 7c63034b83
+Ethan: Oi, {STRVAR_1 3, 0, 0}!\nComo vai o Pokémon que anda com você?\rFale com ele de vez em quando durante a\ncaminhada, para a amizade crescer!\r… Oh!\rVocê achou uma Folha Brilhante! Deixa\neu ver!\rRá! O total de folhas é…\r{STRVAR_1 50, 1, 0}!\rÉ isso aí! Continue assim. O que falta\npara a coroa: {STRVAR_1 50, 2, 0}!
+
+[11] 340fa212c5
+Lyra: Oi, {STRVAR_1 3, 0, 0}!\nComo vai o Pokémon que anda com você?\rFale com ele de vez em quando durante a\ncaminhada, para a amizade crescer!\r…\rRá!\nVocê já juntou cinco Folhas Brilhantes!\rDeixa eu fazer uma coroa com elas!\nE tem mais… Leve isto também!\r
+
+[12] 802cf3f726
+Ethan: Oi, {STRVAR_1 3, 0, 0}!\nComo vai o Pokémon que anda com você?\rFale com ele de vez em quando durante a\ncaminhada, para a amizade crescer!\r…\rRá!\nVocê já juntou cinco Folhas Brilhantes!\rDeixa eu fazer uma coroa com elas!\nE tem mais… Leve isto também!\r
+
+[13] bae10936f9
+Lyra: Cuide dessa amizade com os\nPokémon por muitos e muitos anos!
+
+[14] b8ad5ea511
+Ethan: Cuide dessa amizade com os\nPokémon por muitos e muitos anos!
+
+[15] add99d76c7
+Lyra: Oi, {STRVAR_1 3, 0, 0}!\nComo vai o seu Pokémon?\rFale com ele de vez em quando durante a\ncaminhada, para a amizade crescer!\r…\rAh, entendi. Você veio ver o prêmio\ncom {STRVAR_1 1, 1, 0}?\r
+
+[16] 11d71b4e8a
+Ethan: Oi, {STRVAR_1 3, 0, 0}!\nComo vai o seu Pokémon?\rFale com ele de vez em quando durante a\ncaminhada, para a amizade crescer!\r…\rAh, entendi. Você veio ver o prêmio\ncom {STRVAR_1 1, 1, 0}?\r
+
+[17] 6ef29ba1c7
+É um Wii!\rO Wii também é um sucesso em Johto!
+
+[18] 13b856dccd
+Não se mexe no PC dos outros!

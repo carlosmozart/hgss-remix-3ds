@@ -1,0 +1,334 @@
+# Telas da Pokédex. Cada texto tem o limite da sua janela.
+
+[0] aac7ab6cb1 largura=96
+VISTOS
+
+[1] 428fa2b6f3 largura=96
+CAPTURADOS
+
+[8] 9c9cf99982 largura=64 fonte=4
+INFO
+
+[10] 64c38cf29a largura=32
+ALT.
+
+[11] 404e0bbdbc largura=32
+PESO
+
+[12] 69287cf347 largura=216
+Modo de Busca
+
+[13] c2fbe961a8 largura=216
+Escolha os critérios da busca.
+
+[14] 5e054413da largura=216
+Resultado da Busca
+
+[15] c0886a4821 largura=216
+ACHADOS {STRVAR_1 52, 0, 0}
+
+[16] 351bdf6ff5 largura=216
+Escolha a ordem da lista.
+
+[17] 3a004a04bd largura=216
+Listar pela primeira letra do nome.
+
+[18] 017d3a51d1 largura=216
+Listar por tipo.
+
+[19] 9880f8e1cd largura=216
+Listar por faixa de peso.
+
+[20] 14add31332 largura=216
+Listar por faixa de altura.
+
+[21] 6dd765a68a largura=216
+Listar pela forma do corpo.
+
+[22] 1eb445f1ce largura=216
+Listar por região.
+
+[23] 958a0fe03b largura=216
+Nenhum Pokémon foi encontrado.
+
+[24] 7b758affa1 largura=216
+Nada…
+
+[25] ba2b5a5fc8 largura=216
+Buscando…
+
+[26] 683e61c81d largura=40
+ORDEM
+
+[27] a9d371451b largura=40
+NOME
+
+[28] 6e9816a8e9 largura=40
+TIPO
+
+[29] 64c38cf29a largura=40
+ALT.
+
+[30] 404e0bbdbc largura=40
+PESO
+
+[31] bf1a890e68 largura=40
+ÁREA
+
+[32] 49b71cfc6d largura=48
+FORMA
+
+[35] 995f2d9ddf largura=64
+LIMPAR
+
+[36] 7196e7c29d largura=64
+BUSCAR
+
+[37] 1507c40f04 largura=64
+VOLTAR
+
+[38] 49e857e1bf largura=130
+{STRVAR_1 52, 0, 0},{STRVAR_1 50, 1, 0}
+
+[39] 9ce3bd4224 largura=64
+OK
+
+[40] 1507c40f04 largura=64
+VOLTAR
+
+[41] aebc2854f4 largura=88 fonte=4
+Por número
+
+[42] 3ae085e5fa largura=88 fonte=4
+A a Z
+
+[43] 4bc8aaa274 largura=88 fonte=4
+Mais pesado
+
+[44] 1bcd5e0054 largura=88 fonte=4
+Mais leve
+
+[45] 6040f85475 largura=88 fonte=4
+Mais alto
+
+[46] c513b86922 largura=88 fonte=4
+Mais baixo
+
+[47] ae1ef01432 largura=70 fonte=4
+Sombrio
+
+[48] 468d79c2e0 largura=70 fonte=4
+Pedra
+
+[49] 0d32f6d295 largura=70 fonte=4
+ Psíquico
+
+[50] 2c2d161014 largura=70 fonte=4
+ Lutador
+
+[51] da13c60d05 largura=70 fonte=4
+Planta
+
+[52] 0a2af398fe largura=70 fonte=4
+Gelo
+
+[53] bf44c9857b largura=70 fonte=4
+ Fantasma
+
+[54] 143e94af41 largura=70 fonte=4
+Terra
+
+[55] 5612bd0abe largura=70 fonte=4
+ Elétrico
+
+[56] 6de0b0c656 largura=70 fonte=4
+ Venenoso
+
+[57] eb22c5e28a largura=70 fonte=4
+Dragão
+
+[58] 45e118d056 largura=70 fonte=4
+Normal
+
+[59] f958260588 largura=70 fonte=4
+Aço
+
+[60] 03f0feecec largura=70 fonte=4
+Voador
+
+[61] 78baebfcb4 largura=70 fonte=4
+Fogo
+
+[62] de9b1be49d largura=70 fonte=4
+Água
+
+[63] 271befc09e largura=70 fonte=4
+Inseto
+
+[65] c8f1d767dd largura=56 fonte=4
+JOHTO
+
+[66] ca36678081 largura=56 fonte=4
+KANTO
+
+[67] 25ba44ec3b largura=56 fonte=4
+INCERTA
+
+[114] 3f3a489c72 largura=120
+Macho
+
+[115] b7c17e97d3 largura=120
+Fêmea
+
+[116] f90708353d largura=120
+Mar Oeste
+
+[117] a7c29949d9 largura=120
+Mar Leste
+
+[118] cca84d07c5 largura=120
+Manto Planta
+
+[119] 1390b26445 largura=120
+Manto Areia
+
+[120] e386cc5b16 largura=120
+Manto Lixo
+
+[121] fedf2ab148 largura=120
+Forma única
+
+[122] d36b3f0e61 largura=112
+Dex JP
+
+[123] 7f68667274 largura=112
+Dex EN
+
+[124] 0b71177a4c largura=112
+Dex FR
+
+[125] 86c6289955 largura=112
+Dex AL
+
+[126] d338ac477a largura=112
+Dex IT
+
+[127] 652b856323 largura=112
+Dex ES
+
+[128] 070e0992a5 largura=112
+Área Desconhecida
+
+[129] a0cf424734 largura=56
+Manhã
+
+[130] 987b9ced08 largura=56
+Dia
+
+[131] 1097b553dc largura=56
+Noite
+
+[132] b02cbd93fe largura=48
+HORA
+
+[134] 1ac37f5084 largura=144
+VER TODAS
+
+[135] 1ac37f5084 largura=144
+VER TODAS
+
+[136] 129e460868 largura=96
+Comparar Altura
+
+[137] 6780424ef9 largura=96
+Comparar Peso
+
+[138] 46355d61e9 largura=64
+1,5 m
+
+[139] 46355d61e9 largura=64
+1,5 m
+
+[140] 65ac759932 largura=64
+40,0 kg
+
+[141] 4059d9dc54 largura=64
+41,0 kg
+
+[142] bf1a890e68 largura=72 fonte=4
+ÁREA
+
+[143] 88087292ed largura=72 fonte=4
+TAMANHO
+
+[144] e518058170 largura=216 fonte=4
+Registrado na Pokédex.
+
+[145] d5da2bd81c largura=120
+Forma Normal
+
+[146] b31c13c109 largura=120
+Forma Ataque
+
+[147] 315833367b largura=120
+Forma Defesa
+
+[148] eefc6483fb largura=120
+Forma Veloz
+
+[149] ca7c40c849 largura=120
+Forma Terra
+
+[150] 426d8da2cb largura=120
+Forma Céu
+
+[151] 32b8ee4558 largura=120
+Forma Alterada
+
+[152] 1be096b060 largura=120
+Forma Origem
+
+[160] 45e118d056 largura=120
+Normal
+
+[161] 3f50f49ce6 largura=120
+Forma Sol
+
+[162] 19bec1968e largura=120
+Forma Chuva
+
+[163] f4d01db15d largura=120
+Forma Neve
+
+[164] a76a015f07 largura=120
+Forma Nublada
+
+[165] 480f00e31b largura=120
+Forma Ensolarada
+
+[166] 471aeb2efa largura=120
+Orelha espetada
+
+[168] d0765bbac1 largura=80 fonte=4
+COMPARAR
+
+[169] c5f9c9a50b largura=130
+Comparar {STRVAR_1 0, 0, 0}
+
+[170] 2f0bd29d08 largura=48
+FORMAS
+
+[171] b02cbd93fe largura=96 fonte=4
+TROCAR
+
+[172] 1507c40f04 largura=96 fonte=4
+VOLTAR
+
+[173] 1507c40f04 largura=64 fonte=4
+VOLTAR
+
+[174] 033ed73040 largura=120 fonte=4
+VOLTAR À LISTA
+
+[175] 7518b26b8e largura=130
+{STRVAR_1 51, 0, 0},{STRVAR_1 51, 1, 0} m

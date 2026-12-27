@@ -1,0 +1,1541 @@
+# Itens no plural, por extenso, para o meio das frases ("3 Poções").
+#! largura=150 codigos=32 unicos
+
+[1] b89fd5cda4
+Bolas Mestras
+
+[2] 58ac0458d4
+Ultra Bolas
+
+[3] 9c19bd6ffe
+Grandes Bolas
+
+[4] f94bb2898f
+Poké Bolas
+
+[5] 4fac765a99
+Bolas Safári
+
+[6] 86cff2cfd4
+Bolas Tela
+
+[7] 9d580f1619
+Bolas Mergulho
+
+[8] fd68030b89
+Bolas de Ninho
+
+[9] 074941a51c
+Bolas de Repetição
+
+[10] 34c2a34364
+Bolas Tempo
+
+[11] 2d9cc10e10
+Bolas Luxo
+
+[12] 981b944e54
+Bolas Presenteadas
+
+[13] b2921b7ced
+Bolas de Penumbra
+
+[14] a78715eb41
+Bolas de Cura
+
+[15] 686edabdee
+Bolas Rápidas
+
+[16] 423872986e
+Bolas Estima
+
+[17] 08f100badc
+Poções
+
+[18] 9ff69eedb3
+Antídotos
+
+[19] 018a0268f8
+Antiqueimaduras
+
+[20] eb6a70a0cf
+Descongelantes
+
+[21] b50cf65e24
+Despertares
+
+[22] 2d6f803f77
+Curas de Paralisia
+
+[23] 807a845dc8
+Restaurações
+
+[24] fd3a564da8
+Poções Máximas
+
+[25] 2bf9409acb
+Hiperpoções
+
+[26] 04a2ca5472
+Superpoções
+
+[27] 3864cb6fb7
+Curas Totais
+
+[28] dfaddd5869
+Reviveres
+
+[29] 31c4e99991
+Máximos Reviveres
+
+[30] 68d5bf54f7
+Águas Frescas
+
+[31] f6e859e1e2
+Refrigerantes
+
+[32] 3d035dcd24
+Limonadas
+
+[33] 0502e77418
+Leites Moomoo
+
+[34] 7d477911ed
+Pós Energéticos
+
+[35] 706a342294
+Raízes Energéticas
+
+[36] 3a9ea473bf
+Pós Curativos
+
+[37] 2c9a972ea9
+Ervas Reviver
+
+[38] 3d6269924a
+Éteres
+
+[39] 447106a1dd
+Éteres Máximos
+
+[40] 11497d56bf
+Elixires
+
+[41] 95d4d00c2f
+Elixires Máximos
+
+[42] 54aec68c5c
+Biscoitos de Lava
+
+[43] c6ddd1d67b
+Sucos de Fruta
+
+[44] 437cb68301
+Cinzas Sagradas
+
+[45] c3ebffd9a9
+PS Up
+
+[46] 0bd9da2809
+Proteínas
+
+[47] 39ef434c2c
+Ferros
+
+[48] 0f7e2ded5a
+Carbonos
+
+[49] 5bb2324bda
+Cálcios
+
+[50] e9f02998de
+Doces Raros
+
+[51] a236294d20
+PP Up
+
+[52] 2b3a5a11c1
+Zincos
+
+[53] 0bb8c14c7c
+PP Máximos
+
+[54] f421190760
+Doces da Floresta
+
+[55] 7608ad018a
+Guardas Especiais
+
+[56] 663922ff29
+Golpes Medonhos
+
+[57] 6741b9607d
+Ataques X
+
+[58] 133ac303ec
+Defesas X
+
+[59] 979385e8c7
+Velocidades X
+
+[60] 64b5963c29
+Precisões X
+
+[61] 7f4b1f9337
+Especiais X
+
+[62] 90ec5c291c
+Defesas Especiais X
+
+[63] 33d7f27f30
+Pokébonecos
+
+[64] 36b6bf1c60
+Caudas Macias
+
+[65] 6dcab4b58e
+Flautas Azuis
+
+[66] 70268f1865
+Flautas Amarelas
+
+[67] e4a6a8654a
+Flautas Vermelhas
+
+[68] 8fdc4598d5
+Flautas Pretas
+
+[69] bb2a1699ee
+Flautas Brancas
+
+[70] d437e34627
+Sais de Shoal
+
+[71] e0205f4f05
+Conchas Shoal
+
+[72] 8791b8e218
+Cacos Vermelhos
+
+[73] 5571e0cc77
+Cacos Azuis
+
+[74] 5ad5821187
+Cacos Amarelos
+
+[75] 5cd6d9b24f
+Cacos Verdes
+
+[76] 513a7ad9ba
+Super Repelentes
+
+[77] f3c57b6e0f
+Repelentes Máximos
+
+[78] e3c8b3a62d
+Cordas de Fuga
+
+[79] 772c20e603
+Repelentes
+
+[80] 8d8e937ad6
+Pedras Solares
+
+[81] 652e17788f
+Pedras da Lua
+
+[82] cd4e587a9d
+Pedras de Fogo
+
+[83] 9a47f7c91d
+Pedras do Trovão
+
+[84] 98cb9019b1
+Pedras d’Água
+
+[85] 0cbdda8417
+Pedras Folha
+
+[86] 20631480ad
+Cogumelinhos
+
+[87] 4abf6d8d24
+Cogumelões
+
+[88] b0e7db565d
+Pérolas
+
+[89] 737481e91f
+Pérolas Grandes
+
+[90] d89e710584
+Pós Estelares
+
+[91] 460149b823
+Fragmentos de Estrela
+
+[92] 29df3aaf14
+Pepitas
+
+[93] 703181ff24
+Escamas de Coração
+
+[94] 4c3e3ab8ee
+Mel Doce
+
+[95] c0eb323f05
+Adubos de Crescimento
+
+[96] 6690f910c7
+Adubos Úmidos
+
+[97] 407f000354
+Adubos Firmes
+
+[98] 4c9be61e78
+Adubos Viscosos
+
+[99] 8342765a2e
+Fósseis Raiz
+
+[100] 3915c6d5c4
+Fósseis Garra
+
+[101] 625922ff11
+Fósseis Espiral
+
+[102] d68abb8812
+Fósseis Cúpula
+
+[103] 711abb7ea3
+Âmbares Velhos
+
+[104] c1e36d4034
+Fósseis Armadura
+
+[105] 4a9d5ab8b9
+Fósseis Crânio
+
+[106] bbd8897c17
+Ossos Raros
+
+[107] 7e64cb0da0
+Pedras do Brilho
+
+[108] 05f4831ae4
+Pedras do Crepúsculo
+
+[109] d491ffd0dc
+Pedras da Alvorada
+
+[110] 89f4d0215a
+Pedras Ovais
+
+[111] 4bac6dd49f
+Pedras Sagradas
+
+[112] e105204ad6
+Orbes de Platina
+
+[135] 42ae956163
+Orbes de Diamante
+
+[136] 2bf0948004
+Orbes Brilhantes
+
+[137] 67493473e6
+Cartas Grama
+
+[138] 6ee94b9f22
+Cartas Chama
+
+[139] 7c00b71d0e
+Cartas Bolha
+
+[140] 291def09ee
+Cartas Florais
+
+[141] ab647ae100
+Cartas Túnel
+
+[142] 87a917d62e
+Cartas Aço
+
+[143] 36f8956a02
+Cartas Coração
+
+[144] e8c7c28144
+Cartas Neve
+
+[145] 6c92c38186
+Cartas Espaço
+
+[146] 2c0c18e1c4
+Cartas Aéreas
+
+[147] b7bb6a7600
+Cartas Mosaico
+
+[148] 2568df9e4d
+Cartas Tijolo
+
+[149] a45e3c0d3c
+Frutas Cheri
+
+[150] 4b6e1148c2
+Frutas Chesto
+
+[151] b3b83613d7
+Frutas Pecha
+
+[152] 662d5a1932
+Frutas Rawst
+
+[153] 6ff5ae1509
+Frutas Aspear
+
+[154] 32cdd76111
+Frutas Leppa
+
+[155] 9bc5c7a5a0
+Frutas Oran
+
+[156] 950b065d95
+Frutas Persim
+
+[157] 54b7f4e486
+Frutas Lum
+
+[158] 526427fd19
+Frutas Sitrus
+
+[159] eaa4b4c3f4
+Frutas Figy
+
+[160] d74281e6e3
+Frutas Wiki
+
+[161] 3ce8c313f1
+Frutas Mago
+
+[162] f4812024b8
+Frutas Aguav
+
+[163] 1d07b72bc4
+Frutas Iapapa
+
+[164] fa097ebdf0
+Frutas Razz
+
+[165] f76479650e
+Frutas Bluk
+
+[166] 94ae0bf773
+Frutas Nanab
+
+[167] 2c846d093b
+Frutas Wepear
+
+[168] 0559d65b9c
+Frutas Pinap
+
+[169] be157d17d3
+Frutas Pomeg
+
+[170] 8f52f3ae95
+Frutas Kelpsy
+
+[171] e36a6d34ca
+Frutas Qualot
+
+[172] 032f9d7114
+Frutas Hondew
+
+[173] c4fc565085
+Frutas Grepa
+
+[174] a4fd695bb5
+Frutas Tamato
+
+[175] 9561ca8b80
+Frutas Cornn
+
+[176] fbc534c9ba
+Frutas Magost
+
+[177] 9d50796a13
+Frutas Rabuta
+
+[178] 30e0b4d0fd
+Frutas Nomel
+
+[179] 1a1f766709
+Frutas Spelon
+
+[180] 901f620b43
+Frutas Pamtre
+
+[181] cdd6a17bee
+Frutas Watmel
+
+[182] 18202cab89
+Frutas Durin
+
+[183] df4ffdec4c
+Frutas Belue
+
+[184] e71908ac02
+Frutas Occa
+
+[185] e05983b514
+Frutas Passho
+
+[186] 53411001b8
+Frutas Wacan
+
+[187] 6465eaac4c
+Frutas Rindo
+
+[188] 7fe7710b2e
+Frutas Yache
+
+[189] 7e7d603fa5
+Frutas Chople
+
+[190] e5dcc26634
+Frutas Kebia
+
+[191] 6d2c995ddb
+Frutas Shuca
+
+[192] 150072489c
+Frutas Coba
+
+[193] f041622981
+Frutas Payapa
+
+[194] 4850468f5f
+Frutas Tanga
+
+[195] 86fd4a1fb1
+Frutas Charti
+
+[196] e77b934385
+Frutas Kasib
+
+[197] 5277ccc91e
+Frutas Haban
+
+[198] 88548fc98e
+Frutas Colbur
+
+[199] 22dc5792e2
+Frutas Babiri
+
+[200] 612e465ed5
+Frutas Chilan
+
+[201] b5f77839a9
+Frutas Liechi
+
+[202] 7e5c7f526c
+Frutas Ganlon
+
+[203] 2ff86ba866
+Frutas Salac
+
+[204] a740a42d79
+Frutas Petaya
+
+[205] 3836df82dd
+Frutas Apicot
+
+[206] 7e813c06b1
+Frutas Lansat
+
+[207] cbc64926a2
+Frutas Starf
+
+[208] 12a7176057
+Frutas Enigma
+
+[209] f78cbcd9f2
+Frutas Micle
+
+[210] 9d80b37200
+Frutas Custap
+
+[211] 92e76b689b
+Frutas Jaboca
+
+[212] b8261800f3
+Frutas Rowap
+
+[213] 264e0314f3
+Pós Brilhantes
+
+[214] 31cba4ea0e
+Ervas Brancas
+
+[215] 84e7276a6d
+Pulseiras Macho
+
+[216] 35f848f147
+Compart. de Exp.
+
+[217] 1be344a866
+Garras Rápidas
+
+[218] 14e032fdb2
+Guizos Calmantes
+
+[219] a8cf165127
+Ervas Mentais
+
+[220] a5b77bd6ad
+Faixas da Escolha
+
+[221] a6c8f64530
+Pedras do Rei
+
+[222] 05cf05a53b
+Pós Prateados
+
+[223] 0a722a41ca
+Moedas Amuleto
+
+[224] f15a9dd10b
+Talismãs Puros
+
+[225] 9d43d3f65f
+Joias da Alma
+
+[226] 795e7f956c
+Dentes Abissais
+
+[227] 69b990b590
+Escamas Abissais
+
+[228] b0f120fc7b
+Bolas de Fumaça
+
+[229] 98f2c7ba9d
+Pedras Eternas
+
+[230] 8f782c5111
+Faixas Focalizadoras
+
+[231] f0eb951dab
+Ovos da Sorte
+
+[232] 0af7ce079d
+Lentes de Alcance
+
+[233] 500b7bc929
+Revest. Metálico
+
+[234] 79dfeb52ec
+Sobras
+
+[235] 13619be808
+Escamas de Dragão
+
+[236] 3b2a698409
+Esferas de Luz
+
+[237] 7eef925775
+Areias Macias
+
+[238] 94c6713ce7
+Pedras Duras
+
+[239] fd3e3ffc2c
+Sementes Milagrosas
+
+[240] d13166d31b
+Óculos Pretos
+
+[241] be85bd6a4f
+Faixas Pretas
+
+[242] 929a0697f0
+Ímãs
+
+[243] 519ac87c05
+Águas Místicas
+
+[244] 639637509c
+Bicos Afiados
+
+[245] c11eac2a54
+Farpas Venenosas
+
+[246] ee4bcdfe1d
+Gelos Eternos
+
+[247] 654eba6620
+Talismãs de Feitiço
+
+[248] c9e718cafb
+Colheres Tortas
+
+[249] 1d8f8d3880
+Carvões
+
+[250] c7b85a9529
+Presas de Dragão
+
+[251] 7c2bcaf06f
+Lenços de Seda
+
+[252] 2e316aaa43
+Melhoras
+
+[253] aba7287873
+Sinos de Concha
+
+[254] e71c5ceb99
+Incensos do Mar
+
+[255] 29c94d2a0d
+Incensos Calmos
+
+[256] c269cfab6e
+Socos da Sorte
+
+[257] d7746489ce
+Pós Metálicos
+
+[258] 0d9c35f9c1
+Ossos Grossos
+
+[259] b0cca9f920
+Alhos-porós
+
+[260] 6a4e79c5dc
+Lenços Vermelhos
+
+[261] fc1fe83fc7
+Lenços Azuis
+
+[262] 6c60735144
+Lenços Rosa
+
+[263] ffc006ac86
+Lenços Verdes
+
+[264] ad25517dca
+Lenços Amarelos
+
+[265] a3a4b09849
+Lentes Amplas
+
+[266] 8ea00d6378
+Faixas Musculosas
+
+[267] 799ced9d9f
+Óculos Sábios
+
+[268] 5300966158
+Cintos Perito
+
+[269] dc49e68c1e
+Argilas Leves
+
+[270] 352c6459cf
+Orbes da Vida
+
+[271] 422b58baf3
+Ervas de Força
+
+[272] 50162c514b
+Orbes Tóxicos
+
+[273] c473ea2595
+Orbes Chama
+
+[274] eb00714c69
+Pós Rápidos
+
+[275] 0e267f64cb
+Cintas de Foco
+
+[276] e460a59a89
+Lentes de Zoom
+
+[277] ccc9ebe332
+Metrônomos
+
+[278] df211f15d1
+Bolas de Ferro
+
+[279] d16158de30
+Caudas Lentas
+
+[280] 398af565a7
+Laços do Destino
+
+[281] 164c7ff43a
+Lodos Pretos
+
+[282] 0e9df4918c
+Rochas Geladas
+
+[283] 15e278e0cb
+Rochas Lisas
+
+[284] 042c40d33a
+Rochas Quentes
+
+[285] 3fab403ce8
+Rochas Úmidas
+
+[286] 58bbe1b7f4
+Garras Firmes
+
+[287] 47c5b229b7
+Lenços da Escolha
+
+[288] 6434956de0
+Farpas Grudentas
+
+[289] 5f6c75fc66
+Braçadeiras de Poder
+
+[290] 0a7995ccee
+Cintos de Poder
+
+[291] 3dccebe88a
+Lentes de Poder
+
+[292] e112e3885b
+Fitas de Poder
+
+[293] b314515f71
+Tornozeleiras Poder
+
+[294] d88c114e8b
+Pesos de Poder
+
+[295] f8d6fd8b81
+Cascas Soltas
+
+[296] 7c86ff92ef
+Raízes Grandes
+
+[297] a5f55dcc90
+Óculos da Escolha
+
+[298] 7a6dce27a6
+Placas Flamejantes
+
+[299] 9903005d0d
+Placas Aquosas
+
+[300] 84f0e0849b
+Placas Trovejantes
+
+[301] 6b7039f459
+Placas do Prado
+
+[302] 5fc4f75768
+Placas do Sincelo
+
+[303] ccd0611781
+Placas do Punho
+
+[304] 3206701f0b
+Placas Tóxicas
+
+[305] 908ac5a501
+Placas da Terra
+
+[306] a73b16883b
+Placas Celestes
+
+[307] 22524964f0
+Placas da Mente
+
+[308] 98a5bc3fdd
+Placas Rastejantes
+
+[309] 4fe5393279
+Placas Pétreas
+
+[310] aec5d7753d
+Placas Espectrais
+
+[311] b25d2eebfc
+Placas do Dragão
+
+[312] c579d06ad5
+Placas Tenebrosas
+
+[313] 17b20432ed
+Placas Férreas
+
+[314] 6260552ee5
+Incensos Estranhos
+
+[315] 41e89da10c
+Incensos de Rocha
+
+[316] 1b9030faee
+Incensos Plenos
+
+[317] aa866d2f26
+Incensos de Onda
+
+[318] 457c567f1d
+Incensos de Rosa
+
+[319] d66d803945
+Incensos da Sorte
+
+[320] 2a9ab741e3
+Incensos Puros
+
+[321] fc36a4aa9e
+Protetores
+
+[322] 053569b1eb
+Eletrizadores
+
+[323] c9b5748f73
+Magmarizadores
+
+[324] 2d06633e1a
+Discos Suspeitos
+
+[325] 1f4ba62d65
+Capas do Ceifador
+
+[326] 0f179f0211
+Garras de Navalha
+
+[327] f1c0e3efa7
+Presas Afiadas
+
+[328] 8c3368a05b
+MT01
+
+[329] 9200071fc0
+MT02
+
+[330] 611e988448
+MT03
+
+[331] 3bd5b7ea4b
+MT04
+
+[332] cc49612b76
+MT05
+
+[333] 70ba81db2a
+MT06
+
+[334] b991dadc8d
+MT07
+
+[335] ed5bc0584f
+MT08
+
+[336] ab7f9c6191
+MT09
+
+[337] 070eb86731
+MT10
+
+[338] cabfd62fb1
+MT11
+
+[339] 39aa704b2f
+MT12
+
+[340] e18d51dee8
+MT13
+
+[341] 539490b4e8
+MT14
+
+[342] c8f0f50c8c
+MT15
+
+[343] fa895e712d
+MT16
+
+[344] ac4aa18c30
+MT17
+
+[345] 8a6a9ef083
+MT18
+
+[346] 952a4a9cfe
+MT19
+
+[347] af1e7d7243
+MT20
+
+[348] b9ca12c987
+MT21
+
+[349] 01f5a6eb63
+MT22
+
+[350] bc402acdd1
+MT23
+
+[351] 96b63ba9ea
+MT24
+
+[352] d2683f6e86
+MT25
+
+[353] 434e8a1619
+MT26
+
+[354] c8a0487fce
+MT27
+
+[355] 200738d9af
+MT28
+
+[356] fa2e937fa1
+MT29
+
+[357] 230a7659e4
+MT30
+
+[358] 3fc20af635
+MT31
+
+[359] acd95b47fa
+MT32
+
+[360] 4e6b62c493
+MT33
+
+[361] 2cc0b953ee
+MT34
+
+[362] 4ae9b43c09
+MT35
+
+[363] 0f2c2c32be
+MT36
+
+[364] c124269ca1
+MT37
+
+[365] 023d3099b8
+MT38
+
+[366] a3bb87b87f
+MT39
+
+[367] 379abae10e
+MT40
+
+[368] da172b2e4e
+MT41
+
+[369] 6d370ebdee
+MT42
+
+[370] 542142c40e
+MT43
+
+[371] b1b8016565
+MT44
+
+[372] d7268362b2
+MT45
+
+[373] e24102ed41
+MT46
+
+[374] deee8c9f9a
+MT47
+
+[375] 5015451151
+MT48
+
+[376] f4382f1d2f
+MT49
+
+[377] 3a923a0634
+MT50
+
+[378] a34ab14e62
+MT51
+
+[379] 6812db4e0a
+MT52
+
+[380] 71ddc0ecbd
+MT53
+
+[381] 7b549df378
+MT54
+
+[382] 0e7479d671
+MT55
+
+[383] 5eca8714e8
+MT56
+
+[384] 630a3cd081
+MT57
+
+[385] d52a1d0938
+MT58
+
+[386] d880e247f1
+MT59
+
+[387] ba32eba6c4
+MT60
+
+[388] b2df32e3be
+MT61
+
+[389] 07d14ed870
+MT62
+
+[390] 1ee176b4ca
+MT63
+
+[391] 2d0f0b52f8
+MT64
+
+[392] a64655e702
+MT65
+
+[393] a5983d7769
+MT66
+
+[394] 18e06df5d8
+MT67
+
+[395] 8e896e5ec0
+MT68
+
+[396] 7b036a7e40
+MT69
+
+[397] 25da95c01c
+MT70
+
+[398] 9df240275f
+MT71
+
+[399] a62bd40836
+MT72
+
+[400] ee362e8330
+MT73
+
+[401] 899c615af3
+MT74
+
+[402] 72f27e9c44
+MT75
+
+[403] eaf02c3251
+MT76
+
+[404] 68f80e8cd2
+MT77
+
+[405] 68f4cb513a
+MT78
+
+[406] 704c5f16e2
+MT79
+
+[407] 4eb703ca36
+MT80
+
+[408] d93a4f8d91
+MT81
+
+[409] 6ab909b4cb
+MT82
+
+[410] adb99cd5d4
+MT83
+
+[411] cac88baa6c
+MT84
+
+[412] 19509e11f2
+MT85
+
+[413] 9a0c37c1ef
+MT86
+
+[414] 70d494ddc0
+MT87
+
+[415] 11770dd7c6
+MT88
+
+[416] e255823395
+MT89
+
+[417] 97485cb832
+MT90
+
+[418] e29b09edef
+MT91
+
+[419] 23ec35c489
+MT92
+
+[420] d476706a6a
+MO01
+
+[421] 2be9d4509c
+MO02
+
+[422] 3345735827
+MO03
+
+[423] d9652fcfc6
+MO04
+
+[424] 5eb6b09aaa
+MO05
+
+[425] 7143983e52
+MO06
+
+[426] cedeaed595
+MO07
+
+[427] ecb03291a9
+MO08
+
+[429] 1375f3987a
+Sacos de Saque
+
+[430] c9a6987401
+Regulamentos
+
+[431] 88af25a8b9
+Poké Radares
+
+[432] b0916bfac4
+Cartões de Pontos
+
+[433] 6d4ae6f862
+Diários
+
+[434] 01673f0028
+Estojos de Selos
+
+[435] bd4346be90
+Estojos de Moda
+
+[436] 731d25612a
+Bolsas de Selos
+
+[437] 6671c092ec
+Blocos de Amigos
+
+[438] f4131c89cb
+Chaves da Usina
+
+[439] 2f426d0e61
+Amuletos Velhos
+
+[440] 66b3d8dbc5
+Chaves Galácticas
+
+[441] ed593bf469
+Correntes Vermelhas
+
+[442] 46323fb588
+Mapas
+
+[443] d8cddfb32d
+Exploradores VS
+
+[444] 6135887d0d
+Sacolas de Moedas
+
+[445] 5c1f7c3efa
+Varas Antigas
+
+[446] dd54c3c1af
+Varas Boas
+
+[447] 506dd8fd72
+Supervaras
+
+[448] 39d2916b0e
+Regadores Psyduck
+
+[449] 2dd2c6047e
+Caixas de Poffins
+
+[450] 136e195217
+Bicicletas
+
+[451] 35c5bbadff
+Chaves da Suíte
+
+[452] 4b27957d73
+Cartas do Oak
+
+[453] 68d36f1bae
+Penas Lunares
+
+[454] 299b98623f
+Cartões de Sócio
+
+[455] 3dc6d87494
+Flautas Celestes
+
+[456] dd05f4e018
+Bilhetes S.S.
+
+[457] 1a84a8ed79
+Passes de Concurso
+
+[458] 2281deaf60
+Pedras Magma
+
+[459] 16129ece93
+Pacotes
+
+[460] 19eefb5a53
+Cupons 1
+
+[461] 7e57b287f7
+Cupons 2
+
+[462] 5c0c1253b4
+Cupons 3
+
+[463] 706ab8c968
+Chaves do Depósito
+
+[464] 6f1a952750
+Remédios Secretos
+
+[465] d56cb2d920
+Gravadores VS
+
+[466] 856523a79f
+Gracídeas
+
+[467] 2a66498f36
+Chaves Secretas
+
+[468] a3136780ac
+Caixas de Bolotas
+
+[469] 1273ac9f7f
+Relatórios UNOWN
+
+[470] 681d6144a0
+Vasos de Frutas
+
+[471] 7d01d01c83
+Achadores de Itens
+
+[472] 8149513a5e
+Cartões Azuis
+
+[473] b28a760218
+Caudas de SLOWPOKE
+
+[474] 16da392f22
+Sinos Cintilantes
+
+[475] 2e2965e823
+Cartões-chave
+
+[476] 03218c1a4e
+Chaves do Porão
+
+[477] 442937f433
+Regadores Squirtle
+
+[478] c675d8351a
+Escamas Vermelhas
+
+[479] e9846a9d3a
+Itens Perdidos
+
+[480] 52e1411b61
+Passes
+
+[481] aebb9ce0ec
+Peças de Máquina
+
+[482] 304ac3565d
+Asas de Prata
+
+[483] 680d85ad54
+Asas Arco-Íris
+
+[484] 87ba7ee040
+Ovos Misteriosos
+
+[485] 56bdd497b5
+Bolotas Vermelhas
+
+[486] 6a4c4c0744
+Bolotas Amarelas
+
+[487] 50ed300457
+Bolotas Azuis
+
+[488] 73e1c6cf06
+Bolotas Verdes
+
+[489] 1677c58c2c
+Bolotas Rosa
+
+[490] f5b8fbffb1
+Bolotas Brancas
+
+[491] 5c72ca98e4
+Bolotas Pretas
+
+[492] 03fd71b018
+Bolas Velozes
+
+[493] b71c909419
+Bolas de Nível
+
+[494] d8994ff9dd
+Bolas Isca
+
+[495] 272cc3c094
+Bolas Pesadas
+
+[496] f56e15edcb
+Bolas Amor
+
+[497] b801e2ce57
+Bolas Amigas
+
+[498] ce0f76a967
+Bolas Lua
+
+[499] 58e69b5c95
+Bolas Parque
+
+[500] 1a1d127e4e
+Bolas do Park
+
+[501] b4b5ddcfd8
+Álbuns de Fotos
+
+[502] 29b43278f3
+Sons do GB
+
+[503] 10fe8dd86e
+Sinos das Marés
+
+[504] bc8726d7b3
+Doces da Fúria
+
+[505] 5e889b23f1
+Cartões de Dados 01
+
+[506] 1654d29def
+Cartões de Dados 02
+
+[507] 0933fa314a
+Cartões de Dados 03
+
+[508] 8b5d28e4dd
+Cartões de Dados 04
+
+[509] 504389385c
+Cartões de Dados 05
+
+[510] 702b7e6cc6
+Cartões de Dados 06
+
+[511] ec0768637b
+Cartões de Dados 07
+
+[512] b4f5b34a78
+Cartões de Dados 08
+
+[513] f9750539ae
+Cartões de Dados 09
+
+[514] 688db7f834
+Cartões de Dados 10
+
+[515] 98dc3e3282
+Cartões de Dados 11
+
+[516] 2d7f994054
+Cartões de Dados 12
+
+[517] 544c59ee05
+Cartões de Dados 13
+
+[518] 89eb42d730
+Cartões de Dados 14
+
+[519] 628a6b3e86
+Cartões de Dados 15
+
+[520] 5c74b48ea8
+Cartões de Dados 16
+
+[521] b7d078f67e
+Cartões de Dados 17
+
+[522] 088513090c
+Cartões de Dados 18
+
+[523] 14eb9e9c04
+Cartões de Dados 19
+
+[524] 8df81669b2
+Cartões de Dados 20
+
+[525] 9eb5613657
+Cartões de Dados 21
+
+[526] fcdeeac547
+Cartões de Dados 22
+
+[527] 85eafafe45
+Cartões de Dados 23
+
+[528] 6c75df6762
+Cartões de Dados 24
+
+[529] 2343e60e30
+Cartões de Dados 25
+
+[530] 7ad7f4d74c
+Cartões de Dados 26
+
+[531] 9b13bfec22
+Cartões de Dados 27
+
+[532] fbcbeb2f58
+Orbes Verdes
+
+[533] e683c20a3f
+Cápsulas Trancadas
+
+[534] ef234ebe4e
+Orbes Vermelhos
+
+[535] 2d2a769b8f
+Orbes Azuis
+
+[536] e1d907f87c
+Pedras Enigma

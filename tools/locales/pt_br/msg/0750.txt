@@ -1,0 +1,1404 @@
+# Nomes dos golpes. Oficial do Brasil; abreviado quando não cabe.
+# GetMoveName guarda no máximo 15 letras. As maiúsculas (0751) saem destes.
+#! largura=72 letras=15 unicos
+
+[1] 3470368ac2
+Pancada
+
+[2] dce0121a91
+Golpe Caratê
+
+[3] 83d754ed7e
+Tapa Duplo
+
+[4] 1bafdca62e
+Soco Cometa
+
+[5] 3a4e7dee7a
+Megassoco
+
+[6] 25cdefe2ac
+Dia de Pagto
+
+[7] 669c61b2f0
+Soco de Fogo
+
+[8] c3085c48a3
+Soco de Gelo
+
+[9] 5843c4dea2
+Soco Trovão
+
+[10] 168bebddec
+Arranhão
+
+[11] a4bcebcfbb
+Agarramento
+
+[12] 3fb73b9d3a
+Guilhotina
+
+[13] 119fcf4b53
+Vento Afiado
+
+[14] 2e9f1fff5c
+Dança Espada
+
+[15] 38d13bda5c
+Cortar
+
+[16] 71a93019bc
+Lufada
+
+[17] 59e0352113
+Ataq. de Asa
+
+[18] a69f12fe97
+Furacão
+
+[19] 873c7db571
+Voar
+
+[20] 83a9e49fc4
+Ligação
+
+[21] 1edb76c021
+Panc. Brusca
+
+[22] 0e1275fa54
+Chic. Vinha
+
+[23] d86d58d157
+Pisotear
+
+[24] 0fa6b9afaa
+Chute Duplo
+
+[25] 26164c9b1d
+Megachute
+
+[26] 467c7de61f
+Chute Pulo
+
+[27] 67ca8d8970
+Chute Rolan.
+
+[28] 73c3a1fe05
+Ataque Areia
+
+[29] 90bb4ebcaa
+Cabeçada
+
+[30] b1eb6fd44f
+Ataq. Chifre
+
+[31] b3b442ae4e
+Atq. Furioso
+
+[32] 6e14bc6b14
+Chifre Broca
+
+[33] 13b10e8c1a
+Investida
+
+[34] 6fee68d180
+Panc. Corpo
+
+[35] c3447e7954
+Embrulho
+
+[36] aab881264c
+Desmantelar
+
+[37] ce8a3f5109
+Castigar
+
+[38] ed2c337397
+Dois Gumes
+
+[39] 156cbf6442
+Chic. Cauda
+
+[40] b44f445909
+Ferrão Ven.
+
+[41] a5891c0c9e
+Agulha Dupla
+
+[42] a9d9213340
+Mís. Espinho
+
+[43] eaf7d94356
+Encarar
+
+[44] 2a0bbdfdfd
+Mordida
+
+[45] 03032b1066
+Rosnadura
+
+[46] 893f80e0a5
+Rugido
+
+[47] ad6c572424
+Canção
+
+[48] e19b530437
+Supersônico
+
+[49] fa16aca77b
+Expl. Sônica
+
+[50] 9a7d4e0687
+Desabilitar
+
+[51] 32608e1e84
+Ácido
+
+[52] 20632bc307
+Brasa
+
+[53] 1014efae98
+Lança-chamas
+
+[54] 609d729838
+Névoa
+
+[55] 1fbaa895c8
+Rev. d’Água
+
+[56] 2d941ff180
+Jato d’Água
+
+[57] 3895894ce1
+Surfar
+
+[58] 22dab8cf47
+Raio Congel.
+
+[59] f6221a09c1
+Nevasca
+
+[60] 5a1946cc46
+Feixe Psíq.
+
+[61] 6a4b01de3a
+Jato Bolhas
+
+[62] e1eb5a987c
+Raio Aurora
+
+[63] 247f08a4bb
+Hiper-raio
+
+[64] 0e99b585fc
+Bicada
+
+[65] b4e4429731
+Bico Broca
+
+[66] c7c11c1ded
+Submissão
+
+[67] 3c9cf33d4f
+Rasteira
+
+[68] f4018045cf
+Contra-atac.
+
+[69] db402e2d84
+Arr. Sísmico
+
+[70] 24d3e4fdd9
+Força
+
+[71] ae56f146b0
+Absorção
+
+[72] 88e1d17c3d
+Megadreno
+
+[73] ba8da93f43
+Sanguessuga
+
+[74] f3b21e049f
+Crescimento
+
+[75] 8bb34c7d23
+Folha Navalha
+
+[76] 85a66096fd
+Raio Solar
+
+[77] 5ce32ff9ac
+Pó Venenoso
+
+[78] 434fd46bc2
+Pó Atordoan.
+
+[79] 3173b14b00
+Pó do Sono
+
+[80] f604531721
+Dança Pétala
+
+[81] 8be952e61b
+Estilingada
+
+[82] 10674633fd
+Ira Dragão
+
+[83] 6b4a92e284
+Chama Furac.
+
+[84] 4f648402e8
+Trovoada
+
+[85] adddee8d34
+Relâmpago
+
+[86] 439f6cac55
+Onda Trovão
+
+[87] 134e930530
+Trovão
+
+[88] 32281f3097
+Lança Rocha
+
+[89] 6b850887ea
+Terremoto
+
+[90] 6349bea908
+Fissura
+
+[91] 294caf4182
+Cavar
+
+[92] 7476fdabdf
+Tóxico
+
+[93] 68b8d436c0
+Confusão
+
+[94] 0d32f6d295
+Psíquico
+
+[95] 97cd2ca591
+Hipnose
+
+[96] 22230c3eba
+Meditação
+
+[97] 0fc9a6edb3
+Agilidade
+
+[98] cbe2f3a4fb
+Ataq. Rápido
+
+[99] 513564b713
+Ira
+
+[100] f9f57d4068
+Teleporte
+
+[101] 595395f9d0
+Sombra Not.
+
+[102] 3f27eab306
+Mímica
+
+[103] 9032c6d47a
+Agudo
+
+[104] 6828c464d1
+Time Duplo
+
+[105] 4addbf1673
+Recuperação
+
+[106] 5ea17acb72
+Endurecer
+
+[107] 1c5b768c8e
+Minimizar
+
+[108] ab03688ba3
+Cort. Fumaça
+
+[109] dce2078e26
+Raio Confus.
+
+[110] 47e5641946
+Retirada
+
+[111] 5e3900b286
+Espiral Def.
+
+[112] 10c02649e2
+Barreira
+
+[113] 73d488a4b7
+Tela de Luz
+
+[114] a51bf593de
+Nevoeiro
+
+[115] 11a5b905dd
+Refletir
+
+[116] d0bcfd1c13
+Foc. Energia
+
+[117] 944e7d6e47
+Aguardar
+
+[118] 470aedded4
+Metrônomo
+
+[119] 97cd706bb4
+Atq. Espelho
+
+[120] b5612e1d01
+Autodestruir
+
+[121] e5a6c15746
+Ovo Bomba
+
+[122] 0f1390212a
+Lambida
+
+[123] 0d4bc4fdee
+Poluição
+
+[124] 1e8722e8e1
+Atq. de Lama
+
+[125] eb6aa33b54
+Bastão Osso
+
+[126] 8daa04ebb7
+Raj. de Fogo
+
+[127] f265571363
+Cachoeira
+
+[128] d624a3f0ef
+Capturar
+
+[129] 112ab02069
+Ataque Veloz
+
+[130] f0dad5075a
+Quebracrânio
+
+[131] c3bbefcb1b
+Can. Espinho
+
+[132] dc288ac13a
+Contrair
+
+[133] 9a44de3b89
+Amnésia
+
+[134] 5b4730d490
+Cinese
+
+[135] f992a2c01d
+Cozidos
+
+[136] 0dbc065398
+Chute Alto
+
+[137] 608ca64f74
+Olhar Penet.
+
+[138] 6fca328e77
+Devor. Sonho
+
+[139] 896ea1f3ff
+Gás Venenoso
+
+[140] f87b295ec9
+Barricada
+
+[141] 63da004108
+Suga-vidas
+
+[142] b649de01f5
+Beijo Amoroso
+
+[143] 0c522ab407
+Ataq. do Céu
+
+[144] dea51bb13a
+Transformar
+
+[145] c763b2138a
+Bolha
+
+[146] de964752d3
+Soco Estont.
+
+[147] 67b782e4b8
+Esporos
+
+[148] b62482236f
+Clarão
+
+[149] 377b0474f0
+Onda Psíquica
+
+[150] 76ce312eb0
+Borrifada
+
+[151] 34a75c94cd
+Armad. Ácida
+
+[152] a9eb84b000
+Mart. Caran.
+
+[153] b10fd96f1a
+Explosão
+
+[154] 9014aaf7e1
+Golpes Fúria
+
+[155] 543c28ce6e
+Ossomerangue
+
+[156] b79e5f4822
+Descansar
+
+[157] 1aa252843f
+Desl. Pedras
+
+[158] 34e568eb71
+Hiperpresa
+
+[159] f4777faeaa
+Afiar
+
+[160] 9151f8433f
+Conversão
+
+[161] ffb97c1df9
+Triataque
+
+[162] df43c82133
+Superpresa
+
+[163] a2c169fcee
+Talho
+
+[164] 8017bd7de9
+Substituição
+
+[165] 992b414893
+Insistência
+
+[166] 32fd056d3d
+Rascunho
+
+[167] 89743d6750
+Chute Triplo
+
+[168] 8ac2de7b44
+Roubar
+
+[169] 773641cfda
+Teia
+
+[170] c20f04cd76
+Leit. Mental
+
+[171] 43574e2f93
+Pesadelo
+
+[172] e1a433ba2b
+Roda de Fogo
+
+[173] b1b9ed56a2
+Ronco
+
+[174] 0b3d98d5a8
+Maldição
+
+[175] f635106e40
+Mangual
+
+[176] 98ccf9697c
+Conversão2
+
+[177] 9a880d3989
+Expl. Aérea
+
+[178] 59d63ef97a
+Esp. Algodão
+
+[179] 9bcbe9f08e
+Reversão
+
+[180] 997befeb40
+Atq. Rancor
+
+[181] 0ea3537210
+Neve em Pó
+
+[182] 016ac2dcfc
+Proteção
+
+[183] 378f5fadde
+Soco Mach
+
+[184] f459f2a2f9
+Face Assust.
+
+[185] 225568df08
+Atq. Dissim.
+
+[186] b94f96d36a
+Beijo Doce
+
+[187] 37f5442a5f
+Tambor Máx.
+
+[188] 95737dff04
+Bomba Lodo
+
+[189] e592e97553
+Tapa de Lama
+
+[190] 2f51699e47
+Polvo-canhão
+
+[191] d6adaf3ef2
+Tachinhas
+
+[192] 8862bef75f
+Canhão Zap
+
+[193] b307e9b31c
+Previsão
+
+[194] b6baeca821
+Laço Destino
+
+[195] c186f1cac8
+Canç.Perecer
+
+[196] 3a55373476
+Vento Gelado
+
+[197] 80628bd746
+Detectar
+
+[198] 1e58ea8492
+Fúria Ossos
+
+[199] 9514f4fbe2
+Mirar
+
+[200] 18e54af6e0
+Ultraje
+
+[201] d8bacad21e
+Temp. Areia
+
+[202] 54f3e0c3f7
+Gigadreno
+
+[203] c2af14b8ee
+Resistência
+
+[204] e124e7077d
+Encantar
+
+[205] c0ea021add
+Rolagem
+
+[206] 4bcde5f86a
+Corte Artif.
+
+[207] 8665a69471
+Arrogância
+
+[208] a2b2fc80bf
+Leite Cura
+
+[209] 85f5955f4b
+Faísca
+
+[210] 488b26221b
+Cort. Fúria
+
+[211] 49ffc4f391
+Asa de Aço
+
+[212] 197ced3dca
+Olhar Malvado
+
+[213] 728b021ee0
+Atração
+
+[214] ac8b14d69a
+Atq. Sonâmb.
+
+[215] e2ff7f75b1
+Sino da Cura
+
+[216] 24f096b221
+Retorno
+
+[217] 4e9f7a31ee
+Presente
+
+[218] 009ca9518c
+Frustração
+
+[219] ee7e7a385b
+Salvaguarda
+
+[220] 01bd06bc69
+Div. de Dor
+
+[221] 401ffbb7db
+Fogo Sagrado
+
+[222] f2c18d4ea2
+Magnitude
+
+[223] 2cdb28dbdc
+Soco Dinâmico
+
+[224] 50b6d5cf1c
+Megachifre
+
+[225] 2f88fe7b07
+Sopro Dragão
+
+[226] 592d9d7ef9
+Passa Bastão
+
+[227] b3b5901935
+Bis
+
+[228] 81309939a4
+Perseguição
+
+[229] b6c6afc535
+Giro Rápido
+
+[230] 8e2580d059
+Aroma Doce
+
+[231] fb67fc8584
+Cauda Ferro
+
+[232] 5b619f0034
+Garra Metal
+
+[233] 058743c050
+Lanç. Vital
+
+[234] 80dc2589be
+Sol da Manhã
+
+[235] d7b22a6928
+Síntese
+
+[236] f61a85a312
+Luar
+
+[237] 8f25d4b392
+Poder Oculto
+
+[238] f71136c52f
+Golpe Cruz.
+
+[239] 868bbfb04f
+Twister
+
+[240] 3af27e5421
+Dança Chuva
+
+[241] c2d44ac9c8
+Dia de Sol
+
+[242] 814d375feb
+Mastigada
+
+[243] 088500bd18
+Cas. Espelho
+
+[244] 3539756e1e
+Carga Psíq.
+
+[245] 10b6f982f2
+Veloc. Extr.
+
+[246] b8ddeaba14
+Poder Antigo
+
+[247] 38aaa91982
+Bola Sombria
+
+[248] b839b1a8b4
+Visão Futura
+
+[249] 96d39df0a1
+Esmaga Pedra
+
+[250] c04c4523c6
+Redemoinho
+
+[251] 1d2e6504cb
+Espancar
+
+[252] 40746fc593
+Fingimento
+
+[253] 85d314ff2b
+Tumulto
+
+[254] fefc2957e4
+Estocagem
+
+[255] e4067601c2
+Cuspir
+
+[256] 50909d466b
+Engolir
+
+[257] acd7ffdb29
+Onda Calor
+
+[258] 13d1323ff5
+Granizo
+
+[259] aceca89245
+Atormentar
+
+[260] 8bc0ce908e
+Bajular
+
+[261] 432551b8cb
+Fogo Fátuo
+
+[262] a606673472
+Recordação
+
+[263] a2b8a07816
+Fachada
+
+[264] 7ab4a793c0
+Soco Concen.
+
+[265] 12d2720238
+Ess. Salgada
+
+[266] 468d566ab6
+Isca-viva
+
+[267] 7493c5201d
+Poder Natur.
+
+[268] d4e1aee46c
+Carga
+
+[269] 2320195136
+Insulto
+
+[270] 1ed81eede4
+Mãozinha
+
+[271] 1ff2d42e37
+Travessura
+
+[272] 8f767ebaa3
+Atuar
+
+[273] d3fd1ebbeb
+Desejo
+
+[274] 04503968ec
+Assistência
+
+[275] 4ac47f0547
+Enraizar
+
+[276] 6a76dfb8b2
+Superpoder
+
+[277] ffee474689
+Capa Mágica
+
+[278] 418d13e427
+Reciclagem
+
+[279] fa84139d4c
+Vingança
+
+[280] 1e10605aa9
+Quebra-telha
+
+[281] c374ab50b3
+Bocejo
+
+[282] 6ef1e9b3cf
+Derrubar
+
+[283] f4b0ab2a3d
+Esforço
+
+[284] 24cab21fdb
+Erupção
+
+[285] 365fb02fb9
+Troca Habil.
+
+[286] 91ae1f7a7f
+Aprisionar
+
+[287] 56e3badc4e
+Refrescar
+
+[288] c0c7a8485b
+Rancor
+
+[289] 03210d7937
+Arrebatador
+
+[290] d92321bae6
+Poder Secr.
+
+[291] 559d8e1dda
+Mergulho
+
+[292] 2ce632d718
+Golpe Braço
+
+[293] 09560551d8
+Camuflagem
+
+[294] b62f5b86f1
+Cauda Arden.
+
+[295] 70f3b11dd2
+Purga Espl.
+
+[296] 661f1a3b3d
+Bola Névoa
+
+[297] e530866e99
+Dança Penas
+
+[298] 127a62f879
+Dança Conf.
+
+[299] 6c0c8754e6
+Chute Labar.
+
+[300] b503009b63
+Campo Lama
+
+[301] 208a6d7aff
+Bola de Gelo
+
+[302] d377e42b37
+Braço Agulha
+
+[303] 3daf856cb9
+Relaxar
+
+[304] fa32923b66
+Hipervoz
+
+[305] bf8e2652fc
+Presa Venen.
+
+[306] 70b82d69b6
+Garra Esmag.
+
+[307] effaa11097
+Queim. Expl.
+
+[308] 0151264c35
+Hidro Canhão
+
+[309] a34bc38212
+Meteoro Esm.
+
+[310] ecab813b06
+Abismar
+
+[311] e43a27eea7
+Esf. Climát.
+
+[312] 69c42fc389
+Aromaterapia
+
+[313] dd52096d19
+Lágr. Falsas
+
+[314] 6e9857fb48
+Cort. de Ar
+
+[315] d155944b9b
+Superaquecer
+
+[316] 79aecb8432
+Farejador
+
+[317] a18ad0d3e2
+Tumba Rochas
+
+[318] 035806f447
+Vento Prata
+
+[319] b8f03bb80f
+Som de Metal
+
+[320] 9b98d985b5
+Assob. Grama
+
+[321] c8e055a061
+Cócegas
+
+[322] e1835fb7b7
+Poder Cósm.
+
+[323] 444f1603cc
+Jato Aquát.
+
+[324] 32968cb1a6
+Feixe Sinal.
+
+[325] 3ef11e997d
+Soco Sombrio
+
+[326] 1920e7f326
+Extrassens.
+
+[327] b70c3bde9b
+Dir. Celeste
+
+[328] 3ca03a1c1d
+Fosso Areia
+
+[329] 078248082c
+Frio Extremo
+
+[330] dad7549865
+Ág. Barrenta
+
+[331] ac790931da
+Proj.Semente
+
+[332] 84c4ab61e4
+Ás dos Ares
+
+[333] 3bab8bf0b9
+Lança Gelo
+
+[334] c947ab9a22
+Defesa Ferro
+
+[335] 82dd2cdf36
+Bloquear
+
+[336] 9b979b0f3f
+Uivo
+
+[337] 9b6680cac3
+Garra Dragão
+
+[338] 17b1fc234e
+Planta Mortal
+
+[339] 73ba6692e9
+Força Bruta
+
+[340] af7ed27586
+Ricochete
+
+[341] 087896060f
+Tiro de Lama
+
+[342] 25b456f8cd
+Cauda Venen.
+
+[343] 38a9befac5
+Cobiça
+
+[344] 15ef1f2c57
+Inv. Trovão
+
+[345] 81724e95d9
+Folha Mágica
+
+[346] 4af0cf8d8e
+Esporte Água
+
+[347] 1ad2a4f189
+Mente Calma
+
+[348] b1fea1d262
+Lâmina Folha
+
+[349] f544197902
+Dança Dragão
+
+[350] 0b14072214
+Expl. Rocha
+
+[351] dd4f20a661
+Onda Choques
+
+[352] 91edfe057e
+Pulso d’Água
+
+[353] d4a2b67811
+Desejo Cruel
+
+[354] da9001688e
+Impul. Psíq.
+
+[355] ebaaf0ba34
+Poleiro
+
+[356] fcc576945a
+Gravidade
+
+[357] 54eacd9b34
+Olho Milagr.
+
+[358] 49dc2cdf0f
+Tapa Desp.
+
+[359] 590837bd63
+Braço Mart.
+
+[360] c69523bfb2
+Girobola
+
+[361] 3c6ca13eb6
+Desejo Cura
+
+[362] 9b3ef91ce8
+Salmoura
+
+[363] 64bf6e0436
+Dom Natural
+
+[364] 179f1ea382
+Fintar
+
+[365] b087befca7
+Colher
+
+[366] d9d7e3d085
+Vento Cauda
+
+[367] 90927cf89c
+Acupressão
+
+[368] 476d1d8dc9
+Expl. Metal
+
+[369] ec661d9838
+Giro em U
+
+[370] fca5b890ff
+Multi Soco
+
+[371] e631cefc68
+Revide
+
+[372] 0db809cc66
+Asseveração
+
+[373] 44c1214a05
+Embargo
+
+[374] 494ef03993
+Lança-item
+
+[375] da9276300c
+Mudar Estado
+
+[376] 3fe9d2b9d5
+Coringa
+
+[377] 1eb87dfbbd
+Bloq. Cura
+
+[378] a6f56994dd
+Torcer Fora
+
+[379] d41045b419
+Truque Troca
+
+[380] ab37f29d14
+Ácido Gástr.
+
+[381] 80fa3d59bd
+Cânt. Sorte
+
+[382] f095a4cf6d
+Primeiro Eu
+
+[383] cea3fd864f
+Imitador
+
+[384] 042378c7c2
+Troca Força
+
+[385] 1722f526f5
+Troca Defesa
+
+[386] d711b6aa49
+Punição
+
+[387] 0ebb89199f
+Últ. Recurso
+
+[388] 263452a64a
+Sem. Preoc.
+
+[389] 301400cbac
+Soco Engan.
+
+[390] 9b923b11d3
+Esp. Tóxicos
+
+[391] 80c61a3cd4
+Troca Coraç.
+
+[392] aba1c87b29
+Aqua Arco
+
+[393] 95da235872
+Lev. Magnét.
+
+[394] addd66cf98
+Blitz Labar.
+
+[395] 0748c55d4c
+Palma Força
+
+[396] 3ed31f9c81
+Aura Esférica
+
+[397] 9e5c72f351
+Polir Rocha
+
+[398] 7efc9cf618
+Golpe Enven.
+
+[399] 48bdd0f272
+Pulso Sombrio
+
+[400] f29913796d
+Talho Not.
+
+[401] a5aa0c4c45
+Aqua Cauda
+
+[402] 2cfabcad84
+Bomba Sem.
+
+[403] bffd69f6b3
+Golpe de Ar
+
+[404] 97bcb9f4eb
+Tesoura X
+
+[405] 3eba784614
+Zumb. Inseto
+
+[406] 7b426ec0ff
+Pulso Dragão
+
+[407] da34b41b25
+Inv. Dragão
+
+[408] 9d2c5f71d7
+Gema Poder.
+
+[409] b415acfcd5
+Soco Dreno
+
+[410] 7c8a472e68
+Onda Vácuo
+
+[411] 797764300b
+Expl. Focal.
+
+[412] 89acd839e3
+Bola Energia
+
+[413] 41fab891d4
+Páss. Bravo
+
+[414] 4fe8b7d92a
+Poder Terra
+
+[415] 26cf01df46
+Hora Troca
+
+[416] 200f963740
+Gigaimpacto
+
+[417] b0c6b5fafa
+Trama Mald.
+
+[418] 26f3b0facd
+Soco Projétil
+
+[419] b7b33d823b
+Avalanche
+
+[420] eeba0b5307
+Caco de Gelo
+
+[421] 1ad6b697a2
+Garra Somb.
+
+[422] 93ebae7605
+Presa Trov.
+
+[423] 7645680ad4
+Presa de Gelo
+
+[424] fae94135ae
+Presas Fogo
+
+[425] 081d7b7b52
+Furt. Sombra
+
+[426] 1281a33bce
+Bomba Lama
+
+[427] 1a9ee3a032
+Corte Psíq.
+
+[428] a4d478c9a7
+Cabeçada Zen
+
+[429] 30cb5f0bd6
+Tiro Espelho
+
+[430] 45c7983b84
+Canhão Flash
+
+[431] 9cdd565a0b
+Escalada
+
+[432] aeade71bf6
+Descondensar
+
+[433] a22068ec27
+Truq. Agilid.
+
+[434] cb248b28fc
+Met. Dragão
+
+[435] f0f2c4382d
+Descarga
+
+[436] abe9a85fd9
+Chuva Lava
+
+[437] 392f4c18e6
+Temp. Folhas
+
+[438] 06a409a281
+Chic. Poder.
+
+[439] 3e6d8d86bd
+Demol. Pedra
+
+[440] 3965dd234d
+Corte-veneno
+
+[441] 1842ef09c4
+Tiro Sujeira
+
+[442] f056c7bbed
+Cabeça Ferro
+
+[443] 9c1bde4fbb
+Bomba Ímã
+
+[444] ea929ef2e4
+Gume Pedra
+
+[445] 2cb2d43c3d
+Cativar
+
+[446] 7f16023001
+Pedra Oculta
+
+[447] bdf07055b8
+Nó de Grama
+
+[448] ff11f0da0a
+Falatório
+
+[449] c6f21307e5
+Julgamento
+
+[450] 2aed3f0214
+Picada
+
+[451] 2972f5383e
+Carga de Raio
+
+[452] f00e04e953
+Mart. Madeira
+
+[453] 5149357982
+Aqua Jato
+
+[454] 1789c20062
+Ordem Ataque
+
+[455] e66a90eb6b
+Ordem Defesa
+
+[456] 93ee5f71e9
+Ordem Cura
+
+[457] 5b084e9502
+Bate Cabeça
+
+[458] f7c99a16ee
+Golpe Duplo
+
+[459] 41a4e38a59
+Rug. Tempo
+
+[460] b78e7b6e71
+Lac. Espacial
+
+[461] 81fb06c295
+Dança Lunar
+
+[462] 1183e827f4
+Aperto Esm.
+
+[463] aff4c498df
+Temp. Magma
+
+[464] 0bc7386930
+Vácuo Escuro
+
+[465] a7019f638f
+Sem. Ofusc.
+
+[466] 0dc028631a
+Vento Omin.
+
+[467] b3d2cf37f5
+Força Somb.

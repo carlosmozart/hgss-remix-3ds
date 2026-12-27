@@ -1,0 +1,374 @@
+# Descrições das Habilidades: 152 px no resumo, 144 px na equipe durante a batalha.
+#! largura=144 maxlinhas=2
+
+[0] b04039f3de
+-
+
+[1] 3e09c890e8
+O fedor ajuda a afastar\nPokémon selvagens.
+
+[2] 3d2ecd2d64
+Faz chover quando o\nPokémon entra em batalha.
+
+[3] 343dc8259b
+A Velocidade aumenta\naos poucos.
+
+[4] b1985e35c6
+Protege o Pokémon\nde acertos críticos.
+
+[5] 88bbb677b8
+Protege de golpes que\nnocauteiam na hora.
+
+[6] 869ca8909b
+Impede que qualquer um\nse exploda na batalha.
+
+[7] b2ad6151f3
+Protege o Pokémon\nda paralisia.
+
+[8] d3c7aa68ec
+Aumenta a Evasão em\ntempestades de areia.
+
+[9] 3631d512f3
+Pode paralisar quem\ntoca no Pokémon.
+
+[10] 6c06b37bc5
+Recupera PS se atingido\npor golpe Elétrico.
+
+[11] c419b30003
+Recupera PS se atingido\npor golpe de Água.
+
+[12] 63db84bc33
+Impede o Pokémon\nde se apaixonar.
+
+[13] 9b2feda4f2
+Anula os efeitos do clima.
+
+[14] 341f09ea93
+Aumenta a Precisão\ndo Pokémon.
+
+[15] a4f5c833ad
+Impede o Pokémon\nde adormecer.
+
+[16] 8eed9ed763
+Muda para o tipo do\ngolpe que recebeu.
+
+[17] 004db4219d
+Impede o Pokémon\nde ser envenenado.
+
+[18] 4e5a1a9280
+Se levar golpe de Fogo,\nreforça os seus de Fogo.
+
+[19] 05bef07538
+Bloqueia os efeitos extras\ndos golpes sofridos.
+
+[20] 5a67b79446
+Impede o Pokémon\nde ficar confuso.
+
+[21] 04e55236a5
+Anula golpes que forçam\na troca de Pokémon.
+
+[22] a67f819fd6
+Diminui o Ataque do inimigo.
+
+[23] bf865de930
+Impede a fuga do inimigo.
+
+[24] 3a9aada546
+Fere o inimigo que\ntocar no Pokémon.
+
+[25] fbffec69f7
+Só golpes super\nefetivos o atingem.
+
+[26] d97161d426
+Dá imunidade a golpes\ndo tipo Terrestre.
+
+[27] baa92b7d43
+O toque pode paralisar,\nenvenenar ou adormecer.
+
+[28] 4b0b1886fb
+Passa veneno, paralisia\ne queimadura ao inimigo.
+
+[29] 2e97981f54
+Impede que baixem\nos seus atributos.
+
+[30] b7542a4af0
+Cura as condições de\nstatus ao ser trocado.
+
+[31] 733a94429e
+Atrai para si todos\nos golpes Elétricos.
+
+[32] b492919697
+Aumenta a chance\ndos efeitos extras.
+
+[33] b5495e2dca
+Aumenta a Velocidade\ndo Pokémon na chuva.
+
+[34] cb5c175da0
+Aumenta a Velocidade\ndo Pokémon ao sol.
+
+[35] 90089dc11f
+Aumenta a chance de\nachar Pokémon selvagens.
+
+[36] a3e018e4cc
+Copia a Habilidade\ndo inimigo.
+
+[37] eac850672d
+Aumenta o Ataque\ndo Pokémon.
+
+[38] 6ff76a9fa7
+Pode envenenar quem\ntoca no Pokémon.
+
+[39] 6724efdf57
+Impede o Pokémon\nde hesitar.
+
+[40] 1cc1707012
+Impede o Pokémon\nde ser congelado.
+
+[41] b249ebf5f6
+Impede o Pokémon\nde ser queimado.
+
+[42] 00aa35f39c
+Impede a fuga de\nPokémon do tipo Aço.
+
+[43] f22e79dc5b
+Dá imunidade a\ngolpes sonoros.
+
+[44] 2772a61760
+Recupera PS aos\npoucos na chuva.
+
+[45] 3292283286
+Cria uma tempestade\nde areia na batalha.
+
+[46] ce7c673330
+Faz o inimigo\ngastar mais PP.
+
+[47] f7874d0cf4
+Resiste melhor a\ngolpes de Fogo e Gelo.
+
+[48] 0adf3a0a2f
+O Pokémon acorda\nmais rápido.
+
+[49] cd01aba82b
+Pode queimar quem\ntoca no Pokémon.
+
+[50] 7cd62bfcc7
+Garante a fuga de\nPokémon selvagens.
+
+[51] 467559128c
+Impede o Pokémon de\nperder Precisão.
+
+[52] 1a09a054e2
+Impede que baixem\no seu Ataque.
+
+[53] 40d158546e
+O Pokémon pode\nachar e pegar itens.
+
+[54] 3d366a3ff0
+Não consegue atacar\nem turnos seguidos.
+
+[55] c0dd61175e
+Aumenta o Ataque,\nmas baixa a Precisão.
+
+[56] 5414c79387
+O toque pode deixar\no inimigo apaixonado.
+
+[57] 1e90a4546b
+Aumenta o Atq. Esp.\nse outro tiver Menos.
+
+[58] 8d612ab49b
+Aumenta o Atq. Esp.\nse outro tiver Mais.
+
+[59] 9adf44b6e0
+CASTFORM se transforma\ncom o clima.
+
+[60] 55940396d0
+Impede que roubem\no item do Pokémon.
+
+[61] 7240f5fe1a
+Pode curar as próprias\ncondições de status.
+
+[62] 5c833c35e8
+Aumenta o Ataque se tiver\ncondição de status.
+
+[63] 10452ee41e
+Aumenta a Defesa se tiver\ncondição de status.
+
+[64] b352d032e5
+Fere os inimigos que\ntentam sugar seus PS.
+
+[65] ab01308ba9
+Num aperto, reforça\ngolpes do tipo Planta.
+
+[66] 8ada340872
+Num aperto, reforça\ngolpes do tipo Fogo.
+
+[67] af693dbc45
+Num aperto, reforça\ngolpes do tipo Água.
+
+[68] e63c39e524
+Num aperto, reforça\ngolpes do tipo Inseto.
+
+[69] 04fa9fb9fa
+Protege do dano de recuo\ndos próprios golpes.
+
+[70] b359b45b4a
+Deixa o tempo ensolarado\ndurante a batalha.
+
+[71] ee23217a93
+Impede o inimigo de fugir.
+
+[72] a4f5c833ad
+Impede o Pokémon\nde adormecer.
+
+[73] 2e97981f54
+Impede que baixem\nos seus atributos.
+
+[74] 450fe00f91
+Aumenta a força dos\nataques físicos.
+
+[75] b1985e35c6
+Protege o Pokémon\nde acertos críticos.
+
+[76] 9b2feda4f2
+Anula os efeitos do clima.
+
+[77] 1daeb9879a
+Aumenta a Evasão se\nestiver confuso.
+
+[78] 97945289fc
+Fica mais veloz se\nlevar golpe Elétrico.
+
+[79] 3c421f49e7
+Aumenta o Ataque se o\ninimigo for do mesmo sexo.
+
+[80] dab05b691d
+Aumenta a Velocidade\ncada vez que hesita.
+
+[81] 5cc28ceaaa
+Aumenta a Evasão\ndurante o granizo.
+
+[82] 9a1e3ee7a7
+Come mais cedo a Fruta\nque estiver segurando.
+
+[83] 9d12ca9299
+Sobe o Ataque ao sofrer\num acerto crítico.
+
+[84] bab4a14503
+Aumenta a Velocidade se\nusar o item que segura.
+
+[85] 98eb294f60
+Enfraquece os golpes\ndo tipo Fogo recebidos.
+
+[86] 3727e4825d
+Os atributos mudam\ncom mais intensidade.
+
+[87] 66eede43ed
+O calor tira PS; a\nágua recupera PS.
+
+[88] 27fb980a6c
+Ajusta a sua força de\nacordo com o inimigo.
+
+[89] 3b20128a80
+Aumenta a força dos\ngolpes de soco.
+
+[90] 2b8f31eb4a
+Recupera PS se\nestiver envenenado.
+
+[91] 668bf857d4
+Reforça golpes do mesmo\ntipo que o Pokémon.
+
+[92] 6dc7fe707a
+Golpes múltiplos\nacertam mais vezes.
+
+[93] 6cc760d93f
+Cura condições de\nstatus quando chove.
+
+[94] ac70176209
+Ao sol, aumenta o Atq.\nEsp., mas perde PS.
+
+[95] 8d6c271f70
+Fica mais veloz se tiver\ncondição de status.
+
+[96] bcaa1af51d
+Todos os seus golpes\nviram do tipo Normal.
+
+[97] 0369f05a92
+Reforça ainda mais\nos acertos críticos.
+
+[98] 470f3ecb04
+Só sofre dano de\nataques diretos.
+
+[99] 427c61cb88
+Todos os golpes acertam,\nos dele e os do inimigo.
+
+[100] f82a1d8592
+Age depois até dos\ninimigos mais lentos.
+
+[101] 297528dc28
+Reforça os golpes mais\nfracos do Pokémon.
+
+[102] 0c8532c79c
+Impede condições de\nstatus quando há sol.
+
+[103] 95773fba64
+O Pokémon não consegue\nusar o item que segura.
+
+[104] 854a007c55
+Usa golpes sem ligar\npara as Habilidades.
+
+[105] f5abbbf19e
+Aumenta a chance de\nacertos críticos.
+
+[106] f7eac7666b
+Fere quem o derrubar com\num golpe de contato.
+
+[107] 8337ed6643
+Pressente os golpes\nperigosos do inimigo.
+
+[108] 0235790e9c
+Descobre um golpe\nque o inimigo conhece.
+
+[109] 4efa86cb5f
+Ignora mudanças nos\natributos do inimigo.
+
+[110] 533aa00d3a
+Reforça golpes que “não\nsão muito efetivos”.
+
+[111] 703d035b5c
+Reduz o dano de ataques\nsuper efetivos.
+
+[112] 2d610d4eab
+Por um tempo, reduz à\nmetade Ataque e Veloc.
+
+[113] 2823e940b0
+Permite atingir inimigos\ndo tipo Fantasma.
+
+[114] d6b668d9a0
+Atrai para si todos\nos golpes de Água.
+
+[115] 6e5fe53ea5
+Recupera PS aos poucos\ndurante o granizo.
+
+[116] 6cb1d81e46
+Reduz o dano de ataques\nsuper efetivos.
+
+[117] 96dcf5a038
+Faz cair granizo\ndurante a batalha.
+
+[118] 9122efc0fd
+O Pokémon pode achar\nMel em algum lugar.
+
+[119] 80c23c0c55
+Vê qual item o inimigo\nestá segurando.
+
+[120] 5dce0469ff
+Reforça golpes que\ncausam dano de recuo.
+
+[121] 33fba83903
+Muda para o tipo da\nPlaca que segura.
+
+[122] 2ec30126f1
+Ao sol, fortalece os\nPokémon da equipe.
+
+[123] 8ca94f2800
+Tira PS de inimigos\nadormecidos.

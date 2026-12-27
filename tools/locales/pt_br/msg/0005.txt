@@ -1,0 +1,86 @@
+# Bolsa na batalha. Um texto centralizado mais largo que a janela some da tela.
+#! largura=216 nomes
+
+[0] 87918b1647 largura=96 fonte=4
+RECUPERAR
+
+[1] 6a8135bcdb largura=96 fonte=4
+PS/PP
+
+[2] 7168833cc8 largura=96 fonte=4
+CURAR
+
+[3] abe6d1d835 largura=96 fonte=4
+STATUS
+
+[6] 49648b94d1 largura=96 fonte=4
+ITENS BATALHA
+
+[7] 45a1d46176 largura=96 fonte=4
+POKé BOLAS
+
+[8] 349ed8911b largura=160 fonte=4
+Último item usado
+
+[22] 87918b1647 largura=80
+RECUPERAR
+
+[23] 6a8135bcdb largura=80
+PS/PP
+
+[24] 7168833cc8 largura=80
+CURAR
+
+[25] abe6d1d835 largura=80
+STATUS
+
+[26] 45a1d46176 largura=80
+POKé BOLAS
+
+[27] 49648b94d1 largura=80
+ITENS BATALHA
+
+[31] 7dcf46a0ef largura=80 fonte=4
+USAR
+
+[34] ada4255a56
+Não vai adiantar nada usar isto!
+
+[36] 8340b694a0
+{STRVAR_1 1, 0, 0} está\npegando fogo!
+
+[37] b6bdc7bfef
+Ataque de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[38] 5687ca2b8f
+Ataque Especial de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[39] f5f199ab51
+Velocidade de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[40] a6e89633aa
+Defesa Especial de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[41] 33d4c64afc
+Defesa de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[42] a532b20988
+Precisão de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[43] ede2bceada
+Você usou {STRVAR_1 8, 0, 0}!
+
+[44] 0f81754cff
+Não dá! É impossível mirar\nquando há dois Pokémon!
+
+[45] d51eedbfcf
+Não há mais espaço no PC!
+
+[46] 87805f34cd
+O efeito de {STRVAR_1 6, 1, 0} impede\no uso do item em {STRVAR_1 1, 0, 0}!
+
+[47] 8f591befaf
+Não dá! É impossível mirar\nnum Pokémon que não está à vista!
+
+[48] 8f591befaf
+Não dá! É impossível mirar\nnum Pokémon que não está à vista!

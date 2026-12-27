@@ -1,0 +1,49 @@
+#! nomes dialogo
+
+[0] db8c740150
+…Hnuurg… Hein?\rAndei demais hoje procurando Pokémon.\rMeus pés doem e estou com sono…\rSe eu fosse um Pokémon selvagem, seria\nfácil me capturar…\r…Zzzz…
+
+[1] f191dcfaf1
+…Hnuurg! …Hein?\rEstou com vontade de ler umas palavras\nem um papel ou coisa assim…\r…Zzz… …!!\r
+
+[2] 2a322ef70f
+Hein? O quê? O que tem esse Pokémon?\nEu não tenho nenhuma carta.\rZzz…
+
+[3] fea4ff3f2d
+Esta Carta não é para mim.
+
+[4] 988fc71009
+Oh, ei! Chegou uma carta!\r… Hein? Não conheço este Pokémon. Pode\nficar cuidando dele.\r
+
+[5] 7db979dd7c
+{STRVAR_1 3, 0, 0} entregou o Pokémon que\nsegurava a Carta.
+
+[6] 8666c228b4
+{STRVAR_1 3, 0, 0} entregou a Carta.
+
+[7] d39cd2ca28
+Vejamos…\r“Obrigado pela Carta. Foi uma aventura\ne tanto.\rSó não gostei dos ZUBAT…” É o que\ndiz aqui.\rOutro dia, fui a uma caverna escura com\num amigo.\rA caverna vai dar em outra rota. Aliás,\npreciso agradecer a sua gentileza.\rQuero retribuir o favor.\r
+
+[8] cc1194a5c8
+O MT44 é… …Zzz… …\r…Hã… Descansar!\rÉ que “deitar para sarar” encurtou\ne virou “Descansar”, sabe? Com esse\fgolpe, o Pokémon dorme e recupera\fos PS.
+
+[9] a95107f0f0
+…Que sono…
+
+[10] 9c3dee1c7c
+…Espere! Assim você ficaria sem\nnenhum Pokémon!
+
+[11] c9d438e6ab
+Achei um bom Pokémon na Caverna\nEscura. Vou criá-lo para enfrentar\fo Falkner.\rEle é o Líder do Ginásio da Cidade\nde Violet.
+
+[12] 1dee3c7bdc
+Caverna Escura…\rSe um Pokémon iluminasse lá dentro, eu\niria explorar.
+
+[13] aceb3bd936
+Rota 31\nViolet a oeste
+
+[14] 34eb6da31a
+Caverna Escura
+
+[15] e0aeead8aa
+Hein? O que é isso? É um Ovo de\nPokémon? Nunca vi um desses.\r…Zzz…

@@ -1,0 +1,6 @@
+[0] Que maravilha. Dá para guardar um monte de Pokémon, e tudo de graça.
+[1] Qualquer Treinador pode usar aquele PC de graça.
+[2] O Centro de Comunicação lá em cima acabou de ser construído.|Mas ainda estão dando os últimos retoques.
+[3] O Centro de Comunicação lá em cima acabou de ser construído.|Já troquei Pokémon lá!
+[4] Esta é a Sala União do Clube Sem Fio Pokémon. Seja...|...Ah, eu só estava decorando essa fala.|Ainda falta um pouco para abrirmos a Sala União.
+[5] Este é o Coliseu do Clube de Comunicação Pokémon. Seja...|...Ah, eu só estava decorando essa fala.|Ainda falta um pouco para abrirmos o Coliseu.

@@ -1,0 +1,208 @@
+#! nomes dialogo
+
+[0] 9f69f1a861
+…Hunf! Até que você vai bem para alguém\ntão fraco.\n
+
+[1] 28a6eaa2ef
+…Hunf! Está feliz por ter vencido?\n
+
+[2] f2c23601aa
+…Hunf! Que perda de tempo.\n
+
+[3] 9f69f1a861
+…Hunf! Até que você vai bem para alguém\ntão fraco.\n
+
+[9] 6185406046
+Você tem muita coragem de\naparecer aqui…\n
+
+[10] 3a2dfd4809
+Que ridículo. Não tem como eu perder\npara alguém fraco como você!\n
+
+[11] 6814679143
+…Hunf! Pokémon inúteis!\rEscute aqui. Você só venceu porque\nmeus Pokémon eram fracos.\n
+
+[12] e3fb48979f
+…Hunf!\nEu sabia que você estava mentindo.\n
+
+[13] 6185406046
+Você tem muita coragem de\naparecer aqui…\n
+
+[14] 3a2dfd4809
+Que ridículo. Não tem como eu perder\npara alguém fraco como você!\n
+
+[15] 6814679143
+…Hunf! Pokémon inúteis!\rEscute aqui. Você só venceu porque\nmeus Pokémon eram fracos.\n
+
+[16] e3fb48979f
+…Hunf!\nEu sabia que você estava mentindo.\n
+
+[17] 6185406046
+Você tem muita coragem de\naparecer aqui…\n
+
+[18] 3a2dfd4809
+Que ridículo. Não tem como eu perder\npara alguém fraco como você!\n
+
+[19] 6814679143
+…Hunf! Pokémon inúteis!\rEscute aqui. Você só venceu porque\nmeus Pokémon eram fracos.\n
+
+[20] e3fb48979f
+…Hunf!\nEu sabia que você estava mentindo.\n
+
+[83] 3c81d47f79
+O vento finalmente está a nosso favor!\n
+
+[84] 9bcf9862d3
+Ainda podemos voar!\n
+
+[85] eb04604c24
+Entendi… Vou me retirar com dignidade.\n
+
+[107] 3c81d47f79
+O vento finalmente está a nosso favor!\n
+
+[108] 9bcf9862d3
+Ainda podemos voar!\n
+
+[109] eb04604c24
+Entendi… Vou me retirar com dignidade.\n
+
+[131] 80016ae65c
+Ora, ora!\rVocê se acha grande coisa? Vamos ver\no que acontece se levar uns empurrões\faqui em cima. Será que tropeça e cai?\rAqui a gente treina dia e noite para\ndominar os Pokémon pássaros.\rPode vir!\r
+
+[132] 9a865ece33
+Aaargh!\n
+
+[133] 4f2612af16
+A habilidade do Falkner é para valer!\rNão fique se achando!
+
+[134] 5a6c107868
+Nem acredito em como isto aqui é alto!\nMas daqui de cima dá para sentir como é\fser um Pokémon pássaro!\rVamos ver se você está à altura\ndo Falkner!\r
+
+[135] d7e0ddd54e
+Não pode ser verdade!\n
+
+[136] ffdd88b3ea
+Você começou a treinar agora e nem liga\npara esta altura toda…\fÉ impressionante!\n
+
+[645] 7204675dca
+Acabei de perder, então estou\nprocurando mais Pokémon.\rEspera! Você parece fácil de vencer!\nVem, vamos batalhar!\r
+
+[646] ec55d0d5f5
+Oh… Não tenho mais Pokémon que\npossam lutar.\n
+
+[647] be83b350c6
+Eu sabia: com poucos Pokémon, a\nbatalha fica mais difícil!\fPreciso capturar mais Pokémon!\n
+
+[648] 008c688b06
+Eu estava esperando!\nVamos batalhar agora!\r
+
+[649] 2bed90dba3
+Você treina Pokémon, certo? Então tem\nque batalhar!\r
+
+[650] 917bf6ca46
+Que estranho. Da outra vez, eu ganhei.\n
+
+[651] d48819782d
+É muito difícil virar um bom Treinador.\nVou batalhar com outras pessoas\fpara melhorar.\n
+
+[652] 116fa1cf02
+Em vez de um Pokémon inseto, achei\nalguém para batalhar!\r
+
+[653] e28f1c3fa2
+Argh! Você é forte demais!\n
+
+[654] 2a31e87e0d
+Fiquei sem Poké Bolas enquanto\ncapturava Pokémon.\rEu devia ter comprado mais…\n
+
+[655] 7ffc82b905
+Capturei um monte de Pokémon. Deixa eu\nbatalhar com você!\r
+
+[656] 18033aec13
+Aaaaah…\n
+
+[657] 939fa33bcf
+Dá para capturar Pokémon mesmo com\nseis na equipe.\rO novo vai sozinho para a sua Caixa.\n
+
+[658] d55a466ee3
+Eu estava esperando você.\nVamos batalhar!\r
+
+[1026] 07bae6fab9
+Nós protegemos esta torre.\rAqui, expressamos nossa gratidão e\nnosso respeito por todos os Pokémon.\r
+
+[1027] 21eaad9cb6
+M-muito obrigado!\n
+
+[1028] 4829a7cf0c
+Todos os seres vivos coexistem\najudando uns aos outros.\rDevemos ser sempre gratos por isso.\n
+
+[1029] 4652a726eb
+Por mais que a gente batalhe, a torre\ncontinua firme.\r
+
+[1030] ae555238f3
+Lutei com força, mas sou fraco demais.\n
+
+[1031] f60b403131
+O pilar flexível protege a torre, até\ndos terremotos.\n
+
+[1032] f42ce50576
+Eu treino para encontrar a iluminação\nnos Pokémon!\r
+
+[1033] f59907a140
+Que surra este pequenino me deu!\n
+
+[1034] fff607719a
+Quando os Pokémon ficam mais fortes, o\nTreinador também fica.\rNão, espere. Quando o Treinador fica\nmais forte, os Pokémon também ficam.\n
+
+[1035] 632a839d4b
+Deixe-me ver quanto você confia nos\nseus Pokémon.\r
+
+[1036] f785a1b81e
+Sim, a sua confiança é verdadeira!\n
+
+[1037] 90291c27eb
+Falta pouco para chegar ao Ancião.\n
+
+[1038] 18e1abcb9c
+Eu balanço como as folhas ao vento…\r
+
+[1039] d5068c3845
+Oh, como sou fraco!\n
+
+[1040] 65a60b6882
+Tentei imitar os movimentos suaves de\nBELLSPROUT na batalha…\rMas não treinei o bastante.\n
+
+[1041] 205b3ec0ad
+A MT do Ancião ilumina até a escuridão\nmais profunda.\r
+
+[1042] ae44bae1ac
+O que brilha é a minha careca!\n
+
+[1043] c8a634eb04
+Que haja luz na sua jornada.\n
+
+[1044] aa911c1329
+Que bom que você veio!\rA Torre Sprout é um lugar de\ntreinamento. Aqui, pessoas e Pokémon\ftestam seus laços para construir\fjuntos um futuro brilhante. Eu sou o\fteste final.\rDeixe-me ver os laços entre você e os\nseus Pokémon!
+
+[1045] 169b3e7daf
+Ah, excelente!\n
+
+[1046] e761c3fb1a
+Você e os seus Pokémon saberão usar\nbem este golpe.\rLeve esta MT com o golpe Clarão.\n
+
+[1612] 18033aec13
+Aaaaah…\n
+
+[1613] 18033aec13
+Aaaaah…\n
+
+[1614] 18033aec13
+Aaaaah…\n
+
+[1615] 508eb216e7
+Não… Fiquei sem Pokémon que\npossam lutar.\n
+
+[1616] 508eb216e7
+Não… Fiquei sem Pokémon que\npossam lutar.\n
+
+[1617] 508eb216e7
+Não… Fiquei sem Pokémon que\npossam lutar.\n

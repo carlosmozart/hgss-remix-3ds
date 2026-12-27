@@ -1,0 +1,14 @@
+# Escrever uma Carta.
+#! largura=216
+
+[0] f6fda10d33 largura=64
+CONFIRMAR
+
+[1] 1507c40f04 largura=64
+VOLTAR
+
+[2] 18d919d5e5
+Escreva uma frase ou palavra.
+
+[3] be32c94c2e
+Desistir de dar a Carta\nao Pokémon?

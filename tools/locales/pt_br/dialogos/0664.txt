@@ -1,0 +1,29 @@
+[0] ~Mamãe
+[1,2] Alô? {P}?|Estou tão acostumada com a sua voz, mas no telefone parece até outra pessoa. É tão estranho...
+[3] Alô?|Oh, oi, {P}! Muito trabalho? Parece bem difícil.|Mas sei que você não desiste, {P}. Vai dar tudo certo, né?
+[4] Alô?|Oh, oi, {P}! O Professor Elm não estava esperando você?
+[5] Alô?|Oh, oi, {P}! E aí, como vai a tarefa do Professor Elm?|Sei que você não desiste. Vai dar tudo certo!
+[6] Alô?|Oi, {P}! Se já terminou a tarefa, volte para casa, meu bem.
+[7] Alô?|Oh, oi, {P}! O que foi? Está se dando bem com seus Pokémon?|Sabe, descobri que, quando a gente dá carinho aos Pokémon, eles retribuem.
+[8] Alô?|Oh, oi, {P}! Muito trabalho? Está na Cidade de Cherrygrove?|Sabe, é bem pertinho... Que tal dar uma passada em casa?
+[9] Alô?|Oh, oi, {P}! Muito trabalho? Ah, você está na Cidade de Violet...|Não é aí que fica a Torre Sprout? Já foi dar uma olhada?
+[10] Alô?|Oh, oi, {P}! Muito trabalho? Ah, você está na Cidade de Azalea...|Não é aí que fica o Poço dos SLOWPOKE? Já foi dar uma olhada?
+[11] Alô?|Oh, oi, {P}! Muito trabalho? Ah, você está na Cidade de Cianwood...|Não é aí que estão construindo a Zona de Safári? Já abriu?
+[12] Alô?|Oh, oi, {P}! Muito trabalho? Ah, você está na Cidade de Goldenrod...|Não é aí que fica a Torre de Rádio? Já foi dar uma olhada?
+[13] Alô?|Oh, oi, {P}! Muito trabalho? Ah, você está na Cidade de Olivine...|Não é aí que fica aquele Farol grandão? Já foi dar uma olhada?
+[14] Alô?|Oh, oi, {P}! Muito trabalho? Ah, você está na Cidade de Ecruteak...|Não é aí que fica a Torre do Sino? Já foi dar uma olhada?
+[15] Alô?|Oh, oi, {P}! Muito trabalho? Uau, você está aí? {V4, 2, 0}?|Boa sorte na sua aventura Pokémon!
+[16] Alô?|Oh, oi, {P}! Muito trabalho?|Uau, você está aí? {V4, 2, 0}?|Bom, sou sua mãe e sei que você dá o melhor de si em qualquer lugar!
+[17] Alô?|Oh, oi, {P}! Que voz feliz! Assim eu fico bem mais tranquila!
+[18] Alô?|Oh, oi, {P}! Muito trabalho? Parece bem difícil.|Mas sei que você não desiste, {P}. Vai dar tudo certo, né?
+[19] Alô?|Oh, oi, {P}! Muito trabalho?|Você está em Kanto?! Uau, que maravilha, {P}!
+[20] Alô?|Oh, oi, {P}! Está participando do Pokéathlon? Dê o seu melhor! A mamãe está torcendo por você!
+[21] Você ainda não foi buscar as coisas que comprei para você, né?|Não se esqueça de ir ao Poké Mart e falar com o entregador.
+[22] Alô?|...{P}?|O Professor Elm me contou que você saiu em uma longa viagem.|Podia ter me avisado... E o seu dinheiro? Quer que eu guarde?
+[23] Aliás, você já juntou ${V55, 10, 0}. Quer continuar guardando?
+[24] Aliás, {P}, você já juntou ${V55, 10, 0}. Quer voltar a guardar?
+[25] Certo. Vou guardar o seu dinheiro.|{P}, continue assim! Estou torcendo por você, meu amor!
+[26] Certo. Não vou guardar o seu dinheiro.|{P}, continue assim! Estou torcendo por você, meu amor!
+[27] É importante guardar dinheiro.
+[28] Oh, {P}, você não está guardando dinheiro. Quer começar?
+[29] Alô?|Oh, oi, {P}! Como vai?|Achei uma coisa útil nas compras e comprei com o seu dinheiro. Desculpe!|Mas pedi que o entregador levasse até você. Passe no Poké Mart ou na Loja de Departamentos mais perto para pegar! Sei que vai ser útil!

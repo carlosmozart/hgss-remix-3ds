@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] d456b2a551
+Quase todos que vêm à minha casa estão\natrás da casa do Sr. Pokémon. Mas você\fqueria mesmo vir à minha, não é?\rQue gentileza! Você tem…\nalguma Bolota? As árvores de Bolotas\fdão uma por dia. Eu também tenho uma\fdessas árvores!\rAs Bolotas são incríveis. Dá para fazer\nPoké Bolas e outras coisas.\rSão muito úteis.\rAcho que é o destino. Fiquei tão feliz\nque vou lhe dar isto!\r
+
+[2] 4c38a929f3
+Com essa Caixa de Bolotas, dá para\nlevar um montão delas. Você vai juntar\fuma bela coleção de Bolotas!
+
+[3] 1c571697fc
+Ei, você que coleciona Bolotas!\rJá notou que a cor da Bolota muda de\nárvore para árvore?\rTente se lembrar da cor que cada\nárvore dá!

@@ -1,0 +1,2 @@
+# HGSS Remix 9500: barra de HP em velocidade constante (carregado pelo ss3ds_game.sh do port; $C e a decompilacao preparada).
+step remix-9500 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9500_remix_barra_hp.py' && bash rebuild_game_object.sh src/battle/battle_hp_bar.c battle__battle_hp_bar.o 12"

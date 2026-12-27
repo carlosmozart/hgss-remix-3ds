@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 16f5242f0b
+Que maravilha. Dá para guardar um\nmonte de Pokémon, e tudo de graça.
+
+[1] 19c498d899
+Qualquer Treinador pode usar aquele PC\nde graça.
+
+[2] 716f57f675
+O Centro de Comunicação lá em cima\nacabou de ser construído.\rMas ainda estão dando os\núltimos retoques.
+
+[3] 00e9e847bf
+O Centro de Comunicação lá em cima\nacabou de ser construído.\rJá troquei Pokémon lá!
+
+[4] 060a5daa5b
+Esta é a Sala União do Clube Sem Fio\nPokémon. Seja…\r…Ah, eu só estava decorando essa fala.\rAinda falta um pouco para abrirmos a\nSala União.
+
+[5] f45c2b09a9
+Este é o Coliseu do Clube de\nComunicação Pokémon. Seja…\r…Ah, eu só estava decorando essa fala.\rAinda falta um pouco para abrirmos\no Coliseu.

@@ -1,0 +1,85 @@
+#! nomes dialogo
+
+[0] ce73837b12
+Alô, {STRVAR_1 3, 0, 0}? Descobrimos algo sobre\no Ovo!\rMeu assistente está no Centro Pokémon\nda Cidade de Violet. Pode falar com ele?
+
+[1] 3224e4a195
+Bonjour! Treinar Pokémon você faz?\rLíder de Ginásio vencer,\njá conseguiu?{YESNO 0}
+
+[2] 234b94b028
+Ooh, là là! Muito mesmo bom!
+
+[3] e1ffe3bbd8
+É assim? Então estudar você vai! Seguir\na mim!\r
+
+[4] c8e85412da
+Aqui, professor eu sou. Bom é que você\nestude aqui!\r
+
+[5] 88a95b6168
+Dizem que Pokémon do tipo Fantasma\nandam aparecendo na Torre Sprout.\rParece que os golpes do tipo Normal não\ntêm efeito neles.
+
+[6] 6fc96ea26d
+Ei, você treina Pokémon?\rSe vencer o Líder do Ginásio daqui, vai\nestar no caminho do sucesso!
+
+[7] 5a5268605d
+O Falkner, do Ginásio Pokémon da Cidade\nde Violet, é um ótimo Treinador!\rEle herdou o Ginásio do pai e está\nfazendo um belo trabalho.
+
+[8] 01701e08d9
+Em alguns lugares, seu Pokémon não\npode andar com você.\rPor exemplo, em prédios, cavernas e\nonde há muita gente.\rMas é só colocá-lo em uma Poké Bola!
+
+[9] 03f37d0b0e
+Violet\nA Cidade dos Aromas Nostálgicos
+
+[10] 867ea996b5
+Ginásio Pokémon de Violet\nLíder: Falkner\fO Elegante Mestre dos Pokémon\fVoadores
+
+[11] 15e680c51c
+Torre Sprout\rViva o Caminho dos Pokémon e Deixe as\nDúvidas para Trás.
+
+[12] 8f6164a978
+Escola Pokémon\rO Earl ensina tudo sobre os Pokémon!
+
+[13] 743b9b30eb
+Minha nossa… Esse Ovo só pode ser…!\r
+
+[14] dafde1fd27
+Entendo… Então o Sr. Pokémon o deu ao\nProfessor Elm, e o Professor Elm o deu\fa você.\rAgora faz sentido…\r
+
+[15] 4b4ca6b613
+Esse Ovo é muito importante. Peço que\ncuide bem dele por mim.\rPosso contar com isso?\r
+
+[16] 7e035a6a50
+Eu confio em você.\r
+
+[17] 02818441b2
+Caco por Fruta! Caco por Fruta!\rÔ, ô! Eu troco Fruta por Caco, viu?\rSe me trouxer Caco, eu dou três\nFrutas, visse?\r
+
+[18] 529f9ac0cd
+Caco por Fruta! Caco por Fruta!\rÔ, ô! Eu troco Fruta por Caco, viu?\rSe me trouxer Caco, eu dou três\nFrutas, visse?\rQue Caco cê vai trocar por Fruta?{YESNO 0}
+
+[19] e0830db231
+Tem mais Caco pra trocar por Fruta?{YESNO 0}
+
+[20] 5e956e3632
+Ô, ô! Volte quando mudar de ideia, viu?\r
+
+[21] a4c39b730e
+Eu dou o pacote de Frutas A pelo Caco\nVermelho, viu?\r
+
+[22] ed8024383a
+Eu dou o pacote de Frutas B pelo Caco\nAzul, viu?\r
+
+[23] 088a7919f6
+Eu dou o pacote de Frutas C pelo Caco\nAmarelo, viu?\r
+
+[24] 08a6fd7977
+Eu dou o pacote de Frutas D pelo Caco\nVerde, viu?\r
+
+[25] c8de49efa8
+Cê já tem Fruta demais desse pacote.\rVolte quando precisar de mais, viu?\r
+
+[26] 30446fa2a7
+Aqui a gente valoriza as construções\nantigas. Por isso, até o Poké Mart e o\fCentro Pokémon têm cores mais sóbrias,\fpara combinar.
+
+[27] 805d633639
+Sabia que dá para pôr marcas e\nanotações no Mapa do Pokégear?\rEu queria tanto um Pokégear, mas minha\nmãe não deixa.

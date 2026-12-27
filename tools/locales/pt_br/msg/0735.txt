@@ -1,0 +1,52 @@
+# Tipos, com os nomes oficiais do Brasil inteiros.
+
+[0] 21b3708ac8
+NORMAL
+
+[1] 1869df58fa
+LUTADOR
+
+[2] d317505812
+VOADOR
+
+[3] b8eaf34112
+VENENOSO
+
+[4] cb9cfdf235
+TERRESTRE
+
+[5] 8f97f5a81b
+PEDRA
+
+[6] 80c6687f13
+INSETO
+
+[7] a7628d6b02
+FANTASMA
+
+[8] f4321597bb
+AÇO
+
+[10] f4a67a4052
+FOGO
+
+[11] f4a1a28697
+ÁGUA
+
+[12] edcea1abfc
+PLANTA
+
+[13] 5cfb076998
+ELÉTRICO
+
+[14] 65eb456898
+PSÍQUICO
+
+[15] 97e6907b70
+GELO
+
+[16] 2d91366868
+DRAGÃO
+
+[17] 2924c75b87
+SOMBRIO

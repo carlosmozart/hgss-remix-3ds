@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] d4187f1152
+Ultimamente, não vejo ninguém vindo da\nCidade de Goldenrod.
+
+[1] eefe6994b6
+O movimento anda grande, porque vem\nmuita gente de Goldenrod e Ecruteak!
+
+[2] 9765dd830f
+As plantas também são seres vivos!\nDe vez em quando, elas devem querer\fpassear por aí!

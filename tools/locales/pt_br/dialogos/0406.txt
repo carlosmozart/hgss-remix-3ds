@@ -1,0 +1,4 @@
+[0] Rota 46//Estrada da Montanha à frente
+[1] Caverna Escura
+[2] Sem saída...?|Será que peguei o caminho errado?|Eu não sabia que só dava para ir em um sentido.
+[3] De vez em quando, vá por outras rotas.|Nunca se sabe que Pokémon você vai achar!

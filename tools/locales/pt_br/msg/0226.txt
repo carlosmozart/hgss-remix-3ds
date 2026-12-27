@@ -1,0 +1,26 @@
+# Nomes dos bolsos nas frases ("guardou X no bolso …"), com o ícone de cada um.
+#! largura=82
+
+[0] 070fa3b01e
+{COLOR 2}♈{COLOR 0}ITENS
+
+[1] b265e57942
+{COLOR 2}♌{COLOR 0}REMÉDIOS
+
+[2] f25f2c61aa
+{COLOR 2}♎{COLOR 0}POKé BOLAS
+
+[3] dd5c823d41
+{COLOR 2}♊{COLOR 0}MTs E MOs
+
+[4] f2db4ca6fd
+{COLOR 2}♍{COLOR 0}FRUTAS
+
+[5] 9d85be852a
+{COLOR 2}♋{COLOR 0}CARTAS
+
+[6] 7fc48c39cf
+{COLOR 2}♏{COLOR 0}ITENS BATAL.
+
+[7] d741c225ae
+{COLOR 2}♉{COLOR 0}ITENS CHAVE

@@ -1,0 +1,16 @@
+[0] ...Hnuurg... Hein?|Andei demais hoje procurando Pokémon.|Meus pés doem e estou com sono...|Se eu fosse um Pokémon selvagem, seria fácil me capturar...|...Zzzz...
+[1] ...Hnuurg! ...Hein?|Estou com vontade de ler umas palavras em um papel ou coisa assim...|...Zzz... ...!!
+[2] Hein? O quê? O que tem esse Pokémon? Eu não tenho nenhuma carta.|Zzz...
+[3] Esta Carta não é para mim.
+[4] Oh, ei! Chegou uma carta!|... Hein? Não conheço este Pokémon. Pode ficar cuidando dele.
+[5] {P} entregou o Pokémon que segurava a Carta.
+[6] {P} entregou a Carta.
+[7] Vejamos...|“Obrigado pela Carta. Foi uma aventura e tanto.|Só não gostei dos ZUBAT...” É o que diz aqui.|Outro dia, fui a uma caverna escura com um amigo.|A caverna vai dar em outra rota. Aliás, preciso agradecer a sua gentileza.|Quero retribuir o favor.
+[8] O MT44 é... ...Zzz... ...|...Hã... Descansar!|É que “deitar para sarar” encurtou e virou “Descansar”, sabe? Com esse golpe, o Pokémon dorme e recupera os PS.
+[9] ...Que sono...
+[10] ...Espere! Assim você ficaria sem nenhum Pokémon!
+[11] Achei um bom Pokémon na Caverna Escura. Vou criá-lo para enfrentar o Falkner.|Ele é o Líder do Ginásio da Cidade de Violet.
+[12] Caverna Escura...|Se um Pokémon iluminasse lá dentro, eu iria explorar.
+[13] Rota 31//Violet a oeste
+[14] Caverna Escura
+[15] Hein? O que é isso? É um Ovo de Pokémon? Nunca vi um desses.|...Zzz...

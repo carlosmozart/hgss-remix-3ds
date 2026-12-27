@@ -1,0 +1,14 @@
+# Resumo do jogo na tela de salvar.
+#! largura=62
+
+[5] 427508f30c
+JOGADOR:
+
+[6] f63204b0bd
+INSÍGNIAS:
+
+[7] e4bc559145
+POKéDEX:
+
+[8] 95169eec12
+TEMPO:

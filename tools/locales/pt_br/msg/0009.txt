@@ -1,0 +1,8 @@
+# Erro ao salvar.
+#! largura=200
+
+[0] 157dfd7c8c
+Não foi possível acessar os\ndados salvos.\n\nDesligue o aparelho e recoloque\no Cartão de Jogo do DS.
+
+[1] cb89ae2921
+Erro ao salvar os dados.\n\nA memória de backup falhou.\nDá para jogar, mas não é\npossível salvar.\n\nDesligue o aparelho.

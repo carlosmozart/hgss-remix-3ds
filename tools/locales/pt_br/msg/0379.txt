@@ -1,0 +1,22 @@
+#! nomes dialogo
+
+[0] a18b1e932f
+Você deve estar viajando para treinar.\nJá desafiou o Ginásio Pokémon?
+
+[2] d750348a29
+Lyra: Eu sabia que era\nvocê, {STRVAR_1 3, 0, 0}!\rComo foi que passou na minha\nfrente? Tome uma coisa legal por me\fsurpreender, {STRVAR_1 3, 0, 0}!\r
+
+[3] 7fe1ba836f
+Ethan: Eu sabia que era\nvocê, {STRVAR_1 3, 0, 0}!\rComo foi que passou na minha\nfrente? Tome uma coisa legal por me\fsurpreender, {STRVAR_1 3, 0, 0}!\r
+
+[4] d2a5af6028
+O Registro de Batalhas pode gravar\nsuas batalhas Pokémon.\rAgora tenho que ir! Da próxima vez,\nvocê não me passa!\r
+
+[5] d2a5af6028
+O Registro de Batalhas pode gravar\nsuas batalhas Pokémon.\rAgora tenho que ir! Da próxima vez,\nvocê não me passa!\r
+
+[6] 3d31ae6892
+Vamos, MARILL!\r
+
+[7] 7553a400f0
+Vamos, MARILL!\r

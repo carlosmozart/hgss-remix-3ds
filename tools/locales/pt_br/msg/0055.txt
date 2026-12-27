@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 246f617c74
+Por mais que a gente batalhe, a torre\ncontinua firme.
+
+[1] a52179a0b0
+Eu balanço como as folhas ao vento…
+
+[2] 5db0722e5a
+Uma estátua de Pokémon… Tem um ar\nmuito nobre.

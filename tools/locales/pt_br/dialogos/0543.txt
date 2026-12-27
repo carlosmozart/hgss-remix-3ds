@@ -1,0 +1,83 @@
+[0] Professor Elm: Oi, {P}! Eu estava esperando você!|Você conhece a minha pesquisa?|Como sabe, hoje em dia os Pokémon são levados em Poké Bolas.|Mas, antes de a Poké Bola ser inventada, as pessoas caminhavam com os Pokémon. Como faz a sua amiga Lyra!|As Poké Bolas são ótimas porque dá para levar muitos Pokémon.|Mas caminhar ao lado deles deve ter alguma vantagem.|Talvez influencie o modo como eles crescem ou evoluem...|Por isso, vou lhe dar um Pokémon!|Você pode andar com ele fora da Poké Bola, para ver se isso cria algum sentimento ou laço especial entre Pokémon e pessoas?|Naquele aparelho ali há alguns Pokémon. Escolha um...
+[1] =0 a sua amiga Lyra>o seu amigo Ethan
+[2] Professor Elm: Oh, ei! Chegou um e-mail!
+[3] Professor Elm: ... Hum... Sei... Certo...
+[4] Professor Elm: Escute só. Eu tenho um conhecido que as pessoas chamam de Sr. Pokémon.|Ele vive achando coisas estranhas e fazendo alarde das descobertas.|Enfim, ele acabou de me escrever dizendo que desta vez é para valer.|Deve ser mais um Ovo de Pokémon, mas estamos tão ocupados com a nossa pesquisa...|Espere! Já sei!|Você pode ir no nosso lugar, não pode? Contamos com você?|Escolha um dos Pokémon ali.
+[5] Professor Elm: Se um Pokémon selvagem aparecer, ponha o seu Pokémon para batalhar!
+[6] Professor Elm: Aonde você vai? As Poké Bolas estão naquele aparelho.
+[7] {P} recebeu {V0, 1, 0} do Professor Elm!
+[8] Quer dar um apelido para {V0, 1, 0}?
+[9] O apelido vai ser {V1, 1, 0}?
+[10] Professor Elm: Está gostando de andar com seu Pokémon? Nada mau, não é?|Você pode ir com ele até a casa do Sr. Pokémon.|Se o seu Pokémon se machucar...
+[11] Use esta máquina para curá-lo.|É muito fácil. É só mexer no PC da minha mesa!
+[12,13] Professor Elm: O Sr. Pokémon vai a todo canto e acha raridades. Ele mora depois da Cidade de Cherrygrove.|Siga um pouco para o norte de Cherrygrove. Conto com você, {P}!
+[14] Este PC está ligado à máquina de cura!
+[15] Restam dois Pokémon valiosos! ...Mas eles são do Professor Elm.
+[16] Resta um Pokémon valioso! Só agora você notou: ele está atrás de um vidro grosso, para que nada de mau lhe aconteça!
+[17] Não resta nenhum Pokémon valioso...|Para quem será que o Professor Elm deu o último?
+[18] Hein? Eu? Eu não sou o professor.|Ele está no fundo da sala.
+[19,20] {P}, quero que você leve isto para ajudar na sua tarefa.
+[21,22] No começo, os Pokémon são fracos.|Não hesite em usar uma Poção se o seu estiver em perigo.
+[23] Quem é você? Estamos investigando o sumiço de um Pokémon...|Regra número um! “O culpado sempre volta ao local do crime.”|Ora, ora... Então, quem fez isso... foi você?
+[24] Lyra: Espere aí! Ele não tem nada a ver com isso!|Eu vi tudo. Um garoto de cabelo vermelho estava espiando aqui dentro!
+[25] =24 Lyra:>Ethan: ; Ele não tem>Ela não tem
+[26] O quê? Você batalhou com esse garoto?|Só pode ter sido ele... Por acaso, você sabe como ele se chama?
+[27] Certo! Então o nome dele era {R}.
+[28] Agradeço a ajuda na investigação!|Minha próxima missão é procurar esse sujeito de cabelo vermelho.
+[29] Não é isso?|Então pode me dizer qual era o nome?
+[30] Lyra: {P}! Que bom que eles entenderam que não foi você.|Até mais!
+[31] =30 Lyra:>Ethan:
+[32,33] Professor Elm: {P}, isto é terrível...|Ah, é mesmo, qual era a grande descoberta do Sr. Pokémon?
+[34] {P} entregou o Ovo Misterioso ao Professor Elm.
+[35] Professor Elm: Hein? Isto é um... Ovo, não é?|Talvez eu nunca tenha visto um igual... mas ainda é só um Ovo.|O Sr. Pokémon sempre foi fascinado por Ovos.|Bom, já que ele nos deu, vamos descobrir que segredo o Ovo guarda.|Vou ficar com ele por um tempo para pesquisar.
+[36,37] Professor Elm: O quê?!|O Professor Oak deu uma Pokédex a você?|{P}, isso é verdade? I-isso é incrível!|Ele é mestre em ver quem tem futuro com os Pokémon.|Uau, {P}. Eu sabia que você tinha algo de especial. Isso vai ser divertido!|Seus Pokémon parecem gostar muito de você. Então, que tal... encarar os Ginásios Pokémon?|Se vencer todos os Líderes de Ginásio, um dia você vai desafiar o Campeão da Liga Pokémon!|...Ou não! Rá, rá!|Chegar ao topo da Liga não é nada fácil, mas o Ginásio da Cidade de Violet você já pode encarar.
+[38,39] ...{P}. Desafiar os Ginásios da região será uma longa viagem.|Antes de partir, não deixe de falar com a sua mãe.
+[40] Professor Elm: Não desista! Eu ligo se descobrir algo sobre aquele Ovo!
+[41] Ouvimos um barulhão lá fora... Quando fomos ver, alguém roubou um Pokémon.|Ai, ai... Pobre Pokémon roubado.|Como será que ele está? Dizem que um Pokémon criado por gente má acaba mau também.
+[42,43] Professor Elm: {P}? Você não encontrou meu assistente?|Ele devia estar com o Ovo no Poké Mart da Cidade de Violet.
+[44,45] Professor Elm: Oi, {P}! Como vai?|E o Ovo, como está? Você o leva para todo lado?|Com tempo e carinho, ele vai chocar e lhe dar um Pokémon cheio de saúde!
+[46] Professor Elm: O quê? Esse Pokémon!?
+[47,48] Hmm... Que eu saiba, não existe um Pokémon assim em Johto...|Como o Sr. Pokémon disse no telefone...|O Pokémon lendário pode ser... Ah, deixa pra lá.|Enfim, sei que muita coisa vai acontecer à sua volta, {P}!|Fiquei até empolgado! Por isso, vou lhe dar um presente. Tome, por favor.
+[49] Professor Elm: Isso é uma Pedra da Eternidade.|Um Pokémon muda de forma quando evolui.|Mas, se estiver segurando uma Pedra da Eternidade, ele não evolui.|Se você gosta do seu Pokémon do jeito que ele é, dê a Pedra da Eternidade para ele segurar!
+[50,51] Professor Elm: {P}, boa sorte na sua viagem!|Ah, mais uma coisa... Não se esqueça da minha pesquisa!
+[52] Opa, sua Bolsa está lotada.
+[53,54] Professor Elm: {P}? Achei que o Ovo tivesse chocado. Cadê o Pokémon?
+[55] Ai, ai... Pobre Pokémon roubado.|Como será que ele está? Dizem que um Pokémon criado por gente má acaba mau também.
+[56] {P}! Adivinhe só!|Quem levou o Pokémon do Professor... voltou para devolver!|Por essa eu não esperava! Sabe o que o Professor Elm disse a ele?|... “Parece que o seu Pokémon já gosta muito de você.|Para um Pokémon, a maior felicidade é estar com quem ele ama. Acho que ele deve ficar com você.”|... Não é emocionante? Eu até chorei!
+[57] Quem levou... quer dizer, o garoto de cabelo vermelho apareceu com o Pokémon.|Mas eu vi a cara dele quando passou por mim. Parecia tão feliz!
+[58] Lyra: {P}! Você já juntou oito Insígnias? Que demais!|O professor está esperando você.
+[59] =58 Lyra:>Ethan:
+[60,61] Professor Elm: Oi, {P}! Você nunca deixa de me surpreender!|Graças a você, minha pesquisa vai de vento em popa!|Aceite isto como sinal da minha gratidão.
+[62,63] A Bola Mestra é a melhor!|É a Poké Bola suprema! Captura qualquer Pokémon, sem falhar.|Só os pesquisadores Pokémon de renome recebem uma.|Acho que você vai usá-la muito melhor do que eu, {P}!
+[64,65] A propósito...|Um grupo de belas Moças de Quimono veio aqui procurar você.
+[66] Elas disseram que estão esperando você no Teatro de Dança de Ecruteak.|Sei que você passou por muita coisa desde que aquele Ovo entrou na sua vida...|Espero que você vá até o fim.
+[67] Lyra: {P}, só se fala em você!|É verdade que você ajudou as Moças de Quimono?|Você vive ajudando todo mundo! Tenho orgulho da nossa amizade.
+[68] =67 Lyra:>Ethan:
+[69] Professor Elm: As Moças de Quimono estão esperando você no Teatro de Dança de Ecruteak.
+[70] Professor Elm: Rá, rá, rá... Bom trabalho!|Aquele Ovo que parecia raro deu tanto trabalho a você, imagino.|As Moças de Quimono falaram de mim? Eu não tenho nada a ver com isso.|Foi você que tomou a decisão e foi até o fim.|Depois de um feito desses, você já pode encarar a Liga Pokémon!|Vá para o Planalto Índigo!|Sabe o caminho? Siga a Rota 27 até a Rota 26. Chegando lá, é só ir direto para o norte!
+[71,72] Professor Elm: {P}! Aí está você!|Eu liguei porque tenho uma coisa para você.|Viu? É um Bilhete S.S. Agora você pode capturar Pokémon em Kanto.
+[73,74] Professor Elm: Com o Bilhete, você pode pegar o navio rápido que sai da Cidade de Olivine.|Mas isso você já sabia, {P}.|Afinal, já se aventurou por toda parte com os seus Pokémon.|Mande lembranças ao Professor Oak lá em Kanto!
+[75] Professor Elm: Que PICHU raro! Posso olhar mais de perto?
+[76] Hmm... Uma das orelhas é espetada... Que estranho.|Parece que tem algo mais nisso.|É mesmo uma raridade.
+[77] Você o encontrou na Floresta Ilex?|Ouvi dizer que um Pokémon misterioso chamado CELEBI foi visto por lá.
+[78] Falando nisso...
+[79] O Professor Oak já escreveu sobre CELEBI e a {COLOR 1}Viagem no Tempo{COLOR 0} em um artigo que apresentou em um congresso!
+[80] Professor Elm: CELEBI usa um poder místico chamado {COLOR 1}Viagem no Tempo{COLOR 0}... para ir ao passado e ao futuro.
+[81,82] Se este PICHU viajou no tempo, talvez seja bom cuidar dele com carinho redobrado, {P}.|Parece que ele sentiu os efeitos de uma viagem tão longa no tempo com CELEBI.|Vou avisar o Centro Pokémon.|A moça da recepção deve saber dizer se algo pode fazer mal a esse PICHU.
+[83] Professor Elm: Este PICHU não parece um PICHU comum. Vou pesquisar mais sobre ele.
+[84,85] Professor Elm: Oi, {P}!
+[86,87] Oh, uau, o seu PICHU de Orelha Espetada já parece gostar muito de você, {P}.
+[88] Que curioso... Gostando tanto assim de quem o treina, ele já devia evoluir para PIKACHU...
+[89] Deixe-me ver...|Hmm...|Será que...|Bem que eu pensei!
+[90] Parece que este PICHU nunca vai evoluir. Que estranho!|O corpo dele e a viagem no tempo devem ter afetado o seu DNA.|Nunca ouvi falar de um Pokémon que não evolui quando deveria...!
+[91] Professor Elm: O seu PICHU de Orelha Espetada está ótimo!|Nunca ouvi falar de um Pokémon que não evolui quando deveria. Cuide bem dele, por favor.
+[92] Quer curar seus Pokémon?
+[93] {P} abriu um livro.|Dica de Viagem 1: toque no ícone do Botão A na tela de toque.|Assim você examina coisas, fala com as pessoas e muito mais.
+[94] {P} abriu um livro.|Dica de Viagem 2: o Cartão de Treinador é a identidade de quem viaja com os Pokémon.|Registre a aventura com SALVAR!
+[95] {P} abriu um livro.|Dica de Viagem 3: os itens da Bolsa são separados por categoria.
+[96] {P} abriu um livro.|Dica de Viagem 4: o Pokégear é uma ferramenta útil.|Com ele, você faz ligações, ouve rádio, vê o mapa e muito mais.
+[97] Você achou um bilhete... Se um Pokémon estiver evoluindo, dá para impedir.|Aperte o Botão B durante a evolução.
+[98,99] Professor Elm: Oi, {P}! Como vai?|Quem cuidou daquele Ovo com certeza pode chegar ao topo da Liga!
+[100,101] Eu adoraria ver o Pokémon que nasceu daquele Ovo, {P}.
+[102,103] Professor Elm: {P}! Estou mesmo surpreso!|Nem acredito que alguém com tanto talento estava aqui do lado esse tempo todo!|{P}, você tem me ajudado a entender o que é caminhar com os Pokémon.|É que... a relação entre as pessoas e os Pokémon não tem fim!|Agradeço mais uma vez o seu apoio!
+[104,105] Hmm... Que eu saiba, não existem Pokémon assim em Johto...|Como o Sr. Pokémon disse no telefone.|Quando algo empolgante acontece, você sempre está por perto, {P}!|Fiquei até empolgado! Por isso, vou lhe dar um presente. Tome, por favor.

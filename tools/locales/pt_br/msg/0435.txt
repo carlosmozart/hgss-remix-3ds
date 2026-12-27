@@ -1,0 +1,86 @@
+# Loja.
+#! largura=216 nomes
+
+[1] c7f939445e
+Volte sempre!
+
+[2] 5d3db43cb0
+É mesmo?\nEntão volte quando quiser!
+
+[3] ce341c367d
+Volte mais vezes!
+
+[4] c620c0cf8a
+É mesmo?\nEntão volte quando quiser!\fHi, hi!
+
+[5] 428c4eee91
+Volte quando quiser!\nSó não à noite. Fechamos nessa hora.
+
+[6] 8d35d25042
+Posso ajudar em mais alguma coisa? {YESNO 0}
+
+[7] a7c5c01be1
+Precisa de mais alguma coisa? {YESNO 0}
+
+[8] 30eb3b9141
+Precisa de mais alguma coisa?\nQualquer coisa? {YESNO 0}
+
+[9] e1f9fb8ea3
+Precisa de mais alguma coisa?\nHi, hi! {YESNO 0}
+
+[10] d49d0a9404
+Quer mais alguma coisa? {YESNO 0}
+
+[11] 8cf9d02d5e
+Você não tem dinheiro suficiente.
+
+[12] a15c9ebb8a largura=136
+{STRVAR_1 8, 0, 0}? Certo.\nQuantas unidades?
+
+[14] 9662f09d64 largura=136
+{STRVAR_1 51, 0, 0} por ${STRVAR_1 55, 1, 0}.\nPode ser?
+
+[15] effdbfb155
+Aqui está!\nMuito obrigado!{WAIT 1}\rVocê guardou {STRVAR_1 8, 0, 0}\nno bolso {STRVAR_1 27, 1, 0}.
+
+[16] db5473f50e
+Você não tem mais espaço.
+
+[17] 1507c40f04 largura=48
+VOLTAR
+
+[20] 6858fd9611
+E ainda ganhou um brinde:\nBola Presenteada!
+
+[23] 81fd14cb48
+Você guardou {STRVAR_1 10, 0, 0}\nno Estojo de Selos. {WAIT 1}
+
+[24] 97c0b21fb7
+O Estojo de Selos está cheio.\nNão há espaço para mais Selos.
+
+[25] 71b0f01172
+Por hoje, você não pode comprar mais!
+
+[26] 4ff1abc02e
+Você já tem isto!
+
+[30] 1dc043bb8e largura=72
+Dinheiro
+
+[33] 7b8fcd2f4f largura=72
+Pts. Atleta
+
+[35] ccebb8cda7 largura=64
+Na Bolsa:
+
+[42] 6bb45f3794 largura=52
+COMPRAR
+
+[46] 3bff86bf9b largura=136
+Quer\n{STRVAR_1 8, 0, 0}?
+
+[48] e8c75b59d4
+Você não tem pontos suficientes!
+
+[49] 2dac4850b0
+Certo, aqui está.\nVolte quando quiser! {WAIT 1}

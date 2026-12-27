@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 0e4d9ea226
+Ela usa os nomes de todas as comidas\nque adora.\rNos apelidos dos Pokémon dela,\nquero dizer.
+
+[1] fcab4e318a
+Meu PIDGEY se chama Morango!
+
+[2] 5a1bfdbaa9
+Morango: Pijji!

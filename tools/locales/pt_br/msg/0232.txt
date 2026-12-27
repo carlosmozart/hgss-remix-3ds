@@ -1,0 +1,41 @@
+# Caixa de Cartas do PC.
+#! largura=48 fonte=4
+
+[0] 172e168c47
+CARTAS
+
+[3] 1507c40f04
+VOLTAR
+
+[4] dbc8742034
+FECHAR
+
+[5] 0a3768425d
+LER
+
+[6] 491cd4818a
+APAGAR
+
+[7] a5fae5b4e2
+DAR
+
+[8] 1507c40f04
+VOLTAR
+
+[9] a9ba01e592 largura=216 fonte=0
+O que fazer com\na Carta de {STRVAR_1 3, 0, 0}?
+
+[10] b5d2059eec largura=216 fonte=0
+A mensagem vai se perder.\nTudo bem?
+
+[11] d8ec1c624a largura=216 fonte=0
+A mensagem foi apagada.
+
+[12] db969636e6 largura=216 fonte=0
+Dar esta Carta a um Pokémon?
+
+[13] 056000c7f7 largura=216 fonte=0
+A mensagem foi apagada, e a\nCarta foi para a Bolsa.
+
+[14] 58e927bdcf largura=216 fonte=0
+A Bolsa está cheia…\nA Carta foi jogada fora.

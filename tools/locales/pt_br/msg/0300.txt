@@ -1,0 +1,371 @@
+# Equipe.
+#! largura=216 nomes
+
+[0] f6fda10d33 largura=56
+CONFIRMAR
+
+[1] 1507c40f04 largura=40
+VOLTAR
+
+[29] b02f592763 largura=160
+Escolha um Pokémon.
+
+[30] 102971c33d
+Escolha um Pokémon.\r
+
+[31] cf1c7b7156 largura=160
+Mover para onde?
+
+[32] b506aa69d1 largura=160
+Dar a qual Pokémon?
+
+[33] 0758c59be4 largura=160
+Usar em qual Pokémon?
+
+[34] 5c7711af20 largura=160
+Ensinar a qual Pokémon?
+
+[35] 10b984dd97 largura=160
+Escolha e confirme.
+
+[37] 0758c59be4 largura=160
+Usar em qual Pokémon?
+
+[38] c8e3c38c27 largura=104
+O que fazer com\n{STRVAR_1 1, 0, 0}?
+
+[39] 4c4e4a3d20 largura=104
+O que fazer com\num item?
+
+[40] 0d0947f854 largura=104
+O que fazer com\na Carta?
+
+[41] 5eba9a4ecd largura=104
+Recuperar os PP\nde qual golpe?
+
+[42] bb78c0c093 largura=104
+Aumentar os PP\nde qual golpe?
+
+[43] 7fe901bf07 largura=104
+Usar esta Bola\npersonalizada?
+
+[44] 6d220b5762
+Mandar a Carta tirada para o\nseu PC?
+
+[47] 09f7157e7b
+A Carta foi mandada para o seu PC.\r
+
+[48] 8271e4165d
+Se tirar a Carta, a mensagem\nescrita vai se perder. Tudo bem?
+
+[51] b251c61a81
+A Caixa de Cartas do seu PC está\ncheia.\r
+
+[52] 0c868f64b1
+A Carta foi tirada do Pokémon.\r
+
+[53] 74d481f492
+{STRVAR_1 1, 0, 0} quer aprender\n{STRVAR_1 6, 1, 0}\rMas {STRVAR_1 1, 0, 0} já sabe\nquatro golpes.\rEsquecer um golpe para dar\nlugar a {STRVAR_1 6, 1, 0}?
+
+[56] 7f48526e08
+Desistir de ensinar\n{STRVAR_1 6, 1, 0}?
+
+[59] 6f4ed5999c
+{STRVAR_1 1, 0, 0} não aprendeu\n{STRVAR_1 6, 1, 0}\r
+
+[60] ed2fb49177
+Qual golpe deve ser\nesquecido?\r
+
+[61] 076013d405
+1, {PAUSE 20}2 e{PAUSE 20}… {PAUSE 20}… {PAUSE 20}… Puf!{WAIT 3}{WAIT 5}\r{STRVAR_1 1, 0, 0} esqueceu\n{STRVAR_1 6, 1, 0}\rE…\r
+
+[62] 7ff2632e2f
+{STRVAR_1 1, 0, 0} aprendeu\n{STRVAR_1 6, 1, 0}!{WAIT 4}{WAIT 2}\r
+
+[63] 5130b38607
+{STRVAR_1 1, 0, 0} e {STRVAR_1 6, 1, 0}\nnão são compatíveis.\rNão dá para aprender\n{STRVAR_1 6, 1, 0}\r
+
+[64] 6ad3088d8c
+{STRVAR_1 1, 0, 0} já sabe\n{STRVAR_1 6, 1, 0}\r
+
+[65] 7b96f0149f
+{STRVAR_1 1, 0, 0} recuperou\n{STRVAR_1 52, 1, 0} PS.\r
+
+[66] 174f5b07f5
+{STRVAR_1 1, 0, 0} se curou\ndo envenenamento.\r
+
+[67] 2871035f35
+{STRVAR_1 1, 0, 0} se curou\nda paralisia.\r
+
+[68] 40dd11ef38
+{STRVAR_1 1, 0, 0} se curou\nda queimadura.\r
+
+[69] c4aeca0633
+{STRVAR_1 1, 0, 0}\ndescongelou.\r
+
+[70] 52a4b8ef9b
+Os PP foram recuperados.\r
+
+[71] 0ff472e082
+{STRVAR_1 1, 0, 0}\nrecuperou a saúde.\r
+
+[72] 173419b06d
+{STRVAR_1 1, 0, 0}\nficou saudável.\r
+
+[73] 0f2b402225
+Os PP de {STRVAR_1 6, 0, 0}\naumentaram.\r
+
+[74] 7a1c4ad83e
+{STRVAR_1 1, 0, 0} saiu\nda confusão.\r
+
+[75] 2b83e14d81
+A paixão de {STRVAR_1 1, 0, 0}\npassou.\r
+
+[76] c09b840b66
+{STRVAR_1 13, 1, 0} de base de\n{STRVAR_1 1, 0, 0} subiu!\r
+
+[77] 7922bc2087
+Não dá para usar isto sem conseguir\numa nova Insígnia.\r
+
+[78] 4c13962239
+Tire a Carta antes de dar um item\npara o Pokémon segurar.\r
+
+[79] dfb85a87c0
+{STRVAR_1 1, 0, 0} já está segurando\n{STRVAR_1 8, 1, 0}\rQuer trocar um item pelo outro?
+
+[82] a651e0eea7
+{STRVAR_1 1, 0, 0} não está\nsegurando nada.\r
+
+[83] 2535655d19
+Pegou {STRVAR_1 8, 1, 0}\nde {STRVAR_1 1, 0, 0}.\r
+
+[84] 234c4197cf
+A Bolsa está cheia.\r
+
+[85] ca72550c02
+Tirou {STRVAR_1 8, 1, 0}\ne deu {STRVAR_1 8, 2, 0}\r
+
+[92] de4bdf8eef
+{STRVAR_1 1, 0, 0}\nacordou.\r
+
+[99] cf9b117756
+Só podem entrar até dois\nPokémon.\r
+
+[100] 40899ea0d4
+Você já está surfando.\r
+
+[101] 3b19d26281
+Não dá para usar isso aqui.\r
+
+[102] e4d225e071
+Não vai ter efeito nenhum.\r
+
+[103] a3273717c2
+É preciso ter dois Pokémon.\r
+
+[104] ae1c87f178
+A amizade de {STRVAR_1 1, 0, 0} cresceu.\rMas {STRVAR_1 13, 1, 0} de base diminuiu!\r
+
+[105] 25f6155188
+{STRVAR_1 1, 0, 0} adora você!\r{STRVAR_1 13, 1, 0} de base diminuiu!\r
+
+[106] 8f1b8b93c4
+A amizade de {STRVAR_1 1, 0, 0} cresceu.\r{STRVAR_1 13, 1, 0} de base não pode\ndiminuir mais.\r
+
+[107] 5e72a55150
+{STRVAR_1 1, 0, 0} agora segura\n{STRVAR_1 8, 1, 0}\r
+
+[108] ed5a32dac4
+É preciso ter três Pokémon.\r
+
+[109] a845b27fcd
+É preciso ter quatro Pokémon.\r
+
+[110] 3606e20188
+É preciso ter cinco Pokémon.\r
+
+[111] 27bae83986
+É preciso ter seis Pokémon.\r
+
+[112] f1c4c54a07
+Só pode entrar um Pokémon.\r
+
+[113] 387121cbfa
+Só podem entrar até três\nPokémon.\r
+
+[114] f23e4c89e1
+Só podem entrar até quatro\nPokémon.\r
+
+[115] 0492114b99
+Só podem entrar até cinco\nPokémon.\r
+
+[116] 66134f0b19
+A Carta saiu da\nCaixa de Cartas.\r
+
+[117] cad6c70f02
+Este Pokémon está segurando um item.\nNão pode segurar uma Carta.\r
+
+[118] d9e7f91fa2
+A Cápsula da Bola foi posta.\r
+
+[119] 4546fac3e6
+Não dá para pôr duas Cápsulas.\r
+
+[120] 28b3feb382
+Não dá para usar isto\nnesse Pokémon.\r
+
+[127] 5a3ae3eee2
+PS insuficientes…\r
+
+[128] b02cbd93fe largura=112
+TROCAR
+
+[129] 1450844d24 largura=112
+RESUMO
+
+[130] e849c5f964 largura=46
+ITEM
+
+[131] 0d8e8b084c largura=112
+CARTA
+
+[132] 0a3768425d largura=112
+LER
+
+[133] 06614e39f2 largura=112
+TIRAR
+
+[134] a022ae64c8 largura=112
+GUARDAR
+
+[135] 5860c84587 largura=40
+SAIR
+
+[137] 54febf3139 largura=112
+ENTRAR
+
+[138] b95a32a286 largura=112
+NÃO ENTRAR
+
+[143] a5fae5b4e2 largura=112
+DAR
+
+[144] 06614e39f2 largura=112
+TIRAR
+
+[149] 55c5d81017 largura=112
+PÔR
+
+[150] dbe4a61030 largura=64
+FORA
+
+[151] 7d6d9bcc38 largura=64
+PROIBIDO
+
+[152] 2f20f7ce5f largura=64
+1º
+
+[153] 739c9e403a largura=64
+2º
+
+[154] a50aba57a0 largura=64
+3º
+
+[155] a778f3156e largura=64
+4º
+
+[156] 0fd2d0d0da largura=64
+5º
+
+[157] 6cbb10bdb0 largura=64
+6º
+
+[158] 06e0dbc687 largura=64
+PODE!
+
+[159] c01be024e2 largura=64
+NÃO PODE!
+
+[160] 18745fb931 largura=64
+JÁ SABE
+
+[161] 06e0dbc687 largura=64
+PODE!
+
+[162] c01be024e2 largura=64
+NÃO PODE!
+
+[163] 06e0dbc687 largura=64
+PODE!
+
+[164] c01be024e2 largura=64
+NÃO PODE!
+
+[165] db544b6dc9
+Não pode haver Pokémon iguais.\r
+
+[166] 287564d429
+Há Pokémon segurando itens iguais.\r
+
+[167] e08a83fdbb
+A soma dos níveis da equipe\npassou de {STRVAR_1 52, 0, 0}.\r
+
+[168] 66cbbab425
+Há três ou mais Pokémon\nlendários.\r
+
+[169] d8146d5f47 largura=78
+PS MÁX.
+
+[170] df86d4b6db largura=78
+ATAQUE
+
+[171] d4f6d85456 largura=78
+DEFESA
+
+[172] 4881ee79a1 largura=78
+ATQ. ESP.
+
+[173] 3b0727a5ad largura=78
+DEF. ESP.
+
+[174] 265ffc5673 largura=78
+VELOCIDADE
+
+[177] ccef9b09d8
+{STRVAR_1 1, 0, 0} subiu para o\nNv. {STRVAR_1 52, 1, 0}.{WAIT 4}{WAIT 2}\r
+
+[178] 7ff2632e2f
+{STRVAR_1 1, 0, 0} aprendeu\n{STRVAR_1 6, 1, 0}!{WAIT 4}{WAIT 2}\r
+
+[179] 47b9da375d
+A Cápsula da Bola vai ser tirada.\nTudo bem?
+
+[180] 0fea337491
+Não dá para usar isso com alguém\nacompanhando você.\r
+
+[181] 9476ce2c84
+Aqui não é lugar para isso!\r
+
+[183] e4f618b433 largura=104
+O que fazer\ncom o Ovo?
+
+[184] 6898ddf6e1 largura=160
+Escolha um Ovo.
+
+[186] f6fda10d33 largura=112
+CONFIRMAR
+
+[187] 8e28ffef83
+É preciso usar a mesma espécie\nde Pokémon.\r
+
+[188] 37b1a758cd
+{STRVAR_1 0, 0, 0} mudou de Forma!\r
+
+[189] db37d0fc1e
+{STRVAR_1 1, 0, 0} não pode segurar\n{STRVAR_1 8, 1, 0}!\r
+
+[190] cf0592c3ac
+Não dá para dar {STRVAR_1 8, 0, 0}\naqui.\r
+
+[191] 9429330f28
+Pokémon com Orvalho da Alma não\npodem entrar na Copa GS.\r

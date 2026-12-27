@@ -1,0 +1,34 @@
+[0] Uau, seu Pokégear é demais!
+[1,2] Espera aí, {P}!
+[3] O que você pensa que está fazendo?
+[4] É perigoso sair sem um Pokémon!|Pokémon selvagens pulam do mato no caminho até a próxima cidade.
+[5] Oh! Seu Pokémon é uma gracinha! Queria ter um também!
+[6,7] Oi, {P}! Já vai sair de novo?|Avise sua mãe antes de ir.
+[8] Ligue para sua mãe pelo Pokégear e conte como você está.
+[9] Gostei da sua Bolsa!
+[10] Espera um pouquinho!
+[11] Você deixou o Pokégear em casa?|É melhor perguntar à sua mãe.
+[12] E aí, {P}!|Ouvi dizer que o Professor Elm descobriu uns Pokémon novos.
+[13] ...|Então este é o famoso Laboratório Pokémon do Elm...
+[14] ...Tá olhando o quê?
+[15] Lyra: {P}!|Então você escolheu... {V0, 1, 0}!|Que Pokémon fofo!|Se andar com você, ele vai pegar mais amizade.|De vez em quando, vire para trás e fale com ele.|Ah, é mesmo! Por que não mostra ele para sua mãe? Até mais!
+[16] =15 Lyra:>Ethan:
+[17] Professor Elm: Espere um segundo!
+[18] Eu quase ia me esquecendo... Aqui, este é o meu número.
+[19] {P} registrou o Professor Elm no Pokégear!
+[20] Professor Elm: Se acontecer alguma coisa, eu ligo.
+[21] {V1, 0, 0}! Aonde você vai?
+[22] O Professor Elm está esperando você. Ele disse que tem uma coisa para lhe dar.
+[23] Não me ouviu dizer que o Professor Elm está esperando você?
+[24] Assim eu fico chateada!
+[25] Lyra: O que será que uma Moça de Quimono quer com você...?
+[26] =25 Lyra:>Ethan:
+[27] Lyra: Oi, {P}!
+[28] Ethan: E aí, {P}!
+[29,30] Aonde você pensa que vai, {P}?
+[31] Lyra: Hmm... Acho que meu Pokémon anda engordando um pouco...
+[32] =31 Lyra:>Ethan:
+[33] MARILL: Murfu.
+[34] New Bark//Ventos de um Novo Começo
+[35,37] Casa de {P}
+[36] Laboratório Pokémon do Elm

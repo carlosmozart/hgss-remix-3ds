@@ -1,0 +1,1403 @@
+# Descrições dos golpes. A janela tem 5 linhas; o inglês usa 4.
+#! largura=120 maxlinhas=5
+
+[1] 9001c6bf26
+Bate no alvo com a\ncauda longa, a\npata dianteira etc.\n
+
+[2] 7fd3001807
+Ataca o alvo com um\ngolpe cortante.\nTem alta chance de\nacerto crítico.\n
+
+[3] 3a712d935f
+Estapeia o alvo, indo\ne voltando, de duas a\ncinco vezes seguidas.\n
+
+[4] 184f897ba3
+Atinge o alvo com\numa chuva de socos,\nde duas a cinco\nvezes seguidas.\n
+
+[5] deaa1f2a6e
+Acerta o alvo com\num soco cheio de\nforça muscular.\n
+
+[6] f3c2941360
+Atira moedas no alvo\npara causar dano.\nRende dinheiro\ndepois da batalha.
+
+[7] b958df1d8f
+Acerta o alvo com um\npunho em chamas. Pode\ndeixá-lo queimado.\n
+
+[8] 53297d5e24
+Acerta o alvo com um\npunho gelado. Pode\ndeixá-lo congelado.\n
+
+[9] 1e8eed8cee
+Acerta o alvo com\num punho\neletrizado. Pode\ndeixá-lo paralisado.
+
+[10] 53c8444eaa
+Arranha o alvo\ncom garras duras\ne afiadas para\ncausar dano.\n
+
+[11] b5ec884c5f
+Prende e esmaga\no alvo com\npinças enormes.\n
+
+[12] 531593a855
+Um ataque cruel com\npinças. Se acertar, o\nalvo desmaia na hora.
+
+[13] f89c86fdc1
+Cria lâminas de\nvento que atacam no\n2º turno. Tem alta\nchance de crítico.
+
+[14] 029a905755
+Uma dança\nfrenética que anima\no espírito. Aumenta\nmuito o Ataque.
+
+[15] ec270067bc
+Corta o alvo com\nfoices ou garras.\nTambém derruba\nárvores finas.
+
+[16] 4994e37508
+Bate as asas e\nlança uma rajada\nde vento no alvo\npara causar dano.\n
+
+[17] ad7c446c4d
+Atinge o alvo com\nasas imponentes\nbem abertas para\ncausar dano.\n
+
+[18] 278ea6752d
+Sopra o alvo para\nlonge e outro entra\nno lugar. Encerra\nbatalhas selvagens.
+
+[19] a8084c0143
+Sobe no céu e ataca\nno 2º turno. Também\nvoa para cidades já\nvisitadas.
+
+[20] fbd4f3b47b
+Prende e aperta o\nalvo com o corpo ou\ntentáculos por dois\na cinco turnos.
+
+[21] 78460373c7
+Acerta o alvo com a\ncauda, cipós etc.\npara causar dano.\n
+
+[22] bb629aef84
+Atinge o alvo com\ncipós finos, como\nchicotes, para\ncausar dano.\n
+
+[23] f89cf671da
+Pisa no alvo com um\npé enorme. Também\npode fazê-lo hesitar.\n
+
+[24] 8a19daa912
+Chuta o alvo duas\nvezes seguidas\ncom os dois pés.\n
+
+[25] 5b99198f49
+Ataca o alvo com\num chute cheio de\nforça muscular.\n
+
+[26] b70a56293b
+Salta bem alto e desce\nchutando. Se errar, o\nusuário se machuca.
+
+[27] ca69f0794c
+Dá um chute veloz\nenquanto gira.\nTambém pode fazer\no alvo hesitar.
+
+[28] c84ea8de84
+Joga areia no rosto\ndo alvo e diminui a\nsua Precisão.\n
+
+[29] 4b5eaef090
+Uma cabeçada que\npode fazer hesitar.\nUse em árvores para\nachar Pokémon.
+
+[30] ca51df3183
+Espeta o alvo com um\nchifre bem pontudo\npara causar dano.\n
+
+[31] 00f420a196
+Espeta o alvo com\nchifre ou bico de\nduas a cinco\nvezes seguidas.\n
+
+[32] 0c48a5fbaa
+Perfura o alvo com\no chifre girando.\nSe acertar, o alvo\ndesmaia na hora.
+
+[33] 6384d67613
+Um ataque físico\nem que o usuário\nse joga no alvo\ncom o corpo todo.
+
+[34] 2e2ea76e82
+Cai em cima do alvo com\ntodo o seu peso. Pode\ndeixá-lo paralisado.
+
+[35] 09aee6f27b
+Enrola e aperta o\nalvo com o corpo\nou cipós por dois\na cinco turnos.\n
+
+[36] 30ac3abe75
+Uma investida\nimprudente com\no corpo todo.\nTambém fere um\npouco o usuário.
+
+[37] 322def3da8
+Ataca com fúria por\ndois ou três turnos.\nDepois, o usuário\nfica confuso.
+
+[38] ca888362e4
+Uma investida que\narrisca a vida. O\nusuário também se\nfere bastante.
+
+[39] 955b1e4aad
+Abana a cauda com\ngraça e distrai o\nalvo. Diminui a\nDefesa dele.
+
+[40] d434dc04f5
+Espeta o alvo com\num ferrão\nvenenoso. Também\npode envenená-lo.
+
+[41] 916ed7bf4d
+Espeta o alvo duas\nvezes com um par\nde ferrões. Pode\nenvenená-lo.
+
+[42] 7dabc3ac3b
+Atira espinhos afiados\nno alvo de duas a\ncinco vezes seguidas.
+
+[43] 1c1d6e2f18
+Encara o alvo com um\nolhar ameaçador.\nDiminui a Defesa dele.
+
+[44] 23faa7e936
+Morde o alvo com\npresas bem afiadas.\nTambém pode fazê-lo\nhesitar.\n
+
+[45] 15cda54e4c
+Rosna de um jeito\nmeigo e distrai o alvo.\nDiminui o Ataque dele.
+
+[46] 7c5fbfd38a
+Espanta o alvo e\noutro entra no\nlugar. Encerra\nbatalhas selvagens.
+
+[47] 7667a7fb6c
+Canta uma canção\nde ninar suave que\nfaz o alvo dormir\nprofundamente.
+
+[48] bafa6c50b1
+O corpo emite ondas\nsonoras estranhas\nque podem confundir\no alvo.
+
+[49] 8831a94cb0
+Atinge o alvo com uma\nonda de choque que\nsempre tira 20 PS.\n
+
+[50] cea9004150
+Por alguns turnos, o\nalvo não pode usar o\núltimo golpe que usou.
+
+[51] 0b1ad19d26
+Espirra um ácido\ncorrosivo no alvo.\nTambém pode\ndiminuir a Def. Esp.
+
+[52] f0894b90eb
+Ataca o alvo com\npequenas chamas.\nTambém pode\ndeixá-lo queimado.\n
+
+[53] 0fdedf4711
+Atinge o alvo com\numa rajada intensa\nde fogo. Pode\ndeixá-lo queimado.
+
+[54] 39963c4135
+Cobre-se com uma\nnévoa branca que\nprotege os atributos\npor cinco turnos.
+
+[55] 8e8db5ca15
+Atinge o alvo com um\nforte jato de água.\n
+
+[56] ec3916ab1f
+Atinge o alvo com um\nenorme volume de água\nsob grande pressão.\n
+
+[57] 42486b563a
+Inunda o campo com\numa onda gigante.\nTambém serve para\natravessar a água.
+
+[58] 86b25b9bce
+Atinge o alvo com\num raio de energia\ngélida. Também\npode congelá-lo.
+
+[59] c7c249f86e
+Atinge o alvo com\numa nevasca\nviolenta. Também\npode congelá-lo.
+
+[60] 26b4e654e5
+Ataca o alvo com\num raio estranho.\nTambém pode\ndeixá-lo confuso.\n
+
+[61] 411c4fae9b
+Lança com força um\njato de bolhas no\nalvo. Pode diminuir\na Velocidade.
+
+[62] 7bc0c91cc6
+Atinge o alvo com\num raio da cor do\narco-íris. Pode\ndiminuir o Ataque.
+
+[63] cfa0b4a9d2
+Ataca com um raio\npoderoso. O usuário\nprecisa descansar\nno turno seguinte.
+
+[64] 636e94aaac
+Espeta o alvo\ncom um bico ou\nchifre pontudo.\n
+
+[65] 05fc62de16
+Um ataque giratório\nem que o bico afiado\nage como broca.\n
+
+[66] 34f0b8ce7b
+Agarra o alvo e se\njoga no chão com\nele. Também fere um\npouco o usuário.
+
+[67] 953694d8e3
+Um chute baixo que\nderruba o alvo.\nCausa mais dano\nnos mais pesados.
+
+[68] c33afd8218
+Revida qualquer\nataque físico\ncom o dobro do\ndano sofrido.
+
+[69] 52b6e158d1
+Arremessa o alvo com\na força da gravidade.\nO dano é igual ao\nnível do usuário.
+
+[70] c8828ffc00
+Dá um soco com força\nmáxima no alvo.\nTambém serve para\nempurrar pedras.
+
+[71] 1d202f7932
+Suga os nutrientes\ndo alvo. Recupera\nem PS metade do\ndano causado.
+
+[72] 1d202f7932
+Suga os nutrientes\ndo alvo. Recupera\nem PS metade do\ndano causado.
+
+[73] c1717e8812
+Planta uma semente\nno alvo que rouba PS\ndele a cada turno\npara o usuário.
+
+[74] 965644d19d
+Faz o corpo crescer\nde uma só vez.\nAumenta o Atq. Esp.\n
+
+[75] a9f98acbd0
+Lança folhas\nafiadas que cortam\no alvo. Tem alta\nchance de crítico.
+
+[76] b5c64cbfdc
+Reúne luz no 1º turno\ne dispara um raio\nconcentrado no 2º.
+
+[77] 742a28cde4
+Espalha uma nuvem\nde pó tóxico sobre\no alvo. Pode\nenvenená-lo.
+
+[78] 45672fcfbc
+Espalha uma nuvem de\npó paralisante. Pode\nparalisar o alvo.
+
+[79] e01f09c651
+Espalha em volta\ndo alvo uma nuvem\nde pó que dá sono.\n
+
+[80] 32309aa2bf
+Ataca com pétalas\npor dois ou três\nturnos. Depois, o\nusuário fica confuso.
+
+[81] 0cb947e411
+Amarra o alvo com\na seda que sai da\nboca. Diminui a\nVelocidade dele.
+
+[82] 9053ac171c
+Atinge o alvo com uma\nonda de choque que\nsempre tira 40 PS.
+
+[83] 617ffd4358
+Prende o alvo\nnum redemoinho\nde fogo por dois\na cinco turnos.
+
+[84] 854a5bef7d
+Lança uma\ndescarga elétrica\nno alvo. Também\npode paralisá-lo.
+
+[85] 3cedf8a2c4
+Solta uma forte\nrajada elétrica\nno alvo. Também\npode paralisá-lo.
+
+[86] 7d400e2f28
+Lança uma fraca\ncarga elétrica no\nalvo. Se acertar,\ncausa paralisia.
+
+[87] bc91ef9f07
+Faz um raio\nterrível cair sobre\no alvo. Também\npode paralisá-lo.
+
+[88] 4ef293569c
+Pega uma pedra\npequena e joga no\nalvo para atacar.\n
+
+[89] 1b2eb76bb3
+Provoca um terremoto\nque atinge todos os\nPokémon em batalha.\n
+
+[90] a489814705
+Abre uma fenda no\nchão e derruba o alvo\nnela. Se acertar, ele\ndesmaia na hora.
+
+[91] 0d63db6e7d
+Cava um buraco e\nataca no 2º turno.\nTambém serve para\nsair de cavernas.
+
+[92] 7c90167cdd
+Deixa o alvo\ngravemente\nenvenenado. O dano\npiora a cada turno.
+
+[93] 262160be08
+Atinge o alvo com\numa fraca força\ntelecinética. Pode\ndeixá-lo confuso.
+
+[94] a5134e2e24
+Atinge o alvo com\numa forte força\ntelecinética. Pode\ndiminuir a Def. Esp.
+
+[95] 298a0ae66b
+Usa sugestão\nhipnótica para\nfazer o alvo dormir\nprofundamente.
+
+[96] 4ca6ab6a6d
+Medita para\ndespertar a força\ninterior. Aumenta o\nAtaque do usuário.
+
+[97] f838f88d26
+Relaxa e deixa o corpo\nmais leve. Aumenta\nmuito a Velocidade.
+
+[98] 1d79d2f270
+Avança tão rápido\nque quase não se\nvê. Sempre ataca\nprimeiro.
+
+[99] 444f82e4fe
+Durante o uso, o\nAtaque aumenta\ncada vez que o\nusuário é atingido.\n
+
+[100] 679e49129f
+Foge de Pokémon\nselvagens. Também\nleva ao último Centro\nPokémon visitado.
+
+[101] 8dded9e29d
+Faz o alvo ver\numa miragem. O\ndano é igual ao\nnível do usuário.
+
+[102] a1d6d04837
+Copia o último golpe do\nalvo. Dá para usá-lo\naté o fim da batalha.
+
+[103] 9b1f31e874
+Solta um grito\nensurdecedor\nque diminui muito\na Defesa do alvo.\n
+
+[104] 28d74f820d
+Move-se tão\nrápido que cria\ncópias ilusórias.\nAumenta a Evasão.\n
+
+[105] 1645055453
+Um golpe de cura.\nRecupera até\nmetade dos PS\nmáximos do usuário.\n
+
+[106] 75bc11d5b0
+Enrijece todos os\nmúsculos do corpo\npara aumentar a\nDefesa.\n
+
+[107] 1d486ea3d0
+Comprime o corpo\npara parecer menor.\nAumenta a Evasão.
+
+[108] ab3e1c6bf0
+Solta uma nuvem\nde fumaça ou\ntinta que diminui a\nPrecisão do alvo.
+
+[109] 8d60d988f7
+Lança no alvo um\nraio sinistro que\no deixa confuso.\n
+
+[110] 8acdc71909
+Recolhe o corpo\ndentro do casco\nduro para aumentar\na Defesa.\n
+
+[111] 28e6427865
+Encolhe-se para\nesconder os pontos\nfracos e aumentar\na Defesa.\n
+
+[112] 07c82835b4
+Ergue uma parede\nresistente que\naumenta muito a\nDefesa.\n
+
+[113] 99777a4e4f
+Ergue uma parede\nde luz que reduz\nos danos especiais\npor cinco turnos.
+
+[114] cbf76a1b90
+Cria uma névoa que\nanula as mudanças\nde atributos de\ntodos em batalha.
+
+[115] 8af8beffb3
+Ergue uma parede\nde luz que reduz\nos danos físicos\npor cinco turnos.
+
+[116] 5d33e906f3
+Respira fundo e se\nconcentra.\nAumenta a chance\nde acerto crítico.
+
+[117] 8c89907159
+Aguenta ataques\npor dois turnos\ne depois devolve\no dobro do dano.
+
+[118] 85facbd717
+Balança um dedo e\nestimula o cérebro a\nusar quase qualquer\ngolpe ao acaso.
+
+[119] 24d45da0f2
+Responde ao alvo\nimitando o último\ngolpe que ele usou.
+
+[120] 23819f6f3e
+Explode e fere\ntodos os Pokémon\nem batalha. O\nusuário desmaia.
+
+[121] 322c5d5a06
+Arremessa um ovo\ngrande no alvo com\nforça máxima para\ncausar dano.\n
+
+[122] 9946ccf989
+Lambe o alvo com\numa língua\ncomprida. Também\npode paralisá-lo.
+
+[123] 2c394e92db
+Ataca o alvo com\numa descarga de\ngases sujos. Também\npode envenená-lo.
+
+[124] 758ba9c106
+Atira lodo imundo\nno alvo. Também\npode envenená-lo.\n
+
+[125] 440d0df545
+Bate no alvo com um\nosso. Também pode\nfazê-lo hesitar.\n
+
+[126] fbe566e19b
+Ataca com uma rajada\nde fogo que consome\ntudo. Pode deixar o\nalvo queimado.
+
+[127] b9afbeccca
+Avança com rapidez e\npode fazer hesitar.\nTambém serve para\nsubir cachoeiras.
+
+[128] 2b9c836cd1
+Prende e aperta o\nalvo com a concha\ngrossa e forte por\ndois a cinco turnos.
+
+[129] 60ed2736ff
+Dispara raios em\nforma de estrela\nno alvo. Este\nataque nunca erra.\n
+
+[130] 250cbce56d
+Encolhe a cabeça e\naumenta a Defesa\nno 1º turno. Ataca\nno turno seguinte.
+
+[131] f726a025ad
+Dispara espinhos\nafiados que atingem\nde duas a cinco\nvezes seguidas.
+
+[132] 4d526b11b2
+Ataca com tentáculos\nou cipós compridos.\nPode diminuir a\nVelocidade do alvo.
+
+[133] f5a38c9312
+Esvazia a mente e\nesquece os\nproblemas. Aumenta\nmuito a Def. Esp.
+
+[134] a66ca7452d
+Distrai o alvo\nentortando uma\ncolher. Pode diminuir\na Precisão dele.
+
+[135] 34cb5917a1
+Recupera até metade\ndos PS máximos.\nTambém pode curar\num aliado.
+
+[136] 9a96f8d9c0
+Salta e ataca com\no joelho. Se\nerrar, é o usuário\nque se machuca.
+
+[137] 9081c45d5d
+Intimida o alvo com o\ndesenho da barriga e\no deixa paralisado.\n
+
+[138] 29b26a3e56
+Só funciona em alvos\nadormecidos. Recupera\nem PS metade do dano\ncausado.
+
+[139] 7b7557f389
+Espirra uma nuvem\nde gás tóxico no\nrosto do alvo.\nPode envenená-lo.
+
+[140] ded3abcd74
+Atira objetos\nredondos no alvo\nde duas a cinco\nvezes seguidas.\n
+
+[141] 68b2750fe5
+Suga o sangue do\nalvo. Recupera\nem PS metade do\ndano causado.
+
+[142] f3ee890ec3
+Com uma cara\nassustadora, força um\nbeijo. Se conseguir, o\nalvo adormece.
+
+[143] ba826c5484
+Ataca no 2º turno,\ncom alta chance de\ncrítico. Pode fazer\no alvo hesitar.
+
+[144] d2ab56a160
+Transforma-se numa\ncópia do alvo, até com\nos mesmos golpes.
+
+[145] 425a212685
+Lança inúmeras\nbolhas no alvo.\nTambém pode diminuir\na Velocidade dele.
+
+[146] 6411e9d7d4
+Atinge o alvo com\nsocos ritmados\nque podem\ndeixá-lo confuso.\n
+
+[147] 600445d14c
+Espalha esporos\nque fazem o alvo\nadormecer.\n
+
+[148] 26b89696ba
+Um clarão que\ndiminui a Precisão\ndo alvo. Também\nilumina cavernas.
+
+[149] 1c4c4677f7
+Ataca com uma\nestranha onda de\nenergia quente. A\nintensidade varia.
+
+[150] 9607624271
+O usuário só se\ndebate e espirra\nágua, sem efeito\nnenhum…\n
+
+[151] cac15876f6
+Altera as células e\nfica líquido. Aumenta\nmuito a Defesa.
+
+[152] 354111a2a8
+Martela o alvo com uma\npinça enorme. Tem alta\nchance de crítico.\n
+
+[153] 308de46e2a
+Explode e fere\ntodos os Pokémon\nem batalha. O\nusuário desmaia.
+
+[154] 009a87e046
+Arranha o alvo com\ngarras ou foices\nde duas a cinco\nvezes seguidas.
+
+[155] 6a4ff8db8b
+Arremessa o osso\nque segura. Ele\nacerta duas vezes,\nna ida e na volta.
+
+[156] 8ad1723397
+Dorme por dois\nturnos. Recupera\ntodos os PS e cura\ncondições de status.
+
+[157] 7970d3f9af
+Atira pedras enormes\nno alvo. Também pode\nfazê-lo hesitar.
+
+[158] 2454774085
+Morde com força,\nusando as presas da\nfrente. Pode fazer\no alvo hesitar.
+
+[159] 3163562c3c
+Reduz seus\npolígonos para ficar\nmais pontudo e\naumenta o Ataque.
+
+[160] aa9331bbaf
+Muda o próprio tipo\npara o tipo de um\ndos seus golpes.\n
+
+[161] 61b840e089
+Ataca com três raios\nao mesmo tempo.\nPode paralisar,\nqueimar ou congelar.
+
+[162] 3cb5b1573c
+Morde com força,\nusando as presas da\nfrente. Corta os PS\ndo alvo à metade.
+
+[163] a3651eb4ae
+Corta o alvo com\ngarras etc. Tem\nalta chance de\nacerto crítico.
+
+[164] 62ed89a6ce
+Usa parte dos\npróprios PS para\ncriar uma cópia,\nque serve de isca.
+
+[165] cb84d46f0d
+Um ataque\ndesesperado, só\npara quando não\nhá PP. Fere um\npouco o usuário.
+
+[166] fd25b414bc
+Aprende para sempre o\núltimo golpe do alvo.\nDepois de usado, o\nRascunho some.
+
+[167] 3906bf4cc9
+Três chutes seguidos,\ncada um mais forte que\no anterior.
+
+[168] e7d876437b
+Ataca e rouba o\nitem do alvo. Não\nrouba se o usuário\njá tiver um item.
+
+[169] 7df6078cfd
+Prende o alvo com\numa seda fina e\ngrudenta para que\nnão possa fugir.\n
+
+[170] 210a92579b
+Sente com a mente\nos movimentos do\nalvo. O próximo\nataque não erra.
+
+[171] fd2bf84d50
+Mostra a um alvo\nadormecido um\npesadelo que causa\ndano a cada turno.\n
+
+[172] fad8549da1
+Cobre-se de fogo\ne avança no alvo.\nTambém pode\ndeixá-lo queimado.
+
+[173] d8c7dc42d1
+Só pode ser usado\ndormindo. O barulho\npode fazer o alvo\nhesitar.
+
+[174] da03d3f20c
+Um golpe que funciona\nde um jeito para o\ntipo Fantasma e de\noutro para os demais.\n
+
+[175] 1e5fdd94ac
+Ataca se debatendo\nsem rumo. Quanto\nmenos PS tiver,\nmais forte será.
+
+[176] 04471fc3e5
+Muda o próprio\ntipo para resistir\nao tipo do último\nataque sofrido.
+
+[177] e046c165f5
+Dispara um\nturbilhão de ar no\nalvo. Tem alta\nchance de crítico.
+
+[178] 5955ea3217
+Solta esporos como\nalgodão que grudam\nno alvo. Diminui\nmuito a Velocidade.
+
+[179] feded2602d
+Um ataque com tudo\nque fica mais forte\nquanto menos PS o\nusuário tiver.\n
+
+[180] 0d086a22dd
+Descarrega o rancor\nno último golpe do\nalvo e tira 4 PP dele.
+
+[181] 3889548805
+Ataca com uma rajada\ngelada de neve fina.\nTambém pode congelar\no alvo.
+
+[182] 85921a193d
+Escapa de todos os\nataques. Se usado\nseguidas vezes,\npode falhar.
+
+[183] 6f1d1221f0
+Dá um soco numa\nvelocidade\nincrível. Sempre\nataca primeiro.
+
+[184] 3d429a4cb8
+Assusta o alvo\ncom uma cara feia\ne diminui muito a\nVelocidade dele.
+
+[185] 6a6fd0f857
+Chega perto como\nquem não quer nada e\nataca de surpresa.\nNunca erra.
+
+[186] 412c8b3c0d
+Dá no alvo um beijo\ndoce e angelical que\no deixa confuso.\n
+
+[187] d3f5aefc9e
+Leva o Ataque\nao máximo em\ntroca de metade\ndos PS máximos.
+
+[188] 2887580d7c
+Ataca atirando lodo\nimundo no alvo. Também\npode envenená-lo.
+
+[189] 685b4304a7
+Joga lama no rosto do\nalvo para causar dano\ne diminuir a Precisão.\n
+
+[190] 2f2add7d27
+Espirra tinta no\nrosto ou nos olhos\ndo alvo. Pode\ndiminuir a Precisão.
+
+[191] d5e8b2c383
+Espalha espinhos\naos pés do inimigo.\nFerem quem entrar\nna batalha.
+
+[192] 3b6de59882
+Dispara uma rajada\nelétrica como um\ncanhão. Causa\ndano e paralisia.
+
+[193] ecc7bfb4a1
+Permite acertar o tipo\nFantasma com golpes\nde qualquer tipo e\nalvos evasivos.
+
+[194] 602362a926
+Se o usuário desmaiar\napós usar este golpe,\nquem o derrubou\ndesmaia também.
+
+[195] 779c29feca
+Quem ouvir esta\ncanção desmaia em\ntrês turnos, a não\nser que seja trocado.
+
+[196] f858856668
+Ataca com uma\nrajada de ar gelado.\nTambém diminui a\nVelocidade do alvo.\n
+
+[197] 85921a193d
+Escapa de todos os\nataques. Se usado\nseguidas vezes,\npode falhar.
+
+[198] 1bc9d6b188
+Bate no alvo com um\nosso duro de duas a\ncinco vezes seguidas.\n
+
+[199] 9166a31da7
+Mira bem no alvo para\ngarantir que o próximo\nataque não erre.
+
+[200] 9c66a558be
+Ataca com fúria por\ndois ou três turnos.\nDepois, porém, fica\nconfuso.
+
+[201] b366075b16
+Cria por cinco\nturnos uma\ntempestade que fere\nquem não é Pedra,\nTerrestre ou Aço.
+
+[202] 1d202f7932
+Suga os nutrientes\ndo alvo. Recupera\nem PS metade do\ndano causado.
+
+[203] 0a3386a0dc
+Aguenta qualquer\nataque com ao menos 1\nPS. Se usado seguidas\nvezes, pode falhar.
+
+[204] 35e750d09f
+Olha para o alvo com\ncharme e o distrai.\nDiminui muito o\nAtaque dele.
+
+[205] 90efdb7ccf
+Rola sobre o alvo\npor cinco turnos.\nFica mais forte cada\nvez que acerta.
+
+[206] 81f4d42257
+Um ataque contido\nque não faz o alvo\ndesmaiar. Deixa ao\nmenos 1 PS.
+
+[207] 3721157bf2
+Irrita o alvo e o\ndeixa confuso. Mas\ntambém aumenta\nmuito o Ataque dele.
+
+[208] 34cb5917a1
+Recupera até metade\ndos PS máximos.\nTambém pode curar\num aliado.
+
+[209] 2f9e13c98f
+Avança no alvo com\no corpo\neletrizado. Também\npode paralisá-lo.
+
+[210] 106c1777ff
+Corta o alvo com\nfoices ou garras. Fica\nmais forte se acertar\nem sequência.
+
+[211] e1f3570035
+Atinge o alvo com\nasas de aço. Também\npode aumentar a\nDefesa do usuário.\n
+
+[212] 30539cee74
+Prende o alvo com um\nolhar sombrio. Ele não\nconsegue mais fugir.
+
+[213] 904eb239be
+Se for do sexo\noposto, o alvo se\napaixona e passa\na atacar menos.
+
+[214] c009a9b9db
+Enquanto dorme,\nusa ao acaso um dos\ngolpes que conhece.\n
+
+[215] 5fda6dea34
+Toca um sino suave\nque cura as\ncondições de status\nde toda a equipe.
+
+[216] 1c6a246c3c
+Um ataque com tudo,\nmais forte quanto\nmais o usuário gosta\ndo Treinador.
+
+[217] 20c8481466
+Ataca dando ao alvo\num presente com\narmadilha. Às vezes,\nporém, recupera PS.
+
+[218] 961f9e086a
+Um ataque com tudo,\nmais forte quanto\nmenos o usuário\ngosta do Treinador.
+
+[219] 5dd7b73f0b
+Cria um campo que\nimpede condições\nde status por\ncinco turnos.
+
+[220] be2a6327d6
+Soma os seus PS\naos do alvo e divide\no total igualmente\nentre os dois.
+
+[221] f438d05331
+Queima o alvo com\num fogo místico\nmuito intenso. Pode\ndeixá-lo queimado.
+
+[222] 02b0d0d836
+Causa um tremor\nque atinge todos\nem batalha. A\nforça varia.
+
+[223] f8005da385
+Um soco com toda a\nforça concentrada.\nSe acertar,\nconfunde o alvo.
+
+[224] 107c744165
+Investe sem trégua\ncontra o alvo com o\nseu chifre duro e\nimponente.\n
+
+[225] 69f779bc26
+Solta um sopro\npoderoso que causa\ndano. Também pode\nparalisar o alvo.
+
+[226] 8c1b8fb2f3
+Troca de lugar com um\nPokémon da equipe,\nque herda as mudanças\nde atributos.
+
+[227] 89fece69a8
+Obriga o alvo a\nrepetir o último\ngolpe por três\na sete turnos.
+
+[228] 724f4cbafd
+Causa o dobro do dano\nse o alvo estiver\nsendo trocado.
+
+[229] 191c69e889
+Ataca girando.\nTambém se livra de\nLigação, Embrulho,\nSanguessuga e\nTachinhas.
+
+[230] 7de9678ad4
+Um aroma doce que\ndiminui a Evasão do\nalvo. Na grama,\natrai Pokémon.
+
+[231] 3ac2428de9
+Bate no alvo com\na cauda dura como\naço. Também pode\ndiminuir a Defesa.
+
+[232] f0f2f458f4
+Arranha o alvo com\ngarras de aço.\nPode aumentar o\nAtaque do usuário.\n
+
+[233] cbae352fe5
+Deixa o alvo atacar\nprimeiro. Em troca,\neste arremesso\nnunca erra.
+
+[234] 2a2ae285fb
+Recupera os próprios\nPS. A quantidade\nvaria com o clima.
+
+[235] 2a2ae285fb
+Recupera os próprios\nPS. A quantidade\nvaria com o clima.
+
+[236] 2a2ae285fb
+Recupera os próprios\nPS. A quantidade\nvaria com o clima.
+
+[237] 731fd0ef9f
+Um ataque único. O\ntipo e a força\nvariam conforme o\nPokémon que o usa.
+
+[238] c1d1e9dc7c
+Dá um golpe duplo\ncom os braços\ncruzados. Tem alta\nchance de crítico.
+
+[239] 474d5e5730
+Cria um tornado\nviolento que rasga\no alvo. Também pode\nfazê-lo hesitar.
+
+[240] 719a45d14d
+Faz cair por cinco\nturnos uma chuva\nforte, que reforça\ngolpes de Água.
+
+[241] 364fc66324
+Deixa o sol mais\nforte por cinco\nturnos e reforça\ngolpes de Fogo.\n
+
+[242] bfa21e4c05
+Tritura o alvo com\npresas afiadas.\nTambém pode diminuir\na Defesa dele.
+
+[243] 2d721dde3e
+Revida qualquer\nataque especial\ncom o dobro do\ndano sofrido.
+
+[244] 979d4c2fde
+Hipnotiza a si\nmesmo para copiar\nas mudanças de\natributos do alvo.\n
+
+[245] f4b3071e5a
+Investe numa\nvelocidade incrível.\nAtaca antes de\nqualquer outro golpe.
+
+[246] 9c64663d2a
+Ataca com um poder\npré-histórico. Pode\naumentar todos os\natributos.
+
+[247] 45c3ef9434
+Arremessa uma\nmassa de sombras no\nalvo. Também pode\ndiminuir a Def. Esp.
+
+[248] e4c5de0536
+Dois turnos após o\nuso, uma massa de\nenergia psíquica\natinge o alvo.
+
+[249] 13049005a5
+Um soco que pode\ndiminuir a Defesa do\nalvo. Também quebra\npedras rachadas.
+
+[250] a6d2b6d53d
+Prende o alvo num\nredemoinho por dois\na cinco turnos.\nTambém atravessa\nredemoinhos.
+
+[251] 8ad21b635f
+Toda a equipe ataca\no alvo. Quanto mais\nPokémon houver,\nmaior o dano.
+
+[252] 71de294814
+Ataca primeiro e\nfaz o alvo hesitar.\nSó funciona no 1º\nturno em batalha.
+
+[253] 630253e4cc
+Ataca fazendo\nalgazarra por dois a\ncinco turnos. Ninguém\nconsegue dormir.
+
+[254] 98d1df4830
+Acumula energia e\naumenta a Defesa e a\nDef. Esp. Pode ser\nusado três vezes.
+
+[255] 64d39268ed
+Solta de uma vez,\nnum ataque, a\nenergia acumulada\ncom Estocagem.\n
+
+[256] 0018570b7a
+Absorve a energia\nacumulada com\nEstocagem para\nrecuperar PS.
+
+[257] 7947d05354
+Ataca soprando um\nbafo quente no\nalvo. Também pode\ndeixá-lo queimado.
+
+[258] 2cffec172d
+Faz cair granizo\npor cinco turnos.\nFere todos, menos\nos do tipo Gelo.
+
+[259] d34c1512b4
+Atormenta e irrita o\nalvo, que não pode\nusar o mesmo golpe\nduas vezes seguidas.
+
+[260] d226bb310d
+Confunde o alvo\ncom elogios. Mas\ntambém aumenta o\nAtq. Esp. dele.
+
+[261] a375644adf
+Atira no alvo uma\nchama azulada e\nsinistra que o\ndeixa queimado.\n
+
+[262] 0481ae20fe
+O usuário desmaia.\nEm troca, diminui\nmuito o Ataque e o\nAtq. Esp. do alvo.
+
+[263] ebbe4c92d6
+A força dobra se\no usuário estiver\nenvenenado,\nparalisado ou\nqueimado.
+
+[264] a389f4bd64
+Concentra a mente\nantes do soco.\nFalha se o usuário\nfor atingido antes.
+
+[265] 9aed88220c
+Causa o dobro do dano\nnum alvo paralisado,\nmas também cura a\nparalisia dele.
+
+[266] 346a69bad9
+Chama a atenção para\nsi. Todos os inimigos\nmiram só no usuário.\n
+
+[267] c31eb6d472
+Ataca com a força\nda natureza. O\nefeito varia\nconforme o lugar.
+
+[268] 75f4ba9480
+Reforça o próximo\ngolpe Elétrico.\nTambém aumenta a\nDef. Esp. do usuário.
+
+[269] 63ca99aa8f
+Provoca o alvo, que\nsó pode usar golpes\nde ataque por dois\na quatro turnos.
+
+[270] 4730ba181f
+Aumenta a força do\nataque do aliado numa\nBatalha em Dupla.\n
+
+[271] 52a6928174
+Pega o alvo\ndesprevenido e\ntroca o item dele\npelo do usuário.\n
+
+[272] b413db60d3
+Imita o alvo por\ncompleto e copia\na Habilidade\nnatural dele.\n
+
+[273] 056810bb0e
+Um golpe de cura. No\nturno seguinte,\nrecupera até metade\ndos PS máximos.
+
+[274] c5d29440df
+Usa às pressas,\nao acaso, um golpe\nde outro Pokémon\nda equipe.
+
+[275] e1cd328908
+Cria raízes que\nrecuperam PS a cada\nturno. Enraizado, não\npode ser trocado.
+
+[276] eaa29b5bd5
+Ataca com muita\nforça. Mas diminui\no Ataque e a\nDefesa do usuário.
+
+[277] fad761f317
+Uma barreira devolve\ngolpes como\nSanguessuga e os\nque afetam o status.
+
+[278] 44154a3f8d
+Recicla o item já\nusado na batalha\npara que possa ser\nusado de novo.
+
+[279] f710086546
+Causa o dobro do\ndano se o alvo tiver\nferido o usuário no\nmesmo turno.
+
+[280] 5c6db42609
+Ataca com punhos\nfortes etc. Também\nquebra barreiras,\ncomo Tela de Luz e\nRefletir.
+
+[281] 1cc29c1b64
+Solta um enorme\nbocejo que faz o\nalvo adormecer no\nturno seguinte.
+
+[282] dc0de1fbf8
+Derruba o item do\nalvo, que não pode\nmais usá-lo\ndurante a batalha.
+
+[283] 10829cdf3c
+Corta os PS do alvo\naté ficarem iguais\naos do usuário.\n
+
+[284] 73d9dbcabc
+Ataca com fúria\nexplosiva.\nQuanto menos PS\no usuário tiver,\nmais fraco será.
+
+[285] f73464661b
+Usa o poder psíquico\npara trocar de\nHabilidade com o alvo.\n
+
+[286] 2cd8b28c6c
+Se o alvo conhecer\nalgum golpe do\nusuário, fica\nimpedido de usá-lo.
+
+[287] 4fbf1f8661
+Descansa para\nse curar de\nenvenenamento,\nqueimadura ou\nparalisia.\n
+
+[288] 33efa7244e
+Se o usuário\ndesmaiar, o rancor\nzera os PP do golpe\nque o derrubou.
+
+[289] 57e3e0e5a8
+Rouba o efeito de\ngolpes de cura ou\nde atributos que o\nalvo tentar usar.
+
+[290] 4063c86351
+Ataca com um poder\nsecreto. Os efeitos\nextras variam\nconforme o lugar.
+
+[291] 38899f117d
+Mergulha no 1º\nturno e ataca no\nturno seguinte.
+
+[292] 4d98140dda
+Dá uma série de\ngolpes com a palma da\nmão, de duas a cinco\nvezes seguidas.
+
+[293] b36b07084d
+Muda o próprio tipo\nconforme o lugar:\nbeira d’água,\ngrama, caverna etc.
+
+[294] 116854a1d0
+Olha para luzes\npiscando e concentra\na mente. Aumenta\nmuito o Atq. Esp.
+
+[295] da6853b2db
+Solta uma explosão\nde luz que causa\ndano. Também pode\ndiminuir a Def. Esp.
+
+[296] 858fbbb8ab
+Envolve e fere o\nalvo com uma névoa\nde penugem. Pode\ndiminuir o Atq. Esp.
+
+[297] 2b2650bc0f
+Cobre o alvo com um\nmonte de penugem.\nDiminui muito o\nAtaque dele.
+
+[298] 0cfd78917d
+Faz uma dança\ncambaleante que\nconfunde todos os\nPokémon em batalha.\n
+
+[299] 88af9241ad
+Um chute com alta\nchance de crítico.\nPode deixar o alvo\nqueimado.
+
+[300] bb641c6a89
+Cobre-se de lama.\nEnfraquece golpes\nElétricos enquanto\no usuário estiver\nem batalha.
+
+[301] 90efdb7ccf
+Rola sobre o alvo\npor cinco turnos.\nFica mais forte cada\nvez que acerta.
+
+[302] 29d08a72fb
+Ataca balançando os\nbraços espinhosos.\nTambém pode fazer o\nalvo hesitar.
+
+[303] 5c9b44867d
+Relaxa e recupera\naté metade dos\npróprios PS máximos.\n
+
+[304] 8f92e12287
+Solta um grito\nque ecoa de\nforma horrível\ne causa dano.
+
+[305] 9b9444ba26
+Morde o alvo com\npresas tóxicas. Pode\ndeixá-lo gravemente\nenvenenado.\n
+
+[306] 7b1254e157
+Corta o alvo com\ngarras duras e\nafiadas. Pode diminuir\na Defesa dele.
+
+[307] 92276d26fd
+Queima o alvo com\numa explosão. Mas\nprecisa descansar\nno turno seguinte.
+
+[308] aea6ede841
+Atinge o alvo com um\ncanhão de água. Mas\nprecisa descansar\nno turno seguinte.
+
+[309] 93d8002d38
+Um soco forte como\num meteoro. Também\npode aumentar o\nAtaque do usuário.
+
+[310] 537465447a
+Ataca o alvo com um\ngrito assustador.\nTambém pode\nfazê-lo hesitar.
+
+[311] bbcc83826c
+Um ataque cuja\nforça e tipo variam\nconforme o clima.\n
+
+[312] fc2ad97437
+Solta um aroma\nsuave que cura as\ncondições de status\nde toda a equipe.
+
+[313] 33411ec2d7
+Finge que chora\npara desconcertar\no alvo. Diminui\nmuito a Def. Esp.
+
+[314] 81c9f9059a
+Lança um vento\ncortante como\nnavalha. Tem alta\nchance de crítico.
+
+[315] 9399f34f03
+Ataca com força\ntotal. O recuo\ndiminui muito o Atq.\nEsp. do usuário.
+
+[316] ecc7bfb4a1
+Permite acertar o tipo\nFantasma com golpes\nde qualquer tipo e\nalvos evasivos.
+
+[317] 26a4c2dcb4
+Atira pedras\nenormes no alvo.\nTambém o prende e\ndiminui a Velocidade.
+
+[318] 27f09479c6
+Ataca com escamas em\npó levadas pelo\nvento. Pode aumentar\ntodos os atributos.
+
+[319] 962ec8d98a
+Solta um som horrível\nde metal raspando.\nDiminui muito a Def.\nEsp. do alvo.
+
+[320] b5fc0ad236
+Toca uma melodia\nagradável que\nfaz o alvo dormir\nprofundamente.\n
+
+[321] 720dc2e7d2
+Faz cócegas no\nalvo até ele rir.\nDiminui o Ataque\ne a Defesa dele.\n
+
+[322] 667e9885a9
+Absorve um poder\nmístico do espaço.\nAumenta a Defesa\ne a Def. Esp.
+
+[323] a89a8d73f1
+Jorra água no\nalvo. Quanto menos\nPS o usuário tiver,\nmais fraco será.
+
+[324] 2cc86d2974
+Ataca com um raio de\nluz sinistro. Também\npode confundir o alvo.\n
+
+[325] 896533da56
+Sai das sombras e\ndá um soco no\nalvo. Nunca erra.
+
+[326] 5aff40c906
+Ataca com um poder\nestranho e invisível.\nTambém pode fazer o\nalvo hesitar.
+
+[327] 5e11ee6249
+Ataca o alvo com um\ngancho lançado com\nforça para o céu.\n
+
+[328] 8d51eba1f1
+Prende o alvo numa\nviolenta tempestade\nde areia por dois a\ncinco turnos.\n
+
+[329] cbc50de2ab
+Ataca com o frio\ndo zero absoluto.\nSe acertar, o alvo\ndesmaia na hora.
+
+[330] 1277f0d99c
+Ataca disparando\nágua barrenta.\nTambém pode diminuir\na Precisão do alvo.
+
+[331] d256b6e09a
+Dispara sementes no\nalvo com força. São\nde duas a cinco, uma\natrás da outra.
+
+[332] d33e24ed1b
+Confunde o alvo com a\nsua rapidez e então o\ncorta. Nunca erra.
+
+[333] a25fb55061
+Lança pontas de\ngelo afiadas no alvo\nde duas a cinco\nvezes seguidas.
+
+[334] 2cbe546e82
+Endurece a pele\ncomo ferro. Aumenta\nmuito a Defesa.
+
+[335] 2796e215ef
+Abre bem os braços\ne bloqueia o caminho\ndo alvo para impedir\na fuga.\n
+
+[336] 6230693a33
+Uiva bem alto para\nse animar. Aumenta\no Ataque.\n
+
+[337] bac6a7315d
+Corta o alvo com\ngarras enormes\ne afiadas.\n
+
+[338] 9f032a74d4
+Acerta o alvo com\numa árvore enorme.\nO usuário não age\nno turno seguinte.
+
+[339] a7af2a7f5d
+Contrai e infla os\nmúsculos do\ncorpo. Aumenta o\nAtaque e a Defesa.
+
+[340] f8f635dcac
+Pula bem alto e cai\nsobre o alvo no 2º\nturno. Também\npode paralisá-lo.
+
+[341] a0c1cc376f
+Ataca atirando uma\nbola de lama no\nalvo. Também diminui\na Velocidade.
+
+[342] 56fb51c3a3
+Ataca com a cauda.\nTem alta chance de\ncrítico e pode\nenvenenar o alvo.
+
+[343] c4d778f66c
+Chega perto do alvo\ncom jeitinho e rouba o\nitem que ele segura.\n
+
+[344] 122de5077b
+Investe com o corpo\neletrizado. O\nusuário também sofre\nbastante dano.
+
+[345] 2276ec15af
+Espalha folhas\ncuriosas que\nperseguem o alvo.\nNunca erra.
+
+[346] 0c8e050666
+Encharca-se de\nágua. Enfraquece\ngolpes de Fogo\nenquanto o usuário\nestiver em batalha.
+
+[347] 80024169d7
+Acalma a mente e o\nespírito em silêncio.\nAumenta o Atq. Esp.\ne a Def. Esp.
+
+[348] 41fc2e9688
+Corta o alvo com uma\nfolha afiada. Tem alta\nchance de crítico.\n
+
+[349] d17fa04bd7
+Faz com vigor uma\ndança mística e\npoderosa. Aumenta o\nAtaque e a Velocidade.
+
+[350] 2fc727764e
+Atira pedras duras\nno alvo. São de\nduas a cinco, uma\natrás da outra.
+
+[351] 38fd74d2fe
+Atinge o alvo com\numa rápida descarga\nelétrica. Não dá\npara escapar.
+
+[352] 9b65421c7d
+Ataca o alvo com\num jato de água\npulsante. Também\npode confundi-lo.
+
+[353] a8f3203b02
+Dois turnos após\no uso, um feixe\nconcentrado de\nluz atinge o alvo.
+
+[354] 9399f34f03
+Ataca com força\ntotal. O recuo\ndiminui muito o Atq.\nEsp. do usuário.
+
+[355] bc4cd4f23b
+Pousa e descansa\no corpo. Recupera\naté metade dos PS\nmáximos.
+
+[356] 11ebf61754
+Aumenta a gravidade\npor cinco turnos.\nImpede golpes de voo\ne anula Levitação.
+
+[357] 01263d7aa7
+Permite acertar o tipo\nSombrio com golpes de\nqualquer tipo e alvos\nevasivos.
+
+[358] 8eca6b0055
+Causa muito dano num\nalvo adormecido. Mas\ntambém o acorda.
+
+[359] 704d2df25a
+Bate com o punho\nforte e pesado. Mas\ndiminui a Velocidade\ndo usuário.
+
+[360] 40faa72659
+Ataca girando muito\nrápido. Quanto mais\nlento for o usuário,\nmaior o dano.
+
+[361] feb4ea7e48
+O usuário desmaia.\nQuem entrar no lugar\nterá os PS e o\nstatus recuperados.
+
+[362] a4bbbdc939
+Se os PS do alvo\nestiverem perto\nda metade, a força\ndo ataque dobra.
+
+[363] 5c8b7c4818
+Tira poder da Fruta\nque segura para\natacar. Ela define o\ntipo e a força.
+
+[364] 3146957c65
+Atinge quem usa\nProteção ou\nDetectar. Também\ndesfaz o efeito deles.
+
+[365] 18ce241243
+Bica o alvo. Se ele\nsegurar uma Fruta,\no usuário a pega e\nganha o efeito.
+
+[366] 3c416f86f5
+Cria um vento\nturbulento. Aumenta a\nVelocidade da equipe\npor três turnos.
+
+[367] dbcbfb31af
+Pressiona pontos do\ncorpo. Aumenta muito\num dos atributos.
+
+[368] 7ce2cf7a9c
+Revida com muito mais\nforça contra o último\ninimigo que o feriu.
+
+[369] 771094afea
+Depois de atacar,\nvolta correndo e\ntroca de lugar com\noutro da equipe.
+
+[370] 571c298414
+Luta corpo a corpo\nsem se proteger.\nDiminui a Defesa e a\nDef. Esp. do usuário.
+
+[371] 809a1496e9
+Se o usuário\natacar depois do\nalvo, a força deste\ngolpe dobra.\n
+
+[372] 0c4f86df2d
+Se o alvo já tiver\nsofrido dano no\nmesmo turno, a força\ndo ataque dobra.
+
+[373] 7215e20183
+Impede o alvo de usar\no item que segura. O\nTreinador também não\npode usar itens nele.
+
+[374] 93b182b538
+Arremessa no alvo\no item que segura.\nA força e o efeito\ndependem do item.
+
+[375] 1648435c08
+Usa a sugestão\npsíquica para passar\nas suas condições de\nstatus ao alvo.
+
+[376] d87ee48914
+Quanto menos PP este\ngolpe tiver, mais\nforte será o ataque.\n
+
+[377] 2a072caf97
+Impede o alvo de usar\ngolpes que recuperam\nPS por cinco turnos.\n
+
+[378] 478b54c51c
+Torce o alvo com\nforça. Quanto mais\nPS ele tiver, mais\nforte o ataque.
+
+[379] 2fe4eef632
+Usa o poder psíquico\npara trocar o próprio\nAtaque pela Defesa.
+
+[380] e3edf6f72e
+Vomita ácidos do\nestômago no alvo.\nO líquido anula a\nHabilidade dele.
+
+[381] e630bb9a83
+Entoa um cântico\npara o céu. Impede\no alvo de dar\nacertos críticos.
+
+[382] a341dfa4c1
+Passa à frente do\nalvo para roubar e\nusar o golpe dele\ncom mais força.
+
+[383] aad7975914
+Imita o golpe usado\nlogo antes. Falha\nse nenhum golpe foi\nusado ainda.
+
+[384] 32ab4953d6
+Troca com o alvo\nas mudanças de\nAtaque e Atq. Esp.\npor meio psíquico.
+
+[385] e04621a6be
+Troca com o alvo\nas mudanças de\nDefesa e Def. Esp.\npor meio psíquico.
+
+[386] 12b2302a07
+Fica mais forte\nquanto mais o alvo\ntiver aumentado\nos atributos.\n
+
+[387] aada1acec7
+Só pode ser usado\ndepois de usar\ntodos os outros\ngolpes na batalha.
+
+[388] 5ba2652f2b
+Planta no alvo\numa semente que\ncausa aflição.\nMuda a Habilidade\npara Insônia.
+
+[389] b9e24365b4
+Permite atacar\nprimeiro. Mas falha\nse o alvo não\nestiver preparando\num ataque.
+
+[390] 4bbb48bf4c
+Espalha espinhos\nvenenosos aos pés\ndo inimigo. Envenenam\nquem entrar.
+
+[391] c386cb02dc
+Usa o poder psíquico\npara trocar com o\nalvo as mudanças de\natributos.\n
+
+[392] 6ab52061ea
+Envolve-se num véu de\nágua. Recupera alguns\nPS a cada turno.
+
+[393] a7df5845f2
+Levita por cinco\nturnos com\nmagnetismo gerado\npor eletricidade.\n
+
+[394] db41faeb85
+Cobre-se de fogo\ne avança no alvo.\nO usuário também\nsofre muito dano.
+
+[395] f60a468d9e
+Ataca o alvo com\numa onda de\nchoque. Também\npode paralisá-lo.\n
+
+[396] 1850f09d3f
+Solta uma rajada de\naura do fundo do\ncorpo. Nunca erra.
+
+[397] 1da3b2c8f4
+Dá polimento ao\ncorpo para reduzir\no atrito. Aumenta\nmuito a Velocidade.\n
+
+[398] 22d27453e4
+Fura o alvo com um\ntentáculo ou braço\ncheio de veneno.\nPode envenená-lo.
+
+[399] 2ab534c1ad
+Solta uma aura\nhorrível, cheia de\nmaus pensamentos.\nPode fazer o alvo\nhesitar.
+
+[400] 6209c5284f
+Corta o alvo assim\nque surge uma\nchance. Tem alta\nchance de crítico.
+
+[401] fa9c209f0f
+Ataca balançando\na cauda como uma\nonda feroz numa\ntempestade.\n
+
+[402] 72dae6c2f0
+Solta de cima uma\nchuva de sementes\nde casca dura\nsobre o alvo.
+
+[403] 4721f54176
+Ataca com uma lâmina\nde ar que corta até\no céu. Pode fazer o\nalvo hesitar.
+
+[404] a832ee78b3
+Corta o alvo\ncruzando as foices\nou garras como se\nfossem uma tesoura.
+
+[405] d9a820c317
+Vibra as asas e cria\numa onda sonora que\ncausa dano. Pode\ndiminuir a Def. Esp.
+
+[406] 634c4db894
+Ataca o alvo com\numa onda de\nchoque que sai da\nboca bem aberta.\n
+
+[407] 024f37f79e
+Investe no alvo com\num ar ameaçador.\nTambém pode fazê-lo\nhesitar.
+
+[408] c930354177
+Ataca com um raio de\nluz que brilha como se\nfosse feito de joias.\n
+
+[409] 26e70f2c6f
+Um soco que suga\nenergia. Recupera\nem PS metade do\ndano causado.
+
+[410] 58e3ae13dc
+Gira os punhos e lança\numa onda de vácuo no\nalvo. Sempre ataca\nprimeiro.
+
+[411] cd87e81f65
+Concentra a mente\ne libera o seu\npoder. Também pode\ndiminuir a Def. Esp.
+
+[412] 29d6b4811c
+Reúne a força da\nnatureza e a dispara\nno alvo. Pode\ndiminuir a Def. Esp.
+
+[413] e1922258cb
+Recolhe as asas e\ninveste em voo\nrasante. O\nusuário também\nsofre muito dano.
+
+[414] ad1d0b6f84
+Faz o chão sob o\nalvo explodir com\nforça. Também pode\ndiminuir a Def. Esp.
+
+[415] d2e847a525
+Troca de item com\no alvo mais rápido\ndo que os olhos\nconseguem ver.\n
+
+[416] 10adb75cf2
+Investe com todas\nas suas forças.\nPrecisa descansar\nno turno seguinte.
+
+[417] 377413a228
+Estimula o cérebro\ncom maus\npensamentos. Aumenta\nmuito o Atq. Esp.
+
+[418] 30ba219ad5
+Dá um soco forte\ne rápido como\numa bala. Sempre\nataca primeiro.
+
+[419] f710086546
+Causa o dobro do\ndano se o alvo tiver\nferido o usuário no\nmesmo turno.
+
+[420] 44dcfc9374
+Congela pedaços de\ngelo na hora e os\narremessa. Sempre\nataca primeiro.
+
+[421] 4a2a051fb1
+Corta com uma garra\nafiada feita de\nsombras. Tem alta\nchance de crítico.
+
+[422] 3cc61c0300
+Morde com presas\neletrizadas. Pode\nfazer o alvo hesitar\nou paralisá-lo.
+
+[423] ca4fc285d6
+Morde com presas\ngeladas. Pode fazer\no alvo hesitar ou\ncongelá-lo.\n
+
+[424] 21eefa8904
+Morde com presas em\nchamas. Pode fazer\no alvo hesitar ou\nqueimá-lo.
+
+[425] bb14dee5fd
+Estica a sombra e\nataca o alvo pelas\ncostas. Sempre\nataca primeiro.
+
+[426] 63eb9091fb
+Ataca com uma bola\nde lama bem dura.\nTambém pode\ndiminuir a Precisão.
+
+[427] 333c12a5ba
+Rasga o alvo com\nlâminas de poder\npsíquico. Tem alta\nchance de crítico.
+
+[428] e9d7d805c8
+Concentra a força de\nvontade na cabeça e\nbate no alvo. Pode\nfazê-lo hesitar.
+
+[429] a760fa699b
+Solta um clarão\ndo corpo polido.\nPode diminuir a\nPrecisão do alvo.
+
+[430] e0a145bfa4
+Reúne toda a energia\nda luz e a solta de\numa vez. Pode\ndiminuir a Def. Esp.
+
+[431] 13a6477aaf
+Uma investida que pode\nconfundir o alvo.\nTambém serve para\nescalar paredões.
+
+[432] 7d453e7ab0
+Diminui a Evasão\ndo alvo. Também\nremove Tachinhas,\nTela de Luz etc.
+
+[433] dc59ff8954
+Cria um espaço\nestranho. Os mais\nlentos agem primeiro\npor cinco turnos.
+
+[434] 687b494102
+Faz cair cometas\ndo céu. O recuo\ndiminui muito o Atq.\nEsp. do usuário.
+
+[435] 04419f2629
+Solta um clarão\nelétrico que atinge\ntodos em batalha.\nPode causar paralisia.
+
+[436] 8ce4221dbb
+Chamas escarlates\natingem todos em\nbatalha. Podem\ncausar queimaduras.
+
+[437] d6742c4eba
+Cria uma tempestade\nde folhas afiadas. O\nrecuo diminui muito o\nAtq. Esp.
+
+[438] 569aef4777
+Gira com violência os\ncipós ou tentáculos\npara açoitar o alvo.\n
+
+[439] dc140abf5a
+Atira uma pedra\nenorme no alvo. Mas\nprecisa descansar\nno turno seguinte.
+
+[440] 87d515006a
+Um ataque cortante\nque pode\nenvenenar. Tem alta\nchance de crítico.
+
+[441] 3b5159fb10
+Ataca atirando lixo\nimundo no alvo. Também\npode envenená-lo.
+
+[442] 5184fbf559
+Bate no alvo com a\ncabeça dura como\naço. Também pode\nfazê-lo hesitar.
+
+[443] e8130c6c66
+Lança uma bomba de\naço que gruda no\nalvo. Nunca erra.
+
+[444] a78c804063
+Perfura o alvo com\numa pedra\npontuda. Tem alta\nchance de crítico.\n
+
+[445] 905039e78b
+Se for do sexo\noposto, o alvo\nfica encantado.\nDiminui muito o\nAtq. Esp. dele.
+
+[446] 2d7afc779c
+Espalha pedras\nflutuantes em volta\ndo inimigo. Ferem quem\nentrar na batalha.
+
+[447] 2e1600ebea
+Enrola o alvo na\ngrama e o derruba.\nQuanto mais pesado\nele for, maior o dano.
+
+[448] 60687ee325
+Ataca com uma onda\nsonora feita de\npalavras aprendidas.\nPode confundir o alvo.
+
+[449] 8921286736
+Dispara inúmeros\nraios de luz. O tipo\nvaria conforme a\nPlaca que segura.
+
+[450] 255f7967b8
+Morde o alvo. Se ele\nsegurar uma Fruta,\no usuário a come e\nganha o efeito.
+
+[451] 0164906d9b
+Dispara um feixe\nconcentrado de\neletricidade. Pode\naumentar o Atq. Esp.
+
+[452] f47a287ef5
+Joga o corpo robusto\ncontra o alvo. O\nusuário também sofre\nmuito dano.
+
+[453] 1d79d2f270
+Avança tão rápido\nque quase não se\nvê. Sempre ataca\nprimeiro.
+
+[454] 60328a09c8
+Chama os seus\nsúditos para surrar\no alvo. Tem alta\nchance de crítico.
+
+[455] b9c2cf8986
+Chama os seus súditos\npara o protegerem.\nAumenta a Defesa e a\nDef. Esp.
+
+[456] 4beff27e11
+Chama os seus súditos\npara o curarem.\nRecupera até metade\ndos PS máximos.
+
+[457] 0dca14a1c6
+Ataca com força\ntotal, arriscando a\nvida. O usuário também\nsofre dano terrível.
+
+[458] f522eda390
+Bate no alvo com\na cauda, cipós\netc. Acerta duas\nvezes seguidas.
+
+[459] 9d0cfaf1d2
+Ataca com um poder\nque distorce até o\ntempo. Precisa\ndescansar no turno\nseguinte.
+
+[460] 71447dce14
+Rasga o alvo junto\ncom o espaço ao\nredor. Tem alta\nchance de crítico.
+
+[461] c3d68998b8
+O usuário desmaia.\nQuem entrar no lugar\nterá o status e os\nPS recuperados.
+
+[462] 0b8f72c7d4
+Esmaga o alvo com\nmuita força. Quanto\nmais PS ele tiver,\nmais forte será.
+
+[463] 63a1b2972d
+Prende o alvo num\nturbilhão de fogo por\ndois a cinco turnos.
+
+[464] 1374a60ee0
+Arrasta o alvo\npara um mundo de\ntrevas totais que\no faz adormecer.\n
+
+[465] 0c54001054
+Cria uma onda de\nchoque de dentro\ndo corpo. Pode\ndiminuir a Def. Esp.
+
+[466] 98929ef4f8
+Cria uma rajada de\nvento repugnante.\nPode aumentar\ntodos os atributos.
+
+[467] 2d29a14610
+Desaparece e ataca\nno 2º turno.\nAcerta mesmo se o\nalvo se proteger.

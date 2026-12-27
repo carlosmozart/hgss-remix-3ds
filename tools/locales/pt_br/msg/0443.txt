@@ -1,0 +1,29 @@
+# Atributos nas mensagens da batalha e no quadro de subida de nível (72 px).
+#! largura=72 unicos
+
+[0] 5200bdfc01
+PS
+
+[1] 1b81f28b5a
+Ataque
+
+[2] 3c284a10d0
+Defesa
+
+[3] 2d2cb022bc
+Velocidade
+
+[4] 78b334d14e
+Atq. Esp.
+
+[5] 3deef1bb74
+Def. Esp.
+
+[6] 26de05a44d
+Precisão
+
+[7] f2185a1d3f
+Evasão
+
+[8] f3eff5cf2c
+PS máx.

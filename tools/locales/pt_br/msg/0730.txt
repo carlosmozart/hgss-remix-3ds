@@ -1,0 +1,390 @@
+# Classes de treinador; o jogo põe a classe antes do nome ("Líder Falkner").
+# O nome mais largo em inglês tem 70 px; 76 cabe com folga na agenda do Pokégear.
+#! largura=76
+
+[0] f66b232699
+Trein. ₧₦
+
+[1] f66b232699
+Trein. ₧₦
+
+[2] 717037b0ec
+Jovem
+
+[3] dca792755a
+Garota
+
+[4] d49d3a8c63
+Escoteiro
+
+[5] df9b49d6a7
+Piqueniqueira
+
+[6] 74ef1895cf
+Caça-insetos
+
+[7] d16d7eaf82
+Dama Aromas
+
+[8] 91e9aa60be
+Gêmeas
+
+[9] 0f00fdba8a
+Montanhista
+
+[10] d395636cf1
+Lutadora
+
+[11] cc39950b13
+Pescador
+
+[12] f77096529d
+Ciclista
+
+[13] f77096529d
+Ciclista
+
+[14] 5a22716a57
+Faixa-preta
+
+[15] 6c3f3d3203
+Artista
+
+[16] a233cdc5cf
+Criador ₧₦
+
+[17] a233cdc5cf
+Criadora ₧₦
+
+[18] 795b021516
+Vaqueira
+
+[19] 47c739706e
+Corredor
+
+[20] 935abb78cd
+Pokéfã
+
+[21] 935abb78cd
+Pokéfã
+
+[22] 1fa3233881
+Poké Kid
+
+[23] dca34e30d3
+Rival
+
+[24] bb3f6f13ba
+Treinador Ás
+
+[25] bb3f6f13ba
+Treinadora Ás
+
+[26] 25754a0fe8
+Garçonete
+
+[27] 4146a98801
+Veterano
+
+[28] b7cff8d8ef
+Menino Ninja
+
+[29] 9ac668b883
+Dom. Dragões
+
+[30] 37e491cf0b
+Ornitólogo
+
+[31] 5ca484e1ed
+Malabarista
+
+[32] f038fb73ab
+Riquinho
+
+[33] fc40dd4181
+Dama
+
+[34] ebc03f30da
+Cavalheiro
+
+[35] 4baa8b4539
+Socialite
+
+[36] 61939b8678
+Beldade
+
+[37] e3199d2484
+Colecionador
+
+[38] 7940f4bd45
+Policial
+
+[39] e082494c80
+Guarda ₧₦
+
+[40] e082494c80
+Guarda ₧₦
+
+[41] 55b75f0e4e
+Cientista
+
+[42] 7f47c7ca16
+Nadador♂
+
+[43] 6cc40bc299
+Nadadora♀
+
+[44] 736985272e
+Nadador Mirim
+
+[45] 736985272e
+Nadadora Mirim
+
+[46] 944baf9004
+Marinheiro
+
+[47] 67b69cc451
+Moça Quimono
+
+[48] a055bddf86
+Man. Ruínas
+
+[49] 0d32f6d295
+Paranormal
+
+[50] 0d32f6d295
+Paranormal
+
+[51] fa7ff6fb00
+Detetive
+
+[52] 0a9a3263f6
+Guitarrista
+
+[53] bb3f6f13ba
+Treinador Ás
+
+[54] bb3f6f13ba
+Treinadora Ás
+
+[55] 92a3e20f8c
+Equipe Rocket
+
+[56] 6a13d0973d
+Esquiadora
+
+[57] 955342183e
+Valentão
+
+[58] 58d28d9664
+Palhaço
+
+[59] 99edd8c8e6
+Operário
+
+[60] bff840a5da
+Estudante
+
+[61] bff840a5da
+Estudante
+
+[62] 92a3e20f8c
+Equipe Rocket
+
+[63] 4383933d0e
+Ladrão
+
+[64] 560697c360
+Cospe-fogo
+
+[65] eedee27c74
+Motoqueiro
+
+[66] e26c936bbe
+Líder
+
+[67] e26c936bbe
+Líder
+
+[68] f07646dfee
+Pokémaníaco
+
+[69] 37e491cf0b
+Ornitólogo
+
+[70] e26c936bbe
+Líder
+
+[71] ff892e4e95
+Rancheiro
+
+[72] e26c936bbe
+Líder
+
+[73] e26c936bbe
+Líder
+
+[74] e26c936bbe
+Líder
+
+[75] e26c936bbe
+Líder
+
+[76] e26c936bbe
+Líder
+
+[77] da33ddcb58
+Professora
+
+[78] f60b24ef52
+Supernerd
+
+[79] c3bd776c44
+Sábio
+
+[80] 0ac531beed
+Dama Sombr.
+
+[81] 6b35d41029
+Garçom
+
+[82] d404968ea9
+Médium
+
+[83] 426ff1797b
+Cinegrafista
+
+[84] d37b68f65d
+Repórter
+
+[85] 71158795a4
+Ídolo
+
+[86] 7881bf71d2
+Campeão
+
+[87] 273dbf3f17
+Elite dos 4
+
+[88] 273dbf3f17
+Elite dos 4
+
+[89] 273dbf3f17
+Elite dos 4
+
+[90] f66b232699
+Trein. ₧₦
+
+[91] f66b232699
+Trein. ₧₦
+
+[92] f66b232699
+Trein. ₧₦
+
+[93] f66b232699
+Trein. ₧₦
+
+[94] f66b232699
+Trein. ₧₦
+
+[95] f66b232699
+Trein. ₧₦
+
+[96] f66b232699
+Trein. ₧₦
+
+[97] e9257392e2
+Magnata Torre
+
+[98] e26c936bbe
+Líder
+
+[99] e9d17753db
+Dama do Palco
+
+[100] 135b69903d
+Chefe Fábrica
+
+[101] 43b9383891
+Astro Arcade
+
+[102] 36361d2326
+Val. Castelo
+
+[103] e26c936bbe
+Líder
+
+[104] e26c936bbe
+Líder
+
+[105] e26c936bbe
+Líder
+
+[106] e26c936bbe
+Líder
+
+[107] e26c936bbe
+Líder
+
+[108] e26c936bbe
+Líder
+
+[109] f66b232699
+Trein. ₧₦
+
+[110] e26c936bbe
+Líder
+
+[111] 71cc6a267b
+Ancião
+
+[112] 273dbf3f17
+Elite dos 4
+
+[113] 55b75f0e4e
+Cientista
+
+[114] 75988eafbc
+Executiva
+
+[115] c7ac448a01
+Snowboarder
+
+[116] 75988eafbc
+Executivo
+
+[117] 75988eafbc
+Executivo
+
+[118] 75988eafbc
+Executivo
+
+[119] 5da73662a4
+Passante
+
+[120] 59a4c4b2cd
+Homem Mister.
+
+[121] 6828c464d1
+Dupla
+
+[122] b3b39b7db6
+Casal Jovem
+
+[123] f66b232699
+Trein. ₧₦
+
+[124] a0d2544808
+Chefe Rocket
+
+[125] f66b232699
+Trein. ₧₦
+
+[126] f66b232699
+Trein. ₧₦
+
+[127] f66b232699
+Trein. ₧₦
+
+[128] f66b232699
+Trein. ₧₦

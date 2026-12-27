@@ -1,0 +1,9 @@
+[0] Um Pokémon recém-capturado pode ser fraco.|Mas, com o tempo, ele fica forte.|O importante é tratar os Pokémon com amor.
+[1] Os Pokémon podem segurar itens, como Poção ou Antídoto.|Mas parece que eles não sabem usar os itens feitos pelas pessoas.
+[2,3] Há quanto tempo, {P}! Eu estava esperando você. Isto é do Professor Elm.|É que... queremos que você cuide de um Ovo!
+[4] {P} recebeu o Ovo do assistente!
+[5] Depois que você saiu, o Professor Elm recebeu uma ligação. Não faço ideia do que falaram.|Mas, um tempo depois, ele gritou de repente: “Não consigo pensar em ninguém melhor do que {P}!”|Aí insistiu para que eu lhe entregasse este Ovo.|Foi por isso que vim até aqui.|Parece que o Pokémon só vai nascer se o Ovo ficar na sua equipe.|Também foi por isso que escolhemos você, {P}.|Cuide bem dele, por favor!
+[6] =5 Mas, um tempo depois, ele gritou>Um tempo depois, ele gritou
+[7] Sua equipe está completa. Ainda não dá para levar o Ovo. Espero você aqui.
+[8] O quê? Nunca imaginei que você diria não! Só pode ser brincadeira, né?|O Professor Elm quer muito que você cuide dele...
+[9,10] {P}, você aceita este Ovo?

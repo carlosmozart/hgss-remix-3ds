@@ -1,0 +1,3 @@
+[0] Opa! Que susto você me deu!|Eu estava de Óculos Pretos e nem notei você.|O que eu estou fazendo aqui?|Ei, não se preocupe com isso. Eu lhe dou uns Óculos Pretos e você esquece que me viu, tá?
+[2] Os Óculos Pretos reforçam os golpes do tipo Sombrio.
+[3] Você não tem espaço para isto...

@@ -1,0 +1,43 @@
+#! nomes tela=190
+[1] ... ...|Uaaaaaah... ...|Hein? Já está tão claro lá fora!
+[2] ... ...|Uaaaaah... ...|Hein? O quê?! Já é tão tarde assim?! Essa não! Perdi a hora!
+[3] ... ...|Hmm. Parece que o sol está se pondo...|...Então é isto que chamam de “crepúsculo”, não é?
+[4] ... ...|Hmm... Interessante... ...|Hein? Oh! Desculpe! Eu estava aqui lendo este livro.
+[5] ... ...|Uaaaaaah... ...|Hein? Visita? A esta hora?
+[6] Desculpe a demora!|Que bom ter você no mundo dos Pokémon!|Eu sou o Professor Oak.|Mas todos me chamam de Professor Pokémon.|Antes de continuarmos, quero contar umas coisas que você precisa saber sobre este mundo!
+[7] ~Primeiro, vou explicar coisas//importantes sobre este jogo.////Toque no assunto que você//quer conhecer melhor,//na tela de baixo.
+[9] ~Vou explicar os controles.////Dá para controlar o jogo//tocando na tela de baixo,//a tela de toque.////Toque no painel do canto//inferior direito dela.
+[10] ~Tocando na tela assim,//você confirma escolhas//e avança as conversas.
+[11] ~Você também avança com//o Botão A quando o ícone dele//aparece na tela de toque.
+[12] ~Os botões na tela de toque//mudam de acordo com//a situação.
+[13] ~Agora, vou explicar//os botões.////Mova o personagem pela tela//com o Direcional.
+[14] ~Agora, vou explicar os botões.////Use o Direcional para mover//o personagem.////O Direcional também serve//para escolher opções.
+[15] ~Dá para usar as telas com//os botões, sem tocar//na tela de toque.
+[16] ~Confirma, examina, conversa//e avança o texto.////Sai, cancela uma escolha//e cancela um modo.
+[17] ~Move o cursor nos menus.////Usa um Item Chave já//registrado, como//a Bicicleta.
+[23] ~Se esta marca aparecer na//janela de mensagem, há//botões que você pode tocar//na tela de baixo.
+[25] ~
+[26] ~Entendeu tudo até aqui? 
+[28] ~Você está prestes a entrar em//um mundo onde viverá uma//grande aventura só sua.
+[29] ~Fale com as pessoas e olhe tudo//por onde passar: cidades,//estradas ou cavernas.//Junte informações e dicas//de todos os lugares.
+[30] ~Novos caminhos se abrem para//quem ajuda os outros, vence//desafios e resolve mistérios.
+[31] ~Às vezes, alguém vai querer//batalhar com você.//Outras vezes, criaturas selvagens//vão surgir no seu caminho.////Superando esses obstáculos,//você ganhará muita força.
+[32] ~Mas a sua aventura não é//só para ficar mais forte.
+[33] ~Nessa viagem, esperamos que//você conheça muita gente//e que, com essas pessoas,//cresça também.////Esse é o objetivo mais//importante desta aventura.
+[34] Este mundo é habitado por toda parte por criaturas chamadas Pokémon.
+[35] Nós, humanos, vivemos com os Pokémon como amigos.|Às vezes brincamos juntos; outras vezes, trabalhamos juntos.|Há quem batalhe com seus Pokémon e crie laços mais fortes com eles.
+[36] Agora, que tal me contar um pouco sobre você?
+[37] Você é um menino? Ou é uma menina? Pode me dizer?
+[38] Então, você é um menino?
+[39] Então, você é uma menina?
+[40] Diga-me o seu nome.
+[41,42] Seu nome é {P}?
+[43] {P}! Vamos lá?|A sua própria história de aventura está prestes a começar.|Momentos divertidos, momentos difíceis: há muita coisa à sua espera!|Sonhos! Aventura! Vamos para o mundo dos Pokémon!|Até mais!
+[44] ~CONTROLES
+[45] ~AVENTURA
+[46] ~NÃO PRECISO
+[47] ~SIM
+[48] ~NÃO
+[60] ~Toque
+[61] ~Sim
+[62] ~Não

@@ -1,0 +1,91 @@
+#! nomes dialogo
+
+[0] a69cb29880
+Você deve ser {STRVAR_1 3, 0, 0}.\rFui eu que mandei o e-mail para o\nProfessor Elm.\r
+
+[1] a69cb29880
+Você deve ser {STRVAR_1 3, 0, 0}.\rFui eu que mandei o e-mail para o\nProfessor Elm.\r
+
+[2] 37d3ae93f6
+É isto que eu quero que o Professor\nElm examine.\r
+
+[3] 2e2178d33a
+Um conhecido meu, de Ecruteak, me deu.\rAposto que você não acha um Ovo assim\nem Johto.\rPensei que o Professor Elm pudesse\ndizer o que é.\r“Em pesquisa sobre a evolução dos\nPokémon, ele é o melhor.”\rQuem disse isso foi o famoso\nProfessor Oak.\r
+
+[4] 0fe077afa3
+Vai voltar para o Professor Elm?\rAqui. Deixe seu Pokémon descansar\num pouco.\r
+
+[5] c6a00fc5f1
+Desculpe o incômodo de fazer você ir\ne voltar.\rMas entregue isso sem falta ao\nProfessor Elm!
+
+[6] e15287964d
+A vida é uma delícia! Há sempre novas\ndescobertas a fazer!
+
+[7] dd29244ccd
+Moças de Quimono? Do que está falando?\nNão conheço ninguém assim. Hi, hi…\r
+
+[8] 2568f70d7d
+Professor Oak: Muito bem…\rEu sou o Professor Oak, pesquisador\nde Pokémon!\rEntão você é {STRVAR_1 3, 0, 0}!\rEu estava visitando meu amigo, o\nSr. Pokémon.\rSoube que você estava fazendo um favor\nao Professor Elm e resolvi esperar.\r
+
+[9] 2568f70d7d
+Professor Oak: Muito bem…\rEu sou o Professor Oak, pesquisador\nde Pokémon!\rEntão você é {STRVAR_1 3, 0, 0}!\rEu estava visitando meu amigo, o\nSr. Pokémon.\rSoube que você estava fazendo um favor\nao Professor Elm e resolvi esperar.\r
+
+[10] 16c1e13cf0
+Professor Oak: Oh! O que é isso?\nUm Pokémon raro!\rEntendi! Você deve estar ajudando na\npesquisa do Professor Elm! Acho que sei\fpor que ele lhe deu esse Pokémon.\rPelo jeito, você vai tratar seu Pokémon\ncom amor e carinho.\r
+
+[11] 56777f1d92
+Professor Oak: …Ah!\rParece que dá para confiar em você.\nQue tal me ajudar?\rEstá vendo? Esta é a versão mais nova\nda Pokédex.\rEla registra sozinha os Pokémon que\nvocê viu ou capturou.\rÉ uma enciclopédia de última geração!\nQuero que fique com ela.\r
+
+[12] 198f6c7ece
+{STRVAR_1 3, 0, 0} recebeu a Pokédex do\nProfessor Oak!
+
+[13] 11c3fe0edf
+Encontre muitos tipos de Pokémon e\ncomplete essa Pokédex! Mas já fiquei\ftempo demais.\rTenho que ir a Goldenrod para o meu\nprograma de rádio.\r{STRVAR_1 3, 0, 0}, tenho a impressão de que\nainda vamos nos encontrar…\rVamos trocar os nossos números, por\nvia das dúvidas.\r
+
+[14] 11c3fe0edf
+Encontre muitos tipos de Pokémon e\ncomplete essa Pokédex! Mas já fiquei\ftempo demais.\rTenho que ir a Goldenrod para o meu\nprograma de rádio.\r{STRVAR_1 3, 0, 0}, tenho a impressão de que\nainda vamos nos encontrar…\rVamos trocar os nossos números, por\nvia das dúvidas.\r
+
+[15] 302f264b8d
+{STRVAR_1 3, 0, 0} registrou o Professor Oak\nno Pokégear!\r
+
+[16] b4803a606c
+Hum? Essa Escama Vermelha! O que é\nisso? Um GYARADOS vermelho? Que raro!\fEu… eu quero…\r{STRVAR_1 3, 0, 0}, você aceitaria uma troca?\rOfereço este Compartilhador de Exp.\nque ganhei do Professor Oak.{YESNO 0}
+
+[17] b4803a606c
+Hum? Essa Escama Vermelha! O que é\nisso? Um GYARADOS vermelho? Que raro!\fEu… eu quero…\r{STRVAR_1 3, 0, 0}, você aceitaria uma troca?\rOfereço este Compartilhador de Exp.\nque ganhei do Professor Oak.{YESNO 0}
+
+[19] 55efede574
+Eita, acho que a sua Bolsa tá cheia.
+
+[20] 9b86b229f0
+Que pena. É que isso é muito raro.
+
+[21] 5b91f12961
+Oi, {STRVAR_1 3, 0, 0}!\rTenho uma coisa para você.\nEstava prestes a mandar um e-mail ao\fProfessor Oak.\r
+
+[22] 5b91f12961
+Oi, {STRVAR_1 3, 0, 0}!\rTenho uma coisa para você.\nEstava prestes a mandar um e-mail ao\fProfessor Oak.\r
+
+[23] 8c92e46495
+É que… um conhecido meu, de Hoenn, veio\naté aqui me dar isto.\r
+
+[24] 11c48d20b2
+{STRVAR_1 3, 0, 0} recebeu o Orbe Azul!\r
+
+[25] 0d7561d5b3
+{STRVAR_1 3, 0, 0} recebeu o Orbe Vermelho!\r
+
+[26] b8fa7d94a9
+Esse Orbe tem a ver com umas ruínas\nantigas depois da Cidade de Cianwood, a\fchamada Torre Enterrada.\rMas só um punhado de Treinadores\nconsegue chegar lá…\rÉ aí que você entra.\rO Professor Oak elogia muito você e,\nafinal, você chegou ao topo da Liga.\rTenho certeza de que vai resolver\no mistério do Orbe e o segredo\fdas ruínas.
+
+[27] 694822f1cb
+A Torre Enterrada fica depois\nde Cianwood, em algum canto da\fCaverna Penhasco.\rFoi o que ouvi dizer.\rOu o que eu lembro.\rOu o que eu acredito!
+
+[28] b8e5494611
+Está cheia de revistas estrangeiras.\rNão dá nem para ler os títulos…
+
+[29] d64f64aa25
+É um computador grande. Hmm.\nEstá quebrado.
+
+[30] fd4fe2e5b2
+Um montão de moedas estranhas! Talvez\nsejam de outro país…

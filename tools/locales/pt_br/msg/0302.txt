@@ -1,0 +1,369 @@
+# Resumo do Pokémon. As anotações têm 144 px por linha, e o código conta as linhas:
+# não mude a quantidade delas.
+#! largura=144 linhas
+
+[4] ecdda59aea largura=48
+Item
+
+[6] 6eef664840 largura=96
+Nenhum
+
+[7] 9c9cf99982 largura=88
+INFO
+
+[8] fc49c5d995 largura=72
+Nº Dex
+
+[10] 709a23220f largura=40
+Nome
+
+[12] 3deb745651 largura=40
+Tipo
+
+[13] b5441c8918 largura=40
+TO
+
+[15] 564450063c largura=40
+Nº ID
+
+[17] a4466bbc84 largura=120
+Pontos de Exp.
+
+[19] 7df13c896e largura=96
+Próximo Nv.
+
+[23] da3aee20af largura=88
+ANOTAÇÕES
+
+[24] 7645cc57fd
+Natureza {COLOR 2}Esforçada{COLOR 0}.
+
+[25] 3b31155464
+Natureza {COLOR 2}Carente{COLOR 0}.
+
+[26] def8a653f8
+Natureza {COLOR 2}Valente{COLOR 0}.
+
+[27] ac805eaa51
+Natureza {COLOR 2}Firme{COLOR 0}.
+
+[28] 0cc719a1ee
+Natureza {COLOR 2}Sapeca{COLOR 0}.
+
+[29] eb9fb882be
+Natureza {COLOR 2}Audaciosa{COLOR 0}.
+
+[30] fe75b62c5f
+Natureza {COLOR 2}Dócil{COLOR 0}.
+
+[31] 88b8d402a7
+Natureza {COLOR 2}Relaxada{COLOR 0}.
+
+[32] 128aa13053
+Natureza {COLOR 2}Rebelde{COLOR 0}.
+
+[33] 62a28002de
+Natureza {COLOR 2}Negligente{COLOR 0}.
+
+[34] f3c6dc8867
+Natureza {COLOR 2}Tímida{COLOR 0}.
+
+[35] cbe1712fff
+Natureza {COLOR 2}Agitada{COLOR 0}.
+
+[36] f216b6edd4
+Natureza {COLOR 2}Séria{COLOR 0}.
+
+[37] 7bee1e80a2
+Natureza {COLOR 2}Alegre{COLOR 0}.
+
+[38] b89314957e
+Natureza {COLOR 2}Ingênua{COLOR 0}.
+
+[39] c390e45957
+Natureza {COLOR 2}Modesta{COLOR 0}.
+
+[40] 4419c5b523
+Natureza {COLOR 2}Tranquila{COLOR 0}.
+
+[41] 64d92fd680
+Natureza {COLOR 2}Quieta{COLOR 0}.
+
+[42] 276be92c51
+Natureza {COLOR 2}Envergonhada{COLOR 0}.
+
+[43] 211bc3154c
+Natureza {COLOR 2}Rabugenta{COLOR 0}.
+
+[44] b29e79d75d
+Natureza {COLOR 2}Calma{COLOR 0}.
+
+[45] 2b57ff24f8
+Natureza {COLOR 2}Gentil{COLOR 0}.
+
+[46] 9fb088d2c1
+Natureza {COLOR 2}Atrevida{COLOR 0}.
+
+[47] db9d8e9c4e
+Natureza {COLOR 2}Cuidadosa{COLOR 0}.
+
+[48] 9878e91112
+Natureza {COLOR 2}Peculiar{COLOR 0}.
+
+[49] 7ee99423b9
+{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nEncontrado no Nv. {STRVAR_1 52, 3, 0}.
+
+[50] 6123c1aca4
+{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nParece que foi\nencontrado no Nv. {STRVAR_1 52, 3, 0}.
+
+[51] 378a58e3b9
+{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nChegou no Nv. {STRVAR_1 52, 3, 0}.
+
+[52] 2810a55eec
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo obtido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo chocou.
+
+[53] 27e5689b47
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo obtido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo parece ter chocado.
+
+[54] c479ef1065
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo recebido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo chocou.
+
+[55] ff56e185d5
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo recebido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo parece ter chocado.
+
+[56] 365aa02537
+{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nEncontro do destino\nno Nv. {STRVAR_1 52, 3, 0}.
+
+[57] 824d967740
+{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nParece ter sido um\nencontro do destino,\nno Nv. {STRVAR_1 52, 3, 0}.
+
+[58] df4e47afdc
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo obtido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo chocou.\nEncontro do destino.
+
+[59] a8e7d2b889
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo obtido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo parece ter chocado.\nEncontro do destino.
+
+[60] 85c735e1c2
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo chegou.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo chocou.\nEncontro do destino.
+
+[61] a706081643
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo chegou.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo parece ter chocado.\nEncontro do destino.
+
+[62] df4e47afdc
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo obtido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo chocou.\nEncontro do destino.
+
+[63] a8e7d2b889
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}\nOvo obtido.\n{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nO Ovo parece ter chocado.\nEncontro do destino.
+
+[64] 378a58e3b9
+{STRVAR_1 51, 2, 0} de {STRVAR_34 16, 1, 0} de 20{STRVAR_1 51, 0, 0}\n{COLOR 2}{STRVAR_1 4, 4, 0}{COLOR 0}\nChegou no Nv. {STRVAR_1 52, 3, 0}.
+
+[65] d78d771de4
+Gosta de comida {COLOR 2}picante{COLOR 0}.
+
+[66] 4d807f4c23
+Gosta de comida {COLOR 2}seca{COLOR 0}.
+
+[67] 60771d517f
+Gosta de comida {COLOR 2}doce{COLOR 0}.
+
+[68] ea47a8f8d3
+Gosta de comida {COLOR 2}amarga{COLOR 0}.
+
+[69] 209bbc5f10
+Gosta de comida {COLOR 2}azeda{COLOR 0}.
+
+[70] 0e16f837be
+Come de tudo, feliz.
+
+[71] 71a37ccc45
+Adora comer.
+
+[72] 22b0832517
+Cochila bastante.
+
+[73] 1b397dc901
+Vive derrubando coisas.
+
+[74] 247b997aba
+Bagunça tudo.
+
+[75] eaea874d3d
+Gosta de relaxar.
+
+[76] 84e92a7509
+Orgulhoso da sua força.
+
+[77] 706872ef8b
+Gosta de se debater.
+
+[78] fc255a7547
+Um pouco esquentado.
+
+[79] 05cea9e730
+Gosta de lutar.
+
+[80] 1d0277480d
+Esquentado.
+
+[81] 53775bab87
+Corpo robusto.
+
+[82] 955f792a26
+Aguenta bem os golpes.
+
+[83] c17b1b6865
+Muito persistente.
+
+[84] 0f47022ec8
+Tem boa resistência.
+
+[85] b97a08295c
+Tem perseverança.
+
+[86] 960ef6643f
+Gosta de correr.
+
+[87] 8b6337f98a
+Atento aos sons.
+
+[88] e64805ad9f
+Impetuoso e bobo.
+
+[89] 808ecafe59
+Meio palhaço.
+
+[90] 23e7eff212
+Foge rápido.
+
+[91] 8c05472b66
+Muito curioso.
+
+[92] 8181c8d5fa
+Travesso.
+
+[93] 9398c090e5
+Muito astuto.
+
+[94] 840994425f
+Vive pensando longe.
+
+[95] 6c936dc65a
+Muito exigente.
+
+[96] 22d7c7ff3b
+Tem força de vontade.
+
+[97] 49ce04969a
+Um pouco vaidoso.
+
+[98] 523562dd7a
+Muito desafiador.
+
+[99] ea57fc3ee4
+Odeia perder.
+
+[100] b4f33533b9
+Um pouco teimoso.
+
+[101] 31976b3c9b
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\nMisterioso Ovo de\nPokémon recebido de\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}.\n
+
+[102] 67be1c20cb
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\nMisterioso Ovo de\nPokémon obtido em\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}.\n
+
+[103] 711e066c63
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\nOvo de Pokémon muito\nmisterioso obtido em\n{COLOR 1}{STRVAR_1 4, 8, 0}{COLOR 0}.\n
+
+[104] d2ccd4beb2
+{STRVAR_1 51, 7, 0} de {STRVAR_34 16, 6, 0} de 20{STRVAR_1 51, 5, 0}\nOvo de Pokémon muito\nmisterioso, vindo de\n{COLOR 2}{STRVAR_1 4, 8, 0}{COLOR 0}.\n
+
+[105] 8754efa5a0
+“De Olho no Ovo”\nDá para ouvir sons\nvindo lá de dentro!\nVai chocar logo!
+
+[106] 38812700b3
+“De Olho no Ovo”\nParece se mexer de vez\nem quando. Deve estar\nquase chocando.
+
+[107] 5c82e8a66f
+“De Olho no Ovo”\nO que vai sair daí?\nParece que ainda falta\num pouco para chocar.
+
+[108] 1af1e9b1e8
+“De Olho no Ovo”\nParece que este Ovo\nainda vai demorar\nmuito para chocar.
+
+[109] d08a4929f7 largura=88
+ATRIBUTOS
+
+[110] 5200bdfc01 largura=16
+PS
+
+[111] 1b81f28b5a largura=48
+Ataque
+
+[112] 3c284a10d0 largura=48
+Defesa
+
+[113] 78b334d14e largura=48
+Atq.Esp.
+
+[114] 3deef1bb74 largura=48
+Def.Esp.
+
+[115] 2d2cb022bc largura=48
+Veloc.
+
+[116] 4680d6e66c largura=56
+Habilidade
+
+[128] 0e54668249 largura=88
+GOLPES
+
+[146] 22474a3d1a largura=40
+{ALN_CENTER}Voltar
+
+[147] c2b6b521a7 largura=48
+PODER
+
+[148] 3d61db27cf largura=64
+PRECISÃO
+
+[149] 762258cf78 largura=48
+CATEG.
+
+[152] b02cbd93fe largura=48
+TROCAR
+
+[156] b1158bfc63 largura=120
+Golpes de MO não\npodem ser esquecidos.
+
+[157] aa3411cdbe largura=88
+DESEMPENHO
+
+[179] b2f7afacb5 largura=88
+FITAS
+
+[182] 1825f9b12a largura=96
+Nº de Fitas:
+
+[187] 2d2cb022bc largura=80
+Velocidade
+
+[188] 7548ab52c3 largura=80
+Potência
+
+[189] ec9f630c86 largura=80
+Técnica
+
+[190] b82236115c largura=80
+Fôlego
+
+[191] 1eba140fdd largura=80
+Salto
+
+[192] fcab400efc largura=88
+Folha Brilhante
+
+[193] 7ed2fc988a largura=56
+{ALN_CENTER}Esquecer!
+
+[194] e32fa5cf45 largura=56
+{ALN_CENTER}Trocar

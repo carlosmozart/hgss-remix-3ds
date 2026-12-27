@@ -1,0 +1,31 @@
+#! nomes dialogo tela=54
+[0] Earl, eu sou! Maravilhosos são os Pokémon, sim!|Ensinar eu vou você a treinar melhor!|O que você quer saber? Vencer batalhas você quer?
+[1] Bom! Ensinar, eu vou! Na batalha, Pokémon no topo da lista, o que anda com você, sai primeiro!|Mudar a ordem da lista, a batalha facilitar pode!|Mais de mim você quer ouvir?
+[2] Então, saber como criar bem os Pokémon você quer?
+[3] Ótimo! Ensinar, eu vou! Se na batalha o Pokémon entra, mesmo por pouco tempo, Pontos de Exp. ele ganha.|Pokémon fraco na frente ponha, e na batalha troque rápido!|Assim, Pokémon fraco muito forte fica! Mais de mim você quer ouvir?
+[4] Então, saber como batalhar bem você quer?
+[5] Ótimo! Ensinar, eu vou! Pokémon têm pontos bons e ruins, porque muitos tipos há.|Pokémon de nível alto nem sempre vence, se ruim o tipo é.|Pokémon de tipo bom contra o inimigo, você escolhe. Batalha esperta, isso é!
+[6] Oh! Que inteligência você tem! Mais nada a ensinar eu tenho!|Com carinho os Pokémon tratar você deve!
+[7] Estou anotando a aula do professor.|É melhor copiar o que está na lousa também.
+[8] Troquei meu melhor Pokémon com o garoto do meu lado.
+[9] Hein? O Pokémon que acabei de receber está segurando alguma coisa!
+[10] ...Algumas Frutas recuperam a saúde de um Pokémon.|Os Pokémon podem segurar muitos outros itens...|Como é difícil tomar notas...
+[11] Os Pokémon têm uma coisa chamada Habilidade!|Parece que cada espécie tem as suas próprias Habilidades.|Dizem que elas são bem úteis nas batalhas!
+[12] A lousa explica as mudanças de status dos Pokémon nas batalhas.
+[13] Ler sobre o quê?
+[14] Envenenado, o Pokémon perde PS aos poucos.|O veneno continua depois da batalha e tira PS enquanto você anda. Para curar, use um Antídoto.
+[15] A paralisia reduz a Velocidade e pode impedir os movimentos.|Ela continua depois da batalha. Use uma Cura de Paralisia.
+[16] Dormindo, o Pokémon só usa certos golpes, como Ataque Sonâmbulo e Ronco.|Ele não acorda sozinho depois da batalha. Use um Despertar.
+[17] A queimadura tira PS aos poucos e também reduz o Ataque.|Ela continua depois da batalha. Para curar, use um Antiqueimadura.
+[18] Congelado, o Pokémon não consegue fazer nada.|Ele continua assim depois da batalha. Use um Descongelante.
+[19] É o caderno deste aluno...|“Os Pokémon são capturados com Poké Bolas. A equipe pode ter até seis.”|Continuar lendo?
+[20] “Antes de lançar uma Poké Bola, enfraqueça o alvo.”|“Um Pokémon envenenado ou queimado é mais fácil de capturar.”|Continuar lendo?
+[21] “Alguns golpes causam confusão. Um Pokémon confuso pode atacar a si mesmo.”|“Sair da batalha acaba com a confusão.”|Continuar lendo?
+[22] “Quem captura Pokémon e os usa em batalhas é chamado de Treinador Pokémon.”|“Os Treinadores devem visitar os Ginásios Pokémon e vencer outros Treinadores.”|A próxima página está... em branco!
+[23] Garoto: He, he, he... Ainda não escrevi mais nada...
+[24] ~VENENO
+[25] ~PARALISIA
+[26] ~SONO
+[27] ~QUEIMADO
+[28] ~CONGELADO
+[29] ~SAIR

@@ -1,0 +1,55 @@
+#! nomes dialogo
+
+[0] 3a3d62e8d7
+Espera aí! Para que a pressa?\r
+
+[1] 69e0693fa4
+Você é {STRVAR_1 3, 0, 0}, certo? Um cara de\nóculos estava procurando você.\rVá ver. Ele está esperando no\nPoké Mart.
+
+[2] 0e48bc5b84
+Você é {STRVAR_1 3, 0, 0}, certo? Um cara de\nóculos estava procurando você.\rVá ver. Ele está esperando no\nPoké Mart.\r
+
+[3] e1dc75d7e2
+Você já foi ao Ginásio Pokémon?\rLá você testa a sua força e a dos\nseus Pokémon.\rÉ um rito de passagem para\ntodo Treinador!
+
+[4] 5d78aa47b6
+Você já foi ao Ginásio Pokémon?\rLá você testa a sua força e a dos\nseus Pokémon.\rÉ um rito de passagem para\ntodo Treinador!\r
+
+[5] 41c7a30492
+Seus Pokémon são muito bons.\rDeve ser do treino que você deu a eles\nem Violet.\rO treino no Ginásio deve ter ajudado\nmais ainda.\rLeve isto como lembrança da Cidade\nde Violet.\rReforça os golpes do tipo Planta.\r
+
+[7] a61d3e7f97
+O que você viveu na Cidade de Violet vai\nser útil na sua viagem.
+
+[8] fbb7fcb017
+Ei, sua Bolsa está lotada.
+
+[9] fe8aec4786
+Ei, sua Bolsa está lotada.\r
+
+[10] 91c2ceebac
+GROOOAR!\rTODO MUNDO CORRE QUANDO EU RUJO! MAS\nVOCÊ VEIO ME PROCURAR!\rGOSTEI DISSO! TOME ISTO!\r
+
+[12] ed7c98f840
+GROOOAR! É RUGIDO!\rATÉ OS POKéMON FOGEM DE UM BOM RUGIDO!
+
+[13] a2002fe558
+GROOOAR! SUA BOLSA ESTÁ CHEIA!
+
+[14] cbdc5f66f2
+Que tal esta Cauda de SLOWPOKE,\ngostosa e nutritiva?\rPara você, agora, só $1.000.000!\nVocê vai querer!{YESNO 0}
+
+[15] 0c746f8094
+Tsc! Achei que a molecada de hoje\ntivesse grana…
+
+[16] 2d524db697
+Não quer? Então cai fora. Xô!
+
+[17] a02e1a8bc0
+Rota 32\nAzalea ao sul
+
+[18] 0db90049ff
+Ruínas de Alph\nEntrada Leste
+
+[19] 2bd0ca273f
+Caverna Union à frente

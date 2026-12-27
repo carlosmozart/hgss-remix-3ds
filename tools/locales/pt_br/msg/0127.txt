@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 3dfd46ab98
+Opa! Que susto você me deu!\rEu estava de Óculos Pretos e nem\nnotei você.\rO que eu estou fazendo aqui?\rEi, não se preocupe com isso. Eu lhe dou\nuns Óculos Pretos e você esquece que\fme viu, tá?\r
+
+[2] 2a79b1c0fd
+Os Óculos Pretos reforçam os golpes do\ntipo Sombrio.
+
+[3] ed555fbb34
+Você não tem espaço para isto…

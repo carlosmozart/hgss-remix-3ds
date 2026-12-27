@@ -1,0 +1,28 @@
+[0] Alô, {P}? Descobrimos algo sobre o Ovo!|Meu assistente está no Centro Pokémon da Cidade de Violet. Pode falar com ele?
+[1] Bonjour! Treinar Pokémon você faz?|Líder de Ginásio vencer, já conseguiu?
+[2] Ooh, là là! Muito mesmo bom!
+[3] É assim? Então estudar você vai! Seguir a mim!
+[4] Aqui, professor eu sou. Bom é que você estude aqui!
+[5] Dizem que Pokémon do tipo Fantasma andam aparecendo na Torre Sprout.|Parece que os golpes do tipo Normal não têm efeito neles.
+[6] Ei, você treina Pokémon?|Se vencer o Líder do Ginásio daqui, vai estar no caminho do sucesso!
+[7] O Falkner, do Ginásio Pokémon da Cidade de Violet, é um ótimo Treinador!|Ele herdou o Ginásio do pai e está fazendo um belo trabalho.
+[8] Em alguns lugares, seu Pokémon não pode andar com você.|Por exemplo, em prédios, cavernas e onde há muita gente.|Mas é só colocá-lo em uma Poké Bola!
+[9] Violet//A Cidade dos Aromas Nostálgicos
+[10] Ginásio Pokémon de Violet//Líder: Falkner//O Elegante Mestre dos Pokémon Voadores
+[11] Torre Sprout|Viva o Caminho dos Pokémon e Deixe as Dúvidas para Trás.
+[12] Escola Pokémon|O Earl ensina tudo sobre os Pokémon!
+[13] Minha nossa... Esse Ovo só pode ser...!
+[14] Entendo... Então o Sr. Pokémon o deu ao Professor Elm, e o Professor Elm o deu a você.|Agora faz sentido...
+[15] Esse Ovo é muito importante. Peço que cuide bem dele por mim.|Posso contar com isso?
+[16] Eu confio em você.
+[17] Caco por Fruta! Caco por Fruta!|Ô, ô! Eu troco Fruta por Caco, viu?|Se me trouxer Caco, eu dou três Frutas, visse?
+[18] Caco por Fruta! Caco por Fruta!|Ô, ô! Eu troco Fruta por Caco, viu?|Se me trouxer Caco, eu dou três Frutas, visse?|Que Caco cê vai trocar por Fruta?
+[19] Tem mais Caco pra trocar por Fruta?
+[20] Ô, ô! Volte quando mudar de ideia, viu?
+[21] Eu dou o pacote de Frutas A pelo Caco Vermelho, viu?
+[22] Eu dou o pacote de Frutas B pelo Caco Azul, viu?
+[23] Eu dou o pacote de Frutas C pelo Caco Amarelo, viu?
+[24] Eu dou o pacote de Frutas D pelo Caco Verde, viu?
+[25] Cê já tem Fruta demais desse pacote.|Volte quando precisar de mais, viu?
+[26] Aqui a gente valoriza as construções antigas. Por isso, até o Poké Mart e o Centro Pokémon têm cores mais sóbrias, para combinar.
+[27] Sabia que dá para pôr marcas e anotações no Mapa do Pokégear?|Eu queria tanto um Pokégear, mas minha mãe não deixa.

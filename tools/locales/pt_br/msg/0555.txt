@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] bd064913d8
+Os Pokémon ganham experiência nas\nbatalhas e mudam de forma.
+
+[1] 825ec6b4b0
+Ouvi dizer que cada Pokémon tem a\nsua natureza, e que ela influencia os\fatributos dele!\n

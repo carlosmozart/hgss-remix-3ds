@@ -1,0 +1,50 @@
+[11] {P} não tem mais Pokémon em condições de batalhar!|A vista de {P} escureceu!
+[40] Pronto! Todos felizes e com saúde! Boa sorte e cuide-se!
+[41] Mamãe: {P}! Que bom que você voltou.|Pelo jeito, você passou por poucas e boas lá fora.|Que tal descansar um pouquinho?|... ...
+[42] Mamãe: Ah, que bom! Você e seus Pokémon estão ótimos.|Ah, é, o Professor Elm me contou uma coisa.|Ele disse que a energia de um Pokémon é medida em PS (Pontos de Saúde).|Se seus Pokémon perderem PS, dá para recuperá-los em qualquer Centro Pokémon.|E, para ir longe, é bom levar várias Poções do Poké Mart.|Quero ter orgulho de você, meu bem! Cuide-se!
+[43] Mamãe: Ah, que bom! Você e seus Pokémon estão ótimos.|Ah, é, {P}: um Pokémon desmaia se ficar sem PS.|Se o seu perder PS, volte para casa antes que ele desmaie.|Um descanso aqui recupera toda a saúde dele.|Bom, meu bem, quero ter orgulho de você! Cuide-se!
+[44] Primeiro, vamos curar todos os seus Pokémon.
+[45] Seus Pokémon estão com a saúde perfeita.
+[46] Venha a um Centro Pokémon quando os PS dos seus Pokémon baixarem.|Se for viajar para longe, é bom comprar Poções em um Poké Mart.|Boa sorte na viagem!
+[49] Nem uma beliscada...
+[50] O Pokémon escapou...
+[51] Puxou a linha cedo demais...
+[52] Você fisgou um Pokémon!
+[53] {V1, 0, 0} sobreviveu ao envenenamento. O veneno passou!
+[62] Hein?
+[63] O Ovo chocou! É {V0, 0, 0}!
+[64] Quer dar um apelido para o recém-nascido {V0, 0, 0}?
+[68] Sinto muito.|Estamos em obras no subterrâneo. A entrada está proibida.|Volte mais tarde, por favor.
+[71] Há um texto gravado atrás da Placa...|“Quando o universo foi criado, seus fragmentos viraram esta Placa.”
+[72] Há um texto gravado atrás da Placa...|“O poder dos gigantes derrotados habita esta Placa.”
+[73] Há um texto gravado atrás da Placa...|“O Ser Original libertou dois seres, do tempo e do espaço.”
+[74] Há um texto gravado atrás da Placa...|“Três seres nasceram para unir o tempo e o espaço.”
+[75] Há um texto gravado atrás da Placa...|“Dois fazem a matéria e três, o espírito, dando forma ao mundo.”
+[76] Há um texto gravado atrás da Placa...|“O Ser Original respirava sozinho antes de o universo surgir.”
+[77] Há um texto gravado atrás da Placa...|“Os poderes das Placas são divididos entre os Pokémon.”
+[78] Há um texto gravado atrás da Placa...|“Quem é digno de uma Placa tira forças da Placa que segura.”
+[85] A Flauta Celeste de {P} está fazendo um som!|Quer tocar a Flauta Celeste?
+[86] {P} tocou a Flauta Celeste.
+[87] Surgiu uma escada de luz!
+[88] A Flauta Celeste ecoou no vazio...|Parece que não adianta usá-la aqui...
+[93] Sua Bolsa está cheia.|Não dá para tirar o Orbe Platina, então você não pode entrar.
+[94] Os dados do Hall da Fama estão corrompidos.|Isso se resolve se você entrar no Hall da Fama de novo.
+[97] {P} achou uma Folha Brilhante!|{P} pôs a Folha Brilhante em {V1, 1, 0}!
+[98] {P} achou uma Folha Brilhante!|Mas {V1, 1, 0} já tem uma Folha Brilhante!
+[99] Hein? {V1, 0, 0} está...
+[100] {V1, 0, 0} mudou para a Forma Terrestre!
+[101] O número foi registrado no Pokégear!
+[103] Ei!|Pode me contar como você se sente antes de uma batalha? E quando vence ou perde? E como seria chegar ao topo?
+[104] Certo, conte como você se sente antes de batalhar!
+[105] Certo, conte como você se sente quando vence!
+[106] Certo, conte como você se sente quando perde!
+[107] Certo, conte como seria chegar ao topo!
+[108] Como é? Não vai contar? Que pena...
+[109] Valeu! Quer me contar mais alguma coisa?
+[110] Entendi! Valeu!
+[111] Entendi! Valeu! {V28, 0, 0}, hein...
+[112] ~ANTES
+[113] ~SE VENCER
+[114] ~SE PERDER
+[115] ~NO TOPO
+[116] ~NÃO CONTAR

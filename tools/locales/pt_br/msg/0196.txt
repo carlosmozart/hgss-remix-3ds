@@ -1,0 +1,71 @@
+# Menu da tela de toque e botão de ação do campo (letra dos botões).
+#! largura=72
+
+[0] f1c591588f
+POKéDEX
+
+[1] 79892c9525
+POKéMON
+
+[2] 332c000cf7
+BOLSA
+
+[4] 508156a39b
+SALVAR
+
+[5] 39dd320e8c
+OPÇÕES
+
+[6] bb1b38004d
+SAIR
+
+[8] 0e25d55e0a
+PARAR
+
+[12] c8910b26f5
+MENU
+
+[14] d568a35f83
+POKéGEAR
+
+[17] 911e4cb35f largura=64 fonte=4
+FALAR
+
+[18] d37267cb29 largura=64 fonte=4
+VER
+
+[19] f6fda10d33 largura=64 fonte=4
+CONFIRMAR
+
+[21] bb1b38004d largura=64 fonte=4
+SAIR
+
+[22] 51989c2081 largura=64 fonte=4
+PESCAR
+
+[23] 1992d5e8d5 largura=64 fonte=4
+AVANÇAR
+
+[24] 587eac1112 largura=56
+VOLTAR
+
+[25] f6fda10d33 largura=56
+CONFIRMAR
+
+[26] 5860c84587 largura=56
+SAIR
+
+[29] 5860c84587 largura=56
+SAIR
+
+[32] 9f27bdbf8c
+BOLAS
+
+[33] 427e2d40ea
+{ALN_CENTER}NV. {STRVAR_1 52, 0, 0}
+
+[34] 26bc51b8c2
+CONVERSA
+
+[35] 94b1608140
+REGISTRO

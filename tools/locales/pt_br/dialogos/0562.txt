@@ -1,0 +1,6 @@
+[0] Um Pokémon recebido em troca cresce rápido.|Mas, sem a Insígnia certa, ele pode não obedecer.
+[1] Eu coleciono Pokémon. Você tem um BELLSPROUT?|Quer trocar pelo meu ONIX?
+[2] Oba! Ganhei um BELLSPROUT! Valeu!
+[3] Hein? Isso não é um BELLSPROUT. Que decepção...
+[4] Não quer trocar? Aaah...
+[5] Oi, como vai o meu velho ONIX?

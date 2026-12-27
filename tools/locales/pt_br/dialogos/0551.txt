@@ -1,0 +1,3 @@
+[0] As Poké Bolas acabaram! Quando será que vão chegar mais?
+[1] Chegaram Poké Bolas! Agora posso capturar Pokémon!
+[2] Eu andava pelo mato alto e um Pokémon do tipo Inseto envenenou o meu!|Continuei andando, e meu Pokémon quase desmaiou.|É bom ter sempre um Antídoto.

@@ -1,0 +1,128 @@
+# PC: mensagens. A janela estreita tem 152 px; a larga, 216.
+#! largura=152 nomes
+
+[0] 0ffe289162
+Selecionou {STRVAR_1 1, 0, 0}.
+
+[2] 521f18847b
+Soltar este Pokémon?
+
+[3] c792e9b742
+Soltou {STRVAR_1 1, 0, 0}.
+
+[4] 65bb1fa7f4
+Tchau, {STRVAR_1 1, 0, 0}!
+
+[5] 48f4373fc1
+Sua equipe está cheia!
+
+[6] 12c11b0aed
+É o seu último Pokémon!
+
+[7] 8d4f6ef55f
+O que quer fazer?
+
+[10] 32ef8a24b0
+Escolha o fundo.
+
+[11] 69a4226b5d
+Sair das Caixas?
+
+[12] fdd24c3218
+Continuar nas Caixas?
+
+[13] f4275a276e
+A Caixa está cheia.
+
+[14] 7e29de8687
+A Bolsa está cheia.
+
+[15] 25cf6a4155
+Pegou {STRVAR_1 8, 0, 0}
+
+[16] aaa9dc2981
+Agora segura {STRVAR_1 8, 0, 0}
+
+[18] 39182b81f9
+Qual você escolhe?
+
+[19] f044c5e624
+Depositar onde?
+
+[23] fb06a00fbe
+Pegar {STRVAR_1 8, 0, 0}?
+
+[24] e16f463281
+Não dá para tirar Cartas.
+
+[26] 2d691520b4
+Guardar {STRVAR_1 8, 0, 0}?
+
+[27] 1d4e37299a largura=216
+Guardou {STRVAR_1 8, 0, 0} na Bolsa.
+
+[29] 590b2c259f largura=216
+Tire a Cápsula da Bola antes.
+
+[30] 8c51b7611e
+Tire a Carta antes.
+
+[31] fd22fe2b01
+Não dá para soltar um Ovo.
+
+[32] af9101f60a
+{STRVAR_1 1, 0, 0} voltou!
+
+[33] 0ec55c45fd largura=216
+Será que ficou com saudade?
+
+[34] 46aa3e3d8c
+Ovos não seguram itens.
+
+[35] ec00b0952c
+Toque na marca!
+
+[36] a3771fb050
+Ponha na Caixa!
+
+[37] 365755f985 largura=216
+Dá para pôr na sua equipe!
+
+[38] 68deda7556
+Esta Caixa está cheia!
+
+[39] 88eb261383
+Sua equipe está cheia!
+
+[50] 248f1c86ef
+Depositar Pokémon
+
+[51] 202e1a4e47
+Retirar Pokémon
+
+[52] e4b77d109b
+Mover Pokémon
+
+[53] 522fba6ccf
+Mover Itens
+
+[54] 2af30a6fc6
+Não dá para mover Cartas!
+
+[55] e679718a23 largura=216
+Não dá para segurar {STRVAR_1 8, 0, 0}!
+
+[56] 896d27c03d
+Está com uma Carta!
+
+[57] f576c3517d
+Está com uma Cápsula!
+
+[58] fd36330e27 largura=216
+Você ficou sem Pokémon para lutar!
+
+[59] 2af30a6fc6
+Não dá para mover Cartas!
+
+[60] ce8caf097b largura=216
+Dá para um Pokémon segurar este item.

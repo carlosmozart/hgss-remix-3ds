@@ -1,0 +1,38 @@
+# Meses abreviados, usados nas datas do resumo do Pokémon.
+#! largura=40 unicos
+
+[0] fa892a35b7
+jan.
+
+[1] de1ebd0f73
+fev.
+
+[2] 61f19c2fee
+mar.
+
+[3] 8aec99f524
+abr.
+
+[4] c94f479833
+maio
+
+[5] 99de6a2803
+jun.
+
+[6] 3620eb2f6a
+jul.
+
+[7] e1b26b674f
+ago.
+
+[8] f198e921f0
+set.
+
+[9] fb769c2f3a
+out.
+
+[10] b04658d444
+nov.
+
+[11] 8d78242ac4
+dez.

@@ -1,0 +1,2 @@
+# HGSS Remix 9580: encontros otimizados (opcao early_johto) e pedras em Goldenrod (docs/ENCONTROS.md).
+step remix-9580 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9580_remix_encontros.py' && bash rebuild_game_object.sh src/map_events.c map_events.o none && bash rebuild_game_object.sh src/scrcmd_mart.c scrcmd_mart.o none && bash rebuild_game_object.sh src/field/field_control.c field__field_control.o 1 && bash rebuild_game_object.sh src/application/pokedex/ov18_021E5C40.c application__pokedex__ov18_021E5C40.o 18"

@@ -1,0 +1,23 @@
+# referência baixada por tools/baixar_base.py
+/charmap.txt
+/files/
+/include/
+/src/
+
+# contêm dados da ROM ou são gerados: nunca enviar
+*.nds
+*.srl
+*.narc
+*.sav
+*.sav.*
+*.dsv
+*.3dsx
+*.cia
+*.cxi
+*.elf
+*.bin
+/soulsilver3ds/
+
+__pycache__/
+*.pyc
+.claude/

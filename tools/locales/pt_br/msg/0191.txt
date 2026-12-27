@@ -1,0 +1,179 @@
+# Menus de escolha: por enquanto, o PC, a loja e os botões comuns (sim, não, sair, voltar).
+#! largura=88 nomes
+
+[5] bb1b38004d
+SAIR
+
+[11] 9c9cf99982
+INFORMAÇÕES
+
+[12] bb1b38004d
+SAIR
+
+[13] bb1b38004d
+SAIR
+
+[16] de60df8f1b
+Andar atual
+
+[23] 91e044d0ff
+TROCAR
+
+[24] 1507c40f04
+VOLTAR
+
+[40] f6fda10d33
+CONFIRMAR
+
+[41] 9077aa00ab
+REGRAS
+
+[42] 8fff039853
+SIM
+
+[43] a0509b7780
+NÃO
+
+[44] bb1b38004d
+SAIR
+
+[45] 1507c40f04
+VOLTAR
+
+[46] 58764ede98
+{ALN_CENTER}SIM
+
+[47] 2d1004c795
+{ALN_CENTER}NÃO
+
+[52] ce9e1aaf32
+BATALHAR
+
+[61] 3e4b103c56
+PC DE ALGUÉM
+
+[62] aa624501f5
+PC DO BILL
+
+[63] 4d5e6f2d4e
+PC DE {STRVAR_1 3, 0, 0}
+
+[64] 32065dbe94
+HALL DA FAMA
+
+[65] 05ccf0a0b6
+ÁLBUM DE FOTOS
+
+[66] 9c9b6b4007
+DESLIGAR
+
+[67] c849bfc69c
+DEPOSITAR\nPOKéMON
+
+[68] f70637a455
+RETIRAR\nPOKéMON
+
+[69] 28a0300dd8
+MOVER\nPOKéMON
+
+[70] 5a36ed3e07
+MOVER\nITENS
+
+[72] 6a4946d8dc
+ATÉ LOGO!
+
+[73] 172e168c47
+CARTAS
+
+[74] da5a772876
+CÁPSULAS
+
+[75] 191e15a0e7
+SAIR
+
+[76] 64696f3e54 largura=216
+Guarde os Pokémon da equipe nas\nCaixas do sistema.
+
+[77] e80f44ffd5 largura=216
+Leve os Pokémon das Caixas para\na sua equipe.
+
+[78] ef5c62b873 largura=216
+Organize os Pokémon das Caixas\ne da sua equipe.
+
+[79] 00bb6d524b largura=216
+Organize os itens dos Pokémon das\nCaixas e da sua equipe.
+
+[81] c50137a2d2 largura=216
+Sair do Sistema de\nArmazenamento de Pokémon.
+
+[82] 5ef3a0a265 largura=216
+Dá para guardar até 20 Cartas.
+
+[83] 86f88e3181 largura=216
+Monte ou edite Cápsulas para\nenfeitar as Poké Bolas.
+
+[84] 01c526dccd largura=216
+Sair do seu PC.
+
+[85] 490b993b3f largura=216
+Veja as fotos que você tirou\nna sua aventura.
+
+[94] 1507c40f04
+VOLTAR
+
+[126] bb1b38004d
+SAIR
+
+[129] db82d3a3e9
+NÃO, OBRIGADO
+
+[132] bb1b38004d
+SAIR
+
+[138] 1507c40f04
+VOLTAR
+
+[145] bb1b38004d
+SAIR
+
+[201] bb1b38004d
+SAIR
+
+[212] db82d3a3e9
+NÃO, OBRIGADO
+
+[217] bb1b38004d
+SAIR
+
+[321] 6bb45f3794
+COMPRAR
+
+[322] 264137beb1
+VENDER
+
+[323] 6a4946d8dc
+ATÉ LOGO!
+
+[328] 6bb45f3794
+COMPRAR
+
+[330] e486dd5ff9
+VALOR GUARDADO
+
+[331] 55b51b70e2
+VALOR NA MÃO
+
+[439] bb1b38004d
+SAIR
+
+[440] 1507c40f04
+VOLTAR
+
+[450] bb1b38004d
+SAIR
+
+[462] bb1b38004d
+SAIR
+
+[469] bb1b38004d
+SAIR

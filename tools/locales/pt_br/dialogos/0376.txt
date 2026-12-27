@@ -1,0 +1,3 @@
+[0] Quase todos que vêm à minha casa estão atrás da casa do Sr. Pokémon. Mas você queria mesmo vir à minha, não é?|Que gentileza! Você tem... alguma Bolota? As árvores de Bolotas dão uma por dia. Eu também tenho uma dessas árvores!|As Bolotas são incríveis. Dá para fazer Poké Bolas e outras coisas.|São muito úteis.|Acho que é o destino. Fiquei tão feliz que vou lhe dar isto!
+[2] Com essa Caixa de Bolotas, dá para levar um montão delas. Você vai juntar uma bela coleção de Bolotas!
+[3] Ei, você que coleciona Bolotas!|Já notou que a cor da Bolota muda de árvore para árvore?|Tente se lembrar da cor que cada árvore dá!

@@ -1,0 +1,115 @@
+#! nomes dialogo
+
+[0] 3b244fb07d
+Uau, seu Pokégear é demais!
+
+[1] f746891590
+Espera aí, {STRVAR_1 3, 0, 0}!
+
+[2] f746891590
+Espera aí, {STRVAR_1 3, 0, 0}!
+
+[3] 595f3047a3
+O que você pensa que está fazendo?\r
+
+[4] a0d0cefe17
+É perigoso sair sem um Pokémon!\rPokémon selvagens pulam do mato no\ncaminho até a próxima cidade.
+
+[5] 3e569cdf06
+Oh! Seu Pokémon é uma gracinha! Queria\nter um também!
+
+[6] db8e02900e
+Oi, {STRVAR_1 3, 0, 0}! Já vai sair de novo?\rAvise sua mãe antes de ir.
+
+[7] db8e02900e
+Oi, {STRVAR_1 3, 0, 0}! Já vai sair de novo?\rAvise sua mãe antes de ir.
+
+[8] 0e34a6852f
+Ligue para sua mãe pelo Pokégear e\nconte como você está.
+
+[9] 5aa4acbb35
+Gostei da sua Bolsa!
+
+[10] aab8155c95
+Espera um pouquinho!\r
+
+[11] 901199ddff
+Você deixou o Pokégear em casa?\rÉ melhor perguntar à sua mãe.
+
+[12] 7c5ea128ae
+E aí, {STRVAR_1 3, 0, 0}!\rOuvi dizer que o Professor Elm\ndescobriu uns Pokémon novos.
+
+[13] 0058430f66
+…\rEntão este é o famoso Laboratório\nPokémon do Elm…\r
+
+[14] 8a92fcadc5
+…Tá olhando o quê?\r
+
+[15] a3dc1f622e
+Lyra: {STRVAR_1 3, 0, 0}!\rEntão você escolheu… {STRVAR_1 0, 1, 0}!\rQue Pokémon fofo!\rSe andar com você, ele vai pegar\nmais amizade.\rDe vez em quando, vire para trás e fale\ncom ele.\rAh, é mesmo! Por que não mostra ele\npara sua mãe? Até mais!\r
+
+[16] a8dc818884
+Ethan: {STRVAR_1 3, 0, 0}!\rEntão você escolheu… {STRVAR_1 0, 1, 0}!\rQue Pokémon fofo!\rSe andar com você, ele vai pegar\nmais amizade.\rDe vez em quando, vire para trás e fale\ncom ele.\rAh, é mesmo! Por que não mostra ele\npara sua mãe? Até mais!\r
+
+[17] 921346c870
+Professor Elm: Espere um segundo!\r
+
+[18] 9c6ae62a13
+Eu quase ia me esquecendo… Aqui, este é\no meu número.\r
+
+[19] 4c2ce117ea
+{STRVAR_1 3, 0, 0} registrou o Professor Elm\nno Pokégear!
+
+[20] b738ac6661
+Professor Elm: Se acontecer alguma\ncoisa, eu ligo.\r
+
+[21] 8db49c8a1e
+{STRVAR_1 1, 0, 0}! Aonde você vai?\r
+
+[22] df018a4bfb
+O Professor Elm está esperando você.\nEle disse que tem uma coisa para\flhe dar.\r
+
+[23] dcc247dd44
+Não me ouviu dizer que o Professor Elm\nestá esperando você?\r
+
+[24] 0c7b0f6ecc
+Assim eu fico chateada!\r
+
+[25] 698861b3a1
+Lyra: O que será que uma Moça de\nQuimono quer com você…?
+
+[26] de2c0656a8
+Ethan: O que será que uma Moça de\nQuimono quer com você…?
+
+[27] 15ad3f2f51
+Lyra: Oi, {STRVAR_1 3, 0, 0}!\r
+
+[28] 9000849743
+Ethan: E aí, {STRVAR_1 3, 0, 0}!\r
+
+[29] 7162084dff
+Aonde você pensa que vai, {STRVAR_1 3, 0, 0}?\r
+
+[30] 7162084dff
+Aonde você pensa que vai, {STRVAR_1 3, 0, 0}?\r
+
+[31] 72337b4648
+Lyra: Hmm… Acho que meu Pokémon anda\nengordando um pouco…
+
+[32] 2b3ec1167d
+Ethan: Hmm… Acho que meu Pokémon anda\nengordando um pouco…
+
+[33] 3b8502c72e
+MARILL: Murfu.\r
+
+[34] 46c5d251d2
+New Bark\nVentos de um Novo Começo
+
+[35] 40f85e2e6b
+Casa de {STRVAR_1 3, 0, 0}
+
+[36] 5cb82c522d
+Laboratório Pokémon do Elm
+
+[37] 40f85e2e6b
+Casa de {STRVAR_1 3, 0, 0}

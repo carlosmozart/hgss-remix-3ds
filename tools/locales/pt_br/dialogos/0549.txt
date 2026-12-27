@@ -1,0 +1,19 @@
+[0] Lyra: {P}!|O Professor Elm estava procurando você. Já passou no laboratório dele?
+[1] =0 Lyra:>Ethan:
+[2] Lyra: Meu MARILL é muito fofo... Mas {V0, 1, 0} também é uma graça, {P}!
+[3] Ethan: Meu MARILL é muito legal... Mas {V0, 1, 0} também é bem maneiro, {P}!
+[4] MARILL: Cururuuum.
+[5] Lyra: Não é curioso como sair com um Pokémon deixa tudo bem mais divertido?|{P}! Vá a vários lugares e fale com seus Pokémon!|Aposto que você vai descobrir muita coisa sobre eles!
+[6] =5 Lyra:>Ethan:
+[7] Lyra: Oi, {P}! Como vão seus Pokémon? Não se esqueça de falar com...|O que é isso? Seu Pokémon está segurando uma folha...|Será uma Folha Brilhante? Diz a lenda que só um Pokémon com um laço muito forte com as pessoas acha uma folha dessas...|Antigamente, quem juntava cinco delas fazia uma linda coroa...|Uau! Eu sabia que você ia conseguir, {P}! Me mostre quando achar outra!
+[8] =7 Lyra:>Ethan:
+[9] Lyra: Oi, {P}! Como vai o Pokémon que anda com você?|Fale com ele de vez em quando durante a caminhada, para a amizade crescer!|... Oh!|Você achou uma Folha Brilhante! Deixa eu ver!|Rá! O total de folhas é...|{V50, 1, 0}!|É isso aí! Continue assim. O que falta para a coroa: {V50, 2, 0}!
+[10] =9 Lyra:>Ethan:
+[11] Lyra: Oi, {P}! Como vai o Pokémon que anda com você?|Fale com ele de vez em quando durante a caminhada, para a amizade crescer!|...|Rá! Você já juntou cinco Folhas Brilhantes!|Deixa eu fazer uma coroa com elas! E tem mais... Leve isto também!
+[12] =11 Lyra:>Ethan:
+[13] Lyra: Cuide dessa amizade com os Pokémon por muitos e muitos anos!
+[14] =13 Lyra:>Ethan:
+[15] Lyra: Oi, {P}! Como vai o seu Pokémon?|Fale com ele de vez em quando durante a caminhada, para a amizade crescer!|...|Ah, entendi. Você veio ver o prêmio com {V1, 1, 0}?
+[16] =15 Lyra:>Ethan:
+[17] É um Wii!|O Wii também é um sucesso em Johto!
+[18] Não se mexe no PC dos outros!

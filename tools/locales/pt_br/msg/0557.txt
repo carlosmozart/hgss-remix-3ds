@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] fdd21ba540
+Um Pokémon recém-capturado pode\nser fraco.\rMas, com o tempo, ele fica forte.\rO importante é tratar os Pokémon\ncom amor.
+
+[1] 1703fd85e0
+Os Pokémon podem segurar itens, como\nPoção ou Antídoto.\rMas parece que eles não sabem usar os\nitens feitos pelas pessoas.
+
+[2] f70b845ff2
+Há quanto tempo, {STRVAR_1 3, 0, 0}!\nEu estava esperando você. Isto é do\fProfessor Elm.\rÉ que… queremos que você cuide de\num Ovo!{YESNO 0}
+
+[3] f70b845ff2
+Há quanto tempo, {STRVAR_1 3, 0, 0}!\nEu estava esperando você. Isto é do\fProfessor Elm.\rÉ que… queremos que você cuide de\num Ovo!{YESNO 0}
+
+[4] 3c09a41c45
+{STRVAR_1 3, 0, 0} recebeu o Ovo\ndo assistente!
+
+[5] ab36767c00
+Depois que você saiu, o Professor Elm\nrecebeu uma ligação. Não faço ideia do\fque falaram.\rMas, um tempo depois, ele gritou de\nrepente: “Não consigo pensar em\fninguém melhor do que {STRVAR_1 3, 0, 0}!”\rAí insistiu para que eu lhe entregasse\neste Ovo.\rFoi por isso que vim até aqui.\rParece que o Pokémon só vai nascer se\no Ovo ficar na sua equipe.\rTambém foi por isso que escolhemos\nvocê, {STRVAR_1 3, 0, 0}.\rCuide bem dele, por favor!\r
+
+[6] 4eae9e349d
+Depois que você saiu, o Professor Elm\nrecebeu uma ligação. Não faço ideia do\fque falaram.\rUm tempo depois, ele gritou de repente:\n“Não consigo pensar em ninguém melhor\fdo que {STRVAR_1 3, 0, 0}!”\rAí insistiu para que eu lhe entregasse\neste Ovo.\rFoi por isso que vim até aqui.\rParece que o Pokémon só vai nascer se\no Ovo ficar na sua equipe.\rTambém foi por isso que escolhemos\nvocê, {STRVAR_1 3, 0, 0}.\rCuide bem dele, por favor!\r
+
+[7] 60446f371b
+Sua equipe está completa. Ainda não dá\npara levar o Ovo. Espero você aqui.
+
+[8] 25381b261d
+O quê? Nunca imaginei que você diria\nnão! Só pode ser brincadeira, né?\rO Professor Elm quer muito que você\ncuide dele…\n\n
+
+[9] 8fa58c4d65
+{STRVAR_1 3, 0, 0}, você aceita este Ovo?{YESNO 0}
+
+[10] 8fa58c4d65
+{STRVAR_1 3, 0, 0}, você aceita este Ovo?{YESNO 0}

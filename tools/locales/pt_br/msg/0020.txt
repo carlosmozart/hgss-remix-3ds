@@ -1,0 +1,25 @@
+#! nomes dialogo
+
+[0] fcee349afe
+Está cheia de livros ilustrados\nsobre Pokémon.
+
+[1] a09e94c0ea
+Será que estes livros são para os\nPokémon lerem?
+
+[2] f011b8f5c1
+Está lotada de livros e álbuns de fotos\nde Pokémon.
+
+[3] e15b392ebf
+Revistas de Pokémon!\rAmigo Pokémon… Manual Pokémon…\nPokémon Fofinhos…
+
+[4] cdfd58355e
+A lixeira está vazia.
+
+[5] d404341fd3
+As prateleiras estão cheias de\nprodutos coloridos de Pokémon.
+
+[6] 6652d4a3b0
+Há um montão de coisas práticas. Tudo\nparece útil.
+
+[7] ffad6ce0dc
+As prateleiras transbordam de\nprodutos de Pokémon de todo tipo.

@@ -1,0 +1,709 @@
+# Lugares. Cidades só com o nome próprio; a parte genérica se traduz.
+# O nome mais largo em inglês tem 94 px; 96 cabe na placa, no resumo e no mapa.
+# FieldDrawMapNameInfo_Create guarda no máximo 21 letras.
+#! largura=96 letras=21
+
+[0] e2deaccc59
+Zona Misteriosa
+
+[1] 437200d207
+Twinleaf
+
+[2] 8c9447a75b
+Sandgem
+
+[3] 77c2db99cf
+Floaroma
+
+[4] 9f6f3614a8
+Solaceon
+
+[5] c68b77aa76
+Celestic
+
+[6] 7932e9cf2e
+Jubilife
+
+[7] 7b40f77b4d
+Canalave
+
+[8] 6fbb00b7cc
+Oreburgh
+
+[9] f6b5cef918
+Eterna
+
+[10] 53d2be3266
+Hearthome
+
+[11] 06f20d3fc1
+Pastoria
+
+[12] 09fce2a4d3
+Veilstone
+
+[13] 12ca08e1f5
+Sunyshore
+
+[14] 64187bf1ab
+Snowpoint
+
+[15] 0d4232b45b
+Liga Pokémon
+
+[16] 381b810235
+Rota 201
+
+[17] 59866ee9c3
+Rota 202
+
+[18] 1ec4709f74
+Rota 203
+
+[19] db075e92fb
+Rota 204
+
+[20] 0327280984
+Rota 205
+
+[21] b4950447be
+Rota 206
+
+[22] 1a1ec9662f
+Rota 207
+
+[23] 1a49eca020
+Rota 208
+
+[24] 1263757f7a
+Rota 209
+
+[25] 9eb0dd04e5
+Rota 210
+
+[26] e3ca2002b8
+Rota 211
+
+[27] 8d69ba4970
+Rota 212
+
+[28] f4f19e1105
+Rota 213
+
+[29] 6792f7bc13
+Rota 214
+
+[30] 3173206b5a
+Rota 215
+
+[31] 68a5b183e6
+Rota 216
+
+[32] af35a67188
+Rota 217
+
+[33] 19fc4ed868
+Rota 218
+
+[34] 0bb9b09fb5
+Rota 219
+
+[35] 67e841185c
+Rota 220
+
+[36] fe32068c21
+Rota 221
+
+[37] d7b6c8b184
+Rota 222
+
+[38] e8c7e59b0f
+Rota 223
+
+[39] 79b3462836
+Rota 224
+
+[40] b3c9c90936
+Rota 225
+
+[41] 0bac9a3fe7
+Rota 226
+
+[42] 62c8353785
+Rota 227
+
+[43] 69b5fbff67
+Rota 228
+
+[44] efcd8ea423
+Rota 229
+
+[45] 20485fe0e5
+Rota 230
+
+[46] 324f61bcfd
+Mina Oreburgh
+
+[47] 2d15a56a81
+Usina Eólica
+
+[48] cf8a751689
+Floresta Eterna
+
+[49] a3c833c596
+Fundição Fuego
+
+[50] d6d5498bb0
+Monte Coronet
+
+[51] ff39534a79
+Pilar da Lança
+
+[52] 6e80087905
+Grande Pântano
+
+[53] 9f95dfb901
+Ruínas Solaceon
+
+[54] 36d127d238
+Estrada Vitória
+
+[55] b0a09a842c
+Pal Park
+
+[56] 0983a22563
+Praça Amity
+
+[57] 924e3d6272
+Trilha Arrasada
+
+[58] 5306eddcf1
+Campo Floaroma
+
+[59] 13659cd4e6
+Portão Oreburgh
+
+[60] f8de151741
+Ilha Lua Cheia
+
+[61] 12591306d0
+Fonte do Adeus
+
+[62] 9901efc8d2
+Caverna Retorno
+
+[63] 4febacb54e
+Paraíso Floral
+
+[64] 01f2ca7d9f
+Templo Snowpoint
+
+[65] 73238daf40
+Caverna Perdida
+
+[66] 703251af2b
+Cav. Man. Ruínas
+
+[67] 82ff4daada
+Túnel do Maníaco
+
+[68] ec73d492fc
+Jardim Troféu
+
+[69] 55290cb99a
+Ilha de Ferro
+
+[70] fd557067ed
+Velho Château
+
+[71] d9bd2fb3fc
+QG Galáctico
+
+[72] 1b9865ea6b
+Margem Verity
+
+[73] a3b42f659a
+Margem Valor
+
+[74] e905b8e8d3
+Margem Acuity
+
+[75] a44bade6de
+Trilha da Fonte
+
+[76] 7b2d997fe1
+Lago Verity
+
+[77] adb4353b2a
+Lago Valor
+
+[78] 92818545ef
+Lago Acuity
+
+[79] f2c408b84c
+Ilha Lua Nova
+
+[80] 072fca18cf
+Torre Batalha
+
+[81] 6bd6d3bd96
+Área de Luta
+
+[82] abf81158ee
+Área Sobreviv.
+
+[83] e2fc8285e7
+Área do Resort
+
+[84] 254293531e
+Montanha Stark
+
+[85] f8d9e9a0ae
+Trilha do Mar
+
+[86] c6ad4b1b9b
+Salão da Origem
+
+[87] c7364691ee
+Caverna Verity
+
+[88] f5f1a3ec02
+Caverna Valor
+
+[89] 5cb8264962
+Caverna Acuity
+
+[90] 3eed97d341
+TV Jubilife
+
+[91] e17c45ec28
+Cia. Pokétch
+
+[92] 535f9bbd4d
+GTS
+
+[93] 14f243881a
+Esc. Treinadores
+
+[94] 0043a80c65
+Museu Mineração
+
+[95] a6ceceb13c
+Floricultura
+
+[96] 35a3e96dc8
+Bicicletaria
+
+[97] 1a294f3f82
+Salão Concursos
+
+[98] 78d2869fd6
+Casa do Poffin
+
+[99] 0da0d31605
+Prédio Exterior
+
+[100] 751b4cf5d9
+Creche Pokémon
+
+[101] feecb95750
+Loja Veilstone
+
+[102] 75e073200c
+Salão de Jogos
+
+[103] d30222664c
+Biblio. Canalave
+
+[104] 97ec0dd028
+Farol da Vista
+
+[105] c2fd4d082f
+Feira Sunyshore
+
+[106] d179f193ea
+Mansão Pokémon
+
+[107] d691fb82ed
+Casa das Pegadas
+
+[108] 7d64086133
+Café
+
+[109] 6d3b468813
+Grande Lago
+
+[110] 3585d7553d
+Restaurante
+
+[111] 29b149114f
+Parque Batalha
+
+[112] b0e6208f1d
+Front. Batalha
+
+[113] 935031b2bd
+Fábrica Batalha
+
+[114] f4d17ff94a
+Castelo Batalha
+
+[115] 83d5fee64e
+Arcade Batalha
+
+[116] 053dff3055
+Palco Batalha
+
+[117] 8f3d794498
+Mundo Distorção
+
+[118] 87f3cdd398
+Terminal Global
+
+[119] 3d40474e76
+Vila
+
+[120] 19d4bd2a0b
+Arena de Luta
+
+[121] f48d2ac665
+Sala do ROTOM
+
+[122] 53372d7f20
+Prédio T.G. Etn.
+
+[123] a2cda000d8
+Ruínas de Ferro
+
+[124] 7c2d77f109
+Ruínas de Gelo
+
+[125] 6c4221b065
+Ruínas do Pico
+
+[126] c1656ce66a
+New Bark
+
+[127] 6807d2368f
+Cherrygrove
+
+[128] a95b92632f
+Violet
+
+[129] 70772ad3b0
+Azalea
+
+[130] 3eea9260ca
+Cianwood
+
+[131] 6815c93e23
+Goldenrod
+
+[132] bc095809d4
+Olivine
+
+[133] 2c8c19556c
+Ecruteak
+
+[134] e27ce82497
+Mahogany
+
+[135] 48488cca45
+Lago da Fúria
+
+[136] 2eedb65e7b
+Blackthorn
+
+[137] 0b2f317a4b
+Monte Silver
+
+[138] 798d99021d
+Pallet
+
+[139] a18f02abae
+Viridian
+
+[140] 967dbc5076
+Pewter
+
+[141] 4227f3d239
+Cerulean
+
+[142] b8f9d4a4f5
+Lavender
+
+[143] b0662f70e9
+Vermilion
+
+[144] 61753f1f5d
+Celadon
+
+[145] d9245c4df8
+Fuchsia
+
+[146] b60aa03931
+Ilha Cinnabar
+
+[147] 87ac9e6ee9
+Planalto Índigo
+
+[148] 5c7ea2af2b
+Saffron
+
+[149] ef5c80e0bb
+Rota 1
+
+[150] 65cb7744a7
+Rota 2
+
+[151] a824c282ec
+Rota 3
+
+[152] 84fe18d782
+Rota 4
+
+[153] ab2aebbbd5
+Rota 5
+
+[154] 81c6b151ee
+Rota 6
+
+[155] 58c9fbcd17
+Rota 7
+
+[156] b7a7431d23
+Rota 8
+
+[157] e36f68d0fa
+Rota 9
+
+[158] 6326ec9c08
+Rota 10
+
+[159] 8235fda6df
+Rota 11
+
+[160] b4ab2f0302
+Rota 12
+
+[161] b441a21916
+Rota 13
+
+[162] 22cd6068c2
+Rota 14
+
+[163] bdd4a869c5
+Rota 15
+
+[164] f6bc653df5
+Rota 16
+
+[165] ca24f209ae
+Rota 17
+
+[166] 16f1a3059f
+Rota 18
+
+[167] d76e307ae5
+Rota 19
+
+[168] 4b31c3a328
+Rota 20
+
+[169] 59b8b258b9
+Rota 21
+
+[170] a85f034efb
+Rota 22
+
+[171] 4c4b4d6c88
+Rota 23
+
+[172] f89ef9d24c
+Rota 24
+
+[173] c77721c0e4
+Rota 25
+
+[174] e09c573c35
+Rota 26
+
+[175] 2a214aeedc
+Rota 27
+
+[176] f080fc0e48
+Rota 28
+
+[177] 0fb4e7ea08
+Rota 29
+
+[178] 7666cc96a0
+Rota 30
+
+[179] acc49911e6
+Rota 31
+
+[180] 4a2bc0e3a9
+Rota 32
+
+[181] edcf54722b
+Rota 33
+
+[182] d1de0e1304
+Rota 34
+
+[183] 18ded1865d
+Rota 35
+
+[184] ff1098bff1
+Rota 36
+
+[185] 14cbfd9d98
+Rota 37
+
+[186] e8847d016e
+Rota 38
+
+[187] ba41aa855c
+Rota 39
+
+[188] 5b5908a876
+Rota 40
+
+[189] 03f12e8c42
+Rota 41
+
+[190] 9af45d14e9
+Rota 42
+
+[191] 9b5c7e9ef0
+Rota 43
+
+[192] ca3d3a805f
+Rota 44
+
+[193] 7a6377d9fa
+Rota 45
+
+[194] 78e395e2cb
+Rota 46
+
+[195] 0002de4ad8
+Rota 47
+
+[196] 54f4c6ec57
+Rota 48
+
+[197] 376070eba5
+Caverna DIGLETT
+
+[198] 210b4534ea
+Monte Moon
+
+[199] ea7424583f
+Caverna Cerulean
+
+[200] 7e2683a550
+Túnel de Pedra
+
+[201] 717b5fb556
+Usina de Força
+
+[202] 27b39867ad
+Zona de Safári
+
+[203] 161e0f4387
+Ilhas Seafoam
+
+[204] bda545b248
+Torre Sprout
+
+[205] 8eed35bf8b
+Torre do Sino
+
+[206] add1a5f257
+Torre Queimada
+
+[207] e3a6d25310
+Parque Nacional
+
+[208] b02f605edf
+Torre de Rádio
+
+[209] 6546acdae9
+Ruínas de Alph
+
+[210] 3dd17d2742
+Caverna Union
+
+[211] 81e4c9745f
+Poço SLOWPOKE
+
+[212] e3a579ba2c
+Farol
+
+[213] 1e40795b8a
+QG Equipe Rocket
+
+[214] 645e08110d
+Floresta Ilex
+
+[215] 3246d73063
+Túnel Goldenrod
+
+[216] 7b1e2a3075
+Monte Mortar
+
+[217] 0e15d39888
+Trilha de Gelo
+
+[218] 6ea94a1b52
+Ilhas Redemoinho
+
+[219] c6114ca4f1
+Caverna Silver
+
+[220] 34eb6da31a
+Caverna Escura
+
+[221] 36d127d238
+Estrada Vitória
+
+[222] 7bfd74705b
+Toca do Dragão
+
+[223] 1bd41c92ed
+Cataratas Tohjo
+
+[224] bc3eae72e7
+Floresta Viridian
+
+[225] 4b92780e81
+Dome Pokéathlon
+
+[226] e923d07f06
+S.S. Aqua
+
+[227] 031afd74cc
+Portão do Safári
+
+[228] a1a58053a6
+Caverna Penhasco
+
+[229] fdc38935d1
+Acesso Fronteira
+
+[230] 87ecacbcc1
+Trilha do Sino
+
+[231] 99dc0567fd
+Ruínas Sinjoh
+
+[232] 80cffe30ec
+Torre Enterrada
+
+[233] e8ef022958
+Pokéwalker
+
+[234] 84ef58cc9d
+Portão Penhasco

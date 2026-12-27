@@ -1,0 +1,39 @@
+[0] Oi, {P}! Até que enfim você acordou. Sua amiga Lyra acabou de passar aqui.|Ela estava brincando de esconde-esconde com o MARILL dela.|Ah, quase esqueci! Nosso conhecido, o Professor Elm, estava procurando você.|Ele disse que queria lhe pedir um favor.|Você sabe onde fica o laboratório, né? É aqui do lado.|Aliás, você tem tudo de que precisa para sair? Tome, leve esta Bolsa para carregar as coisas...
+[1] =0 Sua amiga Lyra>Seu amigo Ethan ; Ela estava>Ele estava ; MARILL dela>MARILL dele
+[2] Este é o seu Cartão de Treinador...
+[3] Aqui você salva o progresso da sua aventura...
+[4] E estas aqui também são bem úteis...
+[5] É só tocar nos botões que você logo pega o jeito.
+[6] O Professor Elm está esperando você, meu bem. Vá lá ajudar.
+[7] Oh! {P}! Que Pokémon fofo é esse?|Foi o Professor Elm que deu a você?|Ah, o Professor Elm tem uma tarefa para você?|Que tipo de tarefa?|...|Entendi. Parece um pouco difícil.|Mas, se pediram isso logo a você, deve ser importante!|Ah, é mesmo! Já ia esquecendo!|Seu Pokégear voltou do conserto!|Aqui está!
+[8] {P} recebeu o Pokégear!
+[9] O Pokémon Gear... ou Pokégear, como todo mundo chama, é algo que todo Treinador devia ter.
+[10] Sabia que o Pokégear também faz ligações? Lembra como é?
+[11] É só ligar o Pokégear e tocar no botão do telefone, viu?
+[12] Escolha o botão POKéGEAR na tela de toque. Depois, escolha o botão do telefone.
+[13] Os nomes das pessoas para quem você pode ligar são guardados sozinhos.|É só escolher um deles e ligar.|Nossa, nem acredito que ligar para alguém seja tão fácil!
+[14] O que foi?|Esqueceu o caminho para a casa do Sr. Pokémon?|Vá para o norte, pela Rota 30. Cuide-se, meu bem.
+[15] ... Então você vai sair em uma aventura...|Tá bom! Eu ajudo também. Mas o que eu posso fazer?|Já sei! Toda vez que você ganhar dinheiro, eu guardo uma parte para você.|Em uma viagem longa, dinheiro é importante.|Quer que eu guarde o seu dinheiro?
+[16] Quero apoiar você nessa aventura, {P}. Tá bom! Eu ajudo também. Mas o que eu posso fazer?|Já sei!|Toda vez que você ganhar dinheiro, eu guardo uma parte para você.|Em uma viagem longa, dinheiro é importante. Quer que eu guarde o seu dinheiro?
+[17] Certo, eu cuido do seu dinheiro.|Tome cuidado.|Os Pokémon são seus amigos. Trabalhando em equipe, vocês conseguem tudo! Agora, vá em frente!
+[18] Certo, mas tome cuidado por aí.|Os Pokémon são seus amigos. Trabalhando em equipe, vocês conseguem tudo! Agora, vá em frente!
+[19] {P}, força! Eu estou sempre do seu lado!
+[20] Oi! Que bom ter você em casa! Vejo que está tudo bem.|Deixei seu quarto limpo e arrumado. Ou... é sobre o seu dinheiro?
+[21] Faça só o que você puder.
+[22] Oh! Você não tem dinheiro guardado.
+[23] Seu dinheiro está seguro aqui! Cuide-se!
+[24] {P}, pense bem antes de gastar!
+[25] Quer guardar algum dinheiro?
+[26] Oh! Você não tem mais dinheiro para guardar.|Não gaste com bobagens, ouviu?|Sei que você tem juízo, como eu, e que posso confiar em você!
+[27] Já guardei muita coisa. Não dá para guardar mais.
+[28] Você já tem dinheiro demais. Não posso lhe dar mais.
+[29] RETIRAR
+[30] DEPOSITAR
+[31] MUDAR
+[32] SAIR
+[33] Oi, {P}! O Professor Elm me contou que tem uma coisa para lhe dar!
+[34] O Professor Elm me contou que tem uma coisa para lhe dar. Por que não passa no laboratório dele?
+[35] Está passando um filme na TV!|Dois meninos procuram um tesouro em uma caverna!|É melhor eu ir andando...
+[36] Hambúrguer Vulcão de Cinnabar! A especialidade da mamãe!
+[37] Uma pia brilhando de limpa! A mamãe adora deixá-la assim.
+[38] O que tem na geladeira...?|Muita água e limonada bem doooce!

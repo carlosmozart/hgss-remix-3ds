@@ -1,0 +1,9 @@
+[0] Ancião: Você mostrou do que é capaz, e é mesmo muito bom...|Tome esta Máquina Técnica.|Mas você devia se importar mais com os seus Pokémon.|O jeito como você os trata é duro demais...|Lembre-se: os Pokémon não são armas de guerra...
+[1] {P}: ...|...Hunf! Ele se diz o Ancião, mas não foi páreo para mim.|É claro. Quem vive dizendo para ser “bonzinho” com os Pokémon... não consegue me vencer.|Eu só ligo para Pokémon fortes, que vencem sempre.|O resto não significa nada para mim.
+[2] {P} usou uma Corda de Fuga!
+[3] Que bom que você veio!|A Torre Sprout é um lugar de treinamento. Aqui, pessoas e Pokémon testam seus laços para construir juntos um futuro brilhante. Eu sou o teste final.|Deixe-me ver os laços entre você e os seus Pokémon!
+[4] Hmmm... Que jeito elegante de batalhar.|Você está à altura do Falkner.|E deve saber usar bem isto aqui...|É uma Máquina Técnica com o golpe Clarão. Leve-a com você!
+[5] Com Clarão, um Pokémon ilumina qualquer caverna, por mais escura que seja.|Você pode ensiná-lo a BELLSPROUT, por exemplo...
+[6] Espero que você aprenda e cresça nessa viagem.
+[7] É uma pintura impressionante de um BELLSPROUT.
+[8] Uma estátua de Pokémon... Tem um ar muito nobre.

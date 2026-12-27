@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Encontros e pedras</title>
+<meta name="claude:search" content="Página para celular com a proposta de encontros selvagens otimizados e de pedras de evolução à venda em Goldenrod para um remix de HeartGold e SoulSilver. Um gráfico mostra com quantas insígnias cada Pokémon aparece hoje e na proposta. Dá para aprovar, recusar ou pedir mudança em cada item e copiar as respostas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141d2e);--ink:light-dark(#1c2a42,#e9eef6);--soft:light-dark(#54637b,#a9b7cc);--line:light-dark(#d5dde8,#33425c);--pane:light-dark(#eef3f9,#1d2940);--sky:light-dark(#a9cbe6,#22355a);--band:light-dark(#5f8fb8,#6d9fd0);--roof:#c8452f;--ok:light-dark(#22724e,#79d3a7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Nunito Sans",sans-serif;line-height:1.1;margin:0}p{margin:0}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:34px}h3{font-size:21px}
+.in{max-width:920px;margin:auto;padding-inline:16px}
+header{background:var(--sky);padding-block:24px 14px}
+header p{max-width:60ch;margin:6px 0 14px}
+button{font:inherit;color:inherit}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--roof);outline-offset:2px}
+main{padding-block:24px 40px;scroll-margin-top:62px}
+.cab{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.meta{color:var(--soft)}
+.resp{border-top:2px solid var(--ink);padding-top:16px}
+.linha{display:flex;flex-wrap:wrap;gap:8px;margin-block:10px}
+.bt{flex:none;min-height:44px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);cursor:pointer}
+.bt[aria-pressed=true]{background:var(--ok);color:var(--bg);border-color:var(--ok)}.bt.m[aria-pressed=true]{background:var(--roof);color:#fff;border-color:var(--roof)}
+textarea{width:100%;min-height:80px;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:inherit}
+
+#graf{position:relative;padding-bottom:4px}
+.eixo,.lin{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:8px}
+.eixo{font-size:13px;font-weight:700}.eixo div{position:relative;height:22px}.eixo span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.lin{width:100%;border:0;background:none;padding:0;min-height:30px;text-align:start;cursor:pointer;font-weight:600;font-size:15px}
+.lin div{position:relative;height:30px;border-bottom:1px solid light-dark(#1c2a4226,#ffffff26)}
+.lin i{position:absolute;top:50%;translate:-50% -50%;border-radius:50%}
+.lin .t{height:4px;background:var(--band);border-radius:2px;translate:0 -50%}
+.lin .a{width:12px;height:12px;border:2.5px solid var(--ink);background:var(--sky)}.lin .n{width:16px;height:16px;background:var(--roof)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin-top:8px}.leg i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:6px;vertical-align:-1px}.leg .n{background:var(--roof)}.leg .a{border:2.5px solid var(--ink)}
+section{margin-bottom:40px}section>p{max-width:65ch;margin:6px 0 16px}
+.lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+article{background:var(--pane);border-radius:12px;padding:14px 16px;scroll-margin-top:12px;display:flex;flex-direction:column}
+article h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+article h3 small{font:600 14px "Nunito Sans",sans-serif;color:var(--soft)}
+article ul{margin:8px 0;padding:0;list-style:none}article li{padding:5px 0;border-bottom:1px solid var(--line)}
+article li b{float:right;margin-left:10px}article li small{display:block;color:var(--soft);font-size:14px}
+article p{font-size:15px;margin-bottom:6px}
+.leal{font-weight:700}.leal.s{color:var(--ok)}.leal.x{color:light-dark(#a8321d,#ff8f79)}
+article .linha{margin:auto 0 0;padding-top:8px}article .bt{padding:6px 13px}article textarea{margin-top:10px;min-height:64px}
+.bt.r[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+footer{background:var(--sky);padding-block:26px 34px}footer p{margin:6px 0 14px}
+.cop{min-height:48px;padding:8px 20px;border:0;border-radius:24px;background:var(--roof);color:#fff;font-weight:700;cursor:pointer}
+#saida{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+</style></head><body>
+<header><div class="in"><h1>Encontros e pedras</h1><p>Opção de encontros otimizados e loja de Goldenrod. Tudo aprovado e programado em 27/12/2026.</p>
+<div id="graf"></div>
+<div class="leg"><span><i class="a"></i>onde aparece hoje</span><span><i class="n"></i>na proposta</span></div></div></header>
+<main class="in" id="corpo"></main>
+<footer><div class="in"><h2>Suas respostas</h2><p id="conta"></p><div class="linha"><button class="bt" id="todos">Aprovar os que faltam</button><button class="cop" id="copia">Copiar respostas</button></div><p>Depois é só colar no chat.</p><div id="saida" aria-live="polite"></div></div></footer>
+<script>
+const GRUPOS=/*DADOS*/;
+</script>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const T=GRUPOS.flatMap(g=>g.itens),EIXO=[[0,'0'],[2,'2'],[4,'4'],[6,'6'],[8,'8'],[9.6,'Liga'],[11.4,'Kanto']],x=n=>(n+.4)/12.4*100;
+let R={};try{R=JSON.parse(localStorage.getItem('encontros-resp')||'{}')}catch(e){}
+const salva=()=>{try{localStorage.setItem('encontros-resp',JSON.stringify(R))}catch(e){}},r=k=>R[k]||(R[k]={v:'',n:''});
+$('graf').innerHTML='<div class="eixo"><span style="position:static;transform:none">Insígnias</span><div>'+EIXO.map(e=>`<span style="left:${x(e[0])}%">${e[1]}</span>`).join('')+'</div></div>'+T.filter(t=>t.de!=null).map(t=>`<button class="lin" data-ir="${t.id}" aria-label="${t.nome}: hoje ${t.hoje}. Ver proposta">${t.nome}<div>${t.para!=null&&t.para<t.de?`<i class="t" style="left:${x(t.para)}%;width:${x(t.de)-x(t.para)}%"></i>`:''}<i class="a" style="left:${x(t.de)}%"></i>${t.para!=null?`<i class="n" style="left:${x(t.para)}%"></i>`:''}</div></button>`).join('');
+$('corpo').innerHTML=GRUPOS.map(g=>`<section><h2>${g.nome}</h2><p>${E(g.texto)}</p><div class="lista">${g.itens.map(t=>`<article id="${t.id}"><h3>${t.nome}<small>${t.quando}</small></h3><ul>${t.linhas.map(l=>`<li><b>${l[1]}</b>${l[0]}<small>${l[2]}</small></li>`).join('')}</ul><p>${E(t.nota)}</p>${t.leal?`<p class="leal ${t.leal[0]}">${E(t.leal[1])}</p>`:''}<div class="linha">${(t.sem?[['sim','','Certo'],['mudar','m','Mudar']]:[['sim','','Aprovo'],['mudar','m','Mudar'],['nao','r','Não quero']]).map(b=>`<button class="bt ${b[1]}" data-k="${t.id}" data-v="${b[0]}">${b[2]}</button>`).join('')}</div><textarea id="nota-${t.id}" data-n="${t.id}" aria-label="O que mudar em ${t.nome}" placeholder="O que mudar?" hidden></textarea></article>`).join('')}</div></section>`).join('');
+function marca(){document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',r(b.dataset.k).v===b.dataset.v));document.querySelectorAll('[data-n]').forEach(a=>{const q=r(a.dataset.n);a.hidden=q.v!=='mudar';if(a!==document.activeElement)a.value=q.n});const q=v=>T.filter(t=>r(t.id).v===v).length;$('conta').textContent=`Aprovados: ${q('sim')}. Para mudar: ${q('mudar')}. Recusados: ${q('nao')}. Sem resposta: ${q('')}.`}
+$('graf').onclick=e=>{const b=e.target.closest('[data-ir]');if(b)$(b.dataset.ir).scrollIntoView({block:'start'})};
+$('corpo').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const a=r(b.dataset.k);a.v=a.v===b.dataset.v?'':b.dataset.v;salva();marca()};
+$('corpo').oninput=e=>{const k=e.target.dataset.n;if(k){r(k).n=e.target.value;salva()}};
+$('todos').onclick=()=>{T.forEach(t=>{if(!r(t.id).v)r(t.id).v='sim'});salva();marca()};
+$('copia').onclick=async()=>{const f=v=>T.filter(t=>r(t.id).v===v),j=v=>f(v).map(t=>t.nome).join(', '),l=['Encontros e pedras'];if(f('sim').length)l.push('Aprovo: '+j('sim'));if(f('nao').length)l.push('Não quero: '+j('nao'));f('mudar').forEach(t=>l.push(`Mudar ${t.nome}: ${r(t.id).n.trim()||'(sem detalhe)'}`));if(f('').length)l.push('Sem resposta: '+j(''));const t=l.join('\n');try{await navigator.clipboard.writeText(t);$('saida').textContent='Copiado:\n'+t}catch(e){$('saida').textContent='Selecione e copie:\n'+t}};
+marca();
+}</script></body></html>

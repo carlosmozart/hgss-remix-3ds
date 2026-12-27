@@ -1,0 +1,1546 @@
+# Nomes dos itens. Oficial do Brasil quando existe; abreviado quando não cabe.
+# O nome mais largo em inglês tem 72 px; 76 cabe com folga na mochila e na batalha.
+# Artigos (0223) e plurais (0224) são outros arquivos.
+#! largura=76 unicos
+
+[0] 6eef664840
+Nenhum
+
+[1] e1cad50067
+Bola Mestra
+
+[2] f67fe6beb1
+Ultra Bola
+
+[3] 27a44a962c
+Grande Bola
+
+[4] 62915d8367
+Poké Bola
+
+[5] 1850d79149
+Bola Safári
+
+[6] 35554c4b17
+Bola Tela
+
+[7] 3319573800
+Bola Mergulho
+
+[8] 5428710a68
+Bola de Ninho
+
+[9] 6f24ff15fb
+Bola Repetiç.
+
+[10] 463257bebb
+Bola Tempo
+
+[11] ad7d803f55
+Bola Luxo
+
+[12] f758c11d9f
+Bola Present.
+
+[13] d00556e797
+Bola Penumbra
+
+[14] 574cafefee
+Bola de Cura
+
+[15] 9d27d508a9
+Bola Rápida
+
+[16] 80ce991d88
+Bola Estima
+
+[17] 5f4632af95
+Poção
+
+[18] 742e618590
+Antídoto
+
+[19] 6e13cd06dd
+Antiqueimad.
+
+[20] bfda0bd639
+Descongelante
+
+[21] fc8403676d
+Despertar
+
+[22] 0e5b58a885
+Cura Paralis.
+
+[23] 743ff2ba48
+Restauração
+
+[24] 73254dc4d3
+Poção Máxima
+
+[25] ced4c5b155
+Hiperpoção
+
+[26] 5480fbed66
+Superpoção
+
+[27] 654caf722a
+Cura Total
+
+[28] 2e08bbd34b
+Reviver
+
+[29] 36cfdb2ffa
+Máx. Reviver
+
+[30] 9b8cc43197
+Água Fresca
+
+[31] bb4859964c
+Refrigerante
+
+[32] a3b35c8422
+Limonada
+
+[33] 6b41d64fc5
+Leite Moomoo
+
+[34] dcc2e16607
+Pó Energético
+
+[35] 8869d39acf
+Raiz Energét.
+
+[36] 75b1c850e2
+Pó Curativo
+
+[37] c7a2585a41
+Erva Reviver
+
+[38] 36b805f9ae
+Éter
+
+[39] 314e165b78
+Éter Máximo
+
+[40] c0c7bf1430
+Elixir
+
+[41] f30b184615
+Elixir Máximo
+
+[42] cb209abc06
+Bisc. de Lava
+
+[43] f86860c53d
+Suco de Fruta
+
+[44] b100393d3e
+Cinza Sagrada
+
+[45] 361e9013b5
+PS Up
+
+[46] 26ed353d0b
+Proteína
+
+[47] 8564fe3b4b
+Ferro
+
+[48] 0f7e2ded5a
+Carbono
+
+[49] f308becee7
+Cálcio
+
+[50] 785f610f6f
+Doce Raro
+
+[51] 9e9924f225
+PP Up
+
+[52] 1a8da3e397
+Zinco
+
+[53] ff2d0b71df
+PP Máx.
+
+[54] 0c7cb4d100
+Doce Floresta
+
+[55] e9cefec5c2
+Guarda Esp.
+
+[56] 6eff29c07a
+Golpe Medonho
+
+[57] 0d4d626e06
+Ataque X
+
+[58] 408349b377
+Defesa X
+
+[59] 2085dd8216
+Velocidade X
+
+[60] e965497daa
+Precisão X
+
+[61] 435a4f05ad
+Especial X
+
+[62] 96182264dd
+Def. Esp. X
+
+[63] 7a68eb0077
+Pokéboneco
+
+[64] 1578dbd690
+Cauda Macia
+
+[65] f3fd6451d5
+Flauta Azul
+
+[66] da254fb1c7
+Flauta Amar.
+
+[67] 5715829f03
+Flauta Verm.
+
+[68] 2270ed81f9
+Flauta Preta
+
+[69] 2f4019ece2
+Flauta Branca
+
+[70] 78c020d3e1
+Sal de Shoal
+
+[71] ba9d011f09
+Concha Shoal
+
+[72] 6da40eb108
+Caco Vermelho
+
+[73] 3982540480
+Caco Azul
+
+[74] 7307d8a468
+Caco Amarelo
+
+[75] 58fc1d7e71
+Caco Verde
+
+[76] 49ebcd91fc
+Super Repel.
+
+[77] 0f7647edd0
+Repel. Máx.
+
+[78] 618230bde6
+Corda de Fuga
+
+[79] c3d48707d4
+Repelente
+
+[80] 6bb26e81ab
+Pedra Solar
+
+[81] 32d1141f1e
+Pedra da Lua
+
+[82] 9e90be9c42
+Pedra de Fogo
+
+[83] 2f830b0027
+Pedra Trovão
+
+[84] f1225a0f4a
+Pedra d’Água
+
+[85] f1ff0b31f0
+Pedra Folha
+
+[86] 1485404fa5
+Cogumelinho
+
+[87] dd1410ac16
+Cogumelão
+
+[88] 7927d99fd8
+Pérola
+
+[89] 7e9cbf7ca3
+Pérola Grande
+
+[90] 53cb1f455d
+Pó Estelar
+
+[91] 2c1915cbd0
+Frag. Estrela
+
+[92] 7509f5c34f
+Pepita
+
+[93] 088c5683c3
+Escama Coraç.
+
+[94] 4c3e3ab8ee
+Mel Doce
+
+[95] c0eb323f05
+Adubo Cresc.
+
+[96] 6690f910c7
+Adubo Úmido
+
+[97] 407f000354
+Adubo Firme
+
+[98] 4c9be61e78
+Adubo Viscoso
+
+[99] f050ff6e58
+Fóssil Raiz
+
+[100] e699884100
+Fóssil Garra
+
+[101] 3b801a1998
+Fóssil Espiral
+
+[102] 917f55ce51
+Fóssil Cúpula
+
+[103] 86887e02ef
+Âmbar Velho
+
+[104] 01a680a08b
+Fóssil Armad.
+
+[105] 5260bb3a04
+Fóssil Crânio
+
+[106] 087398c104
+Osso Raro
+
+[107] dea5ebda97
+Pedra Brilho
+
+[108] aca4dc5d27
+Pedra Crepús.
+
+[109] 3672646fd2
+Pedra Alvor.
+
+[110] 3e06b0220e
+Pedra Oval
+
+[111] 3117fb9d1d
+Pedra Sagr.
+
+[112] 749a35c7b2
+Orbe Platina
+
+[135] b1753114e0
+Orbe Diam.
+
+[136] 1fd8f0f305
+Orbe Brilh.
+
+[137] 67493473e6
+Carta Grama
+
+[138] 6ee94b9f22
+Carta Chama
+
+[139] 7c00b71d0e
+Carta Bolha
+
+[140] 291def09ee
+Carta Floral
+
+[141] ab647ae100
+Carta Túnel
+
+[142] 87a917d62e
+Carta Aço
+
+[143] 36f8956a02
+Carta Coraç.
+
+[144] e8c7c28144
+Carta Neve
+
+[145] 6c92c38186
+Carta Espaço
+
+[146] 2c0c18e1c4
+Carta Aérea
+
+[147] b7bb6a7600
+Carta Mosaico
+
+[148] 2568df9e4d
+Carta Tijolo
+
+[149] b1fed2a468
+Fruta Cheri
+
+[150] fdf059a20c
+Fruta Chesto
+
+[151] 99a8ea70d6
+Fruta Pecha
+
+[152] 4c9dafe30e
+Fruta Rawst
+
+[153] ad68cbb277
+Fruta Aspear
+
+[154] 345ee0c2ab
+Fruta Leppa
+
+[155] 169a0acccf
+Fruta Oran
+
+[156] f83a5b7573
+Fruta Persim
+
+[157] b4a18c7bbd
+Fruta Lum
+
+[158] 438c0b5314
+Fruta Sitrus
+
+[159] efed157d14
+Fruta Figy
+
+[160] 949badda23
+Fruta Wiki
+
+[161] 3943cffbf5
+Fruta Mago
+
+[162] 150db2aa4f
+Fruta Aguav
+
+[163] c659e11540
+Fruta Iapapa
+
+[164] 81bc08462a
+Fruta Razz
+
+[165] 3f4ba0489b
+Fruta Bluk
+
+[166] 16b7526454
+Fruta Nanab
+
+[167] 421f23bc7f
+Fruta Wepear
+
+[168] d26e78191e
+Fruta Pinap
+
+[169] 5dda83de9c
+Fruta Pomeg
+
+[170] 1dfa51c26b
+Fruta Kelpsy
+
+[171] f1cbae0646
+Fruta Qualot
+
+[172] bb6d71c3f4
+Fruta Hondew
+
+[173] 0e3a81a9fc
+Fruta Grepa
+
+[174] d1cd344033
+Fruta Tamato
+
+[175] 6f7ee4764f
+Fruta Cornn
+
+[176] fb496a2be9
+Fruta Magost
+
+[177] 0c8af13b16
+Fruta Rabuta
+
+[178] adb56a6f79
+Fruta Nomel
+
+[179] e42e156dd4
+Fruta Spelon
+
+[180] de3ccf78ef
+Fruta Pamtre
+
+[181] 449ba438e6
+Fruta Watmel
+
+[182] 123c290e45
+Fruta Durin
+
+[183] 0b3dfb8e3b
+Fruta Belue
+
+[184] 80d173805a
+Fruta Occa
+
+[185] 105fcd770c
+Fruta Passho
+
+[186] 894818aa75
+Fruta Wacan
+
+[187] 7fa5b8f37d
+Fruta Rindo
+
+[188] 246e4d22f6
+Fruta Yache
+
+[189] 39733f6b3a
+Fruta Chople
+
+[190] 693370a2e7
+Fruta Kebia
+
+[191] 3b7e17f4da
+Fruta Shuca
+
+[192] aa32acf0b0
+Fruta Coba
+
+[193] bc6d0fa011
+Fruta Payapa
+
+[194] 033010f997
+Fruta Tanga
+
+[195] fa24275583
+Fruta Charti
+
+[196] bacfee1861
+Fruta Kasib
+
+[197] 3e95030a40
+Fruta Haban
+
+[198] ac9686b870
+Fruta Colbur
+
+[199] 39c01d82e8
+Fruta Babiri
+
+[200] bb7c2496b7
+Fruta Chilan
+
+[201] ee3d194ebb
+Fruta Liechi
+
+[202] ce75cfbc1d
+Fruta Ganlon
+
+[203] ff41cd19bb
+Fruta Salac
+
+[204] f749ddc48c
+Fruta Petaya
+
+[205] 86afad6f3d
+Fruta Apicot
+
+[206] b487de0a4b
+Fruta Lansat
+
+[207] 4b9d175c4a
+Fruta Starf
+
+[208] eba12f4144
+Fruta Enigma
+
+[209] f5f88c1063
+Fruta Micle
+
+[210] f2043e2034
+Fruta Custap
+
+[211] 345c5f0fa6
+Fruta Jaboca
+
+[212] 3980829500
+Fruta Rowap
+
+[213] e92dc2c5b9
+Pó Brilhante
+
+[214] 0da9e2fd0a
+Erva Branca
+
+[215] 564de87bb9
+Puls. Macho
+
+[216] ab9e50f352
+Compart. Exp.
+
+[217] 15606d50bf
+Garra Rápida
+
+[218] 665621470c
+Guizo Calmo
+
+[219] d8faee39eb
+Erva Mental
+
+[220] b2889da789
+Faixa Escolha
+
+[221] ec4f3ed3fc
+Pedra do Rei
+
+[222] 65f5b21387
+Pó Prateado
+
+[223] 4420483420
+Moeda Amuleto
+
+[224] 2c102f52cb
+Talismã Puro
+
+[225] 2aa683ab32
+Joia da Alma
+
+[226] 4377430d87
+Dente Abissal
+
+[227] d870a16a6d
+Escama Abiss.
+
+[228] c075ad3d1b
+Bola Fumaça
+
+[229] 8e2d2d98ce
+P. Eternidade
+
+[230] 0876683a0a
+Faixa Focal.
+
+[231] 623ec54361
+Ovo da Sorte
+
+[232] ecec2aec8d
+Lente Alcance
+
+[233] 92b011bc15
+Rev. Metálico
+
+[234] 79dfeb52ec
+Sobras
+
+[235] 0d78ecbbbc
+Escama Dragão
+
+[236] 553bfcec12
+Esfera de Luz
+
+[237] 7eef925775
+Areia Macia
+
+[238] 10a15f958d
+Pedra Dura
+
+[239] 714997eb8f
+Semente Mila.
+
+[240] d13166d31b
+Óculos Pretos
+
+[241] 5a22716a57
+Faixa Preta
+
+[242] d7f87f222d
+Ímã
+
+[243] 477618417d
+Água Mística
+
+[244] ac21a7ab91
+Bico Afiado
+
+[245] 761be0b5a4
+Farpa Venen.
+
+[246] 5dbd66e8ab
+Gelo Eterno
+
+[247] 903fa4472d
+Talismã Feit.
+
+[248] f7a087c58b
+Colher Torta
+
+[249] c81e2a08f7
+Carvão
+
+[250] ab92c0113e
+Presa Dragão
+
+[251] 79b5fdb895
+Lenço de Seda
+
+[252] e354f18708
+Melhora
+
+[253] e348336fce
+Sino Concha
+
+[254] aa6f4bafa5
+Inc. do Mar
+
+[255] 230214a12f
+Inc. Calmo
+
+[256] 55735942ac
+Soco da Sorte
+
+[257] 7287982980
+Pó Metálico
+
+[258] 5cce7b91d6
+Osso Grosso
+
+[259] 41460ebaa0
+Alho-poró
+
+[260] 347e5e3118
+Lenço Vermel.
+
+[261] 5ec76d3a2b
+Lenço Azul
+
+[262] f967c48023
+Lenço Rosa
+
+[263] ef41af413b
+Lenço Verde
+
+[264] 4bc678feb1
+Lenço Amarelo
+
+[265] 8934af34cd
+Lente Ampla
+
+[266] 984c5a1618
+Faixa Muscul.
+
+[267] 799ced9d9f
+Óculos Sábios
+
+[268] dbf8381c20
+Cinto Perito
+
+[269] 198ef747d7
+Argila Leve
+
+[270] 20fe0718b9
+Orbe da Vida
+
+[271] 9db8dd9966
+Erva de Força
+
+[272] bebcee32ba
+Orbe Tóxico
+
+[273] b540a43a25
+Orbe Chama
+
+[274] ea6753c0da
+Pó Rápido
+
+[275] 3039b0184e
+Cinta de Foco
+
+[276] dd0ae60d2c
+Lente Zoom
+
+[277] 470aedded4
+Metrônomo
+
+[278] 16c217aa17
+Bola de Ferro
+
+[279] e13277836f
+Cauda Lenta
+
+[280] 5ac7363f71
+Laço Destino
+
+[281] e9646379a6
+Lodo Preto
+
+[282] 7bfcf2162f
+Rocha Gelada
+
+[283] 8706ea6b09
+Rocha Lisa
+
+[284] f81f85f440
+Rocha Quente
+
+[285] 5e834a0a07
+Rocha Úmida
+
+[286] 27c19607cc
+Garra Firme
+
+[287] e4ff1b90ea
+Lenço Escolha
+
+[288] d08e8a0c8a
+Farpa Grud.
+
+[289] 582acc253a
+Braçad. Poder
+
+[290] 77152d5349
+Cinto Poder
+
+[291] b554066ed9
+Lente Poder
+
+[292] c43c761b51
+Fita de Poder
+
+[293] 97cf2dc368
+Tornoz. Poder
+
+[294] bd06720e19
+Peso de Poder
+
+[295] cefcbe9f3b
+Casca Solta
+
+[296] 89d52c5fc6
+Raiz Grande
+
+[297] a5f55dcc90
+Óculos Escol.
+
+[298] b901e63d35
+Placa Flamej.
+
+[299] 7a32185a9f
+Placa Aquosa
+
+[300] 6a3da12ebc
+Placa Trovej.
+
+[301] f9a75bf1e3
+Placa Prado
+
+[302] 98ca860c58
+Placa Sincelo
+
+[303] 4743c4ab2f
+Placa Punho
+
+[304] 1ea67e0717
+Placa Tóxica
+
+[305] 5c22234d9c
+Placa Terra
+
+[306] 7e1c021848
+Placa Celeste
+
+[307] 5829d511d7
+Placa Mente
+
+[308] 7d9644c9c4
+Placa Rastej.
+
+[309] 0753acc73f
+Placa Pétrea
+
+[310] 29c4b3fc3b
+Placa Espec.
+
+[311] ce720e785d
+Placa Dragão
+
+[312] 5dd2096539
+Placa Teneb.
+
+[313] 1025295c0d
+Placa Férrea
+
+[314] d0fd27c942
+Inc. Estranho
+
+[315] 5ae7d6c7b8
+Inc. de Rocha
+
+[316] a17047147d
+Inc. Pleno
+
+[317] f968de5270
+Inc. de Onda
+
+[318] c430f588ad
+Inc. de Rosa
+
+[319] 37a498178c
+Inc. da Sorte
+
+[320] 363c35b503
+Inc. Puro
+
+[321] 047c146c1d
+Protetor
+
+[322] 953bace2c9
+Eletrizador
+
+[323] 3bdc6cd082
+Magmarizador
+
+[324] 76e714b417
+Disco Suspeito
+
+[325] c32e485db3
+Capa Ceifador
+
+[326] 04ec730e0b
+Garra Navalha
+
+[327] 0c5f6c1b7d
+Presa Afiada
+
+[328] 4049dde3a2
+MT01
+
+[329] c87136b3b3
+MT02
+
+[330] 5438f98049
+MT03
+
+[331] 2418b405c2
+MT04
+
+[332] b355c0ca24
+MT05
+
+[333] f6a7377682
+MT06
+
+[334] b9651293b0
+MT07
+
+[335] 745151dc51
+MT08
+
+[336] c0ca105c90
+MT09
+
+[337] d2910e0c55
+MT10
+
+[338] e1777e298d
+MT11
+
+[339] 702c0476a3
+MT12
+
+[340] 9b9bf09cc3
+MT13
+
+[341] 51827ebd74
+MT14
+
+[342] 25c212b14d
+MT15
+
+[343] 421689bb8d
+MT16
+
+[344] 37c294e242
+MT17
+
+[345] bb98529cfe
+MT18
+
+[346] ef5389f921
+MT19
+
+[347] e19a50ca81
+MT20
+
+[348] e38ee5a072
+MT21
+
+[349] 1b9ccc6ca4
+MT22
+
+[350] 9a74a3d2eb
+MT23
+
+[351] 05062e0144
+MT24
+
+[352] c9569049ff
+MT25
+
+[353] a052cc2444
+MT26
+
+[354] 11a1b45e20
+MT27
+
+[355] eec1f0eafc
+MT28
+
+[356] 776d6c0561
+MT29
+
+[357] cb01db393c
+MT30
+
+[358] 26388e84d3
+MT31
+
+[359] 43184768e9
+MT32
+
+[360] dbfb3b730a
+MT33
+
+[361] 75edf810dc
+MT34
+
+[362] 842c027095
+MT35
+
+[363] 6969b0489a
+MT36
+
+[364] eb7dcc07d7
+MT37
+
+[365] db299b1b1e
+MT38
+
+[366] e009201513
+MT39
+
+[367] f14e29a804
+MT40
+
+[368] e87075a916
+MT41
+
+[369] 4c57408884
+MT42
+
+[370] 63f4ad4aed
+MT43
+
+[371] 30ac26edb7
+MT44
+
+[372] 015bf0a000
+MT45
+
+[373] a1850bb9b3
+MT46
+
+[374] 90eb3b2dd5
+MT47
+
+[375] 60679b17aa
+MT48
+
+[376] a7a56e7952
+MT49
+
+[377] 0b28351f5e
+MT50
+
+[378] ef572b1d5c
+MT51
+
+[379] e0fd71d13d
+MT52
+
+[380] 321d0d3680
+MT53
+
+[381] c2a1119180
+MT54
+
+[382] d9f8b35d68
+MT55
+
+[383] fb6f893ed7
+MT56
+
+[384] d006c36af1
+MT57
+
+[385] 3ab5c6c06d
+MT58
+
+[386] 4513fa03f6
+MT59
+
+[387] 92d81e7102
+MT60
+
+[388] 432bd4ce0c
+MT61
+
+[389] d97e2e456e
+MT62
+
+[390] 4df9093835
+MT63
+
+[391] 928bdbc1b3
+MT64
+
+[392] d574725258
+MT65
+
+[393] b6c63bf296
+MT66
+
+[394] 60dab01f00
+MT67
+
+[395] 528c8c4e53
+MT68
+
+[396] cd3e57f2f6
+MT69
+
+[397] 965a7ca71b
+MT70
+
+[398] 9726fbcafa
+MT71
+
+[399] 7ecc4275b4
+MT72
+
+[400] bf156b39ab
+MT73
+
+[401] e0ee7aa8ee
+MT74
+
+[402] 9cd68be975
+MT75
+
+[403] 7c8ee8fb4d
+MT76
+
+[404] 5c0c054b26
+MT77
+
+[405] 203d1c0f51
+MT78
+
+[406] 9db433fe61
+MT79
+
+[407] a61fd39234
+MT80
+
+[408] fdc18f02aa
+MT81
+
+[409] afab4bc894
+MT82
+
+[410] 3cb0ca24d2
+MT83
+
+[411] 0e2d487ca0
+MT84
+
+[412] 7aadd1e2b6
+MT85
+
+[413] d1b2e916f3
+MT86
+
+[414] 0f777c9182
+MT87
+
+[415] 2132cc296e
+MT88
+
+[416] a35b2d4d7c
+MT89
+
+[417] 63e1a30c5a
+MT90
+
+[418] 0e29e8934b
+MT91
+
+[419] 8fed0d9be7
+MT92
+
+[420] 700d46da88
+MO01
+
+[421] 7c5c564e6f
+MO02
+
+[422] 1883f44067
+MO03
+
+[423] 25785b1d95
+MO04
+
+[424] 482c23eda9
+MO05
+
+[425] 34d17b5900
+MO06
+
+[426] 365780560a
+MO07
+
+[427] dd62402c5a
+MO08
+
+[429] dad5d79c1a
+Saco de Saque
+
+[430] 6214cd0f5b
+Regulamento
+
+[431] 03076a2b8f
+Poké Radar
+
+[432] c2fb48d48a
+Cartão Pontos
+
+[433] 57d7f743bb
+Diário
+
+[434] 9bbaff90ef
+Estojo Selos
+
+[435] 8e9af98d32
+Estojo Moda
+
+[436] 7c6e6e2a5a
+Bolsa Selos
+
+[437] 31da21d8aa
+Bloco Amigos
+
+[438] 56fd4fe95d
+Chave Usina
+
+[439] ef847b1f8c
+Amuleto Velho
+
+[440] 5eda67259d
+Chave Galáct.
+
+[441] 40ea560a40
+Corr. Verm.
+
+[442] 4d566fe2ab
+Mapa
+
+[443] 61ff937f1c
+Explorador VS
+
+[444] 852c41a122
+Sacola Moedas
+
+[445] 5a5362ccc0
+Vara Antiga
+
+[446] 095e226a24
+Vara Boa
+
+[447] a50e815570
+Supervara
+
+[448] 504b57fc0a
+Regador Psyd.
+
+[449] c760cfaff3
+Caixa Poffins
+
+[450] 4e83ab72f5
+Bicicleta
+
+[451] 80552405ae
+Chave Suíte
+
+[452] 585cb36130
+Carta do Oak
+
+[453] b6b777e0e3
+Pena Lunar
+
+[454] 68c69d1600
+Cartão Sócio
+
+[455] 19ed811dc8
+Flauta Celes.
+
+[456] b2c84e8882
+Bilhete S.S.
+
+[457] 55042cbb4d
+Passe Concur.
+
+[458] 19b328bc34
+Pedra Magma
+
+[459] 9ddaaee77c
+Pacote
+
+[460] ef5b35669f
+Cupom 1
+
+[461] e783173d0f
+Cupom 2
+
+[462] 41db2d3127
+Cupom 3
+
+[463] acd89f179b
+Chave Depós.
+
+[464] 48df6f2f9c
+Remédio Secr.
+
+[465] 3ab01bbb78
+Reg. Batalhas
+
+[466] 1eb0782755
+Gracídea
+
+[467] 2969a1865c
+Chave Secreta
+
+[468] d620c7b1dc
+Caixa Bolotas
+
+[469] 01b0da2394
+Relat. UNOWN
+
+[470] 681d6144a0
+Vasos Frutas
+
+[471] 3065cb5c43
+Achador Itens
+
+[472] 2722fac87a
+Cartão Azul
+
+[473] 077ffb2540
+Cauda SLOWP.
+
+[474] f7db1c4471
+Sino Cintil.
+
+[475] 30bcf15bf6
+Cartão-chave
+
+[476] 1d2a53a9ef
+Chave Porão
+
+[477] 2b7339dc27
+Reg. Squirt.
+
+[478] 30fd8c441d
+Escama Verm.
+
+[479] eada11c3c8
+Item Perdido
+
+[480] d7cd56f2a2
+Passe
+
+[481] 93877b2100
+Peça Máquina
+
+[482] a3e33e69f0
+Asa de Prata
+
+[483] da1b50bdf3
+Asa Arco-Íris
+
+[484] 6bcd4b8c64
+Ovo Mister.
+
+[485] 8dbd70dd38
+Bolota Verm.
+
+[486] e5f32bd884
+Bolota Amar.
+
+[487] 4b254552d0
+Bolota Azul
+
+[488] cc96e82177
+Bolota Verde
+
+[489] 195d5115dc
+Bolota Rosa
+
+[490] dd32553c88
+Bolota Branca
+
+[491] f8ba963ed4
+Bolota Preta
+
+[492] f63e0b6360
+Bola Veloz
+
+[493] f16527320e
+Bola de Nível
+
+[494] c39313543b
+Bola Isca
+
+[495] 22bf9da84a
+Bola Pesada
+
+[496] c49ce8f5c3
+Bola Amor
+
+[497] defdc12d7d
+Bola Amiga
+
+[498] 34acafb095
+Bola Lua
+
+[499] 8cfae54fde
+Bola Parque
+
+[500] 6064bffddc
+Bola do Park
+
+[501] 997d9215fa
+Álbum Fotos
+
+[502] 29b43278f3
+Sons do GB
+
+[503] ee6976078c
+Sino Marés
+
+[504] 6bd663249f
+Doce da Fúria
+
+[505] 8595f916cc
+Cart.Dados 01
+
+[506] 4664fcfb2c
+Cart.Dados 02
+
+[507] b8a9504134
+Cart.Dados 03
+
+[508] eeca39b9ed
+Cart.Dados 04
+
+[509] 55070555f3
+Cart.Dados 05
+
+[510] 2eed18b30c
+Cart.Dados 06
+
+[511] 616a1395e0
+Cart.Dados 07
+
+[512] 1adff7cd0e
+Cart.Dados 08
+
+[513] 9793987556
+Cart.Dados 09
+
+[514] 8e1e6e31ce
+Cart.Dados 10
+
+[515] 1acd2e9537
+Cart.Dados 11
+
+[516] ca2f0c194a
+Cart.Dados 12
+
+[517] 6995183be8
+Cart.Dados 13
+
+[518] abe1bef118
+Cart.Dados 14
+
+[519] bbbd433ca4
+Cart.Dados 15
+
+[520] eae6c1d500
+Cart.Dados 16
+
+[521] 90c5f8e444
+Cart.Dados 17
+
+[522] 790130f9ce
+Cart.Dados 18
+
+[523] 6dcba52dba
+Cart.Dados 19
+
+[524] 56e23f0c4e
+Cart.Dados 20
+
+[525] 5070a33a56
+Cart.Dados 21
+
+[526] 561bdaf7a0
+Cart.Dados 22
+
+[527] aa68211727
+Cart.Dados 23
+
+[528] 75a818f679
+Cart.Dados 24
+
+[529] b5232a09d0
+Cart.Dados 25
+
+[530] 64a28b8e3a
+Cart.Dados 26
+
+[531] 4df3c0b996
+Cart.Dados 27
+
+[532] 8fcbf0d457
+Orbe Verde
+
+[533] 6c18f5c0c5
+Cáps. Tranc.
+
+[534] 5fcaea43de
+Orbe Vermelho
+
+[535] fd39163045
+Orbe Azul
+
+[536] 1e8a4c1e55
+Pedra Enigma

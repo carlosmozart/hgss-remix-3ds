@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] a16113fceb
+Quer ver até onde vai o seu talento\npara treinar Pokémon?\rEntão visite os Ginásios Pokémon de\ntoda Johto e junte Insígnias.
+
+[1] b90ddafc2f
+Quando eu crescer, vou ser Líder\nde Ginásio!\rMeus Pokémon batalham com os dos meus\namigos para ficarem mais fortes!

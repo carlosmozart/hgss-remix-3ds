@@ -1,0 +1,18 @@
+[9] Foi um cara chamado Bill que fez o sistema de guardar Pokémon no PC.|Dá para usar o sistema no PC que fica ali na recepção. Que tal experimentar?
+[10] Foi há uns três anos. Uma gangue chamada Equipe Rocket andava cometendo crimes. Eles maltratavam os Pokémon.|Mas o mal nunca dura!|Um garoto fez um belo trabalho, e a Equipe Rocket acabou!
+[11] Os Pokémon são muito espertos. Os recebidos em trocas podem não obedecer logo de cara. Os de nível alto, por exemplo, às vezes não obedecem a quem tem poucas Insígnias.
+[12] Primo: Olá! Todo fã de Pokémon conhece o meu rosto. Eu sou da TV, do “Mostra Aí, Mostra!”|Eu sou o Primo, o irmãozão!|Hoje, pode me dizer o que você, que é fã, acha de mim?
+[13] Primo: Minha nossa...! É isso que você sente por mim?!|Nunca tinha pensado assim. Aliás, o que acha desse meu jeito tão animado e divertido?
+[14] Primo: Verdade?|Isso me dá energia nova para trabalhar ainda mais!|Que opinião boa! Vai me ajudar muito. Agradeço o apoio de sempre!
+[15] Não me diga que você não tem interesse no irmãozão...?|Aaah, não pode ser! Você só não tem tempo agora, não é? Deve ser isso!|Responda às minhas perguntas quando tiver um tempinho.|Até mais!
+[16] Primo: ...!|Para saber disso, você é fã de verdade!|Você treina Pokémon, certo? Vou mexer uns pauzinhos por você.|Acho que consigo um fundo novo para as Caixas do seu PC.|Não perca nenhum “Mostra Aí, Mostra!”|E não se esqueça de mim, o irmãozão!
+[17] Primo: ...!|Para saber disso, você é fã de verdade!|Você treina Pokémon, certo? Vou mexer uns pauzinhos por você.|Acho que consigo um Presente Misterioso para você.|Não perca nenhum “Mostra Aí, Mostra!”|E não se esqueça de mim, o irmãozão!
+[18] Primo: ...!|Para saber disso, você é fã de verdade!|Você treina Pokémon, certo? Vou mexer uns pauzinhos por você.|Acho que posso lhe dar este Ovo. Cuide bem dele!
+[19] {P} recebeu de Primo um Ovo de {V0, 1, 0}!
+[20] Primo: ...!|Para saber disso, você é fã de verdade!|Você treina Pokémon, certo? Vou mexer uns pauzinhos por você.|Acho que posso lhe dar este Ovo. Cuide bem dele!|...|Sua equipe está completa, e não posso entregá-lo!
+[21] Hmm...|Pode me dizer de que tipo de Treinador você mais gosta?
+[22] Que tipo de Treinador você quer ser?
+[23] {V14, 0, 0} é o tipo de Treinador que você quer ser?
+[24] Entendi! Então {V14, 0, 0} é o tipo de que você gosta.|Nesse caso, os outros também podem passar a ver você assim.
+[25] Fale comigo de novo se quiser dizer de que tipo de Treinador você mais gosta.
+[26] Olá! Já confundiram você com {V14, 0, 0}, não foi?|Mas acho que outro tipo de Treinador também combina com você.|Então, que tal me dizer de que tipo você gosta?

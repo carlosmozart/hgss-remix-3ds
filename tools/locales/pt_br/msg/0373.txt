@@ -1,0 +1,52 @@
+#! nomes dialogo
+
+[0] 89345759f1
+Lyra: {STRVAR_1 3, 0, 0}! Você pode capturar\nPokémon selvagens com Poké Bolas.\rVem comigo!\r
+
+[1] 5f5de36aaf
+Ethan: {STRVAR_1 3, 0, 0}! Você pode capturar\nPokémon selvagens com Poké Bolas.\rVem comigo!\r
+
+[2] bfd594396d
+…É assim que se faz!\r… Hein? Fui rápido demais?\rVou tentar de novo. Vem para cá!\r
+
+[3] dbb44a1cec
+Viu? É assim que se faz!\rÉ melhor baixar os PS do alvo\nmais do que eu baixei, ou fazer o\fPokémon dormir.\rDá para tentar várias coisas até\ndescobrir o que funciona.\rTome estas aqui. Boa sorte!\r
+
+[4] dbb44a1cec
+Viu? É assim que se faz!\rÉ melhor baixar os PS do alvo\nmais do que eu baixei, ou fazer o\fPokémon dormir.\rDá para tentar várias coisas até\ndescobrir o que funciona.\rTome estas aqui. Boa sorte!\r
+
+[7] f20c06c16e
+Lyra: Até mais!\r
+
+[8] c16ff0e10b
+Ethan: Falou!\r
+
+[9] de93f133a3
+Ei, como estão seus Pokémon?\rSe eles estiverem fracos e sem\ncondições de batalhar, evite o\fmato alto.
+
+[10] 9980b5cd42
+Está vendo aqueles barrancos? Dá medo\nde pular.\rMas assim você chega a New Bark sem\npassar pelo mato alto.
+
+[11] a0db6885d2
+Eu queria descansar um pouco, então\nsalvei para registrar meu progresso.
+
+[12] d9e61f5a41
+Estou esperando os Pokémon que só\naparecem de dia.
+
+[13] f4359626d6
+Estou esperando os Pokémon que só\naparecem à noite.
+
+[14] 5c07e5aafb
+Estou esperando os Pokémon que só\naparecem de manhã.
+
+[15] dec0643e22
+Rota 29\nCherrygrove a oeste
+
+[16] 2436f4890f
+Rota 29\nNew Bark a leste
+
+[17] b1d289ca66
+Lyra: Aí está você!\r
+
+[18] 9c1bf6f9db
+Ethan: Aí está você!\r

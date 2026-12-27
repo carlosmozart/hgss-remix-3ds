@@ -1,0 +1,2 @@
+[0] Os Pokémon ganham experiência nas batalhas e mudam de forma.
+[1] Ouvi dizer que cada Pokémon tem a sua natureza, e que ela influencia os atributos dele!

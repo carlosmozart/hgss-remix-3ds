@@ -1,0 +1,76 @@
+#! nomes dialogo
+
+[0] 005bff99e3
+Você começou a treinar agora, não é?\nDá para ver!\rTudo bem! Todo mundo já foi novato\num dia!\rSe quiser, posso ensinar umas\ncoisinhas. Então tá! Venha comigo!\r
+
+[1] 567e943499
+Oh… Desculpe. Esqueci que você está\nsem os Tênis de Correr!\rVou tentar ir o mais devagar possível.\nVenha atrás de mim!\r
+
+[2] 4d191bfe6a
+Este é um Centro Pokémon. Aqui curam\nseus Pokémon num instante.\rVocê vai precisar muito dele, então é\nbom conhecer.\r
+
+[3] d69a187ee0
+Este é um Poké Mart. Vende Poké Bolas\npara capturar Pokémon selvagens e\foutros itens úteis.\r
+
+[4] 3356b18e7d
+Por aqui se sai para a Rota 30.\rÉ lá que os Treinadores põem os\nPokémon para batalhar.\rUm pouco mais adiante, fica a casa do\nSr. Pokémon.\r
+
+[5] ea01cdd366
+Este é o mar, como você pode ver.\rAlguns Pokémon só são encontrados\nna água.\r
+
+[6] 23c90b2426
+Pronto… Esta é a minha casa!\rPelo esforço de me acompanhar, vou lhe\ndar meus Tênis de Correr!\fAinda estão quentinhos!\r… …\rPeguei você, hein? Calma, estes são\nnovinhos em folha!\r
+
+[7] b420f7271a
+{STRVAR_1 3, 0, 0} recebeu os Tênis de Correr\ndo Vovô Guia!
+
+[8] 1f3ede134f
+As instruções dizem: “Toque no botão\nde correr na tela de toque.”\rE também: “Ou corra segurando o\nBotão B.”\r
+
+[9] 35d24d9bdc
+…Uf… Uf… Cheguei a tempo…\rEsqueci uma coisa. Este é mais um\npresente meu!\rTome.\r
+
+[10] 6ea60313db
+O Vovô Guia pôs o Cartão do Mapa no\nPokégear de {STRVAR_1 3, 0, 0}!
+
+[11] 3fc20b1d82
+Agora o Pokégear de {STRVAR_1 3, 0, 0} mostra\no Mapa da Cidade!\r
+
+[12] 7046e5dbd3
+Escolha o Pokégear na tela de toque e\ndepois o ícone do Mapa da Cidade.\rVocê verá o mapa da região onde está!\rO Pokégear fica mais útil a cada Cartão\nque ganha.\rBoa sorte na sua viagem!\r
+
+[13] 38e70e51f8
+…\rVocê ganhou um Pokémon no Laboratório.\nQue desperdício.\rÉ um Pokémon bom demais para alguém\nfraco como você.\r… Não entendeu o que estou dizendo?\rPois eu também tenho um bom Pokémon.\nVou mostrar!\r
+
+[14] 6b77ea67aa
+…\rQuer saber quem eu sou? …\rEu vou ser o maior Treinador Pokémon\ndo mundo.\r
+
+[15] 93cdd03394
+Devolve isso!\nÉ o meu Cartão de Treinador!\rEssa não! Você viu o meu nome…\r
+
+[16] eb9753e6bf
+Falou com o velhinho perto do\nCentro Pokémon?\rEle põe um Mapa de Johto no\nseu Pokégear.
+
+[17] 70826fe889
+Com um Pokémon do lado, qualquer\npasseio é divertido.
+
+[18] 85ae252d57
+A casa do Sr. Pokémon ainda fica\nmais adiante.\rVocê iria correndo, se tivesse Tênis\nde Correr.\rMas cuidado com os Treinadores e os\nPokémon selvagens!\rO barulho da corrida chama a\natenção deles.
+
+[19] 2adfb3431a
+Batalhei com os Treinadores da\nestrada. Meus Pokémon perderam.\rEstão em frangalhos! Tenho que\nlevá-los a um Centro Pokémon.
+
+[20] 2d32275d6e
+Um Pokémon que eu capturei tinha um\nitem. Acho que é Água Mística.\rEu não preciso. Você quer?\r
+
+[21] 0cb9695434
+Bom, vou voltar à minha pescaria.
+
+[22] 97f7c89b2c
+Você não tem espaço para isto.
+
+[23] 9bc8e5c395
+Cherrygrove\nA Cidade das Flores Perfumadas
+
+[24] 96b7daec2b
+Casa do Vovô Guia\nO Velhinho Ligeirinho e Cheio de Energia

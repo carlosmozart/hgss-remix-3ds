@@ -1,0 +1,1542 @@
+# Itens com artigo, por extenso, para o meio das frases ("achou uma Poção").
+# Nas frases cabem 32 códigos: 19 letras depois de "uma" e 20 depois de "um".
+#! largura=170 codigos=32 unicos
+
+[1] c0195bc9e5
+uma {COLOR 255}Bola Mestra{COLOR 0}
+
+[2] b252ebdbe6
+uma {COLOR 255}Ultra Bola{COLOR 0}
+
+[3] a1a69f2b4e
+uma {COLOR 255}Grande Bola{COLOR 0}
+
+[4] 1ca3f87546
+uma {COLOR 255}Poké Bola{COLOR 0}
+
+[5] 09accaa2c3
+uma {COLOR 255}Bola Safári{COLOR 0}
+
+[6] f65711ec28
+uma {COLOR 255}Bola Tela{COLOR 0}
+
+[7] 99cb79b0f1
+uma {COLOR 255}Bola Mergulho{COLOR 0}
+
+[8] 6b2df75d0e
+uma {COLOR 255}Bola de Ninho{COLOR 0}
+
+[9] 637acf7b14
+uma {COLOR 255}Bola de Repetição{COLOR 0}
+
+[10] cb46127ede
+uma {COLOR 255}Bola Tempo{COLOR 0}
+
+[11] fbef8d5945
+uma {COLOR 255}Bola Luxo{COLOR 0}
+
+[12] 6c3eb2797d
+uma {COLOR 255}Bola Presenteada{COLOR 0}
+
+[13] 9d3fa84a65
+uma {COLOR 255}Bola de Penumbra{COLOR 0}
+
+[14] ce558a0a8f
+uma {COLOR 255}Bola de Cura{COLOR 0}
+
+[15] d980c1408a
+uma {COLOR 255}Bola Rápida{COLOR 0}
+
+[16] 56dc8e8e6b
+uma {COLOR 255}Bola Estima{COLOR 0}
+
+[17] 4801b5e418
+uma {COLOR 255}Poção{COLOR 0}
+
+[18] e25f5f27d8
+um {COLOR 255}Antídoto{COLOR 0}
+
+[19] fbb3353e6d
+um {COLOR 255}Antiqueimadura{COLOR 0}
+
+[20] b6fbee9553
+um {COLOR 255}Descongelante{COLOR 0}
+
+[21] 3bd36d4506
+um {COLOR 255}Despertar{COLOR 0}
+
+[22] cc362b033b
+uma {COLOR 255}Cura de Paralisia{COLOR 0}
+
+[23] 027b4c8829
+uma {COLOR 255}Restauração{COLOR 0}
+
+[24] 1fec534108
+uma {COLOR 255}Poção Máxima{COLOR 0}
+
+[25] 97c98f52ce
+uma {COLOR 255}Hiperpoção{COLOR 0}
+
+[26] 9be833cdb5
+uma {COLOR 255}Superpoção{COLOR 0}
+
+[27] 830bc43b0f
+uma {COLOR 255}Cura Total{COLOR 0}
+
+[28] 43efaed517
+um {COLOR 255}Reviver{COLOR 0}
+
+[29] c24a7564d4
+um {COLOR 255}Máximo Reviver{COLOR 0}
+
+[30] eb4c6575ac
+uma {COLOR 255}Água Fresca{COLOR 0}
+
+[31] aed89470a3
+um {COLOR 255}Refrigerante{COLOR 0}
+
+[32] dc9b9b12d8
+uma {COLOR 255}Limonada{COLOR 0}
+
+[33] 1dfb0c6ceb
+um {COLOR 255}Leite Moomoo{COLOR 0}
+
+[34] a9d16f0dfa
+um {COLOR 255}Pó Energético{COLOR 0}
+
+[35] c83fb143d6
+uma {COLOR 255}Raiz Energética{COLOR 0}
+
+[36] 3e1d8425f2
+um {COLOR 255}Pó Curativo{COLOR 0}
+
+[37] bcc73b121d
+uma {COLOR 255}Erva Reviver{COLOR 0}
+
+[38] e235ae75ec
+um {COLOR 255}Éter{COLOR 0}
+
+[39] f25f009186
+um {COLOR 255}Éter Máximo{COLOR 0}
+
+[40] 693218be72
+um {COLOR 255}Elixir{COLOR 0}
+
+[41] 8833207ef9
+um {COLOR 255}Elixir Máximo{COLOR 0}
+
+[42] 511d91424c
+um {COLOR 255}Biscoito de Lava{COLOR 0}
+
+[43] 2f0fabdf22
+um {COLOR 255}Suco de Fruta{COLOR 0}
+
+[44] 0dfa5e7cb0
+uma {COLOR 255}Cinza Sagrada{COLOR 0}
+
+[45] 1983dafdb8
+um {COLOR 255}PS Up{COLOR 0}
+
+[46] 1e7c511db3
+uma {COLOR 255}Proteína{COLOR 0}
+
+[47] 9cd4aaafb5
+um {COLOR 255}Ferro{COLOR 0}
+
+[48] e07c55f2a6
+um {COLOR 255}Carbono{COLOR 0}
+
+[49] cfaf3d2cc3
+um {COLOR 255}Cálcio{COLOR 0}
+
+[50] cb1c36a783
+um {COLOR 255}Doce Raro{COLOR 0}
+
+[51] ead6d3924c
+um {COLOR 255}PP Up{COLOR 0}
+
+[52] 039814b2aa
+um {COLOR 255}Zinco{COLOR 0}
+
+[53] 6af411198f
+um {COLOR 255}PP Máximo{COLOR 0}
+
+[54] f84dd46941
+um {COLOR 255}Doce da Floresta{COLOR 0}
+
+[55] e9bb1fc614
+uma {COLOR 255}Guarda Especial{COLOR 0}
+
+[56] 06d911f730
+um {COLOR 255}Golpe Medonho{COLOR 0}
+
+[57] bf4854bb80
+um {COLOR 255}Ataque X{COLOR 0}
+
+[58] 4abec55e3e
+uma {COLOR 255}Defesa X{COLOR 0}
+
+[59] 60c22528da
+uma {COLOR 255}Velocidade X{COLOR 0}
+
+[60] 572b06c43d
+uma {COLOR 255}Precisão X{COLOR 0}
+
+[61] a46e8b2109
+um {COLOR 255}Especial X{COLOR 0}
+
+[62] 33ceec26f5
+uma {COLOR 255}Defesa Especial X{COLOR 0}
+
+[63] 101b15c4d8
+um {COLOR 255}Pokéboneco{COLOR 0}
+
+[64] 662bfdba32
+uma {COLOR 255}Cauda Macia{COLOR 0}
+
+[65] 053d84b05c
+uma {COLOR 255}Flauta Azul{COLOR 0}
+
+[66] 53b3d42d16
+uma {COLOR 255}Flauta Amarela{COLOR 0}
+
+[67] 63cdaf1311
+uma {COLOR 255}Flauta Vermelha{COLOR 0}
+
+[68] 9780314da9
+uma {COLOR 255}Flauta Preta{COLOR 0}
+
+[69] d9c6e1191f
+uma {COLOR 255}Flauta Branca{COLOR 0}
+
+[70] 01a83c6fbe
+um {COLOR 255}Sal de Shoal{COLOR 0}
+
+[71] bd0c8d1b11
+uma {COLOR 255}Concha Shoal{COLOR 0}
+
+[72] 2aa652100d
+um {COLOR 255}Caco Vermelho{COLOR 0}
+
+[73] f3fbfa1b3e
+um {COLOR 255}Caco Azul{COLOR 0}
+
+[74] d2c4a7d600
+um {COLOR 255}Caco Amarelo{COLOR 0}
+
+[75] cebc947185
+um {COLOR 255}Caco Verde{COLOR 0}
+
+[76] b419a52b50
+um {COLOR 255}Super Repelente{COLOR 0}
+
+[77] f1944597ff
+um {COLOR 255}Repelente Máximo{COLOR 0}
+
+[78] addac9dfa6
+uma {COLOR 255}Corda de Fuga{COLOR 0}
+
+[79] b338ce8ff9
+um {COLOR 255}Repelente{COLOR 0}
+
+[80] 914c27dfed
+uma {COLOR 255}Pedra Solar{COLOR 0}
+
+[81] 08daa16866
+uma {COLOR 255}Pedra da Lua{COLOR 0}
+
+[82] 0456a92bae
+uma {COLOR 255}Pedra de Fogo{COLOR 0}
+
+[83] ca1d8b3ff9
+uma {COLOR 255}Pedra do Trovão{COLOR 0}
+
+[84] a4119a3c43
+uma {COLOR 255}Pedra d’Água{COLOR 0}
+
+[85] 618ab125dd
+uma {COLOR 255}Pedra Folha{COLOR 0}
+
+[86] ad891b36a4
+um {COLOR 255}Cogumelinho{COLOR 0}
+
+[87] f8119dd1f6
+um {COLOR 255}Cogumelão{COLOR 0}
+
+[88] 28f5dcb27b
+uma {COLOR 255}Pérola{COLOR 0}
+
+[89] 0ed9aa17be
+uma {COLOR 255}Pérola Grande{COLOR 0}
+
+[90] 802e7aba49
+um {COLOR 255}Pó Estelar{COLOR 0}
+
+[91] 4efa8769bd
+um {COLOR 255}Fragmento de Estrela{COLOR 0}
+
+[92] 7cef277409
+uma {COLOR 255}Pepita{COLOR 0}
+
+[93] f00a7e08e7
+uma {COLOR 255}Escama de Coração{COLOR 0}
+
+[94] a522bdcc27
+um {COLOR 255}Mel Doce{COLOR 0}
+
+[95] 6f2819eb71
+um {COLOR 255}Adubo de Crescimento{COLOR 0}
+
+[96] 1318c07b00
+um {COLOR 255}Adubo Úmido{COLOR 0}
+
+[97] 09ac8b6ce3
+um {COLOR 255}Adubo Firme{COLOR 0}
+
+[98] 9e2ce0811e
+um {COLOR 255}Adubo Viscoso{COLOR 0}
+
+[99] 369891b247
+um {COLOR 255}Fóssil Raiz{COLOR 0}
+
+[100] 1487938bcb
+um {COLOR 255}Fóssil Garra{COLOR 0}
+
+[101] ad432a6d98
+um {COLOR 255}Fóssil Espiral{COLOR 0}
+
+[102] c64bfb571c
+um {COLOR 255}Fóssil Cúpula{COLOR 0}
+
+[103] 57f736a41a
+um {COLOR 255}Âmbar Velho{COLOR 0}
+
+[104] 8ea601a371
+um {COLOR 255}Fóssil Armadura{COLOR 0}
+
+[105] 87e508e232
+um {COLOR 255}Fóssil Crânio{COLOR 0}
+
+[106] 1e3fa9f028
+um {COLOR 255}Osso Raro{COLOR 0}
+
+[107] 1110d0656e
+uma {COLOR 255}Pedra do Brilho{COLOR 0}
+
+[108] 6be8652064
+uma {COLOR 255}Pedra do Crepúsculo{COLOR 0}
+
+[109] bf75550a5e
+uma {COLOR 255}Pedra da Alvorada{COLOR 0}
+
+[110] bfddcc419d
+uma {COLOR 255}Pedra Oval{COLOR 0}
+
+[111] e37cf4e4c5
+uma {COLOR 255}Pedra Sagrada{COLOR 0}
+
+[112] 0155126a9a
+um {COLOR 255}Orbe de Platina{COLOR 0}
+
+[135] a8b1bd7736
+um {COLOR 255}Orbe de Diamante{COLOR 0}
+
+[136] 840ccd43f9
+um {COLOR 255}Orbe Brilhante{COLOR 0}
+
+[137] 269d65801d
+uma {COLOR 255}Carta Grama{COLOR 0}
+
+[138] f59f8cde8b
+uma {COLOR 255}Carta Chama{COLOR 0}
+
+[139] 388bb669f1
+uma {COLOR 255}Carta Bolha{COLOR 0}
+
+[140] 17789d219e
+uma {COLOR 255}Carta Floral{COLOR 0}
+
+[141] 4a7588a1ee
+uma {COLOR 255}Carta Túnel{COLOR 0}
+
+[142] e4b3fc515d
+uma {COLOR 255}Carta Aço{COLOR 0}
+
+[143] 8800b5afe9
+uma {COLOR 255}Carta Coração{COLOR 0}
+
+[144] fdfd142255
+uma {COLOR 255}Carta Neve{COLOR 0}
+
+[145] d552ece1b3
+uma {COLOR 255}Carta Espaço{COLOR 0}
+
+[146] cb614f5801
+uma {COLOR 255}Carta Aérea{COLOR 0}
+
+[147] c57e04fc8e
+uma {COLOR 255}Carta Mosaico{COLOR 0}
+
+[148] 6cf441f0cc
+uma {COLOR 255}Carta Tijolo{COLOR 0}
+
+[149] c13def5164
+uma {COLOR 255}Fruta Cheri{COLOR 0}
+
+[150] d347475414
+uma {COLOR 255}Fruta Chesto{COLOR 0}
+
+[151] 5f3c98470b
+uma {COLOR 255}Fruta Pecha{COLOR 0}
+
+[152] d2567f1088
+uma {COLOR 255}Fruta Rawst{COLOR 0}
+
+[153] 890d448f74
+uma {COLOR 255}Fruta Aspear{COLOR 0}
+
+[154] 707fb1c85f
+uma {COLOR 255}Fruta Leppa{COLOR 0}
+
+[155] 2c98994c25
+uma {COLOR 255}Fruta Oran{COLOR 0}
+
+[156] da5f5e2352
+uma {COLOR 255}Fruta Persim{COLOR 0}
+
+[157] ad86475784
+uma {COLOR 255}Fruta Lum{COLOR 0}
+
+[158] faa7217a3c
+uma {COLOR 255}Fruta Sitrus{COLOR 0}
+
+[159] 4389df1227
+uma {COLOR 255}Fruta Figy{COLOR 0}
+
+[160] 066fccab12
+uma {COLOR 255}Fruta Wiki{COLOR 0}
+
+[161] dcdd7e44cf
+uma {COLOR 255}Fruta Mago{COLOR 0}
+
+[162] a8ed8ffcc5
+uma {COLOR 255}Fruta Aguav{COLOR 0}
+
+[163] 8f35f380a9
+uma {COLOR 255}Fruta Iapapa{COLOR 0}
+
+[164] c0dd8f9a76
+uma {COLOR 255}Fruta Razz{COLOR 0}
+
+[165] aee240a993
+uma {COLOR 255}Fruta Bluk{COLOR 0}
+
+[166] b47638a95c
+uma {COLOR 255}Fruta Nanab{COLOR 0}
+
+[167] 91112c6382
+uma {COLOR 255}Fruta Wepear{COLOR 0}
+
+[168] 7b4d9a43e8
+uma {COLOR 255}Fruta Pinap{COLOR 0}
+
+[169] 4c8acfb6dd
+uma {COLOR 255}Fruta Pomeg{COLOR 0}
+
+[170] 7454adb6c3
+uma {COLOR 255}Fruta Kelpsy{COLOR 0}
+
+[171] e3139590fe
+uma {COLOR 255}Fruta Qualot{COLOR 0}
+
+[172] 495c57cbca
+uma {COLOR 255}Fruta Hondew{COLOR 0}
+
+[173] a46bb4b0d5
+uma {COLOR 255}Fruta Grepa{COLOR 0}
+
+[174] f0259f68a1
+uma {COLOR 255}Fruta Tamato{COLOR 0}
+
+[175] f3d942c307
+uma {COLOR 255}Fruta Cornn{COLOR 0}
+
+[176] 1d04bf8cd1
+uma {COLOR 255}Fruta Magost{COLOR 0}
+
+[177] 8072c32fca
+uma {COLOR 255}Fruta Rabuta{COLOR 0}
+
+[178] bcec60b63f
+uma {COLOR 255}Fruta Nomel{COLOR 0}
+
+[179] d7b5c7c2af
+uma {COLOR 255}Fruta Spelon{COLOR 0}
+
+[180] a949de4043
+uma {COLOR 255}Fruta Pamtre{COLOR 0}
+
+[181] 797d82e7ac
+uma {COLOR 255}Fruta Watmel{COLOR 0}
+
+[182] bec8c743fd
+uma {COLOR 255}Fruta Durin{COLOR 0}
+
+[183] 7603255305
+uma {COLOR 255}Fruta Belue{COLOR 0}
+
+[184] 3b9cec6228
+uma {COLOR 255}Fruta Occa{COLOR 0}
+
+[185] 74cf7ffd87
+uma {COLOR 255}Fruta Passho{COLOR 0}
+
+[186] 9bd3642c17
+uma {COLOR 255}Fruta Wacan{COLOR 0}
+
+[187] ebbfcf0fd0
+uma {COLOR 255}Fruta Rindo{COLOR 0}
+
+[188] 7d8c9f6107
+uma {COLOR 255}Fruta Yache{COLOR 0}
+
+[189] 610695799c
+uma {COLOR 255}Fruta Chople{COLOR 0}
+
+[190] cd577e0d1b
+uma {COLOR 255}Fruta Kebia{COLOR 0}
+
+[191] 4cb80f4d0c
+uma {COLOR 255}Fruta Shuca{COLOR 0}
+
+[192] b7f1e5db7d
+uma {COLOR 255}Fruta Coba{COLOR 0}
+
+[193] 7e43a0df58
+uma {COLOR 255}Fruta Payapa{COLOR 0}
+
+[194] 3c9f299e44
+uma {COLOR 255}Fruta Tanga{COLOR 0}
+
+[195] 413e16d6bc
+uma {COLOR 255}Fruta Charti{COLOR 0}
+
+[196] 8af03e23e1
+uma {COLOR 255}Fruta Kasib{COLOR 0}
+
+[197] 13d948ab45
+uma {COLOR 255}Fruta Haban{COLOR 0}
+
+[198] 300fbd0ef8
+uma {COLOR 255}Fruta Colbur{COLOR 0}
+
+[199] b20b5f48e4
+uma {COLOR 255}Fruta Babiri{COLOR 0}
+
+[200] 3ec8d33333
+uma {COLOR 255}Fruta Chilan{COLOR 0}
+
+[201] 591c927b2d
+uma {COLOR 255}Fruta Liechi{COLOR 0}
+
+[202] 6d5ae31481
+uma {COLOR 255}Fruta Ganlon{COLOR 0}
+
+[203] c4f43fbea5
+uma {COLOR 255}Fruta Salac{COLOR 0}
+
+[204] feb5f814ff
+uma {COLOR 255}Fruta Petaya{COLOR 0}
+
+[205] 85d9cff77e
+uma {COLOR 255}Fruta Apicot{COLOR 0}
+
+[206] a64dda10e9
+uma {COLOR 255}Fruta Lansat{COLOR 0}
+
+[207] b8be773c1c
+uma {COLOR 255}Fruta Starf{COLOR 0}
+
+[208] 837805ee16
+uma {COLOR 255}Fruta Enigma{COLOR 0}
+
+[209] 28240bf14a
+uma {COLOR 255}Fruta Micle{COLOR 0}
+
+[210] 5c290b9687
+uma {COLOR 255}Fruta Custap{COLOR 0}
+
+[211] eb668975b9
+uma {COLOR 255}Fruta Jaboca{COLOR 0}
+
+[212] 604954bd72
+uma {COLOR 255}Fruta Rowap{COLOR 0}
+
+[213] 6455d29d47
+um {COLOR 255}Pó Brilhante{COLOR 0}
+
+[214] 6bddf53027
+uma {COLOR 255}Erva Branca{COLOR 0}
+
+[215] 3b1e2c2501
+uma {COLOR 255}Pulseira Macho{COLOR 0}
+
+[216] c160b2e1cf
+um {COLOR 255}Compart. de Exp.{COLOR 0}
+
+[217] 9a8bdd198e
+uma {COLOR 255}Garra Rápida{COLOR 0}
+
+[218] 8e2964ba08
+um {COLOR 255}Guizo Calmante{COLOR 0}
+
+[219] 9f4d93c902
+uma {COLOR 255}Erva Mental{COLOR 0}
+
+[220] e0c927e615
+uma {COLOR 255}Faixa da Escolha{COLOR 0}
+
+[221] b47dc86d0d
+uma {COLOR 255}Pedra do Rei{COLOR 0}
+
+[222] 3c82dd8403
+um {COLOR 255}Pó Prateado{COLOR 0}
+
+[223] 89e8d3846f
+uma {COLOR 255}Moeda Amuleto{COLOR 0}
+
+[224] 39f4c2f254
+um {COLOR 255}Talismã Puro{COLOR 0}
+
+[225] b80a13e502
+uma {COLOR 255}Joia da Alma{COLOR 0}
+
+[226] b52d9ed637
+um {COLOR 255}Dente Abissal{COLOR 0}
+
+[227] 51e77e1406
+uma {COLOR 255}Escama Abissal{COLOR 0}
+
+[228] 9056915ad7
+uma {COLOR 255}Bola de Fumaça{COLOR 0}
+
+[229] 9d26963c1f
+uma {COLOR 255}Pedra da Eternidade{COLOR 0}
+
+[230] 3b4c2f89a4
+uma {COLOR 255}Faixa Focalizadora{COLOR 0}
+
+[231] 7a012c0d7c
+um {COLOR 255}Ovo da Sorte{COLOR 0}
+
+[232] f36ae26a4c
+uma {COLOR 255}Lente de Alcance{COLOR 0}
+
+[233] a60b3320f2
+um {COLOR 255}Revest. Metálico{COLOR 0}
+
+[234] 9b449f1fae
+as {COLOR 255}Sobras{COLOR 0}
+
+[235] 9d92200c9b
+uma {COLOR 255}Escama de Dragão{COLOR 0}
+
+[236] 67fdcea352
+uma {COLOR 255}Esfera de Luz{COLOR 0}
+
+[237] e1e8b00a4f
+uma {COLOR 255}Areia Macia{COLOR 0}
+
+[238] c222ffcced
+uma {COLOR 255}Pedra Dura{COLOR 0}
+
+[239] dce425b9df
+uma {COLOR 255}Semente Milagrosa{COLOR 0}
+
+[240] ebe680fc88
+os {COLOR 255}Óculos Pretos{COLOR 0}
+
+[241] fde2c01071
+uma {COLOR 255}Faixa Preta{COLOR 0}
+
+[242] 90b3542bed
+um {COLOR 255}Ímã{COLOR 0}
+
+[243] c5776643e7
+uma {COLOR 255}Água Mística{COLOR 0}
+
+[244] 8cf7279818
+um {COLOR 255}Bico Afiado{COLOR 0}
+
+[245] 102d994e18
+uma {COLOR 255}Farpa Venenosa{COLOR 0}
+
+[246] 3091d6bbb4
+um {COLOR 255}Gelo Eterno{COLOR 0}
+
+[247] 8fc938a4d4
+um {COLOR 255}Talismã de Feitiço{COLOR 0}
+
+[248] 4d9b0eb432
+uma {COLOR 255}Colher Torta{COLOR 0}
+
+[249] 74cca0ef01
+um {COLOR 255}Carvão{COLOR 0}
+
+[250] 175b544077
+uma {COLOR 255}Presa de Dragão{COLOR 0}
+
+[251] 5fc54f6108
+um {COLOR 255}Lenço de Seda{COLOR 0}
+
+[252] 24308fe344
+uma {COLOR 255}Melhora{COLOR 0}
+
+[253] e13f099cc6
+um {COLOR 255}Sino de Concha{COLOR 0}
+
+[254] 41b3a8cc15
+um {COLOR 255}Incenso do Mar{COLOR 0}
+
+[255] 3f51af864d
+um {COLOR 255}Incenso Calmo{COLOR 0}
+
+[256] 7efb7e37a6
+um {COLOR 255}Soco da Sorte{COLOR 0}
+
+[257] 7f46366349
+um {COLOR 255}Pó Metálico{COLOR 0}
+
+[258] d85279d68c
+um {COLOR 255}Osso Grosso{COLOR 0}
+
+[259] a8c0459c06
+um {COLOR 255}Alho-poró{COLOR 0}
+
+[260] 65a33187cc
+um {COLOR 255}Lenço Vermelho{COLOR 0}
+
+[261] cbbc79df60
+um {COLOR 255}Lenço Azul{COLOR 0}
+
+[262] fdf2d94860
+um {COLOR 255}Lenço Rosa{COLOR 0}
+
+[263] eb0cfddfe5
+um {COLOR 255}Lenço Verde{COLOR 0}
+
+[264] 8da1070505
+um {COLOR 255}Lenço Amarelo{COLOR 0}
+
+[265] 3f9ba10cbd
+uma {COLOR 255}Lente Ampla{COLOR 0}
+
+[266] be4511b56a
+uma {COLOR 255}Faixa Musculosa{COLOR 0}
+
+[267] 97e3eb7645
+os {COLOR 255}Óculos Sábios{COLOR 0}
+
+[268] e45451da4e
+um {COLOR 255}Cinto Perito{COLOR 0}
+
+[269] f7ab9f1c30
+uma {COLOR 255}Argila Leve{COLOR 0}
+
+[270] 761cd5a96d
+um {COLOR 255}Orbe da Vida{COLOR 0}
+
+[271] 4a32614bdd
+uma {COLOR 255}Erva de Força{COLOR 0}
+
+[272] 06053be44b
+um {COLOR 255}Orbe Tóxico{COLOR 0}
+
+[273] 5dd0dea0a9
+um {COLOR 255}Orbe Chama{COLOR 0}
+
+[274] 4a32f2b10c
+um {COLOR 255}Pó Rápido{COLOR 0}
+
+[275] 02a8a07a76
+uma {COLOR 255}Cinta de Foco{COLOR 0}
+
+[276] d56b486824
+uma {COLOR 255}Lente de Zoom{COLOR 0}
+
+[277] 433df8417a
+um {COLOR 255}Metrônomo{COLOR 0}
+
+[278] 143aedcf8d
+uma {COLOR 255}Bola de Ferro{COLOR 0}
+
+[279] 9254f8cdab
+uma {COLOR 255}Cauda Lenta{COLOR 0}
+
+[280] f64ced0d4d
+um {COLOR 255}Laço do Destino{COLOR 0}
+
+[281] 26a6f0a493
+um {COLOR 255}Lodo Preto{COLOR 0}
+
+[282] 085a14877c
+uma {COLOR 255}Rocha Gelada{COLOR 0}
+
+[283] eda13fc577
+uma {COLOR 255}Rocha Lisa{COLOR 0}
+
+[284] 07a751ab1e
+uma {COLOR 255}Rocha Quente{COLOR 0}
+
+[285] 654269e7a8
+uma {COLOR 255}Rocha Úmida{COLOR 0}
+
+[286] e02f3a581d
+uma {COLOR 255}Garra Firme{COLOR 0}
+
+[287] 81b6b86de9
+um {COLOR 255}Lenço da Escolha{COLOR 0}
+
+[288] 5b4a0e0f86
+uma {COLOR 255}Farpa Grudenta{COLOR 0}
+
+[289] a604664bc6
+uma {COLOR 255}Braçadeira de Poder{COLOR 0}
+
+[290] 1205d1f949
+um {COLOR 255}Cinto de Poder{COLOR 0}
+
+[291] 2f63c1d237
+uma {COLOR 255}Lente de Poder{COLOR 0}
+
+[292] 1b03ef9619
+uma {COLOR 255}Fita de Poder{COLOR 0}
+
+[293] 8fa7e18370
+uma {COLOR 255}Tornozeleira Poder{COLOR 0}
+
+[294] 38c285e02f
+um {COLOR 255}Peso de Poder{COLOR 0}
+
+[295] bcbdb070b4
+uma {COLOR 255}Casca Solta{COLOR 0}
+
+[296] c16c3f6032
+uma {COLOR 255}Raiz Grande{COLOR 0}
+
+[297] c6affa8c33
+os {COLOR 255}Óculos da Escolha{COLOR 0}
+
+[298] 2dc281e021
+uma {COLOR 255}Placa Flamejante{COLOR 0}
+
+[299] 7883298632
+uma {COLOR 255}Placa Aquosa{COLOR 0}
+
+[300] d6b737e246
+uma {COLOR 255}Placa Trovejante{COLOR 0}
+
+[301] cccd630718
+uma {COLOR 255}Placa do Prado{COLOR 0}
+
+[302] 544ac7769c
+uma {COLOR 255}Placa do Sincelo{COLOR 0}
+
+[303] 9b835446cd
+uma {COLOR 255}Placa do Punho{COLOR 0}
+
+[304] 1b3e9d2888
+uma {COLOR 255}Placa Tóxica{COLOR 0}
+
+[305] 27483c85a3
+uma {COLOR 255}Placa da Terra{COLOR 0}
+
+[306] 93034a8dd0
+uma {COLOR 255}Placa Celeste{COLOR 0}
+
+[307] 9aeb13571a
+uma {COLOR 255}Placa da Mente{COLOR 0}
+
+[308] de3c18e9e0
+uma {COLOR 255}Placa Rastejante{COLOR 0}
+
+[309] 7b1f9d9b75
+uma {COLOR 255}Placa Pétrea{COLOR 0}
+
+[310] c6400198a7
+uma {COLOR 255}Placa Espectral{COLOR 0}
+
+[311] 4c40df08e9
+uma {COLOR 255}Placa do Dragão{COLOR 0}
+
+[312] 5b70fba7b9
+uma {COLOR 255}Placa Tenebrosa{COLOR 0}
+
+[313] 6b6ba1de24
+uma {COLOR 255}Placa Férrea{COLOR 0}
+
+[314] d2610bda2e
+um {COLOR 255}Incenso Estranho{COLOR 0}
+
+[315] b9888917e8
+um {COLOR 255}Incenso de Rocha{COLOR 0}
+
+[316] f3d9a2ab75
+um {COLOR 255}Incenso Pleno{COLOR 0}
+
+[317] 70fd621e02
+um {COLOR 255}Incenso de Onda{COLOR 0}
+
+[318] fd3baeca64
+um {COLOR 255}Incenso de Rosa{COLOR 0}
+
+[319] be487596c4
+um {COLOR 255}Incenso da Sorte{COLOR 0}
+
+[320] 3802edabc1
+um {COLOR 255}Incenso Puro{COLOR 0}
+
+[321] 103969a50c
+um {COLOR 255}Protetor{COLOR 0}
+
+[322] 4f3a2f835d
+um {COLOR 255}Eletrizador{COLOR 0}
+
+[323] 7d5efa52b4
+um {COLOR 255}Magmarizador{COLOR 0}
+
+[324] fb3395f710
+um {COLOR 255}Disco Suspeito{COLOR 0}
+
+[325] a9f529f48c
+uma {COLOR 255}Capa do Ceifador{COLOR 0}
+
+[326] 992dfd0982
+uma {COLOR 255}Garra de Navalha{COLOR 0}
+
+[327] 628ba830a5
+uma {COLOR 255}Presa Afiada{COLOR 0}
+
+[328] 6ac79c4576
+uma {COLOR 255}MT01{COLOR 0}
+
+[329] 1cce1ff0af
+uma {COLOR 255}MT02{COLOR 0}
+
+[330] cde77984c5
+uma {COLOR 255}MT03{COLOR 0}
+
+[331] 3018ea5ffb
+uma {COLOR 255}MT04{COLOR 0}
+
+[332] 892ebc8a69
+uma {COLOR 255}MT05{COLOR 0}
+
+[333] 555854d42b
+uma {COLOR 255}MT06{COLOR 0}
+
+[334] 5f8bdf8258
+uma {COLOR 255}MT07{COLOR 0}
+
+[335] 22238a3a36
+uma {COLOR 255}MT08{COLOR 0}
+
+[336] 34e414438b
+uma {COLOR 255}MT09{COLOR 0}
+
+[337] 00344ede4c
+uma {COLOR 255}MT10{COLOR 0}
+
+[338] 4837c1ce0c
+uma {COLOR 255}MT11{COLOR 0}
+
+[339] fd5b3737e1
+uma {COLOR 255}MT12{COLOR 0}
+
+[340] 3aad1406f1
+uma {COLOR 255}MT13{COLOR 0}
+
+[341] f0fbdce14b
+uma {COLOR 255}MT14{COLOR 0}
+
+[342] 1c90298ed6
+uma {COLOR 255}MT15{COLOR 0}
+
+[343] e36ba41ea9
+uma {COLOR 255}MT16{COLOR 0}
+
+[344] 7c85a4ffb0
+uma {COLOR 255}MT17{COLOR 0}
+
+[345] 1ddf7565f3
+uma {COLOR 255}MT18{COLOR 0}
+
+[346] 1717f6756d
+uma {COLOR 255}MT19{COLOR 0}
+
+[347] 14196d60a2
+uma {COLOR 255}MT20{COLOR 0}
+
+[348] 112e1a8dfd
+uma {COLOR 255}MT21{COLOR 0}
+
+[349] 470da457c7
+uma {COLOR 255}MT22{COLOR 0}
+
+[350] 6fe769c3fd
+uma {COLOR 255}MT23{COLOR 0}
+
+[351] 6258a8f0d0
+uma {COLOR 255}MT24{COLOR 0}
+
+[352] 5ab5cc6c61
+uma {COLOR 255}MT25{COLOR 0}
+
+[353] be80e53285
+uma {COLOR 255}MT26{COLOR 0}
+
+[354] 50338ce370
+uma {COLOR 255}MT27{COLOR 0}
+
+[355] 6ae6af9152
+uma {COLOR 255}MT28{COLOR 0}
+
+[356] 3aca58947b
+uma {COLOR 255}MT29{COLOR 0}
+
+[357] edb3039a6e
+uma {COLOR 255}MT30{COLOR 0}
+
+[358] 7a89309b2f
+uma {COLOR 255}MT31{COLOR 0}
+
+[359] 1b65837415
+uma {COLOR 255}MT32{COLOR 0}
+
+[360] bf2266b3db
+uma {COLOR 255}MT33{COLOR 0}
+
+[361] 293978a24a
+uma {COLOR 255}MT34{COLOR 0}
+
+[362] fdad2f12a7
+uma {COLOR 255}MT35{COLOR 0}
+
+[363] 02a4b99f6a
+uma {COLOR 255}MT36{COLOR 0}
+
+[364] c92e2a4e7b
+uma {COLOR 255}MT37{COLOR 0}
+
+[365] ece35d9c00
+uma {COLOR 255}MT38{COLOR 0}
+
+[366] f92eb23fc3
+uma {COLOR 255}MT39{COLOR 0}
+
+[367] f6483428c7
+uma {COLOR 255}MT40{COLOR 0}
+
+[368] 5bb2f92f66
+uma {COLOR 255}MT41{COLOR 0}
+
+[369] 9e790cb8e1
+uma {COLOR 255}MT42{COLOR 0}
+
+[370] cd661216f8
+uma {COLOR 255}MT43{COLOR 0}
+
+[371] db0b0a627e
+uma {COLOR 255}MT44{COLOR 0}
+
+[372] ab13d2bbdf
+uma {COLOR 255}MT45{COLOR 0}
+
+[373] c45bcd9230
+uma {COLOR 255}MT46{COLOR 0}
+
+[374] c3880231e9
+uma {COLOR 255}MT47{COLOR 0}
+
+[375] bbbadd3f95
+uma {COLOR 255}MT48{COLOR 0}
+
+[376] d7522a803b
+uma {COLOR 255}MT49{COLOR 0}
+
+[377] d01ed663d2
+uma {COLOR 255}MT50{COLOR 0}
+
+[378] 6b292d5911
+uma {COLOR 255}MT51{COLOR 0}
+
+[379] 8029bd78fe
+uma {COLOR 255}MT52{COLOR 0}
+
+[380] c970027915
+uma {COLOR 255}MT53{COLOR 0}
+
+[381] 31e8a5c212
+uma {COLOR 255}MT54{COLOR 0}
+
+[382] 2b415c7a14
+uma {COLOR 255}MT55{COLOR 0}
+
+[383] 9de094b40e
+uma {COLOR 255}MT56{COLOR 0}
+
+[384] e58f7ed45b
+uma {COLOR 255}MT57{COLOR 0}
+
+[385] 68d0d9b81a
+uma {COLOR 255}MT58{COLOR 0}
+
+[386] c695de2e12
+uma {COLOR 255}MT59{COLOR 0}
+
+[387] 2bb0db91a5
+uma {COLOR 255}MT60{COLOR 0}
+
+[388] 039ae9fbf7
+uma {COLOR 255}MT61{COLOR 0}
+
+[389] 0dcce2c62f
+uma {COLOR 255}MT62{COLOR 0}
+
+[390] ae6ddd9696
+uma {COLOR 255}MT63{COLOR 0}
+
+[391] 6631aca931
+uma {COLOR 255}MT64{COLOR 0}
+
+[392] b17b4c770b
+uma {COLOR 255}MT65{COLOR 0}
+
+[393] d6acf0c15e
+uma {COLOR 255}MT66{COLOR 0}
+
+[394] ef7aad7efc
+uma {COLOR 255}MT67{COLOR 0}
+
+[395] f3cf6fa2b0
+uma {COLOR 255}MT68{COLOR 0}
+
+[396] 7a9e9209d0
+uma {COLOR 255}MT69{COLOR 0}
+
+[397] 37c9884e2f
+uma {COLOR 255}MT70{COLOR 0}
+
+[398] ce867be64e
+uma {COLOR 255}MT71{COLOR 0}
+
+[399] 21dd02ffb7
+uma {COLOR 255}MT72{COLOR 0}
+
+[400] c9bfc81931
+uma {COLOR 255}MT73{COLOR 0}
+
+[401] 33fa43f84e
+uma {COLOR 255}MT74{COLOR 0}
+
+[402] 5fc45e8c59
+uma {COLOR 255}MT75{COLOR 0}
+
+[403] 52428cbac4
+uma {COLOR 255}MT76{COLOR 0}
+
+[404] 47e3940d51
+uma {COLOR 255}MT77{COLOR 0}
+
+[405] 9c73354114
+uma {COLOR 255}MT78{COLOR 0}
+
+[406] d96d76096a
+uma {COLOR 255}MT79{COLOR 0}
+
+[407] c076745e16
+uma {COLOR 255}MT80{COLOR 0}
+
+[408] 96b5e7e07c
+uma {COLOR 255}MT81{COLOR 0}
+
+[409] 4222cd0066
+uma {COLOR 255}MT82{COLOR 0}
+
+[410] 6928e067b7
+uma {COLOR 255}MT83{COLOR 0}
+
+[411] cf85d6c0fd
+uma {COLOR 255}MT84{COLOR 0}
+
+[412] e2a45604eb
+uma {COLOR 255}MT85{COLOR 0}
+
+[413] 4003e57ba9
+uma {COLOR 255}MT86{COLOR 0}
+
+[414] b2613951d3
+uma {COLOR 255}MT87{COLOR 0}
+
+[415] 9d77f8ea8f
+uma {COLOR 255}MT88{COLOR 0}
+
+[416] 52e43e6bac
+uma {COLOR 255}MT89{COLOR 0}
+
+[417] e8c62cff9e
+uma {COLOR 255}MT90{COLOR 0}
+
+[418] 4f8f37dfdf
+uma {COLOR 255}MT91{COLOR 0}
+
+[419] 93b7a703a8
+uma {COLOR 255}MT92{COLOR 0}
+
+[420] daf8f52d78
+uma {COLOR 255}MO01{COLOR 0}
+
+[421] 3dc1c304f2
+uma {COLOR 255}MO02{COLOR 0}
+
+[422] d898aec975
+uma {COLOR 255}MO03{COLOR 0}
+
+[423] df935f71c2
+uma {COLOR 255}MO04{COLOR 0}
+
+[424] 88f066526c
+uma {COLOR 255}MO05{COLOR 0}
+
+[425] 60a07bb199
+uma {COLOR 255}MO06{COLOR 0}
+
+[426] c27131ad86
+uma {COLOR 255}MO07{COLOR 0}
+
+[427] 5ce222d5df
+uma {COLOR 255}MO08{COLOR 0}
+
+[429] f8860dfc50
+um {COLOR 255}Saco de Saque{COLOR 0}
+
+[430] d6fb047692
+um {COLOR 255}Regulamento{COLOR 0}
+
+[431] 72527071de
+um {COLOR 255}Poké Radar{COLOR 0}
+
+[432] f5754126d3
+um {COLOR 255}Cartão de Pontos{COLOR 0}
+
+[433] c1a63b565e
+um {COLOR 255}Diário{COLOR 0}
+
+[434] 69c9cd01d2
+um {COLOR 255}Estojo de Selos{COLOR 0}
+
+[435] 3f0c2e81ec
+um {COLOR 255}Estojo de Moda{COLOR 0}
+
+[436] 0de020cfc7
+uma {COLOR 255}Bolsa de Selos{COLOR 0}
+
+[437] 54bbcff40c
+um {COLOR 255}Bloco de Amigos{COLOR 0}
+
+[438] 1ea9932c0f
+uma {COLOR 255}Chave da Usina{COLOR 0}
+
+[439] 28b7d9966a
+um {COLOR 255}Amuleto Velho{COLOR 0}
+
+[440] 6526def450
+uma {COLOR 255}Chave Galáctica{COLOR 0}
+
+[441] 864a74cf21
+uma {COLOR 255}Corrente Vermelha{COLOR 0}
+
+[442] 751a7c462b
+um {COLOR 255}Mapa{COLOR 0}
+
+[443] 613955b983
+um {COLOR 255}Explorador VS{COLOR 0}
+
+[444] 0dd9be55ca
+uma {COLOR 255}Sacola de Moedas{COLOR 0}
+
+[445] 7d52948540
+uma {COLOR 255}Vara Antiga{COLOR 0}
+
+[446] 46342d1168
+uma {COLOR 255}Vara Boa{COLOR 0}
+
+[447] 04926b1abc
+uma {COLOR 255}Supervara{COLOR 0}
+
+[448] d09a1034d8
+um {COLOR 255}Regador Psyduck{COLOR 0}
+
+[449] 7b628d3af4
+uma {COLOR 255}Caixa de Poffins{COLOR 0}
+
+[450] da08ebee41
+uma {COLOR 255}Bicicleta{COLOR 0}
+
+[451] 54efd5aadf
+uma {COLOR 255}Chave da Suíte{COLOR 0}
+
+[452] f3ccba6f80
+a {COLOR 255}Carta do Oak{COLOR 0}
+
+[453] 8b104523df
+uma {COLOR 255}Pena Lunar{COLOR 0}
+
+[454] fc18ce6bfd
+um {COLOR 255}Cartão de Sócio{COLOR 0}
+
+[455] d88fe639c6
+uma {COLOR 255}Flauta Celeste{COLOR 0}
+
+[456] 5571a4a338
+um {COLOR 255}Bilhete S.S.{COLOR 0}
+
+[457] 0914329ba2
+um {COLOR 255}Passe de Concurso{COLOR 0}
+
+[458] e5ebd3da25
+uma {COLOR 255}Pedra Magma{COLOR 0}
+
+[459] bee321a2fe
+um {COLOR 255}Pacote{COLOR 0}
+
+[460] 88a7b843ab
+um {COLOR 255}Cupom 1{COLOR 0}
+
+[461] c7157aea7c
+um {COLOR 255}Cupom 2{COLOR 0}
+
+[462] 639be2f968
+um {COLOR 255}Cupom 3{COLOR 0}
+
+[463] e60f85876c
+uma {COLOR 255}Chave do Depósito{COLOR 0}
+
+[464] b42be80a05
+um {COLOR 255}Remédio Secreto{COLOR 0}
+
+[465] 32a9d68518
+um {COLOR 255}Registro de Batalhas{COLOR 0}
+
+[466] 5259e19892
+uma {COLOR 255}Gracídea{COLOR 0}
+
+[467] e5c4ea4016
+uma {COLOR 255}Chave Secreta{COLOR 0}
+
+[468] 69119e5d72
+uma {COLOR 255}Caixa de Bolotas{COLOR 0}
+
+[469] f465d0bf28
+um {COLOR 255}Relatório UNOWN{COLOR 0}
+
+[470] 701067a40f
+os {COLOR 255}Vasos de Frutas{COLOR 0}
+
+[471] 8b1577ca32
+um {COLOR 255}Achador de Itens{COLOR 0}
+
+[472] 23aa7d8510
+um {COLOR 255}Cartão Azul{COLOR 0}
+
+[473] 20dcea95bc
+uma {COLOR 255}Cauda de SLOWPOKE{COLOR 0}
+
+[474] 500ab3a0ae
+um {COLOR 255}Sino Cintilante{COLOR 0}
+
+[475] 3a11735961
+um {COLOR 255}Cartão-chave{COLOR 0}
+
+[476] 643234ad44
+uma {COLOR 255}Chave do Porão{COLOR 0}
+
+[477] f489b42e18
+um {COLOR 255}Regador Squirtle{COLOR 0}
+
+[478] 4c460bd43c
+uma {COLOR 255}Escama Vermelha{COLOR 0}
+
+[479] 42d396c615
+um {COLOR 255}Item Perdido{COLOR 0}
+
+[480] 86c9d1d2cd
+um {COLOR 255}Passe{COLOR 0}
+
+[481] e9b3fddbb1
+uma {COLOR 255}Peça de Máquina{COLOR 0}
+
+[482] 079502cb60
+uma {COLOR 255}Asa de Prata{COLOR 0}
+
+[483] 4423293011
+uma {COLOR 255}Asa Arco-Íris{COLOR 0}
+
+[484] 548d9c72d8
+um {COLOR 255}Ovo Misterioso{COLOR 0}
+
+[485] 4c2b34f347
+uma {COLOR 255}Bolota Vermelha{COLOR 0}
+
+[486] a04f0d9163
+uma {COLOR 255}Bolota Amarela{COLOR 0}
+
+[487] 249389d611
+uma {COLOR 255}Bolota Azul{COLOR 0}
+
+[488] 8f541ce060
+uma {COLOR 255}Bolota Verde{COLOR 0}
+
+[489] aea8d2e12e
+uma {COLOR 255}Bolota Rosa{COLOR 0}
+
+[490] e1577679b8
+uma {COLOR 255}Bolota Branca{COLOR 0}
+
+[491] b1eac1bfe5
+uma {COLOR 255}Bolota Preta{COLOR 0}
+
+[492] d12ccd6062
+uma {COLOR 255}Bola Veloz{COLOR 0}
+
+[493] 898d359d12
+uma {COLOR 255}Bola de Nível{COLOR 0}
+
+[494] 62287fdfdf
+uma {COLOR 255}Bola Isca{COLOR 0}
+
+[495] e77ae627fc
+uma {COLOR 255}Bola Pesada{COLOR 0}
+
+[496] eeb48f7d2a
+uma {COLOR 255}Bola Amor{COLOR 0}
+
+[497] 9fabf7720b
+uma {COLOR 255}Bola Amiga{COLOR 0}
+
+[498] bcc9be966e
+uma {COLOR 255}Bola Lua{COLOR 0}
+
+[499] 4a499b252e
+uma {COLOR 255}Bola Parque{COLOR 0}
+
+[500] 1195434bd2
+uma {COLOR 255}Bola do Park{COLOR 0}
+
+[501] de9e6a08ad
+um {COLOR 255}Álbum de Fotos{COLOR 0}
+
+[502] fbd6c5679d
+os {COLOR 255}Sons do GB{COLOR 0}
+
+[503] a7da7a9043
+um {COLOR 255}Sino das Marés{COLOR 0}
+
+[504] 359acbd8f3
+um {COLOR 255}Doce da Fúria{COLOR 0}
+
+[505] 0ee95b34d1
+um {COLOR 255}Cartão de Dados 01{COLOR 0}
+
+[506] 221b1df195
+um {COLOR 255}Cartão de Dados 02{COLOR 0}
+
+[507] 302ac07f02
+um {COLOR 255}Cartão de Dados 03{COLOR 0}
+
+[508] 16c141ca42
+um {COLOR 255}Cartão de Dados 04{COLOR 0}
+
+[509] b5eafa0ded
+um {COLOR 255}Cartão de Dados 05{COLOR 0}
+
+[510] dda82a928e
+um {COLOR 255}Cartão de Dados 06{COLOR 0}
+
+[511] 25615a5a17
+um {COLOR 255}Cartão de Dados 07{COLOR 0}
+
+[512] 65636ee6d0
+um {COLOR 255}Cartão de Dados 08{COLOR 0}
+
+[513] 8c7bf5af24
+um {COLOR 255}Cartão de Dados 09{COLOR 0}
+
+[514] 1a2363ba86
+um {COLOR 255}Cartão de Dados 10{COLOR 0}
+
+[515] 867e4b7de4
+um {COLOR 255}Cartão de Dados 11{COLOR 0}
+
+[516] 2530eb01ac
+um {COLOR 255}Cartão de Dados 12{COLOR 0}
+
+[517] a5f89bf2a2
+um {COLOR 255}Cartão de Dados 13{COLOR 0}
+
+[518] cf2f98dca2
+um {COLOR 255}Cartão de Dados 14{COLOR 0}
+
+[519] 04ff1cf22a
+um {COLOR 255}Cartão de Dados 15{COLOR 0}
+
+[520] 65d8cbf7ac
+um {COLOR 255}Cartão de Dados 16{COLOR 0}
+
+[521] e4fddadc03
+um {COLOR 255}Cartão de Dados 17{COLOR 0}
+
+[522] d054e8e468
+um {COLOR 255}Cartão de Dados 18{COLOR 0}
+
+[523] ecfbfc8cef
+um {COLOR 255}Cartão de Dados 19{COLOR 0}
+
+[524] 8ce63b1c55
+um {COLOR 255}Cartão de Dados 20{COLOR 0}
+
+[525] b8105300d5
+um {COLOR 255}Cartão de Dados 21{COLOR 0}
+
+[526] 20374944a5
+um {COLOR 255}Cartão de Dados 22{COLOR 0}
+
+[527] 7f8166cccd
+um {COLOR 255}Cartão de Dados 23{COLOR 0}
+
+[528] b49efadfb3
+um {COLOR 255}Cartão de Dados 24{COLOR 0}
+
+[529] 1892dc9ae8
+um {COLOR 255}Cartão de Dados 25{COLOR 0}
+
+[530] 19a788ad3b
+um {COLOR 255}Cartão de Dados 26{COLOR 0}
+
+[531] a8e280723d
+um {COLOR 255}Cartão de Dados 27{COLOR 0}
+
+[532] e9823ab258
+um {COLOR 255}Orbe Verde{COLOR 0}
+
+[533] c3359f9db0
+uma {COLOR 255}Cápsula Trancada{COLOR 0}
+
+[534] 54648b6208
+um {COLOR 255}Orbe Vermelho{COLOR 0}
+
+[535] abb9bbf2c8
+um {COLOR 255}Orbe Azul{COLOR 0}
+
+[536] 015f32bd1c
+uma {COLOR 255}Pedra Enigma{COLOR 0}

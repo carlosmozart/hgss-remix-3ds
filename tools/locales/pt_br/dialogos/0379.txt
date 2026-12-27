@@ -1,0 +1,5 @@
+[0] Você deve estar viajando para treinar. Já desafiou o Ginásio Pokémon?
+[2] Lyra: Eu sabia que era você, {P}!|Como foi que passou na minha frente? Tome uma coisa legal por me surpreender, {P}!
+[3] =2 Lyra:>Ethan:
+[4,5] O Registro de Batalhas pode gravar suas batalhas Pokémon.|Agora tenho que ir! Da próxima vez, você não me passa!
+[6,7] Vamos, MARILL!

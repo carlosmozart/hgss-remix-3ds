@@ -1,0 +1,11 @@
+# Apagar o jogo salvo.
+#! largura=208
+
+[0] 044f4210f4
+Apagar todos os dados salvos?
+
+[1] c292e0d7af
+Depois de apagados, os dados\nnão podem ser recuperados.\rOs dados registrados do Pokéwalker\ntambém serão apagados.\rApagar os dados mesmo assim?
+
+[2] 92542f4d41
+Apagando todos os dados.\nNão desligue o aparelho.

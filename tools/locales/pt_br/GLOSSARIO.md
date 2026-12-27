@@ -1,0 +1,222 @@
+# Glossário PT-BR
+
+Traduzir o máximo possível, com a **nomenclatura oficial do Brasil**: jogos em
+português, TCG, mangá e anime, nessa ordem. Fonte de consulta: os nomes
+"Brazilian Portuguese" (`pt_br`) do Bulbapedia, conferidos em 26/12/2026.
+
+A base é o glossário do Pokémon Emerald 3DS em português, do mesmo autor. Um
+nome já usado lá continua igual aqui, salvo os casos listados em
+[Diferenças para o Emerald](#diferenças-para-o-emerald).
+
+Antes de usar um termo novo, procure o oficial. Se não houver, escolha e registre
+em [Escolhas do projeto](#escolhas-do-projeto).
+
+## Regras
+
+- **Caixa:** a de HGSS, com iniciais maiúsculas (Poção, Rota 29, Monte Silver), e
+  não a do Emerald (POÇÃO). Sugestão do roadmap; falta o autor confirmar.
+- **Não se traduzem:** espécies (ficam em maiúsculas, como no jogo: SLOWPOKE),
+  personagens e o nome próprio dos lugares.
+- **Lugares:** traduz-se a parte genérica (Lago da Fúria). Na placa, a cidade
+  leva só o nome (New Bark); nos diálogos, "Cidade de New Bark".
+- **Tratamento:** "você", tom informal. Texto que serve para menino e menina não
+  flexiona gênero.
+- **Pokémon** é masculino: "o MAREEP".
+- **Medidas** em metros, quilos e graus Celsius, arredondadas como alguém diria.
+- **Aspas e apóstrofo** do jogo: “ ” e ’, nunca os retos.
+
+### Tamanho
+
+Nenhum nome de golpe, item, habilidade ou classe em inglês passa de 72 pixels, e
+as janelas foram feitas para isso. Quando o oficial não cabe:
+
+1. corta-se a primeira palavra longa, com ponto: Ataque de Asa → Ataq. de Asa;
+2. se ficar estranho, tira-se o "de": Bomba de Lama → Bomba Lama;
+3. ou usa-se outro nome oficial que caiba: Corpo-a-corpo → Multi Soco.
+
+Nos diálogos e descrições vale o nome inteiro. As listas completas, já
+abreviadas, são os catálogos em `msg/`:
+
+| Catálogo | Conteúdo |
+|---|---|
+| `0034.txt` | naturezas |
+| `0005.txt`, `0006.txt`, `0197.txt` | batalha: Bolsa, equipe, mensagens e botões |
+| `0010.txt`, `0226.txt` | Bolsa e nomes dos bolsos |
+| `0300.txt` | equipe |
+| `0024.txt`, `0025.txt` | PC: botões, fundos e mensagens |
+| `0191.txt` | menus de escolha: PC, loja e botões comuns (o resto falta) |
+| `0232.txt`, `0233.txt` | Cartas |
+| `0424.txt` | Fitas |
+| `0435.txt` | loja |
+| `0040.txt`, `0423.txt` | salvar e avisos do campo (o `0040` ainda está pela metade) |
+| `0045.txt`, `0196.txt` | opções; menu do campo e botão de ação |
+| `0007.txt`–`0009.txt`, `0017.txt`, `0229.txt`, `0442.txt` | tela inicial e avisos do jogo salvo |
+| `0044.txt`, `0443.txt`, `0639.txt` | condições, atributos e sabores, para as frases da batalha |
+| `0221.txt`, `0722.txt`, `0749.txt` | descrições de itens, Habilidades e golpes |
+| `0222.txt` | itens |
+| `0279.txt` | lugares |
+| `0720.txt` | habilidades |
+| `0730.txt` | classes de treinador |
+| `0735.txt` | tipos |
+| `0003.txt` | golpes por extenso, para "X usou Y!" |
+| `0223.txt`, `0224.txt` | itens por extenso, com artigo e no plural |
+| `0239.txt`, `0302.txt` | meses; resumo do Pokémon |
+| `0750.txt`, `0751.txt` | golpes, em caixa normal e em maiúsculas |
+
+## Termos oficiais
+
+| Inglês | Português | Observação |
+|---|---|---|
+| Ability | Habilidade | |
+| Apricorn | Bolota | |
+| Badge | Insígnia | |
+| Bag | Bolsa | |
+| Battle Tower / Factory / Castle / Arcade | Torre / Fábrica / Castelo / Arcade de Batalha | |
+| Battle Hall | Palco de Batalha | |
+| Berry | Fruta | "Fruta Oran" |
+| Burned Tower | Torre Queimada | |
+| Day Care | Creche Pokémon | |
+| Dragon's Den | Toca do Dragão | |
+| Egg | Ovo | |
+| Elite Four | Elite dos Quatro | "Elite dos 4" na classe |
+| Friendship | Amizade | |
+| Great Ball / Ultra Ball / Master Ball | Grande Bola / Ultra Bola / Bola Mestra | |
+| Gym / Gym Leader | Ginásio / Líder de Ginásio | "Líder" na classe |
+| Hall of Fame | Hall da Fama | |
+| HP | PS (Pontos de Saúde) | |
+| Lake of Rage | Lago da Fúria | |
+| Level | Nível (Nv.) | |
+| Lighthouse (Olivine) | Farol | |
+| Mom | Mamãe | |
+| Move Tutor | Tutor de Golpes | o oficial diz "Movimentos"; o jogo todo diz golpe |
+| National Park | Parque Nacional | |
+| Nickname | Apelido | |
+| Pal Park | Pal Park | |
+| Poké Ball | Poké Bola | |
+| Poké Mart | Poké Mart | |
+| Pokéathlon | Pokéathlon | |
+| Pokégear | Pokégear | |
+| Pokémon Center | Centro Pokémon | |
+| Pokémon League | Liga Pokémon | |
+| Ribbon | Fita | |
+| Rocket Executive | Executivo da Equipe Rocket | |
+| Rocket Grunt | Recruta da Equipe Rocket | |
+| Route | Rota | |
+| Running Shoes | Tênis de Correr | |
+| Safari Zone | Zona de Safári | |
+| Slowpoke Well | Poço dos SLOWPOKE | |
+| Sprout Tower | Torre Sprout | |
+| Stat | Atributo | |
+| Status condition | Condição de status | |
+| Team Rocket | Equipe Rocket | |
+| TM / HM | MT / MO (Máquina Técnica / Oculta) | |
+| Union Room | Sala União | no Brasil ficou em inglês; vale a do Emerald |
+| Victory Road | Estrada da Vitória | |
+| Vs. Seeker | Explorador VS | |
+| Wild Pokémon | Pokémon selvagem | "RATTATA selvagem" |
+
+Atributos: PS, Ataque, Defesa, Ataque Especial, Defesa Especial, Velocidade;
+Precisão e Evasão. Tipos: Normal, Lutador, Voador, Venenoso, Terrestre, Pedra,
+Inseto, Fantasma, Aço, Fogo, Água, Planta, Elétrico, Psíquico, Gelo, Dragão,
+Sombrio.
+
+Provas do Pokéathlon: Barreira de Choque (Hurdle Dash), Fora do Ringue (Ring Drop),
+Lançamento de Neve (Snow Throw), Salto de Lâmpada (Lamp Jump), Corrida de
+Revezamento (Relay Run), Quebra-bloco (Block Smash), Círculo de Empurrões (Circle
+Push), Pegador de Disco (Disc Catch), Pega-bandeira (Pennant Capture) e Lança-bola
+(Goal Roll).
+
+## Escolhas do projeto
+
+Sem nome oficial encontrado. Valem até aparecer um.
+
+| Inglês | Português | Motivo |
+|---|---|---|
+| Zephyr / Hive / Plain / Fog Badge | Insígnia do Zéfiro / da Colmeia / da Planície / da Névoa | a conferir na dublagem do anime |
+| Storm / Mineral / Glacier / Rising Badge | Insígnia da Tempestade / Mineral / da Geleira / da Ascensão | idem |
+| Boulder / Cascade / Thunder / Rainbow Badge | Insígnia da Rocha / da Cascata / do Trovão / do Arco-Íris | idem |
+| Soul / Marsh / Volcano / Earth Badge | Insígnia da Alma / do Pântano / do Vulcão / da Terra | idem |
+| Bell Tower / Bellchime Trail | Torre do Sino / Trilha do Sino | a oficial antiga é a Tin Tower |
+| Bug-Catching Contest | Concurso de Captura de Insetos | |
+| Champion | Campeão / Campeã | dito ao jogador: "chegar ao topo da Liga" |
+| Dark Cave / Ice Path / Whirl Islands | Caverna Escura / Trilha de Gelo / Ilhas Redemoinho | |
+| Department Store | Loja de Departamentos | andares: T, 1º, 2º… |
+| Dowsing Machine | Achador de Itens | é a função do item |
+| Game Corner / Coins | Salão de Jogos / Fichas | como no Emerald |
+| GTS / Wi-Fi Plaza | GTS / Praça Wi-Fi | |
+| Key Items | Itens Chave | sem hífen, para caber no bolso da Bolsa |
+| Kimono Girl | Moça de Quimono | |
+| Move Deleter / Move Reminder | Apagador / Relembrador de Golpes | |
+| Mt. (Silver, Moon, Mortar) | Monte | |
+| Mystery Gift | Presente Misterioso | |
+| Name Rater | Avaliador de Nomes | |
+| Poffin | Poffin | |
+| Radio Tower | Torre de Rádio | |
+| Ruins of Alph / UNOWN | Ruínas de Alph / UNOWN | |
+| Sage | Sábio | |
+| Trainer Card | Cartão de Treinador | |
+| Voltorb Flip | Vira-VOLTORB | |
+| Incense (nomes de itens) | Inc. | Inc. de Rosa |
+| Plate (nomes de itens) | Placa | Placa Flamejante |
+
+## Diálogos de New Bark a Violet
+
+Conferidos no Bulbapedia em 27/12/2026 quando há nome oficial.
+
+| Inglês | Português | Origem |
+|---|---|---|
+| Everstone | Pedra da Eternidade; P. Eternidade na Bolsa | Estampas. Era Pedra Eterna |
+| Vs. Recorder | Registro de Batalhas; Reg. Batalhas na Bolsa | Estampas. Era Gravador VS |
+| Escape Rope / Apricorn / Mystery Egg | Corda de Fuga / Bolota / Ovo Misterioso | oficial |
+| Town Map / Sprout Tower | Mapa da Cidade / Torre Sprout | oficial |
+| Bird Keeper / Camper / Picnicker / Hiker / Ninja Boy | Ornitólogo / Escoteiro / Piqueniqueira / Montanhista / Menino Ninja | os mesmos do Emerald |
+| Guide Gent / Map Card | Vovô Guia / Cartão do Mapa | escolha |
+| Shiny Leaf | Folha Brilhante | escolha |
+| Union Room / Colosseum | Sala União / Coliseu | escolha; oficial é “Union Room”, em inglês |
+| Pokémon Wireless Club / Communication Club | Clube Sem Fio / Clube de Comunicação Pokémon | escolha |
+| Dance Theater | Teatro de Dança de Ecruteak | escolha |
+| The Show Me Show! | Mostra Aí, Mostra! | escolha |
+| Spiky-eared PICHU | PICHU de Orelha Espetada | escolha |
+| Time Travel | Viagem no Tempo | escolha |
+| New Bark / Cherrygrove / Violet (lemas) | Ventos de um Novo Começo / A Cidade das Flores Perfumadas / A Cidade dos Aromas Nostálgicos | escolha |
+
+O Bulbapedia não traz os nomes brasileiros das Insígnias de Johto; os do projeto continuam a conferir na dublagem.
+
+## Diferenças para o Emerald
+
+| Inglês | Emerald | Aqui | Motivo |
+|---|---|---|---|
+| Day Care | Centro de Cuidados | Creche Pokémon | nome oficial atual; o outro vem dos manuais antigos |
+| Grunt | Capanga | Recruta | nome oficial |
+
+## Batalha e menus
+
+Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efetivo…”,
+“Acerto crítico!”, “Não dá pra fugir!”.
+
+- Menu: Lutar, Bolsa, Pokémon, Fugir. Cancel é Voltar; Quit e Exit são Sair.
+- Campo: Salvar, Opções, Ver (Check), Falar. Tela inicial: Continuar, Novo Jogo,
+  Presente Misterioso.
+- Bolsa: Usar, Dar, Descartar (Trash), Mover, Registrar, Desmarcar. Bolsos: Itens,
+  Remédios, Poké Bolas, MTs e MOs, Frutas, Cartas, Itens de Batalha, Itens Chave.
+- Equipe: Resumo, Trocar, Item, Carta, Dar, Tirar, Guardar; “PODE!” e “NÃO PODE!”.
+- Opções: o estilo de batalha é Troca ou Fixo.
+- PC: Caixa (as Caixas novas nascem “CAIXA 1” a “CAIXA 18”; as de um save em inglês
+  seguem “BOX 1”), Depositar, Retirar, Mover, Soltar, Marcar, Fundo (Wallpaper).
+- Loja: Comprar, Vender, Dinheiro. Fitas: “Fita de Campeão”, “Fita de Estilo Super”.
+- Sem ponto logo depois do nome de um golpe ou item: os abreviados já terminam em
+  ponto, e a checagem acusa.
+- “RATTATA selvagem”, “RATTATA inimigo”: a palavra vem depois do nome.
+- Posse invertida: “Ataque de MAREEP”.
+- Descrições: o adversário é “o alvo” (golpes) ou “o inimigo” (Habilidades e
+  itens); quem usa é “o usuário”. Flinch é hesitar; recuo é só o dano de recoil.
+- Itens de segurar começam por “Para um Pokémon segurar.”; “in a pinch” é “num
+  aperto”.
+- Categorias dos Concursos: Estilo, Beleza, Fofura, Esperteza e Força.
+- Condições: ENV, PAR, DOR, CON, QUE, DES.
+- Pokédex: Vistos, Capturados, Buscar, Grito, Detalhes, Área, Tamanho, Formas, Voltar,
+  Ordem, Forma. “Pokédex de Johto” vira POKéDEX JOHTO e a nacional, POKéDEX NACIONAL.
+- Categorias: “Pokémon” e a palavra do AllGenWiki; se passar de 140 px, uma mais curta,
+  de preferência a do emerald3ds (Ferrão, Taturana, Ouriço, Chifrão).
+- Medidas: metros e quilos com uma casa e vírgula; “ALT.” e “PESO”.
+- “Berry” na Pokédex é Fruta, como na Bolsa.

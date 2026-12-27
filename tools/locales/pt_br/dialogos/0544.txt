@@ -1,0 +1,3 @@
+[0,1] Oi, {P}!|Meu marido vive tão ocupado... Tomara que ele esteja bem.|Quando se empolga com a pesquisa sobre os Pokémon, esquece até de comer.
+[2] Quando eu crescer, vou ajudar o papai!|Vou ser um grande Professor Pokémon!
+[3] “Pokémon. De onde eles vêm? Para onde vão?|Por que ninguém nunca viu um Pokémon nascer?|Eu quero saber! Vou dedicar a minha|vida ao estudo dos Pokémon!”|...|É um trecho da pesquisa do Professor Elm.

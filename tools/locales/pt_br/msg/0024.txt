@@ -1,0 +1,212 @@
+# PC: rótulos, botões e papéis de parede. Os botões usam a letra 4; “Caixa 1” é o nome que cada Caixa recebe num jogo novo.
+#! largura=80 fonte=4
+
+[6] 291429d4e8
+CAIXA 1
+
+[7] 74a4684de7
+CAIXA 2
+
+[8] bcd3d363a5
+CAIXA 3
+
+[9] 981062b92d
+CAIXA 4
+
+[10] f95d717843
+CAIXA 5
+
+[11] 7bccf77daa
+CAIXA 6
+
+[12] 00febe6ed1
+CAIXA 7
+
+[13] b48bb6a7a1
+CAIXA 8
+
+[14] d22644e811
+CAIXA 9
+
+[15] 6ae76bbb1e
+CAIXA 10
+
+[16] 5a740a5030
+CAIXA 11
+
+[17] 448cb5005d
+CAIXA 12
+
+[18] 2295500f13
+CAIXA 13
+
+[19] 957cb45749
+CAIXA 14
+
+[20] b89b6c42a7
+CAIXA 15
+
+[21] 6b20366a6b
+CAIXA 16
+
+[22] f5920d0bbd
+CAIXA 17
+
+[23] d5e8e053d9
+CAIXA 18
+
+[26] f00e8e606b
+FUNDO
+
+[27] a9d371451b
+NOME
+
+[35] 29c7af3348
+FLORESTA
+
+[36] 55f447a461
+CIDADE
+
+[37] 8444e9ae2f
+DESERTO
+
+[38] e1aadc1f77
+SAVANA
+
+[39] bf90bde248
+ROCHEDO
+
+[40] 43fd415f47
+VULCÃO
+
+[41] 4bbd1caa53
+NEVE
+
+[42] b1e3943cc1
+CAVERNA
+
+[43] ceb835f4de
+PRAIA
+
+[44] 79ab1e4e59
+FUNDO DO MAR
+
+[45] 9cefb5f80e
+RIO
+
+[46] 65b5966c26
+CÉU
+
+[47] 3cf638f3e3
+CENTRO POKé
+
+[48] 1d6e327716
+MÁQUINA
+
+[49] 1a7d0ca644
+XADREZ
+
+[50] 1c34a90a63
+SIMPLES
+
+[51] 454854292b
+CORAÇÃO
+
+[52] f60d73c2af
+SOUL
+
+[53] ef3e95d538
+IRMÃO MAIOR
+
+[54] b1b06b88a3
+POKéATHLON
+
+[55] 6d66c94cfb
+TRIO
+
+[56] e5d042b9c2
+PIKA DE PÉ
+
+[57] 3a21fd0829
+KIMONO
+
+[58] 3c45361b9b
+RENASCER
+
+[60] 646812bd71
+EQUIPE ₧₦
+
+[61] 3bf08a84f1
+MOVER
+
+[62] dad39ba788 largura=52
+VOLTAR
+
+[63] 170283d6e7
+MUDAR CAIXA
+
+[64] 64c7677272
+ORGANIZAR
+
+[65] 1450844d24
+RESUMO
+
+[66] b081382a4d
+ITENS
+
+[67] fbc85f8fc4
+MARCAR
+
+[68] f73b278fda
+SOLTAR
+
+[69] b4bcf59859
+RETIRAR
+
+[70] 2bddb8c4b8
+DEPOSITAR
+
+[71] bb1b38004d largura=52
+SAIR
+
+[72] f6fda10d33
+OK
+
+[73] 1507c40f04 largura=52
+VOLTAR
+
+[74] b02cbd93fe largura=52
+TROCAR
+
+[75] bb1b38004d largura=52
+SAIR
+
+[76] bb1b38004d largura=52
+SAIR
+
+[77] aead6b6589
+MUDAR\nCAIXA
+
+[78] 5a78e71831
+MUDAR\nFUNDO
+
+[79] c849bfc69c
+DEPOSITAR\nPOKéMON
+
+[80] 332c000cf7
+BOLSA
+
+[81] a5fae5b4e2
+DAR
+
+[87] b2f6d8e9d5
+NATUREZA
+
+[88] e7b2a15cc2
+HABILIDADE
+
+[89] e849c5f964
+ITEM
+
+[92] 6eef664840
+Nenhum

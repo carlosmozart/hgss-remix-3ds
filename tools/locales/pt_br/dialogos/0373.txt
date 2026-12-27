@@ -1,0 +1,16 @@
+[0] Lyra: {P}! Você pode capturar Pokémon selvagens com Poké Bolas.|Vem comigo!
+[1] =0 Lyra:>Ethan:
+[2] ...É assim que se faz!|... Hein? Fui rápido demais?|Vou tentar de novo. Vem para cá!
+[3,4] Viu? É assim que se faz!|É melhor baixar os PS do alvo mais do que eu baixei, ou fazer o Pokémon dormir.|Dá para tentar várias coisas até descobrir o que funciona.|Tome estas aqui. Boa sorte!
+[7] Lyra: Até mais!
+[8] Ethan: Falou!
+[9] Ei, como estão seus Pokémon?|Se eles estiverem fracos e sem condições de batalhar, evite o mato alto.
+[10] Está vendo aqueles barrancos? Dá medo de pular.|Mas assim você chega a New Bark sem passar pelo mato alto.
+[11] Eu queria descansar um pouco, então salvei para registrar meu progresso.
+[12] Estou esperando os Pokémon que só aparecem de dia.
+[13] Estou esperando os Pokémon que só aparecem à noite.
+[14] Estou esperando os Pokémon que só aparecem de manhã.
+[15] Rota 29//Cherrygrove a oeste
+[16] Rota 29//New Bark a leste
+[17] Lyra: Aí está você!
+[18] Ethan: Aí está você!

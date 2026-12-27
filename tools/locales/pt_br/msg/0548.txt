@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 8f83601c90
+Oi, {STRVAR_1 3, 0, 0}! A Lyra está lá em cima.\rEstá brincando com os Pokémon dela,\ncomo sempre.\rVocê não trouxe o seu… Pokémon? …Ah,\nque cabeça a minha.\rVocê ainda não tem um Pokémon.\rEspero não ter magoado\nvocê, {STRVAR_1 3, 0, 0}.
+
+[1] 8d1a23152e
+Oi, {STRVAR_1 3, 0, 0}! O Ethan está lá em cima.\rEstá brincando com os Pokémon dele,\ncomo sempre.\rVocê não trouxe o seu… Pokémon? …Ah,\nque cabeça a minha.\rVocê ainda não tem um Pokémon.\rEspero não ter magoado\nvocê, {STRVAR_1 3, 0, 0}.
+
+[2] 0c08040c40
+Oi, {STRVAR_1 3, 0, 0}! A Lyra não está.\rEla anda ocupada ajudando o professor.\nMais ocupada do que eu!
+
+[3] 3d012a5787
+Oi, {STRVAR_1 3, 0, 0}! O Ethan não está.\rEle anda ocupado ajudando o professor.\nMais ocupado do que eu!
+
+[4] b0673280d7
+Oi, {STRVAR_1 3, 0, 0}! A Lyra está lá em cima.\rEstá brincando com os Pokémon dela,\ncomo sempre.
+
+[5] 67b9fc3406
+Oi, {STRVAR_1 3, 0, 0}! O Ethan está lá em cima.\rEstá brincando com os Pokémon dele,\ncomo sempre.

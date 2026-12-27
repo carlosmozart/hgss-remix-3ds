@@ -1,0 +1,55 @@
+#! nomes dialogo
+
+[9] 0954539fac
+Foi um cara chamado Bill que fez o\nsistema de guardar Pokémon no PC.\rDá para usar o sistema no PC que fica\nali na recepção. Que tal experimentar?
+
+[10] d99d53698d
+Foi há uns três anos.\nUma gangue chamada Equipe Rocket\fandava cometendo crimes.\fEles maltratavam os Pokémon.\rMas o mal nunca dura!\rUm garoto fez um belo trabalho, e a\nEquipe Rocket acabou!\n\n
+
+[11] 5906793a85
+Os Pokémon são muito espertos.\nOs recebidos em trocas podem não\fobedecer logo de cara. Os de nível\falto, por exemplo, às vezes não\fobedecem a quem tem poucas Insígnias.
+
+[12] 5e271e2d64
+Primo: Olá! Todo fã de Pokémon conhece\no meu rosto. Eu sou da TV, do “Mostra\fAí, Mostra!”\rEu sou o Primo, o irmãozão!\rHoje, pode me dizer o que você, que\né fã, acha de mim?{YESNO 0}
+
+[13] c325aae990
+Primo: Minha nossa…! É isso que você\nsente por mim?!\rNunca tinha pensado assim.\nAliás, o que acha desse meu jeito tão\fanimado e divertido?\r
+
+[14] fb4a995821
+Primo: Verdade?\rIsso me dá energia nova para trabalhar\nainda mais!\rQue opinião boa! Vai me ajudar muito.\nAgradeço o apoio de sempre!
+
+[15] 636c808b24
+Não me diga que você não tem interesse\nno irmãozão…?\rAaah, não pode ser! Você só não tem\ntempo agora, não é? Deve ser isso!\rResponda às minhas perguntas quando\ntiver um tempinho.\rAté mais!
+
+[16] 1b32169295
+Primo: …!\rPara saber disso, você é fã\nde verdade!\rVocê treina Pokémon, certo? Vou mexer\nuns pauzinhos por você.\rAcho que consigo um fundo novo para as\nCaixas do seu PC.\rNão perca nenhum “Mostra Aí, Mostra!”\rE não se esqueça de mim, o irmãozão!
+
+[17] 9e4b8dd1b9
+Primo: …!\rPara saber disso, você é fã\nde verdade!\rVocê treina Pokémon, certo? Vou mexer\nuns pauzinhos por você.\rAcho que consigo um Presente\nMisterioso para você.\rNão perca nenhum “Mostra Aí, Mostra!”\rE não se esqueça de mim, o irmãozão!
+
+[18] fbd213113d
+Primo: …!\rPara saber disso, você é fã\nde verdade!\rVocê treina Pokémon, certo? Vou mexer\nuns pauzinhos por você.\rAcho que posso lhe dar este Ovo. Cuide\nbem dele!\r
+
+[19] e4b5f92c16
+{STRVAR_1 3, 0, 0} recebeu de Primo um Ovo\nde {STRVAR_1 0, 1, 0}!
+
+[20] 51905687c9
+Primo: …!\rPara saber disso, você é fã\nde verdade!\rVocê treina Pokémon, certo? Vou mexer\nuns pauzinhos por você.\rAcho que posso lhe dar este Ovo. Cuide\nbem dele!\r…\rSua equipe está completa, e não\nposso entregá-lo!
+
+[21] 381a4bae86
+Hmm…\rPode me dizer de que tipo de Treinador\nvocê mais gosta?\r
+
+[22] 1f13c25fa2
+Que tipo de Treinador você\nquer ser?{YESNO 0}
+
+[23] 2d77205597
+{STRVAR_1 14, 0, 0} é o tipo de Treinador\nque você quer ser?{YESNO 0}
+
+[24] 24f00e91c6
+Entendi! Então {STRVAR_1 14, 0, 0} é o tipo\nde que você gosta.\rNesse caso, os outros também podem\npassar a ver você assim.\r
+
+[25] 8ec2eb822f
+Fale comigo de novo se quiser dizer de\nque tipo de Treinador você mais gosta.
+
+[26] b35eae6229
+Olá! Já confundiram você com\n{STRVAR_1 14, 0, 0}, não foi?\rMas acho que outro tipo de Treinador\ntambém combina com você.\rEntão, que tal me dizer de que tipo\nvocê gosta?\r

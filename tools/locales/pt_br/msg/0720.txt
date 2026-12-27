@@ -1,0 +1,371 @@
+# Nomes das habilidades. Oficial do Brasil; abreviado quando não cabe.
+#! largura=72 unicos
+
+[1] 33d55b1702
+Fedor
+
+[2] 74f0cd3774
+Chuvisco
+
+[3] a18acbc7d1
+Impulso Vel.
+
+[4] 29ead3a7fc
+Arm. Batalha
+
+[5] 04f2d62483
+Robustez
+
+[6] ff04c5a40e
+Ensopado
+
+[7] 8bb41cad1c
+Elasticidade
+
+[8] e143f1ab9e
+Véu de Areia
+
+[9] af92969a73
+Estática
+
+[10] 8581d9791f
+Abs.Voltaica
+
+[11] 7fd1f0ed8b
+Abs.Aquática
+
+[12] 0fabb76b74
+Insensível
+
+[13] ed67a47675
+Aclimatação
+
+[14] d3101947bf
+Olhos Comp.
+
+[15] 362ba15336
+Insônia
+
+[16] 788eaf5c5e
+Troca de Cor
+
+[17] 56868b5aa5
+Imunidade
+
+[18] 438c97bacb
+Fogo Brilh.
+
+[19] 62311c1650
+Pó Escudo
+
+[20] f305c840d4
+Ritmo Próprio
+
+[21] af9360b4d9
+Ventosas
+
+[22] 59bb99641c
+Intimidação
+
+[23] dd43437d32
+Toque Sombr.
+
+[24] bbcccb6a0d
+Pele Áspera
+
+[25] 75be513f9e
+Def. Mister.
+
+[26] 1044953c1f
+Levitação
+
+[27] 1995b93aed
+Esp. Efeito
+
+[28] 8dd2920729
+Sincronia
+
+[29] a3dbcc1a4e
+Corpo Puro
+
+[30] 9eb1071b82
+Cura Natural
+
+[31] dce73a24cf
+Para-raios
+
+[32] 098a5d89c4
+Indulg. Ser.
+
+[33] 733c7d5343
+Nado Rápido
+
+[34] 9120fc2089
+Clorofila
+
+[35] 1526e6b93d
+Iluminação
+
+[36] 2f38169a71
+Traçar
+
+[37] ede03e09c0
+Poderzão
+
+[38] 89d9460002
+Ponto Venen.
+
+[39] d887c7f57d
+Força Inter.
+
+[40] c67cf942fb
+Arm. Magma
+
+[41] bb9a657148
+Véu de Água
+
+[42] 39342a0b76
+Magnetismo
+
+[43] f2e475585e
+Isol. Acúst.
+
+[44] 73e2c38fba
+Prato Chuva
+
+[45] af19cb606a
+Fluxo Areia
+
+[46] d1222178ef
+Pressão
+
+[47] ca3c53c791
+Gordura Esp.
+
+[48] 377ddf1d58
+Madrugar
+
+[49] c74567ff02
+Corpo Chamas
+
+[50] f48da6329f
+Dar no Pé
+
+[51] 57863b92f9
+Olhar Aguç.
+
+[52] d491050061
+Hipercorte
+
+[53] a51122c100
+Pegar
+
+[54] e5587e0f6a
+Molenga
+
+[55] 16517773a7
+Tranco
+
+[56] 9b6d638391
+Charme Fofo
+
+[57] 2d05d0f179
+Mais
+
+[58] 02b11141c2
+Menos
+
+[59] 528bc4bc38
+Prev. Tempo
+
+[60] c43a598063
+Viscosidade
+
+[61] 6d200361ae
+Pele Verten.
+
+[62] 4cf405f9d8
+Tenacidade
+
+[63] 33f34ff1aa
+Esc. Marav.
+
+[64] 052e911795
+Corr.Líquida
+
+[65] 721d32bc52
+Supercresc.
+
+[66] 7ff440de8d
+Incêndio
+
+[67] 4d15a5de84
+Dilúvio
+
+[68] 5c7e3aec1f
+Enxame
+
+[69] ca161e119f
+Cabeça Pedra
+
+[70] 225c88a863
+Seca
+
+[71] 07e7de5818
+Armad. Arena
+
+[72] 1dad103124
+Espírito Vital
+
+[73] 824c43c338
+Fum. Branca
+
+[74] 8c1e8a9285
+Poder Puro
+
+[75] e6e2d2e5cc
+Arm. Concha
+
+[76] d52c02c3a7
+Trava Aérea
+
+[77] e94a82a9be
+Pés Confusos
+
+[78] 8b20a6d2da
+Imp. Motor
+
+[79] e3b4a99b9b
+Rivalidade
+
+[80] 93da20c14f
+Inabalável
+
+[81] 306416cf56
+Manto Nevado
+
+[82] d12a8b2a74
+Gula
+
+[83] 237b90832e
+Descontrole
+
+[84] 0a6b37e865
+Alívio
+
+[85] a428fcb244
+Antitérmico
+
+[86] de72ea9e60
+Simples
+
+[87] 68fc4cad65
+Pele Seca
+
+[88] a479c9c34e
+Download
+
+[89] a8f79f3f03
+Punho Ferro
+
+[90] 24fab91a7a
+Cura Venen.
+
+[91] 9af0a8d8d4
+Adaptável
+
+[92] 80d2e02c6e
+Encadeado
+
+[93] bdfb040fda
+Hidratação
+
+[94] 955d821a49
+Poder Solar
+
+[95] c8b381bf5c
+Pés Rápidos
+
+[96] 67b991b2ba
+Normalizar
+
+[97] 2081d06ecb
+Atirador
+
+[98] 382411405b
+Escudo Mág.
+
+[99] 1daba69509
+Indefeso
+
+[100] 516bb8e849
+Adiar
+
+[101] e6d03272a3
+Técnico
+
+[102] 1d20c7df11
+Guarda Folha
+
+[103] 91e52dad95
+Desastrado
+
+[104] fdc2a41d9c
+Quebra-molde
+
+[105] 8bad12ae35
+Supersorte
+
+[106] ba9cefa178
+Resultado
+
+[107] 4acd47483c
+Presságio
+
+[108] b85400bc89
+Profecia
+
+[109] 6ad9fe0f12
+Ignorante
+
+[110] 90984c03d2
+Lentes Cor.
+
+[111] d7decf1aa2
+Filtro
+
+[112] d9d2e3952e
+Início Lento
+
+[113] dc03847736
+Brigão
+
+[114] b3597351e7
+Dreno Temp.
+
+[115] 4a57bd0b31
+Corpo de Gelo
+
+[116] f66b434258
+Rocha Sólida
+
+[117] 53cc950fac
+Alerta Neve
+
+[118] f676d1befe
+Pegar Mel
+
+[119] b293f5458d
+Revistar
+
+[120] c085a67062
+Descuidado
+
+[121] 31d3b88f58
+Multitipo
+
+[122] 673f51cfbd
+Pres. Floral
+
+[123] 9603db60bc
+Sonhos Ruins

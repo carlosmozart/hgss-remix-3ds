@@ -1,0 +1,319 @@
+#! nomes dialogo
+
+[0] d8ab4bc248
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nEu estava esperando você!\rVocê conhece a minha pesquisa?\rComo sabe, hoje em dia os Pokémon são\nlevados em Poké Bolas.\rMas, antes de a Poké Bola ser\ninventada, as pessoas caminhavam com\fos Pokémon. Como faz a sua amiga Lyra!\rAs Poké Bolas são ótimas porque dá\npara levar muitos Pokémon.\rMas caminhar ao lado deles deve ter\nalguma vantagem.\rTalvez influencie o modo como eles\ncrescem ou evoluem…\rPor isso, vou lhe dar um Pokémon!\rVocê pode andar com ele fora da Poké\nBola, para ver se isso cria algum\fsentimento ou laço especial entre\fPokémon e pessoas?\rNaquele aparelho ali há alguns Pokémon.\nEscolha um…\r
+
+[1] e7e97831f6
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nEu estava esperando você!\rVocê conhece a minha pesquisa?\rComo sabe, hoje em dia os Pokémon são\nlevados em Poké Bolas.\rMas, antes de a Poké Bola ser\ninventada, as pessoas caminhavam\fcom os Pokémon. Como faz o seu\famigo Ethan!\rAs Poké Bolas são ótimas porque dá\npara levar muitos Pokémon.\rMas caminhar ao lado deles deve ter\nalguma vantagem.\rTalvez influencie o modo como eles\ncrescem ou evoluem…\rPor isso, vou lhe dar um Pokémon!\rVocê pode andar com ele fora da Poké\nBola, para ver se isso cria algum\fsentimento ou laço especial entre\fPokémon e pessoas?\rNaquele aparelho ali há alguns Pokémon.\nEscolha um…\r
+
+[2] da80f0743f
+Professor Elm: Oh, ei!\nChegou um e-mail!\r
+
+[3] ebbe643828
+Professor Elm: … Hum… Sei… Certo…\r
+
+[4] cd95509e24
+Professor Elm: Escute só. Eu tenho um\nconhecido que as pessoas chamam de\fSr. Pokémon.\rEle vive achando coisas estranhas e\nfazendo alarde das descobertas.\rEnfim, ele acabou de me escrever\ndizendo que desta vez é para valer.\rDeve ser mais um Ovo de Pokémon,\nmas estamos tão ocupados com a\fnossa pesquisa…\rEspere! Já sei!\rVocê pode ir no nosso lugar, não pode?\nContamos com você?\rEscolha um dos Pokémon ali.\r
+
+[5] 4b12d2796b
+Professor Elm: Se um Pokémon selvagem\naparecer, ponha o seu Pokémon\fpara batalhar!
+
+[6] ae6f90983a
+Professor Elm: Aonde você vai? As Poké\nBolas estão naquele aparelho.\r
+
+[7] bb60470cd4
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 0, 1, 0} do\nProfessor Elm!
+
+[8] d39abca56f
+Quer dar um apelido\npara {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[9] 611473cd68
+O apelido vai ser {STRVAR_1 1, 1, 0}?{YESNO 0}
+
+[10] 428448bd04
+Professor Elm: Está gostando de andar\ncom seu Pokémon? Nada mau, não é?\rVocê pode ir com ele até a casa do\nSr. Pokémon.\rSe o seu Pokémon se machucar…\r
+
+[11] b89f4694ff
+Use esta máquina para curá-lo.\rÉ muito fácil. É só mexer no PC da\nminha mesa!\r
+
+[12] 5cdb5c121b
+Professor Elm: O Sr. Pokémon vai a todo\ncanto e acha raridades. Ele mora depois\fda Cidade de Cherrygrove.\rSiga um pouco para o norte de\nCherrygrove.\fConto com você, {STRVAR_1 3, 0, 0}!
+
+[13] 5cdb5c121b
+Professor Elm: O Sr. Pokémon vai a todo\ncanto e acha raridades. Ele mora depois\fda Cidade de Cherrygrove.\rSiga um pouco para o norte de\nCherrygrove.\fConto com você, {STRVAR_1 3, 0, 0}!
+
+[14] f0fadbc9a4
+Este PC está ligado à máquina de cura!
+
+[15] 09f42d4aec
+Restam dois Pokémon valiosos! …Mas eles\nsão do Professor Elm.
+
+[16] 115bc224ad
+Resta um Pokémon valioso!\nSó agora você notou: ele está atrás de\fum vidro grosso, para que nada de mau\flhe aconteça!
+
+[17] 64990d2d26
+Não resta nenhum Pokémon valioso…\rPara quem será que o Professor Elm deu\no último?
+
+[18] de2f80bf2a
+Hein? Eu? Eu não sou o professor.\rEle está no fundo da sala.\n
+
+[19] ae8c84390c
+{STRVAR_1 3, 0, 0}, quero que você leve isto\npara ajudar na sua tarefa.\r
+
+[20] ae8c84390c
+{STRVAR_1 3, 0, 0}, quero que você leve isto\npara ajudar na sua tarefa.\r
+
+[21] 2115eb9123
+No começo, os Pokémon são fracos.\rNão hesite em usar uma Poção se o seu\nestiver em perigo.\r
+
+[22] 9ae6ba83ff
+No começo, os Pokémon são fracos.\rNão hesite em usar uma Poção se o seu\nestiver em perigo.
+
+[23] bdfdaf35b2
+Quem é você? Estamos investigando o\nsumiço de um Pokémon…\rRegra número um! “O culpado sempre\nvolta ao local do crime.”\rOra, ora… Então, quem fez isso…\nfoi você?\r
+
+[24] 9c21a84676
+Lyra: Espere aí! Ele não tem nada a ver\ncom isso!\rEu vi tudo. Um garoto de cabelo\nvermelho estava espiando aqui dentro!\r
+
+[25] 3e8f693c26
+Ethan: Espere aí! Ela não tem nada a\nver com isso!\rEu vi tudo. Um garoto de cabelo\nvermelho estava espiando aqui dentro!\r
+
+[26] c75501cef1
+O quê? Você batalhou com esse garoto?\rSó pode ter sido ele… Por acaso, você\nsabe como ele se chama?\r
+
+[27] 1013cf1082
+Certo! Então o nome dele\nera {STRVAR_1 3, 1, 0}.{YESNO 0}
+
+[28] 751a094371
+Agradeço a ajuda na investigação!\rMinha próxima missão é procurar esse\nsujeito de cabelo vermelho.\r
+
+[29] f0c6b817dc
+Não é isso?\rEntão pode me dizer qual era o nome?\r
+
+[30] 2a01035ab7
+Lyra: {STRVAR_1 3, 0, 0}! Que bom que eles\nentenderam que não foi você.\rAté mais!\r
+
+[31] 9437452201
+Ethan: {STRVAR_1 3, 0, 0}! Que bom que eles\nentenderam que não foi você.\rAté mais!\r
+
+[32] 70e3920d2d
+Professor Elm: {STRVAR_1 3, 0, 0}, isto\né terrível…\rAh, é mesmo, qual era a grande\ndescoberta do Sr. Pokémon?\r
+
+[33] 70e3920d2d
+Professor Elm: {STRVAR_1 3, 0, 0}, isto\né terrível…\rAh, é mesmo, qual era a grande\ndescoberta do Sr. Pokémon?\r
+
+[34] 9fbfa9bcd1
+{STRVAR_1 3, 0, 0} entregou o Ovo Misterioso ao\nProfessor Elm.
+
+[35] fe349f8f98
+Professor Elm: Hein? Isto é um…\nOvo, não é?\rTalvez eu nunca tenha visto um igual…\nmas ainda é só um Ovo.\rO Sr. Pokémon sempre foi fascinado\npor Ovos.\rBom, já que ele nos deu, vamos\ndescobrir que segredo o Ovo guarda.\rVou ficar com ele por um tempo\npara pesquisar.\r
+
+[36] a0e74fcedc
+Professor Elm: O quê?!\rO Professor Oak deu uma Pokédex\na você?\r{STRVAR_1 3, 0, 0}, isso é verdade?\nI-isso é incrível!\rEle é mestre em ver quem tem futuro\ncom os Pokémon.\rUau, {STRVAR_1 3, 0, 0}. Eu sabia que você\ntinha algo de especial.\fIsso vai ser divertido!\rSeus Pokémon parecem gostar muito\nde você. Então, que tal… encarar os\fGinásios Pokémon?\rSe vencer todos os Líderes de Ginásio,\num dia você vai desafiar o Campeão da\fLiga Pokémon!\r…Ou não! Rá, rá!\rChegar ao topo da Liga não é nada fácil,\nmas o Ginásio da Cidade de Violet você\fjá pode encarar.\r
+
+[37] a0e74fcedc
+Professor Elm: O quê?!\rO Professor Oak deu uma Pokédex\na você?\r{STRVAR_1 3, 0, 0}, isso é verdade?\nI-isso é incrível!\rEle é mestre em ver quem tem futuro\ncom os Pokémon.\rUau, {STRVAR_1 3, 0, 0}. Eu sabia que você\ntinha algo de especial.\fIsso vai ser divertido!\rSeus Pokémon parecem gostar muito\nde você. Então, que tal… encarar os\fGinásios Pokémon?\rSe vencer todos os Líderes de Ginásio,\num dia você vai desafiar o Campeão da\fLiga Pokémon!\r…Ou não! Rá, rá!\rChegar ao topo da Liga não é nada fácil,\nmas o Ginásio da Cidade de Violet você\fjá pode encarar.\r
+
+[38] ca0dd6079b
+…{STRVAR_1 3, 0, 0}. Desafiar os Ginásios da\nregião será uma longa viagem.\rAntes de partir, não deixe de falar com\na sua mãe.\r
+
+[39] ca0dd6079b
+…{STRVAR_1 3, 0, 0}. Desafiar os Ginásios da\nregião será uma longa viagem.\rAntes de partir, não deixe de falar com\na sua mãe.\r
+
+[40] 6ff58ea786
+Professor Elm: Não desista! Eu ligo se\ndescobrir algo sobre aquele Ovo!
+
+[41] 18add213ea
+Ouvimos um barulhão lá fora… Quando\nfomos ver, alguém roubou um Pokémon.\rAi, ai… Pobre Pokémon roubado.\rComo será que ele está? Dizem que um\nPokémon criado por gente má acaba\fmau também.
+
+[42] ef1125edfa
+Professor Elm: {STRVAR_1 3, 0, 0}? Você não\nencontrou meu assistente?\rEle devia estar com o Ovo no Poké Mart\nda Cidade de Violet.
+
+[43] ef1125edfa
+Professor Elm: {STRVAR_1 3, 0, 0}? Você não\nencontrou meu assistente?\rEle devia estar com o Ovo no Poké Mart\nda Cidade de Violet.
+
+[44] f67141ceaa
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nComo vai?\rE o Ovo, como está? Você o leva para\ntodo lado?\rCom tempo e carinho, ele vai chocar e\nlhe dar um Pokémon cheio de saúde!
+
+[45] f67141ceaa
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nComo vai?\rE o Ovo, como está? Você o leva para\ntodo lado?\rCom tempo e carinho, ele vai chocar e\nlhe dar um Pokémon cheio de saúde!
+
+[46] 364a31506f
+Professor Elm: O quê? Esse Pokémon!?\r
+
+[47] 99a09eb10d
+Hmm… Que eu saiba, não existe um\nPokémon assim em Johto…\rComo o Sr. Pokémon disse no telefone…\rO Pokémon lendário pode ser… Ah, deixa\npra lá.\rEnfim, sei que muita coisa vai acontecer\nà sua volta, {STRVAR_1 3, 0, 0}!\rFiquei até empolgado! Por isso, vou lhe\ndar um presente. Tome, por favor.\r
+
+[48] 99a09eb10d
+Hmm… Que eu saiba, não existe um\nPokémon assim em Johto…\rComo o Sr. Pokémon disse no telefone…\rO Pokémon lendário pode ser… Ah, deixa\npra lá.\rEnfim, sei que muita coisa vai acontecer\nà sua volta, {STRVAR_1 3, 0, 0}!\rFiquei até empolgado! Por isso, vou lhe\ndar um presente. Tome, por favor.\r
+
+[49] e0f2c1a321
+Professor Elm: Isso é uma Pedra\nda Eternidade.\rUm Pokémon muda de forma\nquando evolui.\rMas, se estiver segurando uma Pedra da\nEternidade, ele não evolui.\rSe você gosta do seu Pokémon do jeito\nque ele é, dê a Pedra da Eternidade\fpara ele segurar!\r
+
+[50] 428faeb49a
+Professor Elm: {STRVAR_1 3, 0, 0}, boa sorte\nna sua viagem!\rAh, mais uma coisa… Não se esqueça da\nminha pesquisa!
+
+[51] 428faeb49a
+Professor Elm: {STRVAR_1 3, 0, 0}, boa sorte\nna sua viagem!\rAh, mais uma coisa… Não se esqueça da\nminha pesquisa!
+
+[52] a018cf9a1f
+Opa, sua Bolsa está lotada.
+
+[53] cbc24e14d3
+Professor Elm: {STRVAR_1 3, 0, 0}? Achei que o\nOvo tivesse chocado. Cadê o Pokémon?\r
+
+[54] cbc24e14d3
+Professor Elm: {STRVAR_1 3, 0, 0}? Achei que o\nOvo tivesse chocado. Cadê o Pokémon?\r
+
+[55] 185a404c88
+Ai, ai… Pobre Pokémon roubado.\rComo será que ele está? Dizem que um\nPokémon criado por gente má acaba\fmau também.
+
+[56] 28912b4578
+{STRVAR_1 3, 0, 0}! Adivinhe só!\rQuem levou o Pokémon do Professor…\nvoltou para devolver!\rPor essa eu não esperava! Sabe o que o\nProfessor Elm disse a ele?\r… “Parece que o seu Pokémon já gosta\nmuito de você.\rPara um Pokémon, a maior felicidade é\nestar com quem ele ama. Acho que ele\fdeve ficar com você.”\r… Não é emocionante? Eu até chorei!\r
+
+[57] 2c1c1669d0
+Quem levou… quer dizer, o garoto\nde cabelo vermelho apareceu com\fo Pokémon.\rMas eu vi a cara dele quando passou por\nmim. Parecia tão feliz!
+
+[58] 9db6f00571
+Lyra: {STRVAR_1 3, 0, 0}! Você já juntou oito\nInsígnias? Que demais!\rO professor está esperando você.\r
+
+[59] 28907e5943
+Ethan: {STRVAR_1 3, 0, 0}! Você já juntou oito\nInsígnias? Que demais!\rO professor está esperando você.\r
+
+[60] 301da32fc9
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nVocê nunca deixa de me surpreender!\rGraças a você, minha pesquisa vai de\nvento em popa!\rAceite isto como sinal da\nminha gratidão.\r
+
+[61] 301da32fc9
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nVocê nunca deixa de me surpreender!\rGraças a você, minha pesquisa vai de\nvento em popa!\rAceite isto como sinal da\nminha gratidão.\r
+
+[62] 6fb76836d6
+A Bola Mestra é a melhor!\rÉ a Poké Bola suprema!\nCaptura qualquer Pokémon, sem falhar.\rSó os pesquisadores Pokémon de renome\nrecebem uma.\rAcho que você vai usá-la muito melhor\ndo que eu, {STRVAR_1 3, 0, 0}!\r
+
+[63] 6fb76836d6
+A Bola Mestra é a melhor!\rÉ a Poké Bola suprema!\nCaptura qualquer Pokémon, sem falhar.\rSó os pesquisadores Pokémon de renome\nrecebem uma.\rAcho que você vai usá-la muito melhor\ndo que eu, {STRVAR_1 3, 0, 0}!\r
+
+[64] d2f65c553d
+A propósito…\rUm grupo de belas Moças de Quimono veio\naqui procurar você.\r
+
+[65] d2f65c553d
+A propósito…\rUm grupo de belas Moças de Quimono veio\naqui procurar você.\r
+
+[66] 9ff38dee85
+Elas disseram que estão esperando você\nno Teatro de Dança de Ecruteak.\rSei que você passou por muita coisa\ndesde que aquele Ovo entrou na\fsua vida…\rEspero que você vá até o fim.\r
+
+[67] b03fcff1ce
+Lyra: {STRVAR_1 3, 0, 0}, só se fala em você!\rÉ verdade que você ajudou as Moças\nde Quimono?\rVocê vive ajudando todo mundo! Tenho\norgulho da nossa amizade.\r
+
+[68] f978a209e0
+Ethan: {STRVAR_1 3, 0, 0}, só se fala em você!\rÉ verdade que você ajudou as Moças\nde Quimono?\rVocê vive ajudando todo mundo! Tenho\norgulho da nossa amizade.\r
+
+[69] 0719328c21
+Professor Elm: As Moças de Quimono\nestão esperando você no Teatro de\fDança de Ecruteak.
+
+[70] 049f16e9c3
+Professor Elm: Rá, rá, rá…\nBom trabalho!\rAquele Ovo que parecia raro deu tanto\ntrabalho a você, imagino.\rAs Moças de Quimono falaram de mim? Eu\nnão tenho nada a ver com isso.\rFoi você que tomou a decisão e foi até\no fim.\rDepois de um feito desses, você já pode\nencarar a Liga Pokémon!\rVá para o Planalto Índigo!\rSabe o caminho? Siga a Rota 27 até a\nRota 26. Chegando lá, é só ir direto\fpara o norte!
+
+[71] 48241a8e62
+Professor Elm: {STRVAR_1 3, 0, 0}!\nAí está você!\rEu liguei porque tenho uma coisa\npara você.\rViu? É um Bilhete S.S. Agora você pode\ncapturar Pokémon em Kanto.\r
+
+[72] 48241a8e62
+Professor Elm: {STRVAR_1 3, 0, 0}!\nAí está você!\rEu liguei porque tenho uma coisa\npara você.\rViu? É um Bilhete S.S. Agora você pode\ncapturar Pokémon em Kanto.\r
+
+[73] 4259195de2
+Professor Elm: Com o Bilhete, você pode\npegar o navio rápido que sai da Cidade\fde Olivine.\rMas isso você já sabia, {STRVAR_1 3, 0, 0}.\rAfinal, já se aventurou por toda parte\ncom os seus Pokémon.\rMande lembranças ao Professor Oak lá\nem Kanto!
+
+[74] 4259195de2
+Professor Elm: Com o Bilhete, você pode\npegar o navio rápido que sai da Cidade\fde Olivine.\rMas isso você já sabia, {STRVAR_1 3, 0, 0}.\rAfinal, já se aventurou por toda parte\ncom os seus Pokémon.\rMande lembranças ao Professor Oak lá\nem Kanto!
+
+[75] 1c74fe00a5
+Professor Elm: Que PICHU raro! Posso\nolhar mais de perto?\r
+
+[76] 53cccc9bfa
+Hmm… Uma das orelhas é espetada…\nQue estranho.\rParece que tem algo mais nisso.\rÉ mesmo uma raridade.\r
+
+[77] 7bea199e85
+Você o encontrou na Floresta Ilex?\rOuvi dizer que um Pokémon misterioso\nchamado CELEBI foi visto por lá.\r
+
+[78] 7c25fb98b3
+Falando nisso…\r
+
+[79] ae1914b6f8
+O Professor Oak já escreveu sobre\nCELEBI e a {COLOR 1}Viagem no Tempo{COLOR 0} em um artigo\fque apresentou em um congresso!\r
+
+[80] 3975d7baa8
+Professor Elm: CELEBI usa um poder\nmístico chamado {COLOR 1}Viagem no Tempo{COLOR 0}… para\fir ao passado e ao futuro.\r
+
+[81] e1e674f7b2
+Se este PICHU viajou no tempo, talvez\nseja bom cuidar dele com carinho\fredobrado, {STRVAR_1 3, 0, 0}.\rParece que ele sentiu os efeitos de uma\nviagem tão longa no tempo com CELEBI.\rVou avisar o Centro Pokémon.\rA moça da recepção deve saber dizer se\nalgo pode fazer mal a esse PICHU.
+
+[82] e1e674f7b2
+Se este PICHU viajou no tempo, talvez\nseja bom cuidar dele com carinho\fredobrado, {STRVAR_1 3, 0, 0}.\rParece que ele sentiu os efeitos de uma\nviagem tão longa no tempo com CELEBI.\rVou avisar o Centro Pokémon.\rA moça da recepção deve saber dizer se\nalgo pode fazer mal a esse PICHU.
+
+[83] 4284fc8093
+Professor Elm: Este PICHU não parece\num PICHU comum. Vou pesquisar mais\fsobre ele.
+
+[84] 3562ed4abf
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\r
+
+[85] 3562ed4abf
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\r
+
+[86] c8cf2cff94
+Oh, uau, o seu PICHU de Orelha\nEspetada já parece gostar muito de\fvocê, {STRVAR_1 3, 0, 0}.\r
+
+[87] c8cf2cff94
+Oh, uau, o seu PICHU de Orelha\nEspetada já parece gostar muito de\fvocê, {STRVAR_1 3, 0, 0}.\r
+
+[88] d15bc1d9a2
+Que curioso… Gostando tanto assim\nde quem o treina, ele já devia evoluir\fpara PIKACHU…\r
+
+[89] 5450b4fee7
+Deixe-me ver…\rHmm…\rSerá que…\rBem que eu pensei!\r
+
+[90] 8ee2be13a7
+Parece que este PICHU nunca vai\nevoluir. Que estranho!\rO corpo dele e a viagem no tempo devem\nter afetado o seu DNA.\rNunca ouvi falar de um Pokémon que não\nevolui quando deveria…!
+
+[91] 24f800d192
+Professor Elm: O seu PICHU de Orelha\nEspetada está ótimo!\rNunca ouvi falar de um Pokémon que não\nevolui quando deveria. Cuide bem dele,\fpor favor.
+
+[92] 52a60eb4c6
+Quer curar seus Pokémon?{YESNO 0}
+
+[93] d37878daed
+{STRVAR_1 3, 0, 0} abriu um livro.\rDica de Viagem 1: toque no ícone do\nBotão A na tela de toque.\rAssim você examina coisas, fala com as\npessoas e muito mais.
+
+[94] 909134662d
+{STRVAR_1 3, 0, 0} abriu um livro.\rDica de Viagem 2: o Cartão de Treinador\né a identidade de quem viaja com\fos Pokémon.\rRegistre a aventura com SALVAR!
+
+[95] 9fdf0a44a2
+{STRVAR_1 3, 0, 0} abriu um livro.\rDica de Viagem 3: os itens da Bolsa são\nseparados por categoria.
+
+[96] d8f01bd18d
+{STRVAR_1 3, 0, 0} abriu um livro.\rDica de Viagem 4: o Pokégear é uma\nferramenta útil.\rCom ele, você faz ligações, ouve rádio,\nvê o mapa e muito mais.
+
+[97] a8b63ba2c1
+Você achou um bilhete… Se um Pokémon\nestiver evoluindo, dá para impedir.\rAperte o Botão B durante a evolução.
+
+[98] c04ef4ca71
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nComo vai?\rQuem cuidou daquele Ovo com certeza\npode chegar ao topo da Liga!
+
+[99] c04ef4ca71
+Professor Elm: Oi, {STRVAR_1 3, 0, 0}!\nComo vai?\rQuem cuidou daquele Ovo com certeza\npode chegar ao topo da Liga!
+
+[100] 8af604fd76
+Eu adoraria ver o Pokémon que nasceu\ndaquele Ovo, {STRVAR_1 3, 0, 0}.
+
+[101] 8af604fd76
+Eu adoraria ver o Pokémon que nasceu\ndaquele Ovo, {STRVAR_1 3, 0, 0}.
+
+[102] 3cf59dd830
+Professor Elm: {STRVAR_1 3, 0, 0}!\nEstou mesmo surpreso!\rNem acredito que alguém com tanto\ntalento estava aqui do lado esse\ftempo todo!\r{STRVAR_1 3, 0, 0}, você tem me ajudado\na entender o que é caminhar com\fos Pokémon.\rÉ que… a relação entre as pessoas e os\nPokémon não tem fim!\rAgradeço mais uma vez o seu apoio!
+
+[103] 3cf59dd830
+Professor Elm: {STRVAR_1 3, 0, 0}!\nEstou mesmo surpreso!\rNem acredito que alguém com tanto\ntalento estava aqui do lado esse\ftempo todo!\r{STRVAR_1 3, 0, 0}, você tem me ajudado\na entender o que é caminhar com\fos Pokémon.\rÉ que… a relação entre as pessoas e os\nPokémon não tem fim!\rAgradeço mais uma vez o seu apoio!
+
+[104] 3d6cc2345b
+Hmm… Que eu saiba, não existem Pokémon\nassim em Johto…\rComo o Sr. Pokémon disse no telefone.\rQuando algo empolgante acontece, você\nsempre está por perto, {STRVAR_1 3, 0, 0}!\rFiquei até empolgado! Por isso, vou lhe\ndar um presente. Tome, por favor.\r
+
+[105] 3d6cc2345b
+Hmm… Que eu saiba, não existem Pokémon\nassim em Johto…\rComo o Sr. Pokémon disse no telefone.\rQuando algo empolgante acontece, você\nsempre está por perto, {STRVAR_1 3, 0, 0}!\rFiquei até empolgado! Por isso, vou lhe\ndar um presente. Tome, por favor.\r

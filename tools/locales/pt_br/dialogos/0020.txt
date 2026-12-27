@@ -1,0 +1,8 @@
+[0] Está cheia de livros ilustrados sobre Pokémon.
+[1] Será que estes livros são para os Pokémon lerem?
+[2] Está lotada de livros e álbuns de fotos de Pokémon.
+[3] Revistas de Pokémon!|Amigo Pokémon... Manual Pokémon... Pokémon Fofinhos...
+[4] A lixeira está vazia.
+[5] As prateleiras estão cheias de produtos coloridos de Pokémon.
+[6] Há um montão de coisas práticas. Tudo parece útil.
+[7] As prateleiras transbordam de produtos de Pokémon de todo tipo.

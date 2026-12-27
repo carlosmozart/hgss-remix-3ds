@@ -1,0 +1,130 @@
+#! nomes tela=190
+
+[1] 7af58ba068
+… …\rUaaaaaah… …\rHein? Já está tão claro lá fora!\r
+
+[2] ae86253bb2
+… …\rUaaaaah… …\rHein? O quê?! Já é tão tarde assim?!\nEssa não! Perdi a hora!\r
+
+[3] b76fa6cbc2
+… …\rHmm. Parece que o sol está se pondo…\r…Então é isto que chamam de\n“crepúsculo”, não é?\r
+
+[4] 616cb67ceb
+… …\rHmm… Interessante… …\rHein? Oh! Desculpe! Eu estava aqui\nlendo este livro.\r
+
+[5] 5dff91ff6d
+… …\rUaaaaaah… …\rHein? Visita? A esta hora?\r
+
+[6] 0b61867334
+Desculpe a demora!\rQue bom ter você no mundo dos Pokémon!\rEu sou o Professor Oak.\rMas todos me chamam de Professor\nPokémon.\rAntes de continuarmos, quero contar\numas coisas que você precisa saber\fsobre este mundo!\r
+
+[7] edd6abc97e
+Primeiro, vou explicar coisas\nimportantes sobre este jogo.\n\nToque no assunto que você\nquer conhecer melhor,\nna tela de baixo.
+
+[9] b5988d65d3
+Vou explicar os controles.\n\nDá para controlar o jogo\ntocando na tela de baixo,\na tela de toque.\n\nToque no painel do canto\ninferior direito dela.
+
+[10] dab50f87a2
+Tocando na tela assim,\nvocê confirma escolhas\ne avança as conversas.
+
+[11] 901c0f3433
+Você também avança com\no Botão A quando o ícone dele\naparece na tela de toque.
+
+[12] df83462573
+Os botões na tela de toque\nmudam de acordo com\na situação.
+
+[13] e86462d15c
+Agora, vou explicar\nos botões.\n\nMova o personagem pela tela\ncom o Direcional.
+
+[14] 329481ae8c
+Agora, vou explicar os botões.\n\nUse o Direcional para mover\no personagem.\n\nO Direcional também serve\npara escolher opções.
+
+[15] 3907eff4c6
+Dá para usar as telas com\nos botões, sem tocar\nna tela de toque.
+
+[16] b596ca4648
+Confirma, examina, conversa\ne avança o texto.\n\nSai, cancela uma escolha\ne cancela um modo.
+
+[17] 22f00b0652
+Move o cursor nos menus.\n\nUsa um Item Chave já\nregistrado, como\na Bicicleta.
+
+[23] 5945e71cff
+Se esta marca aparecer na\njanela de mensagem, há\nbotões que você pode tocar\nna tela de baixo.
+
+[25] ec1d83e52f
+{YESNO 0}
+
+[26] 5fa339d07b
+Entendeu tudo até aqui?{YESNO 0}
+
+[28] f8c17e35a9
+Você está prestes a entrar em\num mundo onde viverá uma\ngrande aventura só sua.
+
+[29] 6da1f419b6
+Fale com as pessoas e olhe tudo\npor onde passar: cidades,\nestradas ou cavernas.\nJunte informações e dicas\nde todos os lugares.
+
+[30] 6b58ba02fb
+Novos caminhos se abrem para\nquem ajuda os outros, vence\ndesafios e resolve mistérios.
+
+[31] e8e8b00cf6
+Às vezes, alguém vai querer\nbatalhar com você.\nOutras vezes, criaturas selvagens\nvão surgir no seu caminho.\n\nSuperando esses obstáculos,\nvocê ganhará muita força.
+
+[32] dc8d1c02b2
+Mas a sua aventura não é\nsó para ficar mais forte.
+
+[33] 9f7967c8d7
+Nessa viagem, esperamos que\nvocê conheça muita gente\ne que, com essas pessoas,\ncresça também.\n\nEsse é o objetivo mais\nimportante desta aventura.
+
+[34] b1b4729c47
+Este mundo é habitado por toda parte\npor criaturas chamadas Pokémon.\r
+
+[35] bac420a431
+Nós, humanos, vivemos com os Pokémon\ncomo amigos.\rÀs vezes brincamos juntos; outras\nvezes, trabalhamos juntos.\rHá quem batalhe com seus Pokémon e\ncrie laços mais fortes com eles.\r
+
+[36] 662836c0aa
+Agora, que tal me contar um pouco\nsobre você?\r
+
+[37] fb38357fd3
+Você é um menino? Ou é uma menina?\nPode me dizer?{YESNO 0}
+
+[38] db3fd23116
+Então, você é um menino?{YESNO 0}
+
+[39] a069cc5b4f
+Então, você é uma menina?{YESNO 0}
+
+[40] de4d93f1ea
+Diga-me o seu nome.
+
+[41] 3230f3ca71
+Seu nome é {STRVAR_1 3, 0, 0}?{YESNO 0}
+
+[42] 3230f3ca71
+Seu nome é {STRVAR_1 3, 0, 0}?{YESNO 0}
+
+[43] bc74090de0
+{STRVAR_1 3, 0, 0}! Vamos lá?\rA sua própria história de aventura está\nprestes a começar.\rMomentos divertidos, momentos difíceis:\nhá muita coisa à sua espera!\rSonhos! Aventura! Vamos para o mundo\ndos Pokémon!\rAté mais!\r
+
+[44] 1431882c87
+CONTROLES
+
+[45] eb64a1c8e9
+AVENTURA
+
+[46] 68dc2dabe0
+NÃO PRECISO
+
+[47] 8fff039853
+SIM
+
+[48] a0509b7780
+NÃO
+
+[60] e3f139abb7
+Toque
+
+[61] 9a96d586f6
+{ALN_CENTER}Sim
+
+[62] 22a82ce973
+{ALN_CENTER}Não

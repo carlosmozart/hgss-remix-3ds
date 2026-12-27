@@ -1,0 +1,25 @@
+[0,1] Você deve ser {P}.|Fui eu que mandei o e-mail para o Professor Elm.
+[2] É isto que eu quero que o Professor Elm examine.
+[3] Um conhecido meu, de Ecruteak, me deu.|Aposto que você não acha um Ovo assim em Johto.|Pensei que o Professor Elm pudesse dizer o que é.|“Em pesquisa sobre a evolução dos Pokémon, ele é o melhor.”|Quem disse isso foi o famoso Professor Oak.
+[4] Vai voltar para o Professor Elm?|Aqui. Deixe seu Pokémon descansar um pouco.
+[5] Desculpe o incômodo de fazer você ir e voltar.|Mas entregue isso sem falta ao Professor Elm!
+[6] A vida é uma delícia! Há sempre novas descobertas a fazer!
+[7] Moças de Quimono? Do que está falando? Não conheço ninguém assim. Hi, hi...
+[8,9] Professor Oak: Muito bem...|Eu sou o Professor Oak, pesquisador de Pokémon!|Então você é {P}!|Eu estava visitando meu amigo, o Sr. Pokémon.|Soube que você estava fazendo um favor ao Professor Elm e resolvi esperar.
+[10] Professor Oak: Oh! O que é isso? Um Pokémon raro!|Entendi! Você deve estar ajudando na pesquisa do Professor Elm! Acho que sei por que ele lhe deu esse Pokémon.|Pelo jeito, você vai tratar seu Pokémon com amor e carinho.
+[11] Professor Oak: ...Ah!|Parece que dá para confiar em você. Que tal me ajudar?|Está vendo? Esta é a versão mais nova da Pokédex.|Ela registra sozinha os Pokémon que você viu ou capturou.|É uma enciclopédia de última geração! Quero que fique com ela.
+[12] {P} recebeu a Pokédex do Professor Oak!
+[13,14] Encontre muitos tipos de Pokémon e complete essa Pokédex! Mas já fiquei tempo demais.|Tenho que ir a Goldenrod para o meu programa de rádio.|{P}, tenho a impressão de que ainda vamos nos encontrar...|Vamos trocar os nossos números, por via das dúvidas.
+[15] {P} registrou o Professor Oak no Pokégear!
+[16,17] Hum? Essa Escama Vermelha! O que é isso? Um GYARADOS vermelho? Que raro! Eu... eu quero...|{P}, você aceitaria uma troca?|Ofereço este Compartilhador de Exp. que ganhei do Professor Oak.
+[19] Eita, acho que a sua Bolsa tá cheia.
+[20] Que pena. É que isso é muito raro.
+[21,22] Oi, {P}!|Tenho uma coisa para você. Estava prestes a mandar um e-mail ao Professor Oak.
+[23] É que... um conhecido meu, de Hoenn, veio até aqui me dar isto.
+[24] {P} recebeu o Orbe Azul!
+[25] {P} recebeu o Orbe Vermelho!
+[26] Esse Orbe tem a ver com umas ruínas antigas depois da Cidade de Cianwood, a chamada Torre Enterrada.|Mas só um punhado de Treinadores consegue chegar lá...|É aí que você entra.|O Professor Oak elogia muito você e, afinal, você chegou ao topo da Liga.|Tenho certeza de que vai resolver o mistério do Orbe e o segredo das ruínas.
+[27] A Torre Enterrada fica depois de Cianwood, em algum canto da Caverna Penhasco.|Foi o que ouvi dizer.|Ou o que eu lembro.|Ou o que eu acredito!
+[28] Está cheia de revistas estrangeiras.|Não dá nem para ler os títulos...
+[29] É um computador grande. Hmm. Está quebrado.
+[30] Um montão de moedas estranhas! Talvez sejam de outro país...

@@ -1,0 +1,13 @@
+#! nomes dialogo
+
+[0] 665836d57a
+Rota 46\nEstrada da Montanha à frente
+
+[1] 34eb6da31a
+Caverna Escura
+
+[2] 4518d8fa02
+Sem saída…?\rSerá que peguei o caminho errado?\rEu não sabia que só dava para ir em\num sentido.
+
+[3] 38b3a9938c
+De vez em quando, vá por outras rotas.\rNunca se sabe que Pokémon você\nvai achar!

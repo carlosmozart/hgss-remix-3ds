@@ -1,0 +1,182 @@
+# Opções. Os rótulos vão até x=100; cada valor é centralizado na sua coluna.
+#! largura=94
+
+[0] 39dd320e8c
+OPÇÕES
+
+[1] ff4b6daacb
+VEL. DO TEXTO
+
+[2] 8b3175525e
+ANIMAÇÕES
+
+[3] 9c1dbf8dfd
+ESTILO BATALHA
+
+[4] 955c8b401b
+SOM
+
+[5] 48c5931c4b
+MODO DOS BOTÕES
+
+[6] 6d649eb34a
+MOLDURA
+
+[7] 628aaf395a largura=56
+{ALN_CENTER}CONFIRMAR
+
+[8] 24caf32aff largura=56
+{ALN_CENTER}SAIR
+
+[9] 3a36629738 largura=42
+LENTA
+
+[10] 4437f9dd7c largura=42
+MÉDIA
+
+[11] 536a08d31b largura=42
+RÁPIDA
+
+[12] 387d7a59db largura=42
+SIM
+
+[13] ad50489054 largura=42
+NÃO
+
+[14] 149b8de2b0 largura=56
+TROCA
+
+[15] 55c5d81017 largura=48
+FIXO
+
+[16] 5d06dbbf64 largura=48
+ESTÉREO
+
+[17] 66d04a7758 largura=48
+MONO
+
+[18] 21b3708ac8 largura=48
+NORMAL
+
+[19] 1403d0ba13 largura=48
+L=A
+
+[20] 897e9c004f
+TIPO 1
+
+[21] aa30e1dbbe
+TIPO 2
+
+[22] c8b8f83c4f
+TIPO 3
+
+[23] b0e65e58c5
+TIPO 4
+
+[24] baa1d2c2a1
+TIPO 5
+
+[25] 1461a6f9b9
+TIPO 6
+
+[26] 8567b113da
+TIPO 7
+
+[27] cd5a75f8af
+TIPO 8
+
+[28] 659347438b
+TIPO 9
+
+[29] 51639bc4aa
+TIPO 10
+
+[30] 2e85df5b96
+TIPO 11
+
+[31] f3610be720
+TIPO 12
+
+[32] 1fa4161f9a
+TIPO 13
+
+[33] 283a6d9137
+TIPO 14
+
+[34] 2968791aff
+TIPO 15
+
+[35] a86f3bdfc9
+TIPO 16
+
+[36] c409df3ea7
+TIPO 17
+
+[37] 5a3f03c2cf
+TIPO 18
+
+[38] 6d23e46887
+TIPO 19
+
+[39] 273e33664c
+TIPO 20
+
+[40] 186b3d59ab largura=216
+MOLDURA TIPO 1
+
+[41] 58d0b716c5 largura=216
+MOLDURA TIPO 2
+
+[42] 63cfd04a03 largura=216
+MOLDURA TIPO 3
+
+[43] 269b49bc0c largura=216
+MOLDURA TIPO 4
+
+[44] 13c97bd2b4 largura=216
+MOLDURA TIPO 5
+
+[45] 44e2cf85e4 largura=216
+MOLDURA TIPO 6
+
+[46] dda5fa1ef5 largura=216
+MOLDURA TIPO 7
+
+[47] 2e1f2c1231 largura=216
+MOLDURA TIPO 8
+
+[48] e3b481acbd largura=216
+MOLDURA TIPO 9
+
+[49] 31c9d72b9d largura=216
+MOLDURA TIPO 10
+
+[50] 4d2d10e0f1 largura=216
+MOLDURA TIPO 11
+
+[51] a18aa6bec0 largura=216
+MOLDURA TIPO 12
+
+[52] f9ea5771f7 largura=216
+MOLDURA TIPO 13
+
+[53] 80376bb693 largura=216
+MOLDURA TIPO 14
+
+[54] 0d7884d700 largura=216
+MOLDURA TIPO 15
+
+[55] 5e3591d964 largura=216
+MOLDURA TIPO 16
+
+[56] 8027bce4f1 largura=216
+MOLDURA TIPO 17
+
+[57] ff9c1d2c72 largura=216
+MOLDURA TIPO 18
+
+[58] 54b0bb6149 largura=216
+MOLDURA TIPO 19
+
+[59] 5c98f251c1 largura=216
+MOLDURA TIPO 20

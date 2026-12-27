@@ -1,0 +1,34 @@
+#! nomes dialogo
+
+[0] f8c9c63555
+Falkner: Eu sou Falkner, o Líder do\nGinásio Pokémon da Cidade de Violet!\rDizem que basta um choque elétrico\npara cortar as asas dos Pokémon do\ftipo Voador…\rEu não admito esse insulto aos\nPokémon pássaros!\rVou mostrar o verdadeiro poder dos\nmagníficos Pokémon pássaros!\r
+
+[1] 5e755f1db6
+Falkner: …Que lástima! Os queridos\nPokémon pássaros do meu pai…\rMas derrota é derrota. Tudo bem.\rReceba esta Insígnia oficial da Liga\nPokémon. Esta é a Insígnia do Zéfiro.\r
+
+[2] 4ca713b462
+{STRVAR_1 3, 0, 0} recebeu a Insígnia do Zéfiro\nde Falkner!
+
+[3] 4aee8fdca8
+Falkner: Com essa Insígnia, os Pokémon\naté o Nv. 20, mesmo os recebidos\fem trocas, vão obedecer a você\fsem discutir.\rEla também permite usar o golpe oculto\nEsmaga Pedra a qualquer hora, fora\fdas batalhas.\r
+
+[4] d58473b8eb
+Falkner: Com uma MT, o Pokémon aprende\num golpe novo na hora.\rPense bem antes de agir: cada MT só\npode ser usada uma vez.\rA MT51 contém Poleiro. O golpe recupera\nmetade dos PS máximos.\rHá Ginásios Pokémon nas próximas\ncidades. Aproveite bem!\rQuanto ao próximo passo… Eu sugiro a\nCidade de Azalea.
+
+[5] ded4cfdf1f
+Falkner: Há Ginásios Pokémon nas\npróximas cidades.\rTeste a sua habilidade neles.\rQuanto ao próximo passo… Eu sugiro a\nCidade de Azalea.\rEu vou treinar mais para ser o maior\nOrnitólogo de todos!
+
+[6] 9ef34f6f1f
+E aí, futura lenda! Você veio desafiar o\nFalkner, o Líder do Ginásio, certo?\rPode entrar. …Quase!\rNesta cidade fica a Torre Sprout, aonde\nos Treinadores vão para treinar.\rSem passar pelo treinamento de lá, o\nFalkner pode ser difícil demais.\fRá, rá, rá!
+
+[7] f4a13266bd
+E aí, futura lenda!\nEu não sou Treinador, mas posso dar\funs conselhos! Acredite em mim!\rQuem acredita pode realizar o sonho de\nchegar ao topo da Liga.\rAcredita? Então escute.\rO tipo Planta é fraco contra o tipo\nVoador. Não se esqueça disso.
+
+[8] ef06ecd1da
+Bela batalha! Continue assim e logo,\nlogo você chega ao topo!
+
+[9] 8d3812f4e5
+Ginásio Pokémon de Violet
+
+[10] b008503053
+Ginásio Pokémon de Violet\rLíder: Falkner\nDesafiantes Aprovados:\f{STRVAR_1 3, 0, 0}

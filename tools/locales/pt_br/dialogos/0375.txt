@@ -1,0 +1,12 @@
+[0] Vai, RATTATA!|Investida!
+[1] O quê? Esta é uma batalha importante! Me deixa em paz!
+[2,3] Um Pokémon só pode usar um golpe enquanto o golpe tiver PP.|Se os PP acabarem, ele não pode mais usar aquele golpe.|Aí você deve levar o Pokémon ao Centro Pokémon.
+[4] Eu não sou Treinador.|Mas, se cruzar o olhar com um deles, prepare-se para batalhar.
+[5] Ei, você aí!|Como é que não reparou na minha casa, que chama tanta atenção? Pode parar aí!
+[6] Seguindo esse caminho para o norte, você verá a casa do Sr. Pokémon.|Mas, antes de ir, deixe-me terminar o que tenho a dizer.|Você tem... alguma Bolota? As árvores de Bolotas dão uma por dia. Eu também tenho uma dessas árvores!|As Bolotas são incríveis. Dá para fazer Poké Bolas e outras coisas.|São muito úteis.|Acho que é o destino, porque tenho uma coisa para você!
+[8] Com essa Caixa de Bolotas, dá para levar um montão delas.|Você vai juntar uma bela coleção de Bolotas!
+[9] Rota 30//Cherrygrove ao sul
+[10] Casa do Sr. Pokémon//Siga em Frente!
+[11] Casa do Sr. Pokémon
+[12] Dicas para Treinadores|Não roube o Pokémon dos outros!|As Poké Bolas só devem ser lançadas em Pokémon selvagens!
+[13] Oh! Você está com os Tênis de Correr.|Com eles, parece que a gente voa, não é?|Mas cuidado com os Treinadores e os Pokémon selvagens!|O barulho da corrida chama a atenção deles.

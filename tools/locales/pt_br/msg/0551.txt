@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] ce6fc51c68
+As Poké Bolas acabaram! Quando será\nque vão chegar mais?
+
+[1] a05cc424f5
+Chegaram Poké Bolas! Agora posso\ncapturar Pokémon!
+
+[2] 097f1387e7
+Eu andava pelo mato alto e um Pokémon\ndo tipo Inseto envenenou o meu!\rContinuei andando, e meu Pokémon\nquase desmaiou.\rÉ bom ter sempre um Antídoto.

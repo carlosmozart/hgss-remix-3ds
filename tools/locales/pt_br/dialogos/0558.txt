@@ -1,0 +1,11 @@
+[0] Falkner: Eu sou Falkner, o Líder do Ginásio Pokémon da Cidade de Violet!|Dizem que basta um choque elétrico para cortar as asas dos Pokémon do tipo Voador...|Eu não admito esse insulto aos Pokémon pássaros!|Vou mostrar o verdadeiro poder dos magníficos Pokémon pássaros!
+[1] Falkner: ...Que lástima! Os queridos Pokémon pássaros do meu pai...|Mas derrota é derrota. Tudo bem.|Receba esta Insígnia oficial da Liga Pokémon. Esta é a Insígnia do Zéfiro.
+[2] {P} recebeu a Insígnia do Zéfiro de Falkner!
+[3] Falkner: Com essa Insígnia, os Pokémon até o Nv. 20, mesmo os recebidos em trocas, vão obedecer a você sem discutir.|Ela também permite usar o golpe oculto Esmaga Pedra a qualquer hora, fora das batalhas.
+[4] Falkner: Com uma MT, o Pokémon aprende um golpe novo na hora.|Pense bem antes de agir: cada MT só pode ser usada uma vez.|A MT51 contém Poleiro. O golpe recupera metade dos PS máximos.|Há Ginásios Pokémon nas próximas cidades. Aproveite bem!|Quanto ao próximo passo... Eu sugiro a Cidade de Azalea.
+[5] Falkner: Há Ginásios Pokémon nas próximas cidades.|Teste a sua habilidade neles.|Quanto ao próximo passo... Eu sugiro a Cidade de Azalea.|Eu vou treinar mais para ser o maior Ornitólogo de todos!
+[6] E aí, futura lenda! Você veio desafiar o Falkner, o Líder do Ginásio, certo?|Pode entrar. ...Quase!|Nesta cidade fica a Torre Sprout, aonde os Treinadores vão para treinar.|Sem passar pelo treinamento de lá, o Falkner pode ser difícil demais. Rá, rá, rá!
+[7] E aí, futura lenda! Eu não sou Treinador, mas posso dar uns conselhos! Acredite em mim!|Quem acredita pode realizar o sonho de chegar ao topo da Liga.|Acredita? Então escute.|O tipo Planta é fraco contra o tipo Voador. Não se esqueça disso.
+[8] Bela batalha! Continue assim e logo, logo você chega ao topo!
+[9] Ginásio Pokémon de Violet
+[10] Ginásio Pokémon de Violet|Líder: Falkner//Desafiantes Aprovados://{P}

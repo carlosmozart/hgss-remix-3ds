@@ -1,0 +1,1545 @@
+# Descrições dos itens: Bolsa, loja, PC e batalha. As das MTs e MOs são as dos golpes (0749).
+# O jogo reserva 130 códigos para o texto.
+#! largura=215 maxlinhas=3 codigos=130
+
+[0] 2d86c2a659
+???
+
+[1] 77d93a6cfd
+A melhor Bola, com desempenho\nmáximo. Captura qualquer\nPokémon selvagem sem falhar.
+
+[2] 5bcfddd7cc
+Uma Bola de altíssimo\ndesempenho, com mais chance\nde captura que a Grande Bola.
+
+[3] a938af7bf2
+Uma Bola boa, de alto\ndesempenho, com mais chance de\ncaptura que a Poké Bola comum.
+
+[4] edf6edd16c
+Um aparelho para capturar Pokémon\nselvagens. É lançado como uma bola\ne funciona como uma cápsula.
+
+[5] b599cf4112
+Uma Poké Bola especial, usada só\nno Grande Pântano. É decorada\ncom estampa camuflada.
+
+[6] 96eeebbadb
+Uma Poké Bola diferente, que\nfunciona melhor em Pokémon\ndos tipos Água e Inseto.
+
+[7] 7a4322a8bb
+Uma Poké Bola diferente, que funciona\nmelhor em Pokémon que vivem no mar.
+
+[8] 093e122960
+Uma Poké Bola diferente, que\nfunciona melhor em Pokémon\nselvagens mais fracos.
+
+[9] 91099226cf
+Uma Poké Bola diferente, que\nfunciona melhor em espécies\nque você já capturou.
+
+[10] 86415c5f76
+Uma Bola diferente, que fica\ncada vez melhor quanto mais\nturnos a batalha durar.
+
+[11] b66fc89380
+Uma Poké Bola confortável,\nque faz o Pokémon capturado\ncriar amizade depressa.
+
+[12] ac2e90f307
+Uma Poké Bola um tanto rara,\nfeita especialmente para\ncomemorar algum evento.
+
+[13] 315d1c5844
+Uma Poké Bola diferente, que\nfacilita a captura à noite ou em\nlugares escuros, como cavernas.
+
+[14] 53074f0b49
+Uma Poké Bola que recupera\nos PS do Pokémon capturado\ne cura condições de status.
+
+[15] 08ab49d6f3
+Uma Poké Bola diferente, com\nmais chance de captura se usada\nlogo no começo do encontro.
+
+[16] 8010a8fce2
+Uma Poké Bola muito rara,\nfeita com capricho para\ncomemorar alguma ocasião.
+
+[17] 970fefe953
+Um remédio em spray para ferimentos.\nRecupera só 20 PS de um Pokémon.
+
+[18] 2afdceae01
+Um remédio em spray. Cura o\nenvenenamento de um Pokémon.
+
+[19] c1328c5ebe
+Um remédio em spray. Cura\num Pokémon com queimadura.
+
+[20] 2b30a3b03a
+Um remédio em spray. Descongela\num Pokémon que virou gelo.
+
+[21] 669dc75bf8
+Um remédio em spray. Acorda\num Pokémon que caiu no sono.
+
+[22] f06281bbbf
+Um remédio em spray. Cura\na paralisia de um Pokémon.
+
+[23] 06769f8d6b
+Um remédio que recupera todos\nos PS e cura as condições de\nstatus de um Pokémon.
+
+[24] 51fd8563c4
+Um remédio em spray para ferimentos.\nRecupera todos os PS de um Pokémon.
+
+[25] dafc377e0f
+Um remédio em spray para ferimentos.\nRecupera 200 PS de um Pokémon.
+
+[26] 42067fcb69
+Um remédio em spray para ferimentos.\nRecupera 50 PS de um Pokémon.
+
+[27] af7d907d10
+Um remédio em spray. Cura todas as\ncondições de status de um Pokémon.
+
+[28] fc1da46fe4
+Um remédio que reanima um\nPokémon desmaiado. Recupera\nmetade dos PS máximos.
+
+[29] ff46421a0d
+Um remédio que reanima um Pokémon\ndesmaiado. Recupera todos os PS.
+
+[30] 38e55a5c08
+Água rica em minerais.\nRecupera 50 PS de um Pokémon.
+
+[31] 83636b154a
+Um refrigerante com muito gás.\nRecupera 60 PS de um Pokémon.
+
+[32] a16f1d3f12
+Uma bebida bem doce. Recupera\n80 PS de um Pokémon.
+
+[33] fbef373578
+Leite com altíssimo valor nutritivo.\nRecupera 100 PS de um Pokémon.
+
+[34] e8bb4239f1
+Um remédio em pó muito amargo.\nRecupera 50 PS de um Pokémon.
+
+[35] b9d74551b5
+Uma raiz muito amarga. Recupera\n200 PS de um Pokémon.
+
+[36] d7d41742f6
+Um remédio em pó muito amargo.\nCura todas as condições de\nstatus de um Pokémon.
+
+[37] d50414932d
+Uma erva medicinal muito amarga. Reanima\num Pokémon desmaiado com todos os PS.
+
+[38] 7d772dab15
+Recupera até 10 PP de um\ngolpe escolhido de um Pokémon.
+
+[39] d8396c78ec
+Recupera todos os PP de um\ngolpe escolhido de um Pokémon.
+
+[40] f344be0638
+Recupera 10 PP de cada golpe\nque o Pokémon conhece.
+
+[41] c52dc7c4bd
+Recupera todos os PP de todos os\ngolpes que o Pokémon conhece.
+
+[42] 4c060eb02f
+Especialidade de Lavaridge. Cura todas\nas condições de status de um Pokémon.
+
+[43] 7aae032d51
+Um suco 100% puro, feito de Frutas.\nRecupera só 20 PS de um Pokémon.
+
+[44] 5eb6d52307
+Reanima todos os Pokémon desmaiados\ne ainda recupera todos os PS deles.
+
+[45] d14287c413
+Uma bebida nutritiva para Pokémon.\nAumenta os PS de base de um Pokémon.
+
+[46] 5b3eb7a4d9
+Uma bebida nutritiva para\nPokémon. Aumenta o Ataque\nde base de um Pokémon.
+
+[47] 9805e2679b
+Uma bebida nutritiva para\nPokémon. Aumenta a Defesa\nde base de um Pokémon.
+
+[48] 79a30812cb
+Uma bebida nutritiva para\nPokémon. Aumenta a Velocidade\nde base de um Pokémon.
+
+[49] 3b99f0479c
+Uma bebida nutritiva para Pokémon.\nAumenta o Atq. Esp. (Ataque\nEspecial) de base de um Pokémon.
+
+[50] a4cfa67213
+Um doce cheio de energia. Aumenta\nem um o nível de um Pokémon.
+
+[51] 6ef5ac5548
+Aumenta um pouco o máximo de PP de\num golpe escolhido de um Pokémon.
+
+[52] 769ecc26d2
+Uma bebida nutritiva para Pokémon.\nAumenta a Def. Esp. (Defesa\nEspecial) de base de um Pokémon.
+
+[53] cd10c1fec0
+Leva ao limite o máximo de PP de\num golpe escolhido de um Pokémon.
+
+[54] 0ae664ef3f
+Especialidade secreta do Velho\nChâteau. Cura todas as condições\nde status de um Pokémon.
+
+[55] 19c87beb89
+Impede que os atributos da sua equipe\ndiminuam por cinco turnos após o uso.
+
+[56] 4ce22aadb7
+Aumenta a chance de acerto\ncrítico de um Pokémon em\nbatalha. Acaba se ele sair dela.
+
+[57] ae3cbf94dc
+Aumenta o Ataque de um\nPokémon em batalha. O efeito\nacaba se ele sair dela.
+
+[58] 010a47f813
+Aumenta a Defesa de um\nPokémon em batalha. O efeito\nacaba se ele sair dela.
+
+[59] 9c8611c5ef
+Aumenta a Velocidade de um\nPokémon em batalha. O efeito\nacaba se ele sair dela.
+
+[60] 4d71f99263
+Aumenta a Precisão de um\nPokémon em batalha. O efeito\nacaba se ele sair dela.
+
+[61] d768feb59c
+Aumenta o Atq. Esp. de um\nPokémon em batalha. O efeito\nacaba se ele sair dela.
+
+[62] 3ec406ad72
+Aumenta a Def. Esp. de um\nPokémon em batalha. O efeito\nacaba se ele sair dela.
+
+[63] d501b93ac2
+Um boneco que atrai Pokémon. Use\npara fugir de qualquer batalha\ncontra Pokémon selvagens.
+
+[64] 096c02cb84
+Um item que atrai Pokémon. Use\npara fugir de qualquer batalha\ncontra Pokémon selvagens.
+
+[65] 872ba8b447
+Uma flauta azul de vidro soprado. A sua\nmelodia acorda um Pokémon adormecido.
+
+[66] 6b03458ea7
+Uma flauta amarela de vidro\nsoprado. A sua melodia tira\num Pokémon da confusão.
+
+[67] 65211b5e10
+Uma flauta vermelha de vidro\nsoprado. A sua melodia faz um\nPokémon deixar de estar apaixonado.
+
+[68] 2971074eea
+Uma flauta preta de vidro soprado. A\nsua melodia afasta Pokémon selvagens.
+
+[69] 80ee5ace35
+Uma flauta branca de vidro soprado. A\nsua melodia atrai Pokémon selvagens.
+
+[70] d658b5d038
+Sal puro achado bem no fundo da\nCaverna Shoal. É salgado demais.
+
+[71] 139d4f5523
+Uma bela concha achada bem\nno fundo da Caverna Shoal.\nTem listras azuis e brancas.
+
+[72] f12c169912
+Um pequeno caco vermelho. Parece ser\nde algum utensílio feito há muito tempo.
+
+[73] 30287b2d6d
+Um pequeno caco azul. Parece ser de\nalgum utensílio feito há muito tempo.
+
+[74] 1b3ab14e29
+Um pequeno caco amarelo. Parece ser\nde algum utensílio feito há muito tempo.
+
+[75] b834226cfa
+Um pequeno caco verde. Parece ser de\nalgum utensílio feito há muito tempo.
+
+[76] 57f105b908
+Afasta Pokémon selvagens fracos\npor 200 passos após o uso.
+
+[77] 0b1278fac6
+Afasta Pokémon selvagens fracos\npor 250 passos após o uso.
+
+[78] 17be432af1
+Uma corda longa e resistente.\nUse para sair na hora de uma\ncaverna ou masmorra.
+
+[79] 8dff5f2f07
+Afasta Pokémon selvagens fracos\npor 100 passos após o uso.
+
+[80] 6972115e7a
+Uma pedra peculiar que faz\ncertas espécies de Pokémon\nevoluírem. É vermelha como o sol.
+
+[81] d90ce9d088
+Uma pedra peculiar que faz certas\nespécies de Pokémon evoluírem. É\nescura como o céu noturno.
+
+[82] da479b671e
+Uma pedra peculiar que faz\ncertas espécies de Pokémon\nevoluírem. É de cor laranja.
+
+[83] 6775ccdf8a
+Uma pedra peculiar que faz certas\nespécies de Pokémon evoluírem.\nTem o desenho de um raio.
+
+[84] d953d0d2c9
+Uma pedra peculiar que faz certas\nespécies de Pokémon evoluírem. É\nde um azul claro e límpido.
+
+[85] 0b754fd9b8
+Uma pedra peculiar que faz certas\nespécies de Pokémon evoluírem.\nTem o desenho de uma folha.
+
+[86] cdda5bcd0f
+Um cogumelo pequeno e raro.\nÉ bem popular entre certos\ncolecionadores fanáticos.
+
+[87] 21d0143b2f
+Um cogumelo grande e raro. É\nmuito popular entre certos\ncolecionadores fanáticos.
+
+[88] 3ccc5d9d05
+Uma pérola pequena, com um belo brilho\nprateado. As lojas pagam pouco por ela.
+
+[89] 8f1580541f
+Uma pérola bem grande, com\num belo brilho prateado. As\nlojas pagam caro por ela.
+
+[90] fd72055ef7
+Uma linda areia vermelha, solta e\nsedosa. As lojas pagam caro por ela.
+
+[91] d157cb4539
+Um caco de uma bela joia, com brilho\nvermelho. As lojas pagam caro por ele.
+
+[92] 6b2e3b56a7
+Uma pepita de ouro puro, com um brilho\nintenso. As lojas pagam caro por ela.
+
+[93] d721619044
+Uma bela escama em forma de\ncoração, raríssima. Tem um leve\nbrilho das cores do arco-íris.
+
+[94] 061de920b3
+Um mel doce e cheiroso. Atrai\nPokémon selvagens na grama, em\ncavernas ou em árvores especiais.
+
+[95] b45c598710
+Um adubo para terra fofa. As\nFrutas crescem mais rápido, mas a\nterra também seca mais depressa.
+
+[96] c8b3f12e71
+Um adubo para terra fofa. As\nFrutas crescem mais devagar e\na terra demora mais para secar.
+
+[97] 8fa4612e7a
+Um adubo para terra fofa. As Frutas\nmaduras demoram mais para cair do pé.
+
+[98] 1d8375f2a1
+Um adubo para terra fofa. Mais plantas\nnovas nascem onde as velhas murcharam.
+
+[99] 285274db62
+Fóssil de um Pokémon antigo\nque vivia no mar. Parece ser\nparte da raiz de uma planta.
+
+[100] 9e0485ee5a
+Fóssil de um Pokémon antigo que vivia no\nmar. Parece ser parte de uma garra.
+
+[101] 07a9716f39
+Fóssil de um Pokémon antigo que vivia no\nmar. Parece ser parte de uma concha.
+
+[102] a29942f416
+Fóssil de um Pokémon antigo que vivia\nno mar. Parece ser parte de um casco.
+
+[103] 90a3eaa763
+Um pedaço de âmbar com o\nmaterial genético de um Pokémon\nantigo. É límpido e avermelhado.
+
+[104] 2a85664f27
+Fóssil de um Pokémon pré-histórico\nque vivia na terra. Parece ser\nparte de uma gola óssea.
+
+[105] aac9142aa0
+Fóssil de um Pokémon\npré-histórico que vivia na terra.\nParece ser parte de uma cabeça.
+
+[106] 682a0c2294
+Um osso valiosíssimo para a arqueologia\nPokémon. As lojas pagam caro por ele.
+
+[107] 0df0408a42
+Uma pedra peculiar que faz certas\nespécies de Pokémon evoluírem.\nTem um brilho deslumbrante.
+
+[108] 3e00bc4aca
+Uma pedra peculiar que faz\ncertas espécies de Pokémon\nevoluírem. É escura como só ela.
+
+[109] 20de983cdd
+Uma pedra peculiar que faz\ncertas espécies de Pokémon\nevoluírem. Brilha como olhos.
+
+[110] 16d5371269
+Uma pedra peculiar que faz\ncertas espécies de Pokémon\nevoluírem. Tem forma de ovo.
+
+[111] 1a85f5fcd4
+Um item vital para uma torre de\npedra não desabar. Às vezes, dá\npara ouvir vozes vindas dele.
+
+[112] 361a80210b
+Um orbe brilhante para GIRATINA\nsegurar. Aumenta a força dos\ngolpes de Dragão e Fantasma.
+
+[135] 9a3a5b0613
+Um orbe de brilho intenso para\nDIALGA segurar. Aumenta a força\ndos golpes de Dragão e Aço.
+
+[136] 6d4911f41b
+Um orbe de belo brilho para\nPALKIA segurar. Aumenta a força\ndos golpes de Dragão e Água.
+
+[137] ff5e2dcd89
+Papel de carta com a estampa de\num campo verde e refrescante. Dê\na um Pokémon para ele entregar.
+
+[138] bca707a27c
+Papel de carta com a estampa de\nchamas de um vermelho vivo. Dê a\num Pokémon para ele entregar.
+
+[139] 3c392e2037
+Papel de carta com a estampa de\num mundo azul no fundo do mar. Dê\na um Pokémon para ele entregar.
+
+[140] 4d5e98191a
+Papel de carta com a estampa\nde lindos motivos florais. Dê a\num Pokémon para ele entregar.
+
+[141] d5ef0acbe8
+Papel de carta com a estampa de\numa mina de carvão à meia-luz. Dê\na um Pokémon para ele entregar.
+
+[142] a63b35019b
+Papel de carta com a estampa de\ndesenhos mecânicos bem legais. Dê\na um Pokémon para ele entregar.
+
+[143] c09b3dd9ac
+Papel de carta com a estampa\nde corações gigantes. Dê a um\nPokémon para ele entregar.
+
+[144] b1a27edb7e
+Papel de carta com a estampa de um\nmundo gelado e coberto de neve. Dê\na um Pokémon para ele entregar.
+
+[145] 8e6312c918
+Papel de carta com a estampa\nde a imensidão do espaço. Dê a\num Pokémon para ele entregar.
+
+[146] c6c024a0f6
+Papel de carta com a estampa\nde envelopes coloridos. Dê a\num Pokémon para ele entregar.
+
+[147] 519bfc619b
+Papel de carta com a estampa\nde um arco-íris bem vivo. Dê a\num Pokémon para ele entregar.
+
+[148] ef0531edf7
+Papel de carta com a estampa de\numa parede de tijolos resistente.\nDê a um Pokémon para ele entregar.
+
+[149] 43eae22b81
+Um Pokémon pode usar ou segurar esta\nFruta para se curar da paralisia.
+
+[150] 74b28b72b1
+Um Pokémon pode usar ou segurar\nesta Fruta para acordar.
+
+[151] 9dfc6fb7d3
+Um Pokémon pode usar ou segurar\nesta Fruta para se curar do veneno.
+
+[152] 747d2b14ea
+Um Pokémon pode usar ou segurar esta\nFruta para se curar de queimaduras.
+
+[153] 88933b781b
+Um Pokémon pode usar ou segurar\nesta Fruta para se descongelar.\n
+
+[154] 8ac50e8058
+Um Pokémon pode usar ou\nsegurar esta Fruta para\nrecuperar 10 PP de um golpe.
+
+[155] f79d85dba6
+Um Pokémon pode usar ou segurar\nesta Fruta para recuperar só 10 PS.
+
+[156] 48365e2209
+Um Pokémon pode usar ou segurar\nesta Fruta para sair da confusão.
+
+[157] 5dfdf0f874
+Um Pokémon pode usar ou segurar\nesta Fruta para se curar de\nqualquer condição de status.
+
+[158] dd5d5abcba
+Um Pokémon pode usar ou segurar esta\nFruta para recuperar um pouco dos PS.
+
+[159] 2bb1193de0
+Se um Pokémon a segurar, recupera\nPS num aperto, mas causa confusão\nse ele detestar comida picante.
+
+[160] 83d949679c
+Se um Pokémon a segurar, recupera\nPS num aperto, mas causa confusão\nse ele detestar comida seca.
+
+[161] 85246e4666
+Se um Pokémon a segurar, recupera\nPS num aperto, mas causa confusão\nse ele detestar comida doce.
+
+[162] 6bb3ba1675
+Se um Pokémon a segurar, recupera\nPS num aperto, mas causa confusão\nse ele detestar comida amarga.
+
+[163] b397e08111
+Se um Pokémon a segurar, recupera PS\nnum aperto, mas pode causar confusão\nse ele detestar comida azeda.
+
+[164] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[165] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[166] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[167] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[168] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[169] 1b89d39b06
+Usada num Pokémon, aumenta a amizade,\nmas diminui os PS de base dele.
+
+[170] e6b91c7170
+Usada num Pokémon, aumenta a amizade,\nmas diminui o Ataque de base dele.
+
+[171] 8acd1535b5
+Usada num Pokémon, aumenta a amizade,\nmas diminui a Defesa de base dele.
+
+[172] fd4c628549
+Usada num Pokémon, aumenta a amizade,\nmas diminui o Atq. Esp. de base dele.
+
+[173] 338eefcac1
+Usada num Pokémon, aumenta a amizade,\nmas diminui a Def. Esp. de base dele.
+
+[174] 0f206f4452
+Usada num Pokémon, aumenta a amizade,\nmas diminui a Velocidade de base dele.
+
+[175] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[176] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[177] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[178] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[179] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[180] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[181] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[182] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[183] 60a78e33f6
+Na região de Sinnoh, as pessoas\nusam esta Fruta em doces chamados\nPoffins e os dão aos seus Pokémon.
+
+[184] 90d1ddf2f0
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Fogo do inimigo.
+
+[185] 880d33f265
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Água do inimigo.
+
+[186] 9b93ebc294
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Elétrico do inimigo.
+
+[187] 1a1a7a2a38
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Planta do inimigo.
+
+[188] 1cfb460112
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Gelo do inimigo.
+
+[189] 3051bee8aa
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Lutador do inimigo.
+
+[190] a4a73fea37
+Se um Pokémon a segurar,\nenfraquece um ataque super efetivo\ndo tipo Venenoso do inimigo.
+
+[191] 4da08d37be
+Se um Pokémon a segurar,\nenfraquece um ataque super efetivo\ndo tipo Terrestre do inimigo.
+
+[192] ddcf32ae57
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Voador do inimigo.
+
+[193] 05cfc9c457
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Psíquico do inimigo.
+
+[194] 264d46c471
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Inseto do inimigo.
+
+[195] 59598e08d3
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Pedra do inimigo.
+
+[196] 8151aa2f11
+Se um Pokémon a segurar,\nenfraquece um ataque super efetivo\ndo tipo Fantasma do inimigo.
+
+[197] a3dadf7613
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Dragão do inimigo.
+
+[198] 4f657c1335
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Sombrio do inimigo.
+
+[199] 77d62f2b23
+Se um Pokémon a segurar,\nenfraquece um ataque super\nefetivo do tipo Aço do inimigo.
+
+[200] 8fc9822f28
+Se um Pokémon a segurar, enfraquece\num ataque do tipo Normal do inimigo.
+
+[201] a21a50408c
+Se um Pokémon a segurar,\naumenta o Ataque num aperto.
+
+[202] 36876c58fe
+Se um Pokémon a segurar,\naumenta a Defesa num aperto.
+
+[203] 7e87bab6a8
+Se um Pokémon a segurar,\naumenta a Velocidade num aperto.
+
+[204] 16e871d1fb
+Se um Pokémon a segurar,\naumenta o Atq. Esp. num aperto.
+
+[205] 22d269feef
+Se um Pokémon a segurar,\naumenta a Def. Esp. num aperto.
+
+[206] b4224c05ff
+Se um Pokémon a segurar, aumenta a\nchance de acerto crítico num aperto.
+
+[207] 91fa39dc68
+Se um Pokémon a segurar, aumenta\nmuito um dos atributos num aperto.
+
+[208] c4cd2f2450
+Se um Pokémon a segurar,\nrecupera PS quando ele sofre um\nataque super efetivo do inimigo.
+
+[209] ed728a05fb
+Se um Pokémon a segurar,\naumenta a Precisão de um golpe,\numa única vez, num aperto.
+
+[210] 3cef2bfb75
+Se um Pokémon a segurar, ele age\nprimeiro, uma única vez, num aperto.
+
+[211] 29e528f608
+Se um Pokémon a segurar e\nsofrer um ataque físico, o\ninimigo também sofre dano.
+
+[212] 33da688cef
+Se um Pokémon a segurar e\nsofrer um ataque especial,\no inimigo também sofre dano.
+
+[213] a1996adf94
+Para um Pokémon segurar.\nUm brilho traiçoeiro diminui\na Precisão do oponente.
+
+[214] fb4a2d9a8a
+Para um Pokémon segurar. Recupera\num atributo que tenha diminuído em\nbatalha. Só pode ser usada uma vez.
+
+[215] 1a31d299bb
+Para um Pokémon segurar. Uma tira\ndura e pesada que ajuda a crescer\nforte, mas diminui a Velocidade.
+
+[216] dd22ff5937
+Para um Pokémon segurar. Quem o\nsegura ganha parte dos Pontos\nde Exp. mesmo sem batalhar.
+
+[217] 3207bdb1ec
+Para um Pokémon segurar.\nUma garra leve e afiada que\nàs vezes deixa agir primeiro.
+
+[218] c0bdb33047
+Para um Pokémon segurar. Um\nsino de som reconfortante que\nacalma e aumenta a amizade.
+
+[219] 5e1e49d73c
+Para um Pokémon segurar. Faz\ndeixar de estar apaixonado.\nSó pode ser usada uma vez.
+
+[220] 1f80596c85
+Para um Pokémon segurar.\nEsta faixa aumenta o Ataque,\nmas só deixa usar um golpe.
+
+[221] 417e586dfb
+Para um Pokémon segurar. Pode fazer\no inimigo hesitar ao causar dano nele.
+
+[222] 6f28d962c7
+Para um Pokémon segurar. Um\npó prateado e brilhante que\nreforça golpes do tipo Inseto.
+
+[223] 1d8f158a00
+Para um Pokémon segurar.\nDobra o dinheiro do prêmio se\nele participar da batalha.
+
+[224] 7bce406f89
+Para um Pokémon segurar. Ajuda\na afastar Pokémon selvagens se\nele for o primeiro da equipe.
+
+[225] a52ae4eac0
+Um orbe maravilhoso para LATIOS\nou LATIAS segurar. Aumenta o\nAtq. Esp. e a Def. Esp.
+
+[226] e1e61b0f31
+Para CLAMPERL segurar. Uma presa de\nbrilho prateado que aumenta o Atq. Esp.
+
+[227] 29910c7aaa
+Para CLAMPERL segurar. Uma\nescama de leve brilho rosa\nque aumenta a Def. Esp.
+
+[228] 7f4c1828a3
+Para um Pokémon segurar. Garante a\nfuga de qualquer Pokémon selvagem.
+
+[229] 7c892d55b9
+Para um Pokémon segurar. Uma\npedra peculiar que impede\nquem a segura de evoluir.
+
+[230] 6496c0079e
+Para um Pokémon segurar. Pode\nfazê-lo aguentar com 1 PS um\nataque que o derrubaria.
+
+[231] 730e3930b9
+Para um Pokémon segurar. Um ovo\ncheio de felicidade que rende\nmais Pontos de Exp. em batalha.
+
+[232] 8573e16b09
+Para um Pokémon segurar. Uma lente que\naumenta a chance de acerto crítico.
+
+[233] 20f0e6fada
+Para um Pokémon segurar. Uma\npelícula metálica especial que\nreforça golpes do tipo Aço.
+
+[234] 1bd0dcb577
+Para um Pokémon segurar. Recupera\nPS aos poucos durante a batalha.
+
+[235] 54b74e288f
+Uma escama grossa e resistente.\nPokémon do tipo Dragão podem estar\ncom ela ao serem capturados.
+
+[236] 60831fc329
+Para PIKACHU segurar. Um\norbe intrigante que aumenta\no Ataque e o Atq. Esp.
+
+[237] 018bc650f8
+Para um Pokémon segurar. Uma\nareia solta e sedosa que reforça\ngolpes do tipo Terrestre.
+
+[238] c80672dd79
+Para um Pokémon segurar. Uma\npedra inquebrável que\nreforça golpes do tipo Pedra.
+
+[239] 9081170afd
+Para um Pokémon segurar. Uma\nsemente cheia de vida que\nreforça golpes do tipo Planta.
+
+[240] 5a3c04693e
+Para um Pokémon segurar. Óculos\nde aparência suspeita que\nreforçam golpes do tipo Sombrio.
+
+[241] e2b9a0e43d
+Para um Pokémon segurar. Uma\nfaixa que aumenta a determinação\ne reforça golpes do tipo Lutador.
+
+[242] 8849b8c710
+Para um Pokémon segurar.\nUm ímã poderoso que reforça\ngolpes do tipo Elétrico.
+
+[243] edefd333fc
+Para um Pokémon segurar. Uma\njoia em forma de lágrima que\nreforça golpes do tipo Água.
+
+[244] 757a269c79
+Para um Pokémon segurar. Um\nbico longo e afiado que reforça\ngolpes do tipo Voador.
+
+[245] ddd1901e2f
+Para um Pokémon segurar. Um\npequeno ferrão com veneno que\nreforça golpes do tipo Venenoso.
+
+[246] 1e2ea645f9
+Para um Pokémon segurar. Um\npedaço de gelo que repele o calor\ne reforça golpes do tipo Gelo.
+
+[247] 1f82e870f1
+Para um Pokémon segurar. Um\ntalismã sinistro e assustador que\nreforça golpes do tipo Fantasma.
+
+[248] ba8bc60dd1
+Para um Pokémon segurar. Uma\ncolher com poder telecinético que\nreforça golpes do tipo Psíquico.
+
+[249] d611aaec33
+Para um Pokémon segurar.\nUm combustível que reforça\ngolpes do tipo Fogo.
+
+[250] 62e82409bb
+Para um Pokémon segurar. Uma\npresa dura e afiada que\nreforça golpes do tipo Dragão.
+
+[251] df7bc9bb3f
+Para um Pokémon segurar. Um\nlenço luxuoso que reforça\ngolpes do tipo Normal.
+
+[252] 311e069b62
+Um aparelho transparente\ncheio de todo tipo de dados.\nFoi produzido pela Silph S.A.
+
+[253] c5c7fa97b3
+Para um Pokémon segurar. Recupera\nalguns PS cada vez que ele causa dano.
+
+[254] a5649a5912
+Para um Pokémon segurar. Um\nincenso de aroma curioso que\nreforça golpes do tipo Água.
+
+[255] f23b57a0b0
+Para um Pokémon segurar. O\naroma traiçoeiro deste incenso\ndiminui a Precisão do inimigo.
+
+[256] 4e768ff485
+Para CHANSEY segurar. Um par\nde luvas que aumenta a sua\nchance de acerto crítico.
+
+[257] e404af8ef3
+Para DITTO segurar. Um pó\nestranho, muito fino e ao mesmo\ntempo duro, que aumenta a Defesa.
+
+[258] 3baf0dc9b3
+Para CUBONE ou MAROWAK\nsegurar. Algum tipo de osso\nduro que aumenta o Ataque.
+
+[259] 9869a223db
+Para FARFETCH’D segurar. Um talo de\nalho-poró longo e duro que aumenta\na chance de acerto crítico.
+
+[260] add0b78fb2
+Para um Pokémon segurar. Aumenta o\nEstilo dele nos Concursos de Sinnoh.
+
+[261] 84033e57f9
+Para um Pokémon segurar. Aumenta a\nBeleza dele nos Concursos de Sinnoh.
+
+[262] 215823d94f
+Para um Pokémon segurar. Aumenta a\nFofura dele nos Concursos de Sinnoh.
+
+[263] 5ec52d09fe
+Para um Pokémon segurar.\nAumenta a Esperteza dele\nnos Concursos de Sinnoh.
+
+[264] 256395cf4d
+Para um Pokémon segurar. Aumenta a\nForça dele nos Concursos de Sinnoh.
+
+[265] 5c96eacc64
+Para um Pokémon segurar. Uma\nlente de aumento que melhora um\npouco a Precisão dos golpes.
+
+[266] 98c34a3046
+Para um Pokémon segurar. Uma\nfaixa que aumenta um pouco a\nforça dos golpes físicos.
+
+[267] bf951f9892
+Para um Pokémon segurar. Óculos\ngrossos que aumentam um pouco a\nforça dos golpes especiais.
+
+[268] e96e094e7d
+Para um Pokémon segurar. Uma\nfaixa bem gasta que reforça um\npouco os golpes super efetivos.
+
+[269] 4527c63105
+Para um Pokémon segurar.\nProlonga as barreiras que ele\ncria, como Tela de Luz e Refletir.
+
+[270] b3c70c8b36
+Para um Pokémon segurar.\nAumenta a força dos golpes, mas\ncusta alguns PS a cada acerto.
+
+[271] e948b604d9
+Para um Pokémon segurar. Usa na\nhora um golpe que se prepara no\n1º turno. Só funciona uma vez.
+
+[272] 80f9f73683
+Para um Pokémon segurar. Um orbe\nbizarro que envenena gravemente\nquem o segura em batalha.
+
+[273] 041fb166ca
+Para um Pokémon segurar.\nUm orbe bizarro que queima\nquem o segura em batalha.
+
+[274] 2e241b0cee
+Para DITTO segurar. Um pó estranho,\nmuito fino e ao mesmo tempo duro, que\naumenta a Velocidade.
+
+[275] 321b9b4030
+Para um Pokémon segurar. Com\ntodos os PS, aguenta com 1 PS\num ataque que o derrubaria.
+
+[276] 9716021ffd
+Para um Pokémon segurar.\nSe ele agir depois do inimigo,\na sua Precisão aumenta.
+
+[277] a8a7158bdd
+Para um Pokémon segurar. Reforça\num golpe usado seguidas vezes.\nMudar de golpe zera o efeito.
+
+[278] 8e10069e71
+Para um Pokémon segurar. Diminui a\nVelocidade. Quem voa ou levita passa\na sofrer golpes do tipo Terrestre.
+
+[279] cf29cdfc6b
+Para um Pokémon segurar. É\npesadíssima e deixa quem a\nsegura mais lento que o normal.
+
+[280] c089cbe979
+Um cordão vermelho, longo e fino, para\num Pokémon segurar. Se ele se\napaixonar, o inimigo também se apaixona.
+
+[281] e652447b01
+Para um Pokémon segurar. Recupera\naos poucos os PS do tipo Venenoso\ne fere todos os outros tipos.
+
+[282] de21d7f4f9
+Para um Pokémon segurar. Prolonga\no golpe Granizo usado por ele.
+
+[283] 3e0de81650
+Para um Pokémon segurar.\nProlonga o golpe Tempestade\nde Areia usado por ele.
+
+[284] 2307898395
+Para um Pokémon segurar. Prolonga\no golpe Dia de Sol usado por ele.
+
+[285] 8769335068
+Para um Pokémon segurar. Prolonga o\ngolpe Dança da Chuva usado por ele.
+
+[286] 4f8bd475c5
+Para um Pokémon segurar.\nProlonga ataques de vários\nturnos, como Ligação e Embrulho.
+
+[287] fd2da87cb2
+Para um Pokémon segurar. Este\nlenço aumenta a Velocidade,\nmas só deixa usar um golpe.
+
+[288] 76157dbfaa
+Para um Pokémon segurar. Fere\nquem o segura a cada turno. Pode\ngrudar nos inimigos que o tocarem.
+
+[289] 462f236857
+Para um Pokémon segurar. Aumenta\no ganho de Ataque ao subir de\nnível, mas diminui a Velocidade.
+
+[290] 87d21d5915
+Para um Pokémon segurar. Aumenta\no ganho de Defesa ao subir de\nnível, mas diminui a Velocidade.
+
+[291] 5bd0583e6c
+Para um Pokémon segurar. Aumenta\no ganho de Atq. Esp. ao subir de\nnível, mas diminui a Velocidade.
+
+[292] 38c7bf6966
+Para um Pokémon segurar. Aumenta\no ganho de Def. Esp. ao subir de\nnível, mas diminui a Velocidade.
+
+[293] cba7c38e8f
+Para um Pokémon segurar. Aumenta\no ganho de Velocidade ao subir de\nnível, mas diminui a Velocidade.
+
+[294] 36896c3267
+Para um Pokémon segurar.\nAumenta o ganho de PS ao subir\nde nível, mas diminui a Velocidade.
+
+[295] 7645e7adeb
+Uma carapaça dura para um Pokémon\nsegurar. Permite trocar de lugar\ncom outro Pokémon em batalha.
+
+[296] 8af945a61d
+Para um Pokémon segurar.\nReforça golpes que sugam PS,\npara que ele recupere mais.
+
+[297] dc3f5ae691
+Para um Pokémon segurar. Estes\nóculos marcantes aumentam o Atq.\nEsp., mas só deixam usar um golpe.
+
+[298] 450c512aee
+Para um Pokémon segurar. Uma placa de\npedra que reforça golpes do tipo Fogo.
+
+[299] a345b93e8f
+Para um Pokémon segurar. Uma placa de\npedra que reforça golpes do tipo Água.
+
+[300] 08de609120
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Elétrico.
+
+[301] d2ad58d165
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Planta.
+
+[302] 6bae0e5f86
+Para um Pokémon segurar. Uma placa de\npedra que reforça golpes do tipo Gelo.
+
+[303] 6197e19445
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Lutador.
+
+[304] 5683b1d71d
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Venenoso.
+
+[305] 3fbe869676
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Terrestre.
+
+[306] cbf905286c
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Voador.
+
+[307] 96fd952a82
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Psíquico.
+
+[308] 46bcb9ed8b
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Inseto.
+
+[309] 486baadf0e
+Para um Pokémon segurar. Uma placa de\npedra que reforça golpes do tipo Pedra.
+
+[310] aba03d1658
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Fantasma.
+
+[311] 7592087733
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Dragão.
+
+[312] 691002de04
+Para um Pokémon segurar. Uma\nplaca de pedra que reforça\ngolpes do tipo Sombrio.
+
+[313] 150c922131
+Para um Pokémon segurar. Uma placa de\npedra que reforça golpes do tipo Aço.
+
+[314] fb9dbe3762
+Para um Pokémon segurar. Um\nincenso de aroma exótico que\nreforça golpes do tipo Psíquico.
+
+[315] 84225bc547
+Para um Pokémon segurar. Um\nincenso de aroma exótico que\nreforça golpes do tipo Pedra.
+
+[316] f2d77fcd0c
+Para um Pokémon segurar. Um\nincenso de aroma exótico que\no deixa estufado e lento.
+
+[317] 5857c89071
+Para um Pokémon segurar. Um\nincenso de aroma exótico que\nreforça golpes do tipo Água.
+
+[318] 563091c23d
+Para um Pokémon segurar. Um\nincenso de aroma exótico que\nreforça golpes do tipo Planta.
+
+[319] 1d8f158a00
+Para um Pokémon segurar.\nDobra o dinheiro do prêmio se\nele participar da batalha.
+
+[320] 7bce406f89
+Para um Pokémon segurar. Ajuda\na afastar Pokémon selvagens se\nele for o primeiro da equipe.
+
+[321] b6bdb343d3
+Algum tipo de item de proteção.\nÉ muito duro e pesado. Certo\nPokémon adora este item.
+
+[322] df7be4394b
+Uma caixa com uma quantidade\nenorme de energia elétrica.\nCerto Pokémon adora este item.
+
+[323] d4dd243cbe
+Uma caixa com uma quantidade\nenorme de energia de magma.\nCerto Pokémon adora este item.
+
+[324] 9c41d6e7cb
+Um aparelho transparente,\nrepleto de dados duvidosos.\nNão se sabe quem o produziu.
+
+[325] cd4b0d2cfe
+Um pano com uma energia\nespiritual terrivelmente forte.\nCerto Pokémon adora este item.
+
+[326] 85f4a22f0f
+Para um Pokémon segurar. Uma\ngarra bem curva que aumenta\na chance de acerto crítico.
+
+[327] 417e586dfb
+Para um Pokémon segurar. Pode fazer\no inimigo hesitar ao causar dano nele.
+
+[328] 919b68e9ae
+Concentra a mente antes do soco.\nFalha se o usuário for atingido antes.
+
+[329] a5c1328339
+Corta o alvo com garras\nenormes e afiadas.
+
+[330] 339acb822f
+Ataca o alvo com um jato de água\npulsante. Também pode confundi-lo.
+
+[331] d037035da6
+Acalma a mente e o espírito em silêncio.\nAumenta o Atq. Esp. e a Def. Esp.
+
+[332] 3c4bd35f4f
+Espanta o alvo e outro entra no\nlugar. Encerra batalhas selvagens.
+
+[333] b9dc5608f9
+Deixa o alvo gravemente envenenado.\nO dano piora a cada turno.
+
+[334] 3522f76fe6
+Faz cair granizo por cinco turnos.\nFere todos, menos os do tipo Gelo.
+
+[335] dc9b44b8ff
+Contrai e infla os músculos do\ncorpo. Aumenta o Ataque e a Defesa.
+
+[336] 993ecd48ab
+Dispara sementes no alvo com força. São\nde duas a cinco, uma atrás da outra.
+
+[337] ec4b872b68
+Um ataque único. O tipo e a força\nvariam conforme o Pokémon que o usa.
+
+[338] fbbf669064
+Deixa o sol mais forte por cinco\nturnos e reforça golpes de Fogo.
+
+[339] 0dcaa34f59
+Provoca o alvo, que só pode usar golpes\nde ataque por dois a quatro turnos.
+
+[340] bc440c9e73
+Atinge o alvo com um raio de energia\ngélida. Também pode congelá-lo.
+
+[341] b8b202858e
+Atinge o alvo com uma nevasca\nviolenta. Também pode congelá-lo.
+
+[342] f67e1f809b
+Ataca com um raio poderoso. O usuário\nprecisa descansar no turno seguinte.
+
+[343] 9bc61c9611
+Ergue uma parede de luz que reduz\nos danos especiais por cinco turnos.
+
+[344] ba6b18207c
+Escapa de todos os ataques. Se\nusado seguidas vezes, pode falhar.
+
+[345] 9cf876abd0
+Faz cair por cinco turnos uma chuva\nforte, que reforça golpes de Água.
+
+[346] bbf352355b
+Suga os nutrientes do alvo. Recupera\nem PS metade do dano causado.
+
+[347] 1c778936c9
+Cria um campo que impede condições\nde status por cinco turnos.
+
+[348] 07452ef252
+Um ataque com tudo, mais forte quanto\nmenos o usuário gosta do Treinador.
+
+[349] b745e4e86c
+Reúne luz no 1º turno e dispara\num raio concentrado no 2º.
+
+[350] 1acad0ff3e
+Bate no alvo com a cauda dura como\naço. Também pode diminuir a Defesa.
+
+[351] 40c56a9c29
+Solta uma forte rajada elétrica\nno alvo. Também pode paralisá-lo.
+
+[352] b87a1e777d
+Faz um raio terrível cair sobre o\nalvo. Também pode paralisá-lo.
+
+[353] e688fb5df1
+Provoca um terremoto que atinge\ntodos os Pokémon em batalha.
+
+[354] 8dd2423c68
+Um ataque com tudo, mais forte quanto\nmais o usuário gosta do Treinador.
+
+[355] 141ca3b0a6
+Cava um buraco e ataca no 2º turno.\nTambém serve para sair de cavernas.
+
+[356] 3b30e95923
+Atinge o alvo com uma forte força\ntelecinética. Pode diminuir a Def. Esp.
+
+[357] a1327ace86
+Arremessa uma massa de sombras no\nalvo. Também pode diminuir a Def. Esp.
+
+[358] d400917477
+Ataca com punhos fortes etc.\nTambém quebra barreiras,\ncomo Tela de Luz e Refletir.
+
+[359] d7b609fbb6
+Move-se tão rápido que cria cópias\nilusórias. Aumenta a Evasão.
+
+[360] 7854e51729
+Ergue uma parede de luz que reduz\nos danos físicos por cinco turnos.
+
+[361] 2d9d16e647
+Atinge o alvo com uma rápida descarga\nelétrica. Não dá para escapar.
+
+[362] 267f6d79d7
+Atinge o alvo com uma rajada intensa\nde fogo. Pode deixá-lo queimado.
+
+[363] 8064716d53
+Ataca atirando lodo imundo no\nalvo. Também pode envenená-lo.
+
+[364] 666b22de99
+Cria por cinco turnos uma\ntempestade que fere quem não\né Pedra, Terrestre ou Aço.
+
+[365] d0e905a5f8
+Ataca com uma rajada de\nfogo que consome tudo. Pode\ndeixar o alvo queimado.
+
+[366] ef5386ce83
+Atira pedras enormes no alvo. Também\no prende e diminui a Velocidade.
+
+[367] c73c4fa75a
+Confunde o alvo com a sua rapidez\ne então o corta. Nunca erra.
+
+[368] a55f718fb6
+Atormenta e irrita o alvo,\nque não pode usar o mesmo\ngolpe duas vezes seguidas.
+
+[369] 228bcc4da6
+A força dobra se o usuário estiver\nenvenenado, paralisado ou queimado.
+
+[370] d8d41bad15
+Ataca com um poder secreto. Os efeitos\nextras variam conforme o lugar.
+
+[371] 8638720766
+Dorme por dois turnos. Recupera todos\nos PS e cura condições de status.
+
+[372] 808734a322
+Se for do sexo oposto, o alvo se\napaixona e passa a atacar menos.
+
+[373] a09e23b55a
+Ataca e rouba o item do alvo. Não\nrouba se o usuário já tiver um item.
+
+[374] 826c9fba13
+Atinge o alvo com asas de aço. Também\npode aumentar a Defesa do usuário.
+
+[375] e21df41630
+Usa o poder psíquico para\ntrocar de Habilidade com o alvo.\n
+
+[376] 4ebf266a0d
+Rouba o efeito de golpes de cura ou\nde atributos que o alvo tentar usar.
+
+[377] 7cc0ce89a7
+Ataca com força total. O recuo\ndiminui muito o Atq. Esp. do usuário.
+
+[378] 2b2891c3a9
+Pousa e descansa o corpo. Recupera\naté metade dos PS máximos.
+
+[379] 48898e55af
+Concentra a mente e libera o seu\npoder. Também pode diminuir a Def. Esp.
+
+[380] 5be21ba9f6
+Reúne a força da natureza e a dispara\nno alvo. Pode diminuir a Def. Esp.
+
+[381] 65e6d92a9c
+Um ataque contido que não faz o\nalvo desmaiar. Deixa ao menos 1 PS.
+
+[382] 45ca60e3cf
+Se os PS do alvo estiverem perto da\nmetade, a força do ataque dobra.
+
+[383] 13bc5327d8
+Arremessa no alvo o item que segura.\nA força e o efeito dependem do item.
+
+[384] 881e42b2e4
+Dispara um feixe concentrado de\neletricidade. Pode aumentar o Atq. Esp.
+
+[385] 7240183956
+Aguenta qualquer ataque com\nao menos 1 PS. Se usado\nseguidas vezes, pode falhar.
+
+[386] 027dea9513
+Ataca o alvo com uma onda de\nchoque que sai da boca bem aberta.
+
+[387] f48c84eae8
+Um soco que suga energia. Recupera\nem PS metade do dano causado.
+
+[388] c8c2eaa434
+Atira no alvo uma chama azulada\ne sinistra que o deixa queimado.
+
+[389] 048adb56f3
+Ataca com escamas em pó\nlevadas pelo vento. Pode\naumentar todos os atributos.
+
+[390] a50be9bf15
+Impede o alvo de usar o item\nque segura. O Treinador também\nnão pode usar itens nele.
+
+[391] 6ee1eb0b7d
+Explode e fere todos os Pokémon\nem batalha. O usuário desmaia.
+
+[392] 1a4cfdfa6f
+Corta com uma garra afiada feita de\nsombras. Tem alta chance de crítico.
+
+[393] a499404d39
+Se o usuário atacar depois do\nalvo, a força deste golpe dobra.
+
+[394] f8ee751683
+Recicla o item já usado na batalha\npara que possa ser usado de novo.
+
+[395] a60d066ff5
+Investe com todas as suas forças.\nPrecisa descansar no turno seguinte.
+
+[396] c7a1249424
+Dá polimento ao corpo para reduzir o\natrito. Aumenta muito a Velocidade.
+
+[397] 434cf9f63b
+Um clarão que diminui a Precisão\ndo alvo. Também ilumina cavernas.
+
+[398] 7b66cdb0e4
+Perfura o alvo com uma pedra\npontuda. Tem alta chance de crítico.
+
+[399] aba3f3cf91
+Causa o dobro do dano se o alvo tiver\nferido o usuário no mesmo turno.
+
+[400] 635daa43c8
+Lança uma fraca carga elétrica no\nalvo. Se acertar, causa paralisia.
+
+[401] 2391959349
+Ataca girando muito rápido. Quanto\nmais lento for o usuário, maior o dano.
+
+[402] 8272f8cae0
+Uma dança frenética que anima o\nespírito. Aumenta muito o Ataque.
+
+[403] fd700980a1
+Espalha pedras flutuantes em volta do\ninimigo. Ferem quem entrar na batalha.
+
+[404] 09aa844440
+Hipnotiza a si mesmo para copiar\nas mudanças de atributos do alvo.
+
+[405] ddf921ca17
+Se for do sexo oposto, o\nalvo fica encantado. Diminui\nmuito o Atq. Esp. dele.
+
+[406] e52d705044
+Solta uma aura horrível,\ncheia de maus pensamentos.\nPode fazer o alvo hesitar.
+
+[407] a9d62641d6
+Atira pedras enormes no alvo.\nTambém pode fazê-lo hesitar.
+
+[408] 3874f90def
+Corta o alvo cruzando as foices ou\ngarras como se fossem uma tesoura.
+
+[409] c056096169
+Enquanto dorme, usa ao acaso\num dos golpes que conhece.
+
+[410] 4d525673e7
+Tira poder da Fruta que segura para\natacar. Ela define o tipo e a força.
+
+[411] 5c198e461f
+Fura o alvo com um tentáculo ou braço\ncheio de veneno. Pode envenená-lo.
+
+[412] 1f4d5acb81
+Só funciona em alvos adormecidos.\nRecupera em PS metade do dano causado.
+
+[413] f64c8e6191
+Enrola o alvo na grama e o\nderruba. Quanto mais pesado\nele for, maior o dano.
+
+[414] fa9133c0e2
+Irrita o alvo e o deixa confuso. Mas\ntambém aumenta muito o Ataque dele.
+
+[415] b08ee6d2ef
+Bica o alvo. Se ele segurar uma Fruta,\no usuário a pega e ganha o efeito.
+
+[416] 1c9810980c
+Depois de atacar, volta correndo e\ntroca de lugar com outro da equipe.
+
+[417] 09bd9afcd2
+Usa parte dos próprios PS para\ncriar uma cópia, que serve de isca.
+
+[418] b937805c9e
+Reúne toda a energia da luz e a solta\nde uma vez. Pode diminuir a Def. Esp.
+
+[419] 8126fd1329
+Cria um espaço estranho. Os mais\nlentos agem primeiro por cinco turnos.
+
+[420] 6ed8034b5d
+Corta o alvo com foices ou garras.\nTambém derruba árvores finas.
+
+[421] 93e0802bdd
+Sobe no céu e ataca no 2º turno.\nTambém voa para cidades já visitadas.
+
+[422] f5f2260087
+Inunda o campo com uma onda gigante.\nTambém serve para atravessar a água.
+
+[423] 74b9e5b325
+Dá um soco com força máxima no alvo.\nTambém serve para empurrar pedras.
+
+[424] 485a98c681
+Prende o alvo num redemoinho\npor dois a cinco turnos.\nTambém atravessa redemoinhos.
+
+[425] 5b267d85e7
+Um soco que pode diminuir a Defesa do\nalvo. Também quebra pedras rachadas.
+
+[426] 52d0f613f7
+Avança com rapidez e pode\nfazer hesitar. Também serve\npara subir cachoeiras.
+
+[427] e8687c708a
+Uma investida que pode confundir o alvo.\nTambém serve para escalar paredões.
+
+[429] 022a56dfa6
+Uma sacola resistente e\nespaçosa, usada para levar o\nsaque obtido na mina de carvão.
+
+[430] fd9ea657c7
+Lista as regras das batalhas. Em\nbatalhas por conexão, você pode\nescolher que conjunto de regras usar.
+
+[431] 46bfeddf17
+Encontra Pokémon escondidos\nna grama. A bateria recarrega\nenquanto você anda.
+
+[432] 02f75ef15e
+Um cartão que mostra os Pontos\nde Batalha que você ganhou.\n
+
+[433] d6a4bb0303
+Um caderno com o registro diário\nda sua aventura até agora.\n
+
+[434] 32fa279c6f
+Um estojo para guardar os Selos que\nvão nas cápsulas das Poké Bolas.
+
+[435] 40aebf2e00
+Um estojo chique para arrumar e\nguardar Acessórios Pokémon divertidos.
+
+[436] f5ec013357
+Uma sacolinha onde cabem dez\nSelos para decorar Poké Bolas.
+
+[437] a357ac655f
+Um caderninho prático para\nregistrar amigos e Códigos de\nAmigo e anotar as partidas.
+
+[438] f3d7adc86a
+Uma chave grande que abre as\nportas da Usina Eólica. Estava com\num Recruta da Equipe Galáctica.
+
+[439] 9b88fc8348
+Um amuleto antigo feito de\nossos de Pokémon. Deve ser\nlevado ao ancião de Celestic.
+
+[440] 6c3041142a
+Um cartão que desliga a segurança\ndo QG Galáctico. Parece que\nperdê-lo pode render castigo.
+
+[441] c49c15c68e
+Uma corrente mítica que, dizem,\nune os Pokémon lendários que\ncriaram a região de Sinnoh.
+
+[442] ab314bbfdd
+Um mapa muito prático que pode\nser visto a qualquer hora.\nMostra até onde você está.
+
+[443] 291d84f2bd
+Indica os Treinadores que\nquerem batalhar. A bateria\ncarrega enquanto você anda.
+
+[444] eab8f10d51
+Um porta-moedas para as\nFichas do Salão de Jogos.\nCabem até 50.000 Fichas.
+
+[445] 9be7dd0cf9
+Uma vara de pescar velha e surrada.\nUse perto da água para pescar\nPokémon aquáticos selvagens.
+
+[446] 00a82a9aa9
+Uma vara de pescar nova e boa.\nUse perto da água para pescar\nPokémon aquáticos selvagens.
+
+[447] 3b14a05422
+Uma vara de pescar incrível e\nmoderna. Use perto da água para\npescar Pokémon aquáticos selvagens.
+
+[448] 0cb1225593
+Um regador em forma de PSYDUCK.\nAjuda as Frutas plantadas em\nterra fofa a crescerem bem.
+
+[449] 5f77d57e8c
+Uma caixa para guardar\nPoffins feitos com Frutas.\n
+
+[450] e1853dd73c
+Uma Bicicleta dobrável, muito mais\nrápida que os Tênis de Correr.
+
+[451] c2b2450a15
+A chave de uma suíte do hotel de\nluxo à beira de um lago. Sabe-se\nlá por quê, vive sumindo.
+
+[452] fd069bfb92
+Uma carta do Prof. Carvalho. Nela,\nhá um pedido para você ir à Rota 224.
+
+[453] 644113be97
+Uma pena que brilha como a lua. Dizem\nque tem o poder de afastar pesadelos.
+
+[454] d8ccfb7388
+Um cartão para entrar na pousada\nde Canalave. Curiosamente, a última\ndata marcada é de 50 anos atrás.
+
+[455] 85458b601c
+Uma flauta com sons que ecoam\ne não parecem deste mundo.\nNão se sabe quem a fez.
+
+[456] 87125243b9
+O bilhete para viajar na balsa S.S.\nAqua. Tem o desenho de um navio.
+
+[457] efff50226f
+O passe para participar dos\nConcursos Pokémon. Tem o\ndesenho de uma fita de prêmio.
+
+[458] 677eb49be0
+Uma pedra formada por rochas que\nderreteram no magma e endureceram.\nAinda há magma dentro dela.
+
+[459] 90785ae6c2
+Um pacote confiado a você. Deve\nser entregue a quem cresceu\ncom você e saiu de Twinleaf.
+
+[460] 1decd97b75
+Um cupom para trocar por um\nRelógio Pokémon (Pokétch, para os\níntimos). São necessários três.
+
+[461] 1decd97b75
+Um cupom para trocar por um\nRelógio Pokémon (Pokétch, para os\níntimos). São necessários três.
+
+[462] 1decd97b75
+Um cupom para trocar por um\nRelógio Pokémon (Pokétch, para os\níntimos). São necessários três.
+
+[463] e785eb97db
+A chave do sinistro armazém\nda Equipe Galáctica, que fica\nnos limites de Veilstone.
+
+[464] c754f79f9e
+Um remédio fantástico, preparado pela\nfarmácia de Cianwood. Cura totalmente\nqualquer mal de um Pokémon.
+
+[465] 85991ef024
+Um aparelho incrível que grava\nbatalhas entre amigos ou em\nlocais especiais de batalha.
+
+[466] 6bd09c03f3
+Uma flor que às vezes vai em buquês\npara mostrar gratidão em datas\nespeciais, como aniversários.
+
+[467] 0bfb5296d9
+Uma chave moderna, para usar num\nlugar específico. Emite um sinal\nelétrico especial que abre uma porta.
+
+[468] 72f6ef08b3
+Uma caixa prática onde cabem\naté 99 Bolotas de cada tipo.
+
+[469] c7d4907b7a
+Um relatório com todos os\ntipos de UNOWN descobertos.
+
+[470] b8f0924b7d
+Vasos práticos para cultivar\nFrutas aonde quer que você vá.
+
+[471] 81ac21f333
+Procura itens escondidos por\nperto. Faz barulho e acende\nluzes quando acha algo.
+
+[472] 97a8f19707
+Um cartão para juntar pontos\nno programa Senha da Buena.
+
+[473] 3090284cbc
+Uma cauda muito saborosa de\nalguma coisa. Vale um bom dinheiro.
+
+[474] d906f3b372
+Um sino muito antigo, de som suave.
+
+[475] 96ac9a063b
+Um cartão-chave que abre uma\nporta de aço na Torre de Rádio.
+
+[476] 384030ec1f
+Uma chave que abre uma\nporta no Túnel de Goldenrod.
+
+[477] 4c36c65ee5
+Uma garrafa para regar as\nplantas dos Vasos de Frutas.
+
+[478] 538d2e4890
+Uma escama do GYARADOS vermelho. Tem\num brilho vermelho como uma chama.
+
+[479] 6432d342b0
+O Pokéboneco que a Imitadora perdeu.
+
+[480] 6ac7b982dc
+O bilhete do Trem Magnético. Você\npode viajar quando e quanto quiser.
+
+[481] 87a35bda22
+Uma peça importante de uma máquina\nda Usina de Força. Foi roubada.
+
+[482] 8e65818015
+Uma estranha pena prateada que cintila.
+
+[483] ce69fb15f8
+Uma pena mística, das cores\ndo arco-íris, que cintila.
+
+[484] 5b8c862ac7
+Um Ovo misterioso entregue\npelo Sr. Pokémon. Não se\nsabe o que há dentro dele.
+
+[485] 92c3855dae
+Uma Bolota vermelha. O\ncheiro arde no nariz.
+
+[486] bcf4128c5b
+Uma Bolota amarela. Tem\num cheiro revigorante.
+
+[487] 7d61f4f56f
+Uma Bolota azul. O cheiro\nlembra um pouco grama.
+
+[488] 326e3f7279
+Uma Bolota verde. Tem\num aroma misterioso.
+
+[489] 2bc0313edf
+Uma Bolota rosa. Tem um\ncheiro doce e gostoso.
+
+[490] fd38df76bf
+Uma Bolota branca. Não\ntem cheiro de nada.
+
+[491] af88b77bf0
+Uma Bolota preta. Tem\num cheiro indescritível.
+
+[492] 99eceb221c
+Uma Poké Bola que facilita a\ncaptura de Pokémon velozes.
+
+[493] 0a7f80e019
+Uma Poké Bola para capturar Pokémon\nde nível mais baixo que o do seu.
+
+[494] dbe8b862cc
+Uma Poké Bola para capturar Pokémon\nfisgados com a vara de pescar.
+
+[495] 12c6529f63
+Uma Poké Bola para capturar\nPokémon muito pesados.
+
+[496] 1845234547
+Uma Poké Bola para capturar\nPokémon do sexo oposto ao do seu.
+
+[497] 636b5eea72
+Uma Poké Bola que deixa o\nPokémon capturado mais amigável.
+
+[498] 7feceee88c
+Uma Poké Bola para capturar Pokémon\nque evoluem com a Pedra da Lua.
+
+[499] f4c8183969
+Uma Poké Bola especial para o\nConcurso de Captura de Insetos.
+
+[500] 901dbb5ddf
+Uma Poké Bola especial para o Pal Park.
+
+[501] 932dd87a4d
+Um belo álbum para guardar todas\nas fotos tiradas na sua aventura.
+
+[502] e7194bfb47
+Um tocador de música para\nouvir canções nostálgicas.\nFunciona com um único botão.
+
+[503] 22e0dc7476
+Um sino antigo, de som\nsuave e tranquilizante.
+
+[504] ad591ce299
+Um doce famoso de Mahogany. Muitos\nturistas gostam de levar para casa.
+
+[505] c58c8920a8
+Guarda recordes do\nPokéathlon. O cartão mostra\nquantas vitórias você teve.
+
+[506] 4c8a229b63
+Guarda recordes do\nPokéathlon. O cartão mostra\nquantas derrotas você teve.
+
+[507] a140cbc1aa
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nos seus Pokémon correram.
+
+[508] 069343c15b
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nos seus Pokémon pularam.
+
+[509] c7a77e2ab4
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes você\nvenceu a Barreira de Choque.
+
+[510] a608998929
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes você\nvenceu a Corrida de Revezamento.
+
+[511] bc6b378b7b
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê venceu o Pega-bandeira.
+
+[512] d81f589b0e
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê venceu o Quebra-bloco.
+
+[513] dda0c01561
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê venceu o Pegador de Disco.
+
+[514] db69ddab4b
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes você\nvenceu o Lançamento de Neve.
+
+[515] 8eecfb6725
+Guarda recordes do Pokéathlon.\nO cartão mostra quantos pontos\nos seus Pokémon marcaram.
+
+[516] 57461a47e1
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nos seus Pokémon falharam.
+
+[517] 7e40f6a9c0
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes os\nseus Pokémon se atrapalharam.
+
+[518] 550adfe858
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes os\nseus Pokémon deram trombadas.
+
+[519] 022630c834
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nos seus Pokémon caíram.
+
+[520] dd3f92fe18
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê venceu o Fora do Ringue.
+
+[521] 4639a50dfd
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê venceu o Salto de Lâmpada.
+
+[522] 33252005fa
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes você\nvenceu o Círculo de Empurrões.
+
+[523] 0b2305d6b9
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes você\nvenceu no Pokéathlon por conexão.
+
+[524] ee14fc5648
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes você\nperdeu no Pokéathlon por conexão.
+
+[525] 34d52af1dc
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê venceu uma prova.
+
+[526] 2cee4853f7
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê perdeu uma prova.
+
+[527] 264f420249
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê trocou de Pokémon.
+
+[528] 31097fab0d
+Guarda recordes do Pokéathlon.\nO cartão mostra quantas vezes\nvocê venceu o Lança-bola.
+
+[529] 685bd52c57
+Guarda recordes do Pokéathlon. O\ncartão mostra quantos prêmios\nindividuais os seus Pokémon ganharam.
+
+[530] 1a9d60da01
+Guarda recordes do Pokéathlon. O\ncartão mostra quantas vezes você\ndeu instruções aos seus Pokémon.
+
+[531] b242122ad7
+Guarda recordes do Pokéathlon.\nO cartão mostra quanto tempo\nvocê passou no Pokéathlon.
+
+[532] f3e111682d
+Um orbe verde e brilhante que,\ndizem, tem uma lenda e uma ligação\nprofunda com a região de Hoenn.
+
+[533] 06c281dd80
+Uma cápsula resistente que só\nabre com uma chave especial.
+
+[534] c13b597ce4
+Um orbe vermelho e brilhante que,\ndizem, tem uma lenda e uma ligação\nprofunda com a região de Hoenn.
+
+[535] 9f29ebd919
+Um orbe azul e brilhante que,\ndizem, tem uma lenda e uma ligação\nprofunda com a região de Hoenn.
+
+[536] ed75d6377b
+Uma bola de cristal tirada do chão.\nUma pedra belíssima, coberta de\npedacinhos de rocha e terra.

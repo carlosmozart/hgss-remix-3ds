@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Roteiro do HGSS Remix</title>
+<meta name="claude:search" content="Roteiro interativo de um remix de HeartGold e SoulSilver para New 3DS. Um mapa ilustrado mostra as doze fases como paradas de uma viagem; ao tocar em uma, aparecem as tarefas feitas, em andamento e pendentes. Tem busca, filtro, decisões em aberto e diário. Também: roadmap, plano do projeto, painel de progresso.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141d2e);--ink:light-dark(#1c2a42,#e9eef6);--soft:light-dark(#54637b,#a9b7cc);--line:light-dark(#d5dde8,#33425c);--pane:light-dark(#eef3f9,#1d2940);
+--sky:light-dark(#a9cbe6,#1b2a4a);--sky2:light-dark(#fbe6c2,#5b5480);--far:light-dark(#9db9d3,#34466c);--mid:light-dark(#7fae94,#2b5058);--near:light-dark(#5f9a78,#1f4048);--front:light-dark(#3f7d60,#163038);--sea:light-dark(#5e9fcb,#254a78);--sea2:light-dark(#8cc0e0,#3a659a);--road:light-dark(#fff3d6,#cdbf9c);--wall:light-dark(#fffaf0,#d9d6cc);--roof:#c8452f;--wood:light-dark(#8a5a3a,#6b4a35);--gold:#e9b740;--red:light-dark(#c33a25,#ff8a73);--ok:light-dark(#22724e,#79d3a7);--snow:light-dark(#fff,#cfdcf0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Nunito Sans",sans-serif;line-height:1.1;margin:0;font-weight:700}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:28px}h3{font-size:20px}p{margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--sky)}
+.top{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:end;justify-content:space-between;padding-top:28px}
+.top p{max-width:56ch;margin-top:6px}
+.nums{display:flex;gap:28px}.nums b{display:block;font:700 34px/1 "Baloo 2",sans-serif}.nums span{font-size:14px}
+#mapa{overflow-x:auto;scrollbar-width:thin}
+#mapa svg{display:block;width:100%;min-width:1000px;height:auto}
+.stop{cursor:pointer;outline:none}.stop circle{stroke:var(--ink);stroke-width:2.5}
+.stop text{font:700 16px "Nunito Sans",sans-serif;text-anchor:middle;fill:var(--ink)}
+.stop .nome{paint-order:stroke;stroke:light-dark(#fffc,#0d1524cc);stroke-width:5px;stroke-linejoin:round}
+.stop .halo{fill:none;stroke:none}.stop[aria-pressed=true] .halo{stroke:var(--roof);stroke-width:5}
+.stop:focus-visible .halo{stroke:var(--ink);stroke-width:4;stroke-dasharray:5 4}
+.agora{background:var(--roof);color:#fff}
+.agora .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:22px}
+.agora p{margin-top:4px}
+main{padding-block:36px 56px}
+.lado{display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px}
+nav{display:grid;gap:2px;align-content:start}
+nav button{display:grid;grid-template-columns:26px 1fr auto;gap:8px;align-items:center;text-align:left;min-height:44px;padding:6px 10px;border:0;border-radius:8px;background:none;color:inherit;font:inherit;cursor:pointer}
+nav button:hover{background:var(--pane)}nav button[aria-current=true]{background:var(--ink);color:var(--bg)}
+nav b{font-family:"Baloo 2",sans-serif}nav small{font-size:14px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--roof);outline-offset:2px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.ctl input{flex:1 1 220px;min-height:44px;font:inherit;padding:8px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:inherit}
+.ctl button{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:inherit;font:inherit;cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.barra{height:12px;border-radius:6px;background:var(--pane);overflow:hidden;margin:14px 0 6px;display:flex}
+.barra i{background:var(--ok)}.barra i+i{background:var(--gold)}
+.meta{color:var(--soft);font-size:15px}
+ul{list-style:none;margin:16px 0 0;padding:0}
+#fase li{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+#fase li svg{width:22px;height:22px;margin-top:1px}
+#fase li small{display:block;color:var(--soft);font-size:14px}
+.voce{color:var(--red);font-weight:700}
+#fase h3{margin-top:26px}
+.faixa{background:var(--pane)}.faixa .in{padding-block:40px}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 36px}
+.dec li{padding:14px 0;border-top:2px solid var(--ink)}.dec b{display:block}
+.dia li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+footer{padding-block:24px;color:var(--soft);font-size:14px}
+@media(max-width:820px){.lado{grid-template-columns:minmax(0,1fr);gap:20px}nav{display:flex;overflow-x:auto;gap:6px}nav button{flex:none;grid-template-columns:auto auto auto;border:1.5px solid var(--line)}.agora .in{grid-template-columns:minmax(0,1fr);gap:14px}.dia li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style></head><body>
+<header>
+<div class="in top"><div><h1>Roteiro do HGSS Remix</h1><p>HeartGold e SoulSilver em português, com os erros corrigidos, no New 3DS. Toque em uma parada do mapa para ver as tarefas.</p></div><div class="nums" id="nums"></div></div>
+<div id="mapa"><svg viewBox="0 0 1200 520" role="group" aria-label="Mapa das doze fases">
+<defs><linearGradient id="ceu" x2="0" y2="1"><stop style="stop-color:var(--sky)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient><linearGradient id="mar" x2="0" y2="1"><stop style="stop-color:var(--sea2)"/><stop offset="1" style="stop-color:var(--sea)"/></linearGradient></defs>
+<path fill="url(#ceu)" d="M0 0h1200v520H0z"/>
+<circle cx="250" cy="105" r="42" fill="var(--gold)" opacity=".85"/>
+<g fill="var(--snow)" opacity=".75"><path d="M430 90q12-26 38-16 16-24 42-6 30-6 30 22z"/><path d="M700 62q10-20 30-12 14-18 34-4 24-4 24 16z"/><path d="M60 170q10-20 30-12 14-18 34-4 24-4 24 16z"/></g>
+<path fill="var(--far)" d="M0 290q120-70 230-30t220-40q120-50 230 10t200-70L1080 40q14-14 30 0l90 110v250H0z"/>
+<path fill="var(--snow)" d="M1080 40q14-14 30 0l52 64-26-8-18 22-22-18-20 20-16-20-26 12z"/>
+<path fill="var(--ink)" opacity=".1" d="M1097 34l103 116v200h-60z"/>
+<path fill="var(--mid)" d="M0 350q140-70 280-30t260-40q150-40 270 20t390-60v280H0z"/>
+<path fill="var(--near)" d="M0 420q170-60 330-20t290-30q130 40 260-10t320-40v200H0z"/>
+<path fill="url(#mar)" d="M560 520q-10-70 60-92t150 6q70 30 60 86z"/>
+<g stroke="var(--snow)" stroke-width="2.5" opacity=".6" stroke-linecap="round" fill="none"><path d="M610 470q10-7 20 0t20 0M770 490q10-7 20 0t20 0M630 502q10-7 20 0t20 0M745 452q8-6 16 0t16 0"/></g>
+<ellipse cx="708" cy="488" rx="44" ry="13" fill="var(--road)"/>
+<path fill="none" stroke="var(--road)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M90 460C150 470 160 415 205 412S230 335 295 335 330 450 385 440 420 375 490 375 500 290 570 290 610 375 655 370"/>
+<path fill="none" stroke="var(--road)" stroke-width="5" stroke-dasharray="3 12" stroke-linecap="round" d="M655 370Q650 460 708 482T825 405"/>
+<path fill="none" stroke="var(--road)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M825 405C880 400 850 300 905 295S930 385 1000 360 1010 220 1097 195"/>
+<!-- 0 moinho --><g><path fill="var(--wall)" d="M62 440l8-54h22l8 54z"/><path fill="var(--roof)" d="M66 388l15-18 15 18z"/><path stroke="var(--wood)" stroke-width="4" stroke-linecap="round" d="M81 386l-26-20M81 386l26 20M81 386l-20 26M81 386l20-26"/></g>
+<!-- 1 casa e flores --><g><path fill="var(--wall)" d="M184 362h42v34h-42z"/><path fill="var(--roof)" d="M176 364l29-24 29 24z"/><path fill="var(--wood)" d="M200 378h11v18h-11z"/><g fill="#ef8fae"><circle cx="240" cy="392" r="5"/><circle cx="252" cy="398" r="4"/><circle cx="170" cy="396" r="5"/></g></g>
+<!-- 2 torre --><g><path fill="var(--wall)" d="M281 316h28v-16h-28zM284 292h22v-14h-22zM287 270h16v-12h-16z"/><path fill="var(--wood)" d="M270 302l25-14 25 14zM275 280l20-12 20 12zM280 260l15-16 15 16z"/></g>
+<!-- 3 floresta --><g fill="var(--front)"><path d="M352 424l18-44 18 44zM378 426l22-56 22 56zM334 428l13-32 13 32z"/><path fill="var(--wood)" d="M367 422h6v8h-6zM397 424h6v8h-6z"/></g>
+<!-- 4 cidade --><g transform="translate(-20)"><path fill="var(--wall)" d="M452 316h22v42h-22zM506 306h24v52h-24z"/><path fill="var(--sea)" d="M478 280h24v78h-24z"/><path fill="var(--gold)" d="M486 252h8v28h-8z"/><circle cx="490" cy="248" r="7" fill="var(--roof)"/><g fill="var(--gold)"><path d="M457 322h5v6h-5zM465 334h5v6h-5zM512 314h5v6h-5zM520 328h5v6h-5zM483 290h5v6h-5zM492 304h5v6h-5zM483 320h5v6h-5z"/></g></g>
+<!-- 5 torre do sino --><g><path fill="var(--wall)" d="M556 272h28v-14h-28zM558 250h24v-13h-24zM560 229h20v-12h-20zM562 209h16v-11h-16z"/><path fill="var(--roof)" d="M544 260l26-13 26 13zM547 239l23-12 23 12zM550 219l20-11 20 11zM554 200l16-14 16 14z"/><path stroke="var(--gold)" stroke-width="4" d="M570 187v-18"/></g>
+<!-- 6 farol --><g><path fill="var(--wall)" d="M640 352l5-64h20l5 64z"/><path fill="var(--roof)" d="M643 316h24l1 14h-26zM642 278l13-14 13 14z"/><path fill="var(--gold)" d="M646 278h18v11h-18z"/></g>
+<!-- 7 ilha --><g><path stroke="var(--wood)" stroke-width="5" fill="none" d="M734 486q-2-22 8-38"/><path fill="var(--front)" d="M742 448q-22-10-30 6 16-4 30-6 6 8 4 22 14-12-4-22 18-4 24 8 0-20-24-8z"/></g>
+<!-- 8 pinheiros e lago --><g><ellipse cx="862" cy="384" rx="30" ry="8" fill="var(--sea2)"/><path fill="var(--front)" d="M780 390l16-24h-9l14-22 14 22h-9l16 24zM812 384l12-20h-7l11-17 11 17h-7l12 20z"/></g>
+<!-- 9 gelo --><g fill="var(--snow)"><path d="M872 276l16-46 14 20 12-32 24 58z"/><path fill="var(--sea2)" d="M914 218l24 58h-22zM888 230l10 46h-14z"/></g>
+<!-- 10 liga --><g><path fill="var(--wall)" d="M970 340v-34h60v34z"/><path fill="var(--roof)" d="M960 308l40-24 40 24z"/><path fill="var(--wood)" d="M992 318h16v22h-16z"/><path fill="var(--gold)" d="M976 312h6v28h-6zM1018 312h6v28h-6z"/></g>
+<!-- 11 bandeira --><path stroke="var(--wood)" stroke-width="4" d="M1097 178v-46"/><path fill="var(--roof)" d="M1099 132l34 11-34 12z"/>
+<path fill="var(--front)" d="M0 500q160-34 330-12t215 32H0zM830 520q150-50 370-40v40z"/>
+<g id="stops"></g></svg></div></header>
+<section class="agora"><div class="in"><div><h3>Agora</h3><p id="agora"></p></div><div><h3>Depois</h3><p id="depois"></p></div><div><h3>Espera por você</h3><p id="voce"></p></div></div></section>
+<main class="in lado"><nav id="lista" aria-label="Fases"></nav><section>
+<div class="ctl"><input id="busca" type="search" placeholder="Buscar em todas as fases" aria-label="Buscar em todas as fases"><button data-f="tudo" aria-pressed="true">Tudo</button><button data-f="falta" aria-pressed="false">O que falta</button><button data-f="voce" aria-pressed="false">Depende de mim</button></div>
+<div id="fase" aria-live="polite"></div></section></main>
+<section class="faixa"><div class="in"><h2>Decisões em aberto</h2><ul class="dec" id="dec"></ul></div></section>
+<section><div class="in" style="padding-block:40px"><h2>Diário</h2><ul class="dia" id="dia"></ul></div></section>
+<footer class="in">Atualizado em <span id="data"></span>. “Feito” quer dizer pronto e conferido no computador ou no Azahar; os testes no New 3DS aparecem como tarefas separadas.</footer>
+<script>
+/* DADOS: esta é a parte que muda. Tarefa = [estado, texto, nota]; f feito, a em andamento, p pendente, v depende do autor. */
+const DATA='27/12/2026';
+const AGORA='O começo da história está em português: abertura do Professor Oak, New Bark, Cherrygrove, Violet, as rotas entre elas, a Torre Sprout e o Ginásio do Falkner.';
+const DEPOIS='Seguir para Azalea e Goldenrod ou para o Pokégear.';
+const VOCE='Escolher a próxima parte da tradução e as funções das hackroms Recharged. O teste no New 3DS fica para a campanha do zero.';
+const TEXTOS=[12267,43730];
+const FASES=[
+{n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
+['f','Começar por SoulSilver (US)','HeartGold fica na fase 10'],['f','Usar o port nativo de New 3DS como base'],['f','Escolher as mudanças do jogo','Você decidiu uma a uma, em docs/MUDANCAS.md'],['v','Caixa dos termos','Sugestão: “Poção”, “Rota 29”, como no HGSS'],['v','Nome do projeto'],['v','Contato com o autor do port','Sugestão: propor cedo o suporte a idiomas']]},
+{n:'Compilar',x:205,y:412,pr:'o jogo compilado aqui chegar à primeira insígnia no seu New 3DS',t:[
+['f','Conferir a ROM do cartucho'],['f','Instalar o Ubuntu e as ferramentas'],['f','Compilar o .3dsx e o .cia'],['f','Abrir, carregar um save e batalhar no Azahar'],['p','Salvar, fechar e continuar no Azahar'],['v','Repetir no New 3DS','O primeiro teste, em 26/12, correu bem'],['v','Jogar até a primeira insígnia'],['p','Fixar o commit do port que funcionou']]},
+{n:'Repositório',x:295,y:335,pr:'um clone novo, em um computador limpo, gerar o mesmo jogo',t:[
+['f','Retirar do port o que você não aprovou'],['v','Conferir no jogo Cut, MTs, MOs, lojas e evolução por troca'],['f','Decidir: projeto novo e independente, com créditos','Não é um fork; créditos em docs/CREDITOS.md'],['f','Tirar a tela de créditos do port ao abrir'],['f','Contorno preto no Lugia do menu HOME','Falta ver no console'],['f','Criar o repositório novo no GitHub','github.com/carlosmozart/hgss-remix-3ds, público'],['p','Levar o roteiro, o glossário e as regras'],['p','Verificação automática contra conteúdo da ROM'],['p','Rotina para receber atualizações do port']]},
+{n:'Base da tradução',x:385,y:440,pr:'New Bark aparecer em português no New 3DS, sem texto cortado',t:[
+['f','Ferramenta que gera e confere os textos'],['f','Port lê os textos em português do cartão SD','Sem o arquivo, usa o inglês da ROM'],['f','Glossário'],['f','Acentos nas fontes 0, 1, 2 e 4'],['f','Conferir o número de linhas por página'],['f','Montar diálogos com quebra de linha automática','Guia para outro PC em docs/TRADUZIR.md'],['p','Reaproveitar a tradução de textos repetidos'],['p','Descobrir onde aparece a fonte 3, que não tem acentos'],['p','Acentos na interface do port'],['p','Traduzir New Bark inteira']]},
+{n:'Nomes e Pokédex',x:490,y:375,pr:'Bolsa, golpes, resumo e Pokédex estiverem conferidos no console',t:[
+['f','Golpes, Habilidades, itens, naturezas e tipos'],['f','Classes de treinador e lugares'],['f','Artigos e plurais dos itens'],['f','Descrições de golpes, itens e Habilidades'],['f','Fitas'],['v','Revisar os nomes'],['f','Pokédex de HeartGold e SoulSilver','493 textos cada, do AllGenWiki'],['f','Categorias dos Pokémon'],['f','Medidas em metros e quilos']]},
+{n:'Menus e batalha',x:570,y:290,pr:'nenhuma tela comum mostrar inglês nem texto cortado',t:[
+['f','Menu principal, opções, menu Start e salvar'],['f','Bolsa e equipe'],['f','Resumo, PC, Cartas e loja'],['f','Mensagens da batalha'],['p','Ver em jogo: treinador, dupla, subida de nível e evolução'],['p','Pokégear: telefone, rádio, mapa e cartões'],['f','Pokédex: botões, busca, ordem e listas','Botões e títulos em imagem são redesenhados a partir da sua ROM'],['p','Pokéathlon, Frontier, Voltorb Flip, Concurso e Safári'],['p','Pokéwalker, GTS, Mystery Gift e Union Room'],['p','Fala Fácil, com a ordem alfabética'],['p','Batalha por conexão e gravações'],['p','Gráficos com palavras: YES e NO, tipos, títulos e logo'],['p','Teclado de nomes com acentos']]},
+{n:'Diálogos',x:655,y:370,pr:'os oito blocos tiverem sido jogados em português',t:[
+['f','1. New Bark a Violet','Telefonemas ficam para a etapa do Pokégear; revisar na sua campanha'],['p','2. Azalea e Goldenrod'],['p','3. Ecruteak, Olivine e Cianwood'],['p','4. Mahogany e Blackthorn'],['p','5. Liga Pokémon'],['p','6. Kanto'],['p','7. Safári, Pokéathlon e Battle Frontier'],['p','8. Eventos'],['p','Treinadores','1.717 textos'],['p','Telefone, rádio e Pokémon que segue o jogador'],['p','Textos comuns: placas, objetos e Centro Pokémon']]},
+{n:'Interface do port',x:708,y:482,pr:'a tela de baixo e as configurações estiverem em português',t:[
+['p','Função de texto com inglês e português'],['p','Configurações: abas, linhas e descrições'],['p','Painel da tela de toque'],['p','Dados de batalha, captura e dano'],['p','Mapa de encontros e DexNav'],['p','Abertura, avisos e mensagens de erro']]},
+{n:'Bugs do original',x:825,y:405,pr:'cada erro conhecido estiver corrigido ou com um motivo para ficar',t:[
+['f','Barra de HP lenta'],['f','Tela de título, campo e entrada em batalha lentos','Eram lentidões do port'],
+['f','Heavy Ball','Só penaliza Pokémon com menos de 102,4 kg'],['f','Fire Fang contra Wonder Guard'],['f','Clima ácido do Pursuit'],['f','Rage apagando outras condições'],['f','PP da Pressure devolvido na troca'],['f','Ícone de condição sumindo'],['f','IA: troca após nocaute e batalha em dupla'],['f','Ligações aleatórias do Pokégear'],['f','Número da loteria'],['f','Tempo de jogo em 999 horas'],['f','Root Fossil como adubo'],['f','Proibição do Soul Dew'],['f','Linha da Pokédex ao salvar'],['f','Tipo da Weather Ball na neblina'],
+['v','Conferir as correções no New 3DS'],['p','Ver as correções em batalhas reais','Pressure, Pokégear, Soul Dew e Weather Ball só foram lidos e compilados'],['p','Efeitos visuais em duplas e imagem deslocada'],['f','Restos de letras na busca da Pokédex','Defeito do texto nítido do port; conferido no emulador'],['p','Erros do mapa','Kate na Rota 34, grama invisível, Dark Cave, guarda do Indigo Plateau'],['p','Parceiro no ar, GB Sounds e cachoeira de lado'],['p','Travamentos raros e memória'],['p','Pokéathlon','Cerca de 20 anotações na decompilação']]},
+{n:'QoL e novidades',x:905,y:295,pr:'cada função aprovada tiver chave, texto em português e teste no console',t:[
+['f','Centro Pokémon rápido'],['f','Bola Presenteada a cada 10 Poké Bolas'],['f','Everstone garantida'],['f','Vitaminas até 252','Opção; o PKHeX pode acusar'],['f','Destiny Knot passa cinco IVs','Opção'],['f','PC em qualquer lugar','Opção; os textos ainda estão em inglês'],['p','Última Bola'],['p','Usar vários itens de uma vez'],['p','Curar a equipe com um botão'],['p','Bônus dos Charms ao completar a Pokédex'],['p','RELEMBRAR no menu do Pokémon'],['p','Exp. Share da Geração 6'],['p','Pokémon de evento depois da Liga'],['p','14 funções vindas do emerald3ds','Mudanças de atributo, turnos do clima, EXP por captura, organizar a Bolsa e outras'],['f','Líderes e Elite Four: novos níveis e equipes','Opção, desligada no início. Batalhas com Falkner e Lance vistas no Azahar'],['f','Encontros selvagens otimizados','Opção, desligada no início; a Pokédex mostra os lugares novos'],['f','Pedras de evolução em Goldenrod','Com 4, 5 e 7 insígnias'],['v','Escolher as funções das hackroms Recharged','14 ideias, como modos Fácil e Desafio e limite de nível'],['v','Outras ideias de balanceamento','Curva de Johto, Kanto, caminho até Red e pedras']]},
+{n:'HeartGold',x:1000,y:360,pr:'as duas versões forem do começo aos créditos sem travar',t:[
+['p','Compilar e testar HeartGold','Nem o autor do port o jogou'],['p','Diferenças entre as versões'],['p','Battle Frontier e edição do Safári no 3DS'],['p','Desempenho em transições e batalhas pesadas'],['p','3D e tela larga nas telas comuns'],['p','Suspender, fechar a tampa e voltar ao HOME'],['p','Save: ida e volta com o cartucho']]},
+{n:'Lançamento',x:1097,y:195,pr:'alguém de fora instalar e jogar seguindo só o guia',t:[
+['p','Jogo completo em português no console'],['p','Revisão dos textos por outra pessoa'],['p','Instalador que usa a ROM do jogador'],['p','Guia, lista de mudanças e créditos'],['p','Auditoria antes de publicar'],['v','Autorizar a publicação']]}];
+const DECISOES=[
+['Funções das hackroms Recharged','Modos Fácil e Desafio, limite de nível, EXP extra, fugir com um botão, revanche diária dos líderes e outras nove.'],['Encontros otimizados','Prontos, e a Pokédex mostra os lugares: Slugma, Murkrow, Houndour, Sneasel e Larvitar antes da Liga, e quatro raros mais comuns.'],['Pedras em Goldenrod','Prontas e vistas no emulador: básicas com 4, Moon e Sun com 5, as de Sinnoh com 7.'],['Balanceamento','Curva de Johto, Kanto e caminho até Red. Mudar os selvagens afeta a legalidade.'],
+['Pokémon de evento','Quais entram e o que cada um pede.'],
+['Caixa dos termos','“Poção” e “Rota 29”, como no HGSS, ou maiúsculas, como no Emerald.'],
+['Autor do port','Propor ou não o suporte a idiomas para o projeto original.']];
+const DIARIO=[
+['27/12/2026','Criado o repositório público hgss-remix-3ds, só com o que é do remix e com o guia para traduzir em outro PC.'],
+['27/12/2026','Diálogos de New Bark a Violet em português, com a abertura do Oak, a mãe, os treinadores e os avisos do Centro Pokémon. Nomes conferidos no Bulbapedia, no projeto do Emerald e no AllGenWiki. New Bark, Violet e a abertura vistos em parte no emulador.'],
+['27/12/2026','Corrigidos os restos de letras na busca da Pokédex. O defeito era do texto nítido do port, que devolvia letras da tela anterior.'],
+['27/12/2026','Pokédex em português: descrições das duas versões, categorias, medidas em metros e quilos, busca, títulos e botões. Vista no emulador.'],
+['27/12/2026','A Pokédex mostra os lugares novos, o Lugia do menu HOME ganhou contorno preto e a tela de créditos do port saiu da abertura. O projeto passa a ser novo e independente, com os créditos em docs/CREDITOS.md. Loja, Pokédex, menu e abertura vistos no emulador.'],
+['27/12/2026','Encontros otimizados e pedras em Goldenrod aprovados e programados. O jogo compila e os testes no computador passam; falta ver no emulador.'],
+['27/12/2026','Proposta de encontros otimizados e de pedras de evolução em Goldenrod, para aprovar. Nada mudou no jogo.'],
+['27/12/2026','Equipes dos 21 chefes aprovadas e programadas: mais fortes que o jogador, com itens e golpes competitivos. As revanches dos líderes sobem 10 níveis.'],
+['27/12/2026','Quinze bugs do original corrigidos, com uma opção no menu para voltar ao comportamento antigo. Decidido: mudar líderes e Elite Four, e uma opção de encontros selvagens otimizados. Levantadas as funções de Recharged Yellow e Recharged Emerald.'],
+['27/12/2026','Tradução do resumo, do PC, das Cartas e da loja. Cinco funções novas programadas.'],
+['26/12/2026','Port compilado e jogado no Azahar; primeiro teste no New 3DS. Base limpa, barra de HP e lentidões corrigidas. Tradução dos nomes, da batalha, das descrições e dos menus.']];
+</script>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const IC={f:'<path fill="var(--ok)" d="M12 1a11 11 0 100 22 11 11 0 000-22z"/><path fill="none" stroke="var(--bg)" stroke-width="3" d="M7 12l4 4 7-8"/>',a:'<circle cx="12" cy="12" r="9.5" fill="none" stroke="var(--gold)" stroke-width="3"/><path fill="var(--gold)" d="M12 5a7 7 0 010 14z"/>',p:'<circle cx="12" cy="12" r="9.5" fill="none" stroke="var(--soft)" stroke-width="2"/>',v:'<circle cx="12" cy="12" r="9.5" fill="none" stroke="var(--red)" stroke-width="3"/><circle cx="12" cy="12" r="3.5" fill="var(--red)"/>'};
+const NOME={f:'Feito',a:'Em andamento',p:'Pendente',v:'Depende de você'};
+const q=(t,e)=>t.filter(x=>x[0]===e).length;
+let sel=8,fil='tudo';
+const li=x=>`<li><svg viewBox="0 0 24 24" role="img" aria-label="${NOME[x[0]]}">${IC[x[0]]}</svg><div>${E(x[1])}${x[0]==='v'?' <span class="voce">depende de você</span>':x[0]==='a'?' <span class="meta">em andamento</span>':''}${x[2]?`<small>${E(x[2])}</small>`:''}</div></li>`;
+const passa=x=>fil==='tudo'||(fil==='voce'?x[0]==='v':x[0]!=='f');
+function mostra(){
+ const b=$('busca').value.trim().toLowerCase(),f=FASES[sel],T=f.t.length,ok=q(f.t,'f');
+ $('stops').innerHTML=FASES.map((f,i)=>{const o=q(f.t,'f'),c=o===f.t.length?'var(--ok)':o?'var(--gold)':'var(--wall)';return `<g class="stop" role="button" tabindex="0" data-i="${i}" aria-pressed="${i===sel}" aria-label="Fase ${i}, ${f.n}: ${o} de ${f.t.length} feitas"><circle class="halo" cx="${f.x}" cy="${f.y}" r="23" style="stroke-width:5"/><circle cx="${f.x}" cy="${f.y}" r="16" fill="${c}"/><text x="${f.x}" y="${f.y+6}" style="fill:#1c2a42">${i}</text><text class="nome" x="${f.x}" y="${f.y+(i===7?33:37)}">${f.n}</text></g>`}).join('');
+ $('lista').innerHTML=FASES.map((f,i)=>`<button data-i="${i}" aria-current="${i===sel&&!b}"><b>${i}</b><span>${f.n}</span><small>${q(f.t,'f')}/${f.t.length}</small></button>`).join('');
+ if(b){const r=FASES.map((f,i)=>[i,f,f.t.filter(x=>passa(x)&&(x[1]+' '+(x[2]||'')).toLowerCase().includes(b))]).filter(x=>x[2].length);
+  $('fase').innerHTML=r.length?r.map(([i,f,t])=>`<h3>${i}. ${f.n}</h3><ul>${t.map(li).join('')}</ul>`).join(''):'<p>Nada encontrado. Tente outra palavra ou volte o filtro para Tudo.</p>';return}
+ const t=f.t.filter(passa);
+ $('fase').innerHTML=`<h2>${sel}. ${f.n}</h2><div class="barra"><i style="width:${ok/T*100}%"></i><i style="width:${q(f.t,'a')/T*100}%"></i></div><p class="meta">${ok} de ${T} tarefas feitas. Pronta quando ${f.pr}.</p><ul>${t.map(li).join('')||'<li><span></span>Nada com este filtro nesta fase.</li>'}</ul>`}
+function vai(i,foco){sel=i;$('busca').value='';mostra();history.replaceState(null,'','#fase-'+i);if(foco)document.querySelector(`.stop[data-i="${i}"]`).focus({preventScroll:true});if($('fase').getBoundingClientRect().top>innerHeight*.75)$('fase').scrollIntoView()}
+const todas=FASES.flatMap(f=>f.t);
+$('nums').innerHTML=`<div><b>${q(todas,'f')}/${todas.length}</b><span>tarefas feitas</span></div><div><b>${(TEXTOS[0]/TEXTOS[1]*100).toFixed(0)}%</b><span>dos textos em português</span></div>`;
+$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a>');$('data').textContent=DATA;
+$('dec').innerHTML=DECISOES.map(d=>`<li><b>${E(d[0])}</b>${E(d[1])}</li>`).join('');
+$('dia').innerHTML=DIARIO.map(d=>`<li><b>${E(d[0])}</b><span>${E(d[1])}</span></li>`).join('');
+$('stops').addEventListener('click',e=>{const g=e.target.closest('.stop');if(g)vai(+g.dataset.i,1)});
+$('stops').addEventListener('keydown',e=>{const g=e.target.closest('.stop');if(!g)return;const i=+g.dataset.i;if(e.key==='Enter'||e.key===' '){e.preventDefault();vai(i,1)}if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();vai((i+(e.key==='ArrowRight'?1:11))%12,1)}});
+$('lista').addEventListener('click',e=>{const b=e.target.closest('button');if(b)vai(+b.dataset.i)});
+$('busca').addEventListener('input',mostra);
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fil=b.dataset.f;document.querySelectorAll('[data-f]').forEach(c=>c.setAttribute('aria-pressed',c===b));mostra()});
+const h=()=>{const m=/^#fase-(\d+)$/.exec(location.hash);if(m&&FASES[+m[1]])sel=+m[1];mostra()};
+addEventListener('hashchange',h);h();
+const m=$('mapa');m.scrollLeft=FASES[sel].x/1200*m.scrollWidth-m.clientWidth/2;
+}</script></body></html>

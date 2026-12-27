@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 47d772ef3f
+Quando eu era rapazinho, era um\nTreinador de primeira!\rAqui vai um conselho: capture\nmuitos Pokémon!\rMas você só pode levar seis.\rSe capturar mais, eles vão para o\nseu PC.\rEles não fogem do PC, então não precisa\nse preocupar.\rGuarde bem o que vou dizer…\nTrate todos com o maior carinho!

@@ -1,0 +1,19 @@
+#! nomes dialogo
+
+[0] 756671524c
+Um Pokémon recebido em troca\ncresce rápido.\rMas, sem a Insígnia certa, ele pode\nnão obedecer.
+
+[1] d981e1b4f6
+Eu coleciono Pokémon.\nVocê tem um BELLSPROUT?\rQuer trocar pelo meu ONIX?{YESNO 0}
+
+[2] 53e342db8f
+Oba! Ganhei um BELLSPROUT! Valeu!
+
+[3] 8a6cd6e22c
+Hein? Isso não é um BELLSPROUT.\nQue decepção…
+
+[4] 871043394b
+Não quer trocar? Aaah…
+
+[5] e4fdf00bc1
+Oi, como vai o meu velho ONIX?

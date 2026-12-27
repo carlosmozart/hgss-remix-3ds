@@ -1,0 +1,1482 @@
+# Descrições da Pokédex de SoulSilver: AllGenWiki (HoennKantoWiki, data/gen4/i18n/pt.json), com as linhas
+# refeitas e encurtadas quando passavam de três.
+#! largura=220 maxlinhas=3
+
+[1] 908d88beb5
+Carrega uma semente nas costas\ndesde o nascimento. Conforme\nenvelhece, a semente também cresce.
+
+[2] a5cc6bcb24
+Se o botão das costas começa a\nter cheiro doce, é sinal de que a\nflor grande logo vai desabrochar.
+
+[3] 96b8ff72ee
+Consegue converter a luz\ndo sol em energia. Por isso,\nfica mais forte no verão.
+
+[4] 8e7cf51ffb
+A chama da cauda indica a força\nvital de CHARMANDER. Se ele está\nsaudável, a chama arde forte.
+
+[5] 4c5e7b5c5a
+Tem natureza bárbara. Em\nbatalha, agita a cauda flamejante\ne ataca com as garras afiadas.
+
+[6] 020e8f1379
+Soltando chamas intensas e quentes,\nderrete quase qualquer coisa. Seu sopro\ncausa uma dor terrível aos inimigos.
+
+[7] 7d39ec0374
+O casco, que endurece logo depois\ndo nascimento, é resistente. Se\nvocê o cutucar, ele volta ao lugar.
+
+[8] cb41c288e5
+Controla com esperteza as orelhas\ne a cauda peludas para manter\no equilíbrio enquanto nada.
+
+[9] c25942f050
+Os canhões-foguete do casco\ndisparam jatos de água\ncapazes de furar aço grosso.
+
+[10] bf1053366f
+Os pés têm ventosas que grudam\nem qualquer superfície. Sobe nas\nárvores sem parar atrás de comida.
+
+[11] 224356e7e6
+Prepara-se para a evolução\nendurecendo a casca o máximo\npossível para proteger o corpo mole.
+
+[12] 896a2787a2
+Um pó que repele a água nas\nasas permite que ele colete mel\naté nas chuvas mais fortes.
+
+[13] 70288afa94
+Ataca usando um ferrão venenoso\nde 5 cm na cabeça. Costuma ser\nencontrado sob as folhas que come.
+
+[14] 59bfcca3b7
+A partir desta forma, vai crescer até\nvirar adulto. Conforme o corpo fica\nmais mole, a casca externa endurece.
+
+[15] 23c12b8d0f
+Tem três ferrões venenosos. O ferrão da\ncauda secreta o veneno mais poderoso.
+
+[16] 34ffbaeb03
+Comum nos campos de grama e nas\nflorestas, é muito dócil e espanta os\ninimigos levantando areia com as asas.
+
+[17] cab78c4710
+Imobiliza a presa com as garras bem\ndesenvolvidas e depois a carrega\npor mais de 100 km até o ninho.
+
+[18] c1180e3ace
+Abre bem as asas lindas para assustar\nos inimigos. Consegue voar a Mach 2.
+
+[19] dae3bc3589
+Vive onde houver comida disponível\ne passa o dia inteiro revirando\ntudo em busca do que comer.
+
+[20] 9fc45d2a8b
+Os bigodes mantêm seu equilíbrio.\nAs presas não param de crescer,\nentão ele rói coisas para gastá-las.
+
+[21] 7c132d5d33
+Muito protetor de seu território, bate\nas asas curtas sem parar para voar\nde um lado a outro em alta velocidade.
+
+[22] 7902e788ca
+Usa com esperteza o bico fino e\ncomprido para pegar e comer os insetos\npequenos escondidos debaixo da terra.
+
+[23] 00adcf0688
+Está sempre escondido na grama.\nQuando nasce, não tem veneno, por\nisso a mordida dói, mas é inofensiva.
+
+[24] 666833ecfb
+De natureza muito vingativa, depois\nque escolhe uma presa não desiste da\nperseguição, por mais longe que seja.
+
+[25] 3836389c8c
+Levanta a cauda para observar os\narredores. Às vezes, a cauda é\natingida por um raio nessa posição.
+
+[26] 71fe4da114
+Se as bolsas elétricas das bochechas\nficam totalmente carregadas,\nas duas orelhas ficam em pé.
+
+[27] 8e3ab5ae37
+Como não gosta de água, vive em tocas\nfundas em áreas áridas. Consegue\nse enrolar como uma bola na hora.
+
+[28] 48769559d9
+Se cavar em um ritmo incrível, pode\nquebrar os espinhos e as garras.\nEles crescem de novo em um dia.
+
+[29] 20a673f171
+Embora não seja muito briguento, castiga\nos inimigos com espinhos venenosos\nse for ameaçado de qualquer forma.
+
+[30] 0259843c1a
+Tem uma natureza calma e\ncarinhosa. Como o chifre cresce\ndevagar, prefere não lutar.
+
+[31] a7a32d74a4
+Usa o corpo escamoso e robusto\npara bloquear a entrada do ninho e\nproteger os filhotes dos predadores.
+
+[32] 03341956fd
+Levanta as orelhas grandes para\nvigiar os arredores. Ataca primeiro\nse percebe qualquer perigo.
+
+[33] b6d553968f
+Irrita-se com facilidade. Quando fica\nagitado, espeta os inimigos com o chifre\npara injetar um veneno poderoso.
+
+[34] 8c71eb15b6
+A cauda é grossa e poderosa. Se\nprende um inimigo com ela, deixa a\nvítima indefesa com muita facilidade.
+
+[35] 36b29b12eb
+O jeito e o grito adoráveis o tornam\nmuito popular. Mas este Pokémon\nfofo é raramente encontrado.
+
+[36] 95ba510aea
+As orelhas muito sensíveis permitem\nque ele distinga sons distantes. Por\nisso, prefere lugares silenciosos.
+
+[37] 1a07411e94
+Se for atacado por um inimigo\nmais forte, finge estar\nferido para enganá-lo e foge.
+
+[38] b48df6a88d
+As nove caudas lindas são cheias\nde uma energia maravilhosa, que\npoderia mantê-lo vivo por 1.000 anos.
+
+[39] 83873af7f8
+Olhar nos seus olhos redondos e fofos\no faz cantar uma melodia relaxante,\nque deixa os inimigos com sono.
+
+[40] 663c83a27f
+Tem um pelo muito fino. Cuidado para não\nirritá-lo, ou ele pode inflar sem parar\ne atacar com uma pancada do corpo.
+
+[41] 88b5793927
+Capaz de voar com segurança em\nlugares escuros, emite gritos\nultrassônicos para detectar obstáculos.
+
+[42] 89fcb1a589
+Consegue beber mais de 300 ml de\nsangue de uma vez. Se bebe demais,\nfica pesado e voa desajeitado.
+
+[43] 5ffedf0a9b
+Começa a se mover quando exposto\nao luar. Vaga por todo lado à\nnoite para espalhar as sementes.
+
+[44] f982b72baf
+Secreta um mel pegajoso, parecido\ncom baba. É doce, mas o cheiro é\nruim demais para chegar perto.
+
+[45] 82dd0735d4
+O botão desabrocha com um\nestouro. Depois começa a espalhar\num pólen venenoso e alergênico.
+
+[46] 68c9b7a09a
+Conforme o corpo cresce, cogumelos\ngrandes chamados tochukaso\ncomeçam a brotar nas costas.
+
+[47] eddc366388
+Quanto maior fica o cogumelo\ndas costas, mais fortes são\nos esporos que ele espalha.
+
+[48] 546ae9f787
+O veneno escorre pelo corpo todo.\nÀ noite, pega e come os insetos\npequenos atraídos pela luz.
+
+[49] c2d2cf9350
+O pó das asas é venenoso se\ntem uma cor escura. Se tem\numa cor clara, causa paralisia.
+
+[50] b1a7907948
+Se um DIGLETT cava um campo,\ndeixa o solo perfeitamente\narado e ideal para o plantio.
+
+[51] fbec896312
+Fortíssimos, conseguem cavar\naté o chão mais duro a uma\nprofundidade de mais de 100 km.
+
+[52] f4f8947e86
+Adora tudo o que brilha. Gosta\nespecialmente de moedas, que\nrecolhe e acumula em segredo.
+
+[53] cf7e9e872d
+Os músculos ágeis permitem que ande\nsem fazer barulho. Ataca num instante.
+
+[54] 59816fb35d
+No auge da dor de cabeça crônica,\npode mostrar poderes estranhos.\nParece não se lembrar deles depois.
+
+[55] 06c8c61e03
+Aparece perto de rios ao anoitecer.\nPode usar telecinesia se a\ntesta brilhar misteriosamente.
+
+[56] ad0458e51e
+Não é seguro se aproximar se ele fica\nfurioso sem motivo e não consegue\ndistinguir amigos de inimigos.
+
+[57] 41a9756842
+Fica loucamente furioso só de sentir que\nalguém está olhando para ele. Persegue\nquem cruzar o olhar com o dele.
+
+[58] 46dfa5e2c9
+Extremamente leal, late sem medo\npara qualquer adversário para\nproteger o Treinador de qualquer mal.
+
+[59] f274496d05
+Seu latido magnífico transmite\nmajestade. Quem o ouve não consegue\ndeixar de se curvar diante dele.
+
+[60] 2a9ac23ca2
+A direção da espiral da barriga muda\nconforme a região. Acredita-se que\na linha do equador influencie isso.
+
+[61] ab02cae2ba
+A pele da maior parte do corpo\né úmida. Mas a pele da espiral\nda barriga é lisa ao toque.
+
+[62] 32e06b583e
+Embora seja um nadador habilidoso\ne cheio de energia, que usa todos\nos músculos, vive em terra firme.
+
+[63] d5c43080a0
+Se resolve se teleportar ao acaso, cria\na ilusão de que fez cópias de si mesmo.
+
+[64] 0d6e2b3e3c
+Se usa seus poderes, emite ondas alfa\nespeciais que fazem as máquinas pifarem.
+
+[65] a720d98bcd
+Suas células cerebrais se\nmultiplicam sem parar até a morte.\nPor isso, ele se lembra de tudo.
+
+[66] b2340fcb56
+Adora malhar e fortalecer os\nmúsculos. Nunca fica satisfeito,\nmesmo treinando pesado o dia inteiro.
+
+[67] 6434003730
+Os músculos que cobrem o corpo\ntransbordam força. Mesmo parado,\npassa uma impressão de grande poder.
+
+[68] 7e704b041c
+Prende os membros do inimigo com os\nquatro braços e depois arremessa\na vítima além do horizonte.
+
+[69] 43e78e36dd
+Crava os pés fundo na terra para\nrepor a água. Não consegue fugir\ndo inimigo enquanto está enraizado.
+
+[70] 4e1401c8b1
+Se a presa é maior que a boca,\ncorta a vítima com folhas afiadas\ne depois come cada pedacinho.
+
+[71] 43bd7c9e0c
+Este Pokémon planta assustador\natrai as presas com um mel aromático\ne depois as derrete na boca.
+
+[72] c6558b411d
+Fica à deriva nas ondas, sem rumo.\nÉ muito difícil de ver na água e pode\nnão ser notado até dar uma ferroada.
+
+[73] 0159a5e33a
+Em batalha, estica os 80 tentáculos\npara prender o adversário\ndentro de uma rede venenosa.
+
+[74] a7abd8785c
+Usa os braços para subir sem parar\ntrilhas íngremes nas montanhas.\nBalança os punhos se fica bravo.
+
+[75] 985f4f0bc4
+Anda devagar e se desloca rolando.\nNão presta atenção em nenhum\nobjeto que esteja no caminho.
+
+[76] b5b6c98f74
+Consegue se explodir. Usa essa\nforça explosiva para pular\nde montanha em montanha.
+
+[77] 6669e221c9
+As patas traseiras, com cascos\nmais duros que diamante, dão coices\nem quem ele sente atrás de si.
+
+[78] 210e319624
+Com uma aceleração incrível,\nchega à velocidade máxima de 240\nkm/h depois de dar só 10 passos.
+
+[79] c13ceea40b
+Uma seiva doce escorre da ponta da\ncauda. Embora não seja nutritiva,\na cauda é gostosa de mastigar.
+
+[80] 68fb8a4ada
+Naturalmente lerdo, perdeu a\ncapacidade de sentir dor por causa\ndo veneno que escorre de SHELLDER.
+
+[81] 6d3b7bee0e
+As unidades nas laterais do corpo\ngeram energia antigravitacional\npara mantê-lo no ar.
+
+[82] 644ec7993e
+Os MAGNEMITE estão unidos por\num magnetismo tão poderoso que\nseca toda a umidade ao redor.
+
+[83] 0894699de4
+Se come o talo de planta que carrega\ncomo ração de emergência, sai\ncorrendo em busca de um talo novo.
+
+[84] 000bd88a75
+Corre pelas planícies de grama\ncom passadas poderosas, deixando\npegadas de até 10 cm de profundidade.
+
+[85] d635c797db
+Se uma das cabeças come,\nas outras também ficam\nsatisfeitas e param de brigar.
+
+[86] 719897ce2b
+De dia, costuma ser encontrado dormindo\nno fundo do mar, em águas rasas. As\nnarinas se fecham enquanto ele nada.
+
+[87] f0f2080856
+Adora mares gelados com placas de\ngelo. Usa a cauda comprida para\nmudar depressa a direção do nado.
+
+[88] 6bece6ef04
+Por onde GRIMER passa, ficam\ntantos germes que nenhuma\nplanta volta a crescer.
+
+[89] 331f87f08c
+O corpo é feito de um veneno\npoderoso. Tocar nele sem querer\ncausa uma febre que exige repouso.
+
+[90] 0491500e8b
+Os grãos de areia presos nas\nconchas se misturam aos fluidos\ndo corpo e formam lindas pérolas.
+
+[91] 35f4b9ab77
+Os CLOYSTER que vivem em mares de\ncorrentes fortes desenvolvem espinhos\ngrandes e afiados nas conchas.
+
+[92] 2b167618c8
+O corpo é feito de gás. Mesmo sem\nsubstância, envolve e sufoca um\noponente de qualquer tamanho.
+
+[93] bd618edff8
+A língua é feita de gás. Se lambida,\na vítima começa a tremer sem\nparar até que a morte chegue.
+
+[94] 5b51272c46
+Para roubar a vida do alvo, entra\nna sombra da presa e espera em\nsilêncio por uma oportunidade.
+
+[95] 48242f3215
+Atravessa o chão depressa,\na 80 km/h, se contorcendo e\ntorcendo o corpo enorme e áspero.
+
+[96] 2394d7be89
+Lembra-se de todo sonho que come.\nQuase não come os de adultos: os\ndas crianças são mais gostosos.
+
+[97] 981457bdf2
+Segurando sempre um pêndulo, que\nbalança num ritmo constante, deixa\ncom sono quem estiver por perto.
+
+[98] d40a4f8a08
+As pinças se soltam com facilidade.\nSe perde uma pinça, de algum jeito\nnão consegue mais andar de lado.
+
+[99] 31bd471172
+As pinças são estranhamente\ngrandes. Se as levanta rápido demais,\nperde o equilíbrio e cambaleia.
+
+[100] 73e1b0467b
+Foi descoberto quando as Poké\nBalls surgiram. Dizem que há\nalguma ligação entre eles.
+
+[101] aa684095c1
+Guarda no corpo uma quantidade\ntransbordante de energia elétrica.\nAté um pequeno choque o faz explodir.
+
+[102] a8a1f20fbb
+Usando uma telepatia que só eles\nconseguem usar, formam sempre\num grupo de seis EXEGGCUTE.
+
+[103] 338cdd8c75
+Se uma cabeça cai, ela emite um\nchamado telepático em busca de outras\npara formar um grupo de EXEGGCUTE.
+
+[104] e8bbc1097f
+Usa sempre o crânio da mãe\nmorta, por isso ninguém faz ideia\nde como é o rosto escondido.
+
+[105] 80dc348aae
+Coleta ossos de um lugar desconhecido.\nHá boatos de que existe um\ncemitério de MAROWAK no mundo.
+
+[106] 617ad7d368
+Se começa a chutar sem parar, as\nduas pernas se esticam ainda mais\npara atingir um inimigo em fuga.
+
+[107] dc89cfe196
+Os socos cortam o ar. São desferidos\nem velocidade tão alta que até um\nleve raspão pode causar queimadura.
+
+[108] d231af1a51
+A língua comprida, coberta de uma\nsaliva pegajosa, gruda em qualquer\ncoisa, por isso é muito útil.
+
+[109] ccaec84e2b
+Os gases venenosos que carrega\nsão um pouco mais leves que o ar, o\nque o mantém levemente suspenso.
+
+[110] d97abed041
+Perfumes de primeira linha são\nfeitos com os gases venenosos\ninternos dele, diluídos ao máximo.
+
+[111] a438c71013
+Não se importa se há algo no\ncaminho. Simplesmente investe\ne destrói todos os obstáculos.
+
+[112] 77a2926777
+O cérebro cresceu quando ele passou\na andar sobre duas patas. O couro\ngrosso o protege até no magma.
+
+[113] 83396e887d
+Como são poucos e difíceis de\ncapturar, dizem que trazem\nfelicidade ao Treinador que pega um.
+
+[114] 39c03d0a6e
+Enrosca nos cipós tudo o que\nse mexe. O leve balançar deles\nfaz cócegas em quem fica preso.
+
+[115] 17d4f221d2
+Para proteger o filhote, nunca\ndesiste durante a batalha,\npor mais ferido que esteja.
+
+[116] 80f70d63e3
+As grandes nadadeiras se movem\ndepressa. Assim, nada de ré sem\ndeixar de olhar para a frente.
+
+[117] d2daac2ec1
+A ponta das nadadeiras vaza veneno.\nNadadeiras e ossos são muito\nvalorizados em remédios de ervas.
+
+[118] 989a898809
+Nadador forte, consegue nadar sem\nparar contra correntezas rápidas a\numa velocidade constante de cinco nós.
+
+[119] d47970c259
+Com o chifre, faz buracos nas rochas do\nleito do rio, criando ninhos que impedem\nque os ovos sejam levados pela água.
+
+[120] c9350368c1
+Mesmo despedaçado, consegue se\nregenerar desde que o núcleo\ncentral brilhante continue intacto.
+
+[121] 8193044227
+Seja qual for o ambiente onde\nvive, o corpo cresce até formar\numa figura geométrica simétrica.
+
+[122] 12ba01ac26
+A ponta dos dedos emite um campo\nde força peculiar que endurece o\nar e cria uma parede de verdade.
+
+[123] 1e1435f392
+Quando se move, deixa só um borrão.\nSe se esconde na grama, a coloração\nprotetora o deixa invisível.
+
+[124] b1e4a92310
+Fala uma língua parecida com a\ndos humanos. Mas parece usar\na dança para se comunicar.
+
+[125] e9559c0785
+O corpo solta eletricidade o tempo todo.\nChegar perto dele deixa o cabelo em pé.
+
+[126] 5bf67c4c1b
+A superfície em chamas do\ncorpo solta um brilho trêmulo e\nondulante, parecido com o do sol.
+
+[127] d6bfb9df4c
+Ataca balançando com violência os\nchifres em forma de pinça. No frio,\nse esconde no fundo das matas.
+
+[128] cb75b5e67f
+Depois de aumentar a vontade de\nlutar chicoteando-se com as três\ncaudas, investe a toda velocidade.
+
+[129] ad7388c5c4
+Sem motivo algum, pula e espirra água,\no que facilita para predadores como\nPIDGEOTTO pegá-lo no meio do pulo.
+
+[130] 2db8d1da6c
+Quando aparece, sai em fúria. Continua\nenfurecido até destruir tudo ao redor.
+
+[131] f7f13e00dd
+Leva pessoas nas costas através\ndo mar. Pode cantar um grito\nencantador se estiver de bom humor.
+
+[132] 217a411698
+A capacidade de se transformar\né perfeita. Mas, se o fizerem rir,\nnão consegue manter o disfarce.
+
+[133] cd652e8244
+Seu DNA de configuração irregular\né afetado pelo ambiente.\nEvolui se o ambiente muda.
+
+[134] da1d3ac24e
+Prefere praias bonitas. Com células\nparecidas com moléculas de água,\npoderia se dissolver na água.
+
+[135] d4cae680ef
+Todos os pelos do corpo se eriçam\nem pontas afiadas quando ele\nfica carregado de eletricidade.
+
+[136] 75fc680231
+Afofa a gola de pelo para\nbaixar a temperatura do corpo,\nque pode chegar a 900 °C.
+
+[137] 5ac9e87ee4
+Um Pokémon artificial, que surgiu\ncomo resultado de pesquisas. Foi\nprogramado só com movimentos básicos.
+
+[138] 6f87bc7c3f
+Dizem que este Pokémon dos tempos\nantigos navegava pelo mar torcendo\ncom habilidade os 10 tentáculos.
+
+[139] a43852a56e
+Depois que se enrola na presa,\nnunca a solta. Come a presa\nrasgando-a com as presas afiadas.
+
+[140] 81872fff60
+Este Pokémon viveu nos tempos\nantigos. Em raras ocasiões, foi\nencontrado como um fóssil vivo.
+
+[141] 349a10828b
+Com garras afiadas, este Pokémon\nantigo e feroz despedaça as presas\ne suga os fluidos do corpo delas.
+
+[142] 05821e2e2f
+Dizem que este Pokémon cruel voava nos\ncéus antigos soltando gritos agudos.
+
+[143] 5c5aedc64f
+O suco digestivo do estômago\ndissolve qualquer tipo de veneno.\nConsegue comer até coisas do chão.
+
+[144] 7478991a30
+Um dos Pokémon pássaros\nlendários, esfria a umidade do ar\npara criar neve enquanto voa.
+
+[145] 751d8eb008
+Dizem que este Pokémon pássaro\nlendário só aparece quando uma nuvem\nde tempestade se divide em duas.
+
+[146] 68c30308d9
+Dizem que este Pokémon pássaro\nlendário antecipa a primavera\nnas terras de inverno que visita.
+
+[147] 29d7112be6
+Este Pokémon é cheio de energia\nvital. Troca de pele sem\nparar e cresce cada vez mais.
+
+[148] 4d69b2526d
+Os orbes cristalinos parecem\ndar a este Pokémon o poder de\ncontrolar o clima livremente.
+
+[149] d7e73302e2
+Este Pokémon marinho tem um\ncorpo impressionante. Voa sem\ndificuldade sobre mares agitados.
+
+[150] 555f0bd267
+Costuma ficar imóvel para poupar\nenergia, de modo que possa liberar\ntoda a sua força em batalha.
+
+[151] 9e725c5b0d
+Dizem que seu DNA contém os códigos\ngenéticos de todos os Pokémon, por isso\nele consegue usar todo tipo de técnica.
+
+[152] 785461f182
+Sua folha de aroma agradável\ntem a habilidade de verificar\na umidade e a temperatura.
+
+[153] 11449113b3
+Um aroma picante emana do\npescoço. O aroma age como\nestimulante e restaura a saúde.
+
+[154] 3b62836b08
+O sopro de MEGANIUM tem o poder de\nreviver a grama e as plantas mortas.\nConsegue deixá-las saudáveis de novo.
+
+[155] a748ed6bb2
+Costuma ficar encolhido. Se\nestiver bravo ou surpreso,\nsolta chamas pelas costas.
+
+[156] 10b6270ac1
+Este Pokémon é todo coberto por uma\npelagem que não pega fogo. Aguenta\nqualquer tipo de ataque de fogo.
+
+[157] 06bc76da2c
+Tem um golpe secreto e devastador.\nEsfrega a pelagem em chamas para\nprovocar explosões enormes.
+
+[158] 0f380cd386
+É pequeno, mas bruto e\nresistente. Não hesita em morder\nqualquer coisa que se mexa.
+
+[159] ba400a3646
+Abre bem as mandíbulas enormes\nquando ataca. Se perde alguma presa\nao morder, ela cresce de novo.
+
+[160] 95217aaa60
+Fora da água é difícil sustentar o\npróprio peso, por isso às vezes ele\nfica de quatro. Mas se move depressa.
+
+[161] afe5e22e44
+Fica de pé sobre a cauda para enxergar\nlonge. Se avista um inimigo, grita\nalto para avisar os da sua espécie.
+
+[162] 7fbf8491d8
+Não dá para saber onde a cauda\ncomeça. Apesar das patas curtas, é\nrápido e gosta de perseguir RATTATA.
+
+[163] 676249e9e6
+Tem um senso perfeito de tempo.\nAconteça o que acontecer, mantém o\nritmo inclinando a cabeça com precisão.
+
+[164] e239f80b85
+Quando precisa pensar, gira\na cabeça 180 graus para\naguçar o poder intelectual.
+
+[165] 40d00e940c
+Quando o tempo esfria, muitos LEDYBA\nvêm de toda parte e se amontoam\npara se aquecerem uns aos outros.
+
+[166] e13ad19124
+Os desenhos de manchas nas costas\naumentam ou diminuem conforme o\nnúmero de estrelas no céu noturno.
+
+[167] 6f44651e9f
+Tece uma teia com fios finos,\nmas resistentes. Depois espera\npacientemente a presa ficar presa.
+
+[168] 214407a1c5
+Um único fio de uma linha especial\nsai sem parar da parte de trás.\nO fio leva de volta ao ninho.
+
+[169] fa422b507b
+As asas que se desenvolveram nas\npatas permitem que voe rápido, mas\ntambém dificultam parar e descansar.
+
+[170] 131c1a4254
+No fundo escuro do oceano, sua\núnica forma de comunicação são\nas luzes que piscam sem parar.
+
+[171] a9a60dbbf9
+Cega a presa com um clarão intenso\nde luz. Com a presa incapacitada,\no Pokémon a engole de uma vez.
+
+[172] b1a654d9b9
+Apesar do tamanho pequeno, consegue\ndar choque até em adultos. Mas, quando\nfaz isso, ele próprio também se assusta.
+
+[173] d402982a4d
+Quando muitos meteoros iluminam o\ncéu noturno, os avistamentos de\nCLEFFA aumentam de forma estranha.
+
+[174] b18c7193e3
+O corpo extremamente flexível e elástico\nfaz com que ele quique sem parar, a\nqualquer hora e em qualquer lugar.
+
+[175] 6a8c5d3d47
+Um provérbio diz que a felicidade\nchega para quem consegue fazer\num TOGEPI adormecido ficar de pé.
+
+[176] fcb0a3abe4
+Fica desanimado se não está\ncom pessoas gentis. Consegue\nflutuar no ar sem mover as asas.
+
+[177] 3f4d8b00fc
+Costuma procurar comida no chão,\nmas, em raras ocasiões, pode pular\nnos galhos para bicar os brotos.
+
+[178] 8e32d1abf2
+Na América do Sul, dizem que\no olho direito vê o futuro\ne o esquerdo vê o passado.
+
+[179] 1cae52b881
+A lã cresce sem parar. No\nverão, ela cai toda, mas volta\na crescer em uma semana.
+
+[180] 477681182d
+A lã fofa armazena eletricidade\ncom facilidade. A pele de borracha\nevita que ele leve choque.
+
+[181] ce340e1b89
+A luz forte da cauda pode ser\nvista de longe. É valorizada\ndesde a Antiguidade como farol.
+
+[182] 0cab99964a
+Abundante nos trópicos. Quando\ndança, as pétalas se esfregam e\nfazem um som agradável de sino.
+
+[183] ccd6e40968
+A ponta da cauda funciona como uma\nboia que impede que ele se afogue,\nmesmo numa correnteza violenta.
+
+[184] 5599285da2
+Quando brinca na água, enrola\nas orelhas compridas para que\no interior delas não se molhe.
+
+[185] ed7f4be3d5
+Disfarça-se de árvore para não\nser atacado. Odeia água, por isso\ndesaparece se começa a chover.
+
+[186] 0159c2429b
+Sempre que três ou mais se juntam,\ncantam em voz alta, parecendo mugidos.
+
+[187] f44cb26a1e
+O corpo é tão leve que precisa\nagarrar o chão com firmeza com os\npés para não ser levado pelo vento.
+
+[188] 8590df55a0
+Abre as pétalas para absorver a\nluz do sol. Também flutua no ar\npara chegar mais perto do sol.
+
+[189] 877de5da65
+Viaja com os ventos de cada estação\ne espalha esporos de algodão\npelo mundo para ter mais filhotes.
+
+[190] e2fe775c07
+Vive no alto de árvores altas. Ao\npular de galho em galho, usa a cauda\ncom habilidade para se equilibrar.
+
+[191] bf2f7f23b2
+Vive bebendo só as gotas de orvalho\ndebaixo das folhas das plantas.\nDizem que não come mais nada.
+
+[192] 44a27a7d8d
+De dia, corre de um lado para\no outro agitado, mas para\ncompletamente quando o sol se põe.
+
+[193] 23bd4faf13
+Os olhos grandes enxergam em 360\ngraus. Ele olha em todas as direções\nprocurando insetos para comer.
+
+[194] 9a1cea1052
+Quando anda pela terra, cobre o corpo\ncom uma película gosmenta e venenosa.
+
+[195] 1496b3727b
+Por ser tranquilo e despreocupado,\nvive batendo a cabeça em rochas\ne cascos de barco enquanto nada.
+
+[196] ddc4da4555
+Lendo as correntes de ar, consegue\nprever coisas como o clima ou o\npróximo movimento do oponente.
+
+[197] 1a275a0bba
+Quando a escuridão cai, os anéis\ndo corpo começam a brilhar,\napavorando quem estiver por perto.
+
+[198] 5faf6ba842
+Dizem que, quando é perseguido, atrai\no atacante para trilhas escuras nas\nmontanhas, onde o inimigo se perde.
+
+[199] 811542ab41
+Quando a cabeça de SLOWPOKE foi\nmordida, toxinas entraram nela e\ndespertaram um poder extraordinário.
+
+[200] 6a9c46bd4a
+Adora morder e puxar o cabelo das\npessoas por trás, sem aviso, só\npara ver a cara de susto delas.
+
+[201] f888e491b8
+O corpo achatado e fino vive\ngrudado nas paredes. Seu formato\nparece ter algum significado.
+
+[202] f6077d88d0
+Para manter escondida a cauda\npreta como breu, vive em silêncio\nna escuridão. Nunca ataca primeiro.
+
+[203] d39452c94f
+A cauda, que também tem um pequeno\ncérebro, pode morder sozinha\nse perceber um cheiro atraente.
+
+[204] e64ab6501e
+Fica pendurado esperando que\ninsetos voadores cheguem perto.\nNão se movimenta muito sozinho.
+
+[205] 4485908160
+Fica preso à árvore sem se\nmexer. Espalha pedaços da concha\ndura para afastar os inimigos.
+
+[206] 41cd03698c
+Se é avistado, foge cavando\ncom a cauda. Consegue flutuar\num pouquinho usando as asas.
+
+[207] 6b7fa3f843
+Costuma ficar agarrado a penhascos.\nQuando avista a presa, abre\nas asas e plana para atacar.
+
+[208] f77c0cb789
+Dizem que, se um ONIX vive 100 anos,\nsua composição fica parecida com\ndiamante quando ele evolui para STEELIX.
+
+[209] 76f38c2ae7
+Tem natureza ativa e brincalhona.\nMuitas mulheres gostam de brincar com\nele por causa de seu jeito carinhoso.
+
+[210] 4f831fdf0c
+Como as presas são pesadas demais,\nmantém sempre a cabeça inclinada para\nbaixo. Mas sua mordida é poderosa.
+
+[211] ec05ceebd5
+Os pequenos espinhos que cobrem o corpo\nse desenvolveram a partir de escamas.\nEles injetam uma toxina que faz desmaiar.
+
+[212] b8cd8f47d4
+As asas não servem para voar. Ele\nas bate em alta velocidade para\najustar a temperatura do corpo.
+
+[213] 31fab972a2
+Guarda Frutas dentro da carapaça. Para\nevitar ataques, se esconde debaixo das\npedras e fica completamente imóvel.
+
+[214] 54d58d3566
+Costuma ser dócil, mas, se for\nincomodado enquanto toma mel,\nexpulsa o intruso com o chifre.
+
+[215] 5a9163fe26
+De natureza cruel, expulsa os\nPIDGEY dos ninhos e aproveita\ntodas as sobras que encontra.
+
+[216] 2f95455363
+Antes que a comida fique escassa\nno inverno, tem o hábito de estocar\ncomida em vários esconderijos.
+
+[217] c16d94531b
+Com a capacidade de distinguir qualquer\naroma, sempre encontra toda a\ncomida enterrada no fundo da terra.
+
+[218] bb0ab7c9b6
+Comum em áreas vulcânicas,\nrasteja lentamente em uma busca\nconstante por lugares quentes.
+
+[219] efb529e5e0
+A casca quebradiça às vezes\nsolta chamas intensas que\ncirculam pelo corpo inteiro.
+
+[220] 389d3f15bf
+Se sente um cheiro tentador,\nsai correndo desembestado para\nencontrar a origem do aroma.
+
+[221] 1e75a56842
+Quando investe contra um inimigo,\nos pelos das costas ficam em\npé. É muito sensível a sons.
+
+[222] 2f4934102f
+Numa nação dos mares do sul, as pessoas\nvivem em comunidades construídas\nsobre grupos destes Pokémon.
+
+[223] c0cda6afcc
+Usando a nadadeira dorsal como\nventosa, ele se prende à barriga de\num MANTINE para aproveitar as sobras.
+
+[224] 6921df9f0a
+Por instinto, se enfia em buracos\nnas pedras. Se fica com sono,\nrouba o ninho de outro OCTILLERY.
+
+[225] 7ad9fc5579
+Faz o ninho na beira de penhascos\níngremes. Passa o dia inteiro levando\ncomida para os filhotes que o esperam.
+
+[226] aeac47adf8
+Nadando em mar aberto, pode sair\nda água e voar sobre as ondas\nse ganhar velocidade suficiente.
+
+[227] f5192f67f4
+Nasce em ninhos de arbustos espinhosos.\nDe tanto roçar nos espinhos,\nas asas dos filhotes endurecem.
+
+[228] 9965de94eb
+Para encurralar a presa, conferem\na posição uns dos outros com\nlatidos que só eles entendem.
+
+[229] 00e0ed4bc6
+Ao ouvir seus uivos sinistros,\noutros Pokémon ficam arrepiados\ne voltam direto para os ninhos.
+
+[230] 06a70441bc
+Dorme no fundo do oceano para\nacumular energia. Dizem que\ncausa tornados quando acorda.
+
+[231] bf180a6ff2
+Como sinal de afeto, dá empurrões\ncom o focinho. Mas é tão forte\nque pode fazer você sair voando.
+
+[232] 47a5e3e149
+Quanto mais longas e maiores as\npresas, mais alta sua posição no\nrebanho. As presas demoram a crescer.
+
+[233] 74ab32ef03
+Novas pesquisas aprimoraram suas\nhabilidades. Às vezes, pode exibir\nmovimentos que não foram programados.
+
+[234] 5775a2d0e7
+Quem encara seus chifres perde\naos poucos o controle dos sentidos\ne não consegue ficar de pé.
+
+[235] 31d85bfa6e
+Depois de adulto, tem a tendência\nde deixar os companheiros\nmarcarem pegadas nas suas costas.
+
+[236] 79f2087a49
+Apesar de pequeno, não pode ser\nignorado, porque dá um soco em\nqualquer alvo à mão sem aviso.
+
+[237] 359ea8ca35
+Desfere chutes enquanto gira.\nSe girar em alta velocidade,\npode acabar perfurando o chão.
+
+[238] b02f0a2ba4
+Está sempre balançando a cabeça\ndevagar para a frente e para trás,\ncomo se tentasse beijar alguém.
+
+[239] 61e85335b9
+Mesmo na tempestade mais\nviolenta, este Pokémon brinca\nfeliz se há trovões no céu.
+
+[240] 69c543b29a
+É encontrado em crateras de vulcões.\nA temperatura do corpo passa de\n600 °C, então não o subestime.
+
+[241] 138354a7c2
+Se está perto de filhotes, o\nleite que produz fica muito\nmais nutritivo que o normal.
+
+[242] b4e389d842
+Tem uma natureza muito compassiva.\nSe vê um Pokémon doente, cuida\ndele até que recupere a saúde.
+
+[243] f598b87d9f
+Um Pokémon que corre pela\nterra soltando um grito que soa\ncomo o estrondo de um trovão.
+
+[244] dbee8390eb
+Pokémon que corre pela terra.\nDizem que um deles nasce toda\nvez que surge um novo vulcão.
+
+[245] 4a2f33218f
+Este Pokémon corre pela terra. Dizem\nque, sempre que ele aparece, de\nalgum jeito sopram ventos do norte.
+
+[246] 38325e3e02
+Nasce nas profundezas da terra.\nSó consegue sair depois de\nconsumir todo o solo ao redor.
+
+[247] db28065c7c
+Mesmo selado na carapaça, consegue\nse mover livremente. Duro e rápido,\ntem um poder destrutivo excepcional.
+
+[248] 4c6e4186c5
+Fortíssimo, consegue mudar a paisagem.\nTem uma natureza insolente, que o\nfaz não se importar com os outros.
+
+[249] 64df88c9cc
+Dizem que é o guardião dos\nmares. Há boatos de que foi\nvisto numa noite de tempestade.
+
+[250] 4581dbfcfa
+Uma lenda diz que seu corpo brilha em\nsete cores. Dizem que um arco-íris\nse forma atrás dele quando voa.
+
+[251] 1c02e57511
+Dizem que, quando CELEBI desaparece\nno fundo de uma floresta, deixa para\ntrás um ovo que trouxe do futuro.
+
+[252] 2b7e9515c9
+Pequenos ganchos na sola dos pés\nse prendem a paredes e tetos.\nÉ assim que ele fica pendurado.
+
+[253] ccdf3d195a
+Salta de galho em galho com\nmuita rapidez. Mostra uma\nagilidade impressionante.
+
+[254] 24b84df6a5
+Salta com agilidade pela selva\ne usa as folhas afiadas dos\nbraços para golpear as presas.
+
+[255] 474bf36379
+Guarda uma pequena chama dentro\ndo corpo. Abrace-o! Ele é quentinho\ncomo uma bolsa de água quente.
+
+[256] 952a06be38
+Durante a batalha, a chama quente\ndo corpo aumenta. Seus chutes têm\num poder destrutivo extraordinário.
+
+[257] 329c809a34
+Consegue saltar por cima de um\nprédio de 30 andares. Seus socos\nflamejantes queimam os inimigos.
+
+[258] 1ae66a989a
+Sua força consegue esmagar\nrochas. Descansa se cobrindo\nde lama no fundo de um rio.
+
+[259] eac84b03dd
+Viver em terreno lamacento e\nescorregadio deixou as pernas robustas.
+
+[260] 6c4a649b9b
+Os braços são duros como\npedra. Com um só golpe,\nconsegue despedaçar uma rocha.
+
+[261] fc98ce4225
+Persegue a presa até a vítima\nse esgotar. Mas dá meia-volta\ne foge se a presa revida.
+
+[262] 9a961679f7
+Caça em bandos de uns dez. Derrotam\nos inimigos com um trabalho em\nequipe perfeitamente coordenado.
+
+[263] 648913d199
+Interessa-se por tudo, por isso anda em\nzigue-zague. É bom em encontrar itens.
+
+[264] 92572728e9
+Correndo em linha reta, passa\nfacilmente dos 100 km/h. Tem dificuldade\ncom estradas cheias de curvas.
+
+[265] 75d1f7bba4
+Vive no meio do mato alto e nas\nflorestas. Repele os ataques erguendo\nos espinhos da parte de trás.
+
+[266] b4bdbb4b4d
+Depois de enrolar seda nos galhos de uma\nárvore, espera quieto pela evolução.
+
+[267] 04361847ea
+As asas de desenhos vibrantes são\nsua marca principal. Suga o néctar\ndoce das flores com a boca longa.
+
+[268] 38688d1621
+Aguenta os ataques com paciência,\nporque, quanto mais dor sente antes\nda evolução, mais resistente fica.
+
+[269] 10c008d3c8
+Quando é atacado, espalha o pó fino\npor toda parte. É um Pokémon noturno.
+
+[270] 508449c5d0
+A folha cresceu demais para que\nele vivesse em terra. Foi assim que\ncomeçou a viver boiando na água.
+
+[271] 072a6c05b1
+É noturno e fica ativo ao anoitecer.\nAlimenta-se dos musgos aquáticos\nque crescem no leito dos rios.
+
+[272] f3253a47ab
+Se ouve uma música festiva, começa a se\nmexer no ritmo para aumentar sua força.
+
+[273] eecb2c9475
+Prende-se a um galho de árvore\npelo topo da cabeça. Às vezes,\nventos fortes o fazem cair.
+
+[274] bc52392337
+Vive no fundo das florestas. Com\na folha da cabeça, faz uma flauta\ncujo som deixa quem ouve inquieto.
+
+[275] 1846990429
+Vive em silêncio no fundo da floresta.\nDizem que cria os ventos gelados do\ninverno com os leques que segura.
+
+[276] 605e295f90
+Quando esfria, migram, voando mais de\n300 km por dia. Caça presas saborosas.
+
+[277] 156b5d87f3
+Mergulha num ângulo íngreme assim\nque avista a presa. Captura a\npresa com as garras afiadas.
+
+[278] ccc70d1920
+Plana nas correntes de ar ascendentes\nsem bater as asas. Faz o ninho em\npenhascos íngremes à beira-mar.
+
+[279] cc96201528
+Protege os filhotes no bico. Fica\nboiando nas ondas, descansando\nsobre elas nos dias de água calma.
+
+[280] 2c13a44a29
+Os chifres da cabeça dão a ele\num poder forte, que permite\nsentir as emoções das pessoas.
+
+[281] 25892e20fa
+Tem um poder psíquico que\npermite distorcer o espaço\nao redor e ver o futuro.
+
+[282] 006f12388c
+Libera a energia psicocinética com\ntoda a força quando protege um\nTreinador com quem criou um laço forte.
+
+[283] 244605c4f5
+Secreta pela ponta da cabeça\numa calda grossa de aroma doce.\nVive em lagoas tomadas pelo mato.
+
+[284] 2b794ac581
+Bate as quatro asas para pairar e voar\nlivremente em qualquer direção: para\na frente, para trás e para os lados.
+
+[285] a0791a85a3
+Se sente perigo, espalha esporos pelo\ntopo da cabeça para se proteger.
+
+[286] e7810be14e
+Espalha esporos venenosos e dá\nsocos poderosos enquanto o inimigo\nsofre com os esporos inalados.
+
+[287] 429493855b
+O jeito como SLAKOTH fica\nà toa dá em quem o observa\nvontade de fazer o mesmo.
+
+[288] d7dfa16a6a
+O nível de estresse sobe se não\nconseguir ficar se mexendo o tempo\ntodo. Estresse demais o faz passar mal.
+
+[289] 1c45268f7c
+O Pokémon mais preguiçoso do\nmundo. Só muda de lugar quando\nnão há mais comida ao alcance.
+
+[290] d2fcf86eb7
+Às vezes vive debaixo da terra\npor mais de 10 anos. Absorve\nnutrientes das raízes das árvores.
+
+[291] f6821ac5d2
+Seu grito deixa uma dor de cabeça\nduradoura se ouvido por muito tempo.\nMove-se tão rápido que é quase invisível.
+
+[292] ac280cc2e7
+Um Pokémon estranho: voa sem\nmover as asas, tem uma casca\noca como corpo e não respira.
+
+[293] d61221ddd1
+Se sente perigo, assusta o\ninimigo gritando com o volume\ndo motor de um avião a jato.
+
+[294] f97de24343
+Grita alto depois de inspirar ar e\nentão usa os músculos do estômago,\nmuito desenvolvidos, para expirar.
+
+[295] 57adba8b53
+Seu rugido em batalha sacode o\nchão como um tremor, ou como se\num terremoto tivesse acontecido.
+
+[296] 946c99bbeb
+Fica mais resistente batendo em árvores\ngrossas repetidas vezes. Assim ganha um\ncorpo robusto e um espírito destemido.
+
+[297] fafb6bc165
+Adora desafiar os outros em\nprovas de força. Tem poder\npara parar um trem com um tapa.
+
+[298] bacfdbaf6c
+A cauda está cheia dos nutrientes\nde que ele precisa para crescer.
+
+[299] 6fe5c40532
+Se dois deles se encontram, não\nconseguem chegar muito perto,\nporque os narizes se repelem.
+
+[300] 3afdbf837f
+É adorável quando corre atrás\nda própria cauda. É difícil\nconquistar sua confiança.
+
+[301] 94e1b93130
+Não gosta de lugares sujos.\nCostuma procurar um lugar\nconfortável para se arrumar.
+
+[302] 4fb826e20e
+Vive na escuridão das cavernas.\nUsa as garras afiadas para\ndesenterrar gemas e se alimentar.
+
+[303] 473488ee11
+Abocanha com a boca escancarada. As\nmandíbulas enormes são, na verdade,\nchifres de aço transformados.
+
+[304] 8146881494
+Quando evolui, solta a carapaça\nde aço que cobria o corpo\ntodo e desenvolve uma nova.
+
+[305] 56285b357b
+Adora minério de ferro. Os grupos\ndisputam território batendo uns\nnos outros com o corpo de aço.
+
+[306] 6bdc9777bc
+Dá para saber a idade pelo comprimento\ndos chifres de ferro. Toma uma\nmontanha inteira como território.
+
+[307] 1a234d3c1f
+Medita para aumentar a energia interior\ne flutuar no ar. Come uma Fruta por dia.
+
+[308] cd215f1040
+Com o treino de ioga, ganhou\no poder psíquico de prever o\npróximo movimento do inimigo.
+
+[309] a71ccf6849
+Guarda eletricidade no pelo.\nSolta faíscas pelo corpo todo nas\nestações em que o ar fica seco.
+
+[310] 58804abd0e
+Seu ninho fica onde cai um raio.\nEstá sempre descarregando\neletricidade pela juba.
+
+[311] e84b5b6f69
+Absorve eletricidade dos postes.\nProvoca um curto-circuito no\ncorpo para soltar estalos.
+
+[312] 623dde1c23
+A exposição à eletricidade de MINUN\ne PLUSLE melhora a circulação\ndo sangue e relaxa os músculos.
+
+[313] c8d4f786e3
+Emite luz pela cauda para se comunicar.\nAdora o aroma doce que ILLUMISE solta.
+
+[314] de37e20bcd
+Sua fragrância atrai um enxame\nde VOLBEAT, que desenham mais\nde 200 figuras no céu noturno.
+
+[315] 6757e4f4e7
+Dizem que os ROSELIA que bebem água\nde fonte rica em nutrientes mostram\numa coloração rara quando florescem.
+
+[316] 8ecafd15f8
+Tem coração e cérebro pequenos. O\nestômago ocupa quase todo o corpo, com\nenzimas que dissolvem qualquer coisa.
+
+[317] a36b498e73
+Engole tudo o que cabe na\nboca. As enzimas especiais\ndele dissolvem qualquer coisa.
+
+[318] 4303455c50
+Formam cardumes para atacar\nbarcos e arrancar o casco para\nafundá-los. Vivem nos rios da selva.
+
+[319] bb58ba9057
+Nada a 120 km/h lançando água do\nmar pelo corpo. É o bandido do mar.
+
+[320] 2138cac9a8
+Quica de forma brincalhona,\ncomo uma bola. Quanto mais água\ndo mar engole, mais alto quica.
+
+[321] 56cbfd18bc
+É o maior de todos os Pokémon\nidentificados. Saltam em grupo\npara encurralar as presas.
+
+[322] 1c0d860d34
+O magma em chamas que guarda\nna corcova das costas é a\nfonte de sua força tremenda.
+
+[323] 1b2f86f15c
+Vive na cratera de um vulcão. É bem\nconhecido que as corcovas das costas\nentram em erupção a cada 10 anos.
+
+[324] f8a67f5701
+É possível encontrar minas de carvão\nabandonadas cheias deles. Cavam\nsem descanso em busca de carvão.
+
+[325] d20a88a049
+Pula sobre a cauda para manter\no coração batendo. Carrega na\ncabeça uma pérola de CLAMPERL.
+
+[326] 4ed7c4a09b
+Faz passos de dança estranhos para\ninfluenciar os inimigos. O estilo de dança\ndele fez enorme sucesso no exterior.
+
+[327] 6e2dfe2857
+A chance de dois SPINDA terem\no mesmo padrão de manchas é\nmenor que uma em quatro bilhões.
+
+[328] 967a4742f9
+Seu ninho é um buraco inclinado, em\nforma de tigela, no deserto. Quem\ncai nele não tem como escapar.
+
+[329] 330cc751cd
+Vibra as asas com força,\ncriando ondas ultrassônicas que\ncausam fortes dores de cabeça.
+
+[330] d2ca928fd2
+Tem o apelido de “O Espírito do\nDeserto” porque o bater das asas\nsoa como uma mulher cantando.
+
+[331] c1d607b66a
+Vive em lugares áridos. Suas flores\namarelas desabrocham uma vez por ano.
+
+[332] c511f264fa
+Bandos deles seguem viajantes\npelo deserto até que os viajantes\nnão consigam mais se mexer.
+
+[333] 877357b46b
+As asas lembram nuvens de algodão.\nCuida delas com água de fonte e adora\nse sentar na cabeça das pessoas.
+
+[334] 194fe99888
+Voa com graça pelo céu. Seu\ncantarolar melodioso faz você se\nsentir como se estivesse em um sonho.
+
+[335] 9149f1f26b
+Os pelos ficam todos em pé se sente\no cheiro de um SEVIPER por perto. As\ngarras afiadas despedaçam os inimigos.
+
+[336] 7c546fbc68
+Em batalha, usa a cauda afiada\npara enfrentar qualquer ZANGOOSE.\nSecreta um veneno mortal na cauda.
+
+[337] 62eea6c9d3
+Foi descoberto no lugar onde caiu\num meteoro, há 40 anos. Seu olhar\nconsegue fazer os inimigos dormirem.
+
+[338] b9507569b9
+Quando gira, emite uma luz parecida\ncom a do sol e cega os inimigos.
+
+[339] a15aa792cd
+BARBOACH usa os bigodes para\nsentir o gosto das coisas, assim\ncomo uma pessoa usa a língua.
+
+[340] 9281c0c89f
+Toma um grande pântano para\nsi. Se um inimigo se aproxima,\nprovoca tremores debatendo-se.
+
+[341] 0cc8a2f48a
+Originalmente, era um Pokémon de\nlonge que escapou para a natureza.\nAdapta-se ao rio mais sujo.
+
+[342] 127ce2fae0
+Um Pokémon bruto que adora\nlutar. Arremete contra qualquer\ninimigo que se aproxime do ninho.
+
+[343] f410c2157f
+Move-se girando sobre o único\npé. Já foram vistos BALTOY\ngirando de cabeça para baixo.
+
+[344] 87d13a6dd0
+Dizem que ele se originou de bonecos de\nbarro feitos por uma civilização antiga.
+
+[345] 2519a7f7dc
+Disfarça os tentáculos de flores\npara atrair e capturar presas.\nFoi extinto em tempos antigos.
+
+[346] ff236bfedf
+Vive nos mares quentes. O corpo\npesado o mantém no fundo, para\nnão ser arrastado no mau tempo.
+
+[347] 643bb1c371
+Um Pokémon ancestral que vivia\nno oceano. Com o tempo, os oito\npés se transformaram em asas.
+
+[348] 244d933141
+Suas garras enormes e retráteis cortam\nquase qualquer coisa. O corpo inteiro\né revestido de placas resistentes.
+
+[349] b48b3a948c
+É o Pokémon mais malcuidado de todos.\nForma cardumes e vive no fundo dos rios.
+
+[350] 297d234519
+Dizem que uma olhada num MILOTIC e\nem sua beleza acalma qualquer emoção\nhostil que você esteja sentindo.
+
+[351] cf62fcc8a5
+Altera as próprias células e\nassume formas diferentes de acordo\ncom a temperatura e a umidade.
+
+[352] 5905cf9bff
+Muda de cor conforme o ambiente\npara se aproximar das presas. Só\nos desenhos da barriga não mudam.
+
+[353] 7a5985cb84
+Dizem que usa o chifre para se alimentar\nde inveja e malícia. É muito ativo à noite.
+
+[354] e74b5a9e76
+Este Pokémon surgiu de uma\nboneca abandonada que acumulou\nrancor. É visto em becos escuros.
+
+[355] 492115a3de
+Dizem que, se encontra crianças\nlevadas que não escutam os\npais, ele as leva embora.
+
+[356] 3b572c22ab
+Quem ousar espiar dentro de seu\ncorpo para ver sua bola de fogo\nespectral terá o espírito roubado.
+
+[357] 08de1d2a0d
+As frutas em volta do pescoço\namadurecem duas vezes por ano. São\num lanche tropical muito apreciado.
+
+[358] ae6e3905f8
+Usa a ventosa da cabeça para ficar\npendurado em árvores ou beirais.\nConsegue produzir sete tons diferentes.
+
+[359] e40813d897
+Tem a habilidade de prever desastres\nnaturais. Vive mais de cem anos.
+
+[360] 28200feb76
+Costuma andar em bando. Os\nindivíduos se espremem uns contra os\noutros para fortalecer o espírito.
+
+[361] 3cab36c136
+Dizem que, se forem vistos à\nmeia-noite, trazem nevascas fortes.\nComem neve e gelo para sobreviver.
+
+[362] 1036cb132f
+Consegue congelar na hora a\numidade do ar. Usa esse poder\npara congelar os inimigos.
+
+[363] 2f0465153d
+Atravessa os oceanos rolando\nno gelo à deriva. A pelagem fofa\no aquece no frio abaixo de zero.
+
+[364] 90c5b49b1d
+Tem um nariz muito sensível.\nToca as coisas novas com\no nariz para examiná-las.
+
+[365] 0bb4ba2232
+Despedaça o gelo à deriva com as\npresas fortes. A camada espessa de\ngordura repele os ataques inimigos.
+
+[366] ed7501b8ae
+Quando evolui, produz uma pérola\nmisteriosa que amplifica os poderes\npsíquicos de quem a segura.
+
+[367] b241075191
+Vive no fundo do mar, numa escuridão\ntotal. Atrai as presas movendo a\ncauda como se fosse um animal pequeno.
+
+[368] 00db0bb6f2
+O corpo cor-de-rosa fica\nmais vivo com o aumento da\ntemperatura da água na primavera.
+
+[369] 96e4e04bca
+Descoberto por acaso em\nexplorações no fundo do mar, não\nmudou desde os tempos antigos.
+
+[370] ab5db61e93
+O corpo em forma de coração o\ntorna popular. Em alguns lugares,\ndá-se um LUVDISC a quem se ama.
+
+[371] 6d278a4272
+Os músculos do pescoço, bem\ndesenvolvidos, e a cabeça dura como\nferro conseguem despedaçar rochas.
+
+[372] 1e597d214a
+Envolve o corpo numa casca\ndura como ferro para acumular\nenergia suficiente para evoluir.
+
+[373] 4ae3642572
+Fica incontrolável quando está\nfurioso. Voa por aí soltando chamas\ne queimando campos e montanhas.
+
+[374] af3c12ea39
+A força magnética gerada pelo\ncorpo repele o magnetismo natural\ndo solo, o que o faz flutuar.
+
+[375] 9ef2d899a5
+Quando dois BELDUM se fundem,\num sistema nervoso magnético\nune os cérebros deles.
+
+[376] d4c74e4d99
+Dobra as quatro pernas quando voa.\nDizem que os quatro cérebros são\nsuperiores a um supercomputador.
+
+[377] c57c91b69e
+As mesmas pedras que formam seu\ncorpo já foram encontradas em\ncamadas do solo de todo o mundo.
+
+[378] 618043b393
+Dizem que dormiu dentro de uma\ngeleira por milhares de anos. Nem o\nmagma consegue derreter seu corpo.
+
+[379] a26deaa490
+Dizem que o corpo é mais duro\nque qualquer tipo de metal. Um\nestudo revelou que o corpo é oco.
+
+[380] b97ebd433f
+Comunica-se por telepatia. O corpo\né coberto de uma penugem que\nrefrata a luz e o torna invisível.
+
+[381] 6966f24389
+Entende a fala humana e é\nmuito inteligente. É um Pokémon\ngentil, que não gosta de lutar.
+
+[382] b9d771331a
+Um Pokémon mítico que, dizem, fez\nos mares crescerem com chuvas\ne maremotos. Lutou com GROUDON.
+
+[383] ab31908377
+Dizem que expandiu as terras evaporando\na água com um calor violento. Travou\numa batalha titânica com KYOGRE.
+
+[384] 58aae36437
+Voa na camada de ozônio, bem alto\nno céu. Até pouco tempo atrás,\nninguém nunca o tinha visto.
+
+[385] e6725573b6
+Há gerações se acredita que qualquer\ndesejo escrito em um bilhete em sua\ncabeça se realiza quando ele desperta.
+
+[386] ea63432088
+O DNA de um vírus espacial sofreu\nmutação e virou um Pokémon. Ele\naparece onde se veem auroras.
+
+[387] 1880f5338e
+A fotossíntese acontece por todo o\ncorpo sob o sol. A casca nas costas\né, na verdade, terra endurecida.
+
+[388] 0124963cf2
+Dizem que um GROTLE que vive na floresta\ntem sua própria fonte de água secreta.
+
+[389] b88c12a42a
+Os povos antigos imaginavam\nque um TORTERRA gigantesco\nvivia debaixo da terra.
+
+[390] 0fc66aac0b
+O gás produzido na barriga queima\npela parte de trás. O fogo fica\nfraco quando ele se sente mal.
+
+[391] 31fc1df7f2
+Um fogo maior na cauda e um desenho\nazul mais brilhante no rosto indicam\numa posição mais alta no bando.
+
+[392] 5ac6d8d8b6
+Arremessa os inimigos de um lado para\no outro com agilidade. Usa todos os\nmembros para lutar num estilo próprio.
+
+[393] 6651125dbb
+Não gosta que cuidem dele. É difícil criar\nlaços, pois não escuta o Treinador.
+
+[394] 84d1778302
+Vive sozinho. As asas desferem\ngolpes cruéis que partem até\nas árvores mais grossas.
+
+[395] 7ceecbc636
+Evita brigas desnecessárias, mas\ndestrói tudo o que ameaça seu orgulho.
+
+[396] 13e76ca6a7
+Voam em bandos por montanhas e\ncampos, perseguindo Pokémon inseto. O\ncanto deles é barulhento e irritante.
+
+[397] e982ca89cf
+Formam bandos enormes, embora\nbrigas violentas aconteçam\nentre bandos diferentes.
+
+[398] f5019bdd8f
+Quando os STARAVIA evoluem para\nSTARAPTOR, deixam o bando para\nviver sozinhos. Têm asas robustas.
+
+[399] 2365d4e5a5
+Vive em grupos perto da água. Rói\ncom os dentes da frente as rochas\ne as árvores em volta do ninho.
+
+[400] 0677da20d5
+Constrói o ninho com afinco,\nempilhando galhos e raízes que\ncorta com os incisivos afiados.
+
+[401] 12626c4bce
+Quando as antenas batem uma na outra,\nsoa como a música de um xilofone.
+
+[402] ccbcb372ab
+Faz o grito ressoar no oco da\nbarriga e produz um som cativante.
+
+[403] 06708c3d98
+A contração e o relaxamento dos\nmúsculos geram eletricidade. O pelo\nbrilha quando ele está em apuros.
+
+[404] be7c46071d
+Juntando as caudas, eles geram\nem conjunto uma eletricidade\npoderosa pelas garras.
+
+[405] 849df874c3
+A habilidade de LUXRAY de enxergar\natravés dos objetos é útil quando\nele procura sinais de perigo.
+
+[406] 34975634a2
+Quando sente o toque quente do sol,\nabre o botão para liberar pólen.\nVive perto de lagos de água limpa.
+
+[407] 1ce48a50ad
+O aroma doce atrai as presas.\nDepois ele cospe veneno. Quanto\nmais tóxico, mais doce o aroma.
+
+[408] 5af29bd875
+Os CRANIDOS fortalecem a\ncabeça, já dura como pedra,\ndando cabeçadas uns nos outros.
+
+[409] 33ae13a38a
+O crânio resiste a impactos de\nqualquer intensidade. Por isso, o\ncérebro nunca tem chance de crescer.
+
+[410] 1f28014812
+Foi gerado a partir de um fóssil\nachado numa camada de argila\nantiquíssima. Tem o rosto resistente.
+
+[411] e4f238fe1d
+Quando são atacados, formam uma\nmuralha. Os rostos duros como pedra\nservem para protegê-los dos ataques.
+
+[412] e042602a35
+Cobre-se com um manto para\nse abrigar do frio. Quando faz\ncalor, o manto fica mais fino.
+
+[413] d68bab423e
+Dizem que um WORMADAM que evolui num\ndia frio tem um manto mais grosso.
+
+[414] 8abb1cde11
+Esvoaça à noite e rouba o\nmel da colmeia dos COMBEE.
+
+[415] 694f4dd08c
+À noite, os COMBEE dormem em grupos de\nuns mil, bem apertados num amontoado.
+
+[416] c8a111aaf1
+Cria larvas nos buracos do\ncorpo. Secreta feromônios\npara controlar os COMBEE.
+
+[417] d33a530c7c
+É um dos tipos de Pokémon com\nbolsas elétricas nas bochechas.\nDispara cargas pela cauda.
+
+[418] 735c00eba3
+Infla a bolsa de flutuação,\nmantendo o rosto fora da água\npara vigiar o movimento das presas.
+
+[419] 5c38e5fea0
+Com o saco flutuador inflado, consegue\ncarregar pessoas nas costas.\nEsvazia o saco antes de mergulhar.
+
+[420] 02e8982300
+Evolui sugando a energia da pequena\nbola onde guardava nutrientes.
+
+[421] fbfa4d1e62
+Quando o sol está forte, o botão\ndesabrocha, as pétalas se abrem\npor completo e ele fica muito ativo.
+
+[422] 7926328e6c
+A forma e a coloração\nvariam conforme o habitat.
+
+[423] 9e4d47d816
+Quando o inimigo natural ataca,\nsolta um líquido roxo e foge.
+
+[424] cf04d44ec4
+É muito difícil desviar dos golpes\nseguidos de suas duas caudas.
+
+[425] 42c05fdde4
+Dizem, em sussurros, que a criança\nque confunde DRIFLOON com um balão e\no segura pode acabar desaparecendo.
+
+[426] 07a0b512e0
+Consegue gerar e soltar gás dentro\ndo corpo. É assim que controla\na altitude enquanto flutua.
+
+[427] 4b1597d28d
+As orelhas enroladas mostram\ncomo ele se sente. Quando\nestá com medo, enrola as duas.
+
+[428] 4e2d1dc1fc
+Troca de pelo duas vezes por ano.\nO pelo de inverno é macio e fofo.
+
+[429] 39d3b207ba
+Seus gritos soam como encantamentos\npara atormentar o inimigo.\nAparece onde você menos espera.
+
+[430] 6c439ec325
+É impiedoso por natureza. Dizem\nque nunca perdoa os erros\ndos MURKROW que o seguem.
+
+[431] 9a59c4f1b3
+Quando está feliz, GLAMEOW\nfaz movimentos lindos com a\ncauda, como uma fita dançando.
+
+[432] 20031b85bd
+Toma para si o ninho de outro Pokémon\nse o achar confortável o suficiente.
+
+[433] c3ea8afeef
+Emite gritos agudos demais para\nas pessoas ouvirem. Quando\ncomeça, grita por muito tempo.
+
+[434] 2fc9c470da
+O líquido fétido que solta por\ntrás é tão ruim que pode enjoar\npessoas a até 2 km de distância.
+
+[435] f8c221c4aa
+Ataca borrifando um líquido\nrepugnante pela cauda, mas o fedor\ndiminui depois de alguns esguichos.
+
+[436] 2189f40962
+Os povos antigos acreditavam\nque o desenho nas costas de\nBRONZOR tinha um poder misterioso.
+
+[437] 541e16c645
+Os povos antigos acreditavam que\npedir chuva a BRONZONG era o jeito\nde fazer as plantações crescerem.
+
+[438] 8796a3ab7c
+Para ajustar o nível de líquidos no\ncorpo, solta água pelos olhos. Isso\nfaz parecer que está chorando.
+
+[439] 9a1d71a5a3
+Para confundir o inimigo, imita\nos movimentos dele. Depois,\nnão perde tempo e desaparece!
+
+[440] ca8bd8829d
+Carrega com cuidado uma pedra\nredonda e branca que acha que é um\novo. O cabelo enrolado o incomoda.
+
+[441] f843fa7c61
+Imita o grito de outros Pokémon para\nenganá-los e fazê-los pensar que é\num deles. Assim, eles não o atacam.
+
+[442] 7cfa14887b
+Foi formado pela união de 108\nespíritos. Foi preso à Odd Keystone\npara não fazer travessuras.
+
+[443] a1e8b2d5d9
+Faz ninho em buracos aquecidos pelo\ncalor da terra. Quem chega perto\ndemais leva um bote e uma mordida.
+
+[444] fc71ef8d97
+Enquanto cava para aumentar o\nninho, costuma desenterrar pedras\npreciosas, que depois acumula no ninho.
+
+[445] ac5339cd64
+O corpo é coberto por escamas finas\nque reduzem a resistência do ar, o que\npermite que ele voe em alta velocidade.
+
+[446] b7833ec6fa
+Esconde comida sob o pelo comprido\ndo corpo. Carrega esse estoque de\ncomida por aí e o engole sem mastigar.
+
+[447] 43664f1997
+Comunicam-se uns com os outros pelas\nauras. Conseguem correr a noite inteira.
+
+[448] c2a4c34e08
+LUCARIO detecta auras. Dizem que nenhum\ninimigo consegue ficar invisível para ele.
+
+[449] 7fbe5ad58e
+Cobre-se de areia para afastar\nos germes. Viaja com facilidade\npelas areias do deserto.
+
+[450] 1efe7c278e
+Exibe a boca escancarada para\nmostrar sua força. Levanta enormes\nquantidades de areia ao atacar.
+
+[451] 79ce4e73b4
+Enterra-se na areia para emboscar as\npresas. As garras da cauda conseguem\ninjetar nelas um veneno cruel.
+
+[452] b16ba998f2
+Ataca as pessoas e os Pokémon\nque atravessam o deserto.\nIsso só piorou sua má fama.
+
+[453] 9ac8b51896
+O líquido espremido do seu dedo, embora\nvenenoso, é um ingrediente importante\nde remédios para dor nas costas.
+
+[454] 1c2732b323
+Balançando e desviando dos ataques dos\ninimigos, aproxima o corpo flexível e\nentão ataca com as garras venenosas.
+
+[455] 1baa28d10b
+Anda sobre os tentáculos em busca de\num galho de árvore onde possa ficar\npendurado e emboscar as presas.
+
+[456] 29d60c2bee
+Nadando com as duas nadadeiras\nda cauda, parece um BEAUTIFLY. À\nnoite, seus desenhos brilham de leve.
+
+[457] 7827bc20f5
+Os LUMINEON que nadam na escuridão\ndo fundo do mar parecem estrelas\nbrilhando no céu noturno.
+
+[458] e0ace2c71b
+Quando nada perto da superfície do\nmar, quem está a bordo dos navios\nvê o desenho de suas costas.
+
+[459] 875620cadc
+Nas estações frias, migra para as\npartes baixas da montanha. Volta ao\npico coberto de neve na primavera.
+
+[460] cb89bdf168
+Leva uma vida tranquila em\nmontanhas sempre cobertas de neve.\nEsconde-se provocando nevascas.
+
+[461] d7d06a1a63
+Vive em regiões com neve. Esculpe\ndesenhos nas árvores com as\ngarras como sinal para os outros.
+
+[462] 923e7e4d46
+Um campo magnético especial\nmudou a estrutura molecular de\nMAGNETON, que virou MAGNEZONE.
+
+[463] a46772eae9
+Tem um espaço na garganta para guardar\nsaliva. Também consegue enrolar a\nlíngua e guardá-la no mesmo lugar.
+
+[464] 44f14917bc
+Pelos buracos das palmas das mãos,\ndispara GEODUDE. Sua carapaça\naguenta erupções vulcânicas.
+
+[465] 7db4059126
+Os cipós crescem com tanta\nabundância que, na estação quente,\nnão dá nem para ver seus olhos.
+
+[466] 8071701091
+Conforme a carga elétrica\naumenta, faíscas azuis começam\na estalar entre os chifres.
+
+[467] 116a2d3546
+Dispara pelos braços bolas de\nfogo de mais de 2.000 °C. Seu\nsopro também queima e chia.
+
+[468] 9e0dca7854
+Como todos sabem, visita regiões\npacíficas e as presenteia com\ngentileza e doces bênçãos.
+
+[469] 3ca591abb6
+O bater das asas é tão forte\nque, sem querer, arranca árvores\nadultas do chão quando levanta voo.
+
+[470] 75cbc37889
+Quando você vê um LEAFEON\ndormindo ao sol, saiba que ele faz\nfotossíntese para produzir ar limpo.
+
+[471] 9804df83aa
+Faz pequenos cristais de\ngelo se formarem baixando a\ntemperatura do ar ao redor.
+
+[472] 1fa96f34e7
+Seu voo é silencioso. Leva a presa\nembora com a cauda comprida… As\npresas da boca fazem o resto.
+
+[473] 0f37eb531a
+Prosperou no mundo todo durante a era\nglacial, mas a população diminuiu quando\nas massas de gelo começaram a encolher.
+
+[474] e7a0d25720
+Seu programa foi modificado para que\nele viajasse por outras dimensões.\nParece que houve algum erro…
+
+[475] 2c03629988
+Como consegue perceber o que o\ninimigo está pensando, seus ataques\nsaem primeiro, rápidos e ferozes.
+
+[476] bf48fe19dc
+Controla por magnetismo três\nunidades chamadas Mini-Narizes.\nCom elas, ataca de três direções.
+
+[477] d1e65c9acd
+Dizem que este Pokémon temido viaja para\nmundos desconhecidos. Alguns acreditam\naté que leva junto as almas perdidas.
+
+[478] d670b7e303
+As lendas da neve contam que uma\nmulher perdida numa montanha\ngelada renasceu como FROSLASS.
+
+[479] 9cd6a84a3e
+As pesquisas sobre este Pokémon\ncontinuam, pois ele pode ser a\nfonte de energia de um motor único.
+
+[480] 6ab99960c7
+Segundo algumas fontes, este Pokémon\ndeu às pessoas a inteligência necessária\npara resolver vários problemas.
+
+[481] 082121b3cb
+Dizem que este Pokémon deu\nao coração humano emoções\ncomo a tristeza e a alegria.
+
+[482] b9641e5e72
+Dizem que este Pokémon deu aos humanos\na determinação necessária para\nenfrentar qualquer dificuldade da vida.
+
+[483] ee33458815
+Este Pokémon controla por completo\no fluxo do tempo. Viaja quando\nquer pelo passado e pelo futuro.
+
+[484] d8917d379d
+Como controla os limites do espaço,\nconsegue ir para lugares distantes\nou até para outras dimensões.
+
+[485] 9cb9f415b7
+Sangue fervente, como magma,\ncircula pelo corpo. Faz sua\nmorada em cavernas vulcânicas.
+
+[486] c85a2a5cdd
+Acredita-se que tenha moldado\nREGIROCK, REGICE e REGISTEEL\ncom barro, gelo e magma.
+
+[487] 8bef91e0cd
+Dizem que este Pokémon vive num\nmundo do outro lado do nosso, onde o\nsenso comum é distorcido e estranho.
+
+[488] b8bc65c038
+Quem dorme segurando uma pena de\nCRESSELIA terá sonhos felizes. Dizem\nque representa a lua crescente.
+
+[489] 328295ab90
+Quando a água esquenta, inflam a bolsa\nde flutuação da cabeça e flutuam\npreguiçosamente no mar, em grupos.
+
+[490] 944115313c
+Começa a vida com um poder\nmaravilhoso, que permite que crie\nlaços com qualquer tipo de Pokémon.
+
+[491] dddd4485a1
+Expulsa pessoas e Pokémon de seu\nterritório fazendo-os mergulhar em\nsonos profundos e cheios de pesadelos.
+
+[492] 4a81fc0948
+O desabrochar das flores Gracidea\nlhe dá o poder de voar. A mensagem\nque ele leva é de gratidão.
+
+[493] b2da7e3cd6
+Segundo as lendas de Sinnoh, este\nPokémon surgiu de um ovo e deu forma\na tudo o que existe neste mundo.

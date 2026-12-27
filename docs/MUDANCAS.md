@@ -1,0 +1,272 @@
+# O que muda no jogo
+
+**Regra: o ponto de partida é o jogo original.** Uma mudança só entra no remix se
+for aprovada aqui. O que não tiver decisão fica desligado.
+
+- **Ligada**: já começa valendo, e o jogador pode desligar.
+- **Opção**: começa desligada, e o jogador liga no menu.
+- **Remover**: não existe no remix.
+
+Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no commit
+`38cbae7`, sem jogar. Ajustes de desempenho e de imagem não estão na lista.
+
+## Ligadas
+
+| Mudança | Como fica | Chave no port |
+|---|---|---|
+| Evolução por troca | Kadabra, Machoke, Graveler e Haunter evoluem no nível 36; as que pedem item evoluem usando o item da bolsa. **A evolução por troca de verdade continua valendo** | embutida |
+| Aviso de Repelente | Pergunta se quer usar outro | `repel_prompt` |
+| Tela larga | Menus e batalhas ocupam a tela de cima | `wide_layouts` e afins |
+| Centro Pokémon rápido | A enfermeira faz uma pergunta curta e cura, sem as falas de espera e despedida | `center_fast` (nova) |
+| Bola Presenteada a cada 10 | A Premier Ball: uma para cada 10 Poké Bolas da mesma compra; era só uma | `premier_10` (nova) |
+| Everstone garantida | O pai ou a mãe que segura uma sempre passa a natureza ao ovo; era 50% | `everstone_sure` (nova) |
+| Bugs do original corrigidos | Batalha, IA e Pokégear; a lista está em [BUGS.md](BUGS.md#erros-corrigidos) | `bug_fixes` (nova) |
+| Aviso de bateria | Mensagem quando a bateria do 3DS está fraca | `battery_warn` |
+
+## Opções, desligadas no início
+
+| Mudança | Como fica | Chave no port |
+|---|---|---|
+| Amizade a qualquer hora | Budew, Riolu e Chingling evoluem de dia ou de noite | `friend_anytime` (nova) |
+| Esquecer golpes de MO | Sem ir ao Move Deleter | `forget_hms` (nova) |
+| MTs reutilizáveis | Ensinar não gasta a MT | `reusable_tms` |
+| MO sem ensinar | Basta alguém da equipe poder aprender o golpe | `hm_free` |
+| Pokémon visíveis no campo | Andam pelo mapa | `wild_vis` |
+| DexNav | Busca de espécie, com sequência | `dexnav` |
+| Shiny no Pokéwalker | Usa a chance de shiny do jogo | `walker_shiny` (nova) |
+| Relembrar golpes | Como no emerald3ds: RELEMBRAR no menu do Pokémon, sem Heart Scale | substitui `pm_shortcuts` |
+| Relembrar mais | Inclui golpes das formas anteriores, como o RELEARN MORE do emerald3ds | nova |
+| Ajuda no Concurso de Insetos | Dados do concurso na tela de baixo | `contest_helper` |
+| Voar pelo mapa | Toque no destino | `pg_flytap` |
+| Reações do parceiro | Reage ao clima e ao lugar, **sem achar itens** | parte de `town_life` |
+| Festivais | Só visuais, em fins de semana e feriados | parte de `town_life` |
+| Eficácia dos golpes | Como no emerald3ds: mostra se o golpe é eficaz ou não | `type_hint` |
+| Cálculo de dano | Estimativa de cada golpe | `dmg_check` |
+| Rival e captura | Dados do rival e chance de captura | `catch_overlay` |
+| IVs e EVs no resumo | Valores exatos | `summary_ivs` |
+| Onde encontrar | Locais, horários e chances | `pg_find` |
+| Rastreador e contagem | Lendários errantes, chance de ovo, encontros e shiny | `tracker`, `hunt_stats` |
+| Texto rápido | Começa na velocidade original | `fast_text` |
+| Painel de toque | Mapa, equipe, bolsa e telefone | `bottom_menu` |
+| Vitaminas até 252 | Em vez de 100. O menu avisa que o PKHeX pode acusar | `vitamin_max` (nova) |
+| Destiny Knot | Segurado por um dos pais, passa cinco IVs ao ovo, em vez de três | `destiny_knot` (nova) |
+| Clima e estações | Clima extra e árvores por estação | `ambient_weather`, `seasonal_trees` |
+| Música contínua | Não abaixa durante os sons | `steady_music` |
+| Chance de shiny | De 1/8192 a 1/1024 | `shiny_rate` |
+| PC em qualquer lugar | Abre as caixas pelo menu da equipe, como nos jogos atuais. Confirmado em 27/12/2026 e visto funcionando no Azahar; o botão BOXES e o aviso do port ainda estão em inglês | `mobile_pc` |
+| Segurar B no texto | Mostra o texto na hora e avança; nunca escolhe uma resposta | `text_hold_b` |
+| Pular a abertura no reinício | Vai direto ao menu depois de L+R+START+SELECT | `reset_skip_intro` |
+| ZL liga a corrida | Atalho para o botão de corrida da tela de toque | `zl_run` |
+| Lista de fitas | X no resumo mostra as fitas que o Pokémon tem e as que faltam | `ribbon_check` |
+| Aba de ovos | Day-Care, chance de ovo e passos para chocar, no painel de toque | `breed_tab` |
+| Volume uniforme | Nivela o volume da música entre as áreas | `audio_even` |
+| Fundo de batalha 3D | Mostra o lugar onde você está; experimental | `battle_area`, `battle_camera` |
+| Batalha para tela larga | Reposiciona as caixas; experimental, precisa de Native wide em ALL | `battle_boxes` |
+| GBA SLOT | Escolhe um jogo de GBA do cartão SD para o Pal Park | `slot2` |
+
+## Removidas
+
+| Mudança | Observação |
+|---|---|
+| Golpes mais fortes | Cut, Rock Smash e Whirlpool voltam aos valores originais |
+| Tarefas diárias e semanais | |
+| Lojas fechadas à noite | |
+| Evento de Natal | |
+| Eventos com qualquer Pokémon | Trocado pelos Pokémon de evento do pós-jogo |
+| Move Tutor pelo menu | Os tutores continuam nos lugares originais |
+| Conquistas | |
+| Reinício com SELECT | O original, L+R+START+SELECT, continua |
+| Corrida automática do port | O jogo já tem o botão de corrida na tela de toque |
+| Pokémon de Hoenn e Sinnoh | |
+| Sprites de Black 2 | |
+| Sem batalhas selvagens | |
+| Pular animações de golpe | Continua a opção original do jogo, em OPTIONS |
+| Texto que avança sozinho | |
+| Efeitos em datas especiais | Os festivais continuam como opção |
+| Trapaças | Dinheiro, captura, EXP, ovos e Rare Candy |
+
+## Novas, do remix
+
+### Exp. Share da Geração 6
+
+- [ ] Só funciona depois que o jogador consegue o Exp. Share no jogo.
+- [ ] Quem batalha recebe a EXP inteira; os outros da equipe recebem metade.
+- [ ] Opções como as do emerald3ds: desligado, Geração 6 e Equilibrado.
+- [ ] Desligado, o item funciona como no original.
+
+### Pokémon de evento no pós-jogo
+
+Um NPC os entrega depois da Liga, cada um com uma condição ou missão curta.
+
+- [ ] Escolher as espécies e a condição de cada uma.
+- [ ] Marcá-los como "encontro especial": é o que o jogo original exige para abrir
+      as cenas de Celebi, Arceus e Pichu. Conferido no código, falta testar.
+- [ ] Nível, golpes e local de encontro possíveis no HGSS, e o jogador como
+      treinador original.
+- [ ] Manter também o Mystery Gift do jogo, que recebe os cartões por servidores
+      da comunidade.
+
+**Limite: Pokémon Bank.** Não dá para garantir que ele aceite os entregues pelo
+NPC. O Bank confere os dados com as distribuições reais, e estes são do remix. Eles
+são legítimos dentro do jogo e em trocas entre remixes.
+
+## Sem decisão
+
+Nenhuma função do port está sem decisão. Se uma atualização do port trouxer outra, ela
+entra aqui, desligada e fora do menu, até ser escolhida.
+
+O Wi-Fi Plaza continua fechado: o recurso não funciona no port.
+
+## Como a regra é aplicada
+
+- Valores fixos e iniciais: [`remix_cfg.h`](../port/ajustes/plataforma/remix_cfg.h).
+  O que foi removido não volta nem escrevendo a chave no `config.txt`.
+- Menu e painel: [`aplicar.py`](../port/ajustes/plataforma/aplicar.py). Ele para com
+  erro se o port ganhar uma linha de menu sem decisão.
+- Código do jogo: ajustes `95xx` em [`port/ajustes`](../port/ajustes/).
+
+Duas dependências do port, ainda por resolver:
+
+- reações do parceiro e festivais só funcionam com os Pokémon visíveis ligados;
+- voar pelo mapa, onde encontrar, rastreador, aba de ovos e ajuda no concurso
+  precisam do painel de toque.
+
+## Vindas do emerald3ds
+
+Funções do emerald3ds (commit `5c77e16`) que o port de HGSS não tem, até onde a
+leitura do código mostra. As aprovadas entram como **opção, desligada no início**.
+
+| Função | O que faz | Esforço | Decisão |
+|---|---|---|---|
+| Mudanças de atributo | O menu de batalha mostra o que subiu e desceu | médio | Opção |
+| Clima e turnos | Turnos restantes do clima, Reflect, Light Screen e outros | médio | Opção |
+| EXP por captura | Capturar também dá experiência | médio | Opção |
+| Troca na captura | Com a equipe cheia, pergunta se quer trocar alguém | grande | Opção |
+| Sem veneno no mapa | Pokémon envenenado não perde HP ao andar | pequeno | Opção |
+| Sem ligações de conversa | Treinadores não ligam enquanto você anda; as da história continuam | pequeno | Opção |
+| Aviso de Pickup | Avisa quando um Pokémon achou item após a batalha | pequeno | Opção |
+| Guardar item ao soltar | O item do Pokémon solto volta para a bolsa | pequeno | Opção |
+| Organizar bolsa | Um botão ordena o bolso por tipo e por nome | médio | Opção |
+| Trocar itens entre a equipe | Passa o item de um Pokémon direto para outro | médio | Opção |
+| Apelido no menu | Muda o apelido pelo menu do Pokémon | médio | Opção |
+| Mais itens registrados | Até quatro; o HGSS tem dois | médio | Opção |
+| Lista de frutas | Mostra as Berries plantadas e o tempo que falta | médio | Opção |
+| Nome de quem fala | Etiqueta com o nome do NPC sobre a mensagem | grande | Opção |
+| Selvagens que perseguem | Alguns dos visíveis correm atrás de você | médio | Fora |
+| Animações de batalha | Movimento na espera e desmaio mais lento | médio | Fora |
+| Nuzlocke | Registro das regras do desafio | grande | Fora |
+| Randomizer | Sorteia Pokémon selvagens e outros | grande | Fora |
+
+O esforço é uma estimativa pela leitura do código.
+
+**Não precisam vir:**
+
+- já no HGSS: atributos coloridos pela natureza, Pokémon que segue o jogador,
+  dia e noite, golpes físicos e especiais separados;
+- já decididas acima: Exp. Share, eficácia, RELEMBRAR, MTs e MOs, Repelente, IVs e
+  EVs, PC, shiny, selvagens visíveis;
+- sem relação com este jogo: mundo em voxel e seus efeitos.
+
+**Licença.** O código do emerald3ds é CC BY-NC-SA 4.0, e a base deste projeto é
+GPL-3.0. As duas não combinam: não se copia o código de um para o outro, a não ser
+partes que você mesmo escreveu. As funções são refeitas aqui, o que já seria
+preciso, porque os jogos são diferentes.
+
+## Dos jogos atuais
+
+QoL dos jogos lançados depois do HGSS que o port não tem e que ainda não estavam
+nesta lista. Levantamento de 27/12/2026: o que o HGSS faz hoje foi conferido no código
+quando há um arquivo citado; o esforço é uma estimativa. Decisões tomadas na mesma
+data. **Prontas** (ajuste 9550): Centro Pokémon rápido, Bola Presenteada, Everstone,
+vitaminas e Destiny Knot. Centro, loja e menu foram vistos no Azahar
+(21 Poké Bolas renderam 2 de brinde); ovos e vitaminas, só no teste em C
+[`teste_qol.py`](../port/ajustes/teste_qol.py). Faltam as outras quatro.
+
+| Função | O que faria | Origem | Esforço | Decisão |
+|---|---|---|---|---|
+| Salvar automático | Salva ao trocar de área, além do salvar normal | Sword e Shield | grande | Fora |
+| Última Bola | Um botão na batalha lança de novo a última Poké Bola usada | Sun e Moon em diante | médio | Ligada |
+| Curar a equipe | Um botão gasta os remédios da Bolsa e cura todos | Scarlet e Violet | médio | Ligada |
+| Usar vários de uma vez | Escolhe quantos Rare Candies ou vitaminas usar | Sword e Shield | médio | Ligada |
+| Vitaminas sem limite de 100 | Vão até o máximo do atributo; hoje param em 100 (`use_item_on_mon.c`) | Sword e Shield | pequeno | Opção |
+| Bola Presenteada a cada 10 | Hoje é só uma por compra (`shop_menu.c`) | Sun e Moon em diante | pequeno | Ligada |
+| Centro Pokémon rápido | Atendimento com menos falas | Scarlet e Violet | pequeno | Ligada |
+| Mover vários no PC | Seleciona um grupo e move de uma vez | Black e White em diante | grande | Fora |
+| Buscar no PC | Procura por espécie, tipo ou marca | X e Y em diante | grande | Fora |
+| Evoluir quando quiser | Quem já pode evoluir evolui pelo menu | Legends: Arceus | médio | Fora |
+| Trocar a Habilidade | Entre as duas da espécie, como a Ability Capsule | X e Y | médio | Fora |
+| Mudar o efeito da natureza | Como as Mints; muda os atributos, não a natureza | Sword e Shield | grande | Fora |
+| Treino extremo | Leva os IVs ao máximo no nível 100, como o Hyper Training | Sun e Moon | grande | Fora |
+| Everstone garantida | Sempre passa a natureza ao ovo; hoje é por sorteio (`get_egg.c`) | Black 2 e White 2 | pequeno | Ligada |
+| Destiny Knot | Passa cinco IVs dos pais ao ovo, em vez de três | X e Y | pequeno | Opção |
+| Bola herdada | O filhote nasce na Bola da mãe | X e Y | médio | Fora |
+| Oval Charm e Shiny Charm | Mais ovos e mais chance de shiny ao completar a Pokédex | Black 2 e White 2 | médio | Opção |
+| Pular cenas | Botão para pular as cenas longas | Sword e Shield | grande | Fora |
+
+Oval Charm e Shiny Charm entram como um bônus por completar a Pokédex, sem item novo:
+um item que não existe no HGSS atrapalharia trocas e editores de save.
+
+**Legalidade**, conferida no código do PKHeX:
+
+- Vitaminas acima de 100: o PKHeX acusa EVs acima de 100 sem a experiência
+  correspondente. O menu precisa avisar.
+- Bola herdada: na Geração 4, quem nasce de ovo só pode estar na Poké Bola comum.
+- Habilidade e natureza saem do PID. Mudá-las pede outro PID, o que só seria legal em
+  Pokémon nascido de ovo.
+
+## Das hackroms Recharged
+
+Pokémon Recharged Yellow e Recharged Emerald, de Jaizu, são versões melhoradas para GBA.
+As listas vêm das páginas do PokéHarbor
+([Yellow 1.8.0](https://www.pokeharbor.com/2022/09/pokemon-recharged-yellow/),
+[Emerald 2.2.5](https://www.pokeharbor.com/2024/08/pokemon-recharged-emerald/)), lidas em
+27/12/2026, e não da documentação do autor. Só as ideias interessam: nada do código deles
+entra aqui. O esforço é uma estimativa.
+
+| Função | O que faria | Esforço | Efeito no PKHeX | Decisão |
+|---|---|---|---|---|
+| Modos Fácil e Desafio | O jogador escolhe a dificuldade; no Desafio, líderes, Elite Four e chefes têm equipes melhores | médio; as equipes mais fortes já existem na opção `Harder bosses` ([CHEFES.md](CHEFES.md)) | nenhum | a decidir |
+| Limite de nível | Até a próxima insígnia, ninguém passa do nível do líder | médio | nenhum | a decidir |
+| EXP extra | Mais experiência, que cresce com as insígnias. Reduz o treino repetitivo | pequeno | nenhum | a decidir |
+| Fugir com um botão | Sai na hora da batalha selvagem | pequeno | nenhum | a decidir |
+| Troca às cegas | Pergunta se quer trocar, sem dizer qual Pokémon vem | pequeno | nenhum | a decidir |
+| Revanche diária dos líderes | Sem depender do dia e da hora de cada um | médio | nenhum | a decidir |
+| Perder menos dinheiro | Ao perder uma batalha | pequeno | nenhum | a decidir |
+| Tipo do Hidden Power | Mostrado no resumo | pequeno | nenhum | a decidir |
+| Ícones de shiny | O ícone na equipe e no PC mostra a cor shiny | médio | nenhum | a decidir |
+| Day-Care direto para o PC | Com a equipe cheia, o Pokémon vai para uma caixa | médio | nenhum | a decidir |
+| Itens segurados na Pokédex | Mostra o que a espécie pode trazer | médio | nenhum | a decidir |
+| Árvores cortadas | Não voltam a crescer | médio | nenhum | a decidir |
+| Lures | Item que atrai os Pokémon raros da área | médio | nenhum, se usar os encontros da própria área | a decidir |
+| Cor própria | Pequena variação de cor por Pokémon, como em Pokémon Stadium | grande | nenhum, é só visual | a decidir |
+
+**Já temos ou já aprovamos:** aviso de Repelente, MO sem ensinar, esquecer MOs, DexNav,
+Everstone, brinde das 10 Poké Bolas, Exp. Share, trocar itens, quatro itens registrados,
+aviso de Pickup, desligar ligações, texto rápido, tipo e categoria do golpe na batalha.
+**Já recusados:** Nuzlocke, conquistas, Mints e treino extremo.
+
+## Encontros selvagens otimizados
+
+Pedido em 27/12/2026: **opção**, desligada no início, que antecipa os Pokémon de Johto que
+só aparecem no pós-jogo. O plano está em
+[BALANCEAMENTO.md](BALANCEAMENTO.md#encontros-selvagens-otimizados) e a proposta, em
+[ENCONTROS.md](ENCONTROS.md).
+
+## Abertura e menu do 3DS
+
+Pedido em 27/12/2026:
+
+- **Tela de créditos do port:** saiu da abertura (`credits_splash` fixa em 0). Os créditos estão em [CREDITOS.md](CREDITOS.md).
+- **Lugia do menu HOME:** ganhou contorno preto. O banner continua com até 1.000 triângulos, o tamanho que já rodou no
+  menu HOME; os triângulos que nunca aparecem deram lugar ao contorno (`port/ajustes/plataforma/remix_contorno.py`).
+
+## Pedras de evolução em Goldenrod
+
+Pedido em 27/12/2026: vender as pedras em Goldenrod, liberadas conforme o número de
+insígnias. As insígnias e os preços propostos estão em [ENCONTROS.md](ENCONTROS.md).
+
+## Suas ideias
+
+| Mudança | O que faz | Situação |
+|---|---|---|
+| | | |

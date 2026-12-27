@@ -1,0 +1,136 @@
+#! nomes dialogo
+
+[0] b3440a7521
+Prof. Elm
+
+[1] 7984c63bdb
+Alô, {STRVAR_1 3, 0, 0}?\rO que houve? Se estiver por perto,\nvenha falar comigo pessoalmente!
+
+[2] 24c46f3f73
+Alô, {STRVAR_1 3, 0, 0}?\rO que houve? Se estiver por perto,\nvenha falar comigo pessoalmente!
+
+[3] 842e856600
+Alô, {STRVAR_1 3, 0, 0}?\rNão exagere, hein?\nSe os seus Pokémon estiverem feridos,\fnão deixe de curá-los.
+
+[4] 842e856600
+Alô, {STRVAR_1 3, 0, 0}?\rNão exagere, hein?\nSe os seus Pokémon estiverem feridos,\fnão deixe de curá-los.
+
+[5] 5b4cfd8b16
+Oh, {STRVAR_1 3, 0, 0}…\rEu só saí por um segundo… Como é que…?
+
+[6] 5b4cfd8b16
+Oh, {STRVAR_1 3, 0, 0}…\rEu só saí por um segundo… Como é que…?
+
+[7] 15fe31a509
+Alô, {STRVAR_1 3, 0, 0}?\rEstamos examinando o Ovo. Parece mesmo\num Ovo de Pokémon.\rVamos fazer mais alguns testes!
+
+[8] 15fe31a509
+Alô, {STRVAR_1 3, 0, 0}?\rEstamos examinando o Ovo. Parece mesmo\num Ovo de Pokémon.\rVamos fazer mais alguns testes!
+
+[9] 1371dc4107
+Alô, {STRVAR_1 3, 0, 0}?\rVocê viu meu assistente? Ele está no\nPoké Mart da Cidade de Violet.\rEle tem algo muito importante para\nvocê, então não deixe de pegar!
+
+[10] 1371dc4107
+Alô, {STRVAR_1 3, 0, 0}?\rVocê viu meu assistente? Ele está no\nPoké Mart da Cidade de Violet.\rEle tem algo muito importante para\nvocê, então não deixe de pegar!
+
+[11] f7e915ad33
+Alô, {STRVAR_1 3, 0, 0}?\rComo está o Ovo? Mudou alguma coisa?\rSe acontecer algo, ligue para mim.
+
+[12] f7e915ad33
+Alô, {STRVAR_1 3, 0, 0}?\rComo está o Ovo? Mudou alguma coisa?\rSe acontecer algo, ligue para mim.
+
+[13] 2f8a55cd91
+Ei, {STRVAR_1 3, 0, 0}, que ótima notícia!\nNasceu um Pokémon daquele Ovo!\rEu sabia que dar o Ovo a você,\n{STRVAR_1 3, 0, 0}, era a coisa certa.\fEu sabia!\rVenha aqui me mostrar que Pokémon é!
+
+[14] 2f8a55cd91
+Ei, {STRVAR_1 3, 0, 0}, que ótima notícia!\nNasceu um Pokémon daquele Ovo!\rEu sabia que dar o Ovo a você,\n{STRVAR_1 3, 0, 0}, era a coisa certa.\fEu sabia!\rVenha aqui me mostrar que Pokémon é!
+
+[15] a4fd549c23
+Alô, {STRVAR_1 3, 0, 0}?\rAcabei de fazer uma nova descoberta.\rO tempo que um Ovo leva para chocar\ndepende do Pokémon.
+
+[16] a4fd549c23
+Alô, {STRVAR_1 3, 0, 0}?\rAcabei de fazer uma nova descoberta.\rO tempo que um Ovo leva para chocar\ndepende do Pokémon.
+
+[17] 566e846e25
+Alô, {STRVAR_1 3, 0, 0}?\rQue golpes têm os Pokémon que nascem\nde Ovos? Ainda é um mistério.\rEstamos pesquisando isso agora.
+
+[18] 566e846e25
+Alô, {STRVAR_1 3, 0, 0}?\rQue golpes têm os Pokémon que nascem\nde Ovos? Ainda é um mistério.\rEstamos pesquisando isso agora.
+
+[19] 9f5bb218a7
+Alô, {STRVAR_1 3, 0, 0}?\rTem algo estranho no rádio.\rSerá que está acontecendo algo\nem Goldenrod?
+
+[20] 9f5bb218a7
+Alô, {STRVAR_1 3, 0, 0}?\rTem algo estranho no rádio.\rSerá que está acontecendo algo\nem Goldenrod?
+
+[21] 3e784d3f03
+Alô, é {STRVAR_1 3, 0, 0}?\rSó falta uma Insígnia para você juntar\ntodas as de Johto!\rDizem que o Líder do Ginásio de\nBlackthorn doma dragões e é\fmuito forte!
+
+[22] 3e784d3f03
+Alô, é {STRVAR_1 3, 0, 0}?\rSó falta uma Insígnia para você juntar\ntodas as de Johto!\rDizem que o Líder do Ginásio de\nBlackthorn doma dragões e é\fmuito forte!
+
+[23] 88da1d8052
+Alô, {STRVAR_1 3, 0, 0}? Você parece estar\nmuito bem.\rEstá indo tão bem que não tenho com\nque me preocupar.\rAcho que você consegue tudo o\nque tentar!
+
+[24] 88da1d8052
+Alô, {STRVAR_1 3, 0, 0}? Você parece estar\nmuito bem.\rEstá indo tão bem que não tenho com\nque me preocupar.\rAcho que você consegue tudo o\nque tentar!
+
+[25] d22d44b0e8
+Alô, {STRVAR_1 3, 0, 0}?\rTenho aqui uma coisa do Professor Oak\npara você.\rPode passar no laboratório? Até mais!
+
+[26] d22d44b0e8
+Alô, {STRVAR_1 3, 0, 0}?\rTenho aqui uma coisa do Professor Oak\npara você.\rPode passar no laboratório? Até mais!
+
+[27] 5b8eeea376
+Alô, {STRVAR_1 3, 0, 0}?\rExistem tantos jeitos diferentes de\nevoluir, não é?!\rAlguns Pokémon nem evoluem se certas\ncondições não forem atendidas!
+
+[28] 5b8eeea376
+Alô, {STRVAR_1 3, 0, 0}?\rExistem tantos jeitos diferentes de\nevoluir, não é?!\rAlguns Pokémon nem evoluem se certas\ncondições não forem atendidas!
+
+[29] ff8d4314dc
+Alô, {STRVAR_1 3, 0, 0}?\rDeve haver na região de Kanto alguns\nPokémon que eu não conheço.\rE também formas de evoluir que eu ainda\nnão conheço bem.\rVou pensar por esse lado e ver o\nque descubro!
+
+[30] ff8d4314dc
+Alô, {STRVAR_1 3, 0, 0}?\rDeve haver na região de Kanto alguns\nPokémon que eu não conheço.\rE também formas de evoluir que eu ainda\nnão conheço bem.\rVou pensar por esse lado e ver o\nque descubro!
+
+[31] 199b0e5c78
+Alô, {STRVAR_1 3, 0, 0}?\rParece que os Pokémon com Pokérus\nficam mais fortes ao subir de nível.\fAinda não sabemos bem por quê…
+
+[32] 199b0e5c78
+Alô, {STRVAR_1 3, 0, 0}?\rParece que os Pokémon com Pokérus\nficam mais fortes ao subir de nível.\fAinda não sabemos bem por quê…
+
+[33] 2bd9ebc249
+A-alô? {STRVAR_1 3, 0, 0}?\rÉ um desastre! Ah, hã, é terrível!\rO que eu faço? É… Essa não…\rPor favor, volte já para cá!
+
+[34] 2bd9ebc249
+A-alô? {STRVAR_1 3, 0, 0}?\rÉ um desastre! Ah, hã, é terrível!\rO que eu faço? É… Essa não…\rPor favor, volte já para cá!
+
+[35] bf5396e86c
+Alô, {STRVAR_1 3, 0, 0}? Descobrimos uma coisa!\rOs detalhes… bom, não posso dizer\nmuito, mas queremos que você leve\faquele Ovo!\rMeu assistente está no Poké Mart da\nCidade de Violet. Pode encontrá-lo e\fpegar o Ovo?
+
+[36] bf5396e86c
+Alô, {STRVAR_1 3, 0, 0}? Descobrimos uma coisa!\rOs detalhes… bom, não posso dizer\nmuito, mas queremos que você leve\faquele Ovo!\rMeu assistente está no Poké Mart da\nCidade de Violet. Pode encontrá-lo e\fpegar o Ovo?
+
+[37] ce8f9fc8bc
+{STRVAR_1 3, 0, 0}, como vão as coisas?\rLiguei porque está acontecendo algo\nestranho com as rádios.\rEstavam falando da Equipe Rocket.\r{STRVAR_1 3, 0, 0}, você sabe de alguma coisa?\rSerá que a Equipe Rocket voltou? Não,\nnão pode ser verdade.\rDesculpe o incômodo. Cuide-se!
+
+[38] ce8f9fc8bc
+{STRVAR_1 3, 0, 0}, como vão as coisas?\rLiguei porque está acontecendo algo\nestranho com as rádios.\rEstavam falando da Equipe Rocket.\r{STRVAR_1 3, 0, 0}, você sabe de alguma coisa?\rSerá que a Equipe Rocket voltou? Não,\nnão pode ser verdade.\rDesculpe o incômodo. Cuide-se!
+
+[39] 5a99576ebd
+Alô, {STRVAR_1 3, 0, 0}? Como vai?\rConsegui uma coisa bem legal. Passe no\nlaboratório para pegar!\rAté mais!
+
+[40] 5a99576ebd
+Alô, {STRVAR_1 3, 0, 0}? Como vai?\rConsegui uma coisa bem legal. Passe no\nlaboratório para pegar!\rAté mais!
+
+[41] 6977a25125
+Alô, {STRVAR_1 3, 0, 0}?\rTenho uma coisa aqui para você. Pode\npassar no laboratório?\rAté mais!
+
+[42] 6977a25125
+Alô, {STRVAR_1 3, 0, 0}?\rTenho uma coisa aqui para você. Pode\npassar no laboratório?\rAté mais!
+
+[43] ad074607e2
+Alô, {STRVAR_1 3, 0, 0}?\rDescobri uma coisa curiosa. Parece que\nexiste um tal de Pokérus que infecta\fos Pokémon.\rÉ, é como um vírus, por isso se\nchama Pokérus.\rEle se multiplica rápido e passa para\noutros Pokémon. Mas é só isso.\rParece que não faz nada e some com\no tempo.\rAcho que não é preciso se\npreocupar. Tchau!
+
+[44] ad074607e2
+Alô, {STRVAR_1 3, 0, 0}?\rDescobri uma coisa curiosa. Parece que\nexiste um tal de Pokérus que infecta\fos Pokémon.\rÉ, é como um vírus, por isso se\nchama Pokérus.\rEle se multiplica rápido e passa para\noutros Pokémon. Mas é só isso.\rParece que não faz nada e some com\no tempo.\rAcho que não é preciso se\npreocupar. Tchau!

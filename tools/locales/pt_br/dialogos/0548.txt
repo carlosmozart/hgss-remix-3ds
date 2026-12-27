@@ -1,0 +1,6 @@
+[0] Oi, {P}! A Lyra está lá em cima.|Está brincando com os Pokémon dela, como sempre.|Você não trouxe o seu... Pokémon? ...Ah, que cabeça a minha.|Você ainda não tem um Pokémon.|Espero não ter magoado você, {P}.
+[1] =0 A Lyra>O Ethan ; Pokémon dela>Pokémon dele
+[2] Oi, {P}! A Lyra não está.|Ela anda ocupada ajudando o professor. Mais ocupada do que eu!
+[3] =2 A Lyra>O Ethan ; Ela anda ocupada>Ele anda ocupado ; Mais ocupada>Mais ocupado
+[4] Oi, {P}! A Lyra está lá em cima.|Está brincando com os Pokémon dela, como sempre.
+[5] =4 A Lyra>O Ethan ; Pokémon dela>Pokémon dele

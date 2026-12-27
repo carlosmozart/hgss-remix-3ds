@@ -1,0 +1,7 @@
+#! nomes dialogo
+
+[0] e532dc27ad
+Não dá para subir os barrancos.\rMas você pode pular deles para\ncortar caminho.
+
+[1] 4e081332e2
+Daqui para a frente, aparecem\noutros Pokémon.\rSe quiser capturar todos, tem que\nprocurar em todo lugar.

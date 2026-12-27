@@ -1,0 +1,164 @@
+# Bolsa.
+#! largura=216 nomes
+
+[0] 7dcf46a0ef largura=80
+USAR
+
+[1] 72048f9204 largura=80
+DESCARTAR
+
+[2] 0391d22030 largura=80
+REGISTRAR
+
+[3] a5fae5b4e2 largura=80
+DAR
+
+[5] f6fda10d33 largura=80
+CONFIRMAR
+
+[6] abe59e364f largura=80
+ANDAR
+
+[8] 1507c40f04 largura=56
+VOLTAR
+
+[16] d37267cb29 largura=80
+VER
+
+[18] 9bb2544d0b largura=80
+DESMARCAR
+
+[43] 9d2fb1c02f
+Selecionou {STRVAR_1 8, 0, 0}
+
+[46] 9d8492dc33
+Mover {STRVAR_1 8, 0, 0} para onde?
+
+[47] 14d97a3353
+Não dá para segurar {STRVAR_1 8, 0, 0}
+
+[53] 6266f0ec06
+Quantas unidades de\n{STRVAR_1 8, 0, 0} descartar?
+
+[54] fb2fb0ecf2
+Descartou {STRVAR_1 51, 1, 0} de {STRVAR_1 8, 0, 0}
+
+[55] 3e159090b0
+Quer mesmo descartar\n{STRVAR_1 52, 1, 0} de {STRVAR_1 8, 0, 0}?
+
+[57] 8b711466e8
+Não dá para descer da Bicicleta aqui.
+
+[58] 324ad0033a
+Fichas: {STRVAR_1 54, 0, 0}
+
+[59] 92aa70d82f
+Ligou uma MT.{WAIT 3}{WAIT 4}\n
+
+[60] 6039c31e45
+Ligou uma MO.{WAIT 3}{WAIT 4}\n
+
+[61] c95e33b656
+Contém\n{STRVAR_1 6, 0, 0}\rEnsinar {STRVAR_1 6, 0, 0}\na um Pokémon?
+
+[62] b324744cd9
+{STRVAR_1 3, 0, 0} usou\n{STRVAR_1 8, 1, 0}
+
+[63] eb243972c7
+O efeito do último Repelente ainda\ndura. Não dá para usar isto agora.
+
+[64] 1cebf88060
+{STRVAR_1 3, 0, 0} usou\n{STRVAR_1 8, 1, 0}\rVai atrair Pokémon selvagens.
+
+[65] 38324db3a1
+{STRVAR_1 3, 0, 0} usou\n{STRVAR_1 8, 1, 0}\rVai afastar Pokémon selvagens.
+
+[75] 3bf08a84f1 largura=80
+MOVER
+
+[76] e9dc34f187
+{STRVAR_1 8, 0, 0}?\nAh, não. Isso eu não posso comprar.
+
+[77] a83f3d70d9
+{STRVAR_1 8, 0, 0}?\nQuantas unidades quer vender?
+
+[78] fb94f4ca75
+Posso pagar ${STRVAR_1 55, 0, 0}.\nPode ser?
+
+[79] dfbf089bb2
+Entregou {STRVAR_1 8, 0, 0}\ne recebeu ${STRVAR_1 55, 1, 0}.
+
+[80] 1dc043bb8e largura=72
+Dinheiro
+
+[86] 264137beb1 largura=80
+VENDER
+
+[90] c2b6b521a7 largura=62
+PODER
+
+[91] 3d61db27cf largura=62
+PRECISÃO
+
+[92] 762258cf78 largura=48
+CATEG.
+
+[95] 34840da343
+Selos: {STRVAR_1 53, 0, 0}
+
+[96] 1cc8114c17
+Acessórios: {STRVAR_1 52, 0, 0}\nCenários: {STRVAR_1 51, 1, 0}
+
+[100] ddd1ba65a7
+Pontos de Batalha guardados:\n{STRVAR_1 53, 0, 0} PB
+
+[101] 6e9816a8e9 largura=48
+TIPO
+
+[102] 1c97804e4c
+Você pode pôr um Item Chave da Bolsa\nneste botão para usar na hora.
+
+[103] 195c0bd1e1
+Só dá para registrar até dois itens\nnos botões!
+
+[104] d963eee662
+Ligou o Som de GB!
+
+[105] a76590f838
+Desligou o Som de GB!
+
+[106] cbefbffc9d
+Não dá para usar {STRVAR_1 8, 0, 0}
+
+[118] 2b3ba820a7
+Não dá para usar com alguém\nacompanhando você!
+
+[119] 9f08b30203
+Agora não é hora disso!
+
+[120] e48218ad90
+Bolso de Itens\nPara itens que serão úteis na sua\naventura.
+
+[121] 327f76215a
+Bolso de Remédios\nPara itens que recuperam os PS e os\nPP dos seus Pokémon.
+
+[122] 3374f12566
+Bolso de Poké Bolas\nPara todos os tipos de Poké Bola.
+
+[123] 1e88313cbe
+Bolso de MTs e MOs\nPara todos os tipos de MT e MO.
+
+[124] 58060b2ac0
+Bolso de Frutas\nPara separar e guardar as diferentes\nFrutas.
+
+[125] 588997968f
+Bolso de Cartas\nPara separar e guardar papéis de\ncarta coloridos.
+
+[126] 67dfa4e799
+Bolso de Itens de Batalha\nPara itens úteis durante a batalha.
+
+[127] 76d8a052c8
+Bolso de Itens Chave\nPara itens indispensáveis na sua\naventura.
+
+[128] 3259ad677e largura=56
+PARAR

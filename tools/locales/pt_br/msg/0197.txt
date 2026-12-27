@@ -1,0 +1,3762 @@
+# Batalha. Largura já contando o maior nome possível em cada {STRVAR_1 …}.
+# Depois do nome, "selvagem" e "inimigo" valem o "The wild" e o "The foe’s" do inglês.
+#! largura=216 nomes
+
+[1] ad4592f119
+{STRVAR_1 1, 0, 0} ganhou\n{STRVAR_1 54, 1, 0} Pontos de Exp.!\r
+
+[2] 51eccb7a9b
+{STRVAR_1 1, 0, 0} ganhou um bônus de\n{STRVAR_1 54, 1, 0} Pontos de Exp.!\r
+
+[3] 863d571e44
+{STRVAR_1 1, 0, 0} subiu para o\nNv. {STRVAR_1 52, 1, 0}!{WAIT 5}{WAIT 2}\r
+
+[4] cfab361306
+{STRVAR_1 1, 0, 0} aprendeu\n{STRVAR_1 6, 1, 0}!{WAIT 5}{WAIT 2}\r
+
+[5] 05e26646a0
+{STRVAR_1 1, 0, 0} quer aprender\n{STRVAR_1 6, 1, 0}\r
+
+[6] a4bd76759e
+Mas {STRVAR_1 1, 0, 0} não pode saber\nmais de quatro golpes.\r
+
+[7] c8c800e76f
+Esquecer um golpe para dar\nlugar a {STRVAR_1 6, 1, 0}?\r
+
+[8] 16bbbab8d1
+{STRVAR_1 1, 0, 0} esqueceu\n{STRVAR_1 6, 2, 0}\r
+
+[9] f8c6397dbd
+Desistir de aprender\n{STRVAR_1 6, 1, 0}?\r
+
+[10] 1b86d4767a
+{STRVAR_1 1, 0, 0} não aprendeu\n{STRVAR_1 6, 1, 0}\r
+
+[11] 5090d5ec13
+Usar outro Pokémon?{YESNO 0}
+
+[12] 655e7007c2
+{STRVAR_1 1, 0, 0}\nerrou o ataque!
+
+[13] 7677bfe7b5
+{STRVAR_1 1, 0, 0} selvagem\nerrou o ataque!
+
+[14] a050bee6fc
+{STRVAR_1 1, 0, 0} inimigo\nerrou o ataque!
+
+[15] b3adae3d33
+{STRVAR_1 1, 0, 0}\nse protegeu!
+
+[16] 30201bd19b
+{STRVAR_1 1, 0, 0} selvagem\nse protegeu!
+
+[17] d88b5610aa
+{STRVAR_1 1, 0, 0} inimigo\nse protegeu!
+
+[18] 64a86d1b1a
+{STRVAR_1 1, 0, 0} evitou o\ndano com {STRVAR_1 5, 1, 0}!
+
+[19] ba68a7a613
+{STRVAR_1 1, 0, 0} selvagem evitou o\ndano com {STRVAR_1 5, 1, 0}!
+
+[20] 86ecaec21b
+{STRVAR_1 1, 0, 0} inimigo evitou o\ndano com {STRVAR_1 5, 1, 0}!
+
+[21] b57b6b934e
+{STRVAR_1 1, 0, 0} se livra de golpes\nTerrestres com {STRVAR_1 5, 1, 0}!
+
+[22] 837da97fb3
+{STRVAR_1 1, 0, 0} selvagem se livra de golpes\nTerrestres com {STRVAR_1 5, 1, 0}!
+
+[23] d55f8dc897
+{STRVAR_1 1, 0, 0} inimigo se livra de golpes\nTerrestres com {STRVAR_1 5, 1, 0}!
+
+[24] d0bd8e94a7
+{STRVAR_1 1, 0, 0}\nescapou do ataque!
+
+[25] 776103afdd
+{STRVAR_1 1, 0, 0} selvagem\nescapou do ataque!
+
+[26] b8a25ddc1b
+{STRVAR_1 1, 0, 0} inimigo\nescapou do ataque!
+
+[27] e44aaedff7
+Não afeta\n{STRVAR_1 1, 0, 0}…
+
+[28] 1cb2167b4b
+Não afeta\n{STRVAR_1 1, 0, 0} selvagem…
+
+[29] 98445bdc27
+Não afeta\n{STRVAR_1 1, 0, 0} inimigo…
+
+[30] a4edfdda75
+{STRVAR_1 1, 0, 0}\ndesmaiou!\r
+
+[31] 054eef5829
+{STRVAR_1 1, 0, 0} selvagem\ndesmaiou!\r
+
+[32] f233d13377
+{STRVAR_1 1, 0, 0} inimigo\ndesmaiou!\r
+
+[33] ba49a79eb5
+{STRVAR_1 3, 0, 0} ganhou ${STRVAR_1 54, 1, 0}\npela vitória!\r
+
+[34] 139e467f59
+{STRVAR_1 3, 0, 0} deixou cair\n${STRVAR_1 54, 1, 0} no pânico!\r
+
+[35] 16a46b18b2
+{STRVAR_1 3, 0, 0} pagou ${STRVAR_1 54, 1, 0}\na quem venceu.\r
+
+[36] 0e9a5b65f9
+{STRVAR_1 3, 0, 0} não tem mais\nPokémon em condições de lutar!\r
+
+[37] dd03742533
+{STRVAR_1 3, 0, 0} apagou!\r
+
+[38] d0f8691ff5
+… … … …\r
+
+[39] 2163b8a05d
+{STRVAR_1 1, 0, 0} impede a\nfuga com {STRVAR_1 5, 1, 0}!\r
+
+[40] a372ef5e1c
+{STRVAR_1 1, 0, 0} selvagem impede a\nfuga com {STRVAR_1 5, 1, 0}!\r
+
+[41] 753aa3828a
+{STRVAR_1 1, 0, 0} inimigo impede a\nfuga com {STRVAR_1 5, 1, 0}!\r
+
+[42] 3a7c48901a
+Não dá pra fugir!\r
+
+[43] 4abe72ebf0
+{STRVAR_1 1, 0, 0}\nnão consegue fugir!\r
+
+[44] 3e7e09a504
+{STRVAR_1 1, 0, 0} selvagem\nnão consegue fugir!\r
+
+[45] 658f0ffdc1
+{STRVAR_1 1, 0, 0} inimigo\nnão consegue fugir!\r
+
+[46] 369fafd931
+Acertou {STRVAR_1 50, 0, 0} vez(es)!
+
+[47] 25ac14ad57
+{STRVAR_1 1, 0, 0}\ncaiu no sono!
+
+[48] 1990c24315
+{STRVAR_1 1, 0, 0} selvagem\ncaiu no sono!
+
+[49] 253aae51f9
+{STRVAR_1 1, 0, 0} inimigo\ncaiu no sono!
+
+[50] bd73f22e74
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nfez {STRVAR_1 1, 2, 0} dormir!
+
+[51] 108cd01af8
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nfez {STRVAR_1 1, 2, 0} selvagem dormir!
+
+[52] 1240a6e294
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nfez {STRVAR_1 1, 2, 0} inimigo dormir!
+
+[53] b2c7ea1334
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nfez {STRVAR_1 1, 2, 0} dormir!
+
+[54] 04dd4a21ed
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nfez {STRVAR_1 1, 2, 0} selvagem dormir!
+
+[55] ffc88d96fb
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nfez {STRVAR_1 1, 2, 0} dormir!
+
+[56] 2f3f7245dc
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nfez {STRVAR_1 1, 2, 0} inimigo dormir!
+
+[57] 2817628bcf
+{STRVAR_1 1, 0, 0}\njá está dormindo!
+
+[58] 617ce73aca
+{STRVAR_1 1, 0, 0} selvagem\njá está dormindo!
+
+[59] dc0faafaef
+{STRVAR_1 1, 0, 0} inimigo\njá está dormindo!
+
+[60] 9112d9f99a
+{STRVAR_1 1, 0, 0}\nnão foi afetado!
+
+[61] 6bd76b1a6f
+{STRVAR_1 1, 0, 0} selvagem\nnão foi afetado!
+
+[62] 8a3a10aa3d
+{STRVAR_1 1, 0, 0} inimigo\nnão foi afetado!
+
+[63] 5b617ec609
+{STRVAR_1 1, 0, 0}\nfoi envenenado!
+
+[64] 5ab5463ab1
+{STRVAR_1 1, 0, 0} selvagem\nfoi envenenado!
+
+[65] 527e5f668a
+{STRVAR_1 1, 0, 0} inimigo\nfoi envenenado!
+
+[66] af45f721bc
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nenvenenou {STRVAR_1 1, 2, 0}!
+
+[67] f4314e81e2
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nenvenenou {STRVAR_1 1, 2, 0} selvagem!
+
+[68] 9252a7f38a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nenvenenou {STRVAR_1 1, 2, 0} inimigo!
+
+[69] 2a2b5a05e7
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nenvenenou {STRVAR_1 1, 2, 0}!
+
+[70] fc21cf7d6e
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nenvenenou {STRVAR_1 1, 2, 0} selvagem!
+
+[71] 0db33891ba
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nenvenenou {STRVAR_1 1, 2, 0}!
+
+[72] 922d86927a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nenvenenou {STRVAR_1 1, 2, 0} inimigo!
+
+[73] adf686aa00
+{STRVAR_1 1, 0, 0} sofre\ncom o veneno!
+
+[74] f4adf7e719
+{STRVAR_1 1, 0, 0} selvagem sofre\ncom o veneno!
+
+[75] 25ace686ce
+{STRVAR_1 1, 0, 0} inimigo sofre\ncom o veneno!
+
+[76] a7c8ec9eb1
+{STRVAR_1 1, 0, 0} já está\nenvenenado.
+
+[77] e46220ef91
+{STRVAR_1 1, 0, 0} selvagem já está\nenvenenado.
+
+[78] 846c592b7c
+{STRVAR_1 1, 0, 0} inimigo já está\nenvenenado.
+
+[79] a17135fbfc
+{STRVAR_1 1, 0, 0} foi\ngravemente envenenado!
+
+[80] 4224ddf7e3
+{STRVAR_1 1, 0, 0} selvagem foi\ngravemente envenenado!
+
+[81] 6e75c5ae2f
+{STRVAR_1 1, 0, 0} inimigo foi\ngravemente envenenado!
+
+[82] feb9c250e5
+{STRVAR_1 1, 0, 0} teve a\nenergia drenada!
+
+[83] af190ba299
+{STRVAR_1 1, 0, 0} selvagem teve a\nenergia drenada!
+
+[84] 7fcea61513
+{STRVAR_1 1, 0, 0} inimigo teve a\nenergia drenada!
+
+[85] 4d2278aa61
+{STRVAR_1 1, 0, 0}\nse queimou!
+
+[86] 19b70dc596
+{STRVAR_1 1, 0, 0} selvagem\nse queimou!
+
+[87] bf7c597903
+{STRVAR_1 1, 0, 0} inimigo\nse queimou!
+
+[88] 4b979a2d16
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nqueimou {STRVAR_1 1, 2, 0}!
+
+[89] 41881df295
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nqueimou {STRVAR_1 1, 2, 0} selvagem!
+
+[90] 9d0ae3a35b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nqueimou {STRVAR_1 1, 2, 0} inimigo!
+
+[91] 6fb942179a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nqueimou {STRVAR_1 1, 2, 0}!
+
+[92] 386b2c93e0
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nqueimou {STRVAR_1 1, 2, 0} selvagem!
+
+[93] 9986b6b437
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nqueimou {STRVAR_1 1, 2, 0}!
+
+[94] 2d6959048a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nqueimou {STRVAR_1 1, 2, 0} inimigo!
+
+[95] 10dc9e961d
+{STRVAR_1 1, 0, 0} sofre\ncom a queimadura!
+
+[96] 380c4a9708
+{STRVAR_1 1, 0, 0} selvagem sofre\ncom a queimadura!
+
+[97] 34b51d1c44
+{STRVAR_1 1, 0, 0} inimigo sofre\ncom a queimadura!
+
+[98] 67199f51d0
+{STRVAR_1 1, 0, 0}\njá está queimado.
+
+[99] edb40a3a94
+{STRVAR_1 1, 0, 0} selvagem\njá está queimado.
+
+[100] 24aa8d02b5
+{STRVAR_1 1, 0, 0} inimigo\njá está queimado.
+
+[101] 0e780b2637
+{STRVAR_1 1, 0, 0} ficou\ncongelado!
+
+[102] 3a18553745
+{STRVAR_1 1, 0, 0} selvagem ficou\ncongelado!
+
+[103] 9b8f3ef752
+{STRVAR_1 1, 0, 0} inimigo ficou\ncongelado!
+
+[104] 6bf2638265
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\ncongelou {STRVAR_1 1, 2, 0}!
+
+[105] f240052031
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\ncongelou {STRVAR_1 1, 2, 0} selvagem!
+
+[106] 5563d86f4b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\ncongelou {STRVAR_1 1, 2, 0} inimigo!
+
+[107] 320c0925aa
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncongelou {STRVAR_1 1, 2, 0}!
+
+[108] a3455ee0f9
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncongelou {STRVAR_1 1, 2, 0} selvagem!
+
+[109] 4bfaa694be
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncongelou {STRVAR_1 1, 2, 0}!
+
+[110] 6fba36b903
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncongelou {STRVAR_1 1, 2, 0} inimigo!
+
+[111] bf557e129d
+{STRVAR_1 1, 0, 0} está\ncongelado!
+
+[112] a968b13b46
+{STRVAR_1 1, 0, 0} selvagem está\ncongelado!
+
+[113] 8c1e295e3e
+{STRVAR_1 1, 0, 0} inimigo está\ncongelado!
+
+[114] 3373fb7079
+{STRVAR_1 1, 0, 0}\ndescongelou!
+
+[115] c92461449d
+{STRVAR_1 1, 0, 0} selvagem\ndescongelou!
+
+[116] 8f2a3b6c4d
+{STRVAR_1 1, 0, 0} inimigo\ndescongelou!
+
+[117] 2bcb0c5a3c
+{STRVAR_1 1, 0, 0} foi\ndescongelado por {STRVAR_1 6, 1, 0}!
+
+[118] 1264b1db0f
+{STRVAR_1 1, 0, 0} selvagem foi\ndescongelado por {STRVAR_1 6, 1, 0}!
+
+[119] 265a60430a
+{STRVAR_1 1, 0, 0} inimigo foi\ndescongelado por {STRVAR_1 6, 1, 0}!
+
+[120] 81e7fb0d54
+{STRVAR_1 1, 0, 0} ficou paralisado!\nPode não conseguir se mexer!
+
+[121] d38bc62518
+{STRVAR_1 1, 0, 0} selvagem ficou paralisado!\nPode não conseguir se mexer!
+
+[122] 0b1e08cade
+{STRVAR_1 1, 0, 0} inimigo ficou paralisado!\nPode não conseguir se mexer!
+
+[123] e27068ee0b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nparalisou {STRVAR_1 1, 2, 0}!\fPode não conseguir se mexer!
+
+[124] aba000c17c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nparalisou {STRVAR_1 1, 2, 0} selvagem!\fPode não conseguir se mexer!
+
+[125] 8fe0289e2d
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nparalisou {STRVAR_1 1, 2, 0} inimigo!\fPode não conseguir se mexer!
+
+[126] a985c9b1cc
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nparalisou {STRVAR_1 1, 2, 0}!\fPode não conseguir se mexer!
+
+[127] b699b43912
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nparalisou {STRVAR_1 1, 2, 0} selvagem!\fPode não conseguir se mexer!
+
+[128] 4865d724e2
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nparalisou {STRVAR_1 1, 2, 0}!\fPode não conseguir se mexer!
+
+[129] 32ef13a5f0
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nparalisou {STRVAR_1 1, 2, 0} inimigo!\fPode não conseguir se mexer!
+
+[130] 58c2d37f3e
+{STRVAR_1 1, 0, 0} está paralisado!\nNão consegue se mexer!
+
+[131] d84818a69d
+{STRVAR_1 1, 0, 0} selvagem está paralisado!\nNão consegue se mexer!
+
+[132] 0d2fe6c5c7
+{STRVAR_1 1, 0, 0} inimigo está paralisado!\nNão consegue se mexer!
+
+[133] 0076e9448e
+{STRVAR_1 1, 0, 0}\njá está paralisado!
+
+[134] a47754ef31
+{STRVAR_1 1, 0, 0} selvagem\njá está paralisado!
+
+[135] 7f74e4b993
+{STRVAR_1 1, 0, 0} inimigo\njá está paralisado!
+
+[136] 9b705d16b6
+{STRVAR_1 1, 0, 0} se\ncurou da paralisia!
+
+[137] 5932d93e4d
+{STRVAR_1 1, 0, 0} selvagem se\ncurou da paralisia!
+
+[138] b47d3705fc
+{STRVAR_1 1, 0, 0} inimigo se\ncurou da paralisia!
+
+[139] 2ad13f5be7
+O sonho de {STRVAR_1 1, 0, 0}\nfoi devorado!
+
+[140] 21905f929e
+O sonho de {STRVAR_1 1, 0, 0} selvagem\nfoi devorado!
+
+[141] ba905d7a3d
+O sonho de {STRVAR_1 1, 0, 0} inimigo\nfoi devorado!
+
+[142] eeff2bddc1
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0}\nnão sobe mais!
+
+[143] 0f29b6e5fb
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nnão sobe mais!
+
+[144] ad673727c5
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nnão sobe mais!
+
+[145] fde9c8104a
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0}\nnão desce mais!
+
+[146] bcdd9f1cc2
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nnão desce mais!
+
+[147] c77554f9b9
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nnão desce mais!
+
+[148] b4d4c790be
+O efeito de {STRVAR_1 6, 0, 0}\nda sua equipe acabou!
+
+[149] 388506b4fd
+O efeito de {STRVAR_1 6, 0, 0}\nda equipe inimiga acabou!
+
+[150] a93aee6c74
+{STRVAR_1 1, 0, 0} está\nconfuso!
+
+[151] fde052acb8
+{STRVAR_1 1, 0, 0} selvagem está\nconfuso!
+
+[152] f83dd65340
+{STRVAR_1 1, 0, 0} inimigo está\nconfuso!
+
+[153] 2dd24a00da
+{STRVAR_1 1, 0, 0} saiu\nda confusão!
+
+[154] 5a80cbe610
+{STRVAR_1 1, 0, 0} selvagem saiu\nda confusão!
+
+[155] 19152ff20b
+{STRVAR_1 1, 0, 0} inimigo saiu\nda confusão!
+
+[156] 771e3ccbb3
+{STRVAR_1 1, 0, 0} ficou\nconfuso!
+
+[157] 2441fd0521
+{STRVAR_1 1, 0, 0} selvagem ficou\nconfuso!
+
+[158] 5581d530c2
+{STRVAR_1 1, 0, 0} inimigo ficou\nconfuso!
+
+[159] d19a9a8aa5
+{STRVAR_1 1, 0, 0}\njá está confuso!
+
+[160] da961c8ff5
+{STRVAR_1 1, 0, 0} selvagem\njá está confuso!
+
+[161] 78de07fc42
+{STRVAR_1 1, 0, 0} inimigo\njá está confuso!
+
+[162] 2e44484d4b
+{STRVAR_1 1, 0, 0}\nse apaixonou!
+
+[163] 926413436b
+{STRVAR_1 1, 0, 0} selvagem\nse apaixonou!
+
+[164] 3ae9dc0823
+{STRVAR_1 1, 0, 0} inimigo\nse apaixonou!
+
+[165] 149bc4c87a
+{STRVAR_1 1, 0, 0} está apaixonado\npor {STRVAR_1 1, 1, 0}!
+
+[166] 254c779e45
+{STRVAR_1 1, 0, 0} está apaixonado\npor {STRVAR_1 1, 1, 0} selvagem!
+
+[167] de2d6dea21
+{STRVAR_1 1, 0, 0} está apaixonado\npor {STRVAR_1 1, 1, 0} inimigo!
+
+[168] cd4f8ec916
+{STRVAR_1 1, 0, 0} selvagem está apaixonado\npor {STRVAR_1 1, 1, 0}!
+
+[169] 8450180f28
+{STRVAR_1 1, 0, 0} selvagem está apaixonado\npor {STRVAR_1 1, 1, 0} selvagem!
+
+[170] ea5e29bccb
+{STRVAR_1 1, 0, 0} inimigo está apaixonado\npor {STRVAR_1 1, 1, 0}!
+
+[171] 4b165825e4
+{STRVAR_1 1, 0, 0} inimigo está apaixonado\npor {STRVAR_1 1, 1, 0} inimigo!
+
+[172] 47b54416d4
+{STRVAR_1 1, 0, 0} está\nparalisado de amor!
+
+[173] b1665f0099
+{STRVAR_1 1, 0, 0} selvagem está\nparalisado de amor!
+
+[174] 44dc5ace75
+{STRVAR_1 1, 0, 0} inimigo está\nparalisado de amor!
+
+[175] 45260450d3
+{STRVAR_1 1, 0, 0} foi\nlançado para longe!
+
+[176] e9dea4550d
+{STRVAR_1 1, 0, 0} selvagem foi\nlançado para longe!
+
+[177] 2627952ceb
+{STRVAR_1 1, 0, 0} inimigo foi\nlançado para longe!
+
+[178] 3e0d073c62
+{STRVAR_1 1, 0, 0} virou\ndo tipo {STRVAR_1 15, 1, 0}!
+
+[179] 59b37a2ab8
+{STRVAR_1 1, 0, 0} selvagem virou\ndo tipo {STRVAR_1 15, 1, 0}!
+
+[180] f6f36d1962
+{STRVAR_1 1, 0, 0} inimigo virou\ndo tipo {STRVAR_1 15, 1, 0}!
+
+[181] e870b29118
+{STRVAR_1 1, 0, 0} hesitou!
+
+[182] 57a9a3e169
+{STRVAR_1 1, 0, 0} selvagem hesitou!
+
+[183] 958539bb9d
+{STRVAR_1 1, 0, 0} inimigo hesitou!
+
+[184] 66498ecb8b
+{STRVAR_1 1, 0, 0} recuperou\nsaúde!
+
+[185] cf8a587cd0
+{STRVAR_1 1, 0, 0} selvagem recuperou\nsaúde!
+
+[186] 41c18dcb33
+{STRVAR_1 1, 0, 0} inimigo recuperou\nsaúde!
+
+[187] 6a814e4920
+Os PS de {STRVAR_1 1, 0, 0}\njá estão cheios!
+
+[188] 9ae56643a5
+Os PS de {STRVAR_1 1, 0, 0} selvagem\njá estão cheios!
+
+[189] 2c58893935
+Os PS de {STRVAR_1 1, 0, 0} inimigo\njá estão cheios!
+
+[190] 5b4d9cf0cf
+{STRVAR_1 6, 0, 0} aumentou a\nDefesa Especial da sua equipe!
+
+[191] 64eb37a845
+{STRVAR_1 6, 0, 0} aumentou a\nDefesa Especial da equipe inimiga!
+
+[192] 2796cb719f
+{STRVAR_1 6, 0, 0} aumentou um pouco\na Defesa Especial da sua equipe!
+
+[193] 0bf601b604
+{STRVAR_1 6, 0, 0} aumentou um pouco\na Def. Esp. da equipe inimiga!
+
+[194] 327423b180
+{STRVAR_1 6, 0, 0} aumentou a\nDefesa da sua equipe!
+
+[195] 80c79135e8
+{STRVAR_1 6, 0, 0} aumentou a\nDefesa da equipe inimiga!
+
+[196] 4c799a21d3
+{STRVAR_1 6, 0, 0} aumentou um pouco\na Defesa da sua equipe!
+
+[197] 887ca2cac9
+{STRVAR_1 6, 0, 0} aumentou um pouco\na Defesa da equipe inimiga!
+
+[198] 8fe0fb1b82
+Sua equipe foi coberta\npor um véu místico!
+
+[199] 8a169d94bd
+A equipe inimiga foi coberta\npor um véu místico!
+
+[200] 178547d82b
+{STRVAR_1 1, 0, 0} está protegido\npela Salvaguarda!
+
+[201] a815bb3157
+{STRVAR_1 1, 0, 0} selvagem está protegido\npela Salvaguarda!
+
+[202] 0c544b6a66
+{STRVAR_1 1, 0, 0} inimigo está protegido\npela Salvaguarda!
+
+[203] 41383d46e1
+A Salvaguarda da sua equipe\nacabou!
+
+[204] b2f40731fb
+A Salvaguarda da equipe inimiga\nacabou!
+
+[205] 541b844b72
+{STRVAR_1 1, 0, 0} foi\ndormir!
+
+[206] 8537107a64
+{STRVAR_1 1, 0, 0} selvagem foi\ndormir!
+
+[207] 62d79e440c
+{STRVAR_1 1, 0, 0} inimigo foi\ndormir!
+
+[208] 666f1f5a3d
+{STRVAR_1 1, 0, 0} dormiu e\nficou novinho em folha!
+
+[209] d67d7ae2a8
+{STRVAR_1 1, 0, 0} selvagem dormiu e\nficou novinho em folha!
+
+[210] b3eccbe800
+{STRVAR_1 1, 0, 0} inimigo dormiu e\nficou novinho em folha!
+
+[211] 41fd3468b4
+{STRVAR_1 1, 0, 0} levantou\num redemoinho!
+
+[212] d8d8c11e43
+{STRVAR_1 1, 0, 0} selvagem levantou\num redemoinho!
+
+[213] e2e5260543
+{STRVAR_1 1, 0, 0} inimigo levantou\num redemoinho!
+
+[214] b3f66bc68c
+{STRVAR_1 1, 0, 0} absorveu\nluz!
+
+[215] 19be92ead4
+{STRVAR_1 1, 0, 0} selvagem absorveu\nluz!
+
+[216] 5eeb598724
+{STRVAR_1 1, 0, 0} inimigo absorveu\nluz!
+
+[217] 5d79b98221
+{STRVAR_1 1, 0, 0} abaixou\na cabeça!
+
+[218] 4c7ec69557
+{STRVAR_1 1, 0, 0} selvagem abaixou\na cabeça!
+
+[219] 417087233f
+{STRVAR_1 1, 0, 0} inimigo abaixou\na cabeça!
+
+[220] 5a58b888f9
+{STRVAR_1 1, 0, 0} se cobriu\nde uma luz intensa!
+
+[221] e70d8571e4
+{STRVAR_1 1, 0, 0} selvagem se cobriu\nde uma luz intensa!
+
+[222] 30fcd215da
+{STRVAR_1 1, 0, 0} inimigo se cobriu\nde uma luz intensa!
+
+[223] ea721634f5
+{STRVAR_1 1, 0, 0} voou\nbem alto!
+
+[224] 093cfeaa25
+{STRVAR_1 1, 0, 0} selvagem voou\nbem alto!
+
+[225] 6beb5d5bdd
+{STRVAR_1 1, 0, 0} inimigo voou\nbem alto!
+
+[226] e4eda3bc19
+{STRVAR_1 1, 0, 0} cavou\num buraco no chão!
+
+[227] cb0fa5740f
+{STRVAR_1 1, 0, 0} selvagem cavou\num buraco no chão!
+
+[228] 352ba26364
+{STRVAR_1 1, 0, 0} inimigo cavou\num buraco no chão!
+
+[229] fc7e2e4013
+{STRVAR_1 1, 0, 0} se escondeu\ndebaixo d’água!
+
+[230] 2013f6bb23
+{STRVAR_1 1, 0, 0} selvagem se escondeu\ndebaixo d’água!
+
+[231] 35516a7dd8
+{STRVAR_1 1, 0, 0} inimigo se escondeu\ndebaixo d’água!
+
+[232] 79188e39ad
+{STRVAR_1 1, 0, 0} deu\num salto!
+
+[233] 3cd58238b2
+{STRVAR_1 1, 0, 0} selvagem deu\num salto!
+
+[234] 127bc49161
+{STRVAR_1 1, 0, 0} inimigo deu\num salto!
+
+[235] 44e46cca75
+{STRVAR_1 1, 0, 0} foi apertado\npor {STRVAR_1 1, 1, 0}!
+
+[236] 446778d157
+{STRVAR_1 1, 0, 0} foi apertado\npor {STRVAR_1 1, 1, 0} selvagem!
+
+[237] bfe5ab2315
+{STRVAR_1 1, 0, 0} foi apertado\npor {STRVAR_1 1, 1, 0} inimigo!
+
+[238] 42c7567382
+{STRVAR_1 1, 0, 0} selvagem foi apertado\npor {STRVAR_1 1, 1, 0}!
+
+[239] 81e02d1a8c
+{STRVAR_1 1, 0, 0} selvagem foi apertado\npor {STRVAR_1 1, 1, 0} selvagem!
+
+[240] 3898738108
+{STRVAR_1 1, 0, 0} inimigo foi apertado\npor {STRVAR_1 1, 1, 0}!
+
+[241] f2f0381738
+{STRVAR_1 1, 0, 0} inimigo foi apertado\npor {STRVAR_1 1, 1, 0} inimigo!
+
+[242] 060ed86b82
+{STRVAR_1 1, 0, 0} ficou\npreso no redemoinho!
+
+[243] 746435a338
+{STRVAR_1 1, 0, 0} selvagem ficou\npreso no redemoinho!
+
+[244] db44525839
+{STRVAR_1 1, 0, 0} inimigo ficou\npreso no redemoinho!
+
+[245] b76962d786
+{STRVAR_1 1, 0, 0} ficou\npreso no Fosso de Areia!
+
+[246] 8d3411ee3b
+{STRVAR_1 1, 0, 0} selvagem ficou\npreso no Fosso de Areia!
+
+[247] 24e4450a8c
+{STRVAR_1 1, 0, 0} inimigo ficou\npreso no Fosso de Areia!
+
+[248] 62438b9433
+{STRVAR_1 1, 0, 0} foi enrolado\npor {STRVAR_1 1, 1, 0}!
+
+[249] 4c9a3f631f
+{STRVAR_1 1, 0, 0} foi enrolado\npor {STRVAR_1 1, 1, 0} selvagem!
+
+[250] 24f34ca424
+{STRVAR_1 1, 0, 0} foi enrolado\npor {STRVAR_1 1, 1, 0} inimigo!
+
+[251] 5a5c660cf4
+{STRVAR_1 1, 0, 0} selvagem foi enrolado\npor {STRVAR_1 1, 1, 0}!
+
+[252] 45baf9d3ab
+{STRVAR_1 1, 0, 0} selvagem foi enrolado\npor {STRVAR_1 1, 1, 0} selvagem!
+
+[253] 4c8bdcdf38
+{STRVAR_1 1, 0, 0} inimigo foi enrolado\npor {STRVAR_1 1, 1, 0}!
+
+[254] 9656e67eef
+{STRVAR_1 1, 0, 0} inimigo foi enrolado\npor {STRVAR_1 1, 1, 0} inimigo!
+
+[255] b91456001d
+{STRVAR_1 1, 1, 0} prendeu\n{STRVAR_1 1, 0, 0}!
+
+[256] ef1a6ec47b
+{STRVAR_1 1, 1, 0} selvagem prendeu\n{STRVAR_1 1, 0, 0}!
+
+[257] fb3e41e895
+{STRVAR_1 1, 1, 0} inimigo prendeu\n{STRVAR_1 1, 0, 0}!
+
+[258] 6bb5c6a2e6
+{STRVAR_1 1, 1, 0} prendeu\n{STRVAR_1 1, 0, 0} selvagem!
+
+[259] a30a3d64df
+{STRVAR_1 1, 1, 0} selvagem prendeu\n{STRVAR_1 1, 0, 0} selvagem!
+
+[260] 431819084f
+{STRVAR_1 1, 1, 0} prendeu\n{STRVAR_1 1, 0, 0} inimigo!
+
+[261] 14a0b67446
+{STRVAR_1 1, 1, 0} inimigo prendeu\n{STRVAR_1 1, 0, 0} inimigo!
+
+[262] 709f496c7e
+{STRVAR_1 1, 0, 0} sofre\ncom {STRVAR_1 6, 1, 0}!
+
+[263] b0d56f39e9
+{STRVAR_1 1, 0, 0} selvagem sofre\ncom {STRVAR_1 6, 1, 0}!
+
+[264] a06e0d67d1
+{STRVAR_1 1, 0, 0} inimigo sofre\ncom {STRVAR_1 6, 1, 0}!
+
+[265] d59a08d4ba
+{STRVAR_1 1, 0, 0} se livrou\nde {STRVAR_1 6, 1, 0}!
+
+[266] ba76a67355
+{STRVAR_1 1, 0, 0} selvagem se livrou\nde {STRVAR_1 6, 1, 0}!
+
+[267] f24a0106b5
+{STRVAR_1 1, 0, 0} inimigo se livrou\nde {STRVAR_1 6, 1, 0}!
+
+[268] b2808b8f8f
+{STRVAR_1 1, 0, 0} passou\ndireto e se estatelou!
+
+[269] 92ca7ddd81
+{STRVAR_1 1, 0, 0} selvagem passou\ndireto e se estatelou!
+
+[270] 3ecf62e336
+{STRVAR_1 1, 0, 0} inimigo passou\ndireto e se estatelou!
+
+[271] d51452439a
+Sua equipe ficou\nenvolta em névoa!
+
+[272] 4c5e1f2e37
+A equipe inimiga ficou\nenvolta em névoa!
+
+[273] 2a079f2d7c
+{STRVAR_1 1, 0, 0} está\nprotegido pela Névoa!
+
+[274] b1b7e556f7
+{STRVAR_1 1, 0, 0} selvagem está\nprotegido pela Névoa!
+
+[275] 672d69c341
+{STRVAR_1 1, 0, 0} inimigo está\nprotegido pela Névoa!
+
+[276] 8340b694a0
+{STRVAR_1 1, 0, 0} está\npegando fogo!
+
+[277] da196d01ab
+{STRVAR_1 1, 0, 0} selvagem está\npegando fogo!
+
+[278] 38ef8cd01f
+{STRVAR_1 1, 0, 0} inimigo está\npegando fogo!
+
+[279] f5661742af
+{STRVAR_1 1, 0, 0} sofreu\no dano de recuo!
+
+[280] c78b2c9075
+{STRVAR_1 1, 0, 0} selvagem sofreu\no dano de recuo!
+
+[281] 0ec7e6f220
+{STRVAR_1 1, 0, 0} inimigo sofreu\no dano de recuo!
+
+[282] 7103df1578
+{STRVAR_1 1, 0, 0}\nse protegeu!
+
+[283] 26abf825c7
+{STRVAR_1 1, 0, 0} selvagem\nse protegeu!
+
+[284] abd00a07aa
+{STRVAR_1 1, 0, 0} inimigo\nse protegeu!
+
+[285] 35c93b72f3
+{STRVAR_1 1, 1, 0} é castigado\npor {STRVAR_1 6, 0, 0}!
+
+[286] 67d1b7aace
+{STRVAR_1 1, 1, 0} selvagem é castigado\npor {STRVAR_1 6, 0, 0}!
+
+[287] 59fb8080f0
+{STRVAR_1 1, 1, 0} inimigo é castigado\npor {STRVAR_1 6, 0, 0}!
+
+[288] cf8e7f3b96
+{STRVAR_1 6, 0, 0} da sua equipe\nacabou!
+
+[289] 9926c598e2
+{STRVAR_1 6, 0, 0} da equipe inimiga\nacabou!
+
+[290] 27f3eec331
+{STRVAR_1 1, 0, 0} foi\nsemeado!
+
+[291] 1dce8fe25e
+{STRVAR_1 1, 0, 0} selvagem foi\nsemeado!
+
+[292] 524f7727bd
+{STRVAR_1 1, 0, 0} inimigo foi\nsemeado!
+
+[293] 30d8073cc7
+{STRVAR_1 1, 0, 0} se\nesquivou do ataque!
+
+[294] 648288014e
+{STRVAR_1 1, 0, 0} selvagem se\nesquivou do ataque!
+
+[295] 9648fc0308
+{STRVAR_1 1, 0, 0} inimigo se\nesquivou do ataque!
+
+[296] aa14936d6e
+A Sanguessuga suga a\nsaúde de {STRVAR_1 1, 0, 0}!
+
+[297] 87dc0d490a
+A Sanguessuga suga a\nsaúde de {STRVAR_1 1, 0, 0} selvagem!
+
+[298] 9e5a01ec4a
+A Sanguessuga suga a\nsaúde de {STRVAR_1 1, 0, 0} inimigo!
+
+[299] 18e989aa5c
+{STRVAR_1 1, 0, 0} está\nem sono profundo.
+
+[300] 9591ab75e1
+{STRVAR_1 1, 0, 0} selvagem está\nem sono profundo.
+
+[301] 53c67f7781
+{STRVAR_1 1, 0, 0} inimigo está\nem sono profundo.
+
+[302] 5355c4bd5c
+{STRVAR_1 1, 0, 0} acordou!
+
+[303] 48f81ab953
+{STRVAR_1 1, 0, 0} selvagem acordou!
+
+[304] f016339bec
+{STRVAR_1 1, 0, 0} inimigo acordou!
+
+[305] 56c1b8dd23
+O tumulto acordou\n{STRVAR_1 1, 0, 0}!
+
+[306] c2a8674a8c
+O tumulto acordou\n{STRVAR_1 1, 0, 0} selvagem!
+
+[307] 6d0375e325
+O tumulto acordou\n{STRVAR_1 1, 0, 0} inimigo!
+
+[308] e41820c242
+{STRVAR_1 1, 0, 0} começou\num tumulto!
+
+[309] 5c4368f09c
+{STRVAR_1 1, 0, 0} selvagem começou\num tumulto!
+
+[310] cb5d3a0040
+{STRVAR_1 1, 0, 0} inimigo começou\num tumulto!
+
+[311] fb11577c24
+{STRVAR_1 1, 0, 0} está\nfazendo um tumulto!
+
+[312] 90018e85c6
+{STRVAR_1 1, 0, 0} selvagem está\nfazendo um tumulto!
+
+[313] c05d246232
+{STRVAR_1 1, 0, 0} inimigo está\nfazendo um tumulto!
+
+[314] 50d1eedfc8
+{STRVAR_1 1, 0, 0}\nse acalmou.
+
+[315] 25d7be2677
+{STRVAR_1 1, 0, 0} selvagem\nse acalmou.
+
+[316] 6465416655
+{STRVAR_1 1, 0, 0} inimigo\nse acalmou.
+
+[317] ce0f4e49bc
+{STRVAR_1 1, 0, 0}\nestocou {STRVAR_1 50, 1, 0}!
+
+[318] 4e977ce0bf
+{STRVAR_1 1, 0, 0} selvagem\nestocou {STRVAR_1 50, 1, 0}!
+
+[319] ea8fc9114b
+{STRVAR_1 1, 0, 0} inimigo\nestocou {STRVAR_1 50, 1, 0}!
+
+[320] 4f2fe4b32e
+{STRVAR_1 1, 0, 0} não\nconsegue estocar mais nada!
+
+[321] 420ee6c042
+{STRVAR_1 1, 0, 0} selvagem não\nconsegue estocar mais nada!
+
+[322] d02959c05d
+{STRVAR_1 1, 0, 0} inimigo não\nconsegue estocar mais nada!
+
+[323] 96c8e13a0a
+Mas {STRVAR_1 1, 0, 0} não\nconsegue dormir no tumulto!
+
+[324] 7556950f59
+Mas {STRVAR_1 1, 0, 0} selvagem não\nconsegue dormir no tumulto!
+
+[325] 9b8c0a1df9
+Mas {STRVAR_1 1, 0, 0} inimigo não\nconsegue dormir no tumulto!
+
+[326] f56b3d2452
+Mas o tumulto manteve\n{STRVAR_1 1, 0, 0} acordado!
+
+[327] bee24afb5c
+Mas o tumulto manteve\n{STRVAR_1 1, 0, 0} selvagem acordado!
+
+[328] 2b9a4d9f56
+Mas o tumulto manteve\n{STRVAR_1 1, 0, 0} inimigo acordado!
+
+[329] 3bc91c769b
+{STRVAR_1 1, 0, 0} ficou acordado\ngraças a {STRVAR_1 5, 1, 0}!
+
+[330] a9987dbf41
+{STRVAR_1 1, 0, 0} selvagem ficou acordado\ngraças a {STRVAR_1 5, 1, 0}!
+
+[331] 6d7e8b397a
+{STRVAR_1 1, 0, 0} inimigo ficou acordado\ngraças a {STRVAR_1 5, 1, 0}!
+
+[332] 71edddfbe7
+{STRVAR_1 1, 0, 0} está\nacumulando energia!
+
+[333] 44d2ad8772
+{STRVAR_1 1, 0, 0} selvagem está\nacumulando energia!
+
+[334] da463713bc
+{STRVAR_1 1, 0, 0} inimigo está\nacumulando energia!
+
+[335] e489f6c1ea
+{STRVAR_1 1, 0, 0} liberou\na energia!
+
+[336] 5fb860ae5b
+{STRVAR_1 1, 0, 0} selvagem liberou\na energia!
+
+[337] 07fed93d35
+{STRVAR_1 1, 0, 0} inimigo liberou\na energia!
+
+[338] 0a00b685fa
+{STRVAR_1 1, 0, 0} ficou\nconfuso de cansaço!
+
+[339] 07b649a74d
+{STRVAR_1 1, 0, 0} selvagem ficou\nconfuso de cansaço!
+
+[340] bc87355bc0
+{STRVAR_1 1, 0, 0} inimigo ficou\nconfuso de cansaço!
+
+[341] 1135d4e384
+{STRVAR_1 3, 0, 0} pegou\n${STRVAR_1 54, 1, 0}!\r
+
+[342] 9c1f0c4ff4
+{STRVAR_1 1, 0, 0}\nnão foi afetado!
+
+[343] 0a60c517e2
+{STRVAR_1 1, 0, 0} selvagem\nnão foi afetado!
+
+[344] f8bd9b8cd1
+{STRVAR_1 1, 0, 0} inimigo\nnão foi afetado!
+
+[345] 94670f98f4
+{STRVAR_1 1, 0, 0} se\ntransformou em {STRVAR_1 0, 1, 0}!
+
+[346] b0fccc7149
+{STRVAR_1 1, 0, 0} selvagem se\ntransformou em {STRVAR_1 0, 1, 0}!
+
+[347] dc906e5c83
+{STRVAR_1 1, 0, 0} inimigo se\ntransformou em {STRVAR_1 0, 1, 0}!
+
+[348] da664c3aa1
+{STRVAR_1 1, 0, 0} criou\num substituto!
+
+[349] babadf4bf1
+{STRVAR_1 1, 0, 0} selvagem criou\num substituto!
+
+[350] a2da415e63
+{STRVAR_1 1, 0, 0} inimigo criou\num substituto!
+
+[351] 25131835f4
+{STRVAR_1 1, 0, 0}\njá tem um substituto!
+
+[352] 0d879cce21
+{STRVAR_1 1, 0, 0} selvagem\njá tem um substituto!
+
+[353] d41efba718
+{STRVAR_1 1, 0, 0} inimigo\njá tem um substituto!
+
+[354] e73191edff
+O substituto levou o dano\nno lugar de {STRVAR_1 1, 0, 0}!\r
+
+[355] a3d0f45a85
+O substituto levou o dano\nno lugar de {STRVAR_1 1, 0, 0} selvagem!\r
+
+[356] 7aeb167c0b
+O substituto levou o dano\nno lugar de {STRVAR_1 1, 0, 0} inimigo!\r
+
+[357] 12999491e9
+O substituto de\n{STRVAR_1 1, 0, 0} sumiu!\r
+
+[358] 571a500b04
+O substituto de\n{STRVAR_1 1, 0, 0} selvagem sumiu!\r
+
+[359] 7fa295d663
+O substituto de\n{STRVAR_1 1, 0, 0} inimigo sumiu!\r
+
+[360] c814707263
+{STRVAR_1 1, 0, 0} precisa\nrecarregar!
+
+[361] 0333a3d484
+{STRVAR_1 1, 0, 0} selvagem precisa\nrecarregar!
+
+[362] 54e4a66c8c
+{STRVAR_1 1, 0, 0} inimigo precisa\nrecarregar!
+
+[363] 1e3b23f6b7
+A ira de {STRVAR_1 1, 0, 0}\nestá crescendo!
+
+[364] a05b9717e8
+A ira de {STRVAR_1 1, 0, 0} selvagem\nestá crescendo!
+
+[365] 82146d2655
+A ira de {STRVAR_1 1, 0, 0} inimigo\nestá crescendo!
+
+[366] 2d346ef956
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0}\nfoi desabilitado!
+
+[367] 0c1a5b920e
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nfoi desabilitado!
+
+[368] 26f4785a96
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nfoi desabilitado!
+
+[369] 5a43c8da64
+{STRVAR_1 1, 0, 0} não\nestá mais desabilitado!
+
+[370] 620a0268d8
+{STRVAR_1 1, 0, 0} selvagem não\nestá mais desabilitado!
+
+[371] 9ee99c86d4
+{STRVAR_1 1, 0, 0} inimigo não\nestá mais desabilitado!
+
+[372] c3067cae2a
+{STRVAR_1 1, 0, 0} recebeu\num bis!
+
+[373] 232db010f7
+{STRVAR_1 1, 0, 0} selvagem recebeu\num bis!
+
+[374] e3d86a5f48
+{STRVAR_1 1, 0, 0} inimigo recebeu\num bis!
+
+[375] 80eaf8f90a
+O bis de {STRVAR_1 1, 0, 0}\nacabou!
+
+[376] 0ba1ef254d
+O bis de {STRVAR_1 1, 0, 0} selvagem\nacabou!
+
+[377] 8f70522620
+O bis de {STRVAR_1 1, 0, 0} inimigo\nacabou!
+
+[378] 94665c13fd
+{STRVAR_1 1, 0, 0} mirou em\n{STRVAR_1 1, 1, 0}!
+
+[379] 991e8cc476
+{STRVAR_1 1, 0, 0} mirou em\n{STRVAR_1 1, 1, 0} selvagem!
+
+[380] 7fe5abf642
+{STRVAR_1 1, 0, 0} mirou em\n{STRVAR_1 1, 1, 0} inimigo!
+
+[381] 7fcac16e37
+{STRVAR_1 1, 0, 0} selvagem mirou em\n{STRVAR_1 1, 1, 0}!
+
+[382] 5774145832
+{STRVAR_1 1, 0, 0} selvagem mirou em\n{STRVAR_1 1, 1, 0} selvagem!
+
+[383] cbeac98ef2
+{STRVAR_1 1, 0, 0} inimigo mirou em\n{STRVAR_1 1, 1, 0}!
+
+[384] 7b88904762
+{STRVAR_1 1, 0, 0} inimigo mirou em\n{STRVAR_1 1, 1, 0} inimigo!
+
+[385] 2f2bf38abf
+{STRVAR_1 1, 0, 0} copiou\n{STRVAR_1 6, 1, 0} com Rascunho!
+
+[386] 7484959f95
+{STRVAR_1 1, 0, 0} selvagem copiou\n{STRVAR_1 6, 1, 0} com Rascunho!
+
+[387] 12d3609066
+{STRVAR_1 1, 0, 0} inimigo copiou\n{STRVAR_1 6, 1, 0} com Rascunho!
+
+[388] 8efb3a565e
+{STRVAR_1 1, 0, 0} quer\nlevar o oponente junto!
+
+[389] db0fc266f3
+{STRVAR_1 1, 0, 0} selvagem quer\nlevar o oponente junto!
+
+[390] ca7b712aa2
+{STRVAR_1 1, 0, 0} inimigo quer\nlevar o oponente junto!
+
+[391] f978bc540f
+{STRVAR_1 1, 0, 0} levou\n{STRVAR_1 1, 1, 0} junto!
+
+[392] d755e06234
+{STRVAR_1 1, 0, 0} levou\n{STRVAR_1 1, 1, 0} selvagem junto!
+
+[393] f827942f67
+{STRVAR_1 1, 0, 0} levou\n{STRVAR_1 1, 1, 0} inimigo junto!
+
+[394] 317dd30f10
+{STRVAR_1 1, 0, 0} selvagem levou\n{STRVAR_1 1, 1, 0} junto!
+
+[395] 4458681858
+{STRVAR_1 1, 0, 0} selvagem levou\n{STRVAR_1 1, 1, 0} selvagem junto!
+
+[396] a6c1e76d99
+{STRVAR_1 1, 0, 0} inimigo levou\n{STRVAR_1 1, 1, 0} junto!
+
+[397] dc0de7924b
+{STRVAR_1 1, 0, 0} inimigo levou\n{STRVAR_1 1, 1, 0} inimigo junto!
+
+[398] 137140a76e
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0}\nperdeu {STRVAR_1 50, 2, 0} PP!
+
+[399] aff62ab2c5
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nperdeu {STRVAR_1 50, 2, 0} PP!
+
+[400] e24e4a6510
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nperdeu {STRVAR_1 50, 2, 0} PP!
+
+[401] 55624e0570
+{STRVAR_1 1, 0, 0} roubou {STRVAR_1 8, 2, 0}\nde {STRVAR_1 1, 1, 0}!
+
+[402] b22f5bcfcb
+{STRVAR_1 1, 0, 0} roubou {STRVAR_1 8, 2, 0}\nde {STRVAR_1 1, 1, 0} selvagem!
+
+[403] 893e6baaf6
+{STRVAR_1 1, 0, 0} roubou {STRVAR_1 8, 2, 0}\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[404] a62ba7cf13
+{STRVAR_1 1, 0, 0} selvagem roubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[405] 65411bd7c5
+{STRVAR_1 1, 0, 0} selvagem roubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[406] c4b3b65756
+{STRVAR_1 1, 0, 0} inimigo roubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[407] 18fec5154a
+{STRVAR_1 1, 0, 0} inimigo roubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} inimigo!
+
+[408] 679c002525
+{STRVAR_1 1, 0, 0} não\npode mais fugir!
+
+[409] 689f0eda03
+{STRVAR_1 1, 0, 0} selvagem não\npode mais fugir!
+
+[410] 53cbd614bb
+{STRVAR_1 1, 0, 0} inimigo não\npode mais fugir!
+
+[411] be5a096d7a
+{STRVAR_1 1, 0, 0} começou\na ter um pesadelo!
+
+[412] 5182e0247f
+{STRVAR_1 1, 0, 0} selvagem começou\na ter um pesadelo!
+
+[413] afd0321bce
+{STRVAR_1 1, 0, 0} inimigo começou\na ter um pesadelo!
+
+[414] 11d92a2625
+{STRVAR_1 1, 0, 0} está\npreso num pesadelo!
+
+[415] a3cd1e55ee
+{STRVAR_1 1, 0, 0} selvagem está\npreso num pesadelo!
+
+[416] 0de267f271
+{STRVAR_1 1, 0, 0} inimigo está\npreso num pesadelo!
+
+[417] 481a1f1330
+{STRVAR_1 1, 0, 0} gastou PS e\namaldiçoou {STRVAR_1 1, 1, 0}!
+
+[418] c89b88d02d
+{STRVAR_1 1, 0, 0} gastou PS e\namaldiçoou {STRVAR_1 1, 1, 0} selvagem!
+
+[419] d654903645
+{STRVAR_1 1, 0, 0} gastou PS e\namaldiçoou {STRVAR_1 1, 1, 0} inimigo!
+
+[420] 27460b5066
+{STRVAR_1 1, 0, 0} selvagem gastou PS e\namaldiçoou {STRVAR_1 1, 1, 0}!
+
+[421] 55a2eed3b5
+{STRVAR_1 1, 0, 0} selvagem gastou PS e\namaldiçoou {STRVAR_1 1, 1, 0} selvagem!
+
+[422] b3a46f0523
+{STRVAR_1 1, 0, 0} inimigo gastou PS e\namaldiçoou {STRVAR_1 1, 1, 0}!
+
+[423] e566777d13
+{STRVAR_1 1, 0, 0} inimigo gastou PS e\namaldiçoou {STRVAR_1 1, 1, 0} inimigo!
+
+[424] a64c16c709
+{STRVAR_1 1, 0, 0} sofre\ncom a maldição!
+
+[425] 41b7696db4
+{STRVAR_1 1, 0, 0} selvagem sofre\ncom a maldição!
+
+[426] 60ddefd533
+{STRVAR_1 1, 0, 0} inimigo sofre\ncom a maldição!
+
+[427] c082730fc0
+Tachinhas se espalharam pelo\nchão da sua equipe!
+
+[428] 7a1baea487
+Tachinhas se espalharam pelo\nchão da equipe inimiga!
+
+[429] 3bd104255b
+{STRVAR_1 1, 0, 0} se feriu\nnas tachinhas!
+
+[430] 6b9f26f5a4
+{STRVAR_1 1, 0, 0} selvagem se feriu\nnas tachinhas!
+
+[431] 3b33bf4f12
+{STRVAR_1 1, 0, 0} inimigo se feriu\nnas tachinhas!
+
+[432] 1cb35699b9
+{STRVAR_1 1, 0, 0} identificou\n{STRVAR_1 1, 1, 0}!
+
+[433] e372cb1938
+{STRVAR_1 1, 0, 0} identificou\n{STRVAR_1 1, 1, 0} selvagem!
+
+[434] d5edb5521d
+{STRVAR_1 1, 0, 0} identificou\n{STRVAR_1 1, 1, 0} inimigo!
+
+[435] deb879c78b
+{STRVAR_1 1, 0, 0} selvagem identificou\n{STRVAR_1 1, 1, 0}!
+
+[436] f8f1e2e3ac
+{STRVAR_1 1, 0, 0} selvagem identificou\n{STRVAR_1 1, 1, 0} selvagem!
+
+[437] add9c067fe
+{STRVAR_1 1, 0, 0} inimigo identificou\n{STRVAR_1 1, 1, 0}!
+
+[438] df84eef401
+{STRVAR_1 1, 0, 0} inimigo identificou\n{STRVAR_1 1, 1, 0} inimigo!
+
+[439] 9a19637447
+Contagem de Perecer de\n{STRVAR_1 1, 0, 0}: {STRVAR_1 50, 1, 0}!
+
+[440] 0d82ec6331
+Contagem de Perecer de\n{STRVAR_1 1, 0, 0} selvagem: {STRVAR_1 50, 1, 0}!
+
+[441] 75b9f47a3a
+Contagem de Perecer de\n{STRVAR_1 1, 0, 0} inimigo: {STRVAR_1 50, 1, 0}!
+
+[442] a36638c6bc
+{STRVAR_1 1, 0, 0}\nse preparou!
+
+[443] 3787ef1a26
+{STRVAR_1 1, 0, 0} selvagem\nse preparou!
+
+[444] ebfaf7dcc0
+{STRVAR_1 1, 0, 0} inimigo\nse preparou!
+
+[445] 72127eaf8d
+{STRVAR_1 1, 0, 0}\naguentou o golpe!
+
+[446] bb0fb96e19
+{STRVAR_1 1, 0, 0} selvagem\naguentou o golpe!
+
+[447] 7b4b39f587
+{STRVAR_1 1, 0, 0} inimigo\naguentou o golpe!
+
+[448] 254b4060f0
+Magnitude {STRVAR_1 50, 0, 0}!
+
+[449] 088630ae12
+{STRVAR_1 1, 0, 0} gastou PS\ne maximizou o Ataque!
+
+[450] e72fdb8c7d
+{STRVAR_1 1, 0, 0} selvagem gastou PS\ne maximizou o Ataque!
+
+[451] 2547df0f8f
+{STRVAR_1 1, 0, 0} inimigo gastou PS\ne maximizou o Ataque!
+
+[452] 24287372fd
+{STRVAR_1 1, 0, 0} copiou os atributos\nde {STRVAR_1 1, 1, 0}!
+
+[453] 0785108453
+{STRVAR_1 1, 0, 0} copiou os atributos\nde {STRVAR_1 1, 1, 0} selvagem!
+
+[454] 5ff8def88e
+{STRVAR_1 1, 0, 0} copiou os atributos\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[455] 28e690cbe3
+{STRVAR_1 1, 0, 0} selvagem copiou\nos atributos de {STRVAR_1 1, 1, 0}!
+
+[456] 1e4a1ca2f3
+{STRVAR_1 1, 0, 0} selvagem copiou os\natributos de {STRVAR_1 1, 1, 0} selvagem!
+
+[457] f1fbd1350d
+{STRVAR_1 1, 0, 0} inimigo copiou os atributos\nde {STRVAR_1 1, 1, 0}!
+
+[458] d40865c5d4
+{STRVAR_1 1, 0, 0} inimigo copiou os atributos\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[459] a8697d6eb1
+{STRVAR_1 1, 0, 0} se soltou de\n{STRVAR_1 6, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[460] 970a08128a
+{STRVAR_1 1, 0, 0} se soltou de\n{STRVAR_1 6, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[461] 8940c0dfe4
+{STRVAR_1 1, 0, 0} se soltou de\n{STRVAR_1 6, 2, 0} de {STRVAR_1 1, 1, 0} inimigo!
+
+[462] 3046af0314
+{STRVAR_1 1, 0, 0} selvagem se soltou de\n{STRVAR_1 6, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[463] 09ad02ecb4
+{STRVAR_1 1, 0, 0} selvagem se soltou de\n{STRVAR_1 6, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[464] b46cb693bb
+{STRVAR_1 1, 0, 0} inimigo se soltou de\n{STRVAR_1 6, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[465] 39567ee759
+{STRVAR_1 1, 0, 0} inimigo se soltou de\n{STRVAR_1 6, 2, 0} de {STRVAR_1 1, 1, 0} inimigo!
+
+[466] fc06e8fdd1
+{STRVAR_1 1, 0, 0} varreu\n{STRVAR_1 6, 1, 0}!
+
+[467] 487ba46900
+{STRVAR_1 1, 0, 0} selvagem varreu\n{STRVAR_1 6, 1, 0}!
+
+[468] 566887fdf0
+{STRVAR_1 1, 0, 0} inimigo varreu\n{STRVAR_1 6, 1, 0}!
+
+[469] 7af918851c
+{STRVAR_1 1, 0, 0} fugiu\nda batalha!
+
+[470] 7193e411f6
+{STRVAR_1 1, 0, 0} selvagem fugiu\nda batalha!
+
+[471] b9dfc77029
+{STRVAR_1 1, 0, 0} inimigo fugiu\nda batalha!
+
+[472] ea7c232410
+{STRVAR_1 1, 0, 0} previu\num ataque!
+
+[473] 1413cfd6c3
+{STRVAR_1 1, 0, 0} selvagem previu\num ataque!
+
+[474] 4514a18559
+{STRVAR_1 1, 0, 0} inimigo previu\num ataque!
+
+[475] 8a4cc159f2
+{STRVAR_1 1, 0, 0} levou\no ataque de {STRVAR_1 6, 1, 0}!
+
+[476] 52fd6ddcfb
+{STRVAR_1 1, 0, 0} selvagem levou\no ataque de {STRVAR_1 6, 1, 0}!
+
+[477] ea0b24f9c7
+{STRVAR_1 1, 0, 0} inimigo levou\no ataque de {STRVAR_1 6, 1, 0}!
+
+[478] d4de2ecec5
+{STRVAR_1 1, 0, 0} escolheu\n{STRVAR_1 6, 1, 0} como destino!
+
+[479] e5aa1aa8c0
+{STRVAR_1 1, 0, 0} selvagem escolheu\n{STRVAR_1 6, 1, 0} como destino!
+
+[480] b1d8ddb3cc
+{STRVAR_1 1, 0, 0} inimigo escolheu\n{STRVAR_1 6, 1, 0} como destino!
+
+[481] 2791f9efaa
+Ataque de\n{STRVAR_1 1, 0, 0}!
+
+[482] 1f5fd3eae0
+Ataque de\n{STRVAR_1 1, 0, 0} selvagem!
+
+[483] 13fdd2a70e
+Ataque de\n{STRVAR_1 1, 0, 0} inimigo!
+
+[484] 580cc6f847
+{STRVAR_1 1, 0, 0} virou\no centro das atenções!
+
+[485] 82b96f9d5f
+{STRVAR_1 1, 0, 0} selvagem virou\no centro das atenções!
+
+[486] b114008b7e
+{STRVAR_1 1, 0, 0} inimigo virou\no centro das atenções!
+
+[487] 40c7569fee
+{STRVAR_1 1, 0, 0} começou\na carregar energia!
+
+[488] dc13b553db
+{STRVAR_1 1, 0, 0} selvagem começou\na carregar energia!
+
+[489] a92b522fb0
+{STRVAR_1 1, 0, 0} inimigo começou\na carregar energia!
+
+[490] e5f8054015
+{STRVAR_1 6, 0, 0} virou\n{STRVAR_1 6, 1, 0}!
+
+[491] 8078f24060
+{STRVAR_1 1, 0, 0} voltou\nao estado normal!
+
+[492] 5fc4335033
+{STRVAR_1 1, 0, 0} selvagem voltou\nao estado normal!
+
+[493] 37b2547e15
+{STRVAR_1 1, 0, 0} inimigo voltou\nao estado normal!
+
+[494] bddaef3c46
+{STRVAR_1 1, 0, 0} está\nsendo atormentado!
+
+[495] 6548d4953e
+{STRVAR_1 1, 0, 0} selvagem está\nsendo atormentado!
+
+[496] 7b3d4ca329
+{STRVAR_1 1, 0, 0} inimigo está\nsendo atormentado!
+
+[497] b3f5858159
+{STRVAR_1 1, 0, 0} está\nse concentrando!
+
+[498] da05ee74e8
+{STRVAR_1 1, 0, 0} selvagem está\nse concentrando!
+
+[499] 9fb583b5be
+{STRVAR_1 1, 0, 0} inimigo está\nse concentrando!
+
+[500] 435c5c55cd
+{STRVAR_1 1, 0, 0} caiu\nno insulto!
+
+[501] 2b22e27c9f
+{STRVAR_1 1, 0, 0} selvagem caiu\nno insulto!
+
+[502] 3b3b2f6dec
+{STRVAR_1 1, 0, 0} inimigo caiu\nno insulto!
+
+[503] 6544e218db
+{STRVAR_1 1, 0, 0} está pronto para\najudar {STRVAR_1 1, 1, 0}!
+
+[504] 05a65376d5
+{STRVAR_1 1, 0, 0} está pronto para\najudar {STRVAR_1 1, 1, 0} selvagem!
+
+[505] 8ce16da644
+{STRVAR_1 1, 0, 0} está pronto para\najudar {STRVAR_1 1, 1, 0} inimigo!
+
+[506] 823baf1559
+{STRVAR_1 1, 0, 0} selvagem está pronto para\najudar {STRVAR_1 1, 1, 0}!
+
+[507] 87e761a15f
+{STRVAR_1 1, 0, 0} selvagem está pronto para\najudar {STRVAR_1 1, 1, 0} selvagem!
+
+[508] bdac5f3582
+{STRVAR_1 1, 0, 0} inimigo está pronto para\najudar {STRVAR_1 1, 1, 0}!
+
+[509] 28c0020794
+{STRVAR_1 1, 0, 0} inimigo está pronto para\najudar {STRVAR_1 1, 1, 0} inimigo!
+
+[510] 17b02e38af
+{STRVAR_1 1, 0, 0} trocou\nde item com o alvo!
+
+[511] 1af4cc095d
+{STRVAR_1 1, 0, 0} selvagem trocou\nde item com o alvo!
+
+[512] fe8ac33cb7
+{STRVAR_1 1, 0, 0} inimigo trocou\nde item com o alvo!
+
+[513] 701274c7d3
+{STRVAR_1 1, 0, 0} recebeu\n{STRVAR_1 8, 1, 0}
+
+[514] 43bf54a88a
+{STRVAR_1 1, 0, 0} selvagem recebeu\n{STRVAR_1 8, 1, 0}
+
+[515] 64ac5e1996
+{STRVAR_1 1, 0, 0} inimigo recebeu\n{STRVAR_1 8, 1, 0}
+
+[516] 225afed9a4
+{STRVAR_1 1, 0, 0} recebeu\n{STRVAR_1 8, 1, 0}\r{STRVAR_1 1, 2, 0} recebeu\n{STRVAR_1 8, 3, 0}
+
+[517] 9dc21f85c8
+{STRVAR_1 1, 0, 0} recebeu\n{STRVAR_1 8, 1, 0}\r{STRVAR_1 1, 2, 0} selvagem recebeu\n{STRVAR_1 8, 3, 0}\r
+
+[518] 4bda22341f
+{STRVAR_1 1, 0, 0} recebeu\n{STRVAR_1 8, 1, 0}\r{STRVAR_1 1, 2, 0} inimigo recebeu\n{STRVAR_1 8, 3, 0}\r
+
+[519] fa1c85c579
+{STRVAR_1 1, 0, 0} selvagem recebeu\n{STRVAR_1 8, 1, 0}\r{STRVAR_1 1, 2, 0} recebeu\n{STRVAR_1 8, 3, 0}\r
+
+[520] 3324afa012
+{STRVAR_1 1, 0, 0} selvagem recebeu\n{STRVAR_1 8, 1, 0}\r{STRVAR_1 1, 2, 0} selvagem recebeu\n{STRVAR_1 8, 3, 0}\r
+
+[521] ca052c01a6
+{STRVAR_1 1, 0, 0} inimigo recebeu\n{STRVAR_1 8, 1, 0}\r{STRVAR_1 1, 2, 0} recebeu\n{STRVAR_1 8, 3, 0}\r
+
+[522] 27320605e6
+{STRVAR_1 1, 0, 0} inimigo recebeu\n{STRVAR_1 8, 1, 0}\r{STRVAR_1 1, 2, 0} inimigo recebeu\n{STRVAR_1 8, 3, 0}\r
+
+[523] e90e299350
+{STRVAR_1 1, 0, 0} copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0}!
+
+[524] bb8eed0300
+{STRVAR_1 1, 0, 0} copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0} selvagem!
+
+[525] 22ea9373e1
+{STRVAR_1 1, 0, 0} copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[526] 84b12e16bc
+{STRVAR_1 1, 0, 0} selvagem copiou\n{STRVAR_1 5, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[527] fec6f3815f
+{STRVAR_1 1, 0, 0} selvagem copiou\n{STRVAR_1 5, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[528] 1ef9b29341
+{STRVAR_1 1, 0, 0} inimigo copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0}!
+
+[529] f5134ddbaf
+{STRVAR_1 1, 0, 0} inimigo copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[530] 5daa29d524
+{STRVAR_1 1, 0, 0} fez\num desejo!
+
+[531] d7e8fa7278
+{STRVAR_1 1, 0, 0} selvagem fez\num desejo!
+
+[532] 573262fa41
+{STRVAR_1 1, 0, 0} inimigo fez\num desejo!
+
+[533] 6fb0398042
+O desejo de {STRVAR_1 1, 0, 0}\nse realizou!
+
+[534] 392ceec46d
+O desejo de {STRVAR_1 1, 0, 0} selvagem\nse realizou!
+
+[535] 2b21498eaf
+O desejo de {STRVAR_1 1, 0, 0} inimigo\nse realizou!
+
+[536] 2fab44c8df
+{STRVAR_1 1, 0, 0} criou\nraízes!
+
+[537] 3288ac7456
+{STRVAR_1 1, 0, 0} selvagem criou\nraízes!
+
+[538] 47d4f6a6a4
+{STRVAR_1 1, 0, 0} inimigo criou\nraízes!
+
+[539] f869c98cba
+{STRVAR_1 1, 0, 0} absorveu\nnutrientes pelas raízes!
+
+[540] 4381cc8bd1
+{STRVAR_1 1, 0, 0} selvagem absorveu\nnutrientes pelas raízes!
+
+[541] 945bcd9dd0
+{STRVAR_1 1, 0, 0} inimigo absorveu\nnutrientes pelas raízes!
+
+[542] f7ecb1d410
+{STRVAR_1 1, 0, 0} se\nfirmou pelas raízes!
+
+[543] cfa554f04e
+{STRVAR_1 1, 0, 0} selvagem se\nfirmou pelas raízes!
+
+[544] f1c576f9b3
+{STRVAR_1 1, 0, 0} inimigo se\nfirmou pelas raízes!
+
+[545] cc002981ca
+{STRVAR_1 1, 0, 0} deixou\n{STRVAR_1 1, 1, 0} com sono!
+
+[546] e319742f79
+{STRVAR_1 1, 0, 0} deixou\n{STRVAR_1 1, 1, 0} selvagem com sono!
+
+[547] a3e2a780b1
+{STRVAR_1 1, 0, 0} deixou\n{STRVAR_1 1, 1, 0} inimigo com sono!
+
+[548] fc85d3289a
+{STRVAR_1 1, 0, 0} selvagem deixou\n{STRVAR_1 1, 1, 0} com sono!
+
+[549] 3a4eacf2ce
+{STRVAR_1 1, 0, 0} selvagem deixou\n{STRVAR_1 1, 1, 0} selvagem com sono!
+
+[550] 5253e9682c
+{STRVAR_1 1, 0, 0} inimigo deixou\n{STRVAR_1 1, 1, 0} com sono!
+
+[551] a28d77fed9
+{STRVAR_1 1, 0, 0} inimigo deixou\n{STRVAR_1 1, 1, 0} inimigo com sono!
+
+[552] 5856ec144b
+{STRVAR_1 1, 0, 0} derrubou {STRVAR_1 8, 2, 0}\nde {STRVAR_1 1, 1, 0}!
+
+[553] eff5c45cb0
+{STRVAR_1 1, 0, 0} derrubou {STRVAR_1 8, 2, 0}\nde {STRVAR_1 1, 1, 0} selvagem!
+
+[554] b053c01004
+{STRVAR_1 1, 0, 0} derrubou {STRVAR_1 8, 2, 0}\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[555] a210c097f7
+{STRVAR_1 1, 0, 0} selvagem derrubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[556] 8b8c111a79
+{STRVAR_1 1, 0, 0} selvagem derrubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[557] 3402d1f094
+{STRVAR_1 1, 0, 0} inimigo derrubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[558] 48d9e3fe47
+{STRVAR_1 1, 0, 0} inimigo derrubou\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} inimigo!
+
+[559] a2885c924d
+{STRVAR_1 1, 0, 0} trocou\nde Habilidade com o alvo!
+
+[560] dbe1db8f27
+{STRVAR_1 1, 0, 0} selvagem trocou\nde Habilidade com o alvo!
+
+[561] d0e5b58427
+{STRVAR_1 1, 0, 0} inimigo trocou\nde Habilidade com o alvo!
+
+[562] 5528a3db4f
+{STRVAR_1 1, 0, 0} bloqueou\nos golpes do oponente!
+
+[563] c4d3e66bc0
+{STRVAR_1 1, 0, 0} selvagem bloqueou\nos golpes do oponente!
+
+[564] 2be1db8645
+{STRVAR_1 1, 0, 0} inimigo bloqueou\nos golpes do oponente!
+
+[565] 249630931e
+{STRVAR_1 1, 0, 0} quer que\no oponente guarde rancor!
+
+[566] 59c6bd4b4b
+{STRVAR_1 1, 0, 0} selvagem quer que\no oponente guarde rancor!
+
+[567] ba9db2eaaf
+{STRVAR_1 1, 0, 0} inimigo quer que\no oponente guarde rancor!
+
+[568] 47bf66bcfe
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0}\nperdeu todo o PP pelo rancor!
+
+[569] 24669637f2
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nperdeu todo o PP pelo rancor!
+
+[570] c5b9c48527
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nperdeu todo o PP pelo rancor!
+
+[571] 7290bf0c4b
+{STRVAR_1 1, 0, 0} se\ncobriu com a Capa Mágica!
+
+[572] 3f9f22e673
+{STRVAR_1 1, 0, 0} selvagem se\ncobriu com a Capa Mágica!
+
+[573] c19e5c0dd6
+{STRVAR_1 1, 0, 0} inimigo se\ncobriu com a Capa Mágica!
+
+[574] ad53adeb6e
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0}\nfoi rebatido pela Capa Mágica!
+
+[575] fbe4646a2d
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nfoi rebatido pela Capa Mágica!
+
+[576] 490cd21c08
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nfoi rebatido pela Capa Mágica!
+
+[577] 9790f0e356
+{STRVAR_1 1, 0, 0} espera\no alvo usar um golpe!
+
+[578] 4d4959eae6
+{STRVAR_1 1, 0, 0} selvagem espera\no alvo usar um golpe!
+
+[579] b8a4b8590d
+{STRVAR_1 1, 0, 0} inimigo espera\no alvo usar um golpe!
+
+[580] 7f76856ae6
+{STRVAR_1 1, 0, 0} roubou o golpe\nde {STRVAR_1 1, 1, 0}!
+
+[581] a5d1cc2ef6
+{STRVAR_1 1, 0, 0} roubou o golpe\nde {STRVAR_1 1, 1, 0} selvagem!
+
+[582] 92b0c9c057
+{STRVAR_1 1, 0, 0} roubou o golpe\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[583] 700f033806
+{STRVAR_1 1, 0, 0} selvagem roubou o golpe\nde {STRVAR_1 1, 1, 0}!
+
+[584] f94332d323
+{STRVAR_1 1, 0, 0} selvagem roubou o golpe\nde {STRVAR_1 1, 1, 0} selvagem!
+
+[585] f6473ffa14
+{STRVAR_1 1, 0, 0} inimigo roubou o golpe\nde {STRVAR_1 1, 1, 0}!
+
+[586] ce0cf2c3e1
+{STRVAR_1 1, 0, 0} inimigo roubou o golpe\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[587] a84b6551d8
+A eletricidade perdeu força!
+
+[588] 84e4b36f6c
+O fogo perdeu força!
+
+[589] e3a0d32dce
+{STRVAR_1 1, 0, 0} achou\n{STRVAR_1 8, 1, 0}!
+
+[590] e189851864
+{STRVAR_1 1, 0, 0} selvagem achou\n{STRVAR_1 8, 1, 0}!
+
+[591] 27429e918c
+{STRVAR_1 1, 0, 0} inimigo achou\n{STRVAR_1 8, 1, 0}!
+
+[592] ec3abeefcf
+Um aroma calmante se\nespalhou pelo ar!
+
+[593] faf8d09147
+Não dá pra usar itens aqui.\r
+
+[594] 5e4b6df618
+{STRVAR_1 8, 0, 0} é {STRVAR_1 16, 2, 0}\npara {STRVAR_1 1, 1, 0}!
+
+[595] 851efbc8ff
+{STRVAR_1 8, 0, 0} é {STRVAR_1 16, 2, 0}\npara {STRVAR_1 1, 1, 0} selvagem!
+
+[596] 4f6aa4ac3b
+{STRVAR_1 8, 0, 0} é {STRVAR_1 16, 2, 0}\npara {STRVAR_1 1, 1, 0} inimigo!
+
+[597] e2498c7291
+{STRVAR_1 1, 0, 0} usou\n{STRVAR_1 8, 1, 0} e ficou animado!
+
+[598] 0cc5ea1f73
+{STRVAR_1 1, 0, 0} selvagem usou\n{STRVAR_1 8, 1, 0} e ficou animado!
+
+[599] e90bcaecc3
+{STRVAR_1 1, 0, 0} inimigo usou\n{STRVAR_1 8, 1, 0} e ficou animado!
+
+[600] 315b81b8eb
+{STRVAR_1 1, 0, 0} se\ndesconcentrou e não se mexeu!
+
+[601] 01b6c6273a
+{STRVAR_1 1, 0, 0} selvagem se\ndesconcentrou e não se mexeu!
+
+[602] d98368028d
+{STRVAR_1 1, 0, 0} inimigo se\ndesconcentrou e não se mexeu!
+
+[603] 9d9633d6fc
+{STRVAR_1 1, 0, 0} foi\narrastado pra batalha!\r
+
+[604] f11ee716ea
+{STRVAR_1 1, 0, 0} selvagem foi\narrastado pra batalha!\r
+
+[605] 86efb037e0
+{STRVAR_1 1, 0, 0} inimigo foi\narrastado pra batalha!\r
+
+[606] 33e3c63415
+A barreira se despedaçou!
+
+[607] 231b5b5328
+Mas não teve efeito!
+
+[608] d8e5423dc4
+{STRVAR_1 1, 0, 0} não tem\nmais golpes!\r
+
+[609] 350d381e9b
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0}\nestá desabilitado!\r
+
+[610] ba5bc1370f
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nestá desabilitado!\r
+
+[611] 8d3b440c83
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nestá desabilitado!\r
+
+[612] fb6fb34a03
+{STRVAR_1 1, 0, 0} não pode repetir\no golpe por causa do tormento!\r
+
+[613] c479621f56
+{STRVAR_1 1, 0, 0} não pode\nusar {STRVAR_1 6, 1, 0} após o insulto!\r
+
+[614] 293f15e999
+{STRVAR_1 1, 0, 0} selvagem não pode\nusar {STRVAR_1 6, 1, 0} após o insulto!\r
+
+[615] 503f63bec5
+{STRVAR_1 1, 0, 0} inimigo não pode\nusar {STRVAR_1 6, 1, 0} após o insulto!\r
+
+[616] 4106420807
+{STRVAR_1 1, 0, 0} não pode\nusar {STRVAR_1 6, 1, 0}, bloqueado!\r
+
+[617] 6aa7f49664
+{STRVAR_1 1, 0, 0} selvagem não pode\nusar {STRVAR_1 6, 1, 0}, bloqueado!\r
+
+[618] 357983cf73
+{STRVAR_1 1, 0, 0} inimigo não pode\nusar {STRVAR_1 6, 1, 0}, bloqueado!\r
+
+[619] 03982cb4d6
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nfez chover!
+
+[620] 2e10972b9b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nfez chover!
+
+[621] 4242bb2f77
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nfez chover!
+
+[622] d2c196e369
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\naumentou {STRVAR_1 13, 2, 0}!
+
+[623] b38c8b485f
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\naumentou {STRVAR_1 13, 2, 0}!
+
+[624] 8507560b63
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\naumentou {STRVAR_1 13, 2, 0}!
+
+[625] 0c313e394d
+{STRVAR_1 1, 0, 0} foi\nprotegido por {STRVAR_1 5, 1, 0}!
+
+[626] 72d2db015a
+{STRVAR_1 1, 0, 0} selvagem foi\nprotegido por {STRVAR_1 5, 1, 0}!
+
+[627] d8b15e067f
+{STRVAR_1 1, 0, 0} inimigo foi\nprotegido por {STRVAR_1 5, 1, 0}!
+
+[628] c82ac9cffb
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede {STRVAR_1 1, 2, 0}\fde usar {STRVAR_1 6, 3, 0}!
+
+[629] 68a384b8a6
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede {STRVAR_1 1, 2, 0} selvagem\fde usar {STRVAR_1 6, 3, 0}!
+
+[630] b1d444241a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede {STRVAR_1 1, 2, 0} inimigo\fde usar {STRVAR_1 6, 3, 0}!
+
+[631] 54b4b1852b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede {STRVAR_1 1, 2, 0}\fde usar {STRVAR_1 6, 3, 0}!
+
+[632] 09a15885a0
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede {STRVAR_1 1, 2, 0} selvagem\fde usar {STRVAR_1 6, 3, 0}!
+
+[633] 264f6d85f5
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede {STRVAR_1 1, 2, 0}\fde usar {STRVAR_1 6, 3, 0}!
+
+[634] b14a16166f
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede {STRVAR_1 1, 2, 0} inimigo\fde usar {STRVAR_1 6, 3, 0}!
+
+[635] 6eb6dc9dc1
+{STRVAR_1 1, 0, 0} recuperou\nPS com {STRVAR_1 5, 1, 0}!
+
+[636] 89ce2382ed
+{STRVAR_1 1, 0, 0} selvagem recuperou\nPS com {STRVAR_1 5, 1, 0}!
+
+[637] 3fd3a39822
+{STRVAR_1 1, 0, 0} inimigo recuperou\nPS com {STRVAR_1 5, 1, 0}!
+
+[638] 7ee60ce2e9
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\ndeixou {STRVAR_1 6, 2, 0} inútil!
+
+[639] db934e3837
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ndeixou {STRVAR_1 6, 2, 0} inútil!
+
+[640] 73e700ed0b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ndeixou {STRVAR_1 6, 2, 0} inútil!
+
+[641] 8b3aa87420
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nmudou o tipo para {STRVAR_1 15, 2, 0}!
+
+[642] 39de4647af
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nmudou o tipo para {STRVAR_1 15, 2, 0}!
+
+[643] 063429f004
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nmudou o tipo para {STRVAR_1 15, 2, 0}!
+
+[644] 2ccf085355
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede a paralisia!
+
+[645] 7856e6699e
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede a paralisia!
+
+[646] b41fb9d4e8
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede a paralisia!
+
+[647] 4ab30ee53b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede a paixão!
+
+[648] 244ecb24ee
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede a paixão!
+
+[649] 64216584a8
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede a paixão!
+
+[650] db356722bd
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede o envenenamento!
+
+[651] 6eb628ad3d
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede o envenenamento!
+
+[652] 1b006a5410
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede o envenenamento!
+
+[653] ac5154bf4c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede a confusão!
+
+[654] dd5a4662dd
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede a confusão!
+
+[655] ae65d853c5
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede a confusão!
+
+[656] 4d8417ebea
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nfortaleceu os golpes de Fogo!
+
+[657] 396c08c06b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nfortaleceu os golpes de Fogo!
+
+[658] 8be131540b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nfortaleceu os golpes de Fogo!
+
+[659] 90adbce991
+{STRVAR_1 1, 0, 0} se firma\ncom {STRVAR_1 5, 1, 0}!
+
+[660] 71c3fd8406
+{STRVAR_1 1, 0, 0} selvagem se firma\ncom {STRVAR_1 5, 1, 0}!
+
+[661] 0c5d650fa9
+{STRVAR_1 1, 0, 0} inimigo se firma\ncom {STRVAR_1 5, 1, 0}!
+
+[662] f98fcd5a9f
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nbaixa {STRVAR_1 13, 3, 0} de {STRVAR_1 1, 2, 0}!
+
+[663] 4b0f7c65e2
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} baixa\n{STRVAR_1 13, 3, 0} de {STRVAR_1 1, 2, 0} selvagem!
+
+[664] 5e3de0cae9
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nbaixa {STRVAR_1 13, 3, 0} de {STRVAR_1 1, 2, 0} inimigo!
+
+[665] 5c547d48c6
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nbaixa {STRVAR_1 13, 3, 0} de {STRVAR_1 1, 2, 0}!
+
+[666] 6d07983884
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nselvagem baixa {STRVAR_1 13, 3, 0}\fde {STRVAR_1 1, 2, 0} selvagem!
+
+[667] e5b6408208
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nbaixa {STRVAR_1 13, 3, 0} de {STRVAR_1 1, 2, 0}!
+
+[668] a9064e1e13
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nbaixa {STRVAR_1 13, 3, 0} de {STRVAR_1 1, 2, 0} inimigo!
+
+[669] a301a1634c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede a perda de atributos!
+
+[670] e1cfd5bd04
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede a perda de atributos!
+
+[671] 210fb9a38e
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede a perda de atributos!
+
+[672] c5f7f5454c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nferiu {STRVAR_1 1, 2, 0}!
+
+[673] ea5c7f73fc
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nferiu {STRVAR_1 1, 2, 0} selvagem!
+
+[674] d6dcb14df0
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nferiu {STRVAR_1 1, 2, 0} inimigo!
+
+[675] 036c2ee6c3
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nferiu {STRVAR_1 1, 2, 0}!
+
+[676] a4348e8724
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nferiu {STRVAR_1 1, 2, 0} selvagem!
+
+[677] 9fbac86815
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nferiu {STRVAR_1 1, 2, 0}!
+
+[678] 1d73a97d54
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nferiu {STRVAR_1 1, 2, 0} inimigo!
+
+[679] 4eaf28cc1e
+{STRVAR_1 1, 0, 0} copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0}!
+
+[680] 2ff9186ded
+{STRVAR_1 1, 0, 0} copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0} selvagem!
+
+[681] c106fa863e
+{STRVAR_1 1, 0, 0} copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[682] 0ebfc02d1b
+{STRVAR_1 1, 0, 0} selvagem copiou\n{STRVAR_1 5, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[683] becd39141c
+{STRVAR_1 1, 0, 0} selvagem copiou\n{STRVAR_1 5, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[684] 953e1535f8
+{STRVAR_1 1, 0, 0} inimigo copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0}!
+
+[685] db27da6c2b
+{STRVAR_1 1, 0, 0} inimigo copiou {STRVAR_1 5, 2, 0}\nde {STRVAR_1 1, 1, 0} inimigo!
+
+[686] 53d482ca6d
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede queimaduras!
+
+[687] 84d29084ee
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede queimaduras!
+
+[688] 8b4dfdfbd7
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede queimaduras!
+
+[689] 26caed30e2
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nbloqueia {STRVAR_1 6, 2, 0}!
+
+[690] d0b334fb15
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nbloqueia {STRVAR_1 6, 2, 0}!
+
+[691] 8afb19a52c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nbloqueia {STRVAR_1 6, 2, 0}!
+
+[692] cb5ea19bbf
+{STRVAR_1 1, 0, 0} recuperou\num pouco de PS com {STRVAR_1 5, 1, 0}!
+
+[693] 50279fbf4a
+{STRVAR_1 1, 0, 0} selvagem recuperou\num pouco de PS com {STRVAR_1 5, 1, 0}!
+
+[694] df9022f084
+{STRVAR_1 1, 0, 0} inimigo recuperou\num pouco de PS com {STRVAR_1 5, 1, 0}!
+
+[695] 23d66675da
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\ncausou uma tempestade de areia!
+
+[696] c49ba6b5d3
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncausou uma tempestade de areia!
+
+[697] 9424531048
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncausou uma tempestade de areia!
+
+[698] 866981d850
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nintensificou o sol!
+
+[699] b763b0d4e4
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nintensificou o sol!
+
+[700] 4036594129
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nintensificou o sol!
+
+[701] 956ce7b15b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\ncausou uma chuva de granizo!
+
+[702] f45d883115
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncausou uma chuva de granizo!
+
+[703] 5b93642a2c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncausou uma chuva de granizo!
+
+[704] 399c03f991
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nimpede a perda de {STRVAR_1 13, 2, 0}!
+
+[705] 40a305a420
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nimpede a perda de {STRVAR_1 13, 2, 0}!
+
+[706] 8603218f1b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nimpede a perda de {STRVAR_1 13, 2, 0}!
+
+[707] 4fce49feee
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nencantou {STRVAR_1 1, 2, 0}!
+
+[708] 4cea332c20
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nencantou {STRVAR_1 1, 2, 0} selvagem!
+
+[709] 67f4b140fa
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nencantou {STRVAR_1 1, 2, 0} inimigo!
+
+[710] 02ea00b506
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nencantou {STRVAR_1 1, 2, 0}!
+
+[711] d6985bee8d
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nencantou {STRVAR_1 1, 2, 0} selvagem!
+
+[712] 2a4d0c76ed
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nencantou {STRVAR_1 1, 2, 0}!
+
+[713] e23e93493b
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nencantou {STRVAR_1 1, 2, 0} inimigo!
+
+[714] 08d7bbb309
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nanulou {STRVAR_1 6, 2, 0}!
+
+[715] 58e68e0cfa
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nanulou {STRVAR_1 6, 2, 0}!
+
+[716] d6d3237471
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nanulou {STRVAR_1 6, 2, 0}!
+
+[717] 658db585cd
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\ncurou {STRVAR_1 17, 2, 0}!
+
+[718] 7403147adb
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncurou {STRVAR_1 17, 2, 0}!
+
+[719] 6164fcadcb
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncurou {STRVAR_1 17, 2, 0}!
+
+[720] cafa34e421
+Sugou o lodo líquido!
+
+[721] fd7431bb0a
+{STRVAR_1 1, 0, 0} se\ntransformou!
+
+[722] 105c498304
+{STRVAR_1 1, 0, 0} selvagem se\ntransformou!
+
+[723] de3ccc57b0
+{STRVAR_1 1, 0, 0} inimigo se\ntransformou!
+
+[724] 595e0e3e17
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\natraiu o ataque!
+
+[725] 74af32bd82
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\natraiu o ataque!
+
+[726] c425201a6d
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\natraiu o ataque!
+
+[727] 6acdfe725c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nanulou {STRVAR_1 5, 3, 0} de\f{STRVAR_1 1, 2, 0}!
+
+[728] 10c57ecea6
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nanulou {STRVAR_1 5, 3, 0} de\f{STRVAR_1 1, 2, 0} selvagem!
+
+[729] deb50287f9
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nanulou {STRVAR_1 5, 3, 0} de\f{STRVAR_1 1, 2, 0} inimigo!
+
+[730] 03deadb1cf
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nanulou {STRVAR_1 5, 3, 0} de\f{STRVAR_1 1, 2, 0}!
+
+[731] 42332399c7
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nanulou {STRVAR_1 5, 3, 0} de\f{STRVAR_1 1, 2, 0} selvagem!
+
+[732] c535134048
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nanulou {STRVAR_1 5, 3, 0} de\f{STRVAR_1 1, 2, 0}!
+
+[733] a80fbefd5a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nanulou {STRVAR_1 5, 3, 0} de\f{STRVAR_1 1, 2, 0} inimigo!
+
+[734] c17dce1029
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nanulou o efeito!
+
+[735] db93c37c39
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nanulou o efeito!
+
+[736] 01253747d6
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nanulou o efeito!
+
+[737] 02aa65cbf9
+{STRVAR_1 1, 0, 0} não hesita\ngraças a {STRVAR_1 5, 1, 0}!
+
+[738] da335ebc02
+{STRVAR_1 1, 0, 0} selvagem não hesita\ngraças a {STRVAR_1 5, 1, 0}!
+
+[739] ca5904e422
+{STRVAR_1 1, 0, 0} inimigo não hesita\ngraças a {STRVAR_1 5, 1, 0}!
+
+[740] 475c79b0be
+{STRVAR_1 1, 0, 0} curou\n{STRVAR_1 17, 2, 0} com {STRVAR_1 5, 1, 0}!
+
+[741] c08718dd6f
+{STRVAR_1 1, 0, 0} selvagem curou\n{STRVAR_1 17, 2, 0} com {STRVAR_1 5, 1, 0}!
+
+[742] 85efdabb9c
+{STRVAR_1 1, 0, 0} inimigo curou\n{STRVAR_1 17, 2, 0} com {STRVAR_1 5, 1, 0}!
+
+[743] 6f4a23b495
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nnão afetou {STRVAR_1 1, 2, 0}!
+
+[744] 1e47db3b76
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nnão afetou {STRVAR_1 1, 2, 0} selvagem!
+
+[745] 0851c60eab
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nnão afetou {STRVAR_1 1, 2, 0} inimigo!
+
+[746] 1652897441
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nnão afetou {STRVAR_1 1, 2, 0}!
+
+[747] 8c0623b30c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nnão afetou {STRVAR_1 1, 2, 0} selvagem!
+
+[748] 12c26da37a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nnão afetou {STRVAR_1 1, 2, 0}!
+
+[749] fe9098536e
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nnão afetou {STRVAR_1 1, 2, 0} inimigo!
+
+[750] 492717cf31
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[751] cb9491f0ae
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nsubiu!
+
+[752] 8eec071ac0
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nsubiu!
+
+[753] 5c97f90bc9
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0}\nsubiu muito!
+
+[754] 38a66f66eb
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nsubiu muito!
+
+[755] 9e5f5de346
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nsubiu muito!
+
+[756] 7523ffc759
+Com {STRVAR_1 8, 1, 0}, {STRVAR_1 13, 2, 0}\nde {STRVAR_1 1, 0, 0} subiu!
+
+[757] a0ecb7cf14
+Com {STRVAR_1 8, 1, 0}, {STRVAR_1 13, 2, 0}\nde {STRVAR_1 1, 0, 0} selvagem subiu!
+
+[758] 81aa44fb84
+Com {STRVAR_1 8, 1, 0}, {STRVAR_1 13, 2, 0}\nde {STRVAR_1 1, 0, 0} inimigo subiu!
+
+[759] 6336c445ce
+Com {STRVAR_1 8, 1, 0}, {STRVAR_1 13, 2, 0}\nde {STRVAR_1 1, 0, 0} subiu muito!
+
+[760] 9c0e23adf8
+Com {STRVAR_1 8, 1, 0}, {STRVAR_1 13, 2, 0}\nde {STRVAR_1 1, 0, 0} selvagem subiu muito!
+
+[761] 42da2e4c7a
+Com {STRVAR_1 8, 1, 0}, {STRVAR_1 13, 2, 0}\nde {STRVAR_1 1, 0, 0} inimigo subiu muito!
+
+[762] 6b8325cd18
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0}\ncaiu!
+
+[763] 5803f4edf9
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncaiu!
+
+[764] 43e639f2ab
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncaiu!
+
+[765] 57effd1ce7
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0}\ncaiu muito!
+
+[766] 5092257e63
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncaiu muito!
+
+[767] 954d288ea6
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncaiu muito!
+
+[768] ae038d9a81
+Os atributos de {STRVAR_1 1, 0, 0}\nnão sobem mais!
+
+[769] 4f71c4f3c1
+Os atributos de {STRVAR_1 1, 0, 0} selvagem\nnão sobem mais!
+
+[770] 782264c741
+Os atributos de {STRVAR_1 1, 0, 0} inimigo\nnão sobem mais!
+
+[771] 5fc0e1c679
+Os atributos de {STRVAR_1 1, 0, 0}\nnão descem mais!
+
+[772] 3873fda770
+Os atributos de {STRVAR_1 1, 0, 0} selvagem\nnão descem mais!
+
+[773] fcc5d98233
+Os atributos de {STRVAR_1 1, 0, 0} inimigo\nnão descem mais!
+
+[774] d609cad97d
+Acerto crítico!
+
+[775] e2ae91ec7e
+Nocaute num golpe só!
+
+[776] 9aad003790
+1, 2 e… … … Puf!
+
+[777] f0fa6b85ed
+E…
+
+[779] 6412af8af0
+Não é muito efetivo…
+
+[780] e6c878f881
+É super efetivo!
+
+[781] dedc647981
+Você fugiu sem problemas!\r
+
+[782] 51cebf0f50
+{STRVAR_1 1, 0, 0} fugiu\nusando {STRVAR_1 8, 1, 0}!\r
+
+[783] 66ca8b2204
+{STRVAR_1 1, 0, 0} fugiu\ncom {STRVAR_1 5, 1, 0}!\r
+
+[784] f9f0c1f3a1
+{STRVAR_1 1, 0, 0} selvagem fugiu!
+
+[785] 3c4f89ad76
+Você derrotou\n{STRVAR_1 3, 0, 0}!
+
+[786] a7e21fc767
+Você derrotou {STRVAR_1 3, 0, 0}\ne {STRVAR_1 3, 1, 0}!
+
+[787] 6b05bd9f4b
+Você perdeu para\n{STRVAR_1 3, 0, 0}!
+
+[788] d96e3070f8
+Você perdeu para {STRVAR_1 3, 0, 0}\ne {STRVAR_1 3, 1, 0}!
+
+[789] 6826aa1bee
+Você empatou com\n{STRVAR_1 3, 0, 0}!
+
+[790] a1dece54ad
+Você empatou com\n{STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}!
+
+[791] 94feac238b
+{STRVAR_1 3, 0, 0} fugiu!
+
+[792] a9f253462e
+{STRVAR_1 3, 0, 0} e\n{STRVAR_1 3, 1, 0} fugiram!
+
+[793] fc7d8080ec
+Não! Não dá pra fugir de uma\nbatalha contra um Treinador!\r
+
+[794] 3a7c48901a
+Não dá pra fugir!\r
+
+[795] 8b5d051a0d
+Mas nada aconteceu!
+
+[796] b8956614ab
+Mas falhou!
+
+[797] fec0d70817
+Ele se feriu na\nconfusão!
+
+[798] 5f26e3567a
+O Ataque Espelhado falhou!
+
+[799] d16a89ddc1
+Começou a chover!
+
+[800] 949cc2c012
+Caiu um temporal!
+
+[801] fcdb36e86a
+A chuva continua.
+
+[802] 854ca879f4
+O temporal continua.
+
+[803] 52ea9a69be
+A chuva parou.
+
+[804] 098655b5a6
+Começou uma tempestade de areia!
+
+[805] 1c66643d10
+A tempestade de areia continua.
+
+[806] c9881214cf
+A tempestade de areia passou.
+
+[807] 6598979789
+O sol ficou forte!
+
+[808] 1f4d355df1
+O sol está forte.
+
+[809] 446428c044
+O sol enfraqueceu.
+
+[810] 23577a1179
+Começou a cair granizo!
+
+[811] eae52a0ff7
+O granizo continua.
+
+[812] 728cc70b5a
+O granizo parou.
+
+[813] edf1194896
+A neblina está densa…
+
+[814] 4877c38e9d
+Mas não tinha nada pra cuspir!
+
+[815] 48d635e3b6
+Mas não tinha nada pra engolir!
+
+[816] 357161cc84
+O vento virou uma\nonda de calor!
+
+[817] 6dd6d4aaa5
+Todas as mudanças de\natributo foram anuladas!
+
+[818] 31207acce7
+Moedas para todo lado!
+
+[819] 7d8948073e
+Está fraco demais para\ncriar um substituto!
+
+[820] cc15b8d3b2
+Os dois lados dividiram a dor!
+
+[821] 0799c19e70
+Um sino tocou!
+
+[822] 1ed503e8c5
+Todos que ouviram a canção vão\ndesmaiar em três turnos!
+
+[823] 54b38ed2ac
+Este golpe não tem mais PP!
+
+[824] 7d3969fe62
+Mas o golpe não tinha\nmais PP!
+
+[825] f04c3ee15c
+{STRVAR_1 1, 0, 0} ignorou as\nordens enquanto dormia!
+
+[826] 51090fd78d
+{STRVAR_1 1, 0, 0} ignorou as ordens!
+
+[827] 03d98fa7ac
+{STRVAR_1 1, 0, 0} tirou um cochilo!
+
+[828] 431e2d2c94
+{STRVAR_1 1, 0, 0} está\nde moleza!
+
+[829] 84194e0023
+{STRVAR_1 1, 0, 0} não obedece!
+
+[830] 7101ef251c
+{STRVAR_1 1, 0, 0} virou a cara!
+
+[831] 3bafc392d9
+{STRVAR_1 1, 0, 0} fingiu\nque não ouviu!
+
+[832] 431e2d2c94
+{STRVAR_1 1, 0, 0} está\nde moleza!
+
+[833] 26b9ca535e
+{STRVAR_1 1, 0, 0} selvagem está\nde moleza!
+
+[834] 9b264164dc
+{STRVAR_1 1, 0, 0} inimigo está\nde moleza!
+
+[835] c4188b5bd5
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0} vai\nmandar {STRVAR_1 1, 2, 0}.\fQuer trocar de Pokémon?{YESNO 0}
+
+[836] bf5ea3e425
+{STRVAR_1 1, 0, 0} aprendeu\n{STRVAR_1 6, 1, 0}!
+
+[837] f94bb64e24
+{STRVAR_1 1, 0, 0} selvagem aprendeu\n{STRVAR_1 6, 1, 0}!
+
+[838] 2d404822cb
+{STRVAR_1 1, 0, 0} inimigo aprendeu\n{STRVAR_1 6, 1, 0}!
+
+[839] fc701839e4
+Você derrotou\n{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}!
+
+[840] 393cc028c2
+{STRVAR_1 3, 0, 0} chegou mais perto\nde {STRVAR_1 1, 1, 0}!
+
+[841] f1396ef6ba
+{STRVAR_1 3, 0, 0} não pode chegar\nmais perto!
+
+[842] 2f2c9199bb
+{STRVAR_1 1, 0, 0} está\nde olho!
+
+[846] d614a1c694
+{STRVAR_1 3, 0, 0} jogou um Poffin\nem {STRVAR_1 1, 1, 0}!
+
+[847] 6c3a753ee6
+Locutor: Acabaram suas\nBolas Safári!\fFim de jogo!\r
+
+[848] 08ae23c966
+{STRVAR_1 3, 0, 0} jogou\numa Bola Safári!
+
+[849] 39b8767fec
+{STRVAR_1 0, 0, 0} está\nde olho!
+
+[850] 4ec0745322
+Locutor: Acabaram suas\nBolas Safári! Fim de jogo!
+
+[851] bd6369480b
+{STRVAR_1 3, 0, 0} jogou uma isca\npara {STRVAR_1 0, 1, 0}!
+
+[852] fbb20cb91b
+{STRVAR_1 0, 0, 0} está comendo!
+
+[853] 409e1c555d
+{STRVAR_1 0, 0, 0} está ocupado\ncomendo!
+
+[854] 9abdb3a672
+{STRVAR_1 3, 0, 0} jogou lama\nem {STRVAR_1 0, 1, 0}!
+
+[855] b0cf4d58b5
+{STRVAR_1 0, 0, 0} está bravo!
+
+[856] 5c85f867ef
+{STRVAR_1 0, 0, 0} está\nfurioso!
+
+[857] 46e4d7f980
+{STRVAR_1 3, 0, 0} usou\n{STRVAR_1 8, 1, 0}!
+
+[858] 989e4ac784
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\nusou {STRVAR_1 8, 2, 0}!
+
+[859] 451d2d7366
+O Treinador bloqueou a Bola!
+
+[860] ae3a08ed33
+Não roube Pokémon dos outros!
+
+[861] 98f0e65c15
+Ele desviou da Bola! Não dá\npra capturar esse Pokémon!
+
+[862] 1517541025
+Você errou o Pokémon!
+
+[863] b17e1198ab
+Ah, não!\nO Pokémon escapou!
+
+[864] 8150a1064b
+Aaah!\nParecia que tinha pegado!
+
+[865] d407020216
+Argh!\nFoi por pouco!
+
+[866] 5258c61fd4
+Droga!\nEstava quase!
+
+[867] 933985df6f
+{WAIT 3}Peguei!\n{STRVAR_1 1, 0, 0} foi capturado!{WAIT 2}\r
+
+[868] 19de04fa82
+Dar um apelido ao\n{STRVAR_1 1, 0, 0} capturado?{YESNO 0}
+
+[869] aba48befd7
+{STRVAR_1 1, 0, 0} foi enviado\npara o PC de alguém.
+
+[870] 08d43c5b42
+{STRVAR_1 1, 0, 0} foi enviado\npara o PC do Bill!
+
+[871] dec65c3569
+Os dados de {STRVAR_1 1, 0, 0} foram\nregistrados na Pokédex.\r
+
+[872] d518425808
+Está chovendo.
+
+[873] 415b203085
+Há uma tempestade de areia.
+
+[874] c832fdcf05
+Não há mais espaço no PC!\r
+
+[875] d7fb8a3619
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\ncurou a paralisia!
+
+[876] f9dd1ddd0b
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncurou a paralisia!
+
+[877] 971e57d799
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncurou a paralisia!
+
+[878] fb7b48f5dd
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\ncurou o envenenamento!
+
+[879] 090424422e
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncurou o envenenamento!
+
+[880] bdab7e3291
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncurou o envenenamento!
+
+[881] 27a2bae04d
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\ncurou a queimadura!
+
+[882] 10ee2fad61
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncurou a queimadura!
+
+[883] 400c28e877
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncurou a queimadura!
+
+[884] e9a3d7a1d2
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\ncurou o congelamento!
+
+[885] 635ca67969
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncurou o congelamento!
+
+[886] c415c16ca5
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncurou o congelamento!
+
+[887] 0a6bde4b4e
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\no acordou!
+
+[888] 1c370d130b
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\no acordou!
+
+[889] c5f74d7d09
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\no acordou!
+
+[890] c1f29972e7
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\ncurou a confusão!
+
+[891] b223e64fc1
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\ncurou a confusão!
+
+[892] 84b03cc9db
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\ncurou a confusão!
+
+[893] 2d51c68ec5
+{STRVAR_1 1, 0, 0} curou\n{STRVAR_1 17, 2, 0} com {STRVAR_1 8, 1, 0}!
+
+[894] d0c1f51416
+{STRVAR_1 1, 0, 0} selvagem curou\n{STRVAR_1 17, 2, 0} com {STRVAR_1 8, 1, 0}!
+
+[895] dfc9d27b3d
+{STRVAR_1 1, 0, 0} inimigo curou\n{STRVAR_1 17, 2, 0} com {STRVAR_1 8, 1, 0}!
+
+[896] 25dd523e89
+{STRVAR_1 1, 0, 0} voltou ao\nnormal com {STRVAR_1 8, 1, 0}!
+
+[897] 0cee584950
+{STRVAR_1 1, 0, 0} selvagem voltou ao\nnormal com {STRVAR_1 8, 1, 0}!
+
+[898] 36843cebc1
+{STRVAR_1 1, 0, 0} inimigo voltou ao\nnormal com {STRVAR_1 8, 1, 0}!
+
+[899] dd947e0549
+{STRVAR_1 1, 0, 0} recuperou\nsaúde com {STRVAR_1 8, 1, 0}!
+
+[900] 07d4f9601c
+{STRVAR_1 1, 0, 0} selvagem recuperou\nsaúde com {STRVAR_1 8, 1, 0}!
+
+[901] a8c739592f
+{STRVAR_1 1, 0, 0} inimigo recuperou\nsaúde com {STRVAR_1 8, 1, 0}!
+
+[902] 42f0720b65
+{STRVAR_1 1, 0, 0} recuperou PP\nde {STRVAR_1 6, 2, 0} com\f{STRVAR_1 8, 1, 0}!
+
+[903] 4bf6ce86ce
+{STRVAR_1 1, 0, 0} selvagem recuperou PP\nde {STRVAR_1 6, 2, 0} com\f{STRVAR_1 8, 1, 0}!
+
+[904] 52384a83f4
+{STRVAR_1 1, 0, 0} inimigo recuperou PP\nde {STRVAR_1 6, 2, 0} com\f{STRVAR_1 8, 1, 0}!
+
+[905] 0d1856839e
+{STRVAR_1 1, 0, 0} voltou ao\nnormal com {STRVAR_1 8, 1, 0}!
+
+[906] 3b4cc1d938
+{STRVAR_1 1, 0, 0} selvagem voltou ao\nnormal com {STRVAR_1 8, 1, 0}!
+
+[907] a128804d7e
+{STRVAR_1 1, 0, 0} inimigo voltou ao\nnormal com {STRVAR_1 8, 1, 0}!
+
+[908] 5d59fbce00
+{STRVAR_1 1, 0, 0} recuperou um\npouco de PS com {STRVAR_1 8, 1, 0}!
+
+[909] 1b9edc6b97
+{STRVAR_1 1, 0, 0} selvagem recuperou um\npouco de PS com {STRVAR_1 8, 1, 0}!
+
+[910] 8141a14e5b
+{STRVAR_1 1, 0, 0} inimigo recuperou um\npouco de PS com {STRVAR_1 8, 1, 0}!
+
+[911] 0c339ca89f
+{STRVAR_1 8, 0, 0} só deixa\nusar {STRVAR_1 6, 1, 0}!\r
+
+[912] abf99950e7
+{STRVAR_1 1, 0, 0} aguentou\nfirme com {STRVAR_1 8, 1, 0}!
+
+[913] 0e099f7ef3
+{STRVAR_1 1, 0, 0} selvagem aguentou\nfirme com {STRVAR_1 8, 1, 0}!
+
+[914] e871398c38
+{STRVAR_1 1, 0, 0} inimigo aguentou\nfirme com {STRVAR_1 8, 1, 0}!
+
+[915] e8fb9dc512
+O quê?\n{STRVAR_1 1, 0, 0} está evoluindo!
+
+[916] 85ba2ce36e
+O quê?\r
+
+[917] 499bf89df8
+{STRVAR_1 1, 0, 0} está evoluindo!
+
+[918] 49bea6c94d
+{WAIT 3}Parabéns! Seu {STRVAR_1 1, 0, 0}\nevoluiu para {STRVAR_1 1, 1, 0}!{WAIT 2}\r
+
+[919] 47a9ab50e5
+Hã? {STRVAR_1 1, 0, 0}\nparou de evoluir!\r
+
+[920] 50dc00e1f8
+… …?\r
+
+[921] 19104a2838
+O que {STRVAR_1 1, 0, 0} vai fazer?{YESNO 0}
+
+[922] d1571fa522
+O que {STRVAR_1 3, 0, 0} vai jogar?{YESNO 0}
+
+[923] 8c54252fe3
+Comunicando. Aguarde…
+
+[924] bc62a1966b largura=64 fonte=4
+LUTAR
+
+[925] 332c000cf7 largura=64 fonte=4
+BOLSA
+
+[926] 79892c9525 largura=64 fonte=4
+POKéMON
+
+[927] ad173e04d8 largura=64 fonte=4
+FUGIR
+
+[928] 1507c40f04 largura=64 fonte=4
+VOLTAR
+
+[929] 1507c40f04 largura=64 fonte=4
+VOLTAR
+
+[930] 1507c40f04 largura=64 fonte=4
+VOLTAR
+
+[931] 9f27bdbf8c largura=64 fonte=4
+BOLA
+
+[932] ce4fd4acc4 largura=64 fonte=4
+ISCA
+
+[933] e3cc6be79b largura=64 fonte=4
+LAMA
+
+[936] ad173e04d8 largura=64 fonte=4
+FUGIR
+
+[939] 567eecafcf
+Qual golpe vai\nser esquecido?
+
+[940] 5397e0583f largura=64 fonte=4
+Sim
+
+[941] 816c52fd2b largura=64 fonte=4
+Não
+
+[943] 9ce9da61a0
+Sair da batalha?{YESNO 0}
+
+[944] 0ae277548d largura=112
+{STRVAR_1 1, 0, 0} {COLOR 1}♂{COLOR 0}\nNv. {STRVAR_1 52, 1, 0}
+
+[945] 504fe44466 largura=112
+{STRVAR_1 1, 0, 0} {COLOR 2}♀{COLOR 0}\nNv. {STRVAR_1 52, 1, 0}
+
+[946] 2b94a08375 largura=112
+{STRVAR_1 1, 0, 0}\nNv. {STRVAR_1 52, 1, 0}
+
+[950] 6dfbed87fb largura=78
+BOLAS SAFÁRI
+
+[951] 6e1d67453b largura=78
+Restam: {STRVAR_1 51, 0, 0}
+
+[953] a567264047
+Você derrotou\n{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\fe {STRVAR_1 14, 2, 0} {STRVAR_1 3, 3, 0}!\r
+
+[955] 528c118f43
+Quer desistir da batalha\ne sair agora?{YESNO 0}
+
+[956] 99d6a516f4
+{STRVAR_1 3, 0, 0}\ndesistiu da batalha!
+
+[959] fa52e3dc33
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0} fugiu!
+
+[960] f95ed63332
+Você perdeu para\n{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}!
+
+[961] 515621e27d
+Você empatou com\n{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}!
+
+[965] 7ceab005c9
+{STRVAR_1 1, 0, 0} selvagem apareceu!\r
+
+[966] 7ceab005c9
+{STRVAR_1 1, 0, 0} selvagem apareceu!\r
+
+[967] e83531478a
+{STRVAR_1 1, 0, 0} e {STRVAR_1 1, 1, 0}\nselvagens apareceram!\r
+
+[968] d101a3015c
+{STRVAR_1 1, 0, 0} selvagem apareceu\nna árvore em que você passou mel!\r
+
+[969] 5fe3879c82
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\nquer batalhar!\r
+
+[970] 7f352e35a4
+{STRVAR_1 3, 0, 0}\nquer batalhar!\r
+
+[971] bda84c58c0
+{STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nquerem batalhar!\r
+
+[972] c468b14999
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\nmandou {STRVAR_1 1, 2, 0}!
+
+[973] fbecaa9966
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0} mandou\n{STRVAR_1 1, 2, 0} e {STRVAR_1 1, 3, 0}!
+
+[974] abada462a2
+{STRVAR_1 3, 0, 0} mandou\n{STRVAR_1 1, 1, 0}!
+
+[975] 4f8ee0a170
+{STRVAR_1 3, 0, 0} mandou\n{STRVAR_1 1, 1, 0} e {STRVAR_1 1, 2, 0}!
+
+[976] e779e19bc8
+{STRVAR_1 3, 0, 0} mandou {STRVAR_1 1, 1, 0}!\n{STRVAR_1 3, 2, 0} mandou {STRVAR_1 1, 3, 0}!
+
+[977] c74bafb318
+{STRVAR_1 3, 0, 0} mandou\n{STRVAR_1 1, 1, 0}!\fVai, {STRVAR_1 1, 2, 0}!
+
+[978] 4e64eb3f1d
+Vão, {STRVAR_1 1, 0, 0} e\n{STRVAR_1 1, 1, 0}!
+
+[979] dfa84220a1
+Vai, {STRVAR_1 1, 0, 0}!
+
+[980] 62ca17bc9d
+Manda ver, {STRVAR_1 1, 0, 0}!
+
+[981] e6347b8a7d
+Vamos nessa, {STRVAR_1 1, 0, 0}!
+
+[982] 56a3eedfaa
+O oponente está fraco!\nAcaba com ele, {STRVAR_1 1, 0, 0}!
+
+[983] a0b59d8dfc
+Falta pouco!\nAguenta firme, {STRVAR_1 1, 0, 0}!
+
+[984] 11405e3c2c
+{STRVAR_1 1, 0, 0}, troca!\nVolta!
+
+[985] 6c98a0b6c4
+{STRVAR_1 1, 0, 0}, volta!
+
+[986] a5e338dd86
+{STRVAR_1 1, 0, 0}, valeu!\nVolta!
+
+[987] ddd9077e3b
+{STRVAR_1 1, 0, 0}, já chega!\nVolta!
+
+[988] 6a15ab06f9
+{STRVAR_1 1, 0, 0}, mandou bem!\nVolta!
+
+[989] 0463d527ea
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\nrecolheu {STRVAR_1 1, 2, 0}!
+
+[990] 9a024b769f
+{STRVAR_1 3, 0, 0} recolheu\n{STRVAR_1 1, 1, 0}!
+
+[991] 9277f8d43f
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\nmandou {STRVAR_1 1, 2, 0}!\r{STRVAR_1 14, 3, 0} {STRVAR_1 3, 4, 0}\nmandou {STRVAR_1 1, 5, 0}!\r
+
+[992] d4414cefe2
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\ne {STRVAR_1 14, 2, 0} {STRVAR_1 3, 3, 0}\fquerem batalhar!\r
+
+[993] 697f32b7eb
+{STRVAR_1 14, 0, 0} {STRVAR_1 3, 1, 0}\nmandou {STRVAR_1 1, 2, 0}!\fVai, {STRVAR_1 1, 3, 0}!
+
+[994] 882421fb90
+O estoque de {STRVAR_1 1, 0, 0}\nperdeu o efeito!
+
+[995] c221336bc8
+O estoque de {STRVAR_1 1, 0, 0} selvagem\nperdeu o efeito!
+
+[996] 708d5d9534
+O estoque de {STRVAR_1 1, 0, 0} inimigo\nperdeu o efeito!
+
+[997] 11db59033f
+A gravidade aumentou!
+
+[998] 192c6f5639
+{STRVAR_1 1, 0, 0} não fica\nno ar por causa da gravidade!
+
+[999] 9d4231326b
+{STRVAR_1 1, 0, 0} selvagem não fica\nno ar por causa da gravidade!
+
+[1000] 1a531d6bd2
+{STRVAR_1 1, 0, 0} inimigo não fica\nno ar por causa da gravidade!
+
+[1001] c5aa598dca
+{STRVAR_1 1, 0, 0} não pode usar\n{STRVAR_1 6, 1, 0} com tanta gravidade!
+
+[1002] 55815a0af0
+{STRVAR_1 1, 0, 0} selvagem não pode usar\n{STRVAR_1 6, 1, 0} com tanta gravidade!
+
+[1003] 5eadc47e79
+{STRVAR_1 1, 0, 0} inimigo não pode usar\n{STRVAR_1 6, 1, 0} com tanta gravidade!\r
+
+[1004] 43f60835d6
+A gravidade voltou ao normal!
+
+[1005] ec69fdb666
+O desejo de cura se realizou!
+
+[1006] d556c11b03
+Ele se cobriu com o luar\nmístico!
+
+[1007] 5b6113d0b3
+Um vento de cauda soprou!
+
+[1008] 5a7e82d0e5
+O vento de cauda parou!
+
+[1009] 37372f3175
+{STRVAR_1 1, 0, 0} trocou\nseu Ataque com sua Defesa!
+
+[1010] e1ac77a4bb
+{STRVAR_1 1, 0, 0} selvagem trocou\nseu Ataque com sua Defesa!
+
+[1011] 53529767ab
+{STRVAR_1 1, 0, 0} inimigo trocou\nseu Ataque com sua Defesa!
+
+[1012] ec9a559b1a
+A Habilidade de {STRVAR_1 1, 0, 0}\nfoi anulada!
+
+[1013] 9495955020
+A Habilidade de {STRVAR_1 1, 0, 0} selvagem\nfoi anulada!
+
+[1014] 63896864ba
+A Habilidade de {STRVAR_1 1, 0, 0} inimigo\nfoi anulada!
+
+[1015] 3b2406fa81
+{STRVAR_1 1, 0, 0} trocou com\no alvo as mudanças de Ataque\fe Ataque Especial!
+
+[1016] 53a96e8073
+{STRVAR_1 1, 0, 0} selvagem trocou com\no alvo as mudanças de Ataque\fe Ataque Especial!
+
+[1017] 13fbed0da0
+{STRVAR_1 1, 0, 0} inimigo trocou com\no alvo as mudanças de Ataque\fe Ataque Especial!
+
+[1018] dc66be6675
+{STRVAR_1 1, 0, 0} trocou com\no alvo as mudanças de Defesa\fe Defesa Especial!
+
+[1019] 22d17ffb2f
+{STRVAR_1 1, 0, 0} selvagem trocou com\no alvo as mudanças de Defesa\fe Defesa Especial!
+
+[1020] 2b901313fe
+{STRVAR_1 1, 0, 0} inimigo trocou com\no alvo as mudanças de Defesa\fe Defesa Especial!
+
+[1021] e9cd3674a0
+{STRVAR_1 1, 0, 0} adquiriu\n{STRVAR_1 5, 1, 0}!
+
+[1022] ab7ca4b7e0
+{STRVAR_1 1, 0, 0} selvagem adquiriu\n{STRVAR_1 5, 1, 0}!
+
+[1023] e9fb76adaf
+{STRVAR_1 1, 0, 0} inimigo adquiriu\n{STRVAR_1 5, 1, 0}!
+
+[1024] 0e6888e481
+{STRVAR_1 1, 0, 0} trocou com\no alvo as mudanças de atributos!
+
+[1025] dcef5e7fde
+{STRVAR_1 1, 0, 0} selvagem trocou com\no alvo as mudanças de atributos!
+
+[1026] 3ac77f70f6
+{STRVAR_1 1, 0, 0} inimigo trocou com\no alvo as mudanças de atributos!
+
+[1027] 7847c3d35a
+{STRVAR_1 1, 0, 0} se\ncobriu com um véu de água!
+
+[1028] 21f6313061
+{STRVAR_1 1, 0, 0} selvagem se\ncobriu com um véu de água!
+
+[1029] 2f6d9c2a68
+{STRVAR_1 1, 0, 0} inimigo se\ncobriu com um véu de água!
+
+[1030] ceb153d2bd
+{STRVAR_1 6, 1, 0} recuperou\nos PS de {STRVAR_1 1, 0, 0}!
+
+[1031] 94a23f49e4
+{STRVAR_1 6, 1, 0} recuperou\nos PS de {STRVAR_1 1, 0, 0} selvagem!
+
+[1032] 31ae3d4d0c
+{STRVAR_1 6, 1, 0} recuperou\nos PS de {STRVAR_1 1, 0, 0} inimigo!
+
+[1033] 60cdf34c67
+{STRVAR_1 1, 0, 0} levitou\ncom o eletromagnetismo!
+
+[1034] 95bd393174
+{STRVAR_1 1, 0, 0} selvagem levitou\ncom o eletromagnetismo!
+
+[1035] 839b31cd96
+{STRVAR_1 1, 0, 0} inimigo levitou\ncom o eletromagnetismo!
+
+[1036] 5f3f4a3d89
+{STRVAR_1 1, 0, 0} se livra de golpes\nTerrestres com {STRVAR_1 6, 1, 0}!
+
+[1037] 0fdd8e6893
+{STRVAR_1 1, 0, 0} selvagem se livra de golpes\nTerrestres com {STRVAR_1 6, 1, 0}!
+
+[1038] 596866e225
+{STRVAR_1 1, 0, 0} inimigo se livra de golpes\nTerrestres com {STRVAR_1 6, 1, 0}!
+
+[1039] 679e4b53ed
+O eletromagnetismo de\n{STRVAR_1 1, 0, 0} acabou!
+
+[1040] 9898576b7b
+O eletromagnetismo de\n{STRVAR_1 1, 0, 0} selvagem acabou!
+
+[1041] 628647f65a
+O eletromagnetismo de\n{STRVAR_1 1, 0, 0} inimigo acabou!
+
+[1042] fc06e8fdd1
+{STRVAR_1 1, 0, 0} varreu\n{STRVAR_1 6, 1, 0}!
+
+[1043] 487ba46900
+{STRVAR_1 1, 0, 0} selvagem varreu\n{STRVAR_1 6, 1, 0}!
+
+[1044] 566887fdf0
+{STRVAR_1 1, 0, 0} inimigo varreu\n{STRVAR_1 6, 1, 0}!
+
+[1045] 3b742dfac7
+{STRVAR_1 1, 0, 0} varreu\na neblina com {STRVAR_1 6, 1, 0}!
+
+[1046] 72073643ad
+{STRVAR_1 1, 0, 0} selvagem varreu\na neblina com {STRVAR_1 6, 1, 0}!
+
+[1047] 39c9dd1078
+{STRVAR_1 1, 0, 0} inimigo varreu\na neblina com {STRVAR_1 6, 1, 0}!
+
+[1048] 4beca8f11f
+{STRVAR_1 1, 0, 0} caiu\nna finta!
+
+[1049] 849384940b
+{STRVAR_1 1, 0, 0} selvagem caiu\nna finta!
+
+[1050] cf9a9fcb76
+{STRVAR_1 1, 0, 0} inimigo caiu\nna finta!
+
+[1051] f009885150
+{STRVAR_1 1, 0, 0} foi\nimpedido de se curar!
+
+[1052] 93952e2ca6
+{STRVAR_1 1, 0, 0} selvagem foi\nimpedido de se curar!
+
+[1053] 962a864246
+{STRVAR_1 1, 0, 0} inimigo foi\nimpedido de se curar!
+
+[1054] c28e93c8f6
+{STRVAR_1 1, 0, 0} não pode se\ncurar por causa de {STRVAR_1 6, 1, 0}!
+
+[1055] 7299745829
+{STRVAR_1 1, 0, 0} selvagem não pode se\ncurar por causa de {STRVAR_1 6, 1, 0}!
+
+[1056] 6c01726b12
+{STRVAR_1 1, 0, 0} inimigo não pode se\ncurar por causa de {STRVAR_1 6, 1, 0}!
+
+[1057] 7996e5dd4d
+{STRVAR_1 1, 0, 0} não pode usar\n{STRVAR_1 6, 2, 0} por causa de\f{STRVAR_1 6, 1, 0}!\r
+
+[1058] ffece4316d
+{STRVAR_1 1, 0, 0} selvagem não pode usar\n{STRVAR_1 6, 2, 0} por causa de\f{STRVAR_1 6, 1, 0}!\r
+
+[1059] 29fefb5f6c
+{STRVAR_1 1, 0, 0} inimigo não pode usar\n{STRVAR_1 6, 2, 0} por causa de\f{STRVAR_1 6, 1, 0}!\r
+
+[1060] e361df9b94
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0}\nacabou!
+
+[1061] c678b11b17
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nacabou!
+
+[1062] 2a732594e4
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nacabou!
+
+[1063] 3a03a9e1a8
+Espinhos tóxicos se espalharam\npelo chão da sua equipe!
+
+[1064] 7f8c53dfdf
+Espinhos tóxicos se espalharam\npelo chão da equipe inimiga!
+
+[1065] bdf8a97552
+Os espinhos tóxicos sumiram\ndo chão da sua equipe!
+
+[1066] 2f7f2de48b
+Os espinhos tóxicos sumiram\ndo chão da equipe inimiga!
+
+[1067] a9d693921f
+{STRVAR_1 1, 0, 0} voltou\npara {STRVAR_1 3, 1, 0}!
+
+[1068] 69304458dd
+{STRVAR_1 1, 0, 0} selvagem voltou\npara {STRVAR_1 3, 1, 0}!
+
+[1069] 4b277e5634
+{STRVAR_1 1, 0, 0} inimigo voltou\npara {STRVAR_1 3, 1, 0}!
+
+[1070] 177c21626c
+{STRVAR_1 1, 0, 0} distorceu\nas dimensões!
+
+[1071] bc741dd398
+{STRVAR_1 1, 0, 0} selvagem distorceu\nas dimensões!
+
+[1072] fe2b0d78de
+{STRVAR_1 1, 0, 0} inimigo distorceu\nas dimensões!
+
+[1073] 3aa6046873
+{STRVAR_1 1, 0, 0} desfez\na distorção das dimensões!
+
+[1074] 0cdc2dbe4f
+{STRVAR_1 1, 0, 0} selvagem desfez\na distorção das dimensões!
+
+[1075] 1cc78d982c
+{STRVAR_1 1, 0, 0} inimigo desfez\na distorção das dimensões!
+
+[1076] b2deda8089
+As dimensões distorcidas voltaram\nao normal!
+
+[1077] 197521bbfa
+Pedras pontudas flutuam ao\nredor da sua equipe!
+
+[1078] 946e0fc2d1
+Pedras pontudas flutuam ao\nredor da equipe inimiga!
+
+[1079] 716a3d302a
+Pedras pontudas acertaram\n{STRVAR_1 1, 0, 0}!
+
+[1080] 41bdbfe295
+Pedras pontudas acertaram\n{STRVAR_1 1, 0, 0} selvagem!
+
+[1081] 9bb55e8fda
+Pedras pontudas acertaram\n{STRVAR_1 1, 0, 0} inimigo!
+
+[1082] af7f0686dc
+{STRVAR_1 1, 0, 0} sumiu\nnum instante!
+
+[1083] 82b2983eb4
+{STRVAR_1 1, 0, 0} selvagem sumiu\nnum instante!
+
+[1084] 842f3fa7f5
+{STRVAR_1 1, 0, 0} inimigo sumiu\nnum instante!
+
+[1085] 50c651c76f
+O Cântico da Sorte da sua\nequipe acabou!
+
+[1086] f1d8f3fd68
+O Cântico da Sorte da equipe\ninimiga acabou!
+
+[1087] 89333b4e2b
+{STRVAR_1 1, 0, 0} tem\n{STRVAR_1 5, 1, 0}!
+
+[1088] ea78462704
+{STRVAR_1 1, 0, 0} selvagem tem\n{STRVAR_1 5, 1, 0}!
+
+[1089] 314a87dee7
+{STRVAR_1 1, 0, 0} inimigo tem\n{STRVAR_1 5, 1, 0}!
+
+[1090] 8b10c896f8
+{STRVAR_1 1, 0, 0} se feriu\ncom {STRVAR_1 5, 1, 0}!
+
+[1091] a4bbf97a56
+{STRVAR_1 1, 0, 0} selvagem se feriu\ncom {STRVAR_1 5, 1, 0}!
+
+[1092] 9d78080347
+{STRVAR_1 1, 0, 0} inimigo se feriu\ncom {STRVAR_1 5, 1, 0}!
+
+[1093] 5a1f238a6f
+{STRVAR_1 1, 0, 0} maximizou\n{STRVAR_1 13, 2, 0} com {STRVAR_1 5, 1, 0}!
+
+[1094] c067d5493d
+{STRVAR_1 1, 0, 0} selvagem maximizou\n{STRVAR_1 13, 2, 0} com {STRVAR_1 5, 1, 0}!
+
+[1095] f5b2c8cd32
+{STRVAR_1 1, 0, 0} inimigo maximizou\n{STRVAR_1 13, 2, 0} com {STRVAR_1 5, 1, 0}!
+
+[1096] 1fa59da486
+{STRVAR_1 1, 0, 0} perdeu PS\npor causa de {STRVAR_1 5, 1, 0}!
+
+[1097] 09ed0ec052
+{STRVAR_1 1, 0, 0} selvagem perdeu PS\npor causa de {STRVAR_1 5, 1, 0}!
+
+[1098] 20e0a52117
+{STRVAR_1 1, 0, 0} inimigo perdeu PS\npor causa de {STRVAR_1 5, 1, 0}!
+
+[1099] 89dc5c64a9
+{STRVAR_1 1, 2, 0} se feriu com\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}!
+
+[1100] bf1e525dad
+{STRVAR_1 1, 2, 0} selvagem se feriu com\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}!
+
+[1101] 7fe6dc691b
+{STRVAR_1 1, 2, 0} inimigo se feriu com\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}!
+
+[1102] 927de00850
+{STRVAR_1 1, 2, 0} se feriu com\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem!
+
+[1103] a5677f4d9f
+{STRVAR_1 1, 2, 0} selvagem se feriu com\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem!
+
+[1104] 5d6bd7718a
+{STRVAR_1 1, 2, 0} se feriu com\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo!
+
+[1105] c9853a3ffe
+{STRVAR_1 1, 2, 0} inimigo se feriu com\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo!
+
+[1106] cd8b5f1861
+{STRVAR_1 5, 0, 0} de {STRVAR_1 1, 1, 0}\no fez tremer!
+
+[1107] 3e8b0ffb2e
+{STRVAR_1 5, 0, 0} de {STRVAR_1 1, 1, 0} selvagem\no fez tremer!
+
+[1108] bc82fe22d4
+{STRVAR_1 5, 0, 0} de {STRVAR_1 1, 1, 0} inimigo\no fez tremer!
+
+[1109] f9ce22026c
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\no alertou sobre {STRVAR_1 6, 2, 0}!
+
+[1110] 70404c6a33
+Profecia de {STRVAR_1 1, 0, 0} selvagem\no alertou sobre {STRVAR_1 6, 2, 0}!
+
+[1111] ba84f4ae8e
+Profecia de {STRVAR_1 1, 0, 0} inimigo\no alertou sobre {STRVAR_1 6, 2, 0}!
+
+[1112] 0a4549b9c1
+{STRVAR_1 1, 0, 0} não engrena\npor causa de {STRVAR_1 5, 1, 0}!
+
+[1113] be29c63f6b
+{STRVAR_1 1, 0, 0} selvagem não engrena\npor causa de {STRVAR_1 5, 1, 0}!
+
+[1114] fdf8e031fc
+{STRVAR_1 1, 0, 0} inimigo não engrena\npor causa de {STRVAR_1 5, 1, 0}!
+
+[1115] 525c985c31
+{STRVAR_1 1, 0, 0}\nfinalmente engrenou!
+
+[1116] 3a38392472
+{STRVAR_1 1, 0, 0} selvagem\nfinalmente engrenou!
+
+[1117] f689c05626
+{STRVAR_1 1, 0, 0} inimigo\nfinalmente engrenou!
+
+[1118] 2fc99cc57a
+{STRVAR_1 1, 0, 0} revistou o\noponente e achou {STRVAR_1 8, 1, 0}!
+
+[1119] 561ab5a194
+{STRVAR_1 1, 0, 0} selvagem revistou o\noponente e achou {STRVAR_1 8, 1, 0}!
+
+[1120] a823549657
+{STRVAR_1 1, 0, 0} inimigo revistou o\noponente e achou {STRVAR_1 8, 1, 0}!
+
+[1121] 2f54f0724a
+{STRVAR_1 1, 2, 0} é atormentado por\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}!
+
+[1122] dcf09f367a
+{STRVAR_1 1, 2, 0} selvagem é atormentado por\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}!
+
+[1123] 5fec6ad028
+{STRVAR_1 1, 2, 0} inimigo é atormentado por\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}!
+
+[1124] bbe902722c
+{STRVAR_1 1, 2, 0} é atormentado por\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem!
+
+[1125] 7f878a5e2e
+{STRVAR_1 1, 2, 0} selvagem é atormentado por\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem!
+
+[1126] 1c43ebe14e
+{STRVAR_1 1, 2, 0} é atormentado por\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo!
+
+[1127] 254d2bf674
+{STRVAR_1 1, 2, 0} inimigo é atormentado por\n{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo!
+
+[1128] 0416db6bbc
+{STRVAR_1 1, 0, 0} maximizou\n{STRVAR_1 13, 2, 0} com {STRVAR_1 8, 1, 0}!
+
+[1129] 4fc68365c4
+{STRVAR_1 1, 0, 0} selvagem maximizou\n{STRVAR_1 13, 2, 0} com {STRVAR_1 8, 1, 0}!
+
+[1130] 712421e47f
+{STRVAR_1 1, 0, 0} inimigo maximizou\n{STRVAR_1 13, 2, 0} com {STRVAR_1 8, 1, 0}!
+
+[1131] 3857890876
+{STRVAR_1 8, 0, 0} enfraqueceu\n{STRVAR_1 6, 1, 0}!
+
+[1132] 28d4ab989b
+{STRVAR_1 1, 0, 0} se feriu\ncom {STRVAR_1 8, 1, 0}!
+
+[1133] c13a9a5766
+{STRVAR_1 1, 0, 0} selvagem se feriu\ncom {STRVAR_1 8, 1, 0}!
+
+[1134] 52867202cc
+{STRVAR_1 1, 0, 0} inimigo se feriu\ncom {STRVAR_1 8, 1, 0}!
+
+[1135] 202ebb1e09
+{STRVAR_1 1, 0, 0} não\npode mais usar itens!
+
+[1136] 13ee316360
+{STRVAR_1 1, 0, 0} selvagem não\npode mais usar itens!
+
+[1137] 3c28974368
+{STRVAR_1 1, 0, 0} inimigo não\npode mais usar itens!
+
+[1138] c035e5ca17
+{STRVAR_1 1, 0, 0} pode\nusar itens de novo!
+
+[1139] 6aad1731ee
+{STRVAR_1 1, 0, 0} selvagem pode\nusar itens de novo!
+
+[1140] 5113cb81c5
+{STRVAR_1 1, 0, 0} inimigo pode\nusar itens de novo!
+
+[1141] 9687de2a66
+{STRVAR_1 1, 0, 0} roubou e comeu\n{STRVAR_1 8, 1, 0} do oponente!
+
+[1142] 5cce07ceba
+{STRVAR_1 1, 0, 0} selvagem roubou e comeu\n{STRVAR_1 8, 1, 0} do oponente!
+
+[1143] de98ec5f3c
+{STRVAR_1 1, 0, 0} inimigo roubou e comeu\n{STRVAR_1 8, 1, 0} do oponente!
+
+[1144] 819d14297f
+{STRVAR_1 1, 0, 0} arremessou\n{STRVAR_1 8, 1, 0}!
+
+[1145] d7099fde7c
+{STRVAR_1 1, 0, 0} selvagem arremessou\n{STRVAR_1 8, 1, 0}!
+
+[1146] bf7f1734fb
+{STRVAR_1 1, 0, 0} inimigo arremessou\n{STRVAR_1 8, 1, 0}!
+
+[1147] 28f98f2d4a
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0}\nanulou {STRVAR_1 8, 2, 0}!
+
+[1148] 7a7e97e5c0
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nanulou {STRVAR_1 8, 2, 0}!
+
+[1149] 2082812a9f
+{STRVAR_1 5, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nanulou {STRVAR_1 8, 2, 0}!
+
+[1150] 045145235d
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\nencantou {STRVAR_1 1, 2, 0}!
+
+[1151] 8d2f692533
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\nencantou {STRVAR_1 1, 2, 0} selvagem!
+
+[1152] 4addd71044
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\nencantou {STRVAR_1 1, 2, 0} inimigo!
+
+[1153] 6c00aef31e
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nencantou {STRVAR_1 1, 2, 0}!
+
+[1154] 837fb343fa
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nencantou {STRVAR_1 1, 2, 0} selvagem!
+
+[1155] a4d1e04b78
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nencantou {STRVAR_1 1, 2, 0}!
+
+[1156] c88041cb3f
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nencantou {STRVAR_1 1, 2, 0} inimigo!
+
+[1157] cb02ac063b
+{STRVAR_1 1, 0, 0} usou {STRVAR_1 8, 1, 0}\ne aumentou a precisão do\fpróximo golpe!
+
+[1158] 233582fd2d
+{STRVAR_1 1, 0, 0} selvagem usou\n{STRVAR_1 8, 1, 0} e aumentou a\fprecisão do próximo golpe!
+
+[1159] 899ccbdeb3
+{STRVAR_1 1, 0, 0} inimigo usou {STRVAR_1 8, 1, 0}\ne aumentou a precisão do\fpróximo golpe!
+
+[1160] cf60902b67
+{STRVAR_1 1, 0, 0} se feriu com\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[1161] bf9e411893
+{STRVAR_1 1, 0, 0} se feriu com\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[1162] 9274e97105
+{STRVAR_1 1, 0, 0} se feriu com\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} inimigo!
+
+[1163] 55dfdf48c5
+{STRVAR_1 1, 0, 0} selvagem se feriu com\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[1164] 8991aaa2fc
+{STRVAR_1 1, 0, 0} selvagem se feriu com\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} selvagem!
+
+[1165] 4a48ba555f
+{STRVAR_1 1, 0, 0} inimigo se feriu com\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0}!
+
+[1166] 778c111922
+{STRVAR_1 1, 0, 0} inimigo se feriu com\n{STRVAR_1 8, 2, 0} de {STRVAR_1 1, 1, 0} inimigo!
+
+[1167] 79323edfac
+Uau!\n{STRVAR_1 1, 0, 0} selvagem veio com tudo!
+
+[1168] 5ad9bade56
+{STRVAR_1 1, 0, 0} foi gravemente\nenvenenado por {STRVAR_1 8, 1, 0}!
+
+[1169] d9f0604f40
+{STRVAR_1 1, 0, 0} selvagem foi gravemente\nenvenenado por {STRVAR_1 8, 1, 0}!
+
+[1170] c10edbb001
+{STRVAR_1 1, 0, 0} inimigo foi gravemente\nenvenenado por {STRVAR_1 8, 1, 0}!
+
+[1171] 8032c812e1
+{STRVAR_1 1, 0, 0} se queimou\ncom {STRVAR_1 8, 1, 0}!
+
+[1172] 9b09592423
+{STRVAR_1 1, 0, 0} selvagem se queimou\ncom {STRVAR_1 8, 1, 0}!
+
+[1173] 2ed22e97dc
+{STRVAR_1 1, 0, 0} inimigo se queimou\ncom {STRVAR_1 8, 1, 0}!
+
+[1174] 7d00b8cf77
+{STRVAR_1 1, 0, 0} foi enviado para\n{STRVAR_1 11, 1, 0} no PC de alguém!
+
+[1175] c65716cbff
+{STRVAR_1 1, 0, 0} foi enviado para\n{STRVAR_1 11, 1, 0} no PC do Bill!
+
+[1176] 07a7d31ced
+{STRVAR_1 11, 1, 0} no PC de alguém está\nsem espaço.\r{STRVAR_1 1, 0, 0} foi enviado para\n{STRVAR_1 11, 2, 0}!
+
+[1177] d28d59067e
+{STRVAR_1 11, 1, 0} no PC do Bill está\nsem espaço.\r{STRVAR_1 1, 0, 0} foi enviado para\n{STRVAR_1 11, 2, 0}!
+
+[1178] 8cec41d8fd
+{STRVAR_1 1, 0, 0} quer aprender\n{STRVAR_1 6, 1, 0}\r
+
+[1179] a4bd76759e
+Mas {STRVAR_1 1, 0, 0} não pode saber\nmais de quatro golpes.\r
+
+[1180] 78ba9f085f
+Fazer com que esqueça\noutro golpe?{YESNO 0}
+
+[1181] 06744b370d largura=200 fonte=4
+{ALN_CENTER}Esquecer um golpe!
+
+[1182] 790bb8bddd largura=200 fonte=4
+{ALN_CENTER}Manter os golpes!
+
+[1183] 96b89c568a
+Qual golpe vai\nser esquecido?{YESNO 0}
+
+[1184] ea010233e5
+Bem, então…\r
+
+[1185] 5338832472
+Este Pokémon deve desistir de\naprender o novo golpe?{YESNO 0}
+
+[1186] 3c3dc8a049 largura=200 fonte=4
+{ALN_CENTER}Desistir de {STRVAR_1 6, 0, 0}!
+
+[1187] db67ce70b1 largura=200 fonte=4
+{ALN_CENTER}Não desistir de {STRVAR_1 6, 0, 0}!
+
+[1188] 1b86d4767a
+{STRVAR_1 1, 0, 0} não aprendeu\n{STRVAR_1 6, 1, 0}\r
+
+[1189] 4797a47da5
+1, {PAUSE 20}2 e{PAUSE 20}… {PAUSE 20}… {PAUSE 20}{WAIT 4}Puf!\r
+
+[1190] 89b3b4f165
+{STRVAR_1 1, 0, 0} esqueceu\n{STRVAR_1 6, 1, 0}\r
+
+[1191] d4c39dc2a6
+E…\r
+
+[1192] cfab361306
+{STRVAR_1 1, 0, 0} aprendeu\n{STRVAR_1 6, 1, 0}!{WAIT 5}{WAIT 2}\r
+
+[1193] 4ddce488a5
+{STRVAR_1 1, 0, 0} quer aprender\n{STRVAR_1 6, 1, 0}\r
+
+[1194] 83215c9cc0
+Mas {STRVAR_1 1, 0, 0} já\nsabe quatro golpes.\r
+
+[1195] ea49f34bb0
+Esquecer um golpe? {YESNO 0}
+
+[1196] e6c9b04303
+Qual golpe vai ser esquecido?\r
+
+[1197] 02ea99d066
+Desistir de ensinar\n{STRVAR_1 6, 0, 0}? {YESNO 0}
+
+[1198] 6f4ed5999c
+{STRVAR_1 1, 0, 0} não aprendeu\n{STRVAR_1 6, 1, 0}\r
+
+[1199] 4797a47da5
+1, {PAUSE 20}2 e{PAUSE 20}… {PAUSE 20}… {PAUSE 20}{WAIT 4}Puf!\r
+
+[1200] 89b3b4f165
+{STRVAR_1 1, 0, 0} esqueceu\n{STRVAR_1 6, 1, 0}\r
+
+[1201] d4c39dc2a6
+E…\r
+
+[1202] cfab361306
+{STRVAR_1 1, 0, 0} aprendeu\n{STRVAR_1 6, 1, 0}!{WAIT 5}{WAIT 2}\r
+
+[1203] d78bd40667
+{STRVAR_1 13, 1, 0} de {STRVAR_1 1, 0, 0}\nsubiu!
+
+[1204] 253cddca26
+Sua equipe ficou envolta em\numa névoa branca!
+
+[1205] 8340b694a0
+{STRVAR_1 1, 0, 0} está\npegando fogo!
+
+[1206] 9df6859882
+Você usou {STRVAR_1 8, 0, 0}!
+
+[1207] ec1a4db539
+{STRVAR_1 1, 0, 0} se curou do\nenvenenamento.
+
+[1208] 54d5259ea7
+{STRVAR_1 1, 0, 0} se curou da\nparalisia.
+
+[1209] cf29cf86f1
+{STRVAR_1 1, 0, 0} se curou da\nqueimadura.
+
+[1210] 5178777448
+{STRVAR_1 1, 0, 0} acordou.
+
+[1211] 5903957fb7
+{STRVAR_1 1, 0, 0} descongelou.
+
+[1212] a36df7f786
+{STRVAR_1 1, 0, 0} saiu da\nconfusão.
+
+[1213] 62f5dc4a87
+{STRVAR_1 1, 0, 0} se curou da\npaixão.
+
+[1214] b013ef5e53
+{STRVAR_1 1, 0, 0} recuperou\n{STRVAR_1 52, 1, 0} PS.
+
+[1215] f775d980e8 largura=200 fonte=4
+Trocar de Pokémon
+
+[1216] d3631748a3 largura=200 fonte=4
+Continuar a batalha
+
+[1217] 606f0be8d9 largura=200 fonte=4
+Usar outro Pokémon
+
+[1218] 195fe3c8b3 largura=200 fonte=4
+Fugir
+
+[1219] 82ff7ffa79
+Uau! {STRVAR_1 1, 1, 0} de {STRVAR_1 3, 0, 0}\nestá chegando perto!\r
+
+[1220] 54d181ae7f largura=78
+BOLAS DO PARK
+
+[1221] 6e1d67453b largura=78
+Restam: {STRVAR_1 51, 0, 0}
+
+[1222] 54f5f4de01
+O que {STRVAR_1 3, 0, 0} vai fazer?{YESNO 0}
+
+[1223] 9f27bdbf8c largura=64 fonte=4
+BOLA
+
+[1224] ad173e04d8 largura=64 fonte=4
+FUGIR
+
+[1225] 6c98a0b6c4
+{STRVAR_1 1, 0, 0}, volta!
+
+[1226] 5089868da0
+Isso! Baixei os PS dele!\nHora de jogar uma Poké Bola!{YESNO 0}
+
+[1227] 441f869686
+Certo! Os PS dele baixaram!\nÉ hora da Poké Bola!{YESNO 0}
+
+[1228] 7be5a3db90
+{STRVAR_1 3, 0, 0} usou\numa Poké Bola!
+
+[1229] caa5a1f270
+{STRVAR_1 1, 0, 0} se curou\nda condição de status!
+
+[1230] dbd56755b3
+O vento de cauda sopra a favor\nda sua equipe!
+
+[1231] a0769f4d40
+O vento de cauda sopra a favor\nda equipe inimiga!
+
+[1232] 762ef4872d
+O vento de cauda da sua equipe\nparou!
+
+[1233] 386d8ab0aa
+O vento de cauda da equipe\ninimiga parou!
+
+[1234] e8345a1a1b
+Mas não havia alvo…
+
+[1235] ba43caa761
+Não afetou\n{STRVAR_1 1, 0, 0}!
+
+[1236] 274d4abb76
+Não afetou\n{STRVAR_1 1, 0, 0} selvagem!
+
+[1237] 2b5ba9f215
+Não afetou\n{STRVAR_1 1, 0, 0} inimigo!
+
+[1238] 753b80cb21
+{STRVAR_1 1, 0, 0} está\nusando {STRVAR_1 5, 1, 0}!
+
+[1239] f7a586be84
+{STRVAR_1 1, 0, 0} selvagem está\nusando {STRVAR_1 5, 1, 0}!
+
+[1240] 2ac77cd9b9
+{STRVAR_1 1, 0, 0} inimigo está\nusando {STRVAR_1 5, 1, 0}!
+
+[1241] 9d27ab6d9c
+O Cântico da Sorte protege sua\nequipe de acertos críticos!
+
+[1242] 45e7c42bf0
+O Cântico da Sorte protege a\nequipe inimiga de acertos críticos!
+
+[1243] 6be6654032
+Rompeu a proteção de\n{STRVAR_1 1, 0, 0}!
+
+[1244] d22ab464ed
+Rompeu a proteção de\n{STRVAR_1 1, 0, 0} selvagem!
+
+[1245] 43cca31d15
+Rompeu a proteção de\n{STRVAR_1 1, 0, 0} inimigo!
+
+[1246] 0131cbb028
+{STRVAR_1 1, 0, 0} selvagem apareceu!
+
+[1247] 0d96176f65
+{STRVAR_1 1, 0, 0} ficou preso\nnum redemoinho de magma!
+
+[1248] e49138dd35
+{STRVAR_1 1, 0, 0} selvagem ficou preso\nnum redemoinho de magma!
+
+[1249] cddd182335
+{STRVAR_1 1, 0, 0} inimigo ficou preso\nnum redemoinho de magma!
+
+[1250] 9a5b5600b8
+{STRVAR_1 1, 0, 0} recuperou a saúde.
+
+[1251] 4f94db245d
+{STRVAR_1 1, 0, 0} ficou com\na carga total com {STRVAR_1 8, 1, 0}!
+
+[1252] 915ff8b393
+{STRVAR_1 1, 0, 0} selvagem ficou com\na carga total com {STRVAR_1 8, 1, 0}!
+
+[1253] d08b69cf7f
+{STRVAR_1 1, 0, 0} inimigo ficou com\na carga total com {STRVAR_1 8, 1, 0}!
+
+[1254] bfc451304c
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0}\no deixou agir primeiro!
+
+[1255] 023208a161
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\no deixou agir primeiro!
+
+[1256] b99672d538
+{STRVAR_1 8, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\no deixou agir primeiro!
+
+[1257] e361df9b94
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0}\nacabou!
+
+[1258] c678b11b17
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} selvagem\nacabou!
+
+[1259] 2a732594e4
+{STRVAR_1 6, 1, 0} de {STRVAR_1 1, 0, 0} inimigo\nacabou!
+
+[1260] 3259ad677e largura=64 fonte=4
+PARAR
+
+[1261] f05b158bda
+Reprodução pausada.
+
+[1262] a426338492
+Aguarde.
+
+[1263] 28329606b9
+Os dados estão corrompidos.
+
+[1264] 5edb3ae05a
+Reprodução cancelada.
+
+[1265] f64a34f5fa
+A batalha é longa demais.
+
+[1266] 5edb3ae05a
+Reprodução cancelada.
+
+[1267] b1fa99ef13
+As dimensões se distorceram!
+
+[1268] 56ee37ed75
+{STRVAR_1 1, 0, 0} do Mundo da Distorção\napareceu!\r
+
+[1269] 049fc79347
+Locutor: Acabaram suas\n{STRVAR_1 8, 0, 0}!\fFim de jogo!\r
+
+[1270] 9f27bdbf8c largura=64 fonte=4
+BOLA
+
+[1274] 7c8ebdbf5f
+{ALN_RIGHT}Nv. {STRVAR_1 52, 1, 0}
+
+[1275] 5d6b067d3d
+{STRVAR_1 3, 0, 0} ganhou ${STRVAR_1 54, 1, 0}!\nParte foi enviada para a Mamãe!\r

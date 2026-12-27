@@ -1,0 +1,5 @@
+[0] Só quem chega ao topo recebe um golpe maravilhoso.
+[1] A Torre Sprout foi construída há muito tempo para o treinamento dos Pokémon.
+[2] Um BELLSPROUT de mais de 30 metros...|Dizem que foi ele que virou o pilar central daqui.
+[3] Está vendo o pilar balançar?|É que há gente treinando lá em cima.
+[4] Uma estátua de Pokémon...|Tem um ar muito nobre.

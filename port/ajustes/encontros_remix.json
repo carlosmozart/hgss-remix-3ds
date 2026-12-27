@@ -1,0 +1,16 @@
+{
+ "_leia": "Aprovado em 27/12/2026 (docs/ENCONTROS.md); usado pelo ajuste 9580. troca = [mapa, tabela (g grama ou caverna, s surfe), horario (m manha, d dia, n noite), posicoes 0 a 11 (surfe 0 a 4)]. O nivel e o da posicao original. loc = local no PKHeX, so nas trocas que continuam legais (opcao LEGAL ONLY).",
+ "murkrow": {"grupo": "cedo", "trocas": [["R38", "g", "n", [6, 7]], ["R39", "g", "n", [6, 7]]]},
+ "houndour": {"grupo": "cedo", "trocas": [["R42", "g", "n", [6, 7]]]},
+ "slugma": {"grupo": "cedo", "trocas": [["D18R0102", "g", "mdn", [4]]]},
+ "misdreavus": {"grupo": "cedo", "trocas": []},
+ "sneasel": {"grupo": "cedo", "trocas": [["D39R0102", "g", "mdn", [6, 7]], ["D39R0103", "g", "mdn", [6, 7]], ["D39R0104", "g", "mdn", [6, 7]]]},
+ "larvitar": {"grupo": "cedo", "trocas": [["D42R0101", "g", "mdn", [8, 10]]]},
+ "dunsparce": {"grupo": "raros", "loc": 220, "trocas": [["D42R0102", "g", "mdn", [1]]]},
+ "yanma": {"grupo": "raros", "loc": 183, "trocas": [["R35", "g", "mdn", [1]]]},
+ "snubbull": {"grupo": "raros", "loc": 186, "trocas": [["R38", "g", "mdn", [1]]]},
+ "marill": {"grupo": "raros", "loc": 216, "trocas": [["D38R0101", "g", "mdn", [1]]]},
+ "mantine": {"grupo": "exclusivos", "trocas": [["W41", "s", "mdn", [2]]]},
+ "phanpy": {"grupo": "exclusivos", "trocas": [["R45", "g", "mdn", [7]]]},
+ "gligar": {"grupo": "exclusivos", "trocas": [["R45", "g", "mdn", [5]]]}
+}

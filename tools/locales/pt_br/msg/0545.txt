@@ -1,0 +1,118 @@
+#! nomes dialogo
+
+[0] 5f1213d042
+Oi, {STRVAR_1 3, 0, 0}! Até que enfim você\nacordou. Sua amiga Lyra acabou de\fpassar aqui.\rEla estava brincando de\nesconde-esconde com o MARILL dela.\rAh, quase esqueci!\nNosso conhecido, o Professor Elm,\festava procurando você.\rEle disse que queria lhe pedir um favor.\rVocê sabe onde fica o laboratório, né?\nÉ aqui do lado.\rAliás, você tem tudo de que precisa\npara sair? Tome, leve esta Bolsa para\fcarregar as coisas…\r
+
+[1] 4238ac880c
+Oi, {STRVAR_1 3, 0, 0}! Até que enfim você\nacordou. Seu amigo Ethan acabou de\fpassar aqui.\rEle estava brincando de\nesconde-esconde com o MARILL dele.\rAh, quase esqueci!\nNosso conhecido, o Professor Elm,\festava procurando você.\rEle disse que queria lhe pedir um favor.\rVocê sabe onde fica o laboratório, né?\nÉ aqui do lado.\rAliás, você tem tudo de que precisa\npara sair? Tome, leve esta Bolsa para\fcarregar as coisas…\r
+
+[2] 6fb7a3bb83
+Este é o seu Cartão de Treinador…\r
+
+[3] 1e44bedc03
+Aqui você salva o progresso da\nsua aventura…\r
+
+[4] e0640db56f
+E estas aqui também são bem úteis…\r
+
+[5] e5b281b69f
+É só tocar nos botões que você logo\npega o jeito.\r
+
+[6] c0f5070a8b
+O Professor Elm está esperando você,\nmeu bem. Vá lá ajudar.
+
+[7] 509ba3da8b
+Oh! {STRVAR_1 3, 0, 0}! Que Pokémon fofo\né esse?\rFoi o Professor Elm que deu a você?\rAh, o Professor Elm tem uma tarefa\npara você?\rQue tipo de tarefa?\r…\rEntendi. Parece um pouco difícil.\rMas, se pediram isso logo a você, deve\nser importante!\rAh, é mesmo! Já ia esquecendo!\rSeu Pokégear voltou do conserto!\rAqui está!\r
+
+[8] 5209381697
+{STRVAR_1 3, 0, 0} recebeu o Pokégear!\r
+
+[9] 8fef40761b
+O Pokémon Gear… ou Pokégear, como\ntodo mundo chama, é algo que todo\fTreinador devia ter.\r
+
+[10] 7b8006f329
+Sabia que o Pokégear também faz\nligações? Lembra como é?{YESNO 0}
+
+[11] ab248c06a5
+É só ligar o Pokégear e tocar no botão\ndo telefone, viu?\r
+
+[12] d69bba6658
+Escolha o botão POKéGEAR na tela\nde toque. Depois, escolha o botão\fdo telefone.\r
+
+[13] 04e49bb481
+Os nomes das pessoas para quem você\npode ligar são guardados sozinhos.\rÉ só escolher um deles e ligar.\rNossa, nem acredito que ligar para\nalguém seja tão fácil!
+
+[14] 19b350cfe6
+O que foi?\rEsqueceu o caminho para a casa do\nSr. Pokémon?\rVá para o norte, pela Rota 30.\nCuide-se, meu bem.
+
+[15] 7f5fb149df
+… Então você vai sair em uma aventura…\rTá bom! Eu ajudo também. Mas o que eu\nposso fazer?\rJá sei! Toda vez que você ganhar\ndinheiro, eu guardo uma parte\fpara você.\rEm uma viagem longa, dinheiro\né importante.\rQuer que eu guarde o seu dinheiro?{YESNO 0}
+
+[16] ff53517192
+Quero apoiar você nessa aventura,\n{STRVAR_1 3, 0, 0}. Tá bom! Eu ajudo também.\fMas o que eu posso fazer?\rJá sei!\rToda vez que você ganhar dinheiro, eu\nguardo uma parte para você.\rEm uma viagem longa, dinheiro é\nimportante. Quer que eu guarde o\fseu dinheiro?{YESNO 0}
+
+[17] 5218300b34
+Certo, eu cuido do seu dinheiro.\rTome cuidado.\rOs Pokémon são seus amigos.\nTrabalhando em equipe, vocês conseguem\ftudo! Agora, vá em frente!
+
+[18] 702ef97af9
+Certo, mas tome cuidado por aí.\rOs Pokémon são seus amigos.\nTrabalhando em equipe, vocês conseguem\ftudo! Agora, vá em frente!
+
+[19] 3c4a774b5e
+{STRVAR_1 3, 0, 0}, força! Eu estou sempre do\nseu lado!
+
+[20] db5ab2dffa
+Oi! Que bom ter você em casa! Vejo que\nestá tudo bem.\rDeixei seu quarto limpo e arrumado.\nOu… é sobre o seu dinheiro?{YESNO 0}
+
+[21] 03b07ca103
+Faça só o que você puder.
+
+[22] 1b6bb3aa1f
+Oh! Você não tem dinheiro guardado.
+
+[23] 98570a9e6b
+Seu dinheiro está seguro aqui!\nCuide-se!
+
+[24] 8946fdba46
+{STRVAR_1 3, 0, 0}, pense bem antes de gastar!
+
+[25] ec0054a9d2
+Quer guardar algum dinheiro?{YESNO 0}
+
+[26] cbdece922e
+Oh! Você não tem mais dinheiro\npara guardar.\rNão gaste com bobagens, ouviu?\rSei que você tem juízo, como eu, e que\nposso confiar em você!
+
+[27] 922fda61d5
+Já guardei muita coisa. Não dá para\nguardar mais.
+
+[28] a404a91ea5
+Você já tem dinheiro demais. Não posso\nlhe dar mais.
+
+[29] b4bcf59859
+RETIRAR
+
+[30] 2c6e51481e
+DEPOSITAR
+
+[31] 07b1468122
+MUDAR
+
+[32] bb1b38004d
+SAIR
+
+[33] db432c4a2b
+Oi, {STRVAR_1 3, 0, 0}! O Professor Elm me\ncontou que tem uma coisa para lhe dar!\r
+
+[34] f4b1a1aa1d
+O Professor Elm me contou que tem uma\ncoisa para lhe dar. Por que não passa\fno laboratório dele?
+
+[35] 0fd9479ac4
+Está passando um filme na TV!\rDois meninos procuram um tesouro em\numa caverna!\rÉ melhor eu ir andando…
+
+[36] 7443dcc68e
+Hambúrguer Vulcão de Cinnabar!\nA especialidade da mamãe!
+
+[37] b288dac390
+Uma pia brilhando de limpa!\nA mamãe adora deixá-la assim.
+
+[38] e1b1d0e971
+O que tem na geladeira…?\rMuita água e limonada bem doooce!

@@ -1,0 +1,4 @@
+#! nomes dialogo
+
+[0] 43d054f92b
+PIKACHU é um Pokémon que evoluiu.\r…Quem descobriu isso foi o\nProfessor Elm.\rFiquei de queixo caído com as\ndescobertas dele.\rEle é famoso pelas pesquisas sobre a\nevolução dos Pokémon.\rAi, ai…\rQuem me dera ser pesquisador como ele…

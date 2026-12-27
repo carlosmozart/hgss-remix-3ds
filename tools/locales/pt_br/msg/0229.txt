@@ -1,0 +1,20 @@
+# Avisos sobre o jogo salvo, ao abrir.
+#! largura=216
+
+[0] 0d5b42ff27
+Os dados salvos estão corrompidos.\nOs dados anteriores serão carregados.
+
+[1] edaa0e04ce
+Os dados salvos serão apagados por\nestarem corrompidos ou danificados.
+
+[2] 41a0175773
+O Vídeo de Batalha mais recente está\ncorrompido.\rO Vídeo de Batalha salvo antes dele\nserá carregado.\n
+
+[3] 30faa1128a
+Parece que um Vídeo de Batalha\nfoi apagado.
+
+[4] 43abb2c916
+O último recorde do Palco de Batalha\nestá corrompido.\rO recorde salvo antes dele será\ncarregado.\n
+
+[5] afc05e51fd
+O recorde do Palco de Batalha\nfoi apagado.\n\n

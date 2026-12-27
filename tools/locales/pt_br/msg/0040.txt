@@ -1,0 +1,293 @@
+# Textos comuns: por enquanto, só Centro Pokémon, salvar, Bolsa, PC e uso de itens no campo.
+#! largura=216 nomes
+
+[0] 0762e0179b
+Olá!\nBoas-vindas ao Centro Pokémon!\rAqui os seus Pokémon cansados\nrecuperam todas as forças.\rQuer deixar os seus Pokémon\ndescansarem?{YESNO 0}
+
+[1] 8c498b5228
+Certo! Vou cuidar dos seus Pokémon\nsó por alguns segundos.
+
+[2] bfe022df56
+Obrigada por esperar!\rSeus Pokémon estão com\na saúde completa.\r
+
+[3] a338410752
+Volte sempre que quiser!
+
+[4] 7c4afdff5c
+Olá!\nBoas-vindas ao Centro Pokémon!\rAqui os seus Pokémon cansados\nrecuperam todas as forças.\rQuer deixar…\r
+
+[5] 5575edddf8
+E-esse Cartão de Treinador!\rQue cor maravilhosa!\nE quantas estrelas!\rJá vi gente com o Cartão violeta\npor aqui…\rMas ninguém tinha um Cartão\ntão impressionante quanto o seu!\r{STRVAR_1 3, 0, 0}, posso cuidar\ndos seus Pokémon? {YESNO 0}
+
+[6] 038f05c595
+Que bom ver você, {STRVAR_1 3, 0, 0}!\nQuer curar os seus Pokémon? {YESNO 0}
+
+[7] a463f25e28
+Será um prazer cuidar dos seus\nPokémon por alguns segundos.
+
+[8] fcd502bcf3
+Obrigada por esperar!
+
+[9] 98c2bb7c54
+Até a próxima!
+
+[10] 0acaf4d270
+Parece que os seus Pokémon\npegaram o Pokérus.\rPouco se sabe sobre o Pokérus:\nsó que são seres microscópicos\fque se prendem aos Pokémon.\rDizem que, enquanto estão com ele,\nos Pokémon crescem muito bem.
+
+[13] fb315a64ae
+Quer salvar o jogo? {YESNO 0}
+
+[14] a57b299276
+Já existe um jogo salvo.\nPode substituir? {YESNO 0}
+
+[15] b12eaa7094
+Salvando…\nNão desligue o aparelho.
+
+[16] 6e1ac63cd7
+{STRVAR_1 3, 0, 0} salvou o jogo.
+
+[18] d66c6e3f1c
+Erro ao salvar.
+
+[20] 578f45adba
+Já existe outro jogo salvo.\nNão é possível salvar.\rConsulte o Manual de Instruções\npara saber mais.\rPara apagar o jogo salvo atual,\naperte Cima + SELECT + Botão B\fna tela de título.
+
+[21] a39b36105b
+Salvando muitos dados…\nNão desligue o aparelho.
+
+[25] 36c193753f
+Conseguiu {STRVAR_1 8, 0, 0}!
+
+[27] 5b7e6aa0f2
+Que pena!\nA Bolsa está cheia…
+
+[28] ac1c42a877
+{STRVAR_1 3, 0, 0} conseguiu\n{COLOR 2}{STRVAR_1 8, 1, 0}{COLOR 0}!
+
+[29] 78b408ca57
+{STRVAR_1 3, 0, 0} conseguiu\n{COLOR 1}{STRVAR_1 8, 1, 0}{COLOR 0}!
+
+[30] a38c165af2
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0}\nno bolso {COLOR 2}{STRVAR_1 31, 2, 0}{COLOR 0}.
+
+[31] a38c165af2
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0}\nno bolso {COLOR 2}{STRVAR_1 31, 2, 0}{COLOR 0}.
+
+[32] a635b49263
+{STRVAR_1 3, 0, 0} guardou\n{STRVAR_1 31, 1, 0} no Estojo de Moda.
+
+[33] 0fe4418847
+{STRVAR_1 3, 0, 0} ligou o PC.\r
+
+[34] 8b00dbe0e9
+Qual PC quer acessar? {YESNO 0}
+
+[35] a8b7b4cb23
+Acessou o Sistema de\nArmazenamento de Pokémon.\r
+
+[36] eb44a9f7c2
+Acessou o PC de {STRVAR_1 3, 0, 0}.\r
+
+[37] b0aa017b9d
+As palavras de Carvalho ecoaram…\n{STRVAR_1 3, 0, 0}! Cada coisa tem a sua hora\fe o seu lugar! Agora não.
+
+[38] e0be141109
+Olá!\nDo que você precisa?
+
+[47] af210497ef
+Não há Cartas na Caixa de Cartas.\r
+
+[57] 9dc99f2fa5
+Parece que não há nada aqui…
+
+[58] 54c2dbd8dd
+Por algum motivo, o aroma doce\nsumiu…
+
+[59] 20eda8ff4f
+Montar na Bicicleta? {YESNO 0}
+
+[60] 1f56b8f8d4
+Descer da Bicicleta? {YESNO 0}
+
+[61] 2f08396105
+Não dá para descer da Bicicleta aqui!
+
+[65] cce0f06bcb
+O efeito do Repelente passou…
+
+[79] 218bb2b971
+Não dá para usar Cápsulas de Bola\nporque você não tem Selos.\r
+
+[81] be7f423dc7
+Quer salvar o jogo?
+
+[82] db18787bc6
+Já existe um jogo salvo.\nPode substituir?
+
+[83] a263cea615
+Bom dia!\nBoas-vindas ao Centro Pokémon!\rAqui os seus Pokémon cansados\nrecuperam todas as forças.\rQuer deixar os seus Pokémon\ndescansarem? {YESNO 0}
+
+[84] 79f538e319
+Olá!\nBoas-vindas ao Centro Pokémon!\rAqui os seus Pokémon cansados\nrecuperam todas as forças.\rQuer deixar os seus Pokémon\ndescansarem? {YESNO 0}
+
+[89] 7df71ce5ca
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0}\nno bolso {COLOR 2}{STRVAR_1 27, 2, 0}{COLOR 0}.\r
+
+[90] 629a9b76b3
+{STRVAR_1 3, 0, 0} guardou\n{STRVAR_1 31, 1, 0} no Estojo de Moda.\r
+
+[95] bc72488eb6
+{STRVAR_1 3, 0, 0} recebeu\n{STRVAR_1 31, 1, 0}!\rMas o Estojo de Moda já está cheio!
+
+[102] 4b16303928
+{STRVAR_1 0, 0, 0} já se sente melhor.\nAgora {STRVAR_1 0, 0, 0} vai com você!\r
+
+[11] 674885bc7f
+{STRVAR_1 3, 0, 0} não tem mais Pokémon em\ncondições de batalhar!\rA vista de {STRVAR_1 3, 0, 0} escureceu!
+
+[40] 14a54483bf
+Pronto! Todos felizes e com saúde! Boa\nsorte e cuide-se!
+
+[41] 5251b622f3
+Mamãe: {STRVAR_1 3, 0, 0}!\nQue bom que você voltou.\rPelo jeito, você passou por poucas e\nboas lá fora.\rQue tal descansar um pouquinho?\r… …
+
+[42] 35fb3df949
+Mamãe: Ah, que bom!\nVocê e seus Pokémon estão ótimos.\rAh, é, o Professor Elm me contou\numa coisa.\rEle disse que a energia de um Pokémon é\nmedida em PS (Pontos de Saúde).\rSe seus Pokémon perderem PS, dá\npara recuperá-los em qualquer\fCentro Pokémon.\rE, para ir longe, é bom levar várias\nPoções do Poké Mart.\rQuero ter orgulho de você, meu\nbem! Cuide-se!
+
+[43] 12821c0fbf
+Mamãe: Ah, que bom!\nVocê e seus Pokémon estão ótimos.\rAh, é, {STRVAR_1 3, 0, 0}: um Pokémon desmaia\nse ficar sem PS.\rSe o seu perder PS, volte para casa\nantes que ele desmaie.\rUm descanso aqui recupera toda a\nsaúde dele.\rBom, meu bem, quero ter orgulho de\nvocê! Cuide-se!
+
+[44] 1db9033405
+Primeiro, vamos curar todos os\nseus Pokémon.
+
+[45] c75182e12b
+Seus Pokémon estão com a\nsaúde perfeita.
+
+[46] 5cacfe9548
+Venha a um Centro Pokémon quando os PS\ndos seus Pokémon baixarem.\rSe for viajar para longe, é bom comprar\nPoções em um Poké Mart.\rBoa sorte na viagem!
+
+[49] 968959f0b4
+Nem uma beliscada…
+
+[50] 193e347b19
+O Pokémon escapou…
+
+[51] 8e134a9ad7
+Puxou a linha cedo demais…
+
+[52] ef378b4ede
+Você fisgou um Pokémon!
+
+[53] afbdaf69bd
+{STRVAR_1 1, 0, 0} sobreviveu ao\nenvenenamento. O veneno passou!\r
+
+[62] 0fd77a83d9
+Hein?
+
+[63] c17eca80f8
+O Ovo chocou! É {STRVAR_1 0, 0, 0}!
+
+[64] 5e8c604931
+Quer dar um apelido para o\nrecém-nascido {STRVAR_1 0, 0, 0}?
+
+[68] fe8a611280
+Sinto muito.\rEstamos em obras no subterrâneo.\nA entrada está proibida.\rVolte mais tarde, por favor.
+
+[71] 445dae9246
+Há um texto gravado atrás da Placa…\r“Quando o universo foi criado, seus\nfragmentos viraram esta Placa.”\r
+
+[72] 67cd4016c2
+Há um texto gravado atrás da Placa…\r“O poder dos gigantes derrotados\nhabita esta Placa.”\r
+
+[73] d89dbc3856
+Há um texto gravado atrás da Placa…\r“O Ser Original libertou dois seres, do\ntempo e do espaço.”\r
+
+[74] e5c2b556e6
+Há um texto gravado atrás da Placa…\r“Três seres nasceram para unir o tempo\ne o espaço.”\r
+
+[75] bf34802a33
+Há um texto gravado atrás da Placa…\r“Dois fazem a matéria e três, o\nespírito, dando forma ao mundo.”\r
+
+[76] c39f193cb5
+Há um texto gravado atrás da Placa…\r“O Ser Original respirava sozinho antes\nde o universo surgir.”\r
+
+[77] 459425538b
+Há um texto gravado atrás da Placa…\r“Os poderes das Placas são divididos\nentre os Pokémon.”\r
+
+[78] 9b16550756
+Há um texto gravado atrás da Placa…\r“Quem é digno de uma Placa tira forças\nda Placa que segura.”\r
+
+[85] 028f02188f
+A Flauta Celeste de {STRVAR_1 3, 0, 0} está\nfazendo um som!\rQuer tocar a Flauta Celeste?{YESNO 0}
+
+[86] c69bde4d48
+{STRVAR_1 3, 0, 0} tocou a Flauta Celeste.\r
+
+[87] b88276fe10
+Surgiu uma escada de luz!
+
+[88] 2c6b0ad534
+A Flauta Celeste ecoou no vazio…\rParece que não adianta usá-la aqui…
+
+[93] f35c5eb778
+Sua Bolsa está cheia.\rNão dá para tirar o Orbe Pálido, então\nvocê não pode entrar.
+
+[94] e0abb4dce5
+Os dados do Hall da Fama\nestão corrompidos.\rIsso se resolve se você entrar no Hall\nda Fama de novo.\r
+
+[97] be2a585590
+{STRVAR_1 3, 0, 0} achou uma Folha Brilhante!\r{STRVAR_1 3, 0, 0} pôs a Folha Brilhante\nem {STRVAR_1 1, 1, 0}!
+
+[98] 68a7710918
+{STRVAR_1 3, 0, 0} achou uma Folha Brilhante!\rMas {STRVAR_1 1, 1, 0} já tem uma\nFolha Brilhante!
+
+[99] a966cfd304
+Hein? {STRVAR_1 1, 0, 0} está…\r
+
+[100] fc80a7e95d
+{STRVAR_1 1, 0, 0} mudou para a\nForma Terrestre!
+
+[101] dc8680d5cc
+O número foi registrado no Pokégear!\r
+
+[104] ea7534811f
+Certo, conte como você se sente antes\nde batalhar!\r
+
+[105] 82095d8991
+Certo, conte como você se sente\nquando vence!\r
+
+[106] 6ac7997949
+Certo, conte como você se sente\nquando perde!\r
+
+[107] 275b59f5ab
+Certo, conte como seria chegar\nao topo!\r
+
+[108] 0885eac5ba
+Como é? Não vai contar? Que pena…
+
+[109] 3c50f14bbe
+Valeu!\nQuer me contar mais alguma coisa?{YESNO 0}
+
+[110] 32380ff341
+Entendi! Valeu!
+
+[111] e952826da1
+Entendi! Valeu! {STRVAR_1 28, 0, 0}, hein…
+
+[112] cbbf823a0a
+ANTES
+
+[113] 25246945f5
+SE VENCER
+
+[114] 26c87e79c5
+SE PERDER
+
+[115] 88053715c8
+NO TOPO
+
+[116] 7361a0f1fb
+NÃO CONTAR
+
+[103] 50bcabf90c
+Ei!\rPode me contar como você se sente\nantes de uma batalha? E quando\fvence ou perde? E como seria chegar\fao topo?{YESNO 0}

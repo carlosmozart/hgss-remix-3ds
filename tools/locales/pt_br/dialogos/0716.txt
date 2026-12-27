@@ -1,0 +1,23 @@
+[0] ~Prof. Elm
+[1,2] Alô, {P}?|O que houve? Se estiver por perto, venha falar comigo pessoalmente!
+[3,4] Alô, {P}?|Não exagere, hein? Se os seus Pokémon estiverem feridos, não deixe de curá-los.
+[5,6] Oh, {P}...|Eu só saí por um segundo... Como é que...?
+[7,8] Alô, {P}?|Estamos examinando o Ovo. Parece mesmo um Ovo de Pokémon.|Vamos fazer mais alguns testes!
+[9,10] Alô, {P}?|Você viu meu assistente? Ele está no Poké Mart da Cidade de Violet.|Ele tem algo muito importante para você, então não deixe de pegar!
+[11,12] Alô, {P}?|Como está o Ovo? Mudou alguma coisa?|Se acontecer algo, ligue para mim.
+[13,14] Ei, {P}, que ótima notícia! Nasceu um Pokémon daquele Ovo!|Eu sabia que dar o Ovo a você, {P}, era a coisa certa. Eu sabia!|Venha aqui me mostrar que Pokémon é!
+[15,16] Alô, {P}?|Acabei de fazer uma nova descoberta.|O tempo que um Ovo leva para chocar depende do Pokémon.
+[17,18] Alô, {P}?|Que golpes têm os Pokémon que nascem de Ovos? Ainda é um mistério.|Estamos pesquisando isso agora.
+[19,20] Alô, {P}?|Tem algo estranho no rádio.|Será que está acontecendo algo em Goldenrod?
+[21,22] Alô, é {P}?|Só falta uma Insígnia para você juntar todas as de Johto!|Dizem que o Líder do Ginásio de Blackthorn doma dragões e é muito forte!
+[23,24] Alô, {P}? Você parece estar muito bem.|Está indo tão bem que não tenho com que me preocupar.|Acho que você consegue tudo o que tentar!
+[25,26] Alô, {P}?|Tenho aqui uma coisa do Professor Oak para você.|Pode passar no laboratório? Até mais!
+[27,28] Alô, {P}?|Existem tantos jeitos diferentes de evoluir, não é?!|Alguns Pokémon nem evoluem se certas condições não forem atendidas!
+[29,30] Alô, {P}?|Deve haver na região de Kanto alguns Pokémon que eu não conheço.|E também formas de evoluir que eu ainda não conheço bem.|Vou pensar por esse lado e ver o que descubro!
+[31,32] Alô, {P}?|Parece que os Pokémon com Pokérus ficam mais fortes ao subir de nível. Ainda não sabemos bem por quê...
+[33,34] A-alô? {P}?|É um desastre! Ah, hã, é terrível!|O que eu faço? É... Essa não...|Por favor, volte já para cá!
+[35,36] Alô, {P}? Descobrimos uma coisa!|Os detalhes... bom, não posso dizer muito, mas queremos que você leve aquele Ovo!|Meu assistente está no Poké Mart da Cidade de Violet. Pode encontrá-lo e pegar o Ovo?
+[37,38] {P}, como vão as coisas?|Liguei porque está acontecendo algo estranho com as rádios.|Estavam falando da Equipe Rocket.|{P}, você sabe de alguma coisa?|Será que a Equipe Rocket voltou? Não, não pode ser verdade.|Desculpe o incômodo. Cuide-se!
+[39,40] Alô, {P}? Como vai?|Consegui uma coisa bem legal. Passe no laboratório para pegar!|Até mais!
+[41,42] Alô, {P}?|Tenho uma coisa aqui para você. Pode passar no laboratório?|Até mais!
+[43,44] Alô, {P}?|Descobri uma coisa curiosa. Parece que existe um tal de Pokérus que infecta os Pokémon.|É, é como um vírus, por isso se chama Pokérus.|Ele se multiplica rápido e passa para outros Pokémon. Mas é só isso.|Parece que não faz nada e some com o tempo.|Acho que não é preciso se preocupar. Tchau!

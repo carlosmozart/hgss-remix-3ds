@@ -1,0 +1,15 @@
+[0] Espera aí! Para que a pressa?
+[1,2] Você é {P}, certo? Um cara de óculos estava procurando você.|Vá ver. Ele está esperando no Poké Mart.
+[3,4] Você já foi ao Ginásio Pokémon?|Lá você testa a sua força e a dos seus Pokémon.|É um rito de passagem para todo Treinador!
+[5] Seus Pokémon são muito bons.|Deve ser do treino que você deu a eles em Violet.|O treino no Ginásio deve ter ajudado mais ainda.|Leve isto como lembrança da Cidade de Violet.|Reforça os golpes do tipo Planta.
+[7] O que você viveu na Cidade de Violet vai ser útil na sua viagem.
+[8,9] Ei, sua Bolsa está lotada.
+[10] GROOOAR!|TODO MUNDO CORRE QUANDO EU RUJO! MAS VOCÊ VEIO ME PROCURAR!|GOSTEI DISSO! TOME ISTO!
+[12] GROOOAR! É RUGIDO!|ATÉ OS POKéMON FOGEM DE UM BOM RUGIDO!
+[13] GROOOAR! SUA BOLSA ESTÁ CHEIA!
+[14] Que tal esta Cauda de SLOWPOKE, gostosa e nutritiva?|Para você, agora, só $1.000.000! Você vai querer!
+[15] Tsc! Achei que a molecada de hoje tivesse grana...
+[16] Não quer? Então cai fora. Xô!
+[17] Rota 32//Azalea ao sul
+[18] Ruínas de Alph//Entrada Leste
+[19] Caverna Union à frente

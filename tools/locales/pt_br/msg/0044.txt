@@ -1,0 +1,23 @@
+# Condições de status, para "X curou o veneno!".
+#! largura=90 unicos
+
+[0] c3ca5f7873
+o sono
+
+[1] e6aa09fd40
+o veneno
+
+[2] 03b5db720e
+a queimadura
+
+[3] 67ef38a8a1
+a paralisia
+
+[4] c405fd1117
+o congelamento
+
+[5] cfc8b23ab1
+a confusão
+
+[6] 031160a7ce
+a paixão

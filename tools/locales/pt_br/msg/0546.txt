@@ -1,0 +1,10 @@
+#! nomes dialogo
+
+[0] 515096ad27
+{STRVAR_1 3, 0, 0} ligou o PC e abriu a Caixa\nde Correio!\r
+
+[1] 336b256607
+Não há nenhuma Carta…
+
+[2] 6ef29ba1c7
+É um Wii!\rO Wii também é um sucesso em Johto!
