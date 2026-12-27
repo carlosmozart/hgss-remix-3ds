@@ -1,0 +1,56 @@
+# Zona de Safári: área externa (D47)
+#! nomes dialogo tela=214
+
+[0] 37c187bf77
+Baoba: É você! A viagem deve ter\nsido longa.\rBoas-vindas à Zona de Safári! Ela abriu\nhá pouco tempo, mas a diversão já\festá completa!\rAproveite o meu safári à vontade!\r
+
+[1] 650eaa4779
+Baoba: Vou continuar melhorando o meu\nsafári. Se eu mudar alguma coisa, aviso\fvocê pelo Pokégear.\r
+
+[2] bff9217b39
+A Zona de Safári…\rParece que estou em outro país. Dá uma\nsensação estranha.
+
+[3] 33927fdc50
+……………… (Não sou de falar.)
+
+[4] 2d850efda1
+KANGASKHAN: ………………
+
+[5] c7a886d9c8
+Esta Zona de Safári é demais!\rNão parei de correr atrás de\nPokémon! Só que a minha JIGGLYPUFF\fficou emburrada.
+
+[6] b897cb4bcb
+JIGGLYPUFF: Puu pupuu.
+
+[7] 0b086ac962
+Safári, safári, que divertido!\rSafári, safári, que colorido!\rTanto Pokémon ali escondido!\r…Fui eu que inventei essa música. Canto\nquando estou na Zona de Safári.
+
+[8] 9bb8e4df40
+Voa, voa a Bola Safári pelo céu\nazul. Pinga, pinga o suor da amizade\fque nasceu.\rEu amo a Zona de Safári!\r…Fiz um jingle inteirinho.\nSerá que alguém se interessa?
+
+[9] 234f5d5302
+Resolvi vender bebidas para Pokémon.\rNunca fiz isso, mas vou dar o\nmeu melhor…\r
+
+[10] f2f6cba570
+Oh, você quer comprar? Pode esperar\neu preparar?\rSó um minutinho… ………………\r
+
+[11] f19673ee6a
+BUTTERFREE: Flu flu.
+
+[12] 5ef83918d6
+Aqui tem Pokémon de todo tipo, mas nada\nsupera a fofura do SLOWPOKE.\rVivem dizendo que eu pareço com ele!
+
+[13] f6f1b653d7
+SLOWPOKE: …Uaah?
+
+[14] 0f86ed249b
+Sempre quis capturar o meu primeiro\nPokémon na Zona de Safári.
+
+[15] 5af790c60b
+Você deve achar que existe um sistema\nsofisticado para montar a Zona de\fSafári, né?\rA verdade é que…
+
+[16] 02b3f0c979
+Aaah… Que cansaço… Este trabalho\nacaba com a gente…
+
+[17] 7022a8d59c
+Zona de Safári\rAqui, tudo é emoção! Entre e viva de\nperto a natureza selvagem!

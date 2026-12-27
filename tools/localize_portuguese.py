@@ -79,9 +79,11 @@ LARGURAS = {n: ler_larguras(n) for n in (0, 4)}
 # Pixels do maior texto que cada tipo de {STRVAR_1 tipo, campo, 0} recebe na batalha:
 # espécie, apelido, pessoa, lugar, Habilidade, golpe, item, Caixa, atributo, classe, tipo, sabor,
 # condição e números. Tipo fora da lista conta zero.
-NOMES = {0: 60, 1: 60, 3: 56, 4: 100, 5: 72, 6: 72, 8: 76, 11: 48, 13: 56, 14: 76, 15: 54, 16: 84,
-         17: 90, 27: 82, 31: 82, 50: 18, 51: 12, 52: 18, 53: 24, 54: 42, 55: 42}
+NOMES = {0: 60, 1: 60, 3: 56, 4: 100, 5: 72, 6: 72, 8: 76, 10: 90, 11: 48, 13: 56, 14: 76, 15: 54, 16: 84,
+         17: 90, 27: 82, 28: 90, 31: 82, 50: 18, 51: 12, 52: 18, 53: 24, 54: 42, 55: 42}
 NOME = re.compile(r'\{STRVAR_1 (\d+), \d+, 0\}')
+NOMES_POKEATHLON = {0: 104, 1: 127, 3: 55}   # prova, circuito e medalha (0313.txt)
+NOME_POKEATHLON = re.compile(r'\{STRVAR_4 (\d+), \d+, 0\}')
 
 
 def largura(texto: str, opcoes: dict = {}) -> int:
@@ -89,6 +91,7 @@ def largura(texto: str, opcoes: dict = {}) -> int:
     letras = LARGURAS[opcoes.get('fonte', 0)]
     return max(sum(letras[CHARMAP[c] - 1] for c in re.sub(r'\{[^{}]*\}', '', linha))
                + ('nomes' in opcoes) * sum(NOMES.get(int(n), 0) for n in NOME.findall(linha))
+               + ('nomes' in opcoes) * sum(NOMES_POKEATHLON.get(int(n), 0) for n in NOME_POKEATHLON.findall(linha))
                for linha in QUEBRA.split(texto))
 
 
@@ -193,7 +196,7 @@ def conferir_texto(ingles: str, portugues: str, opcoes: dict) -> list[str]:
         for linha in re.split(r'\\[nf]', portugues.split('\\r')[-1])[-2:]:
             if largura(linha, opcoes) > CAIXA_SIM_NAO:
                 erros.append(f'{largura(linha, opcoes)} px, cabem {CAIXA_SIM_NAO} ao lado de Sim/Não: {linha[:50]}')
-    if 'dialogo' in opcoes:   # a caixa tem 2 linhas; \\r limpa a caixa e \\f sobe uma linha
+    if opcoes.get('dialogo'):   # a caixa tem 2 linhas; \\r limpa a caixa e \\f sobe uma linha
         for pagina in portugues.split('\\r'):
             partes = [p.count('\\n') + 1 for p in pagina.rstrip('\\n').split('\\f')]
             if partes[0] > 2 or max(partes[1:], default=1) > 1:

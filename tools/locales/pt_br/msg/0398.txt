@@ -61,4 +61,4 @@ A MILTANK ficou totalmente saudável!
 {STRVAR_1 3, 0, 0} não quis dar uma Fruta Oran.\rA MILTANK parece triste.
 
 [20] 65aceabcce
-{STRVAR_1 10, 0, 0}: tudo guardado no Estojo de Selos!
+{STRVAR_1 10, 0, 0}: tudo guardado no\nEstojo de Selos!

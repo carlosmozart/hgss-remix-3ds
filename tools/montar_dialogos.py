@@ -15,6 +15,7 @@ entradas novas são acrescentadas e as que já estão em msg/0040.txt não mudam
     |                          espera o botão e limpa a caixa
     //                         quebra de linha forçada
     ~Linha um//Linha dois      tela ou botão: só as quebras que você puser
+    ~218:texto corrido          tela com quebra automática nessa largura
     =3 menino>menina ; o>a     copia o texto 3 com trocas
     {P} {R}                    nome do jogador e do rival
     {V4, 2, 0}                 o mesmo que {STRVAR_1 4, 2, 0}
@@ -68,8 +69,12 @@ def quebrar(texto: str, limite: int) -> list[str]:
 
 def montar_texto(texto: str, sim_nao: bool = False, corrido: int = 0) -> str:
     texto = texto.rstrip('|')   # a quebra do fim vem do inglês
+    if largura := re.match(r'~(\d+):', texto):
+        return '\\n'.join(x for parte in texto[largura.end():].split('//')
+                         for x in (quebrar(parte.strip(), int(largura[1])) if parte.strip() else ['']))
     if texto[0] == '~':
-        return '\\n'.join(linha.strip() for linha in texto[1:].split('//'))
+        return '\\r'.join('\\n'.join(linha.strip() for linha in pagina.split('//'))
+                         for pagina in texto[1:].split('|'))
     if corrido:
         return '\\n'.join(x for parte in texto.split('//') for x in quebrar(parte.strip(), corrido))
     paginas = []
@@ -117,16 +122,18 @@ def montar(numero: int, caminho) -> int:
         original, pronto = ingles[i], montar_texto(texto, '{YESNO' in ingles[i], corrido)
         if '{YESNO 0}' in original:
             pronto += '{YESNO 0}'
-        if '{ALN_CENTER}' in original:
+        if '{ALN_CENTER}' in original and '{ALN_CENTER}' not in pronto:
             pronto = '{ALN_CENTER}' + pronto
         pronto += re.search(r'(?:\\[nrf])*$', original)[0]
-        problemas = L.conferir_texto(original, pronto, {'nomes': 1, 'largura': L.CAIXA, **(gerais if corrido else {})})
-        if texto[0] == '~' and L.largura(pronto) > max(L.largura(original), tela):
+        fixa = re.match(r'~(\d+):', texto)
+        problemas = L.conferir_texto(original, pronto, {'nomes': 1, 'largura': int(fixa[1]) if fixa else L.CAIXA, **(gerais if corrido else {})})
+        if texto[0] == '~' and not fixa and L.largura(pronto) > max(L.largura(original), tela):
             problemas.append(f'{L.largura(pronto)} px; o inglês tem {L.largura(original)}. Veja no jogo e ajuste "tela="')
         for p in problemas:
             print(f'{numero:04d} [{i}] {p}: {pronto[:90]}')
         erros += len(problemas)
-        blocos[i] = f'[{i}] {L.resumo(original)}\n{pronto}\n'
+        proprias = (' dialogo=0' if texto[0] == '~' and pronto.count('\\n') > 1 else '') + (f' largura={fixa[1]}' if fixa else '')
+        blocos[i] = f'[{i}] {L.resumo(original)}{proprias}\n{pronto}\n'
     faltam = [i for i, t in enumerate(ingles) if L.CODIGO.sub('', t).strip(' -?') and i not in textos]
     if faltam and numero not in SO_UMA_PARTE:
         print(f'{numero:04d}: faltam {faltam}')

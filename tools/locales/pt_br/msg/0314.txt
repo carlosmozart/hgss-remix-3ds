@@ -1,0 +1,372 @@
+# Recordes, Medalhas e Troféus do Pokéathlon. Larguras: títulos até 110 px [2]; provas [87-105]
+# até 86 px; medalhas [4] até 88 px; troféus [12-15] até 126 px; botões [0,1,110,111] até 48 px.
+#! nomes dialogo tela=224
+
+[0] 24f096b221
+Voltar
+
+[1] 4b2a6a3149
+Pontos
+
+[2] 28b9b6d527
+Recorde do circuito
+
+[3] a634e5d320
+{STRVAR_4 1, 0, 0}
+
+[4] b599ebec85
+{STRVAR_4 3, 0, 0}
+
+[5] cb003a1e58
+420 pontos: Troféu Coletivo
+
+[6] 4344cd00f9
+450 pontos: Troféu Coletivo
+
+[7] 8f056cb770
+Pontos de bônus
+
+[8] 4f0fd06d77
+{STRVAR_1 52, 0, 0} pontos
+
+[9] 265bb04013
+--- pontos
+
+[10] 47b0d44fc9
+{STRVAR_1 50, 0, 0}:{STRVAR_4 0, 1, 0}
+
+[11] daf8542e34
+Troféus: {STRVAR_1 3, 0, 0}
+
+[12] 1fcb47c48d
+Troféu Coletivo
+
+[13] d676d7c209
+Troféu da Confiança
+
+[14] 1f21616d3b
+Troféu do Potencial
+
+[15] 1089f7188b
+Troféu da Amizade
+
+[16] 83dc73cb78
+Pokéathlon: total de pontos
+
+[17] dabbb07f5b
+3.000 pontos: 1º Troféu da Amizade
+
+[18] a4171556bc
+3.100 pontos: 2º Troféu da Amizade
+
+[19] a1232bd6e6
+3.200 pontos: 3º Troféu da Amizade
+
+[20] 51ac413c54
+3.300 pontos: 4º Troféu da Amizade
+
+[21] 75400c1035
+3.400 pontos: 5º Troféu da Amizade
+
+[22] b6e34f9ab3
+3.600 pontos: 6º Troféu da Amizade
+
+[23] 18b4ce52c0
+3.800 pontos: 7º Troféu da Amizade
+
+[24] b317970fd1
+4.000 pontos: 8º Troféu da Amizade
+
+[25] 092b7a9a6e
+4.200 pontos: 9º Troféu da Amizade
+
+[26] 7097dd852a
+4.500 pontos: 10º Troféu da Amizade
+
+[27] ec7805a6ce
+Todos os Troféus da Amizade!
+
+[28] ef1be95aaa
+Recordes dos circuitos:{CURSOR_X 176}{STRVAR_1 53, 0, 0} pontos
+
+[29] f80ab51d10
+Recordes das provas:{CURSOR_X 176}{STRVAR_1 53, 0, 0} pontos
+
+[30] 4151b06220
+Medalhas obtidas:{CURSOR_X 176}{STRVAR_1 53, 0, 0} pontos
+
+[31] b25928c699
+Total
+
+[32] 257f305b04
+Obtidos
+
+[33] 35e5ced6ea dialogo=0
+{ALN_CENTER}“Pokéatleta Novato”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[34] 2a4da80957 dialogo=0
+{ALN_CENTER}“Pokéatleta Principiante”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[35] 08b0ca5cbb dialogo=0
+{ALN_CENTER}“Pokéatleta Aprendiz”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[36] 504db907db dialogo=0
+{ALN_CENTER}“Pokéatleta Intermediário”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[37] 70469c3d27 dialogo=0
+{ALN_CENTER}“Pokéatleta Avançado”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[38] c5a0ebb450 dialogo=0
+{ALN_CENTER}“Superpokéatleta”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[39] 398da224b4 dialogo=0
+{ALN_CENTER}“Pokéatleta Notável”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[40] aba639198a dialogo=0
+{ALN_CENTER}“Pokéatleta Destaque”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[41] f4e34d1f1f dialogo=0
+{ALN_CENTER}“Pokéatleta Habilidoso”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[42] a814ed8161 dialogo=0
+{ALN_CENTER}“Pokéatleta Competente”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[43] f29a384e5f dialogo=0
+{ALN_CENTER}“Pokéatleta de Elite”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[44] c1887942ef dialogo=0
+{ALN_CENTER}“Pokéatleta de Ferro”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[45] 2e4bc38193 dialogo=0
+{ALN_CENTER}“Ultrapokéatleta”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[46] 059d40fe93 dialogo=0
+{ALN_CENTER}“Pokéatleta Mais Forte”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[47] b1d73a8d86 dialogo=0
+{ALN_CENTER}“Pokéatleta Invencível”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[48] 5de2deee3b dialogo=0
+{ALN_CENTER}“Pokéatleta Veterano”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[49] 13c5027580 dialogo=0
+{ALN_CENTER}“Pokéatleta Genial”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[50] 1a49699040 dialogo=0
+{ALN_CENTER}“Pokéatleta Especialista”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[51] d82bc0a6e5 dialogo=0
+{ALN_CENTER}“Realeza do Pokéathlon”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[52] 1685fd776a dialogo=0
+{ALN_CENTER}“Império do Pokéathlon”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[53] b37a4db764 dialogo=0
+{ALN_CENTER}“Pokéatleta Mestre”\n{ALN_CENTER}Título pelos Troféus e pela\n{ALN_CENTER}amizade com os Pokémon.
+
+[54] 2b745381c9
+Participações: {STRVAR_1 56, 0, 0}
+
+[55] bbc4c387e9
+Recordes das provas: solo
+
+[56] f66737fbe5
+Recordes das provas: link
+
+[62] ce92303d46
+{STRVAR_4 0, 0, 0}
+
+[63] eb1b519a01
+Escolha uma prova
+
+[64] 9120b2ede9
+Recordes das provas
+
+[65] 1398438f78
+Tempo total dos três Pokémon
+
+[66] 56aee7b6bb
+Bandeiras trazidas
+
+[67] 65726a185f
+Pontos no Círculo de Empurrões
+
+[68] 8f00a5ed12
+Blocos quebrados
+
+[69] 6ecaba03e7
+Pontos no Pegador de Disco
+
+[70] d58b0b8a52
+Pontos no Salto de Lâmpada
+
+[71] 0f5d1a28cf
+Voltas percorridas
+
+[72] f8865cd1e9
+Pontos no Fora do Ringue
+
+[73] 1cf396ba70
+Bolas de Neve certeiras
+
+[74] a4b9b817da
+Pontos no Lança-bola
+
+[75] 0e4f9dd1e4
+Modo conexão
+
+[76] 92a36e6dec
+80 s: Troféu do Potencial
+
+[77] 7a3d705adf
+50 bandeiras: Tr. do Potencial
+
+[78] af87860a45
+60 pontos: Troféu do Potencial
+
+[79] 8731256426
+130 blocos: Troféu do Potencial
+
+[80] ec903cc917
+70 pontos: Troféu do Potencial
+
+[81] d172fac7d5
+500 pontos: Troféu do Potencial
+
+[82] 63f31f2f5e
+16 voltas: Troféu do Potencial
+
+[83] 577bababd7
+100 pontos: Troféu do Potencial
+
+[84] 9f753c84e9
+55 acertos: Troféu do Potencial
+
+[85] cc1d1bf5e8
+9 pontos: Troféu do Potencial
+
+[86] ba14d43dc8
+{STRVAR_1 52, 0, 0}.{STRVAR_1 51, 1, 0} s
+
+[87] 0301385c8f
+{STRVAR_1 52, 0, 0} bandeiras
+
+[88] 4f0fd06d77
+{STRVAR_1 52, 0, 0} pontos
+
+[89] ef4c453ee2
+{STRVAR_1 52, 0, 0} blocos
+
+[90] 4f0fd06d77
+{STRVAR_1 52, 0, 0} pontos
+
+[91] 4f0fd06d77
+{STRVAR_1 52, 0, 0} pontos
+
+[92] 7e141e25bc
+{STRVAR_1 52, 0, 0}.{STRVAR_1 50, 1, 0} voltas
+
+[93] 4f0fd06d77
+{STRVAR_1 52, 0, 0} pontos
+
+[94] e5d107fc1e
+{STRVAR_1 52, 0, 0} acertos
+
+[95] 4f0fd06d77
+{STRVAR_1 52, 0, 0} pontos
+
+[96] c77fbf0f16
+---.-- s
+
+[97] 58b63e273b
+---
+
+[98] 58b63e273b
+---
+
+[99] 58b63e273b
+---
+
+[100] 58b63e273b
+---
+
+[101] 58b63e273b
+---
+
+[102] 65f7a4dc46
+--- voltas
+
+[103] 58b63e273b
+---
+
+[104] 58b63e273b
+---
+
+[105] 58b63e273b
+---
+
+[106] b25928c699
+Total
+
+[107] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[108] a64090ba2f
+Novo recorde: {STRVAR_1 3, 0, 0}
+
+[109] 77aefe48d3
+Supere o recorde número 1!
+
+[110] d0517071aa
+Link
+
+[111] dd1186892a
+Solo
+
+[113] 2d6a41ae41
+Próximo troféu: 1 Medalhista
+
+[114] 8b3276da15
+Próximo troféu: 2 Medalhistas
+
+[115] 7ed48a4a00
+Próximo troféu: 5 Medalhistas
+
+[116] f2db1caf93
+Próximo troféu: 10 Medalhistas
+
+[117] e6db958584
+Próximo troféu: 25 Medalhistas
+
+[118] f3e5c8bfeb
+Próximo troféu: 50 Medalhistas
+
+[119] d38683035b
+Próximo troféu: 75 Medalhistas
+
+[120] d108c3c9d4
+Próximo troféu: 100 Medalhistas
+
+[121] d476f75790
+Próximo troféu: 150 Medalhistas
+
+[122] aebf8792ef
+Próximo troféu: 200 Medalhistas
+
+[123] 27784ff3ba
+Todos os Troféus da Confiança!
+
+[124] 3c6bf2285c
+Medalhas: {STRVAR_1 0, 0, 0}
+
+[126] aa58c9903a
+Pokémon Medalhistas
+
+[127] f935a91a32
+Medalhistas
+
+[128] 139551a2ba
+Pokémon Medalhistas: {STRVAR_1 52, 0, 0}
+
+[129] 645c87dc6d
+{ALN_CENTER}{STRVAR_1 51, 0, 0}/{STRVAR_1 51, 1, 0}

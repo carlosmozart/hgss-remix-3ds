@@ -1,0 +1,203 @@
+# Domo Pokéathlon: saguão, Loja do Atleta, banco de dados e Whitney ([48-114])
+#! nomes dialogo tela=214
+
+[48] d3a9d7d063
+Olá. Oh, parece que é a sua primeira vez\naqui. Boas-vindas à Loja do Atleta!\rVocê e os seus Pokémon têm\nse exercitado?\rO suor voando! A respiração no mesmo\nritmo! A amizade nascendo!\rNós apoiamos a sua vida de Pokéatleta.\nOs Pontos de Atleta que você ganha\fpodem ser trocados aqui por prêmios.\rVou dizer de novo. Boas-vindas à\nLoja do Atleta!{YESNO 0}
+
+[49] b41357b892
+Boas-vindas à Loja do Atleta!{YESNO 0}
+
+[50] d11c45b717
+Por hoje, já fechamos. Volte amanhã:\nteremos prêmios novinhos!
+
+[51] 69dc36d292
+Agradeço a visita. Volte sempre.
+
+[52] ba20dbbca4
+O resultado no Pokéathlon… A prova da\nsua amizade com os Pokémon, por assim\fdizer, vale Pontos de Atleta.\rAqui você troca os pontos por\nvários prêmios.\rFaça o máximo de pontos e volte aqui\npara escolher os seus!\rPosso ajudar em mais alguma coisa?{YESNO 0}
+
+[53] d63695aba4
+Boas-vindas!\rÉ aqui que fica o banco de dados\ndo Pokéathlon.\rCom o Cartão de Dados, você confere os\nseus recordes no monitor aqui ao lado.\rAlguns são bonitos, e outros são…\nde dar vergonha!\rFaça bom uso dele.\rQuer comprar um Cartão de Dados\ncom os recordes do Pokéathlon?{YESNO 0}
+
+[54] df82900e99
+Boas-vindas!\rAqui vendemos o Cartão de Dados, com\nos recordes do Pokéathlon.\rQuer comprar um Cartão de Dados?{YESNO 0}
+
+[55] 36a1a83bd1
+Hihi! A verdade é que eu sei muito sobre\nvocê! Deixe-me ver…\r
+
+[56] b41d1840a1
+Você participou do Pokéathlon…\n{STRVAR_1 51, 0, 0} vezes! Hihi!\r
+
+[57] 6e43e893d4
+Você participou do Pokéathlon…\nUau, mais de 100 vezes!\rBravo!\r
+
+[58] a2c805f713
+Como acabei de mostrar, o banco de\ndados do Pokéathlon parece saber de\ftudo. Não dá curiosidade?\rTroque os seus Pontos de Atleta por\num Cartão de Dados e veja os seus\frecordes no monitor aqui ao lado.\rFaça bom uso dele. Posso ajudar em\nmais alguma coisa?{YESNO 0}
+
+[59] 8ba19e5d8d
+Agradeço a visita. Volte sempre!
+
+[60] d53b490e4f
+Olá, Pokéatleta {STRVAR_1 3, 0, 0}!\rEstá tentando bater os seus próprios\nrecordes? Você pode conferi-los no\fmonitor aqui ao lado.\rDê uma olhada de vez em quando!
+
+[61] 48bca505a8
+Os Cartões de Dados acabaram.\nMas não desanime.\rAinda vêm mais Cartões de Dados por aí!\nVou garantir os seus. Volte mais tarde.
+
+[62] a46747731e
+Os Cartões de Dados acabaram.\nMas não desanime.\rAinda vêm mais Cartões por aí… Ou não!\rVocê já tem todos os Cartões de Dados!\nQue maravilha!\rVocê é Pokéatleta de verdade,\n{STRVAR_1 3, 0, 0}!\rContinue batendo os seus\npróprios recordes!\rAgradeço a visita!
+
+[63] 2272aa4005
+Então são dez provas? …Que Pokémon eu\ndevo escolher?
+
+[64] 96f7e63bea
+O Pokéathlon tem cinco circuitos!\rSão eles: Velocidade, Força, Vigor,\nSalto e Técnica.\rÉ preciso escolher bem os Pokémon para\ncada circuito.
+
+[65] b2d0f83b93
+Alguns Pokémon vão bem nas provas de\nVelocidade. Outros, não. Monte uma\fequipe em que um ajude o outro.
+
+[66] cd4d55b3cd
+Seguindo em frente, você chega ao\nMuseu dos Recordes dos Pokéatletas.\rUm dia, vou ser Pokéatleta e ter um\nrecorde lá!
+
+[67] c161191fe9
+Os pontos que você faz no Pokéathlon\nviram Pontos de Atleta, que podem ser\ftrocados por prêmios.\rMesmo que a sua equipe chegue em\núltimo, os pontos contam!
+
+[68] 8683257433
+“Barreira de Choque”\rMuitas Barreiras esperam os seus\nPokémon! Vá mais rápido e com mais\fprecisão que os outros! Salte as\fBarreiras e chegue em primeiro!
+
+[69] e6d7d18533
+“Pega-bandeira”\rHá Bandeiras escondidas na praia.\nDispute cada uma e volte com o máximo\fde Bandeiras que puder!
+
+[70] d6458a2ac1
+“Círculo de Empurrões”\rChegou a hora de mostrar a Força dos\nseus Pokémon! Empurre os outros e\ffique no Círculo!
+
+[71] b0e61fbc39
+“Quebra-bloco”\rUma montanha de Blocos espera os\nseus Pokémon! Use a Força deles e\fquebre tudo!
+
+[72] b2332464b9
+“Pegador de Disco”\rDiscos vêm voando até você. Salte e\npegue-os no ar!\rNão deixe que encurralem você. Pegue o\nmáximo que puder!
+
+[73] a1cbc5efe0
+“Salto de Lâmpada”\rNunca se sabe até onde vai o próximo\npulo! Use o Salto e a Técnica dos seus\fPokémon para pontuar!
+
+[74] c813c4535e
+“Corrida de Revezamento”\rCorra até não aguentar mais! Três\nPokémon unidos em busca da vitória!
+
+[75] 8f9c790f33
+“Fora do Ringue”\rInvestidas entre Pokémon! Passe do\nlimite do seu Vigor e fique no Ringue!
+
+[76] d392d87fda
+“Lançamento de Neve”\rNum campo gelado, milhões de bolas de\nNeve esperam!\rMire e lance! Acerte o momento e\nmostre a sua técnica!
+
+[77] 67354375ce
+“Lança-bola”\rPonha o coração em cada bola! Ataque!\nDefenda o seu Gol!\rMire nos outros Gols! De quem será\na vitória?
+
+[78] 6c493de898
+Trabalhe com os seus Pokémon. Acredite\nneles e faça com que acreditem em você!\fAcredite no potencial deles. Deixe a\famizade levar a equipe à vitória!\rO Pokéathlon está sempre com você!
+
+[79] 160a073f3a
+Recarregue as energias com amizade! Dê\nSuco de Bolota aos seus Pokémon!
+
+[80] cffb4e2498
+Whitney: Oi, {STRVAR_1 3, 0, 0}! Veio para o\nPokéathlon? Eu também!\rEstou ansiosa desde que começou\na obra. É pertinho da Cidade de\fGoldenrod, sabia?\r
+
+[81] dc30faf046
+Hã?\rVocê ia participar do Pokéathlon\nvestindo isso?\rNão se preparou nem um pouco, né?\rVejamos… O seu tamanho é M ou P? Está\ncom mais cara de M…\rOK! Vou buscar um uniforme que combine\ncom você!\rQuem vai participar do Pokéathlon tem\nque ir com estilo, não é?\rEspere bem aí!\r
+
+[82] 7c2803977b
+Este é perfeito para você!\r
+
+[83] 67c7516312
+{STRVAR_1 3, 0, 0} recebeu um uniforme!
+
+[84] 8e4c90e295
+Ficou perfeito. Agora que está tudo\ncerto, eu vou…\rAh, não! Cadê os meus Pokémon?\rTenho que voltar. Até mais!\r
+
+[85] 163cfd4755
+A máquina de bebidas é para\nparticipantes! Dá até para usar os\fseus Pontos de Atleta.{YESNO 0}
+
+[86] bcfca2b29d
+Qual bebida você quer?{YESNO 0}
+
+[87] e8c890e240
+Clang!\rCaiu uma lata de {STRVAR_1 8, 0, 0}!\r
+
+[88] 753a66b910
+Clang!\rQue sorte! Caiu mais uma lata\nde {STRVAR_1 8, 0, 0}!\r
+
+[89] 7c96998b66
+O dinheiro não é suficiente…
+
+[90] a5247c5574
+Os pontos não são suficientes…
+
+[91] a6ac58786a
+Desistiu de comprar uma bebida.
+
+[92] 929c281361
+Abrindo os Dados do Pokéathlon…\r
+
+[93] f5afc75899
+Que dados você quer ver?{YESNO 0}
+
+[94] a7248c6371
+DADOS GERAIS {ALN_CENTER}
+
+[95] b4f15ea6e6
+DADOS DAS PROVAS {ALN_CENTER}
+
+[96] 32b71bf3c2
+DADOS DE AÇÕES {ALN_CENTER}
+
+[97] a1cd593f83
+SAIR {ALN_CENTER}
+
+[98] 2ac32c9b2e
+Acessando……
+
+[99] 9e755b8393
+Acessando…………
+
+[100] 38691a8af4
+Acessando………………
+
+[101] 9c5fb38ef6
+Agradecemos o acesso!
+
+[102] 5a48fcfaf8
+Boas-vindas à Loja do Museu!\r
+
+[103] c146604ff5
+Uau, que olhar atento você tem!\nPosso contar o meu último sonho?{YESNO 0}
+
+[104] b8193b2123
+Hmmm… Acho que o meu olho para\ntalentos já não é o mesmo…
+
+[105] 5ec0e079c9
+Eu adorava as provas de Salto.\rO meu recorde, no auge da carreira de\nPokéatleta, foi de 998 saltos!\rSó mais dois! Só faltavam mais dois!\rTive que parar por causa da idade… Será\nque você pode dar 1.000 saltos por mim?\r
+
+[106] 21dea67d11
+Bem, esse recorde pode dar tontura.\nMas você ainda é jovem. Vai conseguir!\rVou ficar aqui, esperando.
+
+[107] bb928fc546
+Oh! Você! Que coisa maravilhosa! Você\ndeu 1.000 saltos.\rFico muito feliz! É só uma lembrancinha,\nmas aceite, por favor.\r
+
+[108] b17ef6c10a
+Agora sou fã do seu trabalho. A idade\npesa, como você vê, mas vou torcer por\fvocê aconteça o que acontecer.
+
+[109] f0fea51c30
+Quer saber? Finalmente passei das\n500 investidas!\r
+
+[110] 83c8fab250
+Haha! Você vai bem, mas não tanto\nquanto eu. Será que existe um\fPokéatleta melhor de investida do que\feu? Ai, ai…
+
+[111] 3c8c743eb8
+Quer saber? Passei das 1.000\ninvestidas! Finalmente!\r
+
+[112] a33188a043
+Quer saber? Finalmente passei das\n2.000 investidas! Aposto que ninguém\fbate este recorde tão fácil!\r
+
+[113] 5d0ff20dcc
+……! Não! Não pode ser! O seu recorde é\nmaior que o meu?\rNãããão! …Tudo bem. Você venceu.\rAdmito a derrota total. Aceite isto,\npor favor.\r
+
+[114] 4254f66c00
+Ufa! É estranho, mas estou me sentindo\nmuito bem.\rLamento ter perdido, mas agora sei em\nque ponto estou.\rEntendi que há muitos Pokéatletas\nmelhores do que eu.\rÉ aqui que volto a crescer!\nContinue assim!

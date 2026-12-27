@@ -1,0 +1,95 @@
+# Dados do Pokéathlon: linhas até 160 px (o número fica à direita, em 208 px)
+#! nomes dialogo tela=160
+
+[2] c07a022db0
+{STRVAR_1 52, 0, 0}:{STRVAR_1 51, 1, 0}
+
+[3] 2d86c2a659
+???
+
+[4] 9b9fc28015
+Participações
+
+[5] 84127caebe
+Vitórias em circuitos
+
+[6] 2273f715cc
+Últimos lugares em circuitos
+
+[7] 5e7ae8d59e
+Bônus recebidos
+
+[8] 4db7a70068
+Vitórias em provas
+
+[9] 346f9d5373
+Últimos lugares em provas
+
+[10] f547fc9383
+Participações em conexão
+
+[11] 4040b12b2d
+Vitórias em conexão
+
+[12] ac5180eb07
+Últimos lugares em conexão
+
+[13] b15ecdadc6
+Tempo no Pokéathlon
+
+[14] 7ec0f9887a
+1º em Barreira de Choque
+
+[15] e6065d9166
+1º em Pega-bandeira
+
+[16] 304eec02d5
+1º em Círculo de Empurrões
+
+[17] 6f3a22d7fe
+1º em Quebra-bloco
+
+[18] f5943b406d
+1º em Pegador de Disco
+
+[19] 0bda1bd6f5
+1º em Salto de Lâmpada
+
+[20] 29cc39ab5f
+1º em Corrida de Revezamento
+
+[21] 4b9b9ec026
+1º em Fora do Ringue
+
+[22] 6325cdd874
+1º em Lançamento de Neve
+
+[23] 0986173554
+1º em Lança-bola
+
+[24] 4d66843ee4
+Ordens aos Pokémon
+
+[25] 96082670c9
+Arrancadas dos Pokémon
+
+[26] 5c6bf164e1
+Saltos dos Pokémon
+
+[27] 737401568a
+Investidas dos Pokémon
+
+[28] 445bdd04d4
+Trocas de Pokémon
+
+[29] a60bd87b3b
+Pokémon se atrapalharam
+
+[30] e7fcb2b9c4
+Pontos dos Pokémon
+
+[31] a9b8fe62e6
+Falhas dos Pokémon
+
+[32] 0a2b02518b
+Quedas dos Pokémon

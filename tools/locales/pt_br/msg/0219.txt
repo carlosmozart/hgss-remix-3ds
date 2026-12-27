@@ -18,37 +18,37 @@
 [6] 0b61867334
 Desculpe a demora!\rQue bom ter você no mundo dos Pokémon!\rEu sou o Professor Oak.\rMas todos me chamam de Professor\nPokémon.\rAntes de continuarmos, quero contar\numas coisas que você precisa saber\fsobre este mundo!\r
 
-[7] edd6abc97e
+[7] edd6abc97e dialogo=0
 Primeiro, vou explicar coisas\nimportantes sobre este jogo.\n\nToque no assunto que você\nquer conhecer melhor,\nna tela de baixo.
 
-[9] b5988d65d3
+[9] b5988d65d3 dialogo=0
 Vou explicar os controles.\n\nDá para controlar o jogo\ntocando na tela de baixo,\na tela de toque.\n\nToque no painel do canto\ninferior direito dela.
 
-[10] dab50f87a2
+[10] dab50f87a2 dialogo=0
 Tocando na tela assim,\nvocê confirma escolhas\ne avança as conversas.
 
-[11] 901c0f3433
+[11] 901c0f3433 dialogo=0
 Você também avança com\no Botão A quando o ícone dele\naparece na tela de toque.
 
-[12] df83462573
+[12] df83462573 dialogo=0
 Os botões na tela de toque\nmudam de acordo com\na situação.
 
-[13] e86462d15c
+[13] e86462d15c dialogo=0
 Agora, vou explicar\nos botões.\n\nMova o personagem pela tela\ncom o Direcional.
 
-[14] 329481ae8c
+[14] 329481ae8c dialogo=0
 Agora, vou explicar os botões.\n\nUse o Direcional para mover\no personagem.\n\nO Direcional também serve\npara escolher opções.
 
-[15] 3907eff4c6
+[15] 3907eff4c6 dialogo=0
 Dá para usar as telas com\nos botões, sem tocar\nna tela de toque.
 
-[16] b596ca4648
+[16] b596ca4648 dialogo=0
 Confirma, examina, conversa\ne avança o texto.\n\nSai, cancela uma escolha\ne cancela um modo.
 
-[17] 22f00b0652
+[17] 22f00b0652 dialogo=0
 Move o cursor nos menus.\n\nUsa um Item Chave já\nregistrado, como\na Bicicleta.
 
-[23] 5945e71cff
+[23] 5945e71cff dialogo=0
 Se esta marca aparecer na\njanela de mensagem, há\nbotões que você pode tocar\nna tela de baixo.
 
 [25] ec1d83e52f
@@ -57,22 +57,22 @@ Se esta marca aparecer na\njanela de mensagem, há\nbotões que você pode tocar
 [26] 5fa339d07b
 Entendeu tudo até aqui?{YESNO 0}
 
-[28] f8c17e35a9
+[28] f8c17e35a9 dialogo=0
 Você está prestes a entrar em\num mundo onde viverá uma\ngrande aventura só sua.
 
-[29] 6da1f419b6
+[29] 6da1f419b6 dialogo=0
 Fale com as pessoas e olhe tudo\npor onde passar: cidades,\nestradas ou cavernas.\nJunte informações e dicas\nde todos os lugares.
 
-[30] 6b58ba02fb
+[30] 6b58ba02fb dialogo=0
 Novos caminhos se abrem para\nquem ajuda os outros, vence\ndesafios e resolve mistérios.
 
-[31] e8e8b00cf6
+[31] e8e8b00cf6 dialogo=0
 Às vezes, alguém vai querer\nbatalhar com você.\nOutras vezes, criaturas selvagens\nvão surgir no seu caminho.\n\nSuperando esses obstáculos,\nvocê ganhará muita força.
 
 [32] dc8d1c02b2
 Mas a sua aventura não é\nsó para ficar mais forte.
 
-[33] 9f7967c8d7
+[33] 9f7967c8d7 dialogo=0
 Nessa viagem, esperamos que\nvocê conheça muita gente\ne que, com essas pessoas,\ncresça também.\n\nEsse é o objetivo mais\nimportante desta aventura.
 
 [34] b1b4729c47

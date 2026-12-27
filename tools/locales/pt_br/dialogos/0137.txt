@@ -1,0 +1,52 @@
+# Domo Pokéathlon: lado de fora, Magnus e barraca do Suco de Bolota
+#! nomes dialogo tela=214
+[0] Muahaha!|
+[1] Eu sinto!|O brilho nos seus olhos! O brilho da amizade!|Você leva jeito. E {V0, 1, 0} é um Pokémon e tanto!|Já dá para participar do Pokéathlon, fera!|E o principal: a sua união com os Pokémon e a confiança neles me fazem acreditar num potencial infinito!|Muito bem. Venha comigo!|
+[2] O que achou? Este é o Domo Pokéathlon!|
+[3] O Pokéathlon é um festival esportivo para Treinadores e Pokémon!|Dentro do Domo, vários desafios esperam Treinadores e Pokémon para pôr a amizade à prova. Que tal experimentar?|
+[4] Você é incrível, fera! Que bela surpresa!|Ver um Pokéatleta com tanto potencial é uma alegria! Que bom que trouxe o Pokéathlon para Johto.|...Meu nome é Magnus. Ainda vamos nos ver, fera.|Magnus: Até mais, jovem Pokéatleta!|
+[5] Eu sinto!|O brilho nos seus olhos! O brilho da amizade!|Já dá para participar do Pokéathlon, fera!|E o principal: a sua confiança e a sua parceria com os Pokémon me fazem acreditar que tudo é possível!|Muito bem. Venha comigo, fera!|
+[6] Hmmm...|
+[7] Correr, pular e... São tantas provas para os Pokémon! Qual delas eu devo tentar?
+[8] ODDISH: Odd! Odd!
+[9] Pokémon não são só batalhas!
+[10] MEOWTH: Miaaau!
+[11] Ele não é bom de batalha... mas nenhum Pokémon ganha dele na corrida, graças à nossa caminhada de toda manhã!
+[12] Uf, uf! Treinar todo dia é o caminho certo para a glória!|Dar 1.000 arrancadas! Essa é a minha meta por enquanto.|
+[13] Qual é a sua meta? Ter uma meta deixa a vida mais gostosa.
+[14] ............ Oh, você já deu 1.000 arrancadas?|Eu achava que era quase impossível, mas você me deu coragem.|Valeu! Aceite isto, por favor!|
+[15] Virei seu fã! Por você, eu correria até o fim do mundo! Pode contar com a minha torcida!
+[16] PIDGEY: Pru, pru!
+[17] Já ouviu falar do Suco de Bolota?|Com comida e bebida, os Pokémon podem melhorar o Desempenho deles.|O Suco de Bolota é uma bebida criada em pesquisas de nutrição para melhorar o Desempenho.|Dê o suco ao seu Pokémon antes de uma prova do Pokéathlon, e ele vai mostrar todo o potencial que tem!
+[18] SLOWBRO: Uíque!
+[19] Cada Pokémon tem um jeito só dele.|Um verdadeiro Pokéatleta sabe disso e faz surgir o verdadeiro Desempenho dos seus Pokémon!
+[20] MACHOP: Matchau!
+[21] Oh! Hoje eles estão ótimos!|Ontem não estavam muito bem, mas hoje a vitória é nossa!
+[22] SLOWPOKE: Muaaah!
+[23] FARFETCH’D: Terêê!
+[24] PSYDUCK: Quaaack!
+[25] Energia para beber! Boas-vindas à barraca do Suco de Bolota!|Você já dá Suco de Bolota para os seus Pokémon? Quer que eu explique como funciona?
+[26] Energia para beber! Boas-vindas à barraca do Suco de Bolota!|Hã? Que cara de dúvida é essa? Você não conhece o Suco de Bolota? Então tome, leve isto!|
+[27] {P} recebeu o Liquidificador de Bolotas!
+[28] Você guardou o Liquidificador na Caixa Bolotas.|
+[29] Com o Liquidificador de Bolotas, você faz Suco de Bolota para os seus Pokémon mostrarem todo o potencial!|É muito fácil! É só pôr Bolotas no Liquidificador. Ponha quantas couberem!|Quanto mais, melhor! Depois, é só andar!|Pode até correr, se quiser... 98... 99... 100 passos!|Pronto! Aí é só abrir e dar para o seu Pokémon, ou beber também.|Aqui você também compra Suco de Bolota. Que tal experimentar para ver como é?|Mais alguma pergunta?
+[30] O Suco de Bolota melhora o Desempenho do Pokémon! Todo Pokémon tem pontos fortes e fracos.|Mas não há com que se preocupar. Com o Suco de Bolota, dá para levar o Desempenho ao máximo!|Você vai precisar!|Mais alguma pergunta?
+[31] Escolha um dos três Liquidificadores.|O rótulo diz que tipo de suco é. Cada suco tem um efeito diferente.|Use o que combina com a prova de que você vai participar. É assim que se faz um grande Pokéatleta.|Mas não esqueça! Se o Desempenho do seu Pokémon já está no máximo, não dá para aumentar mais.|Confira o Desempenho do Pokémon antes de dar o Suco de Bolota.|Mais alguma pergunta?
+[32] Recarregue as energias com amizade! Conheça o Suco de Bolota! Escolha um da prateleira!
+[33] Você tem bom gosto! {V8, 1, 0} de {P}! Só ${V53, 2, 0}! Uma pechincha!
+[34] Agradeço a compra! Para qual Pokémon você quer dar?|
+[35] Recarregue as energias com amizade! Volte quando quiser mais!|
+[36] Que pena! Volte quando quiser vencer!|
+[37] Oh, o seu dinheiro não é suficiente!|
+[38] {V8, 1, 0} de {P}! Só ${V53, 2, 0}! Uma pechincha!
+[39] Oi! O que vai querer?|
+[40] O sabor é {V52, 3, 0}! A suavidade é {V52, 4, 0}!|
+[41] Comentário de quem fez//Alguém, em algum lugar, preparou isto! O misterioso {V8, 1, 0}!|Pode aumentar. Pode diminuir. Que a sorte acompanhe este suco!|
+[42] Comentário de quem fez//Pouca gente conhece!|{V8, 1, 0} de {P}, novo talento do Pokéathlon!|O caminho até a perfeição é longo! Mas há quem não resista! É o brilho do {V8, 1, 0}!|
+[43] Comentário de quem fez//Você já sabe de quem é!|Foi com este {V8, 1, 0} que certo Pokéatleta chegou aonde chegou! Prove quando faltar pique!|
+[44] Comentário de quem fez//Não conhece? Ninguém quer ouvir isso!|Está na hora de provar o {V8, 1, 0} de {P}, a marca de uma nova era!|
+[45] Comentário de quem fez//{V8, 1, 0}, a criação daquele Pokéatleta tão popular!|Talvez você nunca aperte a mão do ídolo, mas pode beber o mesmo suco!|Um suco obrigatório para todo Pokéatleta!|
+[46] Comentário de quem fez//{V8, 1, 0}! A criação daquele Pokéatleta de elite!|Talvez nunca mais apareça outro. Se você não vencer hoje, vai vencer quando?|Para quem quer vencer hoje, eis o suco da vitória!|
+[47] Comentário de quem fez//{V8, 1, 0} do Pokéatleta lendário!|Este suco cresceu lado a lado com {P}!|Beba, e o caminho da vitória aparece! Com ele, você vira lenda!|
+[48] Melhora o Desempenho do seu Pokémon!|Com o Suco de Bolota, ele brilha como nunca!
+[49] ~Domo Pokéathlon//O Lugar dos Verdadeiros Pokéatletas!

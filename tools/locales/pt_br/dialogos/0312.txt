@@ -1,0 +1,47 @@
+# Recepção do Pokéathlon: inscrição, circuitos, prêmios e Pokéathlon por conexão
+#! nomes dialogo tela=214
+[0] Boas-vindas! Aqui é a recepção para inscrições.|Quer tentar o Pokéathlon?
+[1] Boas-vindas. Aqui é a recepção da Copa Suprema.|Os maiores Pokéatletas esperam por você. Quer encarar o desafio?
+[2] Mais alguma coisa?
+[3] Qual circuito você quer tentar?
+[4] Quer tentar o//{STRVAR_4 1, 3, 0}?
+[5] Por aqui, por favor.|
+[6] O Pokéathlon vai começar agora mesmo. A cor da sua equipe é vermelho.|Boa sorte!|
+[8] {P} trocou de roupa.
+[10] Participe na próxima vez.
+[11] O que você quer saber?
+[12] O Pokéathlon é um festival esportivo em que você e três Pokémon disputam três provas.|As provas são variadas, para aproveitar o que cada Pokémon tem de melhor.|Venha participar com três Pokémon!|
+[13] A Copa Suprema é um circuito especial, só para os maiores Pokéatletas do mundo.|Quem vence a Copa Suprema ganha mais pontos do que o normal!|Venha desafiar os maiores Pokéatletas!|
+[14] O Circuito de Velocidade tem três provas que pedem um bom Desempenho em Velocidade.|“Barreira de Choque” Salte as Barreiras e chegue em primeiro!|“Pega-bandeira” Pegue Bandeiras depressa!|“Corrida de Revezamento” Mostre o seu trabalho em equipe!|Quem vence ganha a Medalha de Velocidade.|Para estas provas, escolha três Pokémon com boa Velocidade.|
+[15] O Circuito de Força tem três provas que pedem um bom Desempenho em Força.|“Quebra-bloco” Quebre todos os Blocos!|“Círculo de Empurrões” Empurre todos para fora e fique dentro!|“Lança-bola” Tire todos da frente e role as bolas até o Gol!|Quem vence ganha a Medalha de Força.|Para estas provas, escolha três Pokémon com boa Força.|
+[16] O Circuito de Vigor tem três provas que pedem um bom Desempenho em Vigor.|“Fora do Ringue” Jogue todos longe e fique no Ringue!|“Corrida de Revezamento” O segredo é o Vigor dos três!|“Quebra-bloco” Quebre tudo enquanto o Vigor aguentar!|Quem vence ganha a Medalha de Vigor.|Para estas provas, escolha três Pokémon com bom Vigor.|
+[17] O Circuito de Salto tem três provas que pedem um bom Desempenho em Salto.|“Salto de Lâmpada” Pule até o céu e acerte as Lâmpadas!|“Pegador de Disco” Salte e pegue os Discos voadores!|“Barreira de Choque” Passe limpo por cima das Barreiras!|Quem vence ganha a Medalha de Salto.|Para estas provas, escolha três Pokémon com bom Salto.|
+[18] O Circuito de Técnica tem três provas que pedem um bom Desempenho em Técnica.|“Lançamento de Neve” Mire nos outros e jogue Neve!|“Lança-bola” Role as bolas até o Gol!|“Pega-bandeira” Vire depressa e pegue Bandeiras!|Quem vence ganha a Medalha de Técnica.|Para estas provas, escolha três Pokémon com boa Técnica.|
+[19] Bom trabalho!|Você vai receber Pontos de Atleta de acordo com o seu resultado.|
+[20] {P} recebeu//{V53, 2, 0} pontos!
+[22] Pela vitória nas provas, você ganha mais {V52, 2, 0} pontos.|
+[23] Pela atuação de hoje, Pokéatleta {P} pode entrar na sala da “Confiança”. Meus parabéns!|
+[24] Pela atuação de hoje, Pokéatleta {P} pode entrar na sala do “Potencial”. Meus parabéns!|
+[25] Pela atuação de hoje, Pokéatleta {P} pode entrar na sala da “Amizade”. Meus parabéns!|
+[26] Boas-vindas. Aqui é a recepção do Link do Pokéathlon.|Você e os seus amigos podem competir no mesmo circuito.|Quer tentar?
+[27] Decidam quem vai liderar o grupo.|As outras pessoas devem escolher “ENTRAR NO GRUPO”.
+[28] A Comunicação Sem Fio do DS será iniciada.
+[29] Erro de comunicação.|Refaça o registro desde o começo, por favor.
+[30] {STRVAR_4 1, 3, 0}. A cor da sua equipe é vermelho.
+[31] =30 vermelho>azul
+[32] =30 vermelho>verde
+[33] =30 vermelho>amarelo
+[34] Além disso, você ganha um bônus de segundo lugar de {V52, 2, 0} pontos.|
+[35] {P} trocou de roupa.
+[36] Por aqui, por favor!
+[37] Ah, não! Parece que faltam Pokémon.|Para participar do Pokéathlon, você precisa ter pelo menos três Pokémon.|O Pokéathlon reúne Pokémon de todo tipo e de todo lugar.|Quanto mais, melhor! Traga vários Pokémon e você vai ver.
+[38] Boas-vindas. Aqui é a recepção do Link do Pokéathlon.|Minha nossa! É a sua primeira vez, não é?|Nesse caso, vá primeiro à recepção “Individual”.|É o balcão do meio, à direita daqui.|Lá você se informa sobre o Pokéathlon e escolhe um circuito.
+[39] O Link do Pokéathlon é um festival esportivo em que você e três Pokémon disputam quatro provas.|Os seus amigos podem competir nas mesmas provas.|As provas são variadas, para aproveitar o que cada Pokémon tem de melhor.|Traga os seus amigos para o Link do Pokéathlon.|
+[40] O Circuito Velocidade e Salto tem quatro provas que pedem um bom Desempenho em Velocidade e Salto.|“Barreira de Choque” Salte as Barreiras e chegue em primeiro!|“Salto de Lâmpada” Alcance as Lâmpadas depressa!|“Pegador de Disco” Pegue os Discos sem parar!|“Corrida de Revezamento” Aqui, só com muita Velocidade!|Quem vence ganha a Medalha de Velocidade e a Medalha de Salto.|Escolha três Pokémon com boa Velocidade e bom Salto e traga também os seus amigos.|
+[41] O Circuito Salto e Técnica tem quatro provas que pedem um bom Desempenho em Salto e Técnica.|“Salto de Lâmpada” Mostre técnica no salto e toque as Lâmpadas!|“Pegador de Disco” Salte e pegue os Discos!|“Pega-bandeira” Mostre o seu jogo e junte Bandeiras!|“Lançamento de Neve” Mire com precisão!|Quem vence ganha a Medalha de Salto e a Medalha de Técnica.|Escolha três Pokémon com bom Salto e boa Técnica e traga também os seus amigos.|
+[42] O Circuito Técnica e Força tem quatro provas que pedem um bom Desempenho em Técnica e Força.|“Lança-bola” Mire no Gol e chute!|“Lançamento de Neve” Preparar, apontar, fogo!|“Pega-bandeira” Mostre o seu jogo e junte Bandeiras!|“Quebra-bloco” Os Blocos não param de vir! Quebre todos!|Quem vence ganha a Medalha de Técnica e a Medalha de Força.|Escolha três Pokémon com boa Técnica e boa Força e traga também os seus amigos.|
+[43] O Circuito Força e Vigor tem quatro provas que pedem um bom Desempenho em Força e Vigor.|“Quebra-bloco” Os Blocos não param de vir! Quebre todos!|“Círculo de Empurrões” Empurre os outros e fique no Círculo!|“Lança-bola” Role a bola até acabar a energia!|“Fora do Ringue” Derrube todos do Ringue e fique em cima!|Quem vence ganha a Medalha de Força e a Medalha de Vigor.|Escolha três Pokémon com boa Força e bom Vigor e traga também os seus amigos.|
+[44] O Circuito Vigor e Velocidade tem quatro provas que pedem um bom Desempenho em Vigor e Velocidade.|“Corrida de Revezamento” Vigor e Velocidade são o segredo!|“Fora do Ringue” Derrube os outros e sobreviva!|“Barreira de Choque” Salte e chegue em primeiro!|“Círculo de Empurrões” Empurre os outros e fique no Círculo!|Quem vence ganha a Medalha de Vigor e a Medalha de Velocidade.|Escolha três Pokémon com bom Vigor e boa Velocidade e traga também os seus amigos.|
+[45] O Circuito Mestre é difícil e tem provas diferentes a cada vez.|As equipes têm que dar tudo para completar o circuito, seja ele qual for!|O Circuito Mestre não dá medalhas.|Em compensação, dá o dobro de Pontos de Atleta.|Reúna os seus amigos e venha tentar.|
+[46] Desta vez, {P} fez {V52, 1, 0}! E ganhou {V53, 2, 0} pontos!|
+[47] Desta vez, {P} fez {V52, 1, 0}!|Como foi no Circuito Mestre, ganhou {V53, 2, 0} pontos!|

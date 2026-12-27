@@ -1,0 +1,293 @@
+# Pokéathlon: narração, títulos dos competidores, placares e regras das provas.
+# Placares: [152-165] fonte 4; [177-186] até 174 px; [198-207] até 192 px; regras curtas em 192 px
+# e 3 linhas; regras longas em 220 px e 9 linhas; botões [240-243] até 56/40 px; [303] até 126 px.
+#! nomes dialogo tela=210
+[0] Boas-vindas ao Pokéathlon!|O evento de hoje é o... {STRVAR_4 1, 0, 0}!|Quem vai brilhar mais hoje? Vamos conhecer os competidores!|
+[1] Equipe {V3, 0, 0}: {V1, 1, 0}, {V1, 2, 0} e {V1, 3, 0}!|
+[2] Muito bem, tudo pronto! Rumo ao topo! Vamos ao...|{ALN_CENTER}{SIZE 200}POKÉATHLON!|
+[3] Bom trabalho, atletas!|Que equipe lutou mais? Já temos os resultados!|Mas antes... quem está transbordando garra?|
+[4] Um Bônus de Desafio para os Pokémon e a Equipe!|
+[5] {V52, 1, 0} pontos para a equipe {V3, 0, 0}!|
+[6] E agora, os prêmios individuais...|
+[7] O Bônus Sem Falhas!|
+[8] {V0, 1, 0}, da equipe {V3, 0, 0}!
+[9] Desta vez, não houve.|
+[10] É isso!|
+[11] Continuando... quem fez mais pontos!|
+[12] {V0, 1, 0}, da equipe {V3, 0, 0}!
+[13] É isso!|
+[14] A seguir... o prêmio do esforço!|
+[15] O Pokémon que mais saltou...|
+[16] O Pokémon que mais acertou...|
+[17] O Pokémon que mais falhou...|
+[18] O Pokémon que mais deu arrancadas...|
+[19] O Pokémon que mais deixou pontos escaparem...|
+[20] {V0, 1, 0}, da equipe {V3, 0, 0}!
+[21] É isso!|
+[22] Por fim... vamos somar os pontos das provas!|
+[23] Prova {V50, 0, 0}!
+[24] O quê? Um empate!? Bem, empate a gente resolve no sorteio!|Não, não, hmm... ...|... Já sei!|
+[25] A vitória geral, com {V52, 0, 0} pontos...|
+[26] {ALN_CENTER}{SIZE 200}Equipe {V3, 0, 0}!|
+[27] A equipe {V3, 0, 0} ganhou a Medalha de {STRVAR_4 3, 1, 0}!|
+[28] A equipe {V3, 0, 0} ganhou as Medalhas de {STRVAR_4 3, 1, 0} e {STRVAR_4 3, 2, 0}!|
+[29] A equipe {V3, 0, 0} bateu o próprio recorde no {STRVAR_4 1, 1, 0}!|
+[30] Você foi bem no {STRVAR_4 1, 0, 0}!|
+[31] Meus parabéns! Foi um Desempenho maravilhoso!|Continue rumo ao topo do Pokéathlon!|É isso aí... Pokéathlon//até o fim e...|{ALN_CENTER}{SIZE 200}PARA SEMPRE!|
+[32] {V55, 1, 0} participações! Um novo nome entre os Pokéatletas!|
+[33] {V55, 1, 0} participações! Uma estrela cadente entre os Pokéatletas!|
+[34] {V55, 1, 0} participações! Uma supernova entre os Pokéatletas!|
+[35] {V55, 1, 0} participações! Uma explosão do tamanho de uma galáxia!|
+[36] Rumo ao campeonato! Numa estrela cadente do Pokéathlon!|
+[37] {V55, 1, 0} vitórias gerais! O Pokéathlon é seu!|
+[38] {V55, 1, 0} vitórias gerais! Amanhã, conquiste o Pokéathlon!|
+[39] {V55, 1, 0} vitórias gerais! O Pokéathlon é meu!|
+[40] Quem se esforça e não falha... com certeza melhora!|
+[41] {V55, 1, 0} vezes em último lugar! Tudo bem. Vou continuar tentando!|
+[42] {V55, 1, 0} vezes em último lugar! Isso não tem a menor importância!|
+[43] {V55, 1, 0} vezes em último lugar! Ninguém nunca viu as minhas costas!|
+[44] Rumo ao primeiro lugar! Começa hoje!|
+[45] {V55, 1, 0} vezes em primeiro lugar! Muito bem! Quer vir comigo?|
+[46] {V55, 1, 0} vezes em primeiro lugar! Ainda tem alguém contando?|
+[47] {V55, 1, 0} vezes em primeiro lugar! Não me diga que venci de novo?!|
+[48] Não tenha medo de falhar! Cair não é o fim!|
+[49] {V55, 1, 0} vezes em último lugar! Se cair sete vezes, levante oito!|
+[50] {V55, 1, 0} vezes em último lugar! É a minha marca registrada!|
+[51] {V55, 1, 0} vezes em último lugar! É por este recorde que me conhecem!|
+[52] Vitória na força? Ou só na sorte?!|
+[53] Bônus no encerramento. Sorte {V55, 1, 0} vezes?!|
+[54] Bônus no encerramento. {V55, 1, 0} vezes. Isso é força de verdade!|
+[55] Bônus no encerramento. {V55, 1, 0} vezes. Sorte e força de verdade!|
+[56] Sempre dando ordens aos Pokémon! Um grito por muitos campeonatos!|
+[57] Será que essa parceria basta para mudar a história?|
+[58] Vejam só! Que parceria! É incrível! Dá para sentir a amizade!|
+[59] Isso mesmo. A gente lê o pensamento um do outro!|
+[60] Cair não é o fim! Enquanto houver campeonato!|
+[61] {V55, 1, 0} falhas! Só aumentou o número de desmaios!|
+[62] {V55, 1, 0} falhas! A falha é só um atalho para o sucesso!|
+[63] {V55, 1, 0} falhas! A falha é a mãe do sucesso!|
+[64] Sempre mirando o céu! Tudo o que houver lá em cima!|
+[65] Voe alto! Dá para voar até qualquer lugar!|
+[66] Existe um amanhã que só você vê. Salte até ele!|
+[67] Do outro lado do céu, brilha o amanhã! Você nasceu para pegá-lo!|
+[68] Este ponto e aquele também: vamos pegar todos!|
+[69] Um ponto nunca é inútil! É um atalho para o sucesso!|
+[70] Não despreze um só ponto! Esteja sempre um passo à frente!|
+[71] Muito bem! A realeza dos pontos! Todos os pontos são meus!|
+[72] Toma essa! E mais essa! Dou investida em tudo o que aparecer!|
+[73] Muito bem! A fera das investidas! O número de vezes: {V55, 1, 0}!|
+[74] Investida rumo à vitória! {V55, 1, 0} vezes, aliás!|
+[75] Nada fica no meu caminho! {V55, 1, 0} investidas!|
+[76] Por que caiu tão longe?! Tem um buraco ali, por acaso?|
+[77] Cair de tão alto! Essa emoção me conquistou!|
+[78] Um Pokéatleta que luta até na beira do ringue! Isso é que é seriedade!|
+[79] É sempre a última chance! Por isso, levo tudo a sério!|
+[80] Que talento para a corrida! Uma arrancada pelo Pokéathlon!|
+[81] Corra! Agarre a vitória! Vá com tudo! Agarre o amanhã!|
+[82] Acha que me acompanha? Rápido... mais rápido... o mais rápido!|
+[83] Correndo como um relâmpago! Os seus olhos acompanham?!|
+[84] Força não é tudo! Para vencer, também é preciso estratégia!|
+[85] Tudo se resolve com a cabeça! Dá até para mover o mundo!|
+[86] Prepare-se sempre! Essa estratégia pode virar do avesso!|
+[87] Quem sabe tudo de Pokémon consegue o melhor Desempenho!|
+[88] Você não está só! Todos aqui competem com você!|
+[89] Competir sempre com todo mundo! Isso é força de verdade!|
+[90] Lutar com os outros fortalece. Então, use a força deles para lutar!|
+[91] Dentro de você há muitos amigos e muitos Pokémon!|
+[92] Ao enfrentar um guerreiro de verdade, a vitória está ao seu alcance!|
+[93] Lá fora há muitos Pokémon fortes! Eles vieram competir!|
+[94] Você não pode perder para eles! Já venceu vezes demais!|
+[95] Fique cada vez mais forte no Pokéathlon! Assim, vai vencer ainda mais!|
+[96] As suas derrotas provam a sua força! Mostram que enfrentou guerreiros!|
+[97] Há muita gente forte por aí. Você sabe disso melhor do que ninguém!|
+[98] Compita sempre com alguém! E divida com ele essa disputa!|
+[99] Não ligo para vencer ou perder, só quero enfrentar os melhores!|
+[100] Deixe as Barreiras comigo! Ninguém ama Barreiras mais do que eu!|
+[101] Não há Barreira que eu não salte! Olhe só que passadas lindas!|
+[102] Passo por qualquer obstáculo, salto qualquer Barreira!|
+[103] Barreira não é obstáculo! É só dar a volta!|
+[104] Nasci para pegar Bandeiras! Nesta praia, mando eu!|
+[105] Quem vê uma Bandeira pensa em mim! Sou a lenda das Bandeiras!|
+[106] A areia da praia é o meu campo! Corro por ela à vontade!|
+[107] Não há Bandeira que eu não pegue! E vou pegar o campeonato também!|
+[108] Empurra! Empurra! Empurra! Tudo para o lado!|
+[109] Empurro qualquer coisa! Tiro todos do Círculo e fico só eu!|
+[110] Empurrar, para mim, é outra dimensão! Nasci para empurrar!|
+[111] Está sentindo a pressão? Eu empurro até sem encostar!|
+[112] Quebra! Racha! Estraçalha! Nasci para quebrar Blocos!|
+[113] Não há nada que eu não quebre! Sou a realeza da destruição do Pokéathlon!|
+[114] Ali deve ter um muro enorme! Só esperando que eu o quebre!|
+[115] Continue quebrando Blocos... e você vai ver a montanha ali na frente.|
+[116] O meu corpo pega sozinho qualquer Disco que aparece!|
+[117] Vim pegar os Discos e pegar o Pokéathlon!|
+[118] O Disco que você pegou é a estrela cadente de amanhã!|
+[119] Pode vir que eu pego! Pego qualquer Disco que aparecer!|
+[120] O salto foi como o vento! A forma foi como uma nuvem!|
+[121] Salte alto, até o céu! Sem peso nenhum!|
+[122] Um Pokéatleta que lê o vento e controla o ar.|
+[123] Dentro de mim, não há fronteira entre o chão e o céu!|
+[124] Ninguém me segura! Nasci para correr!|
+[125] Nunca vi tanta força! Correndo o dia inteiro!|
+[126] Quando começo, não paro mais! Vivo num Pokéathlon eterno!|
+[127] O meu motor é a amizade, e o meu combustível é a vitória!|
+[128] Não há a menor chance! Vou derrubar todos os Pokémon!|
+[129] Entrar no Ringue é o fim! Lute para ser o último Pokémon de pé!|
+[130] No Ringue, mando eu! Entre por sua conta e risco!|
+[131] Afinal, quem é você? É isso que o Ringue vai dizer!|
+[132] O melhor lançamento de Neve do mundo! Com essa mira, dá para vencer!|
+[133] As Bolas de Neve que lançamos são bolas de amizade!|
+[134] Que rajada de lançamentos! Para quem é essa Bola de Neve?!|
+[135] De onde ela vem agora? As Bolas de Neve parecem se dividir!|
+[136] Ninguém para esta bola! Ela entra em qualquer Gol que eu mirar!|
+[137] Use essa parceria maravilhosa e faça o Gol!|
+[138] Que jogo de pés esplêndido! Rumo ao sucesso!|
+[139] Viva com a bola. Viva dentro da bola!|
+[140] Dar os pontos de presente aos outros. É o próprio jogo limpo.|
+[141] Sorria até quando errar! O Pokéathlon não é só vencer!|
+[142] Você não hesita em mirar no próprio Gol!|
+[143] Não briguem por quem fez gol contra! Isso é amizade!|
+[144] Por que você chama tanta atenção? Vencer não é tudo no Pokéathlon.|
+[145] Chegou! O que todos esperavam! Autógrafos depois da competição!|
+[146] Se quer me ver vencer, vou mostrar como é que se faz!|
+[147] Quando dou o meu melhor e venço, faço todo mundo feliz!|
+[152] ~Rodada {V50, 0, 0}/6
+[154] ~ Próx.: {V1, 0, 0}
+[156] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0}.{V51, 1, 0} segundos
+[157] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0}
+[158] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0} pontos
+[159] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0} blocos
+[160] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0} pontos
+[161] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0} pontos
+[162] ~{ALN_CENTER}Total dos Pokémon: {V51, 0, 0}.{V50, 1, 0} voltas
+[163] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0} pontos
+[164] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0}
+[165] ~{ALN_CENTER}Total dos Pokémon: {V52, 0, 0} pontos
+[166] ~{ALN_CENTER}{SIZE 200}Barreira de Choque
+[167] ~{ALN_CENTER}{SIZE 200}Pega-bandeira
+[168] ~{ALN_CENTER}{SIZE 200}Círculo de Empurrões
+[169] ~{ALN_CENTER}{SIZE 200}Quebra-bloco
+[170] ~{ALN_CENTER}{SIZE 200}Pegador de Disco
+[171] ~{ALN_CENTER}{SIZE 200}Salto de Lâmpada
+[172] ~{ALN_CENTER}{SIZE 200}Revezamento
+[173] ~{ALN_CENTER}{SIZE 200}Fora do Ringue
+[174] ~{ALN_CENTER}{SIZE 200}Lançamento de Neve
+[175] ~{ALN_CENTER}{SIZE 200}Lança-bola
+[176] ~{ALN_CENTER}Melhor recorde
+[177] ~{ALN_CENTER}Total da equipe: {V52, 0, 0}.{V51, 1, 0} s
+[178] ~{ALN_CENTER}Total da equipe: {V52, 0, 0}
+[179] ~{ALN_CENTER}Total da equipe: {V52, 0, 0} pontos
+[180] ~{ALN_CENTER}Total da equipe: {V52, 0, 0} blocos
+[181] ~{ALN_CENTER}Total da equipe: {V52, 0, 0} pontos
+[182] ~{ALN_CENTER}Total da equipe: {V52, 0, 0} pontos
+[183] ~{ALN_CENTER}Total da equipe: {V51, 0, 0}.{V50, 1, 0} voltas
+[184] ~{ALN_CENTER}Total da equipe: {V52, 0, 0} pontos
+[185] ~{ALN_CENTER}Total da equipe: {V52, 0, 0}
+[186] ~{ALN_CENTER}Total da equipe: {V52, 0, 0} pontos
+[187] ~{ALN_CENTER}Local: Domo da Pista
+[188] ~{ALN_CENTER}Local: Domo da Praia
+[189] ~{ALN_CENTER}Local: Domo da Luta
+[190] ~{ALN_CENTER}Local: Domo da Luta
+[191] ~{ALN_CENTER}Local: Domo da Praia
+[192] ~{ALN_CENTER}Local: Domo do Salto
+[193] ~{ALN_CENTER}Local: Domo de Terra
+[194] ~{ALN_CENTER}Local: Domo da Luta
+[195] ~{ALN_CENTER}Local: Domo da Neve
+[196] ~{ALN_CENTER}Local: Domo do Campo
+[197] ~{ALN_CENTER}Regras da prova
+[198] ~Corra e salte até a chegada!
+[199] ~Corra, pegue Bandeiras e volte!
+[200] ~Entre no Círculo!
+[201] ~Quebre muitos Blocos!
+[202] ~Pegue os Discos voadores!
+[203] ~Salte até as Lâmpadas acesas!
+[204] ~Corra em revezamento! Corra!
+[205] ~Tire os rivais do Ringue!
+[206] ~Acerte quantos Pokémon puder!
+[207] ~Leve a bola ao Gol dos outros!
+[208] ~{ALN_CENTER}Controles
+[209] ~190:Toque nos Pokémon para saltar! Controle os três ao mesmo tempo. Salte as Barreiras!
+[210] ~218:Na Barreira de Choque, você corre contra o tempo até a chegada. Salte as Barreiras e termine em primeiro. Os pontos dependem de quantos segundos os três Pokémon levaram para cruzar a linha de chegada.////Velocidade: rapidez na corrida//Salto: distância do salto
+[211] ~218:Toque nos Pokémon para saltar! Salte para passar pelas Barreiras!////Controle os três Pokémon ao mesmo tempo e chegue antes de todo mundo!
+[212] ~190:Deslize a caneta para mover o Pokémon! Acerte os outros por trás e pegue as Bandeiras!
+[213] ~218:Na Pega-bandeira, os três Pokémon se revezam para trazer Bandeiras. Dá para levar até nove de cada vez. Acerte os adversários por trás para roubar as Bandeiras deles.////Técnica: facilidade de movimento//Velocidade: rapidez na corrida
+[214] ~218:Deslize a caneta depressa sobre o Pokémon para movê-lo! Quanto mais longe, mais ele anda!////Seja mais rápido que os outros: junte o máximo de Bandeiras que puder e volte com elas!
+[215] ~190:Use a caneta para mover os Pokémon! Controle os três ao mesmo tempo!
+[216] ~218:No Círculo de Empurrões, você empurra os adversários. Quem está dentro de um Círculo quando a contagem acaba ganha pontos: o número escrito nele.////Força: força do empurrão//Vigor: fôlego para continuar empurrando
+[217] ~218:Use a caneta para mover os Pokémon!////Controle os três ao mesmo tempo e vá para o Círculo que vale mais pontos!
+[218] ~190:Toque nos Blocos para bater! Toque no botão de troca para passar ao próximo Pokémon!
+[219] ~218:No Quebra-bloco, é só quebrar Blocos. Troque de Pokémon quando ele se cansar. Você ganha pontos pelo número de Blocos quebrados.////Força: poder de destruição//Vigor: fôlego para continuar
+[220] ~218:Toque nos Blocos para quebrá-los! São muitos Blocos. Quebre o máximo que puder!////Toque no botão de troca para passar ao próximo Pokémon!
+[221] ~1) Mova os três Pokémon//com a caneta.//2) Toque para saltar e pegar!
+[222] ~218:No Pegador de Disco, você controla os três Pokémon ao mesmo tempo e salta para pegar os Discos que vêm do mar. Quanto mais ao fundo do campo você pega o Disco, mais pontos ganha.////Salto: altura do salto//Força: força do empurrão
+[223] ~218:1) Mova os Pokémon com a caneta. Controle os três ao mesmo tempo. Empurre os adversários para pegar os Discos!////2) Toque de leve no Pokémon para saltar! Pegue o máximo de Discos que puder!
+[224] ~190:Puxe o Pokémon para baixo depressa para saltar!
+[225] ~218:No Salto de Lâmpada, você controla os três Pokémon, que saltam para tocar as Lâmpadas que se acendem. Tente tocar o máximo de Lâmpadas num só salto.////Salto: altura do salto//Técnica: salto para os lados
+[226] ~218:Puxe os três Pokémon para baixo depressa e veja como eles saltam!////Puxe na diagonal para que eles saltem para o lado!
+[227] ~190:Deslize depressa para correr! Quanto mais rápido, melhor! Troque quando cansar!
+[228] ~218:Na Corrida de Revezamento, você passa de um Pokémon a outro e tenta correr o mais longe que puder. Troque de Pokémon quando ele se cansar. Só a distância percorrida vale pontos.////Vigor: resistência//Velocidade: rapidez na corrida
+[229] ~218:Deslize a caneta depressa para a direita para dar arrancadas!////Quanto mais você desliza, mais rápido o Pokémon corre!////Toque no botão de troca para passar ao próximo Pokémon!
+[230] ~1) Mova com a caneta.//2) Deslize rápido: investida!//3) Toque de leve: salto!
+[231] ~218:No Fora do Ringue, você empurra os adversários. Cada vez que derruba um deles do Ringue, você ganha pontos. Com o botão de troca no seu canto, você troca de Pokémon.////Vigor: resistência aos empurrões//Força: força da investida
+[232] ~218:1) Mova o Pokémon com a caneta!////2) Deslize depressa para dar uma investida! Jogue os adversários longe!////3) Toque de leve no Pokémon para saltar! Ele pode pisar nos outros!
+[233] ~1) Deslize para cima no Pokémon//e jogue Neve!//2) Toque para juntar mais Neve!
+[234] ~218:No Lançamento de Neve, você controla os três Pokémon ao mesmo tempo e acerta Bolas de Neve nos adversários. Vale ponto acertar qualquer um da equipe adversária.////Técnica: precisão do lançamento//Força: força da Bola de Neve
+[235] ~218:1) Deslize para cima no Pokémon para lançar uma Bola de Neve!////2) Com uma Bola de Neve na mão, toque no Pokémon para aumentá-la!////Bolas de Neve grandes podem fazer o adversário desmaiar com o impacto!
+[236] ~1) Controle os três Pokémon//e mova-os com a caneta!//2) Deslize rápido para arrancar!
+[237] ~218:No Lança-bola, você tenta levar a bola até o Gol dos adversários. Qualquer Gol deles vale pontos. Mas, se a bola entrar no seu próprio Gol, você perde pontos.////Técnica: distância da bola//Força: força da bola
+[238] ~218:1) Controle os três Pokémon ao mesmo tempo. Mova-os com a caneta!////2) Deslize depressa para dar uma arrancada! Durante a arrancada, dá para chutar para o Gol!
+[239] ~{ALN_CENTER}Prova {V50, 0, 0}
+[240] ~{ALN_CENTER}Detalhes
+[241] ~{ALN_CENTER}Regra
+[242] ~{ALN_CENTER}Mais
+[243] ~{ALN_CENTER}Voltar
+[244] ~{ALN_CENTER}As regras
+[245] ~{ALN_CENTER}Os controles
+[246,249] Muito bem! O resultado da primeira prova!?|
+[247,250] Que emoção! Como foi a segunda prova?!|
+[248] É o fim! Como foi a terceira prova?!|
+[251] Ainda não acabou! A terceira prova!?|
+[252] É o fim! Como foi a quarta prova?!|
+[253] {SIZE 200}Equipe {V3, 0, 0}!{SIZE 100}|Parabéns pelo primeiro lugar!|
+[254] Esta... foi uma disputa muito acirrada!|
+[255] O resultado desta prova vai ser decidido nos pontos!|
+[256] Na próxima disputa, faça também o máximo de pontos!|
+[257,272] Está só começando! Prepare-se para a próxima disputa!|
+[258,273] Que disputa vamos ver na próxima prova?!|
+[259,274] Ainda estão medindo a força uns dos outros? Mal posso esperar pela próxima!|
+[260,275] A primeira prova acabou! Daqui em diante, é para valer!|
+[261,281] Já é a prova final! Será que o jogo vira desta vez?!|
+[262,282] A próxima é a prova final! Dê o seu melhor!|
+[263,283] Já estamos na prova final! A vitória pode ser de qualquer um!|
+[264,284] Tudo depende da prova final! Dê tudo o que você tem!|
+[265,285] O estádio inteiro está em festa! É a prova final!|
+[266,286] Muito bem! Vou anunciar o resultado final!|
+[267,287] Será o que todos esperam?! Vou anunciar o resultado final!|
+[268,288] Todos deram o melhor de si! Vou anunciar o resultado final!|
+[269,289] Qual é a equipe número um?! Vou anunciar o resultado final!|
+[270,290] Que equipe leva o campeonato?! Vou anunciar o resultado final!|
+[271] Busque o maior total de pontos na próxima prova!|
+[276] É só a segunda prova! Que emoções nos esperam?|
+[277] Ainda resta força? A terceira prova já vai começar!|
+[278] Ainda não vimos nada! A próxima é a terceira prova!|
+[279] A última colocada ainda tem chance! Esta é a terceira prova!|
+[280] O estádio está em suspense! Lá vem a terceira prova!|
+[291] ~Tempo total: {V52, 0, 0}.{V51, 1, 0} segundos
+[292] ~Total: {V52, 0, 0}
+[293] ~Total: {V52, 0, 0} pontos
+[294] ~Total de blocos: {V52, 0, 0}
+[295] ~Total: {V52, 0, 0} pontos
+[296] ~Total: {V52, 0, 0} pontos
+[297] ~Distância total: {V51, 0, 0}.{V50, 1, 0} voltas
+[298] ~Total: {V52, 0, 0} pontos
+[299] ~Total: {V52, 0, 0}
+[300] ~Total: {V52, 0, 0} pontos
+[301] ~bl.
+[303] ~{ALN_CENTER}Resultado da prova
+[304] ~Pontos
+[305] ~Voltas
+[306] ~{ALN_CENTER}{V3, 0, 0}
+[307] ~{ALN_CENTER}+1
+[308] ~{ALN_CENTER}+2
+[309] ~{ALN_CENTER}-1
+[310] Esperando a escolha de todos...
+[311] ~{ALN_CENTER}Novo//{ALN_CENTER}Fôlego!

@@ -1,0 +1,20 @@
+# Escolha dos três Pokémon do Pokéathlon.
+#! nomes tela=130
+
+[0] 1507c40f04
+VOLTAR
+
+[1] 3f516fce1c
+NA EQUIPE
+
+[2] 1f60840471
+Vai com estes três?
+
+[3] 914720dc2d
+Vai com este Pokémon?
+
+[4] ae29a77b09
+Desistir da inscrição?
+
+[5] 3bfd4f5462
+Quais Pokémon vão?

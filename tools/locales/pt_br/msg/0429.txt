@@ -1,0 +1,83 @@
+# Personalizador de Áreas. Linhas de 176 px; nomes [16-27] até 96 px; botões até 48 px
+#! nomes dialogo tela=176
+
+[0] f4f4e4aa33
+O que fazer com esta Área?
+
+[1] e459ae8fcd
+Trocar por qual?
+
+[2] 4651f37f7b
+Mover para onde?
+
+[3] 37c8e46774
+Todos os objetos dela serão\nretirados. Tudo bem?
+
+[4] 24f096b221
+Voltar
+
+[6] 1a2285d888
+Sair
+
+[7] 3e44c92042
+Trocar
+
+[8] adc4e96a47
+Mover
+
+[9] 47b0c463ab
+{STRVAR_1 50, 0, 0}/2
+
+[10] 5e16cd55e0
+Objetos que os Pokémon\ndas planícies preferem
+
+[11] e0c395ca0e
+Objetos que os Pokémon\nda floresta preferem
+
+[12] 6824be39a3
+Objetos que os Pokémon\ndas rochas preferem
+
+[13] 3323989cbd
+Objetos que os Pokémon\nda água preferem
+
+[14] 3706d485c3
+Outros objetos
+
+[15] dfb90ea39a
+{STRVAR_1 51, 0, 0}
+
+[16] 0240b5832a
+Planícies
+
+[17] afb106c78f
+Campina
+
+[18] c31ca1b500
+Savana
+
+[19] c83dbbd3e6
+Pico
+
+[20] 932a425ed9
+Praia Rochosa
+
+[21] 5c43282756
+Área Alagada
+
+[22] f41c4e4dab
+Floresta
+
+[23] fb858d496a
+Pântano
+
+[24] 589187b10c
+Brejo
+
+[25] e23e2ab88a
+Área Árida
+
+[26] c61755a1ee
+Montanha
+
+[27] f6db3f96e9
+Deserto

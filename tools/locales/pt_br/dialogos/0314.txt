@@ -1,0 +1,126 @@
+# Recordes, Medalhas e Troféus do Pokéathlon. Larguras: títulos até 110 px [2]; provas [87-105]
+# até 86 px; medalhas [4] até 88 px; troféus [12-15] até 126 px; botões [0,1,110,111] até 48 px.
+#! nomes dialogo tela=224
+[0] ~Voltar
+[1] ~Pontos
+[2] ~Recorde do circuito
+[3] ~{STRVAR_4 1, 0, 0}
+[4] ~{STRVAR_4 3, 0, 0}
+[5] ~420 pontos: Troféu Coletivo
+[6] ~450 pontos: Troféu Coletivo
+[7] ~Pontos de bônus
+[8] ~{V52, 0, 0} pontos
+[9] ~--- pontos
+[10] ~{V50, 0, 0}:{STRVAR_4 0, 1, 0}
+[11] ~Troféus: {P}
+[12] ~Troféu Coletivo
+[13] ~Troféu da Confiança
+[14] ~Troféu do Potencial
+[15] ~Troféu da Amizade
+[16] ~Pokéathlon: total de pontos
+[17] ~3.000 pontos: 1º Troféu da Amizade
+[18] ~3.100 pontos: 2º Troféu da Amizade
+[19] ~3.200 pontos: 3º Troféu da Amizade
+[20] ~3.300 pontos: 4º Troféu da Amizade
+[21] ~3.400 pontos: 5º Troféu da Amizade
+[22] ~3.600 pontos: 6º Troféu da Amizade
+[23] ~3.800 pontos: 7º Troféu da Amizade
+[24] ~4.000 pontos: 8º Troféu da Amizade
+[25] ~4.200 pontos: 9º Troféu da Amizade
+[26] ~4.500 pontos: 10º Troféu da Amizade
+[27] ~Todos os Troféus da Amizade!
+[28] ~Recordes dos circuitos:{CURSOR_X 176}{V53, 0, 0} pontos
+[29] ~Recordes das provas:{CURSOR_X 176}{V53, 0, 0} pontos
+[30] ~Medalhas obtidas:{CURSOR_X 176}{V53, 0, 0} pontos
+[31] ~Total
+[32] ~Obtidos
+[33] ~{ALN_CENTER}“Pokéatleta Novato”//{ALN_CENTER}Título pelos Troféus e pela//{ALN_CENTER}amizade com os Pokémon.
+[34] =33 Novato>Principiante
+[35] =33 Novato>Aprendiz
+[36] =33 Novato>Intermediário
+[37] =33 Novato>Avançado
+[38] =33 Pokéatleta Novato>Superpokéatleta
+[39] =33 Novato>Notável
+[40] =33 Novato>Destaque
+[41] =33 Novato>Habilidoso
+[42] =33 Novato>Competente
+[43] =33 Novato>de Elite
+[44] =33 Novato>de Ferro
+[45] =33 Pokéatleta Novato>Ultrapokéatleta
+[46] =33 Novato>Mais Forte
+[47] =33 Novato>Invencível
+[48] =33 Novato>Veterano
+[49] =33 Novato>Genial
+[50] =33 Novato>Especialista
+[51] =33 Pokéatleta Novato>Realeza do Pokéathlon
+[52] =33 Pokéatleta Novato>Império do Pokéathlon
+[53] =33 Novato>Mestre
+[54] ~Participações: {V56, 0, 0}
+[55] ~Recordes das provas: solo
+[56] ~Recordes das provas: link
+[62] ~{STRVAR_4 0, 0, 0}
+[63] ~Escolha uma prova
+[64] ~Recordes das provas
+[65] ~Tempo total dos três Pokémon
+[66] ~Bandeiras trazidas
+[67] ~Pontos no Círculo de Empurrões
+[68] ~Blocos quebrados
+[69] ~Pontos no Pegador de Disco
+[70] ~Pontos no Salto de Lâmpada
+[71] ~Voltas percorridas
+[72] ~Pontos no Fora do Ringue
+[73] ~Bolas de Neve certeiras
+[74] ~Pontos no Lança-bola
+[75] ~Modo conexão
+[76] ~80 s: Troféu do Potencial
+[77] ~50 bandeiras: Tr. do Potencial
+[78] ~60 pontos: Troféu do Potencial
+[79] ~130 blocos: Troféu do Potencial
+[80] ~70 pontos: Troféu do Potencial
+[81] ~500 pontos: Troféu do Potencial
+[82] ~16 voltas: Troféu do Potencial
+[83] ~100 pontos: Troféu do Potencial
+[84] ~55 acertos: Troféu do Potencial
+[85] ~9 pontos: Troféu do Potencial
+[86] ~{V52, 0, 0}.{V51, 1, 0} s
+[87] ~{V52, 0, 0} bandeiras
+[88] ~{V52, 0, 0} pontos
+[89] ~{V52, 0, 0} blocos
+[90] ~{V52, 0, 0} pontos
+[91] ~{V52, 0, 0} pontos
+[92] ~{V52, 0, 0}.{V50, 1, 0} voltas
+[93] ~{V52, 0, 0} pontos
+[94] ~{V52, 0, 0} acertos
+[95] ~{V52, 0, 0} pontos
+[96] ~---.-- s
+[97] ~---
+[98] ~---
+[99] ~---
+[100] ~---
+[101] ~---
+[102] ~--- voltas
+[103] ~---
+[104] ~---
+[105] ~---
+[106] ~Total
+[107] ~{V52, 0, 0}
+[108] ~Novo recorde: {P}
+[109] ~Supere o recorde número 1!
+[110] ~Link
+[111] ~Solo
+[113] ~Próximo troféu: 1 Medalhista
+[114] ~Próximo troféu: 2 Medalhistas
+[115] ~Próximo troféu: 5 Medalhistas
+[116] ~Próximo troféu: 10 Medalhistas
+[117] ~Próximo troféu: 25 Medalhistas
+[118] ~Próximo troféu: 50 Medalhistas
+[119] ~Próximo troféu: 75 Medalhistas
+[120] ~Próximo troféu: 100 Medalhistas
+[121] ~Próximo troféu: 150 Medalhistas
+[122] ~Próximo troféu: 200 Medalhistas
+[123] ~Todos os Troféus da Confiança!
+[124] ~Medalhas: {V0, 0, 0}
+[126] ~Pokémon Medalhistas
+[127] ~Medalhistas
+[128] ~Pokémon Medalhistas: {V52, 0, 0}
+[129] ~{ALN_CENTER}{V51, 0, 0}/{V51, 1, 0}

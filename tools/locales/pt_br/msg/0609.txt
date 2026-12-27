@@ -34,4 +34,4 @@ Cole nas suas Cápsulas!
 O seu Estojo de Selos está cheio!
 
 [11] 2178892186
-{STRVAR_1 10, 0, 0}: guardado no Estojo de Selos!\r
+{STRVAR_1 10, 0, 0}: guardado no Estojo\nde Selos!\r

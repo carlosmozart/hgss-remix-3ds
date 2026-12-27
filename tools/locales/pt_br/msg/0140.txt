@@ -1,0 +1,44 @@
+# Domo Pokéathlon: sala da Solidariedade
+#! nomes dialogo tela=214
+
+[0] 134248a312
+Esta é a sala da “Solidariedade”.\rEla mostra a união entre Pokémon\ne pessoas e conta a história\fdo Pokéathlon.
+
+[1] 35bab1e187
+Aqui só entram Pokéatletas que já\nvenceram os cinco circuitos.
+
+[2] 00fee9285a
+Esta é a sala da “Confiança”.\nPode entrar.
+
+[3] 68042f8b4e
+O Pokéathlon vem de muito longe.
+
+[4] 1e4c2c7632
+Quem vence um circuito ganha uma\nMedalha! Tenho que vencer em todos!\r
+
+[5] 03cb7eacd6
+Ouvi dizer que os Pokéatletas com\ngrandes recordes têm os tênis\fexpostos no museu!
+
+[6] c71508d1c6
+{STRVAR_1 3, 0, 0} conferiu os recordes\ndos circuitos!\r
+
+[7] 5170e421fb
+É uma antiga pintura na parede.\rUma pessoa e três Pokémon parecem\naprender alguma coisa olhando para\fo céu.
+
+[8] 98761066d2
+É um pergaminho velho e gasto.\r“O Mito do Pokéathlon\rQuando uma doença tomou a ilha inteira,\numa pessoa e três Pokémon venceram\fdez obstáculos para espalhar a notícia\fda cura.”
+
+[9] faeca7da51
+É um pergaminho antigo.\r“A Origem do Pokéathlon\rEm homenagem à amizade da pessoa e\ndos três Pokémon que levaram a notícia\fda cura, o povo passou a contar\fesse feito.\r… Com o tempo, a homenagem virou\numa disputa de dez jogos, como os\fobstáculos da lenda…”
+
+[10] 211d4bdd5c
+RATTATA: Ffft!
+
+[11] 0ec6adc9d5
+RATTATA: Cuáár!
+
+[12] 3dffd9d2fe
+ZUBAT: Quiiiu.
+
+[13] d40c0ce12c
+“Almanaque do Pokéathlon”\rAs fotos mostram muitos Pokéatletas e\nPokémon Medalhistas.\n

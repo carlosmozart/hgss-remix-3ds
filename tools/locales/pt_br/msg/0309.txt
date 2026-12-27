@@ -1,0 +1,919 @@
+# Pokéathlon: narração, títulos dos competidores, placares e regras das provas.
+# Placares: [152-165] fonte 4; [177-186] até 174 px; [198-207] até 192 px; regras curtas em 192 px
+# e 3 linhas; regras longas em 220 px e 9 linhas; botões [240-243] até 56/40 px; [303] até 126 px.
+#! nomes dialogo tela=210
+
+[0] 18d89673cf
+Boas-vindas ao Pokéathlon!\rO evento de hoje é o…\n{STRVAR_4 1, 0, 0}!\rQuem vai brilhar mais hoje?\nVamos conhecer os competidores!\r
+
+[1] e01b2fe3df
+Equipe {STRVAR_1 3, 0, 0}: {STRVAR_1 1, 1, 0},\n{STRVAR_1 1, 2, 0} e {STRVAR_1 1, 3, 0}!\r
+
+[2] c7eb87cb16
+Muito bem, tudo pronto! Rumo ao topo!\nVamos ao…\r{ALN_CENTER}{SIZE 200}POKÉATHLON!\r
+
+[3] 5eecacc75b
+Bom trabalho, atletas!\rQue equipe lutou mais?\nJá temos os resultados!\rMas antes…\nquem está transbordando garra?\r
+
+[4] 7ddd1fbfd5
+Um Bônus de Desafio para os Pokémon e\na Equipe!\r
+
+[5] 8df6277b90
+{STRVAR_1 52, 1, 0} pontos para a equipe {STRVAR_1 3, 0, 0}!\r
+
+[6] 9ec096ae91
+E agora, os prêmios individuais…\r
+
+[7] ae51eb8e93
+O Bônus Sem Falhas!\r
+
+[8] 4fe25c1f95
+{STRVAR_1 0, 1, 0}, da equipe {STRVAR_1 3, 0, 0}!
+
+[9] b41975bdc2
+Desta vez, não houve.\r
+
+[10] 6b138306dc
+É isso!\r
+
+[11] 4342cfb5bb
+Continuando… quem fez mais pontos!\r
+
+[12] 4fe25c1f95
+{STRVAR_1 0, 1, 0}, da equipe {STRVAR_1 3, 0, 0}!
+
+[13] 6b138306dc
+É isso!\r
+
+[14] 341128fa4e
+A seguir… o prêmio do esforço!\r
+
+[15] 38e22fce99
+O Pokémon que mais saltou…\r
+
+[16] d5b95cea17
+O Pokémon que mais acertou…\r
+
+[17] c4a78b3def
+O Pokémon que mais falhou…\r
+
+[18] 06915f4c45
+O Pokémon que mais deu arrancadas…\r
+
+[19] 7e8cb0944c
+O Pokémon que mais deixou\npontos escaparem…\r
+
+[20] 4fe25c1f95
+{STRVAR_1 0, 1, 0}, da equipe {STRVAR_1 3, 0, 0}!
+
+[21] 6b138306dc
+É isso!\r
+
+[22] c783f94359
+Por fim… vamos somar os pontos\ndas provas!\r
+
+[23] dc2de0f8c2
+Prova {STRVAR_1 50, 0, 0}!
+
+[24] e79ee830fc
+O quê? Um empate!? Bem, empate a gente\nresolve no sorteio!\rNão, não, hmm… …\r… Já sei!\r
+
+[25] 698bf5fac2
+A vitória geral, com {STRVAR_1 52, 0, 0} pontos…\r
+
+[26] 8e73705eb9
+{ALN_CENTER}{SIZE 200}Equipe {STRVAR_1 3, 0, 0}!\r
+
+[27] 72845f2adf
+A equipe {STRVAR_1 3, 0, 0} ganhou a Medalha\nde {STRVAR_4 3, 1, 0}!\r
+
+[28] e7719facc2
+A equipe {STRVAR_1 3, 0, 0} ganhou as Medalhas\nde {STRVAR_4 3, 1, 0} e {STRVAR_4 3, 2, 0}!\r
+
+[29] c064d2c8cc
+A equipe {STRVAR_1 3, 0, 0} bateu o próprio\nrecorde no {STRVAR_4 1, 1, 0}!\r
+
+[30] d37e8f7948
+Você foi bem\nno {STRVAR_4 1, 0, 0}!\r
+
+[31] 7175d46be9
+Meus parabéns!\nFoi um Desempenho maravilhoso!\rContinue rumo ao topo do Pokéathlon!\rÉ isso aí… Pokéathlon\naté o fim e…\r{ALN_CENTER}{SIZE 200}PARA SEMPRE!\r
+
+[32] 96aa76ab8b
+{STRVAR_1 55, 1, 0} participações! Um novo nome\nentre os Pokéatletas!\r
+
+[33] a6a5004b6f
+{STRVAR_1 55, 1, 0} participações! Uma estrela\ncadente entre os Pokéatletas!\r
+
+[34] be062839fd
+{STRVAR_1 55, 1, 0} participações! Uma supernova\nentre os Pokéatletas!\r
+
+[35] c5579a779f
+{STRVAR_1 55, 1, 0} participações! Uma explosão do\ntamanho de uma galáxia!\r
+
+[36] 3a5295ac0f
+Rumo ao campeonato! Numa estrela\ncadente do Pokéathlon!\r
+
+[37] 59e162a434
+{STRVAR_1 55, 1, 0} vitórias gerais! O Pokéathlon\né seu!\r
+
+[38] 9c78c1a2f2
+{STRVAR_1 55, 1, 0} vitórias gerais!\nAmanhã, conquiste o Pokéathlon!\r
+
+[39] 19168dbbc0
+{STRVAR_1 55, 1, 0} vitórias gerais! O Pokéathlon\né meu!\r
+
+[40] 7094cab13b
+Quem se esforça e não falha…\ncom certeza melhora!\r
+
+[41] e7294716eb
+{STRVAR_1 55, 1, 0} vezes em último lugar!\nTudo bem. Vou continuar tentando!\r
+
+[42] a25b71af27
+{STRVAR_1 55, 1, 0} vezes em último lugar!\nIsso não tem a menor importância!\r
+
+[43] c28bd467bc
+{STRVAR_1 55, 1, 0} vezes em último lugar! Ninguém\nnunca viu as minhas costas!\r
+
+[44] f29aca6164
+Rumo ao primeiro lugar! Começa hoje!\r
+
+[45] 958eba8d4a
+{STRVAR_1 55, 1, 0} vezes em primeiro lugar! Muito\nbem! Quer vir comigo?\r
+
+[46] e09b241737
+{STRVAR_1 55, 1, 0} vezes em primeiro lugar! Ainda\ntem alguém contando?\r
+
+[47] d94bd401a5
+{STRVAR_1 55, 1, 0} vezes em primeiro lugar! Não me\ndiga que venci de novo?!\r
+
+[48] fa01f818b7
+Não tenha medo de falhar! Cair não é\no fim!\r
+
+[49] 4c3e37e387
+{STRVAR_1 55, 1, 0} vezes em último lugar! Se cair\nsete vezes, levante oito!\r
+
+[50] 9bf025b5a2
+{STRVAR_1 55, 1, 0} vezes em último lugar!\nÉ a minha marca registrada!\r
+
+[51] bf38c2167c
+{STRVAR_1 55, 1, 0} vezes em último lugar! É por\neste recorde que me conhecem!\r
+
+[52] b0c654d7dd
+Vitória na força? Ou só na sorte?!\r
+
+[53] 981a45593e
+Bônus no encerramento.\nSorte {STRVAR_1 55, 1, 0} vezes?!\r
+
+[54] 3645e9606d
+Bônus no encerramento. {STRVAR_1 55, 1, 0} vezes.\nIsso é força de verdade!\r
+
+[55] ba18079fca
+Bônus no encerramento. {STRVAR_1 55, 1, 0} vezes.\nSorte e força de verdade!\r
+
+[56] 6045a2ea0a
+Sempre dando ordens aos Pokémon!\nUm grito por muitos campeonatos!\r
+
+[57] 0c71899125
+Será que essa parceria basta para\nmudar a história?\r
+
+[58] 9419a6baab
+Vejam só! Que parceria! É incrível! Dá\npara sentir a amizade!\r
+
+[59] 1efd14e147
+Isso mesmo. A gente lê o pensamento um\ndo outro!\r
+
+[60] 98764096cb
+Cair não é o fim!\nEnquanto houver campeonato!\r
+
+[61] bce3834ddf
+{STRVAR_1 55, 1, 0} falhas! Só aumentou o número\nde desmaios!\r
+
+[62] d898f7415a
+{STRVAR_1 55, 1, 0} falhas! A falha é só um atalho\npara o sucesso!\r
+
+[63] aece24e6bd
+{STRVAR_1 55, 1, 0} falhas! A falha é a mãe\ndo sucesso!\r
+
+[64] bc919456ac
+Sempre mirando o céu! Tudo o que\nhouver lá em cima!\r
+
+[65] dfcb486ae6
+Voe alto!\nDá para voar até qualquer lugar!\r
+
+[66] f6c469e400
+Existe um amanhã que só você vê. Salte\naté ele!\r
+
+[67] d4f33ab978
+Do outro lado do céu, brilha o amanhã!\nVocê nasceu para pegá-lo!\r
+
+[68] 072aee8346
+Este ponto e aquele também: vamos\npegar todos!\r
+
+[69] 15f6e0da6d
+Um ponto nunca é inútil! É um atalho\npara o sucesso!\r
+
+[70] c24e0e9cdc
+Não despreze um só ponto!\nEsteja sempre um passo à frente!\r
+
+[71] 4299584f1c
+Muito bem! A realeza dos pontos! Todos\nos pontos são meus!\r
+
+[72] 2ff5a4d43a
+Toma essa! E mais essa! Dou investida\nem tudo o que aparecer!\r
+
+[73] 5beed1e3d3
+Muito bem! A fera das investidas!\nO número de vezes: {STRVAR_1 55, 1, 0}!\r
+
+[74] 7b4a0d36d3
+Investida rumo à vitória!\n{STRVAR_1 55, 1, 0} vezes, aliás!\r
+
+[75] 8aa57d788e
+Nada fica no meu caminho!\n{STRVAR_1 55, 1, 0} investidas!\r
+
+[76] 62a6632bfa
+Por que caiu tão longe?! Tem um buraco\nali, por acaso?\r
+
+[77] 22ba5fa09c
+Cair de tão alto!\nEssa emoção me conquistou!\r
+
+[78] 96258d0ef6
+Um Pokéatleta que luta até na beira do\nringue! Isso é que é seriedade!\r
+
+[79] 0503b26154
+É sempre a última chance! Por isso,\nlevo tudo a sério!\r
+
+[80] 9b9635f375
+Que talento para a corrida!\nUma arrancada pelo Pokéathlon!\r
+
+[81] 02cc952874
+Corra! Agarre a vitória! Vá com tudo!\nAgarre o amanhã!\r
+
+[82] 613b6b5c46
+Acha que me acompanha? Rápido…\nmais rápido… o mais rápido!\r
+
+[83] 867ccba5e7
+Correndo como um relâmpago! Os seus\nolhos acompanham?!\r
+
+[84] e7619e3f64
+Força não é tudo! Para vencer, também\né preciso estratégia!\r
+
+[85] 44e66fbc96
+Tudo se resolve com a cabeça! Dá até\npara mover o mundo!\r
+
+[86] e7752996b1
+Prepare-se sempre! Essa estratégia\npode virar do avesso!\r
+
+[87] e0b9122a3f
+Quem sabe tudo de Pokémon consegue o\nmelhor Desempenho!\r
+
+[88] 92025f15e4
+Você não está só! Todos aqui competem\ncom você!\r
+
+[89] 9064c06501
+Competir sempre com todo mundo! Isso é\nforça de verdade!\r
+
+[90] e07f5b4e9a
+Lutar com os outros fortalece. Então,\nuse a força deles para lutar!\r
+
+[91] b472958315
+Dentro de você há muitos amigos e\nmuitos Pokémon!\r
+
+[92] d36171196b
+Ao enfrentar um guerreiro de verdade,\na vitória está ao seu alcance!\r
+
+[93] 5cc5a4156a
+Lá fora há muitos Pokémon fortes! Eles\nvieram competir!\r
+
+[94] b76dbb8b98
+Você não pode perder para eles!\nJá venceu vezes demais!\r
+
+[95] 00a37ac565
+Fique cada vez mais forte no\nPokéathlon! Assim, vai vencer\fainda mais!\r
+
+[96] c3a60dcafd
+As suas derrotas provam a sua força!\nMostram que enfrentou guerreiros!\r
+
+[97] 25618c77a0
+Há muita gente forte por aí. Você sabe\ndisso melhor do que ninguém!\r
+
+[98] 79b08dfa25
+Compita sempre com alguém! E divida com\nele essa disputa!\r
+
+[99] 02511fe6b2
+Não ligo para vencer ou perder, só\nquero enfrentar os melhores!\r
+
+[100] 9f23952e27
+Deixe as Barreiras comigo! Ninguém ama\nBarreiras mais do que eu!\r
+
+[101] 119393c197
+Não há Barreira que eu não salte! Olhe\nsó que passadas lindas!\r
+
+[102] 380350b611
+Passo por qualquer obstáculo, salto\nqualquer Barreira!\r
+
+[103] 37d2ca2ff3
+Barreira não é obstáculo! É só dar\na volta!\r
+
+[104] 31516547ac
+Nasci para pegar Bandeiras!\nNesta praia, mando eu!\r
+
+[105] 20bbbd1b15
+Quem vê uma Bandeira pensa em mim! Sou\na lenda das Bandeiras!\r
+
+[106] e2def9ecfe
+A areia da praia é o meu campo! Corro\npor ela à vontade!\r
+
+[107] c79449e157
+Não há Bandeira que eu não pegue!\nE vou pegar o campeonato também!\r
+
+[108] b2b1493041
+Empurra! Empurra! Empurra! Tudo para\no lado!\r
+
+[109] 4ea8226e68
+Empurro qualquer coisa! Tiro todos do\nCírculo e fico só eu!\r
+
+[110] 472deea9a5
+Empurrar, para mim, é outra dimensão!\nNasci para empurrar!\r
+
+[111] 7ed9a3c92e
+Está sentindo a pressão? Eu empurro\naté sem encostar!\r
+
+[112] 5ce6908ee8
+Quebra! Racha! Estraçalha! Nasci para\nquebrar Blocos!\r
+
+[113] 7476f33aea
+Não há nada que eu não quebre! Sou a\nrealeza da destruição do Pokéathlon!\r
+
+[114] 97c4b6cecd
+Ali deve ter um muro enorme!\nSó esperando que eu o quebre!\r
+
+[115] 1f1320e689
+Continue quebrando Blocos… e você vai\nver a montanha ali na frente.\r
+
+[116] 7d6dec6bcc
+O meu corpo pega sozinho qualquer Disco\nque aparece!\r
+
+[117] 1f28907610
+Vim pegar os Discos e pegar\no Pokéathlon!\r
+
+[118] a803b45f71
+O Disco que você pegou é a estrela\ncadente de amanhã!\r
+
+[119] e6ce9da9f5
+Pode vir que eu pego! Pego qualquer\nDisco que aparecer!\r
+
+[120] 415d292462
+O salto foi como o vento! A forma foi\ncomo uma nuvem!\r
+
+[121] 7698b27ac9
+Salte alto, até o céu!\nSem peso nenhum!\r
+
+[122] b69e4e6076
+Um Pokéatleta que lê o vento e controla\no ar.\r
+
+[123] 2eb1fca436
+Dentro de mim, não há fronteira entre o\nchão e o céu!\r
+
+[124] 6989a801d2
+Ninguém me segura! Nasci para correr!\r
+
+[125] a6e87dfbb3
+Nunca vi tanta força! Correndo o\ndia inteiro!\r
+
+[126] 42d9f0ebd5
+Quando começo, não paro mais! Vivo num\nPokéathlon eterno!\r
+
+[127] 7988265586
+O meu motor é a amizade, e o meu\ncombustível é a vitória!\r
+
+[128] 13d48f85c4
+Não há a menor chance! Vou derrubar\ntodos os Pokémon!\r
+
+[129] 207df94e4a
+Entrar no Ringue é o fim! Lute para ser\no último Pokémon de pé!\r
+
+[130] 72df2b2424
+No Ringue, mando eu! Entre por sua\nconta e risco!\r
+
+[131] 893947621e
+Afinal, quem é você? É isso que o Ringue\nvai dizer!\r
+
+[132] 9c69d397de
+O melhor lançamento de Neve do mundo!\nCom essa mira, dá para vencer!\r
+
+[133] e0c4dc2989
+As Bolas de Neve que lançamos são bolas\nde amizade!\r
+
+[134] 51dafe9705
+Que rajada de lançamentos! Para quem é\nessa Bola de Neve?!\r
+
+[135] 9dee3fead9
+De onde ela vem agora? As Bolas de Neve\nparecem se dividir!\r
+
+[136] 63121e6bcb
+Ninguém para esta bola! Ela entra em\nqualquer Gol que eu mirar!\r
+
+[137] a32c1d501d
+Use essa parceria maravilhosa e faça\no Gol!\r
+
+[138] 0325e848a1
+Que jogo de pés esplêndido!\nRumo ao sucesso!\r
+
+[139] f5a92c1fef
+Viva com a bola. Viva dentro da bola!\r
+
+[140] 6946562fee
+Dar os pontos de presente aos outros.\nÉ o próprio jogo limpo.\r
+
+[141] d9ac013cd4
+Sorria até quando errar! O Pokéathlon\nnão é só vencer!\r
+
+[142] f53a51cf28
+Você não hesita em mirar no\npróprio Gol!\r
+
+[143] 8dd7e8037f
+Não briguem por quem fez gol contra!\nIsso é amizade!\r
+
+[144] c71ccc002c
+Por que você chama tanta atenção?\nVencer não é tudo no Pokéathlon.\r
+
+[145] 2d9c757d13
+Chegou! O que todos esperavam!\nAutógrafos depois da competição!\r
+
+[146] 3802dad111
+Se quer me ver vencer, vou mostrar\ncomo é que se faz!\r
+
+[147] 3f3c84fac9
+Quando dou o meu melhor e venço, faço\ntodo mundo feliz!\r
+
+[152] 9bc841ce80
+Rodada {STRVAR_1 50, 0, 0}/6
+
+[154] cab2f4d40a
+Próx.: {STRVAR_1 1, 0, 0}
+
+[156] 15c615d45e
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0}.{STRVAR_1 51, 1, 0} segundos
+
+[157] 05bd23cbc8
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0}
+
+[158] 56cf7ec0c9
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0} pontos
+
+[159] 06f758e9a0
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0} blocos
+
+[160] 56cf7ec0c9
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0} pontos
+
+[161] 56cf7ec0c9
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0} pontos
+
+[162] 24b90774b9
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 51, 0, 0}.{STRVAR_1 50, 1, 0} voltas
+
+[163] 56cf7ec0c9
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0} pontos
+
+[164] 05bd23cbc8
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0}
+
+[165] 56cf7ec0c9
+{ALN_CENTER}Total dos Pokémon: {STRVAR_1 52, 0, 0} pontos
+
+[166] 010ae3e859
+{ALN_CENTER}{SIZE 200}Barreira de Choque
+
+[167] 0b8293d355
+{ALN_CENTER}{SIZE 200}Pega-bandeira
+
+[168] c5248b7b37
+{ALN_CENTER}{SIZE 200}Círculo de Empurrões
+
+[169] 998b49af70
+{ALN_CENTER}{SIZE 200}Quebra-bloco
+
+[170] da2104b743
+{ALN_CENTER}{SIZE 200}Pegador de Disco
+
+[171] 90fb6e489d
+{ALN_CENTER}{SIZE 200}Salto de Lâmpada
+
+[172] 5fe086dd61
+{ALN_CENTER}{SIZE 200}Revezamento
+
+[173] ba81abe53b
+{ALN_CENTER}{SIZE 200}Fora do Ringue
+
+[174] b802f1ce48
+{ALN_CENTER}{SIZE 200}Lançamento de Neve
+
+[175] aca6c710b0
+{ALN_CENTER}{SIZE 200}Lança-bola
+
+[176] ee05d4e5de
+{ALN_CENTER}Melhor recorde
+
+[177] 15c615d45e
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0}.{STRVAR_1 51, 1, 0} s
+
+[178] 05bd23cbc8
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0}
+
+[179] 56cf7ec0c9
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0} pontos
+
+[180] 06f758e9a0
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0} blocos
+
+[181] 56cf7ec0c9
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0} pontos
+
+[182] 56cf7ec0c9
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0} pontos
+
+[183] 24b90774b9
+{ALN_CENTER}Total da equipe: {STRVAR_1 51, 0, 0}.{STRVAR_1 50, 1, 0} voltas
+
+[184] 56cf7ec0c9
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0} pontos
+
+[185] 05bd23cbc8
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0}
+
+[186] 56cf7ec0c9
+{ALN_CENTER}Total da equipe: {STRVAR_1 52, 0, 0} pontos
+
+[187] 6716515f53
+{ALN_CENTER}Local: Domo da Pista
+
+[188] a380b4289e
+{ALN_CENTER}Local: Domo da Praia
+
+[189] e2a84e1968
+{ALN_CENTER}Local: Domo da Luta
+
+[190] e2a84e1968
+{ALN_CENTER}Local: Domo da Luta
+
+[191] a380b4289e
+{ALN_CENTER}Local: Domo da Praia
+
+[192] a9878b6c79
+{ALN_CENTER}Local: Domo do Salto
+
+[193] 9cfadc793c
+{ALN_CENTER}Local: Domo de Terra
+
+[194] e2a84e1968
+{ALN_CENTER}Local: Domo da Luta
+
+[195] 42b0c75cba
+{ALN_CENTER}Local: Domo da Neve
+
+[196] 8f4047db17
+{ALN_CENTER}Local: Domo do Campo
+
+[197] 3d9ab42a70
+{ALN_CENTER}Regras da prova
+
+[198] 24d0688f5e
+Corra e salte até a chegada!
+
+[199] 0f4b2997d0
+Corra, pegue Bandeiras e volte!
+
+[200] 8eee4dc173
+Entre no Círculo!
+
+[201] 84c5ed8db4
+Quebre muitos Blocos!
+
+[202] dd1031450c
+Pegue os Discos voadores!
+
+[203] de656799f5
+Salte até as Lâmpadas acesas!
+
+[204] 147227dc3e
+Corra em revezamento! Corra!
+
+[205] bb9036bc8e
+Tire os rivais do Ringue!
+
+[206] b6566c1586
+Acerte quantos Pokémon puder!
+
+[207] 10dad9f5ae
+Leve a bola ao Gol dos outros!
+
+[208] fd26dedf29
+{ALN_CENTER}Controles
+
+[209] f39a168b7d dialogo=0 largura=190
+Toque nos Pokémon para saltar!\nControle os três ao mesmo tempo.\nSalte as Barreiras!
+
+[210] 191a1b8623 dialogo=0 largura=218
+Na Barreira de Choque, você corre\ncontra o tempo até a chegada. Salte as\nBarreiras e termine em primeiro.\nOs pontos dependem de quantos segundos\nos três Pokémon levaram para cruzar a\nlinha de chegada.\n\nVelocidade: rapidez na corrida\nSalto: distância do salto
+
+[211] 2cb2092db0 dialogo=0 largura=218
+Toque nos Pokémon para saltar! Salte\npara passar pelas Barreiras!\n\nControle os três Pokémon ao mesmo\ntempo e chegue antes de todo mundo!
+
+[212] 7bf410d08a dialogo=0 largura=190
+Deslize a caneta para mover o\nPokémon! Acerte os outros por\ntrás e pegue as Bandeiras!
+
+[213] 84a5d1dc9e dialogo=0 largura=218
+Na Pega-bandeira, os três Pokémon se\nrevezam para trazer Bandeiras. Dá para\nlevar até nove de cada vez. Acerte os\nadversários por trás para roubar as\nBandeiras deles.\n\nTécnica: facilidade de movimento\nVelocidade: rapidez na corrida
+
+[214] 461a9e8429 dialogo=0 largura=218
+Deslize a caneta depressa sobre o\nPokémon para movê-lo! Quanto mais\nlonge, mais ele anda!\n\nSeja mais rápido que os outros: junte o\nmáximo de Bandeiras que puder e volte\ncom elas!
+
+[215] 318f16af47 dialogo=0 largura=190
+Use a caneta para mover os\nPokémon! Controle os três ao\nmesmo tempo!
+
+[216] 69bddcc748 dialogo=0 largura=218
+No Círculo de Empurrões, você empurra\nos adversários. Quem está dentro de um\nCírculo quando a contagem acaba ganha\npontos: o número escrito nele.\n\nForça: força do empurrão\nVigor: fôlego para continuar empurrando
+
+[217] 91da048f2d dialogo=0 largura=218
+Use a caneta para mover os Pokémon!\n\nControle os três ao mesmo tempo e vá\npara o Círculo que vale mais pontos!
+
+[218] 311daa70ed dialogo=0 largura=190
+Toque nos Blocos para bater!\nToque no botão de troca para\npassar ao próximo Pokémon!
+
+[219] bfd1950cc8 dialogo=0 largura=218
+No Quebra-bloco, é só quebrar Blocos.\nTroque de Pokémon quando ele se\ncansar. Você ganha pontos pelo número\nde Blocos quebrados.\n\nForça: poder de destruição\nVigor: fôlego para continuar
+
+[220] 498947944a dialogo=0 largura=218
+Toque nos Blocos para quebrá-los!\nSão muitos Blocos. Quebre o máximo\nque puder!\n\nToque no botão de troca para passar ao\npróximo Pokémon!
+
+[221] ade8e6ac0b dialogo=0
+1) Mova os três Pokémon\ncom a caneta.\n2) Toque para saltar e pegar!
+
+[222] 440a278473 dialogo=0 largura=218
+No Pegador de Disco, você controla os\ntrês Pokémon ao mesmo tempo e salta\npara pegar os Discos que vêm do mar.\nQuanto mais ao fundo do campo você pega\no Disco, mais pontos ganha.\n\nSalto: altura do salto\nForça: força do empurrão
+
+[223] e8121f4740 dialogo=0 largura=218
+1) Mova os Pokémon com a caneta.\nControle os três ao mesmo tempo.\nEmpurre os adversários para pegar\nos Discos!\n\n2) Toque de leve no Pokémon para\nsaltar! Pegue o máximo de Discos\nque puder!
+
+[224] aea6d488d7 largura=190
+Puxe o Pokémon para baixo\ndepressa para saltar!
+
+[225] d34e83a658 dialogo=0 largura=218
+No Salto de Lâmpada, você controla os\ntrês Pokémon, que saltam para tocar as\nLâmpadas que se acendem. Tente tocar o\nmáximo de Lâmpadas num só salto.\n\nSalto: altura do salto\nTécnica: salto para os lados
+
+[226] 9774ac24f5 dialogo=0 largura=218
+Puxe os três Pokémon para baixo\ndepressa e veja como eles saltam!\n\nPuxe na diagonal para que eles saltem\npara o lado!
+
+[227] 71c6928949 dialogo=0 largura=190
+Deslize depressa para correr!\nQuanto mais rápido, melhor! Troque\nquando cansar!
+
+[228] 5ac15e6e9c dialogo=0 largura=218
+Na Corrida de Revezamento, você passa\nde um Pokémon a outro e tenta correr o\nmais longe que puder. Troque de Pokémon\nquando ele se cansar. Só a distância\npercorrida vale pontos.\n\nVigor: resistência\nVelocidade: rapidez na corrida
+
+[229] b2c518d2b2 dialogo=0 largura=218
+Deslize a caneta depressa para a direita\npara dar arrancadas!\n\nQuanto mais você desliza, mais rápido o\nPokémon corre!\n\nToque no botão de troca para passar ao\npróximo Pokémon!
+
+[230] d5b79435ff dialogo=0
+1) Mova com a caneta.\n2) Deslize rápido: investida!\n3) Toque de leve: salto!
+
+[231] 5af307ebdc dialogo=0 largura=218
+No Fora do Ringue, você empurra os\nadversários. Cada vez que derruba um\ndeles do Ringue, você ganha pontos.\nCom o botão de troca no seu canto, você\ntroca de Pokémon.\n\nVigor: resistência aos empurrões\nForça: força da investida
+
+[232] d9f6d99c93 dialogo=0 largura=218
+1) Mova o Pokémon com a caneta!\n\n2) Deslize depressa para dar uma\ninvestida! Jogue os adversários longe!\n\n3) Toque de leve no Pokémon para\nsaltar! Ele pode pisar nos outros!
+
+[233] ab5fcad313 dialogo=0
+1) Deslize para cima no Pokémon\ne jogue Neve!\n2) Toque para juntar mais Neve!
+
+[234] 0ec069f423 dialogo=0 largura=218
+No Lançamento de Neve, você controla\nos três Pokémon ao mesmo tempo e\nacerta Bolas de Neve nos adversários.\nVale ponto acertar qualquer um da\nequipe adversária.\n\nTécnica: precisão do lançamento\nForça: força da Bola de Neve
+
+[235] 8f8ec74e00 dialogo=0 largura=218
+1) Deslize para cima no Pokémon para\nlançar uma Bola de Neve!\n\n2) Com uma Bola de Neve na mão, toque\nno Pokémon para aumentá-la!\n\nBolas de Neve grandes podem fazer o\nadversário desmaiar com o impacto!
+
+[236] d5c1fa4a0c dialogo=0
+1) Controle os três Pokémon\ne mova-os com a caneta!\n2) Deslize rápido para arrancar!
+
+[237] 98fe713abf dialogo=0 largura=218
+No Lança-bola, você tenta levar a bola\naté o Gol dos adversários. Qualquer Gol\ndeles vale pontos. Mas, se a bola entrar\nno seu próprio Gol, você perde pontos.\n\nTécnica: distância da bola\nForça: força da bola
+
+[238] c6502e1d80 dialogo=0 largura=218
+1) Controle os três Pokémon ao mesmo\ntempo. Mova-os com a caneta!\n\n2) Deslize depressa para dar uma\narrancada! Durante a arrancada, dá\npara chutar para o Gol!
+
+[239] 6ffb693e75
+{ALN_CENTER}Prova {STRVAR_1 50, 0, 0}
+
+[240] cb154ec95c
+{ALN_CENTER}Detalhes
+
+[241] 1143219462
+{ALN_CENTER}Regra
+
+[242] af55288995
+{ALN_CENTER}Mais
+
+[243] 1959380b66
+{ALN_CENTER}Voltar
+
+[244] a1a6d9c767
+{ALN_CENTER}As regras
+
+[245] add381d28d
+{ALN_CENTER}Os controles
+
+[246] 6678e8bfd4
+Muito bem!\nO resultado da primeira prova!?\r
+
+[247] 835152bbeb
+Que emoção! Como foi a segunda prova?!\r
+
+[248] 52ef24d870
+É o fim! Como foi a terceira prova?!\r
+
+[249] 6678e8bfd4
+Muito bem!\nO resultado da primeira prova!?\r
+
+[250] 835152bbeb
+Que emoção! Como foi a segunda prova?!\r
+
+[251] 1c77d0d752
+Ainda não acabou! A terceira prova!?\r
+
+[252] bdf27aa8c4
+É o fim! Como foi a quarta prova?!\r
+
+[253] 470e4f7d36
+{SIZE 200}Equipe {STRVAR_1 3, 0, 0}!{SIZE 100}\rParabéns pelo primeiro lugar!\r
+
+[254] f9b6b19ac3
+Esta… foi uma disputa muito acirrada!\r
+
+[255] f80e0f698f
+O resultado desta prova vai ser\ndecidido nos pontos!\r
+
+[256] 2fe9d9724f
+Na próxima disputa, faça também o\nmáximo de pontos!\r
+
+[257] cdd329b38e
+Está só começando! Prepare-se para a\npróxima disputa!\r
+
+[258] fc6456f056
+Que disputa vamos ver na\npróxima prova?!\r
+
+[259] d184948017
+Ainda estão medindo a força uns\ndos outros? Mal posso esperar\fpela próxima!\r
+
+[260] bcbfb7467d
+A primeira prova acabou!\nDaqui em diante, é para valer!\r
+
+[261] 27600ebd4f
+Já é a prova final! Será que o jogo vira\ndesta vez?!\r
+
+[262] 37c135abe8
+A próxima é a prova final!\nDê o seu melhor!\r
+
+[263] 1028be3385
+Já estamos na prova final! A vitória\npode ser de qualquer um!\r
+
+[264] c584f60cf1
+Tudo depende da prova final! Dê tudo o\nque você tem!\r
+
+[265] 9a92d6ddcb
+O estádio inteiro está em festa!\nÉ a prova final!\r
+
+[266] 1d3fa2aa8c
+Muito bem!\nVou anunciar o resultado final!\r
+
+[267] 9ff26befa2
+Será o que todos esperam?!\nVou anunciar o resultado final!\r
+
+[268] 13116bd970
+Todos deram o melhor de si!\nVou anunciar o resultado final!\r
+
+[269] 98ffeb52d6
+Qual é a equipe número um?!\nVou anunciar o resultado final!\r
+
+[270] 5cd74ec984
+Que equipe leva o campeonato?!\nVou anunciar o resultado final!\r
+
+[271] 429588d8f0
+Busque o maior total de pontos na\npróxima prova!\r
+
+[272] cdd329b38e
+Está só começando! Prepare-se para a\npróxima disputa!\r
+
+[273] fc6456f056
+Que disputa vamos ver na\npróxima prova?!\r
+
+[274] d184948017
+Ainda estão medindo a força uns\ndos outros? Mal posso esperar\fpela próxima!\r
+
+[275] bcbfb7467d
+A primeira prova acabou!\nDaqui em diante, é para valer!\r
+
+[276] 175913fcc9
+É só a segunda prova! Que emoções\nnos esperam?\r
+
+[277] af44737f79
+Ainda resta força? A terceira prova já\nvai começar!\r
+
+[278] a1d0e93475
+Ainda não vimos nada! A próxima é a\nterceira prova!\r
+
+[279] 7f5bf8f7a2
+A última colocada ainda tem chance!\nEsta é a terceira prova!\r
+
+[280] f90cc0cafc
+O estádio está em suspense! Lá vem a\nterceira prova!\r
+
+[281] 27600ebd4f
+Já é a prova final! Será que o jogo vira\ndesta vez?!\r
+
+[282] 37c135abe8
+A próxima é a prova final!\nDê o seu melhor!\r
+
+[283] b2210b121f
+Já estamos na prova final! A vitória\npode ser de qualquer um!\r
+
+[284] c584f60cf1
+Tudo depende da prova final! Dê tudo o\nque você tem!\r
+
+[285] 9a92d6ddcb
+O estádio inteiro está em festa!\nÉ a prova final!\r
+
+[286] 1d3fa2aa8c
+Muito bem!\nVou anunciar o resultado final!\r
+
+[287] 9ff26befa2
+Será o que todos esperam?!\nVou anunciar o resultado final!\r
+
+[288] 13116bd970
+Todos deram o melhor de si!\nVou anunciar o resultado final!\r
+
+[289] 98ffeb52d6
+Qual é a equipe número um?!\nVou anunciar o resultado final!\r
+
+[290] 9d39357204
+Que equipe leva o campeonato?!\nVou anunciar o resultado final!\r
+
+[291] b2916b3a63
+Tempo total: {STRVAR_1 52, 0, 0}.{STRVAR_1 51, 1, 0} segundos
+
+[292] 19b500e995
+Total: {STRVAR_1 52, 0, 0}
+
+[293] d8d64eb6ce
+Total: {STRVAR_1 52, 0, 0} pontos
+
+[294] a8e262ff95
+Total de blocos: {STRVAR_1 52, 0, 0}
+
+[295] d8d64eb6ce
+Total: {STRVAR_1 52, 0, 0} pontos
+
+[296] d8d64eb6ce
+Total: {STRVAR_1 52, 0, 0} pontos
+
+[297] f0082c6e64
+Distância total: {STRVAR_1 51, 0, 0}.{STRVAR_1 50, 1, 0} voltas
+
+[298] d8d64eb6ce
+Total: {STRVAR_1 52, 0, 0} pontos
+
+[299] 19b500e995
+Total: {STRVAR_1 52, 0, 0}
+
+[300] d8d64eb6ce
+Total: {STRVAR_1 52, 0, 0} pontos
+
+[301] 69bcec71f1
+bl.
+
+[303] f8ea8df590
+{ALN_CENTER}Resultado da prova
+
+[304] 4b2a6a3149
+Pontos
+
+[305] cfc26f2fc4
+Voltas
+
+[306] 5b3b9c2f44
+{ALN_CENTER}{STRVAR_1 3, 0, 0}
+
+[307] 085596c73e
+{ALN_CENTER}+1
+
+[308] c2c16791e2
+{ALN_CENTER}+2
+
+[309] da28b78613
+{ALN_CENTER}-1
+
+[310] c5dfca62f0
+Esperando a escolha de todos…
+
+[311] df1d7d6afc
+{ALN_CENTER}Novo\n{ALN_CENTER}Fôlego!

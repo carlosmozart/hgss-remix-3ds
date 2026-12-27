@@ -261,12 +261,13 @@ novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, **{'RemixDex' + n:
 if novos != args:
     (tradutor / 'arg-overrides.json').write_text(json.dumps(novos, indent=1) + '\n')
 
-# --- banner 3D do menu HOME: contorno preto no Lugia
+# --- banner 3D do menu HOME: contorno preto e olho do Lugia
 ban = port / 'tools/banner3d'
 cena = subprocess.run(['git', '-C', str(port), 'show', 'HEAD:tools/banner3d/scene.py'], check=True, capture_output=True).stdout.decode()
 for velho, novo in [
         ('import pngio\n', 'import pngio\nimport remix_contorno  # remix\n'),
         ('        if max_tris and len(tris) > budget:\n', '        if who != "Lugia" and max_tris and len(tris) > budget:  # remix: o contorno reduz o Lugia\n'),
+        ('        tw, th = pow2(w), pow2(h)\n', '        if name == "logo" and who == "Lugia":  # remix\n            rgba = bytearray(rgba)\n            remix_contorno.sem_estrela(rgba, w)\n        tw, th = pow2(w), pow2(h)\n'),
         ('        rt = linalg.quat_matrix(q_turn)\n', '        rt = linalg.quat_matrix(q_turn)\n        if who == "Lugia":  # remix\n            tris = remix_contorno.aplicar(tris, inst, frames[:flap_frames:3], mats, keep, images, budget, scale, rt)\n')]:
     if cena.count(velho) != 1:
         sys.exit(f'base limpa: scene.py: esperava uma vez: {velho[:80]!r}')

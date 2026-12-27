@@ -1,0 +1,136 @@
+# Caixa Bolotas e Liquidificador de Bolotas. Janela de 176 px em 3 linhas ([49-131]);
+# descrições até 222 px; nomes [7-13] até 72 px; título até 80 px; botões [1,5,6] até 48 px.
+#! nomes dialogo tela=176
+[0] ~Caixa Bolotas
+[1] ~FECHAR
+[2] ~USAR
+[3] ~PROVAR
+[4] ~CANCELAR
+[5] ~OK
+[6] ~FECHAR
+[7] ~Bolota Verm.
+[8] ~Bolota Amar.
+[9] ~Bolota Azul
+[10] ~Bolota Verde
+[11] ~Bolota Rosa
+[12] ~Bolota Branca
+[13] ~Bolota Preta
+[14] ~Holden
+[15] ~Elaine
+[16] ~Gilmore
+[17] ~Krise
+[18] ~Victor
+[19] ~Suco Sem Sabor
+[20] ~Suco de Força
+[21] ~Suco de Vigor
+[22] ~Suco de Técnica
+[23] ~Suco de Salto
+[24] ~Suco de Velocidade
+[25] ~{V51, 0, 0}
+[27] ~As Bolotas colhidas ficam aqui.
+[28] ~Ponha a Bolota no Liquidificador.
+[29] ~Ainda falta misturar bastante...
+[30] ~O suco está quase pronto...
+[31] ~Só mais um pouco para o suco.
+[32] ~O Suco de Bolota está pronto!
+[33] ~Ainda cabem {V50, 0, 0} Bolotas.
+[34] ~Não cabem mais Bolotas.
+[35] ~O que fazer com o Suco?
+[36] ~Você provou o Suco de Bolota!
+[37] ~Escolha as Bolotas para dar.
+[38] ~Dar quantas?
+[39] ~Dar {V51, 1, 0} {V8, 0, 0}?
+[40] ~Bolota Vermelha//Uma Bolota vermelha.//O cheiro invade o nariz.
+[41] ~Bolota Amarela//Uma Bolota amarela.//Tem um aroma revigorante.
+[42] ~Bolota Azul//Uma Bolota azul.//Tem um leve cheiro de grama.
+[43] ~Bolota Verde//Uma Bolota verde.//Tem um aroma misterioso.
+[44] ~Bolota Rosa//Uma Bolota rosa.//Tem um aroma doce e gostoso.
+[45] ~Bolota Branca//Uma Bolota branca.//Não tem cheiro de nada.
+[46] ~Bolota Preta//Uma Bolota preta.//O cheiro é indescritível.
+[47] ~Liquidificador de Bolotas
+[48] ~{V8, 0, 0}//Sabor {V52, 1, 0}  Suavidade {V52, 2, 0}//Ainda cabem {V50, 3, 0}
+[49] ~Como Fazer Suco de Bolota//Junte Bolotas e ponha todas//no Liquidificador!|Com uma só, já sai um suco,//mas quanto mais Bolotas,//melhor o sabor!|Ponha as Bolotas e misture//correndo até a próxima cidade!
+[50] ~Você fez Suco de Bolota!
+[51] ~O sabor do suco mudou!
+[52] ~O suco não está pronto! Ponha//Bolotas no Liquidificador e//misture andando!
+[53] ~Não cabe mais nada! Corra e//sacuda o Liquidificador!
+[54] ~O suco está sendo feito!//Ande para misturar!
+[55] ~O suco está melhorando!//Ande para misturar!
+[56] ~Tem um sabor picante.
+[57] ~Um sabor forte!
+[58] ~Picante de dar suor!
+[59] ~Picante de fazer tossir!
+[60] ~Uma ardência que ecoa!
+[61] ~O máximo do picante!
+[62] ~Um pouquinho azedo.
+[63] ~Um sabor revigorante.
+[64] ~Nossa! Que azedo!
+[65] ~Azedo demais!
+[66] ~Um azedo profundo!
+[67] ~Azedo ao extremo!
+[68] ~Um sabor seco e refinado.
+[69] ~Um sabor seco e forte!
+[70] ~Incrivelmente seco!
+[71] ~Um seco que toma conta!
+[72] ~Um seco bem profundo!
+[73] ~Seco ao extremo!
+[74] ~Um tanto amargo.
+[75] ~Levemente amargo.
+[76] ~Um amargor intenso!
+[77] ~Um amargor enorme!
+[78] ~Um amargor que pesa!
+[79] ~O auge do amargor!
+[80] ~Um sabor doce.
+[81] ~Um doce gostoso.
+[82] ~Muito doce!
+[83] ~Doce de enjoar!
+[84] ~Um doce que derrete na boca.
+[85] ~Doce, doce, doce demais!
+[86] ~Um toque picante...
+[87] ~Um pouquinho salgado...
+[88] ~Bem picante...
+[89] ~Um picante forte...
+[90] ~Um toque azedo...
+[91] ~Um pouco azedo...
+[92] ~Bem azedo...
+[93] ~Intensamente azedo...
+[94] ~Um toque seco...
+[95] ~Um seco leve...
+[96] ~Bem seco...
+[97] ~Intensamente seco...
+[98] ~Quase nada de amargo...
+[99] ~Só um pouco amargo...
+[100] ~Um amargo forte...
+[101] ~Intensamente amargo...
+[102] ~Quase nada de doce...
+[103] ~Só um pouco doce...
+[104] ~Um doce forte...
+[105] ~Intensamente doce...
+[106] ~Um picante quase sumido.
+[107] ~Só um toque picante.
+[108] ~O picante aparece.
+[109] ~Um azedo quase sumido.
+[110] ~Só um toque azedo.
+[111] ~O azedo aparece.
+[112] ~Um seco quase sumido.
+[113] ~Só um toque seco.
+[114] ~O seco aparece.
+[115] ~Um amargo quase sumido.
+[116] ~Só um toque amargo.
+[117] ~O amargo aparece.
+[118] ~Um doce quase sumido.
+[119] ~Só um toque doce.
+[120] ~O doce aparece.
+[121] ~Deixa um gosto horrível.
+[122] ~Deixa um gosto refrescante!
+[123] ~O picante está sumindo...
+[124] ~O azedo está sumindo...
+[125] ~O seco está sumindo...
+[126] ~O amargo está sumindo...
+[127] ~O doce está sumindo...
+[128] ~O sabor ainda está bem fraco.//Seria bom pôr algumas//Bolotas coloridas...
+[129] ~Um sabor incrível, sem palavras!//Tudo está bem equilibrado.//Não dá para dizer o que é!
+[130] ~Um sabor sem palavras...//Os gostos brigam entre si.//Não dá para dizer o que é!
+[131] ~Não tem sabor nenhum!//Parece que é preciso pôr//uma Bolota colorida.
+[132] ~Pic. {V51, 0, 0} Az. {V51, 1, 0} Seco {V51, 2, 0}//Amar. {V51, 3, 0} Doce {V51, 4, 0}//Suav. {V51, 5, 0} Sabor {V51, 6, 0}
+[133] ~Já {V59, 0, 0} passos  Bol. {V50, 1, 0}//1: {V50, 2, 0} 2: {V50, 3, 0} 3: {V50, 4, 0} 4: {V50, 5, 0} 5: {V50, 6, 0}//Suco INÍCIO {V59, 7, 0} passos  Falta: {V52, 8, 0}//Suav. INÍCIO {V59, 9, 0} passos Falta: {V52, 10, 0}

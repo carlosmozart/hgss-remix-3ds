@@ -1,0 +1,16 @@
+# Domo Pokéathlon: sala da Solidariedade
+#! nomes dialogo tela=214
+[0] Esta é a sala da “Solidariedade”.|Ela mostra a união entre Pokémon e pessoas e conta a história do Pokéathlon.
+[1] Aqui só entram Pokéatletas que já venceram os cinco circuitos.
+[2] Esta é a sala da “Confiança”. Pode entrar.
+[3] O Pokéathlon vem de muito longe.
+[4] Quem vence um circuito ganha uma Medalha! Tenho que vencer em todos!|
+[5] Ouvi dizer que os Pokéatletas com grandes recordes têm os tênis expostos no museu!
+[6] {P} conferiu os recordes dos circuitos!|
+[7] É uma antiga pintura na parede.|Uma pessoa e três Pokémon parecem aprender alguma coisa olhando para o céu.
+[8] É um pergaminho velho e gasto.|“O Mito do Pokéathlon|Quando uma doença tomou a ilha inteira, uma pessoa e três Pokémon venceram dez obstáculos para espalhar a notícia da cura.”
+[9] É um pergaminho antigo.|“A Origem do Pokéathlon|Em homenagem à amizade da pessoa e dos três Pokémon que levaram a notícia da cura, o povo passou a contar esse feito.|... Com o tempo, a homenagem virou uma disputa de dez jogos, como os obstáculos da lenda...”
+[10] RATTATA: Ffft!
+[11] RATTATA: Cuáár!
+[12] ZUBAT: Quiiiu.
+[13] “Almanaque do Pokéathlon”|As fotos mostram muitos Pokéatletas e Pokémon Medalhistas.

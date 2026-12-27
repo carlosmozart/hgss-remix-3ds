@@ -1,0 +1,52 @@
+# Pokéathlon: frase de apresentação de cada competidor (os nomes estão no 0310 e não mudam)
+#! nomes dialogo
+[0] Uau, que energia, que esforço! Mas essa fofura não me engana!|
+[1] Não coma grama pelo caminho da vida! É o meu lema!|
+[2] Com estes três Pokémon, vou ficar mais forte! Vou crescer!|
+[3] Acha que me acompanha? Me chamam de “Victor Vitorioso”!|
+[4] Salte! Lute! Seja como o vento! Um dia, quero voar bem alto!|
+[5] Atrás desse rostinho há uma força escondida! Veja com os próprios olhos!|
+[6] Esta é a nossa equipe! Esta é a nossa força!|
+[7] Poder é força! Força é poder! Com ela, chego ao topo!|
+[8] Já me conhece!? Sabe que talentos eu escondo?!|
+[9] A força e o poder dos Pokémon... Eu vou mostrar!|
+[10] A amizade e o carinho dos Pokémon! Com isso, ninguém perde nunca!|
+[11] Os meus Pokémon sempre me protegem! Então não tem como a gente perder!|
+[12] A precisão dos Pokémon do tipo Inseto! Eu sei tudo sobre eles!|
+[13] Uma técnica de máquina bem regulada! E o resultado do cálculo é...!|
+[14] Você conhece a técnica destes Pokémon?!|
+[15] Não cair, aconteça o que acontecer! É assim a nossa amizade!|
+[16] Essa garra todo mundo tem! Esse espírito! Essa coragem!|
+[17] Cinco anos juntos na montanha... Uma amizade eterna!|
+[18] Dominar a luta! Viver para a luta! E viver para o Pokéathlon!|
+[19] Já vejo a vitória! É que nem passa pela minha cabeça perder!|
+[20] Com estes Pokémon, eu voo longe! Além do arco-íris!|
+[21] Salte até a vitória! E salte para além dela!|
+[22] Como consegue saltar tão alto?! Simples: é só fazer o que se sabe fazer.|
+[23] Não acabou. Está só começando! Vamos mostrar até onde sabemos saltar!|
+[24] Para mim, voar é como respirar! É a coisa mais natural do mundo.|
+[25] Uma velocidade que não dá para medir! Uma lenda da velocidade!|
+[26] Enfim, aqui! A Líder de Ginásio que nunca desiste! Que força será que ela tem?|
+[27] Fofura, força e velocidade! Uma garota que brilha!|
+[28] Ninguém à frente dele... Até o relâmpago fica para trás!|
+[29] Corra! O que há lá na frente? A linha de chegada se chama amizade!|
+[30] Ele não sai da TV, e agora está no Pokéathlon!|
+[31] Muito bem! A fofa e animada Líder de Ginásio da região de Sinnoh!|
+[32] Força... É isso que é fofura! Dá para acreditar nessa força?|
+[33] Esqueça o bom senso! Esta é a realidade!|
+[34] Força é tudo! A força está certa! A força é a prova da amizade!|
+[35] Talento de berço! Este gênio vai agarrar a vitória!|
+[36] Amizade? Não precisamos. É que já somos um só.|
+[37] Os meus Pokémon sempre me protegem, então não tem como a gente perder!|
+[38] Dança esplêndida, vitória esplêndida! Direto da Cidade de Ecruteak!|
+[39] Será uma ilusão? O maior mestre da técnica no Pokéathlon!|
+[40] A Líder de Ginásio do aço está aqui! Vou mostrar uma vontade de aço!|
+[41] Energia de sobra! Cansaço? O que é isso? De onde vem tanto vigor?!|
+[42] Chance de vitória: 100%! Sem dúvida! Acabei de fazer a conta!|
+[43] De manhã, treino. Ao meio-dia, treino. E à noite... mais treino!|
+[44] Falou e disse... Cansaço não existe no nosso dicionário!|
+[45] O mundo que a gente quer é o do campeonato, esse mundo!|
+[46] Voar... Até a gravidade mantém distância dela!|
+[47] Chegou o Líder de Ginásio do voo! Os Pokémon do meu pai voam alto mesmo!|
+[48] Vamos até onde der vontade... Vem, vamos juntos!|
+[49] Acima dele, não há céu! O céu está abaixo dele!|

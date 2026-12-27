@@ -1,0 +1,402 @@
+# Caixa Bolotas e Liquidificador de Bolotas. Janela de 176 px em 3 linhas ([49-131]);
+# descrições até 222 px; nomes [7-13] até 72 px; título até 80 px; botões [1,5,6] até 48 px.
+#! nomes dialogo tela=176
+
+[0] d620c7b1dc
+Caixa Bolotas
+
+[1] dbc8742034
+FECHAR
+
+[2] 7dcf46a0ef
+USAR
+
+[3] 71693fd4f5
+PROVAR
+
+[4] 1507c40f04
+CANCELAR
+
+[5] 9ce3bd4224
+OK
+
+[6] dbc8742034
+FECHAR
+
+[7] 8dbd70dd38
+Bolota Verm.
+
+[8] e5f32bd884
+Bolota Amar.
+
+[9] 4b254552d0
+Bolota Azul
+
+[10] cc96e82177
+Bolota Verde
+
+[11] 195d5115dc
+Bolota Rosa
+
+[12] dd32553c88
+Bolota Branca
+
+[13] f8ba963ed4
+Bolota Preta
+
+[14] 0fcc5c0980
+Holden
+
+[15] 6960f133cb
+Elaine
+
+[16] f9611ac9b9
+Gilmore
+
+[17] d3eecef0b5
+Krise
+
+[18] b6877f3bc6
+Victor
+
+[19] 9dfa5d16e1
+Suco Sem Sabor
+
+[20] 6b5fedaf46
+Suco de Força
+
+[21] 77b5e273d9
+Suco de Vigor
+
+[22] d403d76ad3
+Suco de Técnica
+
+[23] 2deacb7a02
+Suco de Salto
+
+[24] ace2fdfe6b
+Suco de Velocidade
+
+[25] dfb90ea39a
+{STRVAR_1 51, 0, 0}
+
+[27] f73dbe5150
+As Bolotas colhidas ficam aqui.
+
+[28] 08a05c8e76
+Ponha a Bolota no Liquidificador.
+
+[29] d9ae92592d
+Ainda falta misturar bastante…
+
+[30] 000e0ca655
+O suco está quase pronto…
+
+[31] 22155832a1
+Só mais um pouco para o suco.
+
+[32] e4f9fc2d18
+O Suco de Bolota está pronto!
+
+[33] 20dcc82402
+Ainda cabem {STRVAR_1 50, 0, 0} Bolotas.
+
+[34] 72b02928bd
+Não cabem mais Bolotas.
+
+[35] 4cb1149497
+O que fazer com o Suco?
+
+[36] 18d2983fe7
+Você provou o Suco de Bolota!
+
+[37] 212bb34dcc
+Escolha as Bolotas para dar.
+
+[38] 523ff5e515
+Dar quantas?
+
+[39] 2171caec71
+Dar {STRVAR_1 51, 1, 0} {STRVAR_1 8, 0, 0}?
+
+[40] d6304ec565 dialogo=0
+Bolota Vermelha\nUma Bolota vermelha.\nO cheiro invade o nariz.
+
+[41] 9454162cc2 dialogo=0
+Bolota Amarela\nUma Bolota amarela.\nTem um aroma revigorante.
+
+[42] d7f488296a dialogo=0
+Bolota Azul\nUma Bolota azul.\nTem um leve cheiro de grama.
+
+[43] 5eab384557 dialogo=0
+Bolota Verde\nUma Bolota verde.\nTem um aroma misterioso.
+
+[44] e46e2141b3 dialogo=0
+Bolota Rosa\nUma Bolota rosa.\nTem um aroma doce e gostoso.
+
+[45] d62c1aaf28 dialogo=0
+Bolota Branca\nUma Bolota branca.\nNão tem cheiro de nada.
+
+[46] 2e838c5c34 dialogo=0
+Bolota Preta\nUma Bolota preta.\nO cheiro é indescritível.
+
+[47] b641a6b021
+Liquidificador de Bolotas
+
+[48] 2ec5244215 dialogo=0
+{STRVAR_1 8, 0, 0}\nSabor {STRVAR_1 52, 1, 0}  Suavidade {STRVAR_1 52, 2, 0}\nAinda cabem {STRVAR_1 50, 3, 0}
+
+[49] 62e1c1fbfd dialogo=0
+Como Fazer Suco de Bolota\nJunte Bolotas e ponha todas\nno Liquidificador!\rCom uma só, já sai um suco,\nmas quanto mais Bolotas,\nmelhor o sabor!\rPonha as Bolotas e misture\ncorrendo até a próxima cidade!
+
+[50] 59ccef586e
+Você fez Suco de Bolota!
+
+[51] f5819e218f
+O sabor do suco mudou!
+
+[52] 0cc8391b65 dialogo=0
+O suco não está pronto! Ponha\nBolotas no Liquidificador e\nmisture andando!
+
+[53] a538e4330a
+Não cabe mais nada! Corra e\nsacuda o Liquidificador!
+
+[54] bae121e3d2
+O suco está sendo feito!\nAnde para misturar!
+
+[55] 797ab697dc
+O suco está melhorando!\nAnde para misturar!
+
+[56] 54310c7371
+Tem um sabor picante.
+
+[57] b73a88b396
+Um sabor forte!
+
+[58] 9ef4b6de6b
+Picante de dar suor!
+
+[59] 2b8c32c424
+Picante de fazer tossir!
+
+[60] 581a5f5a63
+Uma ardência que ecoa!
+
+[61] b2d59e7e5d
+O máximo do picante!
+
+[62] 4e4a623ee3
+Um pouquinho azedo.
+
+[63] 8293df5b1d
+Um sabor revigorante.
+
+[64] 9a752fe72d
+Nossa! Que azedo!
+
+[65] 5842492f5a
+Azedo demais!
+
+[66] 29fc7797ab
+Um azedo profundo!
+
+[67] 39d65bfebc
+Azedo ao extremo!
+
+[68] a7b57a6bf4
+Um sabor seco e refinado.
+
+[69] bcd3187c5d
+Um sabor seco e forte!
+
+[70] 9f1308f993
+Incrivelmente seco!
+
+[71] a420900694
+Um seco que toma conta!
+
+[72] a60e012ff3
+Um seco bem profundo!
+
+[73] 560b5daa70
+Seco ao extremo!
+
+[74] 4f3f93edf8
+Um tanto amargo.
+
+[75] 85a2b0ed64
+Levemente amargo.
+
+[76] 8af210ddcd
+Um amargor intenso!
+
+[77] 34f5df907b
+Um amargor enorme!
+
+[78] 1462641297
+Um amargor que pesa!
+
+[79] 2eafe8f521
+O auge do amargor!
+
+[80] a0278b55b3
+Um sabor doce.
+
+[81] 19315c66a8
+Um doce gostoso.
+
+[82] 0c4f880a4d
+Muito doce!
+
+[83] b4af71af4b
+Doce de enjoar!
+
+[84] 2ebf955c28
+Um doce que derrete na boca.
+
+[85] 8981c45bca
+Doce, doce, doce demais!
+
+[86] 3ce2904f0e
+Um toque picante…
+
+[87] 864210c79e
+Um pouquinho salgado…
+
+[88] f0bfb1a2c3
+Bem picante…
+
+[89] 7bca6e56ec
+Um picante forte…
+
+[90] f0b80f191c
+Um toque azedo…
+
+[91] 9c9e94bafe
+Um pouco azedo…
+
+[92] 2f54839770
+Bem azedo…
+
+[93] 35adaafb9c
+Intensamente azedo…
+
+[94] d5bb9e4ec6
+Um toque seco…
+
+[95] 75e45bb3e5
+Um seco leve…
+
+[96] b5015ae82a
+Bem seco…
+
+[97] e9f90ae3f9
+Intensamente seco…
+
+[98] ed166e9513
+Quase nada de amargo…
+
+[99] 7bb8b7fae5
+Só um pouco amargo…
+
+[100] f78d503ead
+Um amargo forte…
+
+[101] 81106ba37f
+Intensamente amargo…
+
+[102] 92eece517d
+Quase nada de doce…
+
+[103] aa03ca13e3
+Só um pouco doce…
+
+[104] 200d021acc
+Um doce forte…
+
+[105] 67ffb59ea0
+Intensamente doce…
+
+[106] aa79f26f60
+Um picante quase sumido.
+
+[107] ea47e81988
+Só um toque picante.
+
+[108] f604bc739f
+O picante aparece.
+
+[109] b3318ebdba
+Um azedo quase sumido.
+
+[110] 80c8eda99e
+Só um toque azedo.
+
+[111] b30fa41fe3
+O azedo aparece.
+
+[112] 52ba282760
+Um seco quase sumido.
+
+[113] 7171666f3c
+Só um toque seco.
+
+[114] b1c08a6610
+O seco aparece.
+
+[115] 4eabd7a320
+Um amargo quase sumido.
+
+[116] 98ced1ea0b
+Só um toque amargo.
+
+[117] 022f09f6ea
+O amargo aparece.
+
+[118] eb16e10598
+Um doce quase sumido.
+
+[119] d31efd33e4
+Só um toque doce.
+
+[120] f11a881091
+O doce aparece.
+
+[121] c519900b3a
+Deixa um gosto horrível.
+
+[122] fe79ab3571
+Deixa um gosto refrescante!
+
+[123] da7c064937
+O picante está sumindo…
+
+[124] 8d71c0ba48
+O azedo está sumindo…
+
+[125] ed0065d1e0
+O seco está sumindo…
+
+[126] f787da118d
+O amargo está sumindo…
+
+[127] 08f13e0638
+O doce está sumindo…
+
+[128] 36611b7ce6 dialogo=0
+O sabor ainda está bem fraco.\nSeria bom pôr algumas\nBolotas coloridas…
+
+[129] e8a2fd7032 dialogo=0
+Um sabor incrível, sem palavras!\nTudo está bem equilibrado.\nNão dá para dizer o que é!
+
+[130] 847a7249b2 dialogo=0
+Um sabor sem palavras…\nOs gostos brigam entre si.\nNão dá para dizer o que é!
+
+[131] 39567ffbb9 dialogo=0
+Não tem sabor nenhum!\nParece que é preciso pôr\numa Bolota colorida.
+
+[132] 90b877d815 dialogo=0
+Pic. {STRVAR_1 51, 0, 0} Az. {STRVAR_1 51, 1, 0} Seco {STRVAR_1 51, 2, 0}\nAmar. {STRVAR_1 51, 3, 0} Doce {STRVAR_1 51, 4, 0}\nSuav. {STRVAR_1 51, 5, 0} Sabor {STRVAR_1 51, 6, 0}
+
+[133] f73ad762e1 dialogo=0
+Já {STRVAR_1 59, 0, 0} passos  Bol. {STRVAR_1 50, 1, 0}\n1: {STRVAR_1 50, 2, 0} 2: {STRVAR_1 50, 3, 0} 3: {STRVAR_1 50, 4, 0} 4: {STRVAR_1 50, 5, 0} 5: {STRVAR_1 50, 6, 0}\nSuco INÍCIO {STRVAR_1 59, 7, 0} passos  Falta: {STRVAR_1 52, 8, 0}\nSuav. INÍCIO {STRVAR_1 59, 9, 0} passos Falta: {STRVAR_1 52, 10, 0}

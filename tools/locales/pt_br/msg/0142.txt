@@ -1,0 +1,77 @@
+# Domo Pokéathlon: sala do Potencial e dicas das provas
+#! nomes dialogo tela=214
+
+[0] 143520265d
+Esta é a sala do “Potencial”.\nEla mostra o potencial infinito dos\fPokémon e das pessoas.
+
+[1] a42cb19cd2
+Aqui só entram Pokéatletas com o\nmelhor recorde em todas as provas.\rContinue se esforçando para bater\ntodos os recordes que existem.
+
+[2] 155240413c
+Esta é a sala da “Amizade”.\nPode entrar.
+
+[3] e7511894b3
+Chegar até aqui é coisa de\ngrande Pokéatleta!\rMas ainda falta muito para você chegar\nao topo.\rQuer que eu mostre umas\ntécnicas especiais?{YESNO 0}
+
+[4] 68aa000654
+Oi, {STRVAR_1 3, 0, 0}! Quer saber mais\nalguma coisa?{YESNO 0}
+
+[5] 68aa000654
+Oi, {STRVAR_1 3, 0, 0}! Quer saber mais\nalguma coisa?{YESNO 0}
+
+[6] ce83b6272a
+Sobre qual circuito?{YESNO 0}
+
+[7] 8a9b6b082b
+Sobre qual prova você quer saber?{YESNO 0}
+
+[8] aa046a9c75
+Na Barreira de Choque, o momento certo\né tudo.\rSe você deixar para saltar a Barreira\nno último instante, os seus Pokémon\fganham velocidade.\r
+
+[9] 075603e1de
+Pega-bandeira…\rNesta prova, contam as Bandeiras\nda praia e também as que os outros\fPokémon já pegaram.\rSe você trombar com eles por trás,\neles caem, e o seu Pokémon pega as\fBandeiras deles.\rÉ assim que os mestres jogam.\r
+
+[10] b733b01a6a
+O segredo é empurrar os outros\nPokémon para fora dos Círculos… o que\fpode ser óbvio.\rNa verdade, o seu Pokémon empurra\ncom mais força se você der a ordem no\fmomento certo.\rDando muitas ordens seguidas,\ntalvez dê para empurrar até\fPokémon poderosos.\r
+
+[11] a38f8207f6
+O Quebra-bloco não é só\nsair quebrando.\rJá notou que às vezes há pequenas\nrachaduras nos Blocos?\rPois é: se você acerta nelas, eles\nquebram bem rápido!\rSe acertar várias rachaduras seguidas,\nos seus Pokémon se animam e mostram um\fgrande potencial.\rE mais uma coisa…\rNa hora da troca, deslize o Pokémon\npara cima para trocar mais rápido.\r
+
+[12] e2cb2673ea
+No Pegador de Disco, o que conta é\nquanto você aguenta esperar para\fpegar os Discos.\rPokémon pássaro conseguem se mover no\nar, então uma equipe de pássaros pega\fos Discos com mais facilidade.\r
+
+[13] db76b05f06
+O Salto de Lâmpada não é só pular.\rSão três Pokémon pulando juntos: um\nnão sobe bem se o outro desce bem na\fhora em que ele quer subir.\rO segredo é fazê-los pular no\nmomento certo.\r
+
+[14] 1ff07a7de1
+A Corrida de Revezamento pede trocas\nna hora certa.\rJá notou que os Pokémon começam a suar\num pouco quando se cansam?\rÉ sinal de que também ficaram bem\nmais lentos.\rNão deixe que eles suem.\rTrocar antes de começarem a suar:\nesse é o segredo.\r
+
+[15] 0bfb276f98
+No Fora do Ringue, só dar muitas\ninvestidas não leva ninguém\fao topo. Você sabe o que é um\f“Ataque Corporal”?\rBom, é o nome que eu dei…\rO seu Pokémon também consegue saltar\nenquanto avança.\rSe ele acertar os outros com um Ataque\nCorporal, dá para derrubar todos do\fRingue de uma vez!\r
+
+[16] 44cdac81e0
+O Lançamento de Neve não é só\nsair atirando.\rVocê está fazendo as Bolas de Neve\nficarem grandes?\rQuanto maior a Bola de Neve, maior a\nchance de derrubar os outros Pokémon.\rSegurar algumas Bolas de Neve também\nprotege os seus Pokémon das que vêm\fdos outros.\r
+
+[17] c2dd182c25
+O Lança-bola pede técnica\ndo Pokéatleta.\rTudo muda a cada segundo, mas comande\nos seus Pokémon com calma.\rO segredo é a posição.\rRecomendo deixar um no seu próprio Gol,\npara defender, um no meio do campo,\fpronto para tudo, e um na frente do Gol\fem que você quer marcar.\r
+
+[18] badfde9957
+Espero que você se torne um dos\nmaiores Pokéatletas. Boa sorte!
+
+[19] 7b991f08c0
+Aqui homenageamos quem venceu o\nPokéathlon 100 vezes, pelo feito de\fcriar um novo recorde lendário.
+
+[20] fc6d0ed666
+É um belo Pokégear em homenagem à sua\n100ª vitória no Pokéathlon.\rÉ o modelo com o seu nome!\nUm Pokégear especial, com o logotipo do\fPokéathlon atrás.
+
+[21] 4b11d4ac33
+Aqui homenageamos os Pokéatletas\nque venceram todas as provas do\fPokéathlon 50 vezes, pela força\fesmagadora e pela chegada de uma\fnova lenda.
+
+[22] 78564146a0
+É uma Poké Bola incrível em homenagem\nà sua 50ª vitória em todas as provas\fdo Pokéathlon.\rÉ o modelo com o seu nome! A gravação\ndiz: “Fique no topo.”
+
+[23] f910f524f3
+{STRVAR_1 3, 0, 0} conferiu os recordes\ndas provas.\r
+
+[24] 9318ed6688
+DODRIO: Quiiiin!

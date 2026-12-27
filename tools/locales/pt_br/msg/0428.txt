@@ -1,0 +1,38 @@
+# Áreas da Zona de Safári: entram no meio das frases do Baoba e dos portões
+#! nomes dialogo tela=150
+
+[0] fcfdeff0e7
+Área das Planícies
+
+[1] a9fd2e2f90
+Área da Campina
+
+[2] 3cc872f17b
+Área da Savana
+
+[3] 90fddaedfd
+Área do Pico
+
+[4] 33ad663edd
+Área da Praia Rochosa
+
+[5] b543c92e4c
+Área Alagada
+
+[6] 70c8f3892e
+Área da Floresta
+
+[7] ede3126334
+Área do Pântano
+
+[8] a9ae1f799f
+Área do Brejo
+
+[9] 130b2607d9
+Área Árida
+
+[10] 278b9e655d
+Área da Montanha
+
+[11] 9048e08f41
+Área do Deserto

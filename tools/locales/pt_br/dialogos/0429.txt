@@ -1,0 +1,29 @@
+# Personalizador de Áreas. Linhas de 176 px; nomes [16-27] até 96 px; botões até 48 px
+#! nomes dialogo tela=176
+[0] ~O que fazer com esta Área?
+[1] ~Trocar por qual?
+[2] ~Mover para onde?
+[3] ~Todos os objetos dela serão//retirados. Tudo bem?
+[4] ~Voltar
+[6] ~Sair
+[7] ~Trocar
+[8] ~Mover
+[9] ~{V50, 0, 0}/2
+[10] ~Objetos que os Pokémon//das planícies preferem
+[11] ~Objetos que os Pokémon//da floresta preferem
+[12] ~Objetos que os Pokémon//das rochas preferem
+[13] ~Objetos que os Pokémon//da água preferem
+[14] ~Outros objetos
+[15] ~{V51, 0, 0}
+[16] ~Planícies
+[17] ~Campina
+[18] ~Savana
+[19] ~Pico
+[20] ~Praia Rochosa
+[21] ~Área Alagada
+[22] ~Floresta
+[23] ~Pântano
+[24] ~Brejo
+[25] ~Área Árida
+[26] ~Montanha
+[27] ~Deserto

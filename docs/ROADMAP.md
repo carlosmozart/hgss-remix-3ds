@@ -357,8 +357,8 @@ dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
 - [x] **6. Kanto:** S.S. Aqua (P01), T01 a T09, T11, R01 a R25, R28, D01, D02,
       D10, D11, D46, rotas de água W19 a W21 e Mt. Silver (T31, D41).
       Com os treinadores e os menus de elevador, Cacos, bebidas e Fósseis.
-- [ ] **7. Atividades:** Safari Zone (D47), Pokéathlon (D49) e Battle Frontier
-      (D31, D32).
+- [ ] **7. Atividades:** Safári (D47) e Pokéathlon (D49) traduzidos em 27/12/2026,
+      com a Caixa Bolotas, o suco e os botões. Falta a Battle Frontier (D31, D32).
 - [ ] **8. Eventos:** Sinjoh Ruins (D51), Embedded Tower (D52) e os demais.
 - [ ] **Textos comuns:** Centro Pokémon (`msg_0040`), placas, objetos.
 - [ ] **Treinadores:** `msg_0728` (1.717 textos, 15 mil palavras).
@@ -591,4 +591,4 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir as atividades: Safári, Pokéathlon e Fronteira.
+2. Traduzir a Fronteira de Batalha e o menu de configurações do port (L + R + Y).

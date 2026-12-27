@@ -1,0 +1,98 @@
+# Portão da Zona de Safári (D47): recepção, Baoba, Personalizador de Áreas e Link do Safári
+#! nomes dialogo tela=214
+[0] Boas-vindas à Zona de Safári!|Por apenas ${V52, 1, 0}, você pode jogar o Jogo de Safári.|Explore toda a Zona de Safári e capture o que quiser. Quer jogar?
+[1] É você, chefia! Boas-vindas à Zona de Safári!|Por apenas ${V52, 1, 0}, você pode jogar o Jogo de Safári.|Explore toda a Zona de Safári e capture o que quiser. Quer jogar?
+[2] São ${V52, 1, 0}, por favor!|
+[3] Tudo bem. Volte sempre!
+[4] Aqui estão as suas Bolas Safári!|
+[5] {P} recebeu {V51, 1, 0} Bolas Safári da recepção.
+[6] Avisaremos quando as suas Bolas Safári acabarem. Espero que goste!|Pode ir. Divirta-se!|
+[7] Você ainda tem Bolas Safári. Quer sair da Zona de Safári?
+[8] Certo.|Devolva as Bolas Safári que sobraram, por favor.|
+[9] Gostou do passeio? Volte sempre!
+[10] Desculpe, mas o seu dinheiro não é suficiente.|Espero ver você de novo.
+[11] Chefia, o seu dinheiro não é suficiente.|Espero ver você de novo.
+[12] Desculpe, mas não há mais espaço no PC!|Libere espaço e volte, por favor.
+[13] Chefia, não há mais espaço no PC!|Libere espaço e volte, por favor.
+[14] Oi! É a sua primeira vez na Zona de Safári?
+[15] Boas-vindas, chefia! Quer que eu explique a Zona de Safári?
+[16] Na Zona de Safári, você joga o Jogo de Safári: recebe {V51, 1, 0} Bolas Safári e tenta capturar Pokémon.|Quando as Bolas Safári acabam, o jogo termina.|Ao encontrar um Pokémon, você pode jogar Isca ou Lama.|Com a Isca, o Pokémon tende a ficar, mas é mais difícil capturá-lo.|Com a Lama, é mais fácil capturá-lo, mas ele pode fugir.|Divirta-se na Zona de Safári!
+[17] Divirta-se na Zona de Safári!
+[18] O Diretor Baoba tem uma coisa importante para contar a você!
+[19] Este é o Personalizador de Áreas. O que você quer saber?
+[20] A Zona de Safári tem seis Áreas.|Área das Planícies... Área do Pico... e assim por diante.|Com o Personalizador de Áreas, você muda a combinação dessas Áreas.|O que você quer saber?
+[21] Mexa na máquina para abrir a tela do Personalizador de Áreas.|A tela de baixo mostra como a Zona de Safári está agora.|Escolha uma Área com o Botão A para trocá-la por outra.|O que você quer saber?
+[22] Escolha uma Área e depois “Trocar” para ver 12 Áreas novas.|Passe o cursor até a que você quer e aperte o Botão A.|O que você quer saber?
+[23] Escolha uma Área e depois “Mover” para mudá-la de lugar, sem mudar o tipo dela.|O que você quer saber?
+[24] Em cada Área vivem Pokémon diferentes. Ao mudar as Áreas, você encontra outros Pokémon.|Experimente várias Áreas! O que você quer saber?
+[25] Desculpe, mas ainda não dá para usar isto. O Diretor Baoba tem um grande plano para esta máquina... é o que ele diz. Nem a gente sabe qual é. É segredo.
+[26] Divirta-se com o Personalizador de Áreas!
+[27] {P} ligou o Personalizador de Áreas!|
+[28] Ainda está em desenvolvimento.
+[29] Oi, eu estava esperando você! O que achou?|Esta é a novíssima Zona de Safári. Aliás...|Acabo de ter uma ideia. Quer fazer o Teste de Aptidão para comandar o Safári?
+[30] É isso aí! Vou explicar o teste. É muito fácil.|É só capturar um GEODUDE no Safári e me mostrar.|Eles ficam na grama mais perto da entrada. Não deve demorar.|Boa sorte!
+[31] Uau, nunca pensei que alguém fosse recusar!|Você pode ficar no comando da Zona de Safári, não percebe?|No comando... Soa bem, não soa?|Faça o teste, vá!
+[32] Oh, maravilha! Você capturou um GEODUDE! Passou no primeiro teste.|..................|Hã? Eu não disse que são dois testes?|Pois é! Ficar no comando não é tão fácil assim.|O segundo teste é... Bem, ainda estou preparando.|Aviso quando estiver pronto. Espere só um pouquinho. Eu ligo para o seu Pokégear.
+[33] Quando capturar um GEODUDE, me mostre.|Eles ficam na grama mais perto da entrada. Não deve demorar.|Boa sorte!
+[34] Eu estava esperando você! O teste está pronto.|Desta vez, quero que você capture um SANDSHREW e me mostre.|Parece fácil, né? Nem tanto! O SANDSHREW não aparece com a Zona de Safári do jeito que está agora.|E é aí que isto aqui entra!|
+[35] Esta máquina sofisticada, de alta tecnologia, personaliza as Áreas da Zona de Safári. É o Personalizador de Áreas!|Você quer saber como funciona, não quer? É... segredo!|Bem, mexer nele não vai ser problema. É só falar com a pessoa da equipe aqui do meu lado!|
+[36] Quase esqueci!|Eu estava no meio da explicação do segundo teste, não estava?|O SANDSHREW não aparece com as Áreas que a Zona de Safári tem agora.|Você vai ter que usar o Personalizador de Áreas para mudá-las.|O SANDSHREW vive no deserto! Boa sorte!
+[37] Você conseguiu!|Capturou um SANDSHREW! Eu sabia que você era capaz.|Passou no teste! Agora, você está no comando da Zona de Safári!|
+[38] Eu sempre quis ver jovens brincando no safári!|Achei que assim eu teria ideias novas, e que isso ajudaria você a completar a Pokédex.|É nisso que venho pensando.|
+[39] Aliás, mesmo no comando da Zona de Safári, você pode continuar pagando a entrada? Temos os nossos motivos.|Não fique com raiva. Vou continuar bolando novas diversões para ajudar você com a Pokédex.|Vá se divertir na Zona de Safári!
+[40] Assim que eu tiver uma ideia nova, aviso você pelo Pokégear!
+[41] Quando capturar um SANDSHREW, me mostre. O SANDSHREW vive no deserto! Boa sorte!
+[42] Calma, calma.|Quando o próximo teste estiver pronto, ligo para o seu Pokégear.|Preciso de um tempinho, está bem?
+[43] Oi, eu estava esperando você!|Tive uma iluminação! Uma nova atração!|Resolvi chamá-la de... Arrumação de Objetos!|Vai ser divertido! Você pode colocar objetos no campo enquanto joga na Zona de Safári!|
+[44] E não é só isso: os Pokémon que aparecem mudam de acordo com os objetos que você coloca.|Não é incrível? Se surgir mais alguma novidade, ligo para o seu Pokégear!|
+[45] Vou explicar a Arrumação de Objetos. Quer saber alguma coisa?
+[46] Vou explicar a Arrumação de Objetos. Pergunte o que quiser.|
+[47] Há muitos objetos, e dá para colocá-los em qualquer lugar da Zona de Safári, menos nas escadas e na grama onde os Pokémon aparecem!|Lembre também que cabem no máximo 30 objetos em cada Área.|Quer saber mais alguma coisa?
+[48] Colocar objetos é fácil. É só ver se o lugar à sua frente está livre.|Se estiver vazio, você pode escolher um objeto.|Alguns objetos são grandes e precisam de mais espaço.|Quer saber mais alguma coisa?
+[49] Para tirar um objeto, chegue perto e examine-o. Os objetos que você colocou brilham no escuro. Isso ajuda à noite.|Quer saber mais alguma coisa?
+[50] Há muitos objetos diferentes: uns lembram grama, outros, árvores, pedras, água... e há outros tipos...|Experimente vários. A tela de cima do Personalizador de Áreas mostra quantos objetos há em cada Área.|Vou continuar criando objetos, então ainda vêm mais por aí.|Quer saber mais alguma coisa?
+[51] Os Pokémon que aparecem mudam de acordo com os tipos de objeto que você coloca.|A própria Zona de Safári também muda. Experimente objetos de tipos diferentes.|Quer saber mais alguma coisa?
+[52] Cuidado!|Quando você troca uma Área, todos os objetos que estavam nela são retirados.|Quer saber mais alguma coisa?
+[53] Espero que goste! Vá se divertir!
+[54] Boas-vindas à Zona de Safári de {P}!|Por apenas $500, você pode jogar o Jogo de Safári.|Explore toda a Zona de Safári e capture o que quiser. Quer jogar?
+[55] São ${V52, 1, 0}, por favor!|
+[56] Tudo bem. Volte sempre!
+[57] Aqui estão as suas Bolas Safári.|
+[58] {P} recebeu {V51, 1, 0} Bolas Safári.
+[59] Avisaremos quando as suas Bolas Safári acabarem.|Desejo a você muito boa sorte!|
+[60] Você não tem a Zona de Safári de ninguém. Desculpe, mas não pode entrar aqui.|Fale com a recepção aqui ao lado.
+[61] Você ainda tem tempo. Quer mesmo sair da Zona de Safári?
+[62] Certo.|Devolva as Bolas Safári que sobraram, por favor.|
+[63] Gostou do passeio? Volte sempre!
+[64] Desculpe, mas o seu dinheiro não é suficiente.|Espero ver você de novo.
+[65] É você, chefia!|Este é o balcão do Link do Safári.|Aqui você troca Zonas de Safári.|Quer se conectar com amigos para trocar Zonas de Safári?
+[66] Este é o balcão do Link do Safári.|Aqui você troca Zonas de Safári.|Quer se conectar com amigos para trocar Zonas de Safári?
+[67] Quer salvar o jogo?
+[68] Já existe um jogo salvo. Quer salvar por cima dele?
+[69] Salvando... Não desligue o aparelho.
+[70] {P} salvou o jogo.
+[71] Decidam qual de vocês dois vai liderar o grupo.|A outra pessoa deve escolher “ENTRAR NO GRUPO”.
+[72] Escolha com quem trocar Zonas de Safári.
+[73] Esperando a resposta de {P}...
+[74] {P} respondeu: “OK”!
+[75] {P} respondeu: “Não”...
+[76] Quer sair do grupo?
+[77] Você saiu do grupo.
+[78] Esperando contato.
+[79] {P} respondeu!|Quer trocar Zonas de Safári com {P}?
+[80] Um “OK” foi enviado para {P}.
+[81] Você vai receber uma Zona de Safári. Aguarde.
+[82] Você recebeu a Zona de Safári de {P}!|
+[83] O Link do Safári terminou!|Vá ao balcão aqui ao lado, por favor.
+[84] Desculpe, mas ainda não dá para usar isto.
+[85] Volte sempre.
+[86] A Comunicação Sem Fio do DS será iniciada.
+[87] Erro de comunicação.|Refaça o registro desde o começo, por favor.
+[88] Salvando... Não desligue o aparelho.
+[89] {P} salvou o jogo.
+[91] As Áreas da Zona de Safári foram trocadas.
+[92] Esta é a recepção do Link do Safári.|...Ou melhor... vai ser.|Ainda não está pronta. Volte mais tarde, por favor.
+[93] É você, chefia! Esta é a recepção do Link do Safári.|Quer saber como funciona o Link do Safári?
+[94] Esta é a recepção do Link do Safári.|Quer saber como funciona o Link do Safári?
+[95] Com o Link do Safári, você troca Zonas de Safári com os seus amigos.|E pode jogar na Zona de Safári deles!|As Áreas e os Pokémon são diferentes. Fique de olho!|A Zona de Safári que você recebe some depois de 24 horas ou quando você recebe outra.|À sua direita fica a recepção do Link do Safári.|À sua esquerda fica a recepção para jogar na Zona de Safári que você recebeu.|Aproveite o Link do Safári!
+[96] Certo! Aproveite o Link do Safári!

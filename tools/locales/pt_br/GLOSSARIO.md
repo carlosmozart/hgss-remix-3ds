@@ -315,3 +315,21 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
   de preferência a do emerald3ds (Ferrão, Taturana, Ouriço, Chifrão).
 - Medidas: metros e quilos com uma casa e vírgula; “ALT.” e “PESO”.
 - “Berry” na Pokédex é Fruta, como na Bolsa.
+
+### Safári e Pokéathlon
+
+- Safári: Jogo de Safári, Bola Safári, Link do Safári, Personalizador de Áreas
+  (Trocar, Mover, Sair), Objetos. “Chefia” é o dono (Owner).
+- Áreas: Planícies, Campina, Savana, Pico, Praia Rochosa, Alagada, Floresta, Pântano,
+  Brejo, Árida, Montanha, Deserto.
+- Pokéathlon: Pokéatleta, Pontos de Atleta, Loja do Atleta, Link do Pokéathlon, Teste
+  de Aptidão, Pokémon Medalhista, Copa Suprema.
+- Atributos: Velocidade, Força, Técnica, Vigor e Salto; o conjunto é Desempenho.
+- Circuitos: “Circuito de Força”, Circuito Mestre; os duplos, “Circ. Força e Vigor”.
+  Nos botões da recepção vai só o atributo.
+- Provas: o nome inteiro nas falas; “Círc. de Empurrões” e “Revezamento” onde a janela
+  é estreita; nos botões, uma forma curta em maiúsculas (`msg/0191.txt`).
+- Salas do subsolo: Solidariedade, Confiança, Potencial e Amizade.
+- Bolotas: Caixa Bolotas, Liquidificador de Bolotas, Suco de Bolota (Sem Sabor, de
+  Força, de Vigor, de Técnica, de Salto, de Velocidade).
+- Os nomes dos competidores (`msg_0310`) ficam como no original.

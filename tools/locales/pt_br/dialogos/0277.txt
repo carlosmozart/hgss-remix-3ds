@@ -1,0 +1,33 @@
+# Dados do Pokéathlon: linhas até 160 px (o número fica à direita, em 208 px)
+#! nomes dialogo tela=160
+[2] ~{V52, 0, 0}:{V51, 1, 0}
+[3] ~???
+[4] ~Participações
+[5] ~Vitórias em circuitos
+[6] ~Últimos lugares em circuitos
+[7] ~Bônus recebidos
+[8] ~Vitórias em provas
+[9] ~Últimos lugares em provas
+[10] ~Participações em conexão
+[11] ~Vitórias em conexão
+[12] ~Últimos lugares em conexão
+[13] ~Tempo no Pokéathlon
+[14] ~1º em Barreira de Choque
+[15] ~1º em Pega-bandeira
+[16] ~1º em Círculo de Empurrões
+[17] ~1º em Quebra-bloco
+[18] ~1º em Pegador de Disco
+[19] ~1º em Salto de Lâmpada
+[20] ~1º em Corrida de Revezamento
+[21] ~1º em Fora do Ringue
+[22] ~1º em Lançamento de Neve
+[23] ~1º em Lança-bola
+[24] ~Ordens aos Pokémon
+[25] ~Arrancadas dos Pokémon
+[26] ~Saltos dos Pokémon
+[27] ~Investidas dos Pokémon
+[28] ~Trocas de Pokémon
+[29] ~Pokémon se atrapalharam
+[30] ~Pontos dos Pokémon
+[31] ~Falhas dos Pokémon
+[32] ~Quedas dos Pokémon

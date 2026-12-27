@@ -1,0 +1,98 @@
+# Tela de dar Suco de Bolota. Mensagens até 216 px; atributos até 72 px; botões até 48 px
+#! nomes dialogo tela=214
+
+[0] 63c9045599
+Desempenho
+
+[1] ca802d0f63
+{CURSOR_X 11}Usar
+
+[2] 8423534bdf
+{CURSOR_X 11}Sair
+
+[3] b14a41eeb9
+{STRVAR_1 1, 0, 0}
+
+[4] 22d9ae7527
+Nv. {STRVAR_1 52, 0, 0}
+
+[5] 7548ab52c3
+Força
+
+[6] b82236115c
+Vigor
+
+[7] ec9f630c86
+Técnica
+
+[8] 1eba140fdd
+Salto
+
+[9] 2d2cb022bc
+Velocidade
+
+[10] f13f621d14
+♂
+
+[11] d5d53907dd
+♀
+
+[12] 50802a38d2
+Usou o Suco Sem Sabor!
+
+[13] 48079475fb
+Usou o Suco de Força!
+
+[14] 9a12bb2005
+Usou o Suco de Vigor!
+
+[15] b8f11a8392
+Usou o Suco de Técnica!
+
+[16] 898390d6f3
+Usou o Suco de Salto!
+
+[17] 0790071e04
+Usou o Suco de Velocidade!
+
+[18] 9972e43e1d
+Nada mudou.\r
+
+[19] 0931f4ad28
+A Força aumentou!\r
+
+[20] 6ecccb773f
+O Vigor aumentou!\r
+
+[21] 7e5bd7badd
+A Técnica aumentou!\r
+
+[22] 32ea05b8be
+O Salto aumentou!\r
+
+[23] 0e11e75b46
+A Velocidade aumentou!\r
+
+[24] 088e0807a2
+A Força diminuiu!\r
+
+[25] b883c9525d
+O Vigor diminuiu!\r
+
+[26] 3fe6278690
+A Técnica diminuiu!\r
+
+[27] 93e03ffa9b
+O Salto diminuiu!\r
+
+[28] e34badeac4
+A Velocidade diminuiu!\r
+
+[29] 690bcad89a
+Antes do suco
+
+[30] d4cf523225
+Depois do suco
+
+[31] 3f0179fc3a
+♢cond{STRVAR_1 51, 0, 0} rev{STRVAR_1 51, 1, 0} mais{STRVAR_1 51, 2, 0} base{STRVAR_1 51, 3, 0}\nmín{STRVAR_1 51, 4, 0} máx{STRVAR_1 51, 5, 0} final{STRVAR_1 51, 6, 0}

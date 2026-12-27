@@ -1,0 +1,152 @@
+# Pokéathlon: frase de apresentação de cada competidor (os nomes estão no 0310 e não mudam)
+#! nomes dialogo
+
+[0] 2cf76a4e45
+Uau, que energia, que esforço!\nMas essa fofura não me engana!\r
+
+[1] dc5b2e11d3
+Não coma grama pelo caminho da vida!\nÉ o meu lema!\r
+
+[2] d8906328f7
+Com estes três Pokémon, vou ficar mais\nforte! Vou crescer!\r
+
+[3] a40087dd7a
+Acha que me acompanha? Me chamam de\n“Victor Vitorioso”!\r
+
+[4] 418cf15297
+Salte! Lute! Seja como o vento! Um dia,\nquero voar bem alto!\r
+
+[5] c8784b6a74
+Atrás desse rostinho há uma força\nescondida! Veja com os próprios olhos!\r
+
+[6] 523aa3df0d
+Esta é a nossa equipe!\nEsta é a nossa força!\r
+
+[7] 324dbea0b3
+Poder é força! Força é poder! Com ela,\nchego ao topo!\r
+
+[8] 6f4bd55083
+Já me conhece!? Sabe que talentos\neu escondo?!\r
+
+[9] 12af3bcf20
+A força e o poder dos Pokémon…\nEu vou mostrar!\r
+
+[10] e8d233b406
+A amizade e o carinho dos Pokémon! Com\nisso, ninguém perde nunca!\r
+
+[11] fd3a77fbfb
+Os meus Pokémon sempre me protegem!\nEntão não tem como a gente perder!\r
+
+[12] a9372407ba
+A precisão dos Pokémon do tipo Inseto!\nEu sei tudo sobre eles!\r
+
+[13] c28e6cf141
+Uma técnica de máquina bem regulada! E\no resultado do cálculo é…!\r
+
+[14] 448c3c38de
+Você conhece a técnica\ndestes Pokémon?!\r
+
+[15] f57d78d057
+Não cair, aconteça o que acontecer!\nÉ assim a nossa amizade!\r
+
+[16] a93823ad5b
+Essa garra todo mundo tem!\nEsse espírito! Essa coragem!\r
+
+[17] 07d93fd86d
+Cinco anos juntos na montanha…\nUma amizade eterna!\r
+
+[18] 7dede6dffc
+Dominar a luta! Viver para a luta!\nE viver para o Pokéathlon!\r
+
+[19] b7619a186a
+Já vejo a vitória! É que nem passa pela\nminha cabeça perder!\r
+
+[20] 6c96c26d3e
+Com estes Pokémon, eu voo longe! Além\ndo arco-íris!\r
+
+[21] 44abd303b1
+Salte até a vitória! E salte para\nalém dela!\r
+
+[22] 7d7c524925
+Como consegue saltar tão alto?!\nSimples: é só fazer o que se\fsabe fazer.\r
+
+[23] 737aefbf99
+Não acabou. Está só começando! Vamos\nmostrar até onde sabemos saltar!\r
+
+[24] 1ee6900b8d
+Para mim, voar é como respirar!\nÉ a coisa mais natural do mundo.\r
+
+[25] fae84dba90
+Uma velocidade que não dá para medir!\nUma lenda da velocidade!\r
+
+[26] ff2f7a6874
+Enfim, aqui! A Líder de Ginásio que\nnunca desiste! Que força será que\fela tem?\r
+
+[27] 4d0ae80cfc
+Fofura, força e velocidade! Uma garota\nque brilha!\r
+
+[28] 516888db59
+Ninguém à frente dele… Até o relâmpago\nfica para trás!\r
+
+[29] f0d9778dec
+Corra! O que há lá na frente? A linha de\nchegada se chama amizade!\r
+
+[30] ad4a088a7c
+Ele não sai da TV, e agora está\nno Pokéathlon!\r
+
+[31] 8e5c5caa04
+Muito bem! A fofa e animada Líder de\nGinásio da região de Sinnoh!\r
+
+[32] 8d749709f1
+Força… É isso que é fofura! Dá para\nacreditar nessa força?\r
+
+[33] 2577ac1b70
+Esqueça o bom senso!\nEsta é a realidade!\r
+
+[34] a9a6263d2b
+Força é tudo! A força está certa!\nA força é a prova da amizade!\r
+
+[35] a1aa0e0e1d
+Talento de berço! Este gênio vai\nagarrar a vitória!\r
+
+[36] 60e3eed4aa
+Amizade? Não precisamos. É que já somos\num só.\r
+
+[37] ae70148fc6
+Os meus Pokémon sempre me protegem,\nentão não tem como a gente perder!\r
+
+[38] 1a93483609
+Dança esplêndida, vitória esplêndida!\nDireto da Cidade de Ecruteak!\r
+
+[39] 00443a061c
+Será uma ilusão? O maior mestre da\ntécnica no Pokéathlon!\r
+
+[40] 77dbb3e24d
+A Líder de Ginásio do aço está aqui! Vou\nmostrar uma vontade de aço!\r
+
+[41] c2ed62a05f
+Energia de sobra! Cansaço? O que é\nisso? De onde vem tanto vigor?!\r
+
+[42] e128c36666
+Chance de vitória: 100%! Sem dúvida!\nAcabei de fazer a conta!\r
+
+[43] a12ae837f8
+De manhã, treino. Ao meio-dia, treino. E\nà noite… mais treino!\r
+
+[44] 9e90391079
+Falou e disse… Cansaço não existe no\nnosso dicionário!\r
+
+[45] 883f7280d8
+O mundo que a gente quer é o do\ncampeonato, esse mundo!\r
+
+[46] e086f1f562
+Voar… Até a gravidade mantém\ndistância dela!\r
+
+[47] 703a247718
+Chegou o Líder de Ginásio do voo!\nOs Pokémon do meu pai voam alto mesmo!\r
+
+[48] a93e779030
+Vamos até onde der vontade…\nVem, vamos juntos!\r
+
+[49] 37d4746055
+Acima dele, não há céu! O céu está\nabaixo dele!\r

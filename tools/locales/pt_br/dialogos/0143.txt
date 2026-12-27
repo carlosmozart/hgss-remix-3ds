@@ -1,0 +1,16 @@
+# Domo Pokéathlon: sala da Amizade
+#! nomes dialogo tela=214
+[0] Magnus: Minha nossa!|
+[1] Você é...! É você mesmo, {P}!|Fantástico! Chegar até aqui é um feito e tanto, fera!|
+[2] Esta é a sala da “Amizade”.|Ela foi feita em homenagem à solidariedade, à confiança e ao potencial de Pokémon e pessoas, com o desejo de que essa amizade seja eterna.|
+[3] Meus parabéns!|Esta sala é só para verdadeiros Pokéatletas, que conquistaram a amizade de verdade dos Pokémon!|{P}! Você é Pokéatleta de verdade, fera!|
+[4] Dito isso... este também é o momento de um novo começo...|
+[5] Isso mesmo, fera! Você acaba de ouvir um novo tiro de largada. O seu desafio continua, rumo a novas alturas, até virar lenda do Pokéathlon!|Olhe para esta estátua. Talvez a sua meta esteja bem na sua frente...|
+[6] Magnus: Esta é a sala da “Amizade”. É a última de todas. A sala em que se jura a amizade eterna entre pessoas e Pokémon.|...Mas esta não é a sua meta, fera.|Cada sala tem Troféus para conquistar, mas você pode mirar mais alto ainda.|Chegar lá ou não só depende de você...|Isso mesmo!|A sua verdadeira meta, ninguém pode decidir por você, fera.|{P}! Com a amizade dos seus Pokémon, você supera qualquer dificuldade.
+[7] É a sua estátua!|
+[8] A estátua do Pokémon que dividiu a jornada com você, um ajudando o outro e cultivando a amizade!
+[9] É a estátua de um Pokémon Medalhista.|Quer trocá-la por outra?
+[10] Você pode colocar a estátua de um Pokémon Medalhista, com as cinco Medalhas.|Quer colocar uma estátua?
+[11] =9
+[12] =10
+[13] =9

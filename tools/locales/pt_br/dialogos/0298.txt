@@ -1,0 +1,8 @@
+# Escolha dos três Pokémon do Pokéathlon.
+#! nomes tela=130
+[0] ~VOLTAR
+[1] ~NA EQUIPE
+[2] ~Vai com estes três?
+[3] ~Vai com este Pokémon?
+[4] ~Desistir da inscrição?
+[5] ~Quais Pokémon vão?

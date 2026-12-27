@@ -1,0 +1,20 @@
+# Zona de Safári: área externa (D47)
+#! nomes dialogo tela=214
+[0] Baoba: É você! A viagem deve ter sido longa.|Boas-vindas à Zona de Safári! Ela abriu há pouco tempo, mas a diversão já está completa!|Aproveite o meu safári à vontade!|
+[1] Baoba: Vou continuar melhorando o meu safári. Se eu mudar alguma coisa, aviso você pelo Pokégear.|
+[2] A Zona de Safári...|Parece que estou em outro país. Dá uma sensação estranha.
+[3] .................. (Não sou de falar.)
+[4] KANGASKHAN: ..................
+[5] Esta Zona de Safári é demais!|Não parei de correr atrás de Pokémon! Só que a minha JIGGLYPUFF ficou emburrada.
+[6] JIGGLYPUFF: Puu pupuu.
+[7] Safári, safári, que divertido!|Safári, safári, que colorido!|Tanto Pokémon ali escondido!|...Fui eu que inventei essa música. Canto quando estou na Zona de Safári.
+[8] Voa, voa a Bola Safári pelo céu azul. Pinga, pinga o suor da amizade que nasceu.|Eu amo a Zona de Safári!|...Fiz um jingle inteirinho. Será que alguém se interessa?
+[9] Resolvi vender bebidas para Pokémon.|Nunca fiz isso, mas vou dar o meu melhor...|
+[10] Oh, você quer comprar? Pode esperar eu preparar?|Só um minutinho... ..................|
+[11] BUTTERFREE: Flu flu.
+[12] Aqui tem Pokémon de todo tipo, mas nada supera a fofura do SLOWPOKE.|Vivem dizendo que eu pareço com ele!
+[13] SLOWPOKE: ...Uaah?
+[14] Sempre quis capturar o meu primeiro Pokémon na Zona de Safári.
+[15] Você deve achar que existe um sistema sofisticado para montar a Zona de Safári, né?|A verdade é que...
+[16] Aaah... Que cansaço... Este trabalho acaba com a gente...
+[17] Zona de Safári|Aqui, tudo é emoção! Entre e viva de perto a natureza selvagem!

@@ -1,0 +1,26 @@
+# Árvores de Bolotas
+#! nomes dialogo
+
+[0] aa0c89f3af
+É uma árvore de Bolotas!\r
+
+[1] d76bc3502c
+…É uma {STRVAR_1 8, 1, 0}!\r
+
+[2] 8f01a60095
+Não há nenhuma Bolota…
+
+[3] 3f878cf60b
+{STRVAR_1 3, 0, 0} obteve uma {STRVAR_1 8, 1, 0}!
+
+[4] db8809fad8
+{STRVAR_1 3, 0, 0} guardou a {STRVAR_1 8, 1, 0} na\nCaixa Bolotas!
+
+[5] e9d9671575
+…Bem, é o que aconteceria, mas ainda\nnão há uma Caixa Bolotas!\r{STRVAR_1 3, 0, 0} desistiu da {STRVAR_1 8, 1, 0}…
+
+[6] 0f4dd63de4
+…Bem, é o que aconteceria, mas… a Caixa\nBolotas está cheia!\r{STRVAR_1 3, 0, 0} desistiu da {STRVAR_1 8, 1, 0}…
+
+[7] 2eaae11823
+Sem ter onde guardar, não\nadianta pegar…

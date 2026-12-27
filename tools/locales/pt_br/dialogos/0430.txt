@@ -1,0 +1,61 @@
+# Arrumação de Objetos. Nomes [14-37] até 112 px na fonte 4; descrições até 224 px em 3 linhas
+#! nomes dialogo tela=222
+[0] ~Colocar? {V8, 0, 0}
+[1] ~{V8, 0, 0}: objeto colocado.
+[2] ~Você ainda pode colocar mais {V51, 0, 0}.
+[3] ~Não dá para colocar mais.
+[4] ~Não há mais lugares livres.
+[5] ~Não dá para colocar em terra.
+[6] ~Não dá para colocar na beira da água.
+[7] ~Não dá para colocar mais.
+[8] ~Voltar
+[12] ~{V50, 0, 0}/{V50, 1, 0}
+[13] ~{V8, 0, 0}
+[14] ~Moita
+[15] ~Flor Vermelha
+[16] ~Flor Branca
+[17] ~Árvore
+[18] ~Toco
+[19] ~Galhos
+[20] ~Pedra Pequena
+[21] ~Pedra Grande
+[22] ~Pedra com Musgo
+[23] ~Poça
+[24] ~Fonte
+[25] ~Bebedouro
+[26] ~Banco
+[27] ~Cerca Curta 1
+[28] ~Cerca Curta 2
+[29] ~Cerca Longa 1
+[30] ~Cerca Longa 2
+[31] ~Letreiro
+[32] ~Sua Estátua
+[33] ~Sua Bandeira
+[34] ~Poste de Luz
+[35] ~Placa (direita)
+[36] ~Placa (esquerda)
+[37] ~Lixeira
+[38] ~Um tufo de mato bem cheio.//Os Pokémon das planícies parecem//gostar dele.
+[39] ~Uma flor de cor bem viva.//Os Pokémon das planícies parecem//gostar dela.
+[40] ~Uma flor de cor bem delicada.//Os Pokémon das planícies parecem//gostar dela.
+[41] ~Uma árvore um pouco baixa.//Os Pokémon da floresta parecem//gostar dela.
+[42] ~O que sobrou de uma árvore cortada.//Os Pokémon da floresta parecem//gostar dele.
+[43] ~Uma pilha de galhos quebrados.//Os Pokémon da floresta parecem//gostar dela.
+[44] ~Uma pedra redonda e pequena.//Os Pokémon das áreas rochosas//parecem gostar dela.
+[45] ~Uma pedra grande e pontuda.//Os Pokémon das áreas rochosas//parecem gostar dela.
+[46] ~Uma pedra coberta de musgo.//Os Pokémon das áreas rochosas//parecem gostar dela.
+[47] ~Água acumulada no chão.//Os Pokémon da beira da água parecem//gostar dela.
+[48] ~É colocada enquanto você usa Surfar.//Os Pokémon da beira da água parecem//gostar dela.
+[49] ~Água fresca e gostosa para beber.//Os Pokémon da beira da água parecem//gostar dele.
+[50] ~Um banco comprido e estreito.//É do tipo que existe em qualquer praça.
+[51] ~Uma cerca curta, na horizontal.//Com algumas delas, dá para cercar um//lago ou um canteiro.
+[52] ~Uma cerca curta, na vertical.//Com algumas delas, dá para cercar um//lago ou um canteiro.
+[53] ~Uma cerca longa, na horizontal.//Com algumas delas, dá para cercar um//lago ou um canteiro.
+[54] ~Uma cerca longa, na vertical.//Com algumas delas, dá para cercar um//lago ou um canteiro.
+[55] ~Um letreiro de madeira.//É preso numa estaca fincada no chão.
+[56] ~Uma estátua de pedra com a sua imagem.//Com ela por perto, dá até para sentir//que você é uma lenda.
+[57] ~A sua bandeira, desenhada por você.//Com ela por perto, dá até para sentir//que esta terra é sua.
+[58] ~Uma luz elétrica que ilumina a Área.//No escuro, várias delas podem formar//um lindo caminho de luz.
+[59] ~Uma placa que aponta para a direita.//Quem a vê fica com vontade de ir até lá//descobrir o que ela indica.
+[60] ~Uma placa que aponta para a esquerda.//Quem a vê fica com vontade de ir até lá//descobrir o que ela indica.
+[61] ~Uma lixeira para jogar o lixo fora.//Se tiver lixo, use a lixeira ou leve-o//com você.

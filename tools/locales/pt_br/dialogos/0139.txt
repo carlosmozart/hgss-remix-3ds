@@ -1,0 +1,55 @@
+# Domo Pokéathlon: Maximo explica as provas; público do saguão
+#! nomes dialogo tela=214
+[0] Jovem Pokéatleta! Olá!|...|Já ficou sem energia? Olá, de novo!|Boa! Meu nome é Maximo!|Sou o apresentador do Pokéathlon! Muito prazer!|Quando quiser saber qualquer coisa sobre o Pokéathlon, conte comigo.|
+[1] Maximo: Olá!|Quando quiser saber qualquer coisa sobre o Pokéathlon, conte comigo.|
+[2] Alguma pergunta?
+[3] Sobre qual circuito você quer saber?
+[4] Sobre qual prova você quer saber?
+[5] Vou explicar o Pokéathlon!|É a ligação entre Pokémon e Pokéatletas.|É a própria amizade! ...O quê?|Não entendeu? OK. Desta vez, não vou resumir tanto.|Você monta uma equipe de três Pokémon para competir em dez provas diferentes!|A amizade entre Pokémon e Pokéatletas é posta à prova!|É isso que chamamos de amizade! Entendeu o que eu quis dizer?|
+[6] Vou explicar a “Barreira de Choque”. É uma prova que testa a velocidade.|O seu Pokémon tem que saltar quando a Barreira chega perto.|Se saltar na hora certa, passa por cima da Barreira!|A soma do tempo dos três Pokémon dá o resultado da prova.|É uma prova para Pokémon velozes, que se movem depressa como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[7] Vou explicar a “Pega-bandeira”.|Os seus Pokémon pegam Bandeiras na praia.|Só pegar as Bandeiras não dá pontos.|É preciso voltar com elas.|É uma prova para Pokémon velozes e técnicos, que se movem como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[8] Vou explicar o “Círculo de Empurrões”. Os seus Pokémon empurram os outros para ficar num Círculo.|Você ganha pontos enquanto os seus Pokémon ficam num Círculo.|A soma dos três Pokémon dá o resultado.|É uma prova para Pokémon com força e vigor, fortes como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[9] Vou explicar o “Quebra-bloco”. Como o nome diz, é para quebrar Blocos.|O número de Blocos quebrados é o seu resultado.|É bem simples, não é?|É uma prova para Pokémon poderosos, fortes como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[10] Vou explicar o “Pegador de Disco”. Os seus Pokémon saltam e pegam os Discos que vêm voando.|Quanto mais você espera para pegar o Disco, mais pontos ganha. O total de pontos é o resultado.|É uma prova para Pokémon com força e bom salto, que se movem como eu!|Entendeu o que eu quis dizer? OK, mais alguma pergunta?|
+[11] Vou explicar o “Salto de Lâmpada”. Os seus Pokémon pulam bem alto e tocam o máximo de Lâmpadas que puderem.|Quanto mais Lâmpadas eles tocam, mais pontos você ganha.|O total de pontos é o resultado.|É uma prova para Pokémon que vivem pulando, como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[12] Vou explicar a “Corrida de Revezamento”. Os seus Pokémon se revezam e correm o mais longe que puderem em 90 segundos.|A distância percorrida é o resultado.|É uma prova para Pokémon velozes e com vigor... Bem como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[13] Vou explicar o “Fora do Ringue”. Os seus Pokémon tentam derrubar os outros do Ringue.|Uma investida vale um ponto. Pisar em outro Pokémon vale dois pontos.|Se os seus Pokémon derrubarem outro do Ringue, você ganha dez pontos.|É uma prova para Pokémon com vigor, como eu tenho!|Entendeu o que eu quis dizer? OK, mais alguma pergunta?|
+[14] Vou explicar o “Lançamento de Neve”. O nome pode não dizer muito, mas... que tal uma guerra de bolas de neve?|Quanto mais os seus Pokémon acertam Neve nos outros, maior o resultado.|É uma prova para Pokémon fortes e técnicos... Bem como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[15] Vou explicar o “Lança-bola”. Os seus Pokémon tentam levar a bola até o Gol das outras equipes.|A maioria das bolas vale um ponto.|As bolas douradas valem dois pontos.|O número de pontos decide a sua colocação, e ela decide o resultado.|É uma prova para Pokémon fortes e técnicos... Bem como eu!|Entendeu o que eu quis dizer?|OK, mais alguma pergunta?|
+[16] Jovem Pokéatleta!|Não esqueça o alongamento do Pokéathlon antes do exercício!
+[17] Eu? Quer saber de mim? Hahaha! Oh, não precisa ter vergonha.|Tem gente que me chama de “irmãozão”!|Mas, na verdade, o irmãozão é... ... ... o meu irmão gêmeo!|O tal “irmãozão” é, na verdade, o irmão mais novo.|Então este “irmãozão” tem um irmão maior ainda...|Entendeu o que eu quis dizer?|
+[18] RATTATA: Ratta.
+[19] RATTATA: Grrrr.
+[20] MACHOP: Auuurr...
+[21] MACHOP: Iááá!
+[22] BUTTERFREE: Fluta, fluta...
+[23] BUTTERFREE: Bing, bing!
+[24] O que conta no Pokéathlon são os pontos.|Ninguém sabe quem vai vencer até o último momento!
+[25] Pokéatleta {P} sempre dá um show!|Não consigo tirar os olhos!|... Espere... Uau! É você mesmo?
+[26] Suco de Bolota para a vitória!|Com ele, os seus Pokémon mostram todo o Desempenho que têm!
+[27] Suco de Bolota para a vitória!|Qual suco você usa, Pokéatleta {P}?|Vou comprar igual ao seu! Sou muito fã!
+[28] É... Eu... eu vou tentar vencer todos os circuitos com MAGIKARP!
+[29] Pokéatleta {P}!|É... Como... como faço para vencer todos os circuitos com MAGIKARP?
+[30] Vou bater o meu recorde na Barreira de Choque!|OK, que Pokémon eu escolho...?
+[31] V-v-você é Pokéatleta {P}!|Não faço ideia de como chegar aonde você chegou! Você é o próprio Pokéathlon!
+[32] Uau! Aquele ali é o Magnus, o dono do Pokéathlon!|Ouvi dizer que ele já ganhou de um MACHAMP na queda de braço. Será verdade?
+[33] Aaah! Pokéatleta {P}!|Eu sou muito, muito fã! Ai, ai... o que eu faço? Você me dá um autógrafo?
+[34] Aaargh!
+[35] Aaargh! Pokéatleta {P}!|Você me faz sentir jovem de novo! Vou torcer por você!
+[36] Iiiih!!
+[37] Minha nossa! É Pokéatleta {P}!|Você é a cara do meu filho. Estou torcendo por você.
+[38] =37 do meu filho>da minha filha
+[39] Meu namorado é Pokéatleta.|Mas ele tem tanta vergonha disso que eu torço atrás de uma coluna, para ele não me ver!
+[40] Ele não fica lindo pingando de suor, igualzinho ao Pokémon dele?|Se bem que ele nem se compara a Pokéatleta {P}.
+[41] Participar do Pokéathlon acaba com o estresse. É disso que eu gosto!
+[42] Nunca subestime a sua mãe. A cara dela quando estava vendendo tudo na liquidação...|Até hoje me dá arrepios!|
+[43] Todo pai sonha em ser um herói para o filho.|O Pokéathlon... Será que eu encaro?|Espere só para ver, filho!
+[44] Ahh... Meu filho! Que tristeza ouvir isso.|Quero ouvir você dizer que quer ser igual ao papai...|
+[45] Finalmente, a minha mãe vai participar.|Eu já estava ficando preocupado, porque ela nunca se exercita.|
+[46] Quando eu crescer, quero ser grande no Pokéathlon como você, {P}!|
+[47] Estou torcendo por você!
+[48] Você é Pokéatleta {P}?|De verdade? Não acredito!
+[49] Estou de olho em tudo!
+[50] Você é Pokéatleta {P}?|Tap... Tap... Tap...|Não acredito! Toquei no meu ídolo!
+[51] Não esperava ver tantas senhoras da minha idade participando. Quem sabe eu também entre.|Pode ser a minha chance de chegar perto do meu ídolo: o Pokéatleta Jet! Hahaha!
+[52] Iiiih!!|Pokéatleta {P}! Sempre que você compete, as minhas filhas nem piscam!|Posso pedir um autógrafo? ...Não, não!|Não é para mim. É para as minhas filhas. Haha!

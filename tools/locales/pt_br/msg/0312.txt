@@ -1,0 +1,137 @@
+# Recepção do Pokéathlon: inscrição, circuitos, prêmios e Pokéathlon por conexão
+#! nomes dialogo tela=214
+
+[0] 6d3d3d1f4e
+Boas-vindas! Aqui é a recepção\npara inscrições.\rQuer tentar o Pokéathlon?{YESNO 0}
+
+[1] d479440bb5
+Boas-vindas. Aqui é a recepção da\nCopa Suprema.\rOs maiores Pokéatletas esperam por\nvocê. Quer encarar o desafio?{YESNO 0}
+
+[2] 4689b4128b
+Mais alguma coisa?
+
+[3] 2a83f6bcfb
+Qual circuito você quer tentar?{YESNO 0}
+
+[4] c265fd3cf7
+Quer tentar o\n{STRVAR_4 1, 3, 0}?{YESNO 0}
+
+[5] 057b6c3d50
+Por aqui, por favor.\r
+
+[6] e13fe916fa
+O Pokéathlon vai começar agora mesmo.\nA cor da sua equipe é vermelho.\rBoa sorte!\r
+
+[8] a0c0609de3
+{STRVAR_1 3, 0, 0} trocou de roupa.
+
+[10] 04b8d046d0
+Participe na próxima vez.
+
+[11] fe6e5ac8ac
+O que você quer saber?{YESNO 0}
+
+[12] b30d4bbb57
+O Pokéathlon é um festival esportivo\nem que você e três Pokémon disputam\ftrês provas.\rAs provas são variadas, para\naproveitar o que cada Pokémon tem\fde melhor.\rVenha participar com três Pokémon!\r
+
+[13] 1430c81868
+A Copa Suprema é um circuito especial,\nsó para os maiores Pokéatletas\fdo mundo.\rQuem vence a Copa Suprema ganha mais\npontos do que o normal!\rVenha desafiar os maiores Pokéatletas!\r
+
+[14] 73ed2f2ee8
+O Circuito de Velocidade tem três\nprovas que pedem um bom Desempenho\fem Velocidade.\r“Barreira de Choque” Salte as\nBarreiras e chegue em primeiro!\r“Pega-bandeira” Pegue Bandeiras\ndepressa!\r“Corrida de Revezamento” Mostre o seu\ntrabalho em equipe!\rQuem vence ganha a Medalha\nde Velocidade.\rPara estas provas, escolha três\nPokémon com boa Velocidade.\r
+
+[15] f49b86108b
+O Circuito de Força tem três provas que\npedem um bom Desempenho em Força.\r“Quebra-bloco” Quebre todos\nos Blocos!\r“Círculo de Empurrões” Empurre todos\npara fora e fique dentro!\r“Lança-bola” Tire todos da frente e\nrole as bolas até o Gol!\rQuem vence ganha a Medalha de Força.\rPara estas provas, escolha três\nPokémon com boa Força.\r
+
+[16] 2ce178fe4d
+O Circuito de Vigor tem três provas que\npedem um bom Desempenho em Vigor.\r“Fora do Ringue” Jogue todos longe e\nfique no Ringue!\r“Corrida de Revezamento” O segredo é o\nVigor dos três!\r“Quebra-bloco” Quebre tudo enquanto o\nVigor aguentar!\rQuem vence ganha a Medalha de Vigor.\rPara estas provas, escolha três\nPokémon com bom Vigor.\r
+
+[17] b750622997
+O Circuito de Salto tem três provas que\npedem um bom Desempenho em Salto.\r“Salto de Lâmpada” Pule até o céu e\nacerte as Lâmpadas!\r“Pegador de Disco” Salte e pegue os\nDiscos voadores!\r“Barreira de Choque” Passe limpo por\ncima das Barreiras!\rQuem vence ganha a Medalha de Salto.\rPara estas provas, escolha três\nPokémon com bom Salto.\r
+
+[18] 5120a06f6f
+O Circuito de Técnica tem três\nprovas que pedem um bom Desempenho\fem Técnica.\r“Lançamento de Neve” Mire nos outros e\njogue Neve!\r“Lança-bola” Role as bolas até o Gol!\r“Pega-bandeira” Vire depressa e\npegue Bandeiras!\rQuem vence ganha a Medalha de Técnica.\rPara estas provas, escolha três\nPokémon com boa Técnica.\r
+
+[19] 625723d35d
+Bom trabalho!\rVocê vai receber Pontos de Atleta de\nacordo com o seu resultado.\r
+
+[20] 6a38a5bb6d
+{STRVAR_1 3, 0, 0} recebeu\n{STRVAR_1 53, 2, 0} pontos!
+
+[22] 60a211c14d
+Pela vitória nas provas, você ganha\nmais {STRVAR_1 52, 2, 0} pontos.\r
+
+[23] 88854b1338
+Pela atuação de hoje, Pokéatleta\n{STRVAR_1 3, 0, 0} pode entrar na sala da\f“Confiança”. Meus parabéns!\r
+
+[24] b69fbbed00
+Pela atuação de hoje, Pokéatleta\n{STRVAR_1 3, 0, 0} pode entrar na sala do\f“Potencial”. Meus parabéns!\r
+
+[25] 5490eb55ad
+Pela atuação de hoje, Pokéatleta\n{STRVAR_1 3, 0, 0} pode entrar na sala da\f“Amizade”. Meus parabéns!\r
+
+[26] 697f5cd67a
+Boas-vindas. Aqui é a recepção do Link\ndo Pokéathlon.\rVocê e os seus amigos podem competir no\nmesmo circuito.\rQuer tentar?{YESNO 0}
+
+[27] f6985caf73
+Decidam quem vai liderar o grupo.\rAs outras pessoas devem escolher\n“ENTRAR NO GRUPO”.{YESNO 0}
+
+[28] b8e460925e
+A Comunicação Sem Fio do DS\nserá iniciada.{YESNO 0}
+
+[29] 501e48dee9
+Erro de comunicação.\rRefaça o registro desde o começo,\npor favor.
+
+[30] afc0d65eba
+{STRVAR_4 1, 3, 0}. A cor da sua\nequipe é vermelho.
+
+[31] 3748d622a3
+{STRVAR_4 1, 3, 0}. A cor da sua\nequipe é azul.
+
+[32] 73535d03bf
+{STRVAR_4 1, 3, 0}. A cor da sua\nequipe é verde.
+
+[33] 4e04079299
+{STRVAR_4 1, 3, 0}. A cor da sua\nequipe é amarelo.
+
+[34] 41a62fb5ad
+Além disso, você ganha um bônus de\nsegundo lugar de {STRVAR_1 52, 2, 0} pontos.\r
+
+[35] a0c0609de3
+{STRVAR_1 3, 0, 0} trocou de roupa.
+
+[36] 29aec7eb1f
+Por aqui, por favor!
+
+[37] 12d6e15a22
+Ah, não! Parece que faltam Pokémon.\rPara participar do Pokéathlon, você\nprecisa ter pelo menos três Pokémon.\rO Pokéathlon reúne Pokémon de todo\ntipo e de todo lugar.\rQuanto mais, melhor! Traga vários\nPokémon e você vai ver.
+
+[38] d8d0249fcd
+Boas-vindas. Aqui é a recepção do Link\ndo Pokéathlon.\rMinha nossa! É a sua primeira vez,\nnão é?\rNesse caso, vá primeiro à\nrecepção “Individual”.\rÉ o balcão do meio, à direita daqui.\rLá você se informa sobre o Pokéathlon e\nescolhe um circuito.
+
+[39] e01c9eb1f8
+O Link do Pokéathlon é um festival\nesportivo em que você e três Pokémon\fdisputam quatro provas.\rOs seus amigos podem competir nas\nmesmas provas.\rAs provas são variadas, para\naproveitar o que cada Pokémon tem\fde melhor.\rTraga os seus amigos para o Link\ndo Pokéathlon.\r
+
+[40] 9016692772
+O Circuito Velocidade e Salto tem\nquatro provas que pedem um bom\fDesempenho em Velocidade e Salto.\r“Barreira de Choque” Salte as\nBarreiras e chegue em primeiro!\r“Salto de Lâmpada” Alcance as\nLâmpadas depressa!\r“Pegador de Disco” Pegue os Discos\nsem parar!\r“Corrida de Revezamento” Aqui, só com\nmuita Velocidade!\rQuem vence ganha a Medalha de\nVelocidade e a Medalha de Salto.\rEscolha três Pokémon com boa\nVelocidade e bom Salto e traga também\fos seus amigos.\r
+
+[41] 6ea69f00f9
+O Circuito Salto e Técnica tem quatro\nprovas que pedem um bom Desempenho em\fSalto e Técnica.\r“Salto de Lâmpada” Mostre técnica no\nsalto e toque as Lâmpadas!\r“Pegador de Disco” Salte e pegue\nos Discos!\r“Pega-bandeira” Mostre o seu jogo e\njunte Bandeiras!\r“Lançamento de Neve” Mire\ncom precisão!\rQuem vence ganha a Medalha de Salto e a\nMedalha de Técnica.\rEscolha três Pokémon com bom Salto\ne boa Técnica e traga também os\fseus amigos.\r
+
+[42] 5c8366c485
+O Circuito Técnica e Força tem quatro\nprovas que pedem um bom Desempenho em\fTécnica e Força.\r“Lança-bola” Mire no Gol e chute!\r“Lançamento de Neve” Preparar,\napontar, fogo!\r“Pega-bandeira” Mostre o seu jogo e\njunte Bandeiras!\r“Quebra-bloco” Os Blocos não param de\nvir! Quebre todos!\rQuem vence ganha a Medalha de Técnica\ne a Medalha de Força.\rEscolha três Pokémon com boa Técnica\ne boa Força e traga também os\fseus amigos.\r
+
+[43] 24d3ab229f
+O Circuito Força e Vigor tem quatro\nprovas que pedem um bom Desempenho em\fForça e Vigor.\r“Quebra-bloco” Os Blocos não param de\nvir! Quebre todos!\r“Círculo de Empurrões” Empurre os\noutros e fique no Círculo!\r“Lança-bola” Role a bola até acabar\na energia!\r“Fora do Ringue” Derrube todos do\nRingue e fique em cima!\rQuem vence ganha a Medalha de Força e\na Medalha de Vigor.\rEscolha três Pokémon com boa Força\ne bom Vigor e traga também os\fseus amigos.\r
+
+[44] fa0b0489aa
+O Circuito Vigor e Velocidade tem quatro\nprovas que pedem um bom Desempenho em\fVigor e Velocidade.\r“Corrida de Revezamento” Vigor e\nVelocidade são o segredo!\r“Fora do Ringue” Derrube os outros\ne sobreviva!\r“Barreira de Choque” Salte e chegue\nem primeiro!\r“Círculo de Empurrões” Empurre os\noutros e fique no Círculo!\rQuem vence ganha a Medalha de Vigor e a\nMedalha de Velocidade.\rEscolha três Pokémon com bom Vigor\ne boa Velocidade e traga também os\fseus amigos.\r
+
+[45] 4dc0bdbe62
+O Circuito Mestre é difícil e tem provas\ndiferentes a cada vez.\rAs equipes têm que dar tudo para\ncompletar o circuito, seja ele qual for!\rO Circuito Mestre não dá medalhas.\rEm compensação, dá o dobro de Pontos\nde Atleta.\rReúna os seus amigos e venha tentar.\r
+
+[46] a70f935b5a
+Desta vez, {STRVAR_1 3, 0, 0} fez {STRVAR_1 52, 1, 0}!\nE ganhou {STRVAR_1 53, 2, 0} pontos!\r
+
+[47] 7ecec4406e
+Desta vez, {STRVAR_1 3, 0, 0} fez {STRVAR_1 52, 1, 0}!\rComo foi no Circuito Mestre, ganhou\n{STRVAR_1 53, 2, 0} pontos!\r

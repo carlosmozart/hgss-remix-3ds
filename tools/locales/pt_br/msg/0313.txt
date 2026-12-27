@@ -1,0 +1,81 @@
+# Nomes usados como variáveis: circuitos (até 136 px), medalhas (só o atributo: a frase
+# já diz "Medalha de") e provas (até 103 px, por isso as duas abreviadas; nos diálogos vai o nome oficial inteiro).
+#! nomes dialogo tela=144
+
+[0] 622d30f2bd
+Circuito de Velocidade
+
+[1] 8c4c9d8e62
+Circuito de Força
+
+[2] 0fe3cf41ad
+Circuito de Técnica
+
+[3] 3ce2252367
+Circuito de Vigor
+
+[4] a9d19ebc09
+Circuito de Salto
+
+[5] b200af850e
+Circ. Velocidade e Salto
+
+[6] d84249601d
+Circ. Salto e Técnica
+
+[7] d7a9f8ebbf
+Circ. Técnica e Força
+
+[8] 96755570c3
+Circ. Força e Vigor
+
+[9] 74160a42a4
+Circ. Vigor e Velocidade
+
+[10] 7d5c18b964
+Circuito Mestre
+
+[15] 80e37566de
+Velocidade
+
+[16] e0c7711b2c
+Força
+
+[17] 10fa3875b3
+Técnica
+
+[18] 8880af539c
+Vigor
+
+[19] f335fc57dd
+Salto
+
+[20] e3907f7c74
+Barreira de Choque
+
+[21] 24c4d83a20
+Pega-bandeira
+
+[22] a5598989a2
+Círc. de Empurrões
+
+[23] 01e6a7cfb1
+Quebra-bloco
+
+[24] 5507948c04
+Pegador de Disco
+
+[25] 89996b78dc
+Salto de Lâmpada
+
+[26] a436f97fdb
+Revezamento
+
+[27] a3d2799fac
+Fora do Ringue
+
+[28] de844ab168
+Lançamento de Neve
+
+[29] 1dd5978316
+Lança-bola

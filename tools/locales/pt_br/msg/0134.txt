@@ -1,0 +1,8 @@
+# Centro Pokémon da Zona de Safári (D47)
+#! nomes dialogo
+
+[0] 8ebee77cc3
+Quem vem ao Centro Pokémon costuma\ncuidar bem dos seus Pokémon.\fVocê não acha?
+
+[1] 0093269126
+Você anda, anda pelas montanhas atrás\nde um Centro Pokémon e, quando está\fquase caindo de cansaço…\rEncontrar um é como chegar ao paraíso!

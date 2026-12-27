@@ -1,0 +1,290 @@
+# Portão da Zona de Safári (D47): recepção, Baoba, Personalizador de Áreas e Link do Safári
+#! nomes dialogo tela=214
+
+[0] 8ace2d0094
+Boas-vindas à Zona de Safári!\rPor apenas ${STRVAR_1 52, 1, 0}, você pode jogar o\nJogo de Safári.\rExplore toda a Zona de Safári e\ncapture o que quiser. Quer jogar?{YESNO 0}
+
+[1] f66ed78d9c
+É você, chefia! Boas-vindas à Zona\nde Safári!\rPor apenas ${STRVAR_1 52, 1, 0}, você pode jogar o\nJogo de Safári.\rExplore toda a Zona de Safári e\ncapture o que quiser. Quer jogar?{YESNO 0}\n
+
+[2] a336fe345e
+São ${STRVAR_1 52, 1, 0}, por favor!\r
+
+[3] 1ed8890e2f
+Tudo bem. Volte sempre!
+
+[4] 980356a724
+Aqui estão as suas Bolas Safári!\r
+
+[5] 5f2834b91b
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} Bolas Safári\nda recepção.
+
+[6] c5a1bd556e
+Avisaremos quando as suas Bolas Safári\nacabarem. Espero que goste!\rPode ir. Divirta-se!\r
+
+[7] 7e7a700893
+Você ainda tem Bolas Safári. Quer\nsair da Zona de Safári?{YESNO 0}
+
+[8] 4724786b4b
+Certo.\rDevolva as Bolas Safári que sobraram,\npor favor.\r
+
+[9] dcf9c1302a
+Gostou do passeio? Volte sempre!
+
+[10] 296b453771
+Desculpe, mas o seu dinheiro não\né suficiente.\rEspero ver você de novo.
+
+[11] b63839574b
+Chefia, o seu dinheiro não é suficiente.\rEspero ver você de novo.
+
+[12] 8abb3836a4
+Desculpe, mas não há mais espaço no PC!\rLibere espaço e volte, por favor.
+
+[13] 1a4367a312
+Chefia, não há mais espaço no PC!\rLibere espaço e volte, por favor.
+
+[14] ad5a61e637
+Oi! É a sua primeira vez na Zona\nde Safári?{YESNO 0}
+
+[15] 2c23c1b681
+Boas-vindas, chefia! Quer que eu\nexplique a Zona de Safári?{YESNO 0}
+
+[16] e7c836284e
+Na Zona de Safári, você joga o Jogo de\nSafári: recebe {STRVAR_1 51, 1, 0} Bolas Safári e tenta\fcapturar Pokémon.\rQuando as Bolas Safári acabam, o\njogo termina.\rAo encontrar um Pokémon, você pode\njogar Isca ou Lama.\rCom a Isca, o Pokémon tende a ficar,\nmas é mais difícil capturá-lo.\rCom a Lama, é mais fácil capturá-lo, mas\nele pode fugir.\rDivirta-se na Zona de Safári!
+
+[17] 5a16a7dd64
+Divirta-se na Zona de Safári!
+
+[18] 002278ff79
+O Diretor Baoba tem uma coisa\nimportante para contar a você!
+
+[19] 9cff7558ec
+Este é o Personalizador de Áreas. O\nque você quer saber?{YESNO 0}
+
+[20] 737613c88c
+A Zona de Safári tem seis Áreas.\rÁrea das Planícies… Área do Pico…\ne assim por diante.\rCom o Personalizador de Áreas, você\nmuda a combinação dessas Áreas.\rO que você quer saber?{YESNO 0}
+
+[21] 8a828ff8fc
+Mexa na máquina para abrir a tela do\nPersonalizador de Áreas.\rA tela de baixo mostra como a Zona de\nSafári está agora.\rEscolha uma Área com o Botão A para\ntrocá-la por outra.\rO que você quer saber?{YESNO 0}
+
+[22] 1343762c89
+Escolha uma Área e depois “Trocar”\npara ver 12 Áreas novas.\rPasse o cursor até a que você quer e\naperte o Botão A.\rO que você quer saber?{YESNO 0}
+
+[23] 0e21a85e17
+Escolha uma Área e depois “Mover”\npara mudá-la de lugar, sem mudar o\ftipo dela.\rO que você quer saber?{YESNO 0}
+
+[24] 51ae58f619
+Em cada Área vivem Pokémon diferentes.\nAo mudar as Áreas, você encontra\foutros Pokémon.\rExperimente várias Áreas!\nO que você quer saber?{YESNO 0}
+
+[25] b4e0780753
+Desculpe, mas ainda não dá para usar\nisto. O Diretor Baoba tem um grande\fplano para esta máquina… é o que ele\fdiz. Nem a gente sabe qual é.\fÉ segredo.
+
+[26] c3f907ebbc
+Divirta-se com o Personalizador\nde Áreas!
+
+[27] f2a266fdb4
+{STRVAR_1 3, 0, 0} ligou o Personalizador\nde Áreas!\r
+
+[28] 2feecf6432
+Ainda está em desenvolvimento.
+
+[29] e573b9c1ac
+Oi, eu estava esperando você!\nO que achou?\rEsta é a novíssima Zona de\nSafári. Aliás…\rAcabo de ter uma ideia. Quer fazer\no Teste de Aptidão para comandar\fo Safári?{YESNO 0}
+
+[30] 3b4273e03c
+É isso aí! Vou explicar o teste.\nÉ muito fácil.\rÉ só capturar um GEODUDE no Safári e\nme mostrar.\rEles ficam na grama mais perto da\nentrada. Não deve demorar.\rBoa sorte!
+
+[31] 5691825730
+Uau, nunca pensei que alguém\nfosse recusar!\rVocê pode ficar no comando da Zona de\nSafári, não percebe?\rNo comando… Soa bem, não soa?\rFaça o teste, vá!{YESNO 0}
+
+[32] 1989d04c2d
+Oh, maravilha! Você capturou um\nGEODUDE! Passou no primeiro teste.\r………………\rHã? Eu não disse que são dois testes?\rPois é! Ficar no comando não é tão\nfácil assim.\rO segundo teste é…\nBem, ainda estou preparando.\rAviso quando estiver pronto.\nEspere só um pouquinho. Eu ligo para o\fseu Pokégear.
+
+[33] d5d6030245
+Quando capturar um GEODUDE,\nme mostre.\rEles ficam na grama mais perto da\nentrada. Não deve demorar.\rBoa sorte!
+
+[34] c2504d16f8
+Eu estava esperando você! O teste\nestá pronto.\rDesta vez, quero que você capture um\nSANDSHREW e me mostre.\rParece fácil, né? Nem tanto!\nO SANDSHREW não aparece com a Zona de\fSafári do jeito que está agora.\rE é aí que isto aqui entra!\r
+
+[35] 6d21a51cf5
+Esta máquina sofisticada, de alta\ntecnologia, personaliza as Áreas da\fZona de Safári. É o Personalizador\fde Áreas!\rVocê quer saber como funciona, não\nquer? É… segredo!\rBem, mexer nele não vai ser problema. É\nsó falar com a pessoa da equipe aqui do\fmeu lado!\r
+
+[36] 28fd4469b6
+Quase esqueci!\rEu estava no meio da explicação do\nsegundo teste, não estava?\rO SANDSHREW não aparece com as Áreas\nque a Zona de Safári tem agora.\rVocê vai ter que usar o Personalizador\nde Áreas para mudá-las.\rO SANDSHREW vive no deserto!\nBoa sorte!
+
+[37] 49e36df108
+Você conseguiu!\rCapturou um SANDSHREW! Eu sabia que\nvocê era capaz.\rPassou no teste! Agora, você está no\ncomando da Zona de Safári!\r
+
+[38] 0358fb999f
+Eu sempre quis ver jovens brincando\nno safári!\rAchei que assim eu teria ideias novas,\ne que isso ajudaria você a completar\fa Pokédex.\rÉ nisso que venho pensando.\r
+
+[39] e36a74b20a
+Aliás, mesmo no comando da Zona de\nSafári, você pode continuar pagando a\fentrada? Temos os nossos motivos.\rNão fique com raiva. Vou continuar\nbolando novas diversões para ajudar\fvocê com a Pokédex.\rVá se divertir na Zona de Safári!
+
+[40] 533c82f3c9
+Assim que eu tiver uma ideia nova, aviso\nvocê pelo Pokégear!
+
+[41] 08b47d3693
+Quando capturar um SANDSHREW, me\nmostre. O SANDSHREW vive no deserto!\fBoa sorte!
+
+[42] 3f08eb228a
+Calma, calma.\rQuando o próximo teste estiver pronto,\nligo para o seu Pokégear.\rPreciso de um tempinho, está bem?
+
+[43] 3dd2ca98b2
+Oi, eu estava esperando você!\rTive uma iluminação! Uma nova atração!\rResolvi chamá-la de…\nArrumação de Objetos!\rVai ser divertido! Você pode colocar\nobjetos no campo enquanto joga na Zona\fde Safári!\r
+
+[44] 34af456952
+E não é só isso: os Pokémon que\naparecem mudam de acordo com os\fobjetos que você coloca.\rNão é incrível? Se surgir mais alguma\nnovidade, ligo para o seu Pokégear!\r
+
+[45] 81addae594
+Vou explicar a Arrumação de\nObjetos. Quer saber alguma coisa?{YESNO 0}
+
+[46] 9908ba2dae
+Vou explicar a Arrumação de Objetos.\nPergunte o que quiser.\r
+
+[47] 640c8a84e0
+Há muitos objetos, e dá para colocá-los\nem qualquer lugar da Zona de Safári,\fmenos nas escadas e na grama onde os\fPokémon aparecem!\rLembre também que cabem no máximo 30\nobjetos em cada Área.\rQuer saber mais alguma coisa?{YESNO 0}
+
+[48] 3ae23330b6
+Colocar objetos é fácil. É só ver se o\nlugar à sua frente está livre.\rSe estiver vazio, você pode escolher\num objeto.\rAlguns objetos são grandes e precisam\nde mais espaço.\rQuer saber mais alguma coisa?{YESNO 0}
+
+[49] a684a5ae70
+Para tirar um objeto, chegue perto e\nexamine-o. Os objetos que você colocou\fbrilham no escuro. Isso ajuda à noite.\rQuer saber mais alguma coisa?{YESNO 0}
+
+[50] 6d7f8344f9
+Há muitos objetos diferentes: uns\nlembram grama, outros, árvores,\fpedras, água… e há outros tipos…\rExperimente vários. A tela de cima\ndo Personalizador de Áreas mostra\fquantos objetos há em cada Área.\rVou continuar criando objetos, então\nainda vêm mais por aí.\rQuer saber mais alguma coisa?{YESNO 0}
+
+[51] b4568b52cb
+Os Pokémon que aparecem mudam de\nacordo com os tipos de objeto que\fvocê coloca.\rA própria Zona de Safári também\nmuda. Experimente objetos de\ftipos diferentes.\rQuer saber mais alguma coisa?{YESNO 0}
+
+[52] 1282545f48
+Cuidado!\rQuando você troca uma Área,\ntodos os objetos que estavam nela\fsão retirados.\rQuer saber mais alguma coisa?{YESNO 0}
+
+[53] 2ecd3df185
+Espero que goste! Vá se divertir!
+
+[54] 52783dc51f
+Boas-vindas à Zona de Safári\nde {STRVAR_1 3, 0, 0}!\rPor apenas $500, você pode jogar o\nJogo de Safári.\rExplore toda a Zona de Safári e\ncapture o que quiser. Quer jogar?{YESNO 0}
+
+[55] a336fe345e
+São ${STRVAR_1 52, 1, 0}, por favor!\r
+
+[56] 1ed8890e2f
+Tudo bem. Volte sempre!
+
+[57] 6b3d52251f
+Aqui estão as suas Bolas Safári.\r
+
+[58] d6c18137a1
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} Bolas Safári.
+
+[59] 3627210102
+Avisaremos quando as suas Bolas\nSafári acabarem.\rDesejo a você muito boa sorte!\r
+
+[60] 1409dae480
+Você não tem a Zona de Safári de\nninguém. Desculpe, mas não pode\fentrar aqui.\rFale com a recepção aqui ao lado.
+
+[61] 91f495c067
+Você ainda tem tempo. Quer mesmo sair\nda Zona de Safári?
+
+[62] 640b9da5c5
+Certo.\rDevolva as Bolas Safári que sobraram,\npor favor.\r
+
+[63] dcf9c1302a
+Gostou do passeio? Volte sempre!
+
+[64] a97d875c34
+Desculpe, mas o seu dinheiro não\né suficiente.\rEspero ver você de novo.
+
+[65] 314777cd88
+É você, chefia!\rEste é o balcão do Link do Safári.\rAqui você troca Zonas de Safári.\rQuer se conectar com amigos para\ntrocar Zonas de Safári?{YESNO 0}
+
+[66] 865e02eb2c
+Este é o balcão do Link do Safári.\rAqui você troca Zonas de Safári.\rQuer se conectar com amigos para\ntrocar Zonas de Safári?{YESNO 0}
+
+[67] be7f423dc7
+Quer salvar o jogo?
+
+[68] db18787bc6
+Já existe um jogo salvo. Quer salvar\npor cima dele?
+
+[69] b12eaa7094
+Salvando… Não desligue o aparelho.
+
+[70] 6e1ac63cd7
+{STRVAR_1 3, 0, 0} salvou o jogo.
+
+[71] f2e770f434
+Decidam qual de vocês dois vai liderar\no grupo.\rA outra pessoa deve escolher\n“ENTRAR NO GRUPO”.{YESNO 0}
+
+[72] da68db4550
+Escolha com quem trocar Zonas\nde Safári.{YESNO 0}
+
+[73] 913fd57ba2
+Esperando a resposta de {STRVAR_1 3, 0, 0}…
+
+[74] e3c5824e2a
+{STRVAR_1 3, 0, 0} respondeu: “OK”!
+
+[75] c76d73a976
+{STRVAR_1 3, 0, 0} respondeu: “Não”…
+
+[76] 3299e0833b
+Quer sair do grupo?
+
+[77] f16243cea1
+Você saiu do grupo.
+
+[78] d2b3ab6e65
+Esperando contato.
+
+[79] cc7ea21832
+{STRVAR_1 3, 0, 0} respondeu!\rQuer trocar Zonas de Safári\ncom {STRVAR_1 3, 0, 0}?{YESNO 0}
+
+[80] 3b66b1bf70
+Um “OK” foi enviado para {STRVAR_1 3, 0, 0}.
+
+[81] 8509552e74
+Você vai receber uma Zona de\nSafári. Aguarde.
+
+[82] 9b1c4ecbf8
+Você recebeu a Zona de Safári\nde {STRVAR_1 3, 0, 0}!\r
+
+[83] 467b0eb854
+O Link do Safári terminou!\rVá ao balcão aqui ao lado, por favor.
+
+[84] 9af66d7ff6
+Desculpe, mas ainda não dá para\nusar isto.
+
+[85] 268879b411
+Volte sempre.
+
+[86] 43ee420b50
+A Comunicação Sem Fio do DS\nserá iniciada.{YESNO 0}
+
+[87] 501e48dee9
+Erro de comunicação.\rRefaça o registro desde o começo,\npor favor.
+
+[88] b12eaa7094
+Salvando… Não desligue o aparelho.
+
+[89] 6e1ac63cd7
+{STRVAR_1 3, 0, 0} salvou o jogo.
+
+[91] c059fb8e0f
+As Áreas da Zona de Safári\nforam trocadas.
+
+[92] 5a0d440c64
+Esta é a recepção do Link do Safári.\r…Ou melhor… vai ser.\rAinda não está pronta. Volte mais\ntarde, por favor.
+
+[93] cda66b2cfe
+É você, chefia! Esta é a recepção do\nLink do Safári.\rQuer saber como funciona o Link\ndo Safári?{YESNO 0}
+
+[94] da5ebafcc5
+Esta é a recepção do Link do Safári.\rQuer saber como funciona o Link\ndo Safári?{YESNO 0}
+
+[95] a549e56354
+Com o Link do Safári, você troca Zonas\nde Safári com os seus amigos.\rE pode jogar na Zona de Safári deles!\rAs Áreas e os Pokémon são diferentes.\nFique de olho!\rA Zona de Safári que você recebe some\ndepois de 24 horas ou quando você\frecebe outra.\rÀ sua direita fica a recepção do Link\ndo Safári.\rÀ sua esquerda fica a recepção\npara jogar na Zona de Safári que\fvocê recebeu.\rAproveite o Link do Safári!
+
+[96] eb1713fb4c
+Certo! Aproveite o Link do Safári!

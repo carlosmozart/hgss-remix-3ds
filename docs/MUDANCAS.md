@@ -260,6 +260,9 @@ Pedido em 27/12/2026:
 - **Tela de créditos do port:** saiu da abertura (`credits_splash` fixa em 0). Os créditos estão em [CREDITOS.md](CREDITOS.md).
 - **Lugia do menu HOME:** ganhou contorno preto. O banner continua com até 1.000 triângulos, o tamanho que já rodou no
   menu HOME; os triângulos que nunca aparecem deram lugar ao contorno (`port/ajustes/plataforma/remix_contorno.py`).
+  Visto no New 3DS em 27/12/2026: rodou, mas o contorno falhava no dorso e na cabeça, e os olhos não apareciam. Agora ele
+  cresce no plano da tela, com largura quase igual em volta; a pupila ficou maior; e a estrela que cobria o rosto saiu do
+  logotipo. Falta ver esta versão no console.
 
 ## Medida do MAGIKARP em centímetros
 

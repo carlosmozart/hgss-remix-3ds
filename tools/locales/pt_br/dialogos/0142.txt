@@ -1,0 +1,26 @@
+# Domo Pokéathlon: sala do Potencial e dicas das provas
+#! nomes dialogo tela=214
+[0] Esta é a sala do “Potencial”. Ela mostra o potencial infinito dos Pokémon e das pessoas.
+[1] Aqui só entram Pokéatletas com o melhor recorde em todas as provas.|Continue se esforçando para bater todos os recordes que existem.
+[2] Esta é a sala da “Amizade”. Pode entrar.
+[3] Chegar até aqui é coisa de grande Pokéatleta!|Mas ainda falta muito para você chegar ao topo.|Quer que eu mostre umas técnicas especiais?
+[4,5] Oi, {P}! Quer saber mais alguma coisa?
+[6] Sobre qual circuito?
+[7] Sobre qual prova você quer saber?
+[8] Na Barreira de Choque, o momento certo é tudo.|Se você deixar para saltar a Barreira no último instante, os seus Pokémon ganham velocidade.|
+[9] Pega-bandeira...|Nesta prova, contam as Bandeiras da praia e também as que os outros Pokémon já pegaram.|Se você trombar com eles por trás, eles caem, e o seu Pokémon pega as Bandeiras deles.|É assim que os mestres jogam.|
+[10] O segredo é empurrar os outros Pokémon para fora dos Círculos... o que pode ser óbvio.|Na verdade, o seu Pokémon empurra com mais força se você der a ordem no momento certo.|Dando muitas ordens seguidas, talvez dê para empurrar até Pokémon poderosos.|
+[11] O Quebra-bloco não é só sair quebrando.|Já notou que às vezes há pequenas rachaduras nos Blocos?|Pois é: se você acerta nelas, eles quebram bem rápido!|Se acertar várias rachaduras seguidas, os seus Pokémon se animam e mostram um grande potencial.|E mais uma coisa...|Na hora da troca, deslize o Pokémon para cima para trocar mais rápido.|
+[12] No Pegador de Disco, o que conta é quanto você aguenta esperar para pegar os Discos.|Pokémon pássaro conseguem se mover no ar, então uma equipe de pássaros pega os Discos com mais facilidade.|
+[13] O Salto de Lâmpada não é só pular.|São três Pokémon pulando juntos: um não sobe bem se o outro desce bem na hora em que ele quer subir.|O segredo é fazê-los pular no momento certo.|
+[14] A Corrida de Revezamento pede trocas na hora certa.|Já notou que os Pokémon começam a suar um pouco quando se cansam?|É sinal de que também ficaram bem mais lentos.|Não deixe que eles suem.|Trocar antes de começarem a suar: esse é o segredo.|
+[15] No Fora do Ringue, só dar muitas investidas não leva ninguém ao topo. Você sabe o que é um “Ataque Corporal”?|Bom, é o nome que eu dei...|O seu Pokémon também consegue saltar enquanto avança.|Se ele acertar os outros com um Ataque Corporal, dá para derrubar todos do Ringue de uma vez!|
+[16] O Lançamento de Neve não é só sair atirando.|Você está fazendo as Bolas de Neve ficarem grandes?|Quanto maior a Bola de Neve, maior a chance de derrubar os outros Pokémon.|Segurar algumas Bolas de Neve também protege os seus Pokémon das que vêm dos outros.|
+[17] O Lança-bola pede técnica do Pokéatleta.|Tudo muda a cada segundo, mas comande os seus Pokémon com calma.|O segredo é a posição.|Recomendo deixar um no seu próprio Gol, para defender, um no meio do campo, pronto para tudo, e um na frente do Gol em que você quer marcar.|
+[18] Espero que você se torne um dos maiores Pokéatletas. Boa sorte!
+[19] Aqui homenageamos quem venceu o Pokéathlon 100 vezes, pelo feito de criar um novo recorde lendário.
+[20] É um belo Pokégear em homenagem à sua 100ª vitória no Pokéathlon.|É o modelo com o seu nome! Um Pokégear especial, com o logotipo do Pokéathlon atrás.
+[21] Aqui homenageamos os Pokéatletas que venceram todas as provas do Pokéathlon 50 vezes, pela força esmagadora e pela chegada de uma nova lenda.
+[22] É uma Poké Bola incrível em homenagem à sua 50ª vitória em todas as provas do Pokéathlon.|É o modelo com o seu nome! A gravação diz: “Fique no topo.”
+[23] {P} conferiu os recordes das provas.|
+[24] DODRIO: Quiiiin!

@@ -1,0 +1,44 @@
+# Domo Pokéathlon: sala da Amizade
+#! nomes dialogo tela=214
+
+[0] fb52f953ec
+Magnus: Minha nossa!\r
+
+[1] 89c1b6b3d4
+Você é…! É você mesmo, {STRVAR_1 3, 0, 0}!\rFantástico! Chegar até aqui é um feito\ne tanto, fera!\r
+
+[2] d77446b747
+Esta é a sala da “Amizade”.\rEla foi feita em homenagem à\nsolidariedade, à confiança e ao\fpotencial de Pokémon e pessoas,\fcom o desejo de que essa amizade\fseja eterna.\r
+
+[3] b67c9d8987
+Meus parabéns!\rEsta sala é só para verdadeiros\nPokéatletas, que conquistaram a\famizade de verdade dos Pokémon!\r{STRVAR_1 3, 0, 0}! Você é Pokéatleta de\nverdade, fera!\r
+
+[4] f21fbc50c9
+Dito isso… este também é o momento de\num novo começo…\r
+
+[5] 13097f9f74
+Isso mesmo, fera! Você acaba de ouvir\num novo tiro de largada. O seu desafio\fcontinua, rumo a novas alturas, até\fvirar lenda do Pokéathlon!\rOlhe para esta estátua. Talvez a sua\nmeta esteja bem na sua frente…\r
+
+[6] f343bf8c13
+Magnus: Esta é a sala da “Amizade”.\nÉ a última de todas. A sala em que se\fjura a amizade eterna entre pessoas\fe Pokémon.\r…Mas esta não é a sua meta, fera.\rCada sala tem Troféus para conquistar,\nmas você pode mirar mais alto ainda.\rChegar lá ou não só depende de você…\rIsso mesmo!\rA sua verdadeira meta, ninguém pode\ndecidir por você, fera.\r{STRVAR_1 3, 0, 0}!\nCom a amizade dos seus Pokémon, você\fsupera qualquer dificuldade.
+
+[7] ab56527fe1
+É a sua estátua!\r
+
+[8] 0f59ce3d24
+A estátua do Pokémon que dividiu a\njornada com você, um ajudando o outro\fe cultivando a amizade!
+
+[9] 42a617c582
+É a estátua de um Pokémon Medalhista.\rQuer trocá-la por outra?
+
+[10] cb098771e6
+Você pode colocar a estátua de\num Pokémon Medalhista, com as\fcinco Medalhas.\rQuer colocar uma estátua?
+
+[11] 42a617c582
+É a estátua de um Pokémon Medalhista.\rQuer trocá-la por outra?
+
+[12] cb098771e6
+Você pode colocar a estátua de\num Pokémon Medalhista, com as\fcinco Medalhas.\rQuer colocar uma estátua?
+
+[13] 42a617c582
+É a estátua de um Pokémon Medalhista.\rQuer trocá-la por outra?

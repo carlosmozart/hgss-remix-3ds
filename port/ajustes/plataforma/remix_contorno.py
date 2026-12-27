@@ -1,4 +1,4 @@
-"""Remix: contorno preto do Lugia no banner 3D do menu HOME (docs/MUDANCAS.md).
+"""Remix: contorno preto e olho do Lugia no banner 3D do menu HOME (docs/MUDANCAS.md).
 
 Uma casca preta, um pouco maior e virada do avesso, fica atras do corpo; o 3DS so desenha a frente dos triangulos,
 entao dela aparece apenas a borda. Para caber, saem do corpo e da casca os triangulos que nenhum quadro do bater de asas
@@ -11,9 +11,12 @@ import math
 import decimate
 import linalg
 
-LARGURA = 0.17      # contorno em unidades do banner; 1 unidade ~ 10 pixels na tela de cima
+LARGURA = 0.24      # contorno em unidades do banner; 1 unidade ~ 10 pixels na tela de cima
+CHEIA = 0.35        # inclinacao da normal, vista da tela, a partir da qual o contorno tem a largura toda
 RECUO = 0.30        # a casca fica um pouco atras: em chapas finas (crista, cauda) ela cobriria o corpo
 ANGULOS = (-20, -7, 7, 20)   # graus para os lados em que tudo que aparece e mantido (3D ligado e folga do giro)
+PUPILA = (40.5, 14.5, 6.0, 9.0)   # centro e raios na textura de 64 pixels; o olho vai de x=26 a 57
+ESTRELA = (28, 27)  # canto de cima a esquerda do logotipo; a fita comeca logo abaixo
 CASCA = 900         # triangulos da casca antes de tirar os escondidos
 
 
@@ -55,10 +58,29 @@ def preto(rgba, w, h):
     raise ValueError("contorno: a textura nao tem um bloco preto")
 
 
+def olho(rgba, w, h):
+    """Pupila maior: a original tem 2 pixels na textura e some na tela. So muda a area que o olho usa."""
+    for y in range(0, 26):
+        for x in range(24, 58):
+            i = (y * w + x) * 4
+            d = max(0.0, min(1.0, (math.hypot((x + 0.5 - PUPILA[0]) / PUPILA[2], (y + 0.5 - PUPILA[1]) / PUPILA[3]) - 1) * 4))
+            rgba[i:i + 3] = bytes([round(255 * d)] * 3)
+
+
+def sem_estrela(rgba, w):
+    """Apaga do logotipo a estrela da esquerda, que passava na frente do rosto."""
+    for y in range(ESTRELA[1]):
+        for x in range(ESTRELA[0]):
+            rgba[(y * w + x) * 4 + 3] = 0
+
+
 def aplicar(tris, inst, frames, mats, keep, images, limite, escala, giro):
     """Triangulos do corpo + casca. `escala`: unidades do banner por unidade do modelo; `giro`: matriz da pose."""
     mat = next(i for i, m in enumerate(mats) if m["name"] in keep and m["name"].endswith("lug_arm"))
     w, h, rgba = images[mats[mat]["texture"]]
+    rgba = bytearray(rgba)
+    olho(rgba, w, h)
+    images[mats[mat]["texture"]] = (w, h, rgba)
     uv = preto(rgba, w, h)
     # um material, um uv e uma normal so: sem costuras de textura, a reducao pode mexer na casca inteira
     lisa, _ = decimate.decimate([(mat, [(v[0], v[1], uv, v[3], [0.0, 0.0, 1.0]) for v in t]) for _, t in tris], CASCA)
@@ -78,7 +100,8 @@ def aplicar(tris, inst, frames, mats, keep, images, limite, escala, giro):
             normal[k] = [a + b for a, b in zip(normal.get(k, [0.0] * 3), c)]
             area[k] = area.get(k, 0.0) + tam(c)
             fora[k] = [a + b * tam(c) / (tam(d) or 1.0) for a, b in zip(fora.get(k, [0.0] * 3), d)]
-    atras = [-x * RECUO / escala for x in linalg.apply(linalg.transpose(giro), [0.0, 0.0, 1.0])]
+    frente = linalg.apply(linalg.transpose(giro), [0.0, 0.0, 1.0])
+    atras = [-x * RECUO / escala for x in frente]
     casca = []
     for _, t in lisa:
         novo = []
@@ -86,7 +109,10 @@ def aplicar(tris, inst, frames, mats, keep, images, limite, escala, giro):
             m = mundo(v)
             k = chave(m)
             c = normal[k] if tam(normal[k]) > 0.3 * area[k] else fora[k]      # chapa fina: cresce para os lados
-            d = tam(c) or 1.0
+            # cresce so no plano da tela: na normal 3D, a borda reduzida saia fina no dorso e grossa embaixo
+            total, prof = tam(c) or 1.0, sum(a * b for a, b in zip(c, frente))
+            c = [a - prof * b for a, b in zip(c, frente)]
+            d = max(tam(c), CHEIA * total)
             q = [x + (LARGURA / escala) * y / d + z for x, y, z in zip(m, c, atras)]
             novo.append((v[0], linalg.point(linalg.inverse(inst[v[0]]), q), uv, v[3], v[4]))
         casca.append((mat, [novo[0], novo[2], novo[1]]))

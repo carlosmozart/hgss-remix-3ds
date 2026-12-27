@@ -1,0 +1,161 @@
+# Domo Pokéathlon: Maximo explica as provas; público do saguão
+#! nomes dialogo tela=214
+
+[0] f7c67f1522
+Jovem Pokéatleta! Olá!\r…\rJá ficou sem energia? Olá, de novo!\rBoa! Meu nome é Maximo!\rSou o apresentador do Pokéathlon!\nMuito prazer!\rQuando quiser saber qualquer coisa\nsobre o Pokéathlon, conte comigo.\r
+
+[1] 471ce9943a
+Maximo: Olá!\rQuando quiser saber qualquer coisa\nsobre o Pokéathlon, conte comigo.\r
+
+[2] 5cc230b9d8
+Alguma pergunta?{YESNO 0}
+
+[3] a6b2a649ed
+Sobre qual circuito você\nquer saber?{YESNO 0}
+
+[4] 2a1d521061
+Sobre qual prova você quer saber?{YESNO 0}
+
+[5] f958c062f3
+Vou explicar o Pokéathlon!\rÉ a ligação entre Pokémon\ne Pokéatletas.\rÉ a própria amizade! …O quê?\rNão entendeu? OK. Desta vez, não vou\nresumir tanto.\rVocê monta uma equipe de três\nPokémon para competir em dez\fprovas diferentes!\rA amizade entre Pokémon e Pokéatletas\né posta à prova!\rÉ isso que chamamos de amizade!\nEntendeu o que eu quis dizer?\r
+
+[6] 6481549511
+Vou explicar a “Barreira de Choque”.\nÉ uma prova que testa a velocidade.\rO seu Pokémon tem que saltar quando a\nBarreira chega perto.\rSe saltar na hora certa, passa por cima\nda Barreira!\rA soma do tempo dos três Pokémon dá o\nresultado da prova.\rÉ uma prova para Pokémon velozes, que\nse movem depressa como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[7] 1cc3308e4b
+Vou explicar a “Pega-bandeira”.\rOs seus Pokémon pegam Bandeiras\nna praia.\rSó pegar as Bandeiras não dá pontos.\rÉ preciso voltar com elas.\rÉ uma prova para Pokémon velozes e\ntécnicos, que se movem como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[8] bccc4bdcea
+Vou explicar o “Círculo de Empurrões”.\nOs seus Pokémon empurram os outros\fpara ficar num Círculo.\rVocê ganha pontos enquanto os seus\nPokémon ficam num Círculo.\rA soma dos três Pokémon dá\no resultado.\rÉ uma prova para Pokémon com força e\nvigor, fortes como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[9] c7b127f06b
+Vou explicar o “Quebra-bloco”. Como o\nnome diz, é para quebrar Blocos.\rO número de Blocos quebrados é o\nseu resultado.\rÉ bem simples, não é?\rÉ uma prova para Pokémon poderosos,\nfortes como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[10] 4e9d97e668
+Vou explicar o “Pegador de Disco”. Os\nseus Pokémon saltam e pegam os Discos\fque vêm voando.\rQuanto mais você espera para pegar o\nDisco, mais pontos ganha. O total de\fpontos é o resultado.\rÉ uma prova para Pokémon com força e\nbom salto, que se movem como eu!\rEntendeu o que eu quis dizer? OK, mais\nalguma pergunta?\r
+
+[11] f5fc132823
+Vou explicar o “Salto de Lâmpada”.\nOs seus Pokémon pulam bem alto e tocam\fo máximo de Lâmpadas que puderem.\rQuanto mais Lâmpadas eles tocam, mais\npontos você ganha.\rO total de pontos é o resultado.\rÉ uma prova para Pokémon que vivem\npulando, como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[12] 8856b2b500
+Vou explicar a “Corrida de\nRevezamento”. Os seus Pokémon se\frevezam e correm o mais longe que\fpuderem em 90 segundos.\rA distância percorrida é o resultado.\rÉ uma prova para Pokémon velozes e com\nvigor… Bem como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[13] 67f152a647
+Vou explicar o “Fora do Ringue”.\nOs seus Pokémon tentam derrubar os\foutros do Ringue.\rUma investida vale um ponto. Pisar em\noutro Pokémon vale dois pontos.\rSe os seus Pokémon derrubarem outro\ndo Ringue, você ganha dez pontos.\rÉ uma prova para Pokémon com vigor,\ncomo eu tenho!\rEntendeu o que eu quis dizer? OK, mais\nalguma pergunta?\r
+
+[14] 3f08841fd9
+Vou explicar o “Lançamento de Neve”. O\nnome pode não dizer muito, mas… que tal\fuma guerra de bolas de neve?\rQuanto mais os seus Pokémon acertam\nNeve nos outros, maior o resultado.\rÉ uma prova para Pokémon fortes e\ntécnicos… Bem como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[15] 37147081b2
+Vou explicar o “Lança-bola”. Os seus\nPokémon tentam levar a bola até o Gol\fdas outras equipes.\rA maioria das bolas vale um ponto.\rAs bolas douradas valem dois pontos.\rO número de pontos decide a sua\ncolocação, e ela decide o resultado.\rÉ uma prova para Pokémon fortes e\ntécnicos… Bem como eu!\rEntendeu o que eu quis dizer?\rOK, mais alguma pergunta?\r
+
+[16] 2b020a964d
+Jovem Pokéatleta!\rNão esqueça o alongamento do\nPokéathlon antes do exercício!
+
+[17] 7af5676b66
+Eu? Quer saber de mim? Hahaha! Oh, não\nprecisa ter vergonha.\rTem gente que me chama de “irmãozão”!\rMas, na verdade, o irmãozão é… … …\no meu irmão gêmeo!\rO tal “irmãozão” é, na verdade, o irmão\nmais novo.\rEntão este “irmãozão” tem um irmão\nmaior ainda…\rEntendeu o que eu quis dizer?\r
+
+[18] b224cbe5c1
+RATTATA: Ratta.
+
+[19] 5f05160fe9
+RATTATA: Grrrr.
+
+[20] ef51446a2c
+MACHOP: Auuurr…
+
+[21] 65be24425e
+MACHOP: Iááá!
+
+[22] 9397bfd0bb
+BUTTERFREE: Fluta, fluta…
+
+[23] f372f0cac9
+BUTTERFREE: Bing, bing!
+
+[24] be0450e3ea
+O que conta no Pokéathlon são\nos pontos.\rNinguém sabe quem vai vencer até o\núltimo momento!
+
+[25] 86943206c7
+Pokéatleta {STRVAR_1 3, 0, 0} sempre dá\num show!\rNão consigo tirar os olhos!\r… Espere… Uau! É você mesmo?
+
+[26] 885ec112f7
+Suco de Bolota para a vitória!\rCom ele, os seus Pokémon mostram todo\no Desempenho que têm!
+
+[27] 8510c5c66d
+Suco de Bolota para a vitória!\rQual suco você usa, Pokéatleta\n{STRVAR_1 3, 0, 0}?\rVou comprar igual ao seu! Sou muito fã!
+
+[28] 54d60fc6a3
+É… Eu… eu vou tentar vencer todos os\ncircuitos com MAGIKARP!
+
+[29] c6813f9ad5
+Pokéatleta {STRVAR_1 3, 0, 0}!\rÉ… Como… como faço para vencer todos\nos circuitos com MAGIKARP?
+
+[30] 138c5d6e31
+Vou bater o meu recorde na Barreira\nde Choque!\rOK, que Pokémon eu escolho…?
+
+[31] 0a8228f977
+V-v-você é Pokéatleta {STRVAR_1 3, 0, 0}!\rNão faço ideia de como chegar aonde\nvocê chegou!\fVocê é o próprio Pokéathlon!
+
+[32] bc524052b4
+Uau! Aquele ali é o Magnus, o dono\ndo Pokéathlon!\rOuvi dizer que ele já ganhou de um\nMACHAMP na queda de braço.\fSerá verdade?
+
+[33] 1912e4c294
+Aaah! Pokéatleta {STRVAR_1 3, 0, 0}!\rEu sou muito, muito fã! Ai, ai… o que eu\nfaço? Você me dá um autógrafo?
+
+[34] 07fa12e3ea
+Aaargh!
+
+[35] b44a85a715
+Aaargh! Pokéatleta {STRVAR_1 3, 0, 0}!\rVocê me faz sentir jovem de novo! Vou\ntorcer por você!
+
+[36] c7fb0aa9da
+Iiiih!!
+
+[37] 4bc9f24b77
+Minha nossa! É Pokéatleta {STRVAR_1 3, 0, 0}!\rVocê é a cara do meu filho.\nEstou torcendo por você.
+
+[38] 44a988acb6
+Minha nossa! É Pokéatleta {STRVAR_1 3, 0, 0}!\rVocê é a cara da minha filha.\nEstou torcendo por você.
+
+[39] 1c60966c8f
+Meu namorado é Pokéatleta.\rMas ele tem tanta vergonha disso que\neu torço atrás de uma coluna, para ele\fnão me ver!
+
+[40] 63aaa2279a
+Ele não fica lindo pingando de suor,\nigualzinho ao Pokémon dele?\rSe bem que ele nem se compara a\nPokéatleta {STRVAR_1 3, 0, 0}.
+
+[41] c8950b0690
+Participar do Pokéathlon acaba com o\nestresse. É disso que eu gosto!
+
+[42] cac5b0a756
+Nunca subestime a sua mãe.\nA cara dela quando estava vendendo\ftudo na liquidação…\rAté hoje me dá arrepios!\r
+
+[43] 0288adf348
+Todo pai sonha em ser um herói para\no filho.\rO Pokéathlon… Será que eu encaro?\rEspere só para ver, filho!
+
+[44] 275d34b2a6
+Ahh… Meu filho! Que tristeza ouvir isso.\rQuero ouvir você dizer que quer ser\nigual ao papai…\r
+
+[45] 1ee60413b9
+Finalmente, a minha mãe vai participar.\rEu já estava ficando preocupado,\nporque ela nunca se exercita.\r
+
+[46] 8194769c99
+Quando eu crescer, quero ser grande\nno Pokéathlon como você, {STRVAR_1 3, 0, 0}!\r
+
+[47] 63a38867c0
+Estou torcendo por você!
+
+[48] d292d1692a
+Você é Pokéatleta {STRVAR_1 3, 0, 0}?\rDe verdade? Não acredito!\n
+
+[49] 8a41000db1
+Estou de olho em tudo!
+
+[50] 413c628a16
+Você é Pokéatleta {STRVAR_1 3, 0, 0}?\rTap… Tap… Tap…\rNão acredito! Toquei no meu ídolo!
+
+[51] 36863a2c59
+Não esperava ver tantas senhoras da\nminha idade participando. Quem sabe eu\ftambém entre.\rPode ser a minha chance de chegar\nperto do meu ídolo: o Pokéatleta\fJet! Hahaha!
+
+[52] a9c88e3bf0
+Iiiih!!\rPokéatleta {STRVAR_1 3, 0, 0}! Sempre que você\ncompete, as minhas filhas nem piscam!\rPosso pedir um autógrafo? …Não, não!\rNão é para mim. É para as minhas\nfilhas. Haha!

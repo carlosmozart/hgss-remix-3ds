@@ -1,0 +1,18 @@
+# Domo Pokéathlon: sala da Confiança
+#! nomes dialogo tela=214
+[0] Esta é a sala da “Confiança”.|Ela mostra como Pokémon e pessoas contam uns com os outros.
+[1] Aqui só entram Pokéatletas que venceram os cinco circuitos com um mesmo Pokémon.
+[2] Esta é a sala do “Potencial”. Pode entrar.
+[3] Para ganhar Medalhas com vários tipos de Pokémon, é essencial acreditar neles.
+[4] Eu adoraria ver os meus tênis aqui!
+[5] Este Domo tem tantos outros Domos dentro...
+[6] {P} conferiu as Medalhas!|
+[7] Aqui homenageamos quem participou do Pokéathlon 50 vezes, pelo espírito que nunca se rende.
+[8] É o seu uniforme, com o seu autógrafo!
+[9] Aqui homenageamos quem deu 5.000 arrancadas, pelo feito de quebrar um recorde lendário.
+[10] Que tênis legais! E são o modelo com o seu nome!
+[11] Aqui homenageamos quem fez 200 trocas, pelo trabalho em equipe e pela união com os Pokémon.
+[12] Que bandeira legal! E é a sua!
+[13] As Medalhas do Pokéathlon...|São a prova do esforço dos Pokéatletas e dos Pokémon.|Quem tem as cinco Medalhas é chamado de “Pokémon Medalhista”, em homenagem à confiança que conquistou do seu Pokéatleta.
+[14] ABRA: ... ... ...|Deve estar dormindo!
+[15] DRATINI: Atchim!

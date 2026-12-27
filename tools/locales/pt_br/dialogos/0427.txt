@@ -1,0 +1,13 @@
+# Jogo de Safári em andamento e Arrumação de Objetos
+#! nomes dialogo tela=214
+[0] Din-dom!|O tempo acabou! O seu Jogo de Safári terminou.|
+[1] Din-dom!|As suas Bolas Safári acabaram. O seu Jogo de Safári terminou.|
+[2] Din-dom!|Não há mais espaço para Pokémon. O seu Jogo de Safári terminou!|
+[3] Quer sair da Zona de Safári agora?
+[4] Colocar um objeto?
+[5] Objeto colocado: {V8, 0, 0}!
+[6] Retirar este objeto? {V8, 0, 0}
+[7] Objeto retirado: {V8, 0, 0}!
+[8] Não cabem mais objetos nesta Área!
+[9] Você não tem objetos para colocar.
+[10] Não há espaço para colocar um objeto!

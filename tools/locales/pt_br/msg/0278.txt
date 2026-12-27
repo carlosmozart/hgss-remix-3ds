@@ -1,0 +1,32 @@
+# Escolha da equipe do Pokéathlon. Circuito até 136 px; atributos até 78 px
+#! nomes dialogo tela=94
+
+[0] a634e5d320
+{STRVAR_4 1, 0, 0}
+
+[1] 8e8ff87d61
+Supremo
+
+[2] db0501e78f
+㊚
+
+[3] 5960af7cf5
+㊛
+
+[4] 7548ab52c3
+Força
+
+[5] b82236115c
+Vigor
+
+[6] ec9f630c86
+Técnica
+
+[7] 1eba140fdd
+Salto
+
+[8] 2d2cb022bc
+Velocidade
+
+[9] 1941fef563
+Medalhas de\n{STRVAR_1 0, 0, 0}

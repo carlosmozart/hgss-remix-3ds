@@ -1,0 +1,50 @@
+# Domo Pokéathlon: sala da Confiança
+#! nomes dialogo tela=214
+
+[0] 46a827cf46
+Esta é a sala da “Confiança”.\rEla mostra como Pokémon e pessoas\ncontam uns com os outros.
+
+[1] 249e2c1df6
+Aqui só entram Pokéatletas que\nvenceram os cinco circuitos com um\fmesmo Pokémon.
+
+[2] 5d54e9b950
+Esta é a sala do “Potencial”.\nPode entrar.
+
+[3] cb6b291536
+Para ganhar Medalhas com vários\ntipos de Pokémon, é essencial\facreditar neles.
+
+[4] b55f9cb497
+Eu adoraria ver os meus tênis aqui!
+
+[5] c207b0c6ea
+Este Domo tem tantos outros\nDomos dentro…
+
+[6] a10586b540
+{STRVAR_1 3, 0, 0} conferiu as Medalhas!\r
+
+[7] d0873598fc
+Aqui homenageamos quem participou do\nPokéathlon 50 vezes, pelo espírito que\fnunca se rende.
+
+[8] 6e6cba232e
+É o seu uniforme, com o seu autógrafo!
+
+[9] e6dfbfcb17
+Aqui homenageamos quem deu 5.000\narrancadas, pelo feito de quebrar um\frecorde lendário.
+
+[10] 613f3bd3f3
+Que tênis legais! E são o modelo com o\nseu nome!
+
+[11] cd58da1967
+Aqui homenageamos quem fez 200 trocas,\npelo trabalho em equipe e pela união com\fos Pokémon.
+
+[12] b24f10a286
+Que bandeira legal! E é a sua!
+
+[13] 1d15208a2f
+As Medalhas do Pokéathlon…\rSão a prova do esforço dos Pokéatletas\ne dos Pokémon.\rQuem tem as cinco Medalhas é chamado\nde “Pokémon Medalhista”, em homenagem\fà confiança que conquistou do\fseu Pokéatleta.
+
+[14] 5363bc5c0f
+ABRA: … … …\rDeve estar dormindo!
+
+[15] b08ff940c3
+DRATINI: Atchim!

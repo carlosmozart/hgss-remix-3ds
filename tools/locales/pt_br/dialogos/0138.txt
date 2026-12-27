@@ -1,0 +1,69 @@
+# Domo Pokéathlon: saguão, Loja do Atleta, banco de dados e Whitney ([48-114])
+#! nomes dialogo tela=214
+[48] Olá. Oh, parece que é a sua primeira vez aqui. Boas-vindas à Loja do Atleta!|Você e os seus Pokémon têm se exercitado?|O suor voando! A respiração no mesmo ritmo! A amizade nascendo!|Nós apoiamos a sua vida de Pokéatleta. Os Pontos de Atleta que você ganha podem ser trocados aqui por prêmios.|Vou dizer de novo. Boas-vindas à Loja do Atleta!
+[49] Boas-vindas à Loja do Atleta!
+[50] Por hoje, já fechamos. Volte amanhã: teremos prêmios novinhos!
+[51] Agradeço a visita. Volte sempre.
+[52] O resultado no Pokéathlon... A prova da sua amizade com os Pokémon, por assim dizer, vale Pontos de Atleta.|Aqui você troca os pontos por vários prêmios.|Faça o máximo de pontos e volte aqui para escolher os seus!|Posso ajudar em mais alguma coisa?
+[53] Boas-vindas!|É aqui que fica o banco de dados do Pokéathlon.|Com o Cartão de Dados, você confere os seus recordes no monitor aqui ao lado.|Alguns são bonitos, e outros são... de dar vergonha!|Faça bom uso dele.|Quer comprar um Cartão de Dados com os recordes do Pokéathlon?
+[54] Boas-vindas!|Aqui vendemos o Cartão de Dados, com os recordes do Pokéathlon.|Quer comprar um Cartão de Dados?
+[55] Hihi! A verdade é que eu sei muito sobre você! Deixe-me ver...|
+[56] Você participou do Pokéathlon... {V51, 0, 0} vezes! Hihi!|
+[57] Você participou do Pokéathlon... Uau, mais de 100 vezes!|Bravo!|
+[58] Como acabei de mostrar, o banco de dados do Pokéathlon parece saber de tudo. Não dá curiosidade?|Troque os seus Pontos de Atleta por um Cartão de Dados e veja os seus recordes no monitor aqui ao lado.|Faça bom uso dele. Posso ajudar em mais alguma coisa?
+[59] Agradeço a visita. Volte sempre!
+[60] Olá, Pokéatleta {P}!|Está tentando bater os seus próprios recordes? Você pode conferi-los no monitor aqui ao lado.|Dê uma olhada de vez em quando!
+[61] Os Cartões de Dados acabaram. Mas não desanime.|Ainda vêm mais Cartões de Dados por aí! Vou garantir os seus. Volte mais tarde.
+[62] Os Cartões de Dados acabaram. Mas não desanime.|Ainda vêm mais Cartões por aí... Ou não!|Você já tem todos os Cartões de Dados! Que maravilha!|Você é Pokéatleta de verdade, {P}!|Continue batendo os seus próprios recordes!|Agradeço a visita!
+[63] Então são dez provas? ...Que Pokémon eu devo escolher?
+[64] O Pokéathlon tem cinco circuitos!|São eles: Velocidade, Força, Vigor, Salto e Técnica.|É preciso escolher bem os Pokémon para cada circuito.
+[65] Alguns Pokémon vão bem nas provas de Velocidade. Outros, não. Monte uma equipe em que um ajude o outro.
+[66] Seguindo em frente, você chega ao Museu dos Recordes dos Pokéatletas.|Um dia, vou ser Pokéatleta e ter um recorde lá!
+[67] Os pontos que você faz no Pokéathlon viram Pontos de Atleta, que podem ser trocados por prêmios.|Mesmo que a sua equipe chegue em último, os pontos contam!
+[68] “Barreira de Choque”|Muitas Barreiras esperam os seus Pokémon! Vá mais rápido e com mais precisão que os outros! Salte as Barreiras e chegue em primeiro!
+[69] “Pega-bandeira”|Há Bandeiras escondidas na praia. Dispute cada uma e volte com o máximo de Bandeiras que puder!
+[70] “Círculo de Empurrões”|Chegou a hora de mostrar a Força dos seus Pokémon! Empurre os outros e fique no Círculo!
+[71] “Quebra-bloco”|Uma montanha de Blocos espera os seus Pokémon! Use a Força deles e quebre tudo!
+[72] “Pegador de Disco”|Discos vêm voando até você. Salte e pegue-os no ar!|Não deixe que encurralem você. Pegue o máximo que puder!
+[73] “Salto de Lâmpada”|Nunca se sabe até onde vai o próximo pulo! Use o Salto e a Técnica dos seus Pokémon para pontuar!
+[74] “Corrida de Revezamento”|Corra até não aguentar mais! Três Pokémon unidos em busca da vitória!
+[75] “Fora do Ringue”|Investidas entre Pokémon! Passe do limite do seu Vigor e fique no Ringue!
+[76] “Lançamento de Neve”|Num campo gelado, milhões de bolas de Neve esperam!|Mire e lance! Acerte o momento e mostre a sua técnica!
+[77] “Lança-bola”|Ponha o coração em cada bola! Ataque! Defenda o seu Gol!|Mire nos outros Gols! De quem será a vitória?
+[78] Trabalhe com os seus Pokémon. Acredite neles e faça com que acreditem em você! Acredite no potencial deles. Deixe a amizade levar a equipe à vitória!|O Pokéathlon está sempre com você!
+[79] Recarregue as energias com amizade! Dê Suco de Bolota aos seus Pokémon!
+[80] Whitney: Oi, {P}! Veio para o Pokéathlon? Eu também!|Estou ansiosa desde que começou a obra. É pertinho da Cidade de Goldenrod, sabia?|
+[81] Hã?|Você ia participar do Pokéathlon vestindo isso?|Não se preparou nem um pouco, né?|Vejamos... O seu tamanho é M ou P? Está com mais cara de M...|OK! Vou buscar um uniforme que combine com você!|Quem vai participar do Pokéathlon tem que ir com estilo, não é?|Espere bem aí!|
+[82] Este é perfeito para você!|
+[83] {P} recebeu um uniforme!
+[84] Ficou perfeito. Agora que está tudo certo, eu vou...|Ah, não! Cadê os meus Pokémon?|Tenho que voltar. Até mais!|
+[85] A máquina de bebidas é para participantes! Dá até para usar os seus Pontos de Atleta.
+[86] Qual bebida você quer?
+[87] Clang!|Caiu uma lata de {V8, 0, 0}!|
+[88] Clang!|Que sorte! Caiu mais uma lata de {V8, 0, 0}!|
+[89] O dinheiro não é suficiente...
+[90] Os pontos não são suficientes...
+[91] Desistiu de comprar uma bebida.
+[92] Abrindo os Dados do Pokéathlon...|
+[93] Que dados você quer ver?
+[94] ~DADOS GERAIS {ALN_CENTER}
+[95] ~DADOS DAS PROVAS {ALN_CENTER}
+[96] ~DADOS DE AÇÕES {ALN_CENTER}
+[97] ~SAIR {ALN_CENTER}
+[98] Acessando......
+[99] Acessando............
+[100] Acessando..................
+[101] Agradecemos o acesso!
+[102] Boas-vindas à Loja do Museu!|
+[103] Uau, que olhar atento você tem! Posso contar o meu último sonho?
+[104] Hmmm... Acho que o meu olho para talentos já não é o mesmo...
+[105] Eu adorava as provas de Salto.|O meu recorde, no auge da carreira de Pokéatleta, foi de 998 saltos!|Só mais dois! Só faltavam mais dois!|Tive que parar por causa da idade... Será que você pode dar 1.000 saltos por mim?|
+[106] Bem, esse recorde pode dar tontura. Mas você ainda é jovem. Vai conseguir!|Vou ficar aqui, esperando.
+[107] Oh! Você! Que coisa maravilhosa! Você deu 1.000 saltos.|Fico muito feliz! É só uma lembrancinha, mas aceite, por favor.|
+[108] Agora sou fã do seu trabalho. A idade pesa, como você vê, mas vou torcer por você aconteça o que acontecer.
+[109] Quer saber? Finalmente passei das 500 investidas!|
+[110] Haha! Você vai bem, mas não tanto quanto eu. Será que existe um Pokéatleta melhor de investida do que eu? Ai, ai...
+[111] Quer saber? Passei das 1.000 investidas! Finalmente!|
+[112] Quer saber? Finalmente passei das 2.000 investidas! Aposto que ninguém bate este recorde tão fácil!|
+[113] ......! Não! Não pode ser! O seu recorde é maior que o meu?|Nãããão! ...Tudo bem. Você venceu.|Admito a derrota total. Aceite isto, por favor.|
+[114] Ufa! É estranho, mas estou me sentindo muito bem.|Lamento ter perdido, mas agora sei em que ponto estou.|Entendi que há muitos Pokéatletas melhores do que eu.|É aqui que volto a crescer! Continue assim!

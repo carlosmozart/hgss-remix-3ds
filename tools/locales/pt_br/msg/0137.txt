@@ -1,0 +1,152 @@
+# Domo Pokéathlon: lado de fora, Magnus e barraca do Suco de Bolota
+#! nomes dialogo tela=214
+
+[0] 563d852178
+Muahaha!\r
+
+[1] 18caa2e9c1
+Eu sinto!\rO brilho nos seus olhos!\nO brilho da amizade!\rVocê leva jeito. E {STRVAR_1 0, 1, 0} é um\nPokémon e tanto!\rJá dá para participar do Pokéathlon,\nfera!\rE o principal: a sua união com os\nPokémon e a confiança neles me fazem\facreditar num potencial infinito!\rMuito bem. Venha comigo!\r
+
+[2] 75aa3513f0
+O que achou? Este é o Domo Pokéathlon!\r
+
+[3] de1a21597c
+O Pokéathlon é um festival esportivo\npara Treinadores e Pokémon!\rDentro do Domo, vários desafios\nesperam Treinadores e Pokémon para\fpôr a amizade à prova.\fQue tal experimentar?\r
+
+[4] 4f1f49b31d
+Você é incrível, fera!\nQue bela surpresa!\rVer um Pokéatleta com tanto potencial\né uma alegria! Que bom que trouxe o\fPokéathlon para Johto.\r…Meu nome é Magnus. Ainda vamos nos\nver, fera.\rMagnus: Até mais, jovem Pokéatleta!\r
+
+[5] 2d28ecdb43
+Eu sinto!\rO brilho nos seus olhos!\nO brilho da amizade!\rJá dá para participar do Pokéathlon,\nfera!\rE o principal: a sua confiança e a sua\nparceria com os Pokémon me fazem\facreditar que tudo é possível!\rMuito bem. Venha comigo, fera!\r
+
+[6] 8f1b0337ea
+Hmmm…\r
+
+[7] a1fd91d6e3
+Correr, pular e…\nSão tantas provas para os Pokémon!\fQual delas eu devo tentar?
+
+[8] 6eb16e429c
+ODDISH: Odd! Odd!
+
+[9] 2f76056143
+Pokémon não são só batalhas!
+
+[10] c4a027060d
+MEOWTH: Miaaau!
+
+[11] a10224fa16
+Ele não é bom de batalha… mas nenhum\nPokémon ganha dele na corrida, graças\fà nossa caminhada de toda manhã!
+
+[12] de56faaff6
+Uf, uf! Treinar todo dia é o caminho\ncerto para a glória!\rDar 1.000 arrancadas! Essa é a minha\nmeta por enquanto.\r
+
+[13] 6abe2445f2
+Qual é a sua meta? Ter uma meta deixa a\nvida mais gostosa.
+
+[14] fee138d402
+………… Oh, você já deu 1.000 arrancadas?\rEu achava que era quase impossível, mas\nvocê me deu coragem.\rValeu! Aceite isto, por favor!\r
+
+[15] 3997d808c2
+Virei seu fã! Por você, eu correria\naté o fim do mundo! Pode contar com a\fminha torcida!
+
+[16] 1a41d105c8
+PIDGEY: Pru, pru!
+
+[17] f630d87c7f
+Já ouviu falar do Suco de Bolota?\rCom comida e bebida, os Pokémon podem\nmelhorar o Desempenho deles.\rO Suco de Bolota é uma bebida criada\nem pesquisas de nutrição para melhorar\fo Desempenho.\rDê o suco ao seu Pokémon antes de uma\nprova do Pokéathlon, e ele vai mostrar\ftodo o potencial que tem!
+
+[18] 5143f374d9
+SLOWBRO: Uíque!
+
+[19] 85fe270518
+Cada Pokémon tem um jeito só dele.\rUm verdadeiro Pokéatleta sabe disso e\nfaz surgir o verdadeiro Desempenho dos\fseus Pokémon!
+
+[20] f1e69a076d
+MACHOP: Matchau!
+
+[21] c7bd426fba
+Oh! Hoje eles estão ótimos!\rOntem não estavam muito bem, mas hoje\na vitória é nossa!
+
+[22] 8000803565
+SLOWPOKE: Muaaah!
+
+[23] 70e02e73ba
+FARFETCH’D: Terêê!
+
+[24] 0768f77168
+PSYDUCK: Quaaack!
+
+[25] 92b21090d3
+Energia para beber! Boas-vindas à\nbarraca do Suco de Bolota!\rVocê já dá Suco de Bolota para os\nseus Pokémon? Quer que eu explique\fcomo funciona?{YESNO 0}
+
+[26] 9a16be8380
+Energia para beber! Boas-vindas à\nbarraca do Suco de Bolota!\rHã? Que cara de dúvida é essa?\nVocê não conhece o Suco de Bolota?\fEntão tome, leve isto!\r
+
+[27] 4185f4b6fa
+{STRVAR_1 3, 0, 0} recebeu o Liquidificador\nde Bolotas!
+
+[28] 17a0a198b6
+Você guardou o Liquidificador na\nCaixa Bolotas.\r
+
+[29] 3d82f9fadf
+Com o Liquidificador de Bolotas, você\nfaz Suco de Bolota para os seus\fPokémon mostrarem todo o potencial!\rÉ muito fácil! É só pôr Bolotas no\nLiquidificador. Ponha quantas couberem!\rQuanto mais, melhor!\nDepois, é só andar!\rPode até correr, se quiser… 98… 99…\n100 passos!\rPronto! Aí é só abrir e dar para o seu\nPokémon, ou beber também.\rAqui você também compra Suco de\nBolota. Que tal experimentar para ver\fcomo é?\rMais alguma pergunta?{YESNO 0}
+
+[30] fb919f83f5
+O Suco de Bolota melhora o Desempenho\ndo Pokémon! Todo Pokémon tem pontos\ffortes e fracos.\rMas não há com que se preocupar.\nCom o Suco de Bolota, dá para levar o\fDesempenho ao máximo!\rVocê vai precisar!\rMais alguma pergunta?{YESNO 0}
+
+[31] 5c6d30f528
+Escolha um dos três Liquidificadores.\rO rótulo diz que tipo de suco é. Cada\nsuco tem um efeito diferente.\rUse o que combina com a prova de que\nvocê vai participar. É assim que se faz\fum grande Pokéatleta.\rMas não esqueça! Se o Desempenho do\nseu Pokémon já está no máximo, não dá\fpara aumentar mais.\rConfira o Desempenho do Pokémon antes\nde dar o Suco de Bolota.\rMais alguma pergunta?{YESNO 0}
+
+[32] 04683dc7d9
+Recarregue as energias com amizade!\nConheça o Suco de Bolota! Escolha um\fda prateleira!
+
+[33] 9438c01047
+Você tem bom gosto! {STRVAR_1 8, 1, 0}\nde {STRVAR_1 3, 0, 0}! Só ${STRVAR_1 53, 2, 0}!\fUma pechincha!{YESNO 0}
+
+[34] d2428a1191
+Agradeço a compra! Para qual Pokémon\nvocê quer dar?\r
+
+[35] 90bb515049
+Recarregue as energias com amizade!\nVolte quando quiser mais!\r
+
+[36] 0520ec80b1
+Que pena! Volte quando quiser vencer!\r
+
+[37] 4edc1cfa21
+Oh, o seu dinheiro não é suficiente!\r
+
+[38] 5b20bbf166
+{STRVAR_1 8, 1, 0} de {STRVAR_1 3, 0, 0}!\nSó ${STRVAR_1 53, 2, 0}! Uma pechincha!{YESNO 0}
+
+[39] 4c44c69be4
+Oi! O que vai querer?\r
+
+[40] f0d3e01ab0
+O sabor é {STRVAR_1 52, 3, 0}! A suavidade é {STRVAR_1 52, 4, 0}!\r
+
+[41] f96077f22e
+Comentário de quem fez\nAlguém, em algum lugar, preparou isto!\fO misterioso {STRVAR_1 8, 1, 0}!\rPode aumentar. Pode diminuir.\nQue a sorte acompanhe este suco!\r
+
+[42] 25345f22bf
+Comentário de quem fez\nPouca gente conhece!\r{STRVAR_1 8, 1, 0} de {STRVAR_1 3, 0, 0}, novo\ntalento do Pokéathlon!\rO caminho até a perfeição é longo!\nMas há quem não resista! É o brilho\fdo {STRVAR_1 8, 1, 0}!\r
+
+[43] ab8bad24f9
+Comentário de quem fez\nVocê já sabe de quem é!\rFoi com este {STRVAR_1 8, 1, 0} que certo\nPokéatleta chegou aonde chegou! Prove\fquando faltar pique!\r
+
+[44] 210099eb07
+Comentário de quem fez\nNão conhece? Ninguém quer ouvir isso!\rEstá na hora de provar o {STRVAR_1 8, 1, 0}\nde {STRVAR_1 3, 0, 0}, a marca de uma\fnova era!\r
+
+[45] 01320698bd
+Comentário de quem fez\n{STRVAR_1 8, 1, 0}, a criação daquele\fPokéatleta tão popular!\rTalvez você nunca aperte a mão do\nídolo, mas pode beber o mesmo suco!\rUm suco obrigatório para\ntodo Pokéatleta!\r
+
+[46] af0daf84f6
+Comentário de quem fez\n{STRVAR_1 8, 1, 0}! A criação daquele\fPokéatleta de elite!\rTalvez nunca mais apareça outro.\nSe você não vencer hoje, vai\fvencer quando?\rPara quem quer vencer hoje, eis o suco\nda vitória!\r
+
+[47] 5e487ca385
+Comentário de quem fez\n{STRVAR_1 8, 1, 0} do Pokéatleta lendário!\rEste suco cresceu lado a lado\ncom {STRVAR_1 3, 0, 0}!\rBeba, e o caminho da vitória aparece!\nCom ele, você vira lenda!\r
+
+[48] 6f02bf06bb
+Melhora o Desempenho do seu Pokémon!\rCom o Suco de Bolota, ele brilha\ncomo nunca!
+
+[49] 0aa147adaa
+Domo Pokéathlon\nO Lugar dos Verdadeiros Pokéatletas!

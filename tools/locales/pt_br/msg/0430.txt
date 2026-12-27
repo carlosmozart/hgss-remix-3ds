@@ -1,0 +1,179 @@
+# Arrumação de Objetos. Nomes [14-37] até 112 px na fonte 4; descrições até 224 px em 3 linhas
+#! nomes dialogo tela=222
+
+[0] da7f8c985f
+Colocar? {STRVAR_1 8, 0, 0}
+
+[1] f2b2f2703f
+{STRVAR_1 8, 0, 0}: objeto colocado.
+
+[2] 84b2dd066e
+Você ainda pode colocar mais {STRVAR_1 51, 0, 0}.
+
+[3] f717bb2471
+Não dá para colocar mais.
+
+[4] 7b5ec70683
+Não há mais lugares livres.
+
+[5] 72f3363ebc
+Não dá para colocar em terra.
+
+[6] 817a8eba7a
+Não dá para colocar na beira da água.
+
+[7] f717bb2471
+Não dá para colocar mais.
+
+[8] 24f096b221
+Voltar
+
+[12] c94a4db921
+{STRVAR_1 50, 0, 0}/{STRVAR_1 50, 1, 0}
+
+[13] 121273a80a
+{STRVAR_1 8, 0, 0}
+
+[14] 35d82e02fa
+Moita
+
+[15] 9a94227fac
+Flor Vermelha
+
+[16] 10d649860b
+Flor Branca
+
+[17] 99f5ff6378
+Árvore
+
+[18] 8d274746c8
+Toco
+
+[19] f578227926
+Galhos
+
+[20] 5f56236c26
+Pedra Pequena
+
+[21] 9b37bf622a
+Pedra Grande
+
+[22] 9f229595c2
+Pedra com Musgo
+
+[23] a254504fa7
+Poça
+
+[24] a187c32851
+Fonte
+
+[25] b8f0a939ae
+Bebedouro
+
+[26] 931fa888a4
+Banco
+
+[27] 6e804ef96a
+Cerca Curta 1
+
+[28] fa3c295221
+Cerca Curta 2
+
+[29] 249ce2ba56
+Cerca Longa 1
+
+[30] e8a8ca1bae
+Cerca Longa 2
+
+[31] fd1b577bf2
+Letreiro
+
+[32] a7ee734763
+Sua Estátua
+
+[33] 621a5efa2c
+Sua Bandeira
+
+[34] c7f9c98dd8
+Poste de Luz
+
+[35] e07a40b8d2
+Placa (direita)
+
+[36] 50d1273f05
+Placa (esquerda)
+
+[37] cd11200829
+Lixeira
+
+[38] d10228c05b dialogo=0
+Um tufo de mato bem cheio.\nOs Pokémon das planícies parecem\ngostar dele.
+
+[39] ebc1dfd56b dialogo=0
+Uma flor de cor bem viva.\nOs Pokémon das planícies parecem\ngostar dela.
+
+[40] 2927a6172f dialogo=0
+Uma flor de cor bem delicada.\nOs Pokémon das planícies parecem\ngostar dela.
+
+[41] a3089cbe36 dialogo=0
+Uma árvore um pouco baixa.\nOs Pokémon da floresta parecem\ngostar dela.
+
+[42] a65af11807 dialogo=0
+O que sobrou de uma árvore cortada.\nOs Pokémon da floresta parecem\ngostar dele.
+
+[43] 8335af7848 dialogo=0
+Uma pilha de galhos quebrados.\nOs Pokémon da floresta parecem\ngostar dela.
+
+[44] 5308e554b6 dialogo=0
+Uma pedra redonda e pequena.\nOs Pokémon das áreas rochosas\nparecem gostar dela.
+
+[45] b7b308d5bb dialogo=0
+Uma pedra grande e pontuda.\nOs Pokémon das áreas rochosas\nparecem gostar dela.
+
+[46] f6412a5e1f dialogo=0
+Uma pedra coberta de musgo.\nOs Pokémon das áreas rochosas\nparecem gostar dela.
+
+[47] 062caa3195 dialogo=0
+Água acumulada no chão.\nOs Pokémon da beira da água parecem\ngostar dela.
+
+[48] 62b0dfa277 dialogo=0
+É colocada enquanto você usa Surfar.\nOs Pokémon da beira da água parecem\ngostar dela.
+
+[49] 3e31ccb964 dialogo=0
+Água fresca e gostosa para beber.\nOs Pokémon da beira da água parecem\ngostar dele.
+
+[50] bfa518c307
+Um banco comprido e estreito.\nÉ do tipo que existe em qualquer praça.
+
+[51] 82d780c980 dialogo=0
+Uma cerca curta, na horizontal.\nCom algumas delas, dá para cercar um\nlago ou um canteiro.
+
+[52] e1ee24e963 dialogo=0
+Uma cerca curta, na vertical.\nCom algumas delas, dá para cercar um\nlago ou um canteiro.
+
+[53] a3bbe83f48 dialogo=0
+Uma cerca longa, na horizontal.\nCom algumas delas, dá para cercar um\nlago ou um canteiro.
+
+[54] c55e75c9d9 dialogo=0
+Uma cerca longa, na vertical.\nCom algumas delas, dá para cercar um\nlago ou um canteiro.
+
+[55] ce6f1f6b1c
+Um letreiro de madeira.\nÉ preso numa estaca fincada no chão.
+
+[56] faea30a8b9 dialogo=0
+Uma estátua de pedra com a sua imagem.\nCom ela por perto, dá até para sentir\nque você é uma lenda.
+
+[57] fc313265e1 dialogo=0
+A sua bandeira, desenhada por você.\nCom ela por perto, dá até para sentir\nque esta terra é sua.
+
+[58] b772e57e30 dialogo=0
+Uma luz elétrica que ilumina a Área.\nNo escuro, várias delas podem formar\num lindo caminho de luz.
+
+[59] f8a4d7a49d dialogo=0
+Uma placa que aponta para a direita.\nQuem a vê fica com vontade de ir até lá\ndescobrir o que ela indica.
+
+[60] 7a0b65829f dialogo=0
+Uma placa que aponta para a esquerda.\nQuem a vê fica com vontade de ir até lá\ndescobrir o que ela indica.
+
+[61] b36cddba35 dialogo=0
+Uma lixeira para jogar o lixo fora.\nSe tiver lixo, use a lixeira ou leve-o\ncom você.
