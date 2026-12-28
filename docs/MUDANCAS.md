@@ -269,6 +269,13 @@ Pedido em 27/12/2026:
 O Guru da Pesca, no Lago da Fúria, mostra o tamanho em centímetros quando o jogo está em português.
 A conta e o recorde salvo não mudam (`port/ajustes/9595_remix_magikarp.py`).
 
+## Fala Fácil em ordem alfabética
+
+Pedido em 28/12/2026: as listas por grupo e por letra seguem a ordem do português, sem contar
+acentos. GOLPE vai de A a L e GOLPE 2, de M a Z, pelos nomes em português. Na lista por letra,
+palavras de texto igual aparecem uma vez só. Quando o jogo está em inglês, a ordem é a original.
+Saves e trocas não mudam (`port/ajustes/9599_remix_fala_facil.py`).
+
 ## Pedras de evolução em Goldenrod
 
 Pedido em 27/12/2026: vender as pedras em Goldenrod, liberadas conforme o número de

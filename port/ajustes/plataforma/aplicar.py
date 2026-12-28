@@ -221,7 +221,7 @@ s = s.replace(ALVO, INI + r'''def remix_troca(funcao, velho, novo):
     # o pre-processador do C troca tabulacoes por espacos em alguns arquivos
     corpo = '\n'.join('\t' + ' '.join(l.split()) if l[:1].isspace() else l for l in bodies[funcao].split('\n'))
     if corpo.count(velho) != 1:
-        raise SystemExit('remix: trecho da IA nao encontrado em ' + funcao + ': ' + velho)
+        raise SystemExit('remix: trecho nao encontrado em ' + funcao + ': ' + velho)
     bodies[funcao] = corpo.replace(velho, novo)
 
 
@@ -240,12 +240,14 @@ for funcao, nome in (('ov18_021EFD00', 'AlturaTexto'), ('ov18_021EFDB4', 'PesoTe
     remix_troca(funcao, '\tpush {r3, r4, r5, r6, r7, lr}\n', '\tpush {r3, r4, r5, r6, r7, lr}\n\tadd r4, r0, #0\n\tadd r5, r1, #0\n\tadd r6, r2, #0\n'
                 '\tbl RemixDex' + nome + '\n\tcmp r0, #0\n\tbeq _Remix' + nome + '\n\tpop {r3, r4, r5, r6, r7, pc}\n_Remix' + nome + ':\n'
                 '\tadd r0, r4, #0\n\tadd r1, r5, #0\n\tadd r2, r6, #0\n')
+# Fala Facil: as listas do menu sao refeitas na ordem portuguesa (RemixFalaFacil, gancho 9599).
+remix_troca('sub_02091880', '\tbl sub_02091B44\n\tadd r0, r4, #0\n', '\tbl sub_02091B44\n\tadd r0, r4, #0\n\tbl RemixFalaFacil\n\tadd r0, r4, #0\n')
 ''' + FIM + ALVO)
 if (tradutor / 'port.py').read_text() != s:
     (tradutor / 'port.py').write_text(s)
     print('base limpa: alterado port.py do tradutor')
 args = json.loads((tradutor / 'arg-overrides.json').read_text())
-novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
+novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, 'RemixFalaFacil': 1, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
 if novos != args:
     (tradutor / 'arg-overrides.json').write_text(json.dumps(novos, indent=1) + '\n')
 

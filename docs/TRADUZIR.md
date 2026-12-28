@@ -64,6 +64,14 @@ Traduzir não exige compilar o jogo. O jogo lê os textos de um arquivo no cart�
 A lista completa dos sinais está no começo de `tools/montar_dialogos.py`. Nomes de golpes,
 itens, menus e Pokédex não têm arquivo em `dialogos/`: mude direto em `tools/locales/pt_br/msg/`.
 
+A Fala Fácil tem a ordem alfabética no código do jogo. Se mudar um nome de golpe (`0751`), tipo
+(`0735`), Habilidade (`0721`) ou palavra (`0285` a `0291`), refaça a ordem; ela só aparece depois
+de compilar de novo:
+
+```powershell
+python tools/ordem_fala_facil.py
+```
+
 ## Ver no jogo
 
 ```powershell
@@ -94,7 +102,7 @@ git pull
 Ao terminar:
 
 ```powershell
-git add tools/locales docs
+git add tools/locales docs port/ajustes
 ```
 
 ```powershell

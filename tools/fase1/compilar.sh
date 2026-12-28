@@ -77,6 +77,10 @@ compilar() {
   echo "ROM conferida."
   baixar "$PORT" "$PORT_URL" "$PORT_COMMIT"
   baixar "$BUILDER" "$BUILDER_URL" "$BUILDER_COMMIT"
+  # A ordem da Fala Facil fica no codigo; se os textos mudaram, e preciso refaze-la antes.
+  if [ -f "$AJUSTES/../../charmap.txt" ]; then
+    python3 "$AJUSTES/../../tools/ordem_fala_facil.py" --check || erro "ordem da Fala Facil desatualizada."
+  fi
   # Os ajustes entram pelo mesmo mecanismo dos do port, depois dos dele (numeros 95xx).
   (cd "$PORT" && bash scripts/bootstrap.sh)
   local ganchos="$PORT/pspoke/scripts/ss3ds_hooks.d"

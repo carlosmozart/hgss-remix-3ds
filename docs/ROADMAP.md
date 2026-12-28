@@ -338,8 +338,10 @@ Pokédex estão conferidas no console.
 - [ ] Condições, tipos e atributos com as abreviações do glossário.
 - [ ] Fala Fácil:
   - [x] As 389 palavras (`msg_0285` a `0291`), em 28/12/2026; 246 vieram do emerald3ds.
-  - [ ] Refazer a ordem alfabética das listas, que ainda é a do inglês. Conferir antes, no
-        código, que o save e as trocas guardam as palavras como números.
+  - [x] Ordem alfabética portuguesa nas listas por grupo e por letra, em 28/12/2026 (ajuste
+        `9599`, gerado por `tools/ordem_fala_facil.py`). As palavras são guardadas como
+        números, então saves e trocas não mudam. Testado no computador, fora do jogo.
+  - [ ] Compilar o jogo com o ajuste `9599`.
   - [x] A tela de escolha (`msg_0282` a `0284`) e as 100 frases que usam as palavras (`0292` a
         `0296`), em 28/12/2026.
   - [ ] Ver em jogo, com palavras longas nas frases.
