@@ -1,0 +1,104 @@
+# Ruínas Sinjoh: o Palco Mystri e a escolha de DIALGA, PALKIA ou GIRATINA.
+#! nomes dialogo
+
+[0] de9f0d0c7f
+Cynthia: Este é o {COLOR 1}Palco Mystri{COLOR 0}. O palco\nmítico erguido em respeito a ARCEUS.\rDizem que as pessoas celebravam o seu\npoder magnífico com música e dança.\rEm Johto, há quem mantenha essa\ntradição até hoje.\r
+
+[1] 1ab2adc581
+Cynthia: Este é o {COLOR 1}Palco Mystri{COLOR 0}. O palco\nmítico erguido em respeito a ARCEUS.\rDizem que as pessoas celebravam o seu\npoder magnífico com música e dança.\rEm Johto, há quem mantenha essa\ntradição até hoje.
+
+[2] ddf04d3381
+Cynthia: No {COLOR 1}Palco Mystri{COLOR 0}, só pode subir\num único ARCEUS e mais ninguém…\rSe quiser subir, você precisa deixar os\nseus outros Pokémon em uma Caixa do\fPC, na cabana.
+
+[3] c18b1d3f8d
+Cynthia: Traga o seu ARCEUS.\rQualquer outro Pokémon pode ser\narremessado pelo forte poder que\fresta nas ruínas.\r
+
+[4] fb7876e99d
+Cynthia: É aqui que alguém diria: “Enfim,\no astro da peça sobe ao {COLOR 1}Palco Mystri{COLOR 0}.”\rTalvez todo o meu estudo das ruínas e\nda mitologia Pokémon de Sinnoh tenha\fservido para trazer você a este\fpalco hoje…\r
+
+[5] 4629037ed1
+Cynthia: No {COLOR 1}Palco Mystri{COLOR 0} estão\nretratados os Pokémon que deram forma\fa este mundo.\rO círculo do meio é ARCEUS, a origem\nde tudo…\r
+
+[6] 931fb9a0dd
+Cynthia: Segundo um documento antigo,\no tempo, o espaço e a antimatéria,\fque juntos chamamos de mundo, nascem\fquando ARCEUS pisa no {COLOR 1}Palco Mystri{COLOR 0}.\r
+
+[7] 5064738aff
+Cynthia: Este é o desenho que\nrepresenta PALKIA, que domina o espaço\fe as dimensões…\r
+
+[8] 6b166b66b1
+Cynthia: Este é o desenho que\nrepresenta DIALGA, que guarda\fo tempo…\r
+
+[9] 42fef1339c
+Cynthia: Este é o desenho que\nrepresenta GIRATINA, que reina no\fmundo do lado oposto ao nosso, o mundo\fda antimatéria…\r
+
+[10] 385e59f202
+Cynthia: ARCEUS reconheceu o\nseu valor.\rDizem que ARCEUS, que deu forma ao\nmundo, vai revelar um vislumbre do seu\fverdadeiro poder.\rO poder de, talvez, fazer a vida surgir\ndo nada…\r
+
+[11] dc477ceeaa
+Cynthia: Parece que alguma coisa vai\nacontecer quando você escolher um\fdos círculos…\rÉ melhor se preparar bem.
+
+[12] 467f3698bc
+Cynthia: Quando estiver tudo pronto,\nescolha um círculo e fique no meio dele.
+
+[13] 78b22ac5c9
+Cynthia: Então você escolhe DIALGA,\nque guarda o tempo?{YESNO 0}
+
+[14] 06dc060100
+Cynthia: Então você escolhe PALKIA,\nque domina o espaço e as dimensões?{YESNO 0}
+
+[15] fc0eff65aa
+Cynthia: Então você escolhe\nGIRATINA, que reina no Mundo\fda Distorção?{YESNO 0}
+
+[16] 8fa90b73f5
+Cynthia: Essa esfera brilhante… Será\nque é… um Ovo?\rSerá que acabamos de ver o instante em\nque um Ovo veio a este mundo?\fUm instante que ninguém nunca viu?\r
+
+[17] d80979ff82
+Cynthia: Um Ovo é o berço de todos os\nseres. De certo modo, este planeta\ftambém é um Ovo…\rA vida que sai de um Ovo um dia chega ao\nfim… para começar de novo…\rTalvez seja isso que ARCEUS queria\nnos mostrar.\r\n
+
+[18] 954ea7acd4
+Cynthia: O que foi isso…?\r
+
+[19] 92c8346589
+Cynthia: Parece que aquele forte poder\nnos cerca de novo…!\r
+
+[20] 8ceb4f43f8
+Cynthia: Claro… ARCEUS!\rEntão a fonte do poder que eu senti\nera ARCEUS!\r
+
+[21] 98998b06d5
+Cynthia: O que hoje são as {COLOR 1}Ruínas\nSinjoh{COLOR 0} foi construído pelo povo de\fSinnoh em honra a ARCEUS…\rÉ um templo cercado de gelo que espera\npor ARCEUS há centenas de anos…\r
+
+[22] d3a8141987
+Cynthia: Este é o {COLOR 1}Palco Mystri{COLOR 0}.\rEle foi feito para revelar o poder que\nARCEUS possui.\r
+
+[23] 7005fbbd33
+Cynthia: Na mitologia, ARCEUS é descrito\ncomo a origem de tudo e a fonte de\ftodos os seres.\rDizem que o poder de ARCEUS se liberta\nno {COLOR 1}Palco Mystri{COLOR 0}!\r
+
+[24] 58db5007dd
+Cynthia: As {COLOR 1}Ruínas Sinjoh{COLOR 0} são o que\nresta de um templo erguido em respeito\fa ARCEUS.
+
+[25] b575cbf9ab
+O misterioso objeto redondo tomou a\nforma de um Pokémon!\r
+
+[26] 0280f750a3
+{STRVAR_1 3, 0, 0} conseguiu {STRVAR_1 0, 1, 0}!
+
+[27] bb52365827
+Quer escolher DIALGA?{YESNO 0}
+
+[28] 94274770ad
+Quer escolher PALKIA?{YESNO 0}
+
+[29] ca7a01732b
+Quer escolher GIRATINA?{YESNO 0}
+
+[30] ead766a3a9
+Este lugar não parece reagir…
+
+[31] 6e7d5e68a9
+Parece que só um único ARCEUS pode\nficar aqui…
+
+[32] 47bea34410
+Quer dar um apelido a {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[33] fb4d7facc0
+Parece que não reage mais a\neste ARCEUS…

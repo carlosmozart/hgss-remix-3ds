@@ -1,0 +1,5 @@
+# Tela de título.
+#! nomes dialogo tela=110
+
+[0] 81172e463a
+{ALN_CENTER}TOQUE PARA COMEÇAR

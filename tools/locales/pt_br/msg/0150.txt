@@ -1,0 +1,11 @@
+# Torre Enterrada: RAYQUAZA.
+#! nomes dialogo
+
+[0] 553c417d7f
+RAYQUAZA: Kiyuryursheeah!\r
+
+[1] d5dab6d53b
+RAYQUAZA desapareceu…
+
+[2] d3c33698a6
+RAYQUAZA: Kiyuryursheeah!

@@ -1,0 +1,16 @@
+# Balcão das Raspadinhas.
+#! nomes dialogo tela=88
+[0] Boas-vindas!|Quer Raspadinhas? São três por {V50, 0, 0} PB.
+[1] Quer comprar Raspadinhas?
+[2] ~RASPAR
+[3] ~INFORMAÇÕES
+[4] ~CANCELAR
+[5] Volte sempre.
+[6] Você pode comprar três Raspadinhas por {V50, 0, 0} PB.|Em cada Raspadinha há figuras de Pokémon escondidas.|Você pode raspar cada cartão três vezes.|Se a mesma figura aparecer três vezes, você ganha um prêmio, como uma Fruta!
+[7] São {V50, 2, 0} PB por três Raspadinhas. Pode ser?
+[10] Certo, escolha três Raspadinhas.
+[11] Parabéns!|Raspadinhas premiadas: {V50, 0, 0}!
+[12] Que pena! Não há mais espaço para {V8, 0, 0}!
+[13] Você recebeu {V50, 1, 0} {V8, 0, 0}!
+[14] Lamento, mas você não tem PB suficientes. Volte sempre.
+[15] Boas-vindas! Quer Raspadinhas?|Você pode comprar três Raspadinhas por {V50, 0, 0} PB.|Em cada Raspadinha há figuras de Pokémon escondidas.|Você pode raspar cada cartão três vezes.|Se a mesma figura aparecer três vezes, você ganha um prêmio, como uma Fruta.|Além disso, a figura do DITTO pode se transformar em qualquer outro Pokémon.|Boa sorte para combinar as figuras!

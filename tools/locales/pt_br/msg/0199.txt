@@ -1,0 +1,32 @@
+# Receber e achar itens.
+#! nomes dialogo
+
+[0] 3f878cf60b
+{STRVAR_1 3, 0, 0} conseguiu {STRVAR_1 8, 1, 0}!
+
+[1] 7a7c57df75
+A Bolsa está cheia…
+
+[2] 80f6cba542
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0} no\nbolso {STRVAR_1 8, 2, 0}!
+
+[3] 8437a5f9d6
+{STRVAR_1 3, 0, 0} achou {STRVAR_1 8, 1, 0}!
+
+[4] 8f618b41fa
+Você conseguiu {STRVAR_1 8, 0, 0}!\rQue pena! A Bolsa está cheia…
+
+[5] db3bb13211
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0}\nna Bolsa.
+
+[6] 003b28ee50
+{STRVAR_1 3, 0, 0} achou {STRVAR_1 8, 1, 0}\n{STRVAR_1 6, 2, 0}!
+
+[7] ac1c42a877
+{STRVAR_1 3, 0, 0} conseguiu {COLOR 2}{STRVAR_1 8, 1, 0}{COLOR 0}!
+
+[8] 78b408ca57
+{STRVAR_1 3, 0, 0} conseguiu {COLOR 1}{STRVAR_1 8, 1, 0}{COLOR 0}!
+
+[9] a38c165af2
+{STRVAR_1 3, 0, 0} guardou {STRVAR_1 8, 1, 0} no\nbolso {COLOR 2}{STRVAR_1 31, 2, 0}{COLOR 0}.

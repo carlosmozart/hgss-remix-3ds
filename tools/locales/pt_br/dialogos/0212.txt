@@ -1,0 +1,3 @@
+# Despedida na Praça.
+#! nomes dialogo
+[0] Divirta-se!

@@ -1,0 +1,20 @@
+# Quebra-cabeças das Ruínas de Alph.
+#! nomes dialogo tela=162
+
+[0] 1a2285d888
+Sair
+
+[1] c7b6500a7a dialogo=0 largura=162
+Este Pokémon se esconde no\nfundo do mar e vigia a costa\ncom os olhos das costas.
+
+[2] b5da653fd3 dialogo=0 largura=162
+Este Pokémon não conhecia o\nmedo e voava livre pelos céus\nhá muito tempo.
+
+[3] 5fae1a65fe dialogo=0 largura=162
+Um Pokémon de dez pernas\nque nada no fundo do mar e\ncome plâncton.
+
+[4] 788396914d dialogo=0 largura=162
+Diz a lenda que este Pokémon\nde penas de sete cores cruza\nos céus.
+
+[5] 19a74c0c0a
+Quer mesmo sair?

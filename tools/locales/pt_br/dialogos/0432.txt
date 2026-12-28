@@ -1,0 +1,8 @@
+# Raspadinhas da Fronteira de Batalha.
+#! nomes dialogo tela=62
+[4] ~PRÓXIMA
+[5] ~PARAR
+[6] Quer parar de raspar este cartão?
+[9] Comece o cartão nº {V50, 0, 0}!
+[11] Que pena!
+[12] Escolha o cartão nº {V50, 0, 0}.

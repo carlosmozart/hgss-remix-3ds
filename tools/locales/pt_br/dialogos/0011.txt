@@ -1,0 +1,20 @@
+# Cápsulas de Bola e Selos.
+#! nomes dialogo tela=52
+[0] ~EDITAR
+[1] ~SAIR
+[2] ~PÔR
+[3] ~TIRAR
+[4] ~TROCAR
+[5] ~OK
+[6] ~VOLTAR
+[7] Escolha uma Cápsula.
+[8] O que você quer fazer?
+[9] A Cápsula foi retirada.
+[10] Trocar com qual Cápsula?
+[11] As Cápsulas trocaram de lugar.
+[12] A Cápsula ficou pronta.
+[13] Confirmando...
+[14] Sair sem mudar o visual da Cápsula?
+[15] Não há mais espaço!
+[16] Não há mais Selos.
+[17] ~Sair

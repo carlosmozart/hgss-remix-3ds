@@ -1,0 +1,6 @@
+# O Ovo chocando.
+#! nomes dialogo tela=24
+[0] O Ovo chocou! É {V0, 0, 0}!
+[1] Quer dar um apelido para o recém-nascido {V0, 0, 0}?
+[2] ~Sim
+[3] ~Não

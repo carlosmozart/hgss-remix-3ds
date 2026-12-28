@@ -1,0 +1,23 @@
+# CHATOT aprende uma fala pelo microfone.
+#! nomes dialogo
+
+[0] 4723a0afb2
+Ele vai esquecer a fala que sabe\nagora. Tudo bem?{YESNO 0}
+
+[1] 1631cfe543
+Aperte o botão “Próximo” e fale\nno microfone.\r
+
+[2] 1aa6dcd925
+{STRVAR_1 1, 0, 0} aprendeu uma fala nova!\r
+
+[3] c09dc14ca0
+{STRVAR_1 1, 0, 0} não conseguiu aprender a\nfala nova.\r
+
+[4] fc90e88d8d
+Quer tentar de novo?{YESNO 0}
+
+[5] 16cb6332e1
+Ele parece distraído e não consegue\nse concentrar…
+
+[8] 82a92b6f9b
+Preparando o microfone…

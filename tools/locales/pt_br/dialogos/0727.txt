@@ -1,0 +1,20 @@
+# Cartão de Treinador.
+#! nomes dialogo tela=120
+[0] ~Nº ID
+[1] ~NOME
+[2] ~SALDO
+[4] ~PONTOS
+[5] ~TEMPO
+[6] ~INÍCIO DA JORNADA
+[7] ~1º HALL DA FAMA
+[8] ~CONEXÕES
+[9] ~BATALHAS
+[10] ~TROCAS
+[14] ~Voltar
+[15] ~Toque para virar.
+[16] ~Assinar
+[17] Quer assinar o seu Cartão?
+[18] A sua assinatura atual será apagada. Tudo bem?
+[22] ~{V51, 4, 0} {STRVAR_34 16, 3, 0} 20{V51, 2, 0}
+[23] ~V
+[24] ~D

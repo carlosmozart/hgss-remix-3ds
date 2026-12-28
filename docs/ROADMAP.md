@@ -357,15 +357,19 @@ dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
       Dragon's Den (D44).
 - [x] **5. Liga:** R26, R27, Tohjo Falls (D45), Victory Road (D43) e Indigo
       Plateau (T10), com o Hall da Fama, o portão da Liga (R22) e a cena do CELEBI
-      com Giovanni. Falta: a rolagem dos créditos.
+      com Giovanni. Créditos (`msg_0440`) com os títulos traduzidos.
 - [x] **6. Kanto:** S.S. Aqua (P01), T01 a T09, T11, R01 a R25, R28, D01, D02,
       D10, D11, D46, rotas de água W19 a W21 e Mt. Silver (T31, D41).
       Com os treinadores e os menus de elevador, Cacos, bebidas e Fósseis.
 - [x] **7. Atividades:** Safári (D47), Pokéathlon (D49) e Fronteira de Batalha (D31,
       D32) traduzidos em 27/12/2026.
-- [ ] **8. Eventos:** Sinjoh Ruins (D51), Embedded Tower (D52) e os demais.
-- [ ] **Textos comuns:** Centro Pokémon (`msg_0040`), placas e objetos traduzidos.
-      A Creche (`msg_0439`) também. Faltam os irmãos da semana (`msg_0752`).
+- [x] **8. Eventos:** Ruínas Sinjoh (D51), Torre Enterrada (D52) e entregas (`msg_0209`).
+- [x] **Textos comuns:** Centro Pokémon (`msg_0040`), placas e objetos traduzidos.
+      A Creche (`msg_0439`) e os irmãos da semana (`msg_0752`) também.
+      Em 27/12/2026 entraram os que tinham escapado: escolha do inicial (`0190`), Ovo
+      (`0187`), volta ao Centro Pokémon (`0203`), MOs no campo (`0211`), itens achados
+      (`0199`, `0210`), lembrar golpes (`0747`), Cartão de Treinador (`0727`), Relatório
+      UNOWN (`0001`), Ruínas de Alph (`0002`), fotos (`0000`, `0030`) e Cápsulas (`0011`).
 - [x] **Treinadores:** `msg_0728` (1.685 de 1.717 textos).
 - [x] **Treinadores da Fronteira:** `msg_0724`, traduzido em 27/12/2026.
 - [ ] **Treinadores da Fronteira em conexão:** `msg_0723` (904 textos). Só aparece na
@@ -603,5 +607,6 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir o que ainda aparece em inglês na campanha: irmãos da
-   semana (`msg_0752`), Sinjoh (D51), créditos (`msg_0440`) e imagens com palavras.
+2. Traduzir o que ainda aparece em inglês na campanha: imagens com
+   palavras (Cartão de Treinador, tipos, títulos), Registro de Batalhas (`msg_0013`,
+   `msg_0026`), nomes de Selos e Acessórios, e as funções de conexão.

@@ -1,0 +1,23 @@
+# De onde veio o Pokémon (resumo).
+#! nomes dialogo tela=100
+
+[0] cafc72d4a0
+Casal da Creche
+
+[1] 0aef2a33f1
+Troca por conexão
+
+[2] 0aef2a33f1
+Troca por conexão
+
+[8] dfae34078d
+Terra distante
+
+[9] 2d811c48fa
+Viajante
+
+[12] e2deaccc59
+Zona Misteriosa
+
+[13] 981670bd62
+Sr. Pokémon

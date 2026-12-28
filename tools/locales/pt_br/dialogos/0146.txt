@@ -1,0 +1,35 @@
+# Ruínas Sinjoh: o Palco Mystri e a escolha de DIALGA, PALKIA ou GIRATINA.
+#! nomes dialogo
+[0,1] Cynthia: Este é o {COLOR 1}Palco Mystri{COLOR 0}. O palco mítico erguido em respeito a ARCEUS.|Dizem que as pessoas celebravam o seu poder magnífico com música e dança.|Em Johto, há quem mantenha essa tradição até hoje.
+[2] Cynthia: No {COLOR 1}Palco Mystri{COLOR 0}, só pode subir um único ARCEUS e mais ninguém...|Se quiser subir, você precisa deixar os seus outros Pokémon em uma Caixa do PC, na cabana.
+[3] Cynthia: Traga o seu ARCEUS.|Qualquer outro Pokémon pode ser arremessado pelo forte poder que resta nas ruínas.
+[4] Cynthia: É aqui que alguém diria: “Enfim, o astro da peça sobe ao {COLOR 1}Palco Mystri{COLOR 0}.”|Talvez todo o meu estudo das ruínas e da mitologia Pokémon de Sinnoh tenha servido para trazer você a este palco hoje...
+[5] Cynthia: No {COLOR 1}Palco Mystri{COLOR 0} estão retratados os Pokémon que deram forma a este mundo.|O círculo do meio é ARCEUS, a origem de tudo...
+[6] Cynthia: Segundo um documento antigo, o tempo, o espaço e a antimatéria, que juntos chamamos de mundo, nascem quando ARCEUS pisa no {COLOR 1}Palco Mystri{COLOR 0}.
+[7] Cynthia: Este é o desenho que representa PALKIA, que domina o espaço e as dimensões...
+[8] Cynthia: Este é o desenho que representa DIALGA, que guarda o tempo...
+[9] Cynthia: Este é o desenho que representa GIRATINA, que reina no mundo do lado oposto ao nosso, o mundo da antimatéria...
+[10] Cynthia: ARCEUS reconheceu o seu valor.|Dizem que ARCEUS, que deu forma ao mundo, vai revelar um vislumbre do seu verdadeiro poder.|O poder de, talvez, fazer a vida surgir do nada...
+[11] Cynthia: Parece que alguma coisa vai acontecer quando você escolher um dos círculos...|É melhor se preparar bem.
+[12] Cynthia: Quando estiver tudo pronto, escolha um círculo e fique no meio dele.
+[13] Cynthia: Então você escolhe DIALGA, que guarda o tempo?
+[14] Cynthia: Então você escolhe PALKIA, que domina o espaço e as dimensões?
+[15] Cynthia: Então você escolhe GIRATINA, que reina no Mundo da Distorção?
+[16] Cynthia: Essa esfera brilhante... Será que é... um Ovo?|Será que acabamos de ver o instante em que um Ovo veio a este mundo? Um instante que ninguém nunca viu?
+[17] Cynthia: Um Ovo é o berço de todos os seres. De certo modo, este planeta também é um Ovo...|A vida que sai de um Ovo um dia chega ao fim... para começar de novo...|Talvez seja isso que ARCEUS queria nos mostrar.
+[18] Cynthia: O que foi isso...?
+[19] Cynthia: Parece que aquele forte poder nos cerca de novo...!
+[20] Cynthia: Claro... ARCEUS!|Então a fonte do poder que eu senti era ARCEUS!
+[21] Cynthia: O que hoje são as {COLOR 1}Ruínas Sinjoh{COLOR 0} foi construído pelo povo de Sinnoh em honra a ARCEUS...|É um templo cercado de gelo que espera por ARCEUS há centenas de anos...
+[22] Cynthia: Este é o {COLOR 1}Palco Mystri{COLOR 0}.|Ele foi feito para revelar o poder que ARCEUS possui.
+[23] Cynthia: Na mitologia, ARCEUS é descrito como a origem de tudo e a fonte de todos os seres.|Dizem que o poder de ARCEUS se liberta no {COLOR 1}Palco Mystri{COLOR 0}!
+[24] Cynthia: As {COLOR 1}Ruínas Sinjoh{COLOR 0} são o que resta de um templo erguido em respeito a ARCEUS.
+[25] O misterioso objeto redondo tomou a forma de um Pokémon!
+[26] {V3, 0, 0} conseguiu {V0, 1, 0}!
+[27] Quer escolher DIALGA?
+[28] Quer escolher PALKIA?
+[29] Quer escolher GIRATINA?
+[30] Este lugar não parece reagir...
+[31] Parece que só um único ARCEUS pode ficar aqui...
+[32] Quer dar um apelido a {V0, 1, 0}?
+[33] Parece que não reage mais a este ARCEUS...

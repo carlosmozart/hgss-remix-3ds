@@ -1,0 +1,17 @@
+# Certificados.
+#! nomes dialogo tela=160
+
+[0] 0e9dadc0dc
+JOGADOR: {STRVAR_1 3, 0, 0}
+
+[1] 64a584e875 dialogo=0 largura=160
+Este documento certifica a\ngrande façanha de capturar\ntodos os Pokémon de Johto.
+
+[2] 4404c069ab dialogo=0 largura=160
+Este documento certifica\nque a sua Pokédex Nacional\nestá completa.
+
+[4] 224bbca129
+{ALN_CENTER}{STRVAR_1 3, 0, 0} e {STRVAR_1 1, 1, 0}
+
+[5] 36227c599e dialogo=0
+{ALN_CENTER}Lutando juntos, caminhando\n{ALN_CENTER}juntos. Criando um laço que\n{ALN_CENTER}não se rompe e que seguirá\n{ALN_CENTER}por toda a eternidade.\n{ALN_CENTER}Esse laço brilha aqui.

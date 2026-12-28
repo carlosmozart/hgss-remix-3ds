@@ -1,0 +1,11 @@
+# Mostra do Hall da Fama no PC.
+#! nomes dialogo tela=150
+
+[0] acf5b3879e
+HALL DA FAMA Nº {STRVAR_1 53, 0, 0}  {STRVAR_1 51, 3, 0} {STRVAR_34 16, 2, 0} {STRVAR_1 53, 1, 0}
+
+[2] 19eae4f147
+TO/
+
+[6] 24f096b221
+Voltar

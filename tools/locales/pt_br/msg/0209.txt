@@ -1,0 +1,98 @@
+# Entregas: presentes e encomendas da mãe.
+#! nomes dialogo
+
+[0] 3b66994f6e
+Bom dia. Você deve ser {STRVAR_1 3, 0, 0}.\rRecebi um presente para você.\nAqui está!\r
+
+[1] d30ac8e264
+Boa tarde. Você deve ser {STRVAR_1 3, 0, 0}.\rRecebi um presente para você.\nAqui está!\r
+
+[2] 148b480941
+Boa noite. Você deve ser {STRVAR_1 3, 0, 0}.\rRecebi um presente para você.\nAqui está!\r
+
+[3] 01f1506b04
+Não recebi outros presentes para você.\rAguardamos a sua próxima visita.
+
+[4] 2bdd092bb7
+Lamento, mas a sua equipe está cheia.\nAinda não posso entregar isto.
+
+[5] a5d75744e0
+Mais deste item, {STRVAR_1 8, 0, 0}? Você já\ntem demais para aceitar outro.
+
+[6] f4f9cff324
+Para aceitar isto, você precisa abrir\nespaço para objetos de decoração.
+
+[7] 04e9c4c022
+{STRVAR_1 3, 0, 0} recebeu {COLOR 101}{STRVAR_1 0, 1, 0}{COLOR 0}!\r
+
+[8] 6ea0c13f12
+{STRVAR_1 3, 0, 0} recebeu um {COLOR 1}Ovo de Pokémon{COLOR 0}!\r
+
+[9] ec0ac62fe8
+{STRVAR_1 3, 0, 0} recebeu de presente\n{COLOR 1}{STRVAR_1 8, 1, 0}{COLOR 0}!\r
+
+[10] eeeb0892c6
+{STRVAR_1 3, 0, 0} recebeu as {COLOR 1}Regras {STRVAR_1 26, 1, 0}{COLOR 0}!\r
+
+[11] 580d330b15
+{STRVAR_1 3, 0, 0} recebeu de presente\n{COLOR 1}{STRVAR_1 10, 1, 0}{COLOR 0}!\r
+
+[12] af579794b4
+{STRVAR_1 3, 0, 0} recebeu de presente\n{COLOR 1}{STRVAR_1 31, 1, 0}{COLOR 0}!\r
+
+[13] db20301611
+{STRVAR_1 3, 0, 0} recebeu o {COLOR 1}Ovo de MANAPHY{COLOR 0}!\r
+
+[14] 33794f6a84
+{STRVAR_1 3, 0, 0} recebeu um {COLOR 1}Cartão de Sócio{COLOR 0}.\r
+
+[15] 0f15fa158d
+{STRVAR_1 3, 0, 0} recebeu a {COLOR 1}Carta do Oak{COLOR 0}!\r
+
+[16] 177a73109b
+{STRVAR_1 3, 0, 0} recebeu uma {COLOR 1}Flauta Celeste{COLOR 0}!\r
+
+[17] 9d0ad9288b
+{STRVAR_1 3, 0, 0} recebeu uma {COLOR 1}Chave Secreta{COLOR 0}!\r
+
+[18] cc75286d48
+{STRVAR_1 3, 0, 0} recebeu uma {COLOR 1}Foto\nde Lembrança{COLOR 0}!\r
+
+[19] b242f061f4
+{STRVAR_1 3, 0, 0} recebeu um {COLOR 1}Mapa de\nRota{COLOR 0}: {STRVAR_1 4, 1, 0}!\r
+
+[20] 63568a3951
+Aguardamos a sua próxima visita.
+
+[21] 1cd8feb752
+{STRVAR_1 3, 0, 0} recebeu o aplicativo do\nPokétch {COLOR 1}{STRVAR_1 24, 1, 0}{COLOR 0}!\r
+
+[22] cb44d6a6d8
+…Opa. {STRVAR_1 3, 0, 0}, você ainda não tem\num Pokétch.\rNão posso entregar este aplicativo sem\no Pokétch.
+
+[23] 34af0db7eb
+{STRVAR_1 3, 0, 0} ganhou {COLOR 1}{STRVAR_1 39, 1, 0}{COLOR 0}!\r{STRVAR_1 1, 2, 0} recebeu {STRVAR_1 39, 1, 0}!\r
+
+[24] 3719c7be96
+Ah, não, {STRVAR_1 3, 0, 0}! O seu Álbum de\nFotos está cheio.\rPode voltar quando abrir espaço\nno Álbum?
+
+[25] 3719c7be96
+Ah, não, {STRVAR_1 3, 0, 0}! O seu Álbum de\nFotos está cheio.\rPode voltar quando abrir espaço\nno Álbum?
+
+[26] 806d03f0e2
+Ah, não, {STRVAR_1 3, 0, 0}!\nEsse Mapa de Rota!\rJá tem {STRVAR_1 4, 1, 0} nele,\nnão tem?
+
+[27] d5a9c6d2cd
+Bom dia. Você é {STRVAR_1 3, 0, 0}, certo?\rTenho uma encomenda da sua mãe.\nAqui está!\r
+
+[28] 63929ea638
+Boa tarde. Você é {STRVAR_1 3, 0, 0}, certo?\rTenho uma encomenda da sua mãe.\nAqui está!\r
+
+[29] e8e5f15e79
+Boa noite. Você é {STRVAR_1 3, 0, 0}, certo?\rTenho uma encomenda da sua mãe.\nAqui está!\r
+
+[30] 47748baed1
+Não tenho mais encomendas para você.\rSerá um prazer atender você de novo!
+
+[31] fc8acb866b
+Esta versão não pode receber\npresentes.

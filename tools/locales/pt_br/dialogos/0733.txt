@@ -1,0 +1,3 @@
+# Objetos comuns.
+#! nomes dialogo
+[33] Tem uma TV aqui...

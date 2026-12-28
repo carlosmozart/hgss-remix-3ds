@@ -1,0 +1,20 @@
+# Raspadinhas da Fronteira de Batalha.
+#! nomes dialogo tela=62
+
+[4] 359633300e
+PRÓXIMA
+
+[5] 1507c40f04
+PARAR
+
+[6] 874c09b2e4
+Quer parar de raspar este cartão?
+
+[9] 8ce45f8cef
+Comece o cartão nº {STRVAR_1 50, 0, 0}!
+
+[11] 59fa23d8f5
+Que pena!
+
+[12] 7bcaf953f4
+Escolha o cartão nº {STRVAR_1 50, 0, 0}.{YESNO 0}

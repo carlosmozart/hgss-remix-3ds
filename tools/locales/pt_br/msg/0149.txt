@@ -1,0 +1,17 @@
+# Torre Enterrada: KYOGRE.
+#! nomes dialogo
+
+[0] 82b171b269
+KYOGRE: Gyararoooah!\r
+
+[1] d462a1acb7
+KYOGRE desapareceu…
+
+[2] df3d761596
+Ora, olá! Isso não é coisa que se vê\ntodo dia!\rAquele Pokémon é KYOGRE, o lendário do\nmito de Hoenn sobre como aquela região\ftomou forma.\rEntendo…\rA Torre Enterrada foi construída pelo\npovo de Hoenn.\r
+
+[3] 2d461e3d39
+A Torre que une o mar, a terra e o céu…\rKYOGRE não era o único Pokémon citado\nno mito de Hoenn…\rEste lugar ainda pode esconder\nsegredos…\r
+
+[4] 76837a506c
+Um Professor Pokémon que entenda do\nassunto talvez conte mais quando você\fmostrar KYOGRE.\rUfa!\rHá tantas ligações entre os Pokémon e\nos mitos.\rAté mais.\r

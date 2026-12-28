@@ -1,0 +1,131 @@
+# Relatório UNOWN. As palavras de 20 a 45 começam com a letra do UNOWN mostrado.
+#! nomes dialogo tela=184
+
+[0] 1507c40f04
+VOLTAR
+
+[1] 7b82c353f1
+{ALN_CENTER}Relatório UNOWN
+
+[3] 059670f4f2
+{ALN_CENTER}Número de UNOWN
+
+[4] bcab3d0ef6
+{ALN_CENTER}Formas atuais: {STRVAR_1 51, 0, 0}
+
+[6] ca8a33904d dialogo=0 largura=184
+Achei um quebra-cabeça estranho\nnas ruínas. Resolvi e, de repente,\num buraco se abriu no chão e eu\ncaí na sala de baixo!\nEu devia saber que ruínas antigas\nteriam truques assim.
+
+[7] a10028ac5d dialogo=0 largura=184
+Havia uma estátua de pedra onde\neu caí. Talvez fosse um salão de\nrecepção. Então, de repente, os\nUNOWN apareceram.\nO quebra-cabeça era uma espécie\nde chave, que acordou os UNOWN.\nEstas ruínas ficaram difíceis.
+
+[8] 0f3cc3fbd0 dialogo=0 largura=184
+Se você ligar o rádio nas ruínas,\nvai captar ondas misteriosas!\nÉ a prova de que os UNOWN se\ncomunicam por ondas de rádio!
+
+[9] 85354111b3 dialogo=0 largura=184
+Há tantos UNOWN quantas são as\nletras do alfabeto. No momento,\nconfirmamos que existem 26 formas\nde UNOWN. Será que você consegue\nachar todas as 26?
+
+[10] d86023689d dialogo=0 largura=184
+Sozinhos, eles não parecem fazer\nsentido, mas, quando vários UNOWN\nficam em ordem, começam a fazer.\nNa natureza, parecem espalhados\nao acaso, mas a verdade é que\nseguem uma ordem bem específica.
+
+[11] ce152c2597 dialogo=0 largura=184
+Neste relatório, a equipe do\ncentro de pesquisa separou e pôs\nem ordem os UNOWN espalhados.\nAssim fica bem mais fácil entender\nos UNOWN.
+
+[12] 338d6ba073 dialogo=0 largura=184
+Há letras UNOWN riscadas no chão\ndas ruínas. Achar a sala parece\numa enorme descoberta!\nOs Pesquisadores se empolgaram e\ndisseram que iam lá conferir.
+
+[13] 38aff850b3 dialogo=0 largura=184
+Não existem só 26 formas de\nUNOWN. Descobriram mais duas! Mas\nonde será que essas outras duas\nformas se escondem…?
+
+[14] 75f2a72e45 dialogo=0 largura=184
+{CURSOR_Y 24}Estas são as letras riscadas no\nchão da sala pequena, copiadas\nneste relatório.
+
+[15] 873cbd2194 dialogo=0 largura=150
+{CURSOR_Y 72}OS NOSSOS AMIGOS OLHAM\nPARA O ALTO E NOS SAÚDAM\nDE CORAÇÃO
+
+[16] 619fa5490f largura=184
+{CURSOR_Y 120}Ainda não sabemos o que isso pode\nquerer dizer.
+
+[17] 6d377fa664 dialogo=0 largura=184
+Os Pesquisadores disseram que\nvão ter de examinar as ruínas de\nnovo, mas…?
+
+[18] fa83fca9d5 dialogo=0 largura=184
+No passado, parece que os UNOWN\nviviam nestas ruínas com parentes\ndos humanos. Na parte de baixo\ndas ruínas há uma estátua de\nPokémon. Entendemos que foram\nesses parentes que a fizeram.
+
+[19] f6f43ab9cd dialogo=0 largura=184
+Os UNOWN são muito tímidos e não\nsaem das ruínas. Mesmo que muita\ngente se junte perto delas, dizem\nque quem desejava que UNOWN e\nhumanos convivessem de novo já\nfoi embora.
+
+[20] 4ba0b888a0
+ABRAÇAR
+
+[21] 2212dc616a
+BUSCAR
+
+[22] d65eb6205a
+CORRER
+
+[23] 622a656538
+DIRIGIR
+
+[24] fc0b0f3244
+ENVOLVER
+
+[25] 29e8adfc80
+FORMAR
+
+[26] a5fae5b4e2
+GUARDAR
+
+[27] ee7929cef1
+HONRAR
+
+[28] 65dfb30e27
+INDICAR
+
+[29] 9a3f6528f2
+JUNTAR
+
+[30] 353ef8bde5
+KARMA
+
+[31] 983d928f9e
+LEMBRAR
+
+[32] 5f4395a75c
+MOSTRAR
+
+[33] a56a1dde9b
+NASCER
+
+[34] 7d49a53622
+OBSERVAR
+
+[35] 5103da12e9
+PROCURAR
+
+[36] 1b9e82ddca
+QUERER
+
+[37] ccb25829bd
+RETORNAR
+
+[38] a62a7a3d23
+SONHAR
+
+[39] 8a84b65297
+TENTAR
+
+[40] 55ad592786
+UNIR
+
+[41] ff58393245
+VIVER
+
+[42] f50a84b00b
+WATT
+
+[44] 741c87c94b
+YANG
+
+[45] c66539c374
+ZELAR

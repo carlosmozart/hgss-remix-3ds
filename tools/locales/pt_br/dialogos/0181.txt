@@ -1,0 +1,5 @@
+# Mostra do Hall da Fama no PC.
+#! nomes dialogo tela=150
+[0] ~HALL DA FAMA Nº {V53, 0, 0}  {V51, 3, 0} {STRVAR_34 16, 2, 0} {V53, 1, 0}
+[2] ~TO/
+[6] ~Voltar

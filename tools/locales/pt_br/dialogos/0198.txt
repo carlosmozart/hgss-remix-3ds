@@ -1,0 +1,5 @@
+# Palavras das Ruínas de Alph.
+#! nomes dialogo
+[0] ~FUGA
+[1] ~LUZ
+[2] ~ÁGUA

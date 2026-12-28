@@ -1,0 +1,56 @@
+# Cápsulas de Bola e Selos.
+#! nomes dialogo tela=52
+
+[0] 17865bdb91
+EDITAR
+
+[1] 5860c84587
+SAIR
+
+[2] 55c5d81017
+PÔR
+
+[3] f966288b8e
+TIRAR
+
+[4] 149b8de2b0
+TROCAR
+
+[5] 9ce3bd4224
+OK
+
+[6] 1507c40f04
+VOLTAR
+
+[7] 257263ed6b
+Escolha uma Cápsula.
+
+[8] 7b52603bb2
+O que você quer fazer?
+
+[9] 3bd96d1d06
+A Cápsula foi retirada.
+
+[10] 11ec54533e
+Trocar com qual Cápsula?
+
+[11] cc962425a3
+As Cápsulas trocaram de lugar.
+
+[12] f3aff6fefd
+A Cápsula ficou pronta.
+
+[13] a4f306ad09
+Confirmando…
+
+[14] 2057b95cfa
+Sair sem mudar o visual da Cápsula?
+
+[15] b361390d8b
+Não há mais espaço!
+
+[16] 2c94e67f67
+Não há mais Selos.
+
+[17] f83b6fe3ae
+Sair

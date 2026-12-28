@@ -1,0 +1,14 @@
+# O Ovo chocando.
+#! nomes dialogo tela=24
+
+[0] c17eca80f8
+O Ovo chocou! É {STRVAR_1 0, 0, 0}!
+
+[1] 821bb939ba
+Quer dar um apelido para o\nrecém-nascido {STRVAR_1 0, 0, 0}?{YESNO 0}
+
+[2] 9a96d586f6
+{ALN_CENTER}Sim
+
+[3] 22a82ce973
+{ALN_CENTER}Não

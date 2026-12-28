@@ -1,0 +1,8 @@
+# Depois de perder: a volta ao Centro Pokémon ou para casa.
+#! nomes dialogo
+
+[3] 3455598e6d dialogo=0 largura=198
+{STRVAR_1 3, 0, 0} correu até um\nCentro Pokémon, protegendo\nos seus Pokémon exaustos de\nmais ferimentos…
+
+[4] 9facbf232f dialogo=0 largura=198
+{STRVAR_1 3, 0, 0} correu de volta para\ncasa, protegendo os seus Pokémon\nexaustos de mais ferimentos…

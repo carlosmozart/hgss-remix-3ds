@@ -1,0 +1,41 @@
+# Ruínas Sinjoh: a cabana.
+#! nomes dialogo
+
+[0] 304a5b5a6f
+Cynthia: O meu nome é Cynthia. Sou uma\nTreinadora Pokémon.\rAs {COLOR 1}Ruínas Sinjoh{COLOR 0} me lembram Sinnoh, a\nminha terra.\rNo começo, achei que fosse porque aqui\ntambém neva muito.\rMas não era isso.\rHá muito tempo… pessoas vieram de\nSinnoh para morar aqui.\rDevem ter construído um templo por\nsaudade de casa.\rÉ por isso que chamamos este lugar de\n{COLOR 1}Ruínas Sinjoh{COLOR 0}…\r
+
+[1] 85224fba59
+Cynthia: Você… treina Pokémon?\rSinto um forte poder vindo da sua\nPoké Bola…\r
+
+[2] 897fa63af2
+Cynthia: Imagino que você não tenha\nchegado aqui por conta própria.\rEsta é uma região de muita neve, e\no frio desta terra gelada chega até\fos ossos…\rFale com o senhor da cabana se quiser\nvoltar. O ABRA dele deve conseguir\flevar você de volta para casa.
+
+[3] b646bc21b2
+Cynthia: Sinto uma presença familiar…\nO poder de DIALGA… PALKIA…\fou será GIRATINA?\rÉ parecido, mas não é bem o mesmo…\r
+
+[4] 923a654b0a
+Cynthia: Você tem um tempinho?\rPode vir comigo até as {COLOR 1}Ruínas Sinjoh{COLOR 0}?\rChame de intuição de Treinadora.\rQuando você e o seu Pokémon\npisarem naquele palco, alguma coisa\fvai acontecer.\r
+
+[6] a485cacfe3
+Cynthia: Estas ruínas cobertas de neve\nme fazem pensar…\rO tempo e o espaço mudam, e nós\nmudamos com eles. Deixamos coisas\fpara trás e fazemos companhia uns\faos outros…\rSinnoh, Johto… Quando você acha que\nestá perto de entender o mundo todo,\festá só se afogando na sua própria\fvisão, tão pequena.\r
+
+[7] 23dabbec3e
+Há muito tempo, as pessoas tiravam a\nvida dos Pokémon e também davam a vida\fpor eles…\rIsso mostra que o laço entre pessoas e\nPokémon já foi mais forte.\rQuando as pessoas se mudavam de um\nlugar para outro, levavam com elas\fos mitos e as lendas dos Pokémon e o\fseu poder.\rFoi assim que os mitos e as lendas de\ncada região se misturaram.\rEstas ruínas antigas herdaram as\nlendas das {COLOR 1}Ruínas de Alph{COLOR 0}, em Johto, e\fdo {COLOR 1}Pilar da Lança{COLOR 0}, em Sinnoh.\rÉ a prova de que os povos de Johto e\nde Sinnoh se misturaram e viraram um\fsó grupo.
+
+[8] 6bd0119f63
+Dizem que ARCEUS saiu de um Ovo.\rO povo de Johto acredita que os Ovos\nde Pokémon são recipientes da vida e,\fpor isso, algo espantoso.\rLugares tão distantes podem ter mitos\ne lendas parecidos…\rÉ bem interessante, não é?
+
+[9] 3086041f12
+Ora, olá! Nos encontramos de novo!\rA Cynthia voltou para Sinnoh. Ela é a\nCampeã da Liga de Sinnoh.\rMesmo com a agenda cheia, ela estuda\nvárias ruínas.\rQue pessoa admirável!
+
+[10] d5b2147ef6
+Você parece fora do seu lugar, sem nem\nsaber por que está aqui.\rQuer que o meu ABRA use um poder\nespecial para levar você para casa?{YESNO 0}
+
+[11] 35aba654df
+Certo. Certo. Imagine a sua casa…\r
+
+[12] ebed4ab072
+Certo… Certo… Muito boa sorte\npara você!
+
+[13] 2d85df096e
+ABRA: Aabra…

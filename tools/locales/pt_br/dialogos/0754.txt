@@ -1,0 +1,5 @@
+# Carimbo de Pegadas.
+#! nomes dialogo tela=36
+[1] ~SAIR
+[2] Quer parar de brincar com o Carimbo de Pegadas?
+[3] O Carimbo de Pegadas encerrou.

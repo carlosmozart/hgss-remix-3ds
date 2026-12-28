@@ -1,0 +1,6 @@
+# Concurso de Insetos: trocar o Pokémon capturado.
+#! nomes dialogo
+[0] Você capturou {V0, 0, 0}!
+[1] Quer ficar com {V0, 0, 0} no lugar de {V0, 1, 0}?
+[2] Você soltou {V0, 1, 0} e capturou {V0, 0, 0}!
+[3] Você soltou {V0, 0, 0} e ficou com {V0, 1, 0}!

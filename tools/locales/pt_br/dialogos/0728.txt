@@ -1,6 +1,6 @@
-[0,3] ...Hunf! Até que você vai bem para alguém tão fraco.
-[1] ...Hunf! Está feliz por ter vencido?
-[2] ...Hunf! Que perda de tempo.
+[0,3,6] ...Hunf! Até que você vai bem para alguém tão fraco.
+[1,4,7] ...Hunf! Está feliz por ter vencido?
+[2,5,8] ...Hunf! Que perda de tempo.
 [9,13,17] Você tem muita coragem de aparecer aqui...
 [10,14,18] Que ridículo. Não tem como eu perder para alguém fraco como você!
 [11,15,19] ...Hunf! Pokémon inúteis!|Escute aqui. Você só venceu porque meus Pokémon eram fracos.
@@ -1454,3 +1454,21 @@
 [1300] Há muita gente que prefere os Pokémon Inseto duros aos moles.
 [1301] Obrigado pelo esforço, meus adoráveis Pokémon...
 [1302] Não importa o tipo de Pokémon: se você gosta dele, ele sempre parece fofo.
+[416] O meu PHANPY é o mais fofo do mundo.
+[417] O meu PHANPY!
+[418] Olhe só para isto... Que gracinha este PHANPY faz!|Não é uma fofura? Dá vontade de apertar!
+[419] O meu TEDDIURSA é o mais fofo do mundo.
+[420] O meu TEDDIURSA!
+[421] Olhe só para isto... Que gracinha este TEDDIURSA faz!|Não é uma fofura? Dá vontade de apertar!
+[915,921] Eu também crio Pokémon! Quer batalhar comigo?
+[916] Hã...?
+[917] Fiz o que pude, mas não bastou. Sem desculpas: eu perdi.
+[918] Beleza! Vou mostrar o poder dos Pokémon da montanha!
+[919] Piedade! Você me mostrou o seu poder!
+[920] Acabou. Não me importo. Nós, Montanhistas, somos assim.
+[923] Se você combinou uma revanche, o local do oponente aparece com um “!” no mapa.|Dá para ver no Pokégear.
+[924] Ei, você visitou muitos Ginásios desde aquele dia?
+[1642,1643,1644] Uau! Você tem mais pique do que eu!
+[1645,1646,1647] Ai! Queimei a ponta do nariz!
+[1684,1685,1686] Ah, não! Eu nunca consigo vencer...
+[1705,1706,1707] Será que não treinei o bastante?

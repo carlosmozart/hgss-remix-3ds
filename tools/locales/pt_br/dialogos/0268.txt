@@ -1,0 +1,9 @@
+# CHATOT aprende uma fala pelo microfone.
+#! nomes dialogo
+[0] Ele vai esquecer a fala que sabe agora. Tudo bem?
+[1] Aperte o botão “Próximo” e fale no microfone.
+[2] {V1, 0, 0} aprendeu uma fala nova!
+[3] {V1, 0, 0} não conseguiu aprender a fala nova.
+[4] Quer tentar de novo?
+[5] Ele parece distraído e não consegue se concentrar...
+[8] Preparando o microfone...

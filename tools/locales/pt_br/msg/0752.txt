@@ -1,0 +1,170 @@
+# Os sete irmãos da semana e as fitas que eles dão.
+#! nomes dialogo
+
+[0] 8ac558afd6
+Monica: Prazer em conhecer você.\nEu sou a Monica, da segunda-feira.\rComo prova da nossa amizade, tenho um\npresente para você!\r
+
+[1] 55013df0c1
+Monica: Este item aumenta o poder dos\ngolpes do tipo Voador.\rColoque em um Pokémon pássaro.
+
+[2] f79ede9916
+Monica: Os meus irmãos e irmãs estão\nespalhados por aí.\rVeja se consegue encontrar todos!
+
+[3] 49e3993dba
+Monica: Ah, não! Hoje não é\nsegunda-feira. Até outro dia!
+
+[4] 7dcebcb4ad
+Tuscany: Permita que eu me apresente.\nEu sou a Tuscany, da terça-feira.\rComo cartão de visita, aceite este\npresente: uma Colher Torta.\r
+
+[5] b251abd150
+Tuscany: Não é uma graça?\rEla fortalece os golpes do\ntipo Psíquico.\rTenho certeza de que será útil.
+
+[6] d92a5a23f3
+Tuscany: Você já conheceu a Monica, a\nminha irmã mais velha?\rOu o Wesley, o meu irmão mais novo?\rEu sou a segunda de sete irmãos.
+
+[7] 20ecbc3ef4
+Tuscany: A terça-feira acabou e eu\nnem percebi…\rVejo você na próxima terça-feira…
+
+[8] 408be33b06
+Wesley: Eu sou o Wesley,\nda quarta-feira.\rPrazer em conhecer você.\nAceite uma lembrança.\r
+
+[9] 612283b118
+Wesley: A Faixa Preta reforça o poder\ndos golpes do tipo Lutador.
+
+[10] eae336f69c
+Wesley: Se você me encontrou, já deve\nter conhecido os meus irmãos e irmãs.\rOu foi só sorte?
+
+[11] f07d4c0dc8
+Wesley: Não acredito! A quarta-feira já\nacabou! Até a semana que vem!
+
+[12] 685b6081e3
+Arthur: Quem é você?\rEu sou o Arthur, da quinta-feira.\rTome, fique com isto!\r
+
+[13] 4c24f6d65d
+Arthur: Se você usa golpes do tipo\nPedra, dê isso ao seu Pokémon.\rAumenta a força dos golpes do\ntipo Pedra.
+
+[14] 31cf5a1bb3
+Arthur: Eu sou o Arthur, da\nquinta-feira! Sou o segundo filho homem\fde sete irmãos!
+
+[15] b557313dc6
+Arthur: Para você, o meio da semana é a\nquarta-feira? Ou é a quinta-feira?\rPense nisso, e até a próxima\nquinta-feira!
+
+[16] cd25070072
+Frieda: Uhu! É sexta-feira!\rEu sou a Frieda, da sexta-feira!\nPrazer!\rTome uma Farpa Venenosa!\r
+
+[17] 6feca21361
+Frieda: Dê a um Pokémon que tenha\ngolpes do tipo Venenoso.\rAh! É demais!\rVocê vai se espantar com a força que os\ngolpes do tipo Venenoso ganham!
+
+[18] 6cfd006437
+Frieda: Oiê! De que dia você gosta?\rEu amo a sexta-feira.\nSem dúvida nenhuma!\rVocê também não acha ótima?
+
+[19] f8c6f90118
+Frieda: Ah, hoje não é sexta-feira?\rPuxa… Queria que todo dia fosse\nsexta-feira. Seria tão divertido!
+
+[20] 8324476e02
+Santos: …É sábado…\rEu sou o Santos, do sábado…\rTome isto…\r
+
+[21] ca6731fce2
+Santos: …\rAreia Macia…\rOs golpes do tipo Terra ficam mais\nfortes… Você vai se assustar…
+
+[22] 196ed84a77
+Santos: …\rVejo você em outro sábado…
+
+[23] cc75554d40
+Santos: Hoje é sábado… Não…\nEspere… Hã?\rEntão até o próximo sábado…
+
+[24] 8116eb5eb9
+Sunny: Oi! Eu sou a Sunny, do domingo.\nQuer dizer que hoje é domingo!\rPediram para eu dar isto a você quando\na gente se encontrasse!\r
+
+[25] fa98211c9d
+Sunny: Aquele negócio…\rHum…\r…O que era mesmo?\r…\rAh! Lembrei!\rÉ para um Pokémon que sabe golpes do\ntipo Elétrico segurar.\rA minha irmã Monica disse que fortalece\nos golpes do tipo Elétrico!
+
+[26] ca089e21c9
+Sunny: A minha irmã Monica… A minha irmã\nTuscany… O meu irmão Wesley…\fO meu irmão Arthur… A minha irmã Frieda…\fE o meu irmão Santos.\rTodos são mais velhos do que eu!
+
+[27] d6573d9f7a
+Sunny: Hã? Hoje não é domingo?\nHum… Esqueci!
+
+[28] e37e37f52c
+Monica: Ei, você!\nFoi você que encontrou todos os meus\firmãos! É, você!\rA gente já tem uma boa amizade,\nnão acha?\rE, como temos uma boa amizade, vou dar\na você esta Fita do Alerta!\r
+
+[29] 422257d7bb
+Monica: Essa Fita do Alerta ficou ótima\nno seu Pokémon…
+
+[30] 4a26fa8f5c
+{STRVAR_1 0, 0, 0} pôs a Fita do Alerta!
+
+[31] 35d86d837f
+Só dá para ganhar uma fita por semana…\rSe quiser outra fita, venha me procurar\nde novo na semana que vem!
+
+[32] 661cc13972
+Tuscany: Ei, você!\nFoi você que encontrou todos os meus\firmãos! Sim, você!\rJá temos uma boa amizade,\nnão concorda?\rE, como temos uma boa amizade, vou dar\na você esta Fita do Choque!\r
+
+[33] f1510e2579
+Tuscany: Essa Fita do Choque ficou\nótima no seu Pokémon…
+
+[34] 2b19316c90
+{STRVAR_1 0, 0, 0} pôs a Fita do Choque!
+
+[35] 35d86d837f
+Só dá para ganhar uma fita por semana…\rSe quiser outra fita, venha me procurar\nde novo na semana que vem!
+
+[36] be3a18c1b0
+Wesley: Ei, você!\nFoi você que encontrou todos os meus\firmãos! É, você!\rA gente já tem uma boa amizade,\nnão acha?\rE, como temos uma boa amizade, vou dar\na você esta Fita da Tristeza!\r
+
+[37] be6734c739
+Wesley: Essa Fita da Tristeza ficou\nótima no seu Pokémon…
+
+[38] 8684a699fe
+{STRVAR_1 0, 0, 0} pôs a Fita da Tristeza!
+
+[39] 35d86d837f
+Só dá para ganhar uma fita por semana…\rSe quiser outra fita, venha me procurar\nde novo na semana que vem!
+
+[40] a06da5025e
+Arthur: Ei, você encontrou todos os\nmeus irmãos, não foi?\rA gente já tem uma boa amizade,\nnão acha?\rE, como temos uma boa amizade, vou dar\na você esta Fita do Descuido!\r
+
+[41] 8465d3a846
+Arthur: Essa Fita do Descuido ficou\nótima no seu Pokémon…
+
+[42] 0d2b48c2ad
+{STRVAR_1 0, 0, 0} pôs a Fita do Descuido!
+
+[43] 35d86d837f
+Só dá para ganhar uma fita por semana…\rSe quiser outra fita, venha me procurar\nde novo na semana que vem!
+
+[44] bcb8ce9600
+Frieda: Ei, foi você que encontrou\ntodos os meus irmãos, não foi?\rA gente já tem uma boa amizade,\nnão acha?\rE, como temos uma boa amizade, vou dar\na você esta Fita do Relaxamento!\r
+
+[45] 6eb074e615
+Frieda: Essa Fita do Relaxamento ficou\nótima no seu Pokémon…
+
+[46] fc382225f8
+{STRVAR_1 0, 0, 0} pôs a Fita do Relaxamento!
+
+[47] 35d86d837f
+Só dá para ganhar uma fita por semana…\rSe quiser outra fita, venha me procurar\nde novo na semana que vem!
+
+[48] fc977b92e6
+Santos: … Você encontrou todos os\nmeus irmãos…\rA gente tem uma boa amizade… …Né?\rTome… Fique com esta Fita da Soneca…\r
+
+[49] 47c4b30915
+Santos: Essa Fita da Soneca ficou boa\nno seu Pokémon…
+
+[50] 7e6296ffe8
+{STRVAR_1 0, 0, 0} pôs a Fita da Soneca!
+
+[51] 35d86d837f
+Só dá para ganhar uma fita por semana…\rSe quiser outra fita, venha me procurar\nde novo na semana que vem!
+
+[52] 31b4a3c17f
+Sunny: Ei, você encontrou todos os\nmeus irmãos!\rA gente já tem uma boa amizade, né?\rE, como temos uma boa amizade, vou dar\na você esta Fita do Sorriso!\r
+
+[53] 32fe22049e
+Sunny: Essa Fita do Sorriso ficou ótima\nno seu Pokémon…
+
+[54] 9887228e80
+{STRVAR_1 0, 0, 0} pôs a Fita do Sorriso!
+
+[55] 35d86d837f
+Só dá para ganhar uma fita por semana…\rSe quiser outra fita, venha me procurar\nde novo na semana que vem!

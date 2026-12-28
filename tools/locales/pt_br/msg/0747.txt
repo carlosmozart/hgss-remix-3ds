@@ -1,0 +1,83 @@
+# Lembrar, ensinar e esquecer golpes.
+#! nomes dialogo tela=64
+
+[0] d945bffde7
+Qual golpe ensinar a {STRVAR_1 1, 0, 0}?
+
+[1] 3397e7d577
+Quer ensinar {STRVAR_1 6, 1, 0}?
+
+[2] fd298138e3
+Desistir de ensinar um golpe novo\na {STRVAR_1 1, 0, 0}?
+
+[3] 8162ccd179
+{STRVAR_1 1, 0, 0} aprendeu {STRVAR_1 6, 1, 0}!\r
+
+[4] 32cb7d898c
+{STRVAR_1 1, 0, 0} está tentando\naprender {STRVAR_1 6, 1, 0}!\rMas {STRVAR_1 1, 0, 0} não pode saber mais do\nque quatro golpes.\rQuer apagar um golpe para abrir espaço\npara {STRVAR_1 6, 1, 0}?
+
+[5] 3e8f92e1ca
+1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}… {PAUSE 20}… Puf!{WAIT 3}{WAIT 5}\r{STRVAR_1 1, 0, 0} esqueceu {STRVAR_1 6, 1, 0}!\rE…\r
+
+[6] e7d20d99b0
+{STRVAR_1 1, 0, 0} aprendeu {STRVAR_1 6, 1, 0}!{WAIT 4}{WAIT 2}\r
+
+[7] 7f48526e08
+Desistir de ensinar {STRVAR_1 6, 1, 0}?
+
+[8] 6f4ed5999c
+{STRVAR_1 1, 0, 0} não aprendeu\n{STRVAR_1 6, 1, 0}!\r
+
+[10] 37d92a87f5
+É {STRVAR_1 6, 0, 0} o golpe que você\nquer apagar?
+
+[11] c367ad0a72
+Qual golpe {STRVAR_1 1, 0, 0} deve lembrar?
+
+[12] 41dae4fde1
+Quer lembrar o golpe {STRVAR_1 6, 1, 0}?
+
+[13] a07d2d7b01
+Desistir de fazer {STRVAR_1 1, 0, 0} lembrar\num golpe?
+
+[14] 9c2d9f540c
+{STRVAR_1 1, 0, 0} lembrou o golpe\n{STRVAR_1 6, 1, 0}, que tinha esquecido!\r
+
+[15] 81945c5ba9
+{STRVAR_1 1, 0, 0} quer lembrar {STRVAR_1 6, 1, 0}!\rMas {STRVAR_1 1, 0, 0} não pode saber mais do\nque quatro golpes.\rQuer apagar um golpe para abrir espaço\npara {STRVAR_1 6, 1, 0}?
+
+[16] 3e8f92e1ca
+1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}… {PAUSE 20}… Puf!{WAIT 3}{WAIT 5}\r{STRVAR_1 1, 0, 0} esqueceu {STRVAR_1 6, 1, 0}!\rE…\r
+
+[17] f1fdaf834e
+{STRVAR_1 1, 0, 0} lembrou {STRVAR_1 6, 1, 0}!{WAIT 4}{WAIT 2}\r
+
+[18] 7d3cfe8375
+Desistir de fazer o Pokémon\nlembrar {STRVAR_1 6, 1, 0}?
+
+[19] 057ad5c9f3
+{STRVAR_1 1, 0, 0} não lembrou {STRVAR_1 6, 1, 0}!\r
+
+[21] f112fb5885
+Fazer este Pokémon esquecer\n{STRVAR_1 6, 0, 0}? Pode ser?
+
+[22] 762258cf78
+CATEG.
+
+[23] c2b6b521a7
+PODER
+
+[24] 3d61db27cf
+PRECISÃO
+
+[34] dad39ba788
+VOLTAR
+
+[35] 02c534f2f9
+ENSINAR
+
+[36] 49c118abce
+QUAL GOLPE?
+
+[39] 56a970b599
+GOLPES

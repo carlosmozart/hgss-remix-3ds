@@ -48,6 +48,21 @@
 [3] 9f69f1a861
 …Hunf! Até que você vai bem para alguém\ntão fraco.\n
 
+[4] 28a6eaa2ef
+…Hunf! Está feliz por ter vencido?\n
+
+[5] f2c23601aa
+…Hunf! Que perda de tempo.\n
+
+[6] 9f69f1a861
+…Hunf! Até que você vai bem para alguém\ntão fraco.\n
+
+[7] 28a6eaa2ef
+…Hunf! Está feliz por ter vencido?\n
+
+[8] f2c23601aa
+…Hunf! Que perda de tempo.\n
+
 [9] 6185406046
 Você tem muita coragem de\naparecer aqui…\n
 
@@ -1268,6 +1283,24 @@ Hã… Eu…\r
 
 [415] 77bb273067
 …\r…Vou treinar mais um pouco…\n
+
+[416] f7dc4faedf
+O meu PHANPY é o mais fofo do mundo.\r
+
+[417] 21759bed97
+O meu PHANPY!\n
+
+[418] 7a89e2542d
+Olhe só para isto… Que gracinha este\nPHANPY faz!\rNão é uma fofura?\nDá vontade de apertar!\n
+
+[419] d605d86ff0
+O meu TEDDIURSA é o mais fofo do mundo.\r
+
+[420] 12e0b305eb
+O meu TEDDIURSA!\n
+
+[421] 598b076fe1
+Olhe só para isto… Que gracinha este\nTEDDIURSA faz!\rNão é uma fofura?\nDá vontade de apertar!\n
 
 [422] d757fd41fc
 Somos o grupo de Treinadores da\nFederação Pokémon de Kanto.\fVamos passar por cima de você!\r
@@ -2748,8 +2781,35 @@ As derrotas… Elas também estão lá!\n
 [914] eaab7d5070
 A melhor coisa que já me aconteceu foi\ndescobrir os Pokémon.\n
 
+[915] cbbf2b2843
+Eu também crio Pokémon!\nQuer batalhar comigo?\r
+
+[916] 392afc2157
+Hã…?\n
+
+[917] c8693d99ff
+Fiz o que pude, mas não bastou.\nSem desculpas: eu perdi.\n
+
+[918] b3a8ce8253
+Beleza! Vou mostrar o poder dos\nPokémon da montanha!\r
+
+[919] 077c414394
+Piedade! Você me mostrou o seu poder!\n
+
+[920] 80cf34b95f
+Acabou. Não me importo.\nNós, Montanhistas, somos assim.\n
+
+[921] b9f38c0040
+Eu também crio Pokémon!\nQuer batalhar comigo?\r
+
 [922] 5cc7bb7629
 Oh, eca!\n
+
+[923] f2641bb4a3
+Se você combinou uma revanche, o\nlocal do oponente aparece com um “!”\fno mapa.\rDá para ver no Pokégear.\n
+
+[924] 17feefb08e
+Ei, você visitou muitos Ginásios desde\naquele dia?\r
 
 [925] 0d9ddd86d2
 Oh, quanta força você tem.\n
@@ -4902,6 +4962,24 @@ Brinquei demais!\n
 [1641] c3fa28bbb2
 Brinquei demais!\n
 
+[1642] a8536bdd1a
+Uau! Você tem mais pique do que eu!\n
+
+[1643] a8536bdd1a
+Uau! Você tem mais pique do que eu!\n
+
+[1644] a8536bdd1a
+Uau! Você tem mais pique do que eu!\n
+
+[1645] 563f760371
+Ai! Queimei a ponta do nariz!\n
+
+[1646] 563f760371
+Ai! Queimei a ponta do nariz!\n
+
+[1647] 563f760371
+Ai! Queimei a ponta do nariz!\n
+
 [1648] 77780bd44b
 Bati!\n
 
@@ -5010,6 +5088,15 @@ Não consegui me exibir…\n
 [1683] a6d11111fd
 Não consegui me exibir…\n
 
+[1684] d00e1e9b99
+Ah, não! Eu nunca consigo vencer…\n
+
+[1685] d00e1e9b99
+Ah, não! Eu nunca consigo vencer…\n
+
+[1686] d00e1e9b99
+Ah, não! Eu nunca consigo vencer…\n
+
 [1687] 4842da32cf
 Argh! Hoje NÃO é o meu dia!\n
 
@@ -5063,6 +5150,15 @@ Tsc! Fui com pressa demais…\n
 
 [1704] c46222a668
 …Hmmm…\n
+
+[1705] a79eced084
+Será que não treinei o bastante?\n
+
+[1706] a79eced084
+Será que não treinei o bastante?\n
+
+[1707] a79eced084
+Será que não treinei o bastante?\n
 
 [1708] f5cb668156
 Entendi.\nEntão é assim que você batalha.\n

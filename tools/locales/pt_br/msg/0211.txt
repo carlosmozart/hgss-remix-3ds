@@ -1,0 +1,107 @@
+# Golpes usados no campo (MOs).
+#! nomes dialogo
+
+[0] 4454fa7013
+Parece que dá para cortar esta\nárvore! Quer usar Cortar?{YESNO 0}
+
+[1] e191422594
+{STRVAR_1 0, 0, 0} usou Cortar!\r
+
+[2] ccc479f323
+Parece que dá para cortar\nesta árvore!
+
+[3] ae40aa989f
+Parece que dá para quebrar esta\npedra. Quer usar Esmaga Pedra?{YESNO 0}
+
+[4] 53cc2a3c03
+É uma pedra áspera, mas um Pokémon\ntalvez consiga quebrá-la.
+
+[5] a8b363f315
+{STRVAR_1 0, 0, 0} usou Esmaga Pedra!\r
+
+[6] c2916104d5
+Havia algo nos destroços:\n{STRVAR_1 8, 1, 0}!\r
+
+[7] 7c381d993c
+É uma rocha enorme, mas um Pokémon\ntalvez consiga empurrá-la.\rQuer usar Força?{YESNO 0}
+
+[8] fe87f0ccb1
+{STRVAR_1 0, 0, 0} usou Força!\rCom a Força de {STRVAR_1 0, 0, 0}, agora dá\npara empurrar as rochas!
+
+[9] 4673c23c3c
+É uma rocha enorme, mas um Pokémon\ntalvez consiga empurrá-la.
+
+[10] 6e8b039555
+Com a Força, agora dá para empurrar\nas rochas.
+
+[11] 1504aed2c2
+{STRVAR_1 0, 0, 0} usou Força!\r
+
+[12] ce48808726
+Com a Força de {STRVAR_1 0, 0, 0}, agora dá\npara empurrar as rochas!
+
+[13] 70b98dee7b
+A rocha caiu!
+
+[14] 0c84648e8b
+A água é de um azul profundo… Quer\nusar Surfar?{YESNO 0}
+
+[15] b9290ee3c3
+{STRVAR_1 0, 0, 0} usou Surfar!\r
+
+[16] a149740c65
+Não dá para usar Surfar com alguém\njunto de você.
+
+[17] 366799de9e
+Uma névoa densa cobre a área… Quer\nusar Descondensar?{YESNO 0}
+
+[18] 3490df6095
+{STRVAR_1 0, 0, 0} usou Descondensar!\r
+
+[19] 0986b4f4b5
+Uma névoa densa cobre a área… Será que\no golpe de um Pokémon a dissipa?
+
+[20] 0a6c2169ec
+A parede é bem rochosa…\nQuer usar Escalada?{YESNO 0}
+
+[21] 9fee571b4c
+{STRVAR_1 0, 0, 0} usou Escalada!\r
+
+[22] 8adb9cd59c
+A parede é bem rochosa… Será que o\ngolpe de um Pokémon ajuda a subir?
+
+[23] 0406fd156c
+Não dá para usar Escalada com alguém\njunto de você.
+
+[24] b4182b08d8
+É uma cachoeira enorme.\nQuer usar Cachoeira?{YESNO 0}
+
+[25] cd28f00029
+{STRVAR_1 0, 0, 0} usou Cachoeira.\r
+
+[26] 3cabb7082d
+Uma parede de água despenca com um\nrugido poderoso.
+
+[27] 681bb8939e
+Quer se teleportar para\n{STRVAR_1 4, 0, 0}, o último\flugar em que você ou os seus\fPokémon descansaram?
+
+[28] aab5a990ef
+{STRVAR_1 0, 0, 0} usou Clarão!\r
+
+[29] 284ec09911
+É um enorme redemoinho de água.\nQuer usar Redemoinho?{YESNO 0}
+
+[30] 06657eecf3
+{STRVAR_1 0, 0, 0} usou Redemoinho.\r
+
+[31] 9f8dcfafd7
+A água gira sem parar com um\nrugido poderoso.
+
+[32] 0d31a18379
+É uma árvore de bom tamanho. Quer\nusar Cabeçada?{YESNO 0}
+
+[33] 14db0a1b76
+{STRVAR_1 0, 0, 0} usou Cabeçada.\r
+
+[34] 805c1c7d0b
+Há uma árvore grande e imponente.\nParece que dá para usar Cabeçada nela!

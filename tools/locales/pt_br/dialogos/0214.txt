@@ -1,0 +1,6 @@
+# Avisos de qual tela usar.
+#! nomes dialogo
+[0] Toque na tela de baixo.
+[1] Olhe para a tela de baixo.{YESNO 1}
+[2] Use a tela de cima.{YESNO 2}
+[3] Olhe para a tela de cima.{YESNO 3}

@@ -1,0 +1,12 @@
+# Receber e achar itens.
+#! nomes dialogo
+[0] {V3, 0, 0} conseguiu {V8, 1, 0}!
+[1] A Bolsa está cheia...
+[2] {V3, 0, 0} guardou {V8, 1, 0} no bolso {V8, 2, 0}!
+[3] {V3, 0, 0} achou {V8, 1, 0}!
+[4] Você conseguiu {V8, 0, 0}!|Que pena! A Bolsa está cheia...
+[5] {V3, 0, 0} guardou {V8, 1, 0} na Bolsa.
+[6] {V3, 0, 0} achou {V8, 1, 0} {V6, 2, 0}!
+[7] {V3, 0, 0} conseguiu {COLOR 2}{V8, 1, 0}{COLOR 0}!
+[8] {V3, 0, 0} conseguiu {COLOR 1}{V8, 1, 0}{COLOR 0}!
+[9] {V3, 0, 0} guardou {V8, 1, 0} no bolso {COLOR 2}{V31, 2, 0}{COLOR 0}.

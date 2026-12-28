@@ -1,0 +1,11 @@
+# Palavras das Ruínas de Alph.
+#! nomes dialogo
+
+[0] ac47189c97
+FUGA
+
+[1] 0ff676fc94
+LUZ
+
+[2] f4a1a28697
+ÁGUA

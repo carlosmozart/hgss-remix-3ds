@@ -1,0 +1,14 @@
+# Concurso de Insetos: trocar o Pokémon capturado.
+#! nomes dialogo
+
+[0] cc05179a49
+Você capturou {STRVAR_1 0, 0, 0}!
+
+[1] 86db5dec89
+Quer ficar com {STRVAR_1 0, 0, 0} no lugar\nde {STRVAR_1 0, 1, 0}?
+
+[2] 31249cbd36
+Você soltou {STRVAR_1 0, 1, 0} e\ncapturou {STRVAR_1 0, 0, 0}!
+
+[3] 66629e5cb9
+Você soltou {STRVAR_1 0, 0, 0} e ficou\ncom {STRVAR_1 0, 1, 0}!

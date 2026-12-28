@@ -1,0 +1,8 @@
+# De onde veio o Pokémon (resumo).
+#! nomes dialogo tela=100
+[0] ~Casal da Creche
+[1,2] ~Troca por conexão
+[8] ~Terra distante
+[9] ~Viajante
+[12] ~Zona Misteriosa
+[13] ~Sr. Pokémon

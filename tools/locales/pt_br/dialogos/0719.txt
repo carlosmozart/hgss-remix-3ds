@@ -1,0 +1,3 @@
+# Tela de título.
+#! nomes dialogo tela=110
+[0] ~TOQUE PARA COMEÇAR

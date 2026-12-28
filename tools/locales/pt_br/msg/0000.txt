@@ -1,0 +1,32 @@
+# Álbum de Fotos.
+#! nomes dialogo tela=52
+
+[0] bb1b38004d
+SAIR
+
+[1] 0fa2ff5785
+VER
+
+[2] d6f5636098
+APAGAR
+
+[3] 3bf08a84f1
+MOVER
+
+[4] 1507c40f04
+VOLTAR
+
+[5] b9d22dfccb
+Escolha uma foto.
+
+[6] 422baf1aaf
+O que você quer fazer com a\nfoto escolhida?
+
+[7] 27e4b21372
+Trocar com qual foto?
+
+[8] f5bb2b1921
+As fotos escolhidas trocaram de lugar.
+
+[9] 6cf2bd2a76
+Quer mesmo apagar esta foto?

@@ -1,0 +1,149 @@
+# Créditos do jogo. Só os títulos: os nomes ficam iguais.
+#! nomes dialogo tela=172
+
+[0] 543df5f5fe dialogo=0
+{COLOR 1}{ALN_CENTER} Pokémon Versão HeartGold\n{COLOR 0}\n{ALN_CENTER} Equipe de Produção\n\n
+
+[1] 21aef12b1c dialogo=0
+{COLOR 1}{ALN_CENTER} Pokémon Versão SoulSilver\n{COLOR 0}\n{ALN_CENTER} Equipe de Produção\n\n
+
+[2] 6e3a0a73bb
+Equipe de Produção
+
+[3] 093580d34f
+{COLOR 2}Direção{COLOR 0}
+
+[5] 3c4fe4faa0
+{COLOR 2}Direção de Arte{COLOR 0}
+
+[7] 6159d4e6a6
+{COLOR 2}Líder de Design do Jogo{COLOR 0}
+
+[9] f295b96099
+{COLOR 2}Líder de Programação{COLOR 0}
+
+[11] 18e951845d
+{COLOR 2}Líder de Música{COLOR 0}
+
+[13] 667ea7fcd2
+{COLOR 2}Programação{COLOR 0}
+
+[20] 44e4d9dab0
+{COLOR 2}Apoio à Programação{COLOR 0}
+
+[21] c25680076d
+{COLOR 2}           e{COLOR 0}
+
+[22] f4ac9ac16a
+{COLOR 2}Programação do Sistema{COLOR 0}
+
+[36] 86d1339470
+{COLOR 2}Design Gráfico{COLOR 0}
+
+[45] b4d49bf877
+{COLOR 2}Composição Musical{COLOR 0}
+
+[50] ca784a5c77
+{COLOR 2}Efeitos Sonoros{COLOR 0}
+
+[53] 2c6396d4af
+{COLOR 2}Vozes dos Pokémon{COLOR 0}
+
+[55] 282b0793c1
+{COLOR 2}Design do Jogo{COLOR 0}
+
+[68] a73ff5ee05
+{COLOR 2}Roteiro do Jogo{COLOR 0}
+
+[72] 4c50fd4142
+{COLOR 2}Design dos Mapas{COLOR 0}
+
+[76] 4a47e028df
+{COLOR 2}Textos da Pokédex{COLOR 0}
+
+[79] 99331021de
+{COLOR 2}Design dos Parâmetros{COLOR 0}
+
+[85] bcb326558b
+{COLOR 2}Design dos Eventos{COLOR 0}
+
+[90] 30cb8981e5
+{COLOR 2}Design dos Pokémon{COLOR 0}
+
+[111] 4986c9052c
+{COLOR 2}Supervisão Gráfica{COLOR 0}
+
+[113] df0c46bdf5
+{COLOR 2}Localização em Inglês{COLOR 0}
+
+[116] 001ddf1cea
+{COLOR 2}Tradução{COLOR 0}
+
+[119] 20b0046ffc
+{COLOR 2}Edição da Versão em Inglês{COLOR 0}
+
+[123] e048682984
+{COLOR 2}Arte da Versão em Inglês{COLOR 0}
+
+[127] b958262901
+{COLOR 2}Localização na NOA{COLOR 0}
+
+[131] 6a472cd110
+{COLOR 2}Testes do Produto na NOA{COLOR 0}
+
+[143] 01d3a3fe75
+{COLOR 2}Apoio de Qualidade da NOE{COLOR 0}
+
+[147] c586bb0add
+{COLOR 2}Localização{COLOR 0}
+
+[158] 282b0793c1
+{COLOR 2}Design do Jogo{COLOR 0}
+
+[161] 1700aac328
+{COLOR 2}Direção Mecânica{COLOR 0}
+
+[163] 19bfaff988
+{COLOR 2}Design Mecânico{COLOR 0}
+
+[172] ba1b3ea6d9
+{COLOR 2}Coordenação de Programação{COLOR 0}
+
+[174] 667ea7fcd2
+{COLOR 2}Programação{COLOR 0}
+
+[176] 40b64dffa2
+{COLOR 2}Gerência do Projeto{COLOR 0}
+
+[178] bf05c5ce36
+{COLOR 2}Suporte Técnico{COLOR 0}
+
+[180] 03ec28d5ea
+{COLOR 2}Gerência de Testes da NCL{COLOR 0}
+
+[188] baea6ec0ab
+{COLOR 2}Testes do Produto na NCL{COLOR 0}
+
+[190] 6fb2bbab0b
+{COLOR 2}Agradecimentos Especiais{COLOR 0}
+
+[227] c41b5ade6d
+{COLOR 2}Supervisão de Informações{COLOR 0}
+
+[232] b53358d43d
+{COLOR 2}Arte{COLOR 0}
+
+[237] dbe73dc474
+{COLOR 2}Coordenação{COLOR 0}
+
+[242] 5b67487f40
+{COLOR 2}Produção{COLOR 0}
+
+[247] f1b12b1804
+{COLOR 2}Produção Executiva{COLOR 0}
+
+[249] f1b12b1804
+{COLOR 2}Produção Executiva{COLOR 0}
+
+[251] f1b12b1804
+{COLOR 2}Produção Executiva{COLOR 0}

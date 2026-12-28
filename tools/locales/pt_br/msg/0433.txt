@@ -1,0 +1,44 @@
+# Balcão das Raspadinhas.
+#! nomes dialogo tela=88
+
+[0] f147c71697
+Boas-vindas!\rQuer Raspadinhas? São três por {STRVAR_1 50, 0, 0} PB.\r
+
+[1] fc05207ab4
+Quer comprar Raspadinhas?{YESNO 0}
+
+[2] e18cbb2249
+RASPAR
+
+[3] 9c9cf99982
+INFORMAÇÕES
+
+[4] 1507c40f04
+CANCELAR
+
+[5] 9f2de11df9
+Volte sempre.
+
+[6] ecd2cd827e
+Você pode comprar três Raspadinhas\npor {STRVAR_1 50, 0, 0} PB.\rEm cada Raspadinha há figuras de\nPokémon escondidas.\rVocê pode raspar cada cartão\ntrês vezes.\rSe a mesma figura aparecer três vezes,\nvocê ganha um prêmio, como uma Fruta!\r
+
+[7] ab9f8491a5
+São {STRVAR_1 50, 2, 0} PB por três Raspadinhas.\nPode ser?{YESNO 0}
+
+[10] 61a1e79d39
+Certo, escolha três Raspadinhas.\r
+
+[11] ceaa026bb3
+Parabéns!\rRaspadinhas premiadas: {STRVAR_1 50, 0, 0}!\r
+
+[12] 7edc7e9a8c
+Que pena! Não há mais espaço\npara {STRVAR_1 8, 0, 0}!\r
+
+[13] 8fee34ada4
+Você recebeu {STRVAR_1 50, 1, 0} {STRVAR_1 8, 0, 0}!
+
+[14] f0528db3fe
+Lamento, mas você não tem PB\nsuficientes. Volte sempre.
+
+[15] 1bb0c500e9
+Boas-vindas! Quer Raspadinhas?\rVocê pode comprar três Raspadinhas\npor {STRVAR_1 50, 0, 0} PB.\rEm cada Raspadinha há figuras de\nPokémon escondidas.\rVocê pode raspar cada cartão\ntrês vezes.\rSe a mesma figura aparecer três vezes,\nvocê ganha um prêmio, como uma Fruta.\rAlém disso, a figura do DITTO\npode se transformar em qualquer\foutro Pokémon.\rBoa sorte para combinar as figuras!\r

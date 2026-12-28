@@ -1,0 +1,17 @@
+# Torre Enterrada: GROUDON.
+#! nomes dialogo
+
+[0] ac87a6272f
+GROUDON: Grrgggrrrrah!\r
+
+[1] 0e7d657460
+GROUDON desapareceu…
+
+[2] 3b5316ae50
+Ora, olá! Isso não é coisa que se vê\ntodo dia!\rAquele Pokémon é GROUDON, o lendário do\nmito de Hoenn sobre como aquela região\ftomou forma.\rEntendo…\rA Torre Enterrada foi construída pelo\npovo de Hoenn.\r
+
+[3] 580acb97c4
+A Torre que une o mar, a terra e o céu…\rGROUDON não era o único Pokémon citado\nno mito de Hoenn…\rEste lugar ainda pode esconder\nsegredos…\r
+
+[4] e558b12483
+Um Professor Pokémon que entenda do\nassunto talvez conte mais quando você\fmostrar GROUDON.\rUfa!\rHá tantas ligações entre os Pokémon e\nos mitos.\rAté mais.\r

@@ -1,0 +1,33 @@
+# Entregas: presentes e encomendas da mãe.
+#! nomes dialogo
+[0] Bom dia. Você deve ser {V3, 0, 0}.|Recebi um presente para você. Aqui está!
+[1] Boa tarde. Você deve ser {V3, 0, 0}.|Recebi um presente para você. Aqui está!
+[2] Boa noite. Você deve ser {V3, 0, 0}.|Recebi um presente para você. Aqui está!
+[3] Não recebi outros presentes para você.|Aguardamos a sua próxima visita.
+[4] Lamento, mas a sua equipe está cheia. Ainda não posso entregar isto.
+[5] Mais deste item, {V8, 0, 0}? Você já tem demais para aceitar outro.
+[6] Para aceitar isto, você precisa abrir espaço para objetos de decoração.
+[7] {V3, 0, 0} recebeu {COLOR 101}{V0, 1, 0}{COLOR 0}!
+[8] {V3, 0, 0} recebeu um {COLOR 1}Ovo de Pokémon{COLOR 0}!
+[9] {V3, 0, 0} recebeu de presente {COLOR 1}{V8, 1, 0}{COLOR 0}!
+[11] {V3, 0, 0} recebeu de presente {COLOR 1}{V10, 1, 0}{COLOR 0}!
+[10] {V3, 0, 0} recebeu as {COLOR 1}Regras {V26, 1, 0}{COLOR 0}!
+[12] {V3, 0, 0} recebeu de presente {COLOR 1}{V31, 1, 0}{COLOR 0}!
+[13] {V3, 0, 0} recebeu o {COLOR 1}Ovo de MANAPHY{COLOR 0}!
+[14] {V3, 0, 0} recebeu um {COLOR 1}Cartão de Sócio{COLOR 0}.
+[15] {V3, 0, 0} recebeu a {COLOR 1}Carta do Oak{COLOR 0}!
+[16] {V3, 0, 0} recebeu uma {COLOR 1}Flauta Celeste{COLOR 0}!
+[17] {V3, 0, 0} recebeu uma {COLOR 1}Chave Secreta{COLOR 0}!
+[18] {V3, 0, 0} recebeu uma {COLOR 1}Foto de Lembrança{COLOR 0}!
+[19] {V3, 0, 0} recebeu um {COLOR 1}Mapa de Rota{COLOR 0}: {V4, 1, 0}!
+[20] Aguardamos a sua próxima visita.
+[21] {V3, 0, 0} recebeu o aplicativo do Pokétch {COLOR 1}{V24, 1, 0}{COLOR 0}!
+[22] ...Opa. {V3, 0, 0}, você ainda não tem um Pokétch.|Não posso entregar este aplicativo sem o Pokétch.
+[23] {V3, 0, 0} ganhou {COLOR 1}{V39, 1, 0}{COLOR 0}!|{V1, 2, 0} recebeu {V39, 1, 0}!
+[24,25] Ah, não, {V3, 0, 0}! O seu Álbum de Fotos está cheio.|Pode voltar quando abrir espaço no Álbum?
+[26] Ah, não, {V3, 0, 0}! Esse Mapa de Rota!|Já tem {V4, 1, 0} nele, não tem?
+[27] Bom dia. Você é {V3, 0, 0}, certo?|Tenho uma encomenda da sua mãe. Aqui está!
+[28] Boa tarde. Você é {V3, 0, 0}, certo?|Tenho uma encomenda da sua mãe. Aqui está!
+[29] Boa noite. Você é {V3, 0, 0}, certo?|Tenho uma encomenda da sua mãe. Aqui está!
+[30] Não tenho mais encomendas para você.|Será um prazer atender você de novo!
+[31] Esta versão não pode receber presentes.

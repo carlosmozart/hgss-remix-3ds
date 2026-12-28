@@ -355,6 +355,16 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
   com medo”, “parece sentir frio”, e não “assustado” nem “cansada”. Com “O seu Pokémon”,
   o masculino concorda com a palavra Pokémon e vale para todos.
 
+### Eventos e telas soltas
+
+- Mystri Stage é Palco Mystri; Sinjoh Ruins, Ruínas Sinjoh; Distortion World, Mundo da
+  Distorção; Embedded Tower, Torre Enterrada.
+- Nos créditos, só os títulos mudam; os nomes das pessoas ficam iguais.
+- Relatório UNOWN: cada palavra começa com a letra do UNOWN; K, W e Y usam KARMA, WATT
+  e YANG.
+- Datas na ordem dia, mês, ano (04 jul. 2026). No Cartão: SALDO, PONTOS, V e D.
+- Scratch-Off Card é Raspadinha; Photo Album é Álbum de Fotos.
+
 ### Menu do port (L + R + Y)
 
 - Abas: VISUAL, BATALHA, JOGO, SISTEMA e TESTES. Nomes e explicações em

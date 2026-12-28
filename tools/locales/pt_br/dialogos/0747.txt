@@ -1,0 +1,28 @@
+# Lembrar, ensinar e esquecer golpes.
+#! nomes dialogo tela=64
+[0] Qual golpe ensinar a {V1, 0, 0}?
+[1] Quer ensinar {V6, 1, 0}?
+[2] Desistir de ensinar um golpe novo a {V1, 0, 0}?
+[3] {V1, 0, 0} aprendeu {V6, 1, 0}!
+[4] {V1, 0, 0} está tentando aprender {V6, 1, 0}!|Mas {V1, 0, 0} não pode saber mais do que quatro golpes.|Quer apagar um golpe para abrir espaço para {V6, 1, 0}?
+[5,16] 1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}... {PAUSE 20}... Puf!{WAIT 3}{WAIT 5}|{V1, 0, 0} esqueceu {V6, 1, 0}!|E...
+[6] {V1, 0, 0} aprendeu {V6, 1, 0}!{WAIT 4}{WAIT 2}
+[7] Desistir de ensinar {V6, 1, 0}?
+[8] {V1, 0, 0} não aprendeu {V6, 1, 0}!
+[10] É {V6, 0, 0} o golpe que você quer apagar?
+[11] Qual golpe {V1, 0, 0} deve lembrar?
+[12] Quer lembrar o golpe {V6, 1, 0}?
+[13] Desistir de fazer {V1, 0, 0} lembrar um golpe?
+[14] {V1, 0, 0} lembrou o golpe {V6, 1, 0}, que tinha esquecido!
+[15] {V1, 0, 0} quer lembrar {V6, 1, 0}!|Mas {V1, 0, 0} não pode saber mais do que quatro golpes.|Quer apagar um golpe para abrir espaço para {V6, 1, 0}?
+[17] {V1, 0, 0} lembrou {V6, 1, 0}!{WAIT 4}{WAIT 2}
+[18] Desistir de fazer o Pokémon lembrar {V6, 1, 0}?
+[19] {V1, 0, 0} não lembrou {V6, 1, 0}!
+[21] Fazer este Pokémon esquecer {V6, 0, 0}? Pode ser?
+[22] ~CATEG.
+[23] ~PODER
+[24] ~PRECISÃO
+[34] ~VOLTAR
+[35] ~ENSINAR
+[36] ~QUAL GOLPE?
+[39] ~GOLPES

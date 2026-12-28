@@ -1,0 +1,56 @@
+# Cartão de Treinador.
+#! nomes dialogo tela=120
+
+[0] 564450063c
+Nº ID
+
+[1] a9d371451b
+NOME
+
+[2] 6bfef49ec2
+SALDO
+
+[4] ec7bd9952f
+PONTOS
+
+[5] 64269f9bd2
+TEMPO
+
+[6] 27e907c670
+INÍCIO DA JORNADA
+
+[7] 7caf744a1e
+1º HALL DA FAMA
+
+[8] 94a621970d
+CONEXÕES
+
+[9] 81e4aef41f
+BATALHAS
+
+[10] 14bdcfb1dd
+TROCAS
+
+[14] 77dfd2135f
+Voltar
+
+[15] 214c13ca2c
+Toque para virar.
+
+[16] 1d6bc16be7
+Assinar
+
+[17] 3971ad99e7
+Quer assinar o seu Cartão?
+
+[18] 996fc0bd7b
+A sua assinatura atual será apagada.\nTudo bem?
+
+[22] d713510811
+{STRVAR_1 51, 4, 0} {STRVAR_34 16, 3, 0} 20{STRVAR_1 51, 2, 0}
+
+[23] e2415cb7f6
+V
+
+[24] d160e0986a
+D

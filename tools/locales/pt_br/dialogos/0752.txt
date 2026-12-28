@@ -1,0 +1,52 @@
+# Os sete irmãos da semana e as fitas que eles dão.
+#! nomes dialogo
+[0] Monica: Prazer em conhecer você. Eu sou a Monica, da segunda-feira.|Como prova da nossa amizade, tenho um presente para você!
+[1] Monica: Este item aumenta o poder dos golpes do tipo Voador.|Coloque em um Pokémon pássaro.
+[2] Monica: Os meus irmãos e irmãs estão espalhados por aí.|Veja se consegue encontrar todos!
+[3] Monica: Ah, não! Hoje não é segunda-feira. Até outro dia!
+[4] Tuscany: Permita que eu me apresente. Eu sou a Tuscany, da terça-feira.|Como cartão de visita, aceite este presente: uma Colher Torta.
+[5] Tuscany: Não é uma graça?|Ela fortalece os golpes do tipo Psíquico.|Tenho certeza de que será útil.
+[6] Tuscany: Você já conheceu a Monica, a minha irmã mais velha?|Ou o Wesley, o meu irmão mais novo?|Eu sou a segunda de sete irmãos.
+[7] Tuscany: A terça-feira acabou e eu nem percebi...|Vejo você na próxima terça-feira...
+[8] Wesley: Eu sou o Wesley, da quarta-feira.|Prazer em conhecer você. Aceite uma lembrança.
+[9] Wesley: A Faixa Preta reforça o poder dos golpes do tipo Lutador.
+[10] Wesley: Se você me encontrou, já deve ter conhecido os meus irmãos e irmãs.|Ou foi só sorte?
+[11] Wesley: Não acredito! A quarta-feira já acabou! Até a semana que vem!
+[12] Arthur: Quem é você?|Eu sou o Arthur, da quinta-feira.|Tome, fique com isto!
+[13] Arthur: Se você usa golpes do tipo Pedra, dê isso ao seu Pokémon.|Aumenta a força dos golpes do tipo Pedra.
+[14] Arthur: Eu sou o Arthur, da quinta-feira! Sou o segundo filho homem de sete irmãos!
+[15] Arthur: Para você, o meio da semana é a quarta-feira? Ou é a quinta-feira?|Pense nisso, e até a próxima quinta-feira!
+[16] Frieda: Uhu! É sexta-feira!|Eu sou a Frieda, da sexta-feira! Prazer!|Tome uma Farpa Venenosa!
+[17] Frieda: Dê a um Pokémon que tenha golpes do tipo Venenoso.|Ah! É demais!|Você vai se espantar com a força que os golpes do tipo Venenoso ganham!
+[18] Frieda: Oiê! De que dia você gosta?|Eu amo a sexta-feira. Sem dúvida nenhuma!|Você também não acha ótima?
+[19] Frieda: Ah, hoje não é sexta-feira?|Puxa... Queria que todo dia fosse sexta-feira. Seria tão divertido!
+[20] Santos: ...É sábado...|Eu sou o Santos, do sábado...|Tome isto...
+[21] Santos: ...|Areia Macia...|Os golpes do tipo Terra ficam mais fortes... Você vai se assustar...
+[22] Santos: ...|Vejo você em outro sábado...
+[23] Santos: Hoje é sábado... Não... Espere... Hã?|Então até o próximo sábado...
+[24] Sunny: Oi! Eu sou a Sunny, do domingo. Quer dizer que hoje é domingo!|Pediram para eu dar isto a você quando a gente se encontrasse!
+[25] Sunny: Aquele negócio...|Hum...|...O que era mesmo?|...|Ah! Lembrei!|É para um Pokémon que sabe golpes do tipo Elétrico segurar.|A minha irmã Monica disse que fortalece os golpes do tipo Elétrico!
+[26] Sunny: A minha irmã Monica... A minha irmã Tuscany... O meu irmão Wesley... O meu irmão Arthur... A minha irmã Frieda... E o meu irmão Santos.|Todos são mais velhos do que eu!
+[27] Sunny: Hã? Hoje não é domingo? Hum... Esqueci!
+[28] Monica: Ei, você! Foi você que encontrou todos os meus irmãos! É, você!|A gente já tem uma boa amizade, não acha?|E, como temos uma boa amizade, vou dar a você esta Fita do Alerta!
+[29] Monica: Essa Fita do Alerta ficou ótima no seu Pokémon...
+[30] {V0, 0, 0} pôs a Fita do Alerta!
+[31,35,39,43,47,51,55] Só dá para ganhar uma fita por semana...|Se quiser outra fita, venha me procurar de novo na semana que vem!
+[32] Tuscany: Ei, você! Foi você que encontrou todos os meus irmãos! Sim, você!|Já temos uma boa amizade, não concorda?|E, como temos uma boa amizade, vou dar a você esta Fita do Choque!
+[33] Tuscany: Essa Fita do Choque ficou ótima no seu Pokémon...
+[34] {V0, 0, 0} pôs a Fita do Choque!
+[36] Wesley: Ei, você! Foi você que encontrou todos os meus irmãos! É, você!|A gente já tem uma boa amizade, não acha?|E, como temos uma boa amizade, vou dar a você esta Fita da Tristeza!
+[37] Wesley: Essa Fita da Tristeza ficou ótima no seu Pokémon...
+[38] {V0, 0, 0} pôs a Fita da Tristeza!
+[40] Arthur: Ei, você encontrou todos os meus irmãos, não foi?|A gente já tem uma boa amizade, não acha?|E, como temos uma boa amizade, vou dar a você esta Fita do Descuido!
+[41] Arthur: Essa Fita do Descuido ficou ótima no seu Pokémon...
+[42] {V0, 0, 0} pôs a Fita do Descuido!
+[44] Frieda: Ei, foi você que encontrou todos os meus irmãos, não foi?|A gente já tem uma boa amizade, não acha?|E, como temos uma boa amizade, vou dar a você esta Fita do Relaxamento!
+[45] Frieda: Essa Fita do Relaxamento ficou ótima no seu Pokémon...
+[46] {V0, 0, 0} pôs a Fita do Relaxamento!
+[48] Santos: ... Você encontrou todos os meus irmãos...|A gente tem uma boa amizade... ...Né?|Tome... Fique com esta Fita da Soneca...
+[49] Santos: Essa Fita da Soneca ficou boa no seu Pokémon...
+[50] {V0, 0, 0} pôs a Fita da Soneca!
+[52] Sunny: Ei, você encontrou todos os meus irmãos!|A gente já tem uma boa amizade, né?|E, como temos uma boa amizade, vou dar a você esta Fita do Sorriso!
+[53] Sunny: Essa Fita do Sorriso ficou ótima no seu Pokémon...
+[54] {V0, 0, 0} pôs a Fita do Sorriso!

@@ -1,0 +1,37 @@
+# Golpes usados no campo (MOs).
+#! nomes dialogo
+[0] Parece que dá para cortar esta árvore! Quer usar Cortar?
+[1] {V0, 0, 0} usou Cortar!
+[2] Parece que dá para cortar esta árvore!
+[3] Parece que dá para quebrar esta pedra. Quer usar Esmaga Pedra?
+[4] É uma pedra áspera, mas um Pokémon talvez consiga quebrá-la.
+[5] {V0, 0, 0} usou Esmaga Pedra!
+[6] Havia algo nos destroços: {V8, 1, 0}!
+[7] É uma rocha enorme, mas um Pokémon talvez consiga empurrá-la.|Quer usar Força?
+[8] {V0, 0, 0} usou Força!|Com a Força de {V0, 0, 0}, agora dá para empurrar as rochas!
+[9] É uma rocha enorme, mas um Pokémon talvez consiga empurrá-la.
+[10] Com a Força, agora dá para empurrar as rochas.
+[11] {V0, 0, 0} usou Força!
+[12] Com a Força de {V0, 0, 0}, agora dá para empurrar as rochas!
+[13] A rocha caiu!
+[14] A água é de um azul profundo... Quer usar Surfar?
+[15] {V0, 0, 0} usou Surfar!
+[16] Não dá para usar Surfar com alguém junto de você.
+[17] Uma névoa densa cobre a área... Quer usar Descondensar?
+[18] {V0, 0, 0} usou Descondensar!
+[19] Uma névoa densa cobre a área... Será que o golpe de um Pokémon a dissipa?
+[20] A parede é bem rochosa... Quer usar Escalada?
+[21] {V0, 0, 0} usou Escalada!
+[22] A parede é bem rochosa... Será que o golpe de um Pokémon ajuda a subir?
+[23] Não dá para usar Escalada com alguém junto de você.
+[24] É uma cachoeira enorme. Quer usar Cachoeira?
+[25] {V0, 0, 0} usou Cachoeira.
+[26] Uma parede de água despenca com um rugido poderoso.
+[27] Quer se teleportar para {V4, 0, 0}, o último lugar em que você ou os seus Pokémon descansaram?
+[28] {V0, 0, 0} usou Clarão!
+[29] É um enorme redemoinho de água. Quer usar Redemoinho?
+[30] {V0, 0, 0} usou Redemoinho.
+[31] A água gira sem parar com um rugido poderoso.
+[32] É uma árvore de bom tamanho. Quer usar Cabeçada?
+[33] {V0, 0, 0} usou Cabeçada.
+[34] Há uma árvore grande e imponente. Parece que dá para usar Cabeçada nela!

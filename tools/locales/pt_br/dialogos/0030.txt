@@ -1,0 +1,13 @@
+# Cameron, o Fotógrafo.
+#! nomes dialogo
+[0] Olá! Eu apareço quando você menos espera! Sou o Cameron, o Fotógrafo.|Como você é fotogenia pura! Que tal tirar uma foto?
+[1] Então vamos lá! Todo mundo a postos!
+[2] Isso, isso! A foto ficou ótima!|Você pode ver todas as fotos no seu PC.
+[3] Espere um instante!|O meu poder sobre-humano me diz que o seu Álbum de Fotos está cheio!|Desculpe o incômodo, mas você pode apagar algumas fotos antes de falar comigo de novo?
+[4] Hmmm... Parece que você não tem um Álbum de Fotos.|Para guardar as fotos, você precisa de um.|O meu irmão mais velho tem um estúdio de fotos na Cidade de Goldenrod. Que tal ir lá buscar um?
+[5] Que timidez, hein?
+[6] Há uma câmera automática aqui.|Quer tirar uma foto?
+[7] A câmera vai tirar uma foto.
+[8] A foto foi tirada com sucesso.
+[9] O Álbum de Fotos está cheio.|Apague algumas fotos antes de voltar.
+[10] Você não tem um Álbum de Fotos.|Vá até a Cidade de Goldenrod. Há um túnel lá... E volte com um Álbum de Fotos.

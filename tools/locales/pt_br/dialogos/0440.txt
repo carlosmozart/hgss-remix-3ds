@@ -1,0 +1,47 @@
+# Créditos do jogo. Só os títulos: os nomes ficam iguais.
+#! nomes dialogo tela=172
+[0] ~{COLOR 1}{ALN_CENTER} Pokémon Versão HeartGold//{COLOR 0}//{ALN_CENTER} Equipe de Produção
+[1] ~{COLOR 1}{ALN_CENTER} Pokémon Versão SoulSilver//{COLOR 0}//{ALN_CENTER} Equipe de Produção
+[2] ~Equipe de Produção
+[3] ~{COLOR 2}Direção{COLOR 0}
+[5] ~{COLOR 2}Direção de Arte{COLOR 0}
+[7] ~{COLOR 2}Líder de Design do Jogo{COLOR 0}
+[9] ~{COLOR 2}Líder de Programação{COLOR 0}
+[11] ~{COLOR 2}Líder de Música{COLOR 0}
+[13,174] ~{COLOR 2}Programação{COLOR 0}
+[20] ~{COLOR 2}Apoio à Programação{COLOR 0}
+[21] ~{COLOR 2}           e{COLOR 0}
+[22] ~{COLOR 2}Programação do Sistema{COLOR 0}
+[36] ~{COLOR 2}Design Gráfico{COLOR 0}
+[45] ~{COLOR 2}Composição Musical{COLOR 0}
+[50] ~{COLOR 2}Efeitos Sonoros{COLOR 0}
+[53] ~{COLOR 2}Vozes dos Pokémon{COLOR 0}
+[55,158] ~{COLOR 2}Design do Jogo{COLOR 0}
+[68] ~{COLOR 2}Roteiro do Jogo{COLOR 0}
+[72] ~{COLOR 2}Design dos Mapas{COLOR 0}
+[76] ~{COLOR 2}Textos da Pokédex{COLOR 0}
+[79] ~{COLOR 2}Design dos Parâmetros{COLOR 0}
+[85] ~{COLOR 2}Design dos Eventos{COLOR 0}
+[90] ~{COLOR 2}Design dos Pokémon{COLOR 0}
+[111] ~{COLOR 2}Supervisão Gráfica{COLOR 0}
+[113] ~{COLOR 2}Localização em Inglês{COLOR 0}
+[116] ~{COLOR 2}Tradução{COLOR 0}
+[119] ~{COLOR 2}Edição da Versão em Inglês{COLOR 0}
+[123] ~{COLOR 2}Arte da Versão em Inglês{COLOR 0}
+[127] ~{COLOR 2}Localização na NOA{COLOR 0}
+[131] ~{COLOR 2}Testes do Produto na NOA{COLOR 0}
+[143] ~{COLOR 2}Apoio de Qualidade da NOE{COLOR 0}
+[147] ~{COLOR 2}Localização{COLOR 0}
+[161] ~{COLOR 2}Direção Mecânica{COLOR 0}
+[163] ~{COLOR 2}Design Mecânico{COLOR 0}
+[172] ~{COLOR 2}Coordenação de Programação{COLOR 0}
+[176] ~{COLOR 2}Gerência do Projeto{COLOR 0}
+[178] ~{COLOR 2}Suporte Técnico{COLOR 0}
+[180] ~{COLOR 2}Gerência de Testes da NCL{COLOR 0}
+[188] ~{COLOR 2}Testes do Produto na NCL{COLOR 0}
+[190] ~{COLOR 2}Agradecimentos Especiais{COLOR 0}
+[227] ~{COLOR 2}Supervisão de Informações{COLOR 0}
+[232] ~{COLOR 2}Arte{COLOR 0}
+[237] ~{COLOR 2}Coordenação{COLOR 0}
+[242] ~{COLOR 2}Produção{COLOR 0}
+[247,249,251] ~{COLOR 2}Produção Executiva{COLOR 0}

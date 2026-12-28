@@ -1,0 +1,11 @@
+# Carimbo de Pegadas.
+#! nomes dialogo tela=36
+
+[1] bb1b38004d
+SAIR
+
+[2] 7f990a65af
+Quer parar de brincar com o Carimbo\nde Pegadas?
+
+[3] ebc6c9a060
+O Carimbo de Pegadas encerrou.

@@ -1,0 +1,45 @@
+# Relatório UNOWN. As palavras de 20 a 45 começam com a letra do UNOWN mostrado.
+#! nomes dialogo tela=184
+[0] ~VOLTAR
+[1] ~Relatório UNOWN
+[3] ~Número de UNOWN
+[4] ~Formas atuais: {V51, 0, 0}
+[6] ~184:Achei um quebra-cabeça estranho nas ruínas. Resolvi e, de repente, um buraco se abriu no chão e eu caí na sala de baixo! Eu devia saber que ruínas antigas teriam truques assim.
+[7] ~184:Havia uma estátua de pedra onde eu caí. Talvez fosse um salão de recepção. Então, de repente, os UNOWN apareceram. O quebra-cabeça era uma espécie de chave, que acordou os UNOWN. Estas ruínas ficaram difíceis.
+[8] ~184:Se você ligar o rádio nas ruínas, vai captar ondas misteriosas! É a prova de que os UNOWN se comunicam por ondas de rádio!
+[9] ~184:Há tantos UNOWN quantas são as letras do alfabeto. No momento, confirmamos que existem 26 formas de UNOWN. Será que você consegue achar todas as 26?
+[10] ~184:Sozinhos, eles não parecem fazer sentido, mas, quando vários UNOWN ficam em ordem, começam a fazer. Na natureza, parecem espalhados ao acaso, mas a verdade é que seguem uma ordem bem específica.
+[11] ~184:Neste relatório, a equipe do centro de pesquisa separou e pôs em ordem os UNOWN espalhados. Assim fica bem mais fácil entender os UNOWN.
+[12] ~184:Há letras UNOWN riscadas no chão das ruínas. Achar a sala parece uma enorme descoberta! Os Pesquisadores se empolgaram e disseram que iam lá conferir.
+[13] ~184:Não existem só 26 formas de UNOWN. Descobriram mais duas! Mas onde será que essas outras duas formas se escondem...?
+[14] ~184:{CURSOR_Y 24}Estas são as letras riscadas no chão da sala pequena, copiadas neste relatório.
+[15] ~150:{CURSOR_Y 72}OS NOSSOS AMIGOS OLHAM PARA O ALTO E NOS SAÚDAM DE CORAÇÃO
+[16] ~184:{CURSOR_Y 120}Ainda não sabemos o que isso pode querer dizer.
+[17] ~184:Os Pesquisadores disseram que vão ter de examinar as ruínas de novo, mas...?
+[18] ~184:No passado, parece que os UNOWN viviam nestas ruínas com parentes dos humanos. Na parte de baixo das ruínas há uma estátua de Pokémon. Entendemos que foram esses parentes que a fizeram.
+[19] ~184:Os UNOWN são muito tímidos e não saem das ruínas. Mesmo que muita gente se junte perto delas, dizem que quem desejava que UNOWN e humanos convivessem de novo já foi embora.
+[20] ~ABRAÇAR
+[21] ~BUSCAR
+[22] ~CORRER
+[23] ~DIRIGIR
+[24] ~ENVOLVER
+[25] ~FORMAR
+[26] ~GUARDAR
+[27] ~HONRAR
+[28] ~INDICAR
+[29] ~JUNTAR
+[30] ~KARMA
+[31] ~LEMBRAR
+[32] ~MOSTRAR
+[33] ~NASCER
+[34] ~OBSERVAR
+[35] ~PROCURAR
+[36] ~QUERER
+[37] ~RETORNAR
+[38] ~SONHAR
+[39] ~TENTAR
+[40] ~UNIR
+[41] ~VIVER
+[42] ~WATT
+[44] ~YANG
+[45] ~ZELAR

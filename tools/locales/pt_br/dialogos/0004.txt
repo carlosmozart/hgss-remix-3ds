@@ -1,0 +1,7 @@
+# Certificados.
+#! nomes dialogo tela=160
+[0] ~JOGADOR: {V3, 0, 0}
+[1] ~160:Este documento certifica a grande façanha de capturar todos os Pokémon de Johto.
+[2] ~160:Este documento certifica que a sua Pokédex Nacional está completa.
+[4] ~{V3, 0, 0} e {V1, 1, 0}
+[5] ~{ALN_CENTER}Lutando juntos, caminhando//{ALN_CENTER}juntos. Criando um laço que//{ALN_CENTER}não se rompe e que seguirá//{ALN_CENTER}por toda a eternidade.//{ALN_CENTER}Esse laço brilha aqui.

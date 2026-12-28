@@ -1,0 +1,11 @@
+# A escolha do primeiro Pokémon.
+#! nomes dialogo
+[0] Professor Elm: Toque em uma Poké Bola para ver que Pokémon está dentro!
+[1] Professor Elm: Então você gostou de {COLOR 3}CHIKORITA{COLOR 0}, o Pokémon do tipo Planta?
+[2] Professor Elm: Vai levar {COLOR 1}CYNDAQUIL{COLOR 0}, o Pokémon do tipo Fogo?
+[3] Professor Elm: Quer {COLOR 2}TOTODILE{COLOR 0}, o Pokémon do tipo Água?
+[4] {COLOR 3}CHIKORITA{COLOR 0}, o Pokémon do tipo Planta, está nesta Poké Bola!
+[5] {COLOR 1}CYNDAQUIL{COLOR 0}, o Pokémon do tipo Fogo, está nesta Poké Bola!
+[6] {COLOR 2}TOTODILE{COLOR 0}, o Pokémon do tipo Água, está nesta Poké Bola!
+[7] Quando decidir, toque em uma Poké Bola!
+[8] Toque no botão da Poké Bola para escolher. Toque fora para mudar.

@@ -1,0 +1,8 @@
+# Ruínas Sinjoh, do lado de fora.
+#! nomes dialogo
+[0] Ora, olá!|Que frio de rachar, não é?|Não é todo dia que vemos alguém tão jovem com interesse nas Ruínas Sinjoh.|Dê uma olhada nelas.|Pelo desenho dos pilares das Ruínas Sinjoh, dá para ver que as culturas de Sinnoh e de Johto se misturaram.
+[1] Mas onde eu estava com a cabeça?|Não precisamos ficar aqui em pé. Que tal ir até a cabana ali perto para conversar mais?
+[2] Aliás, temos uma visita na cabana.|Todo Treinador deve saber quem ela é. A famosa Treinadora de Sinnoh!|Ela está viajando para estudar mitos e ruínas antigas. Não é incrível?
+[4] Cynthia: Traga só o seu ARCEUS.|Outros Pokémon podem ser arremessados pelo forte poder que resta nas ruínas.
+[5] Cynthia: Parece que o seu ARCEUS está em harmonia com as ruínas.|Pode ser só impressão minha, mas eu sinto que... um forte poder nos cerca.|A resposta está dentro das ruínas.|O lugar que espera pelo seu verdadeiro dono, o {COLOR 1}Palco Mystri{COLOR 0}...
+[7] Ruínas Sinjoh

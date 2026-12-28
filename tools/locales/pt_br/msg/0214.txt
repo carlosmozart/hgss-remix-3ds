@@ -1,0 +1,14 @@
+# Avisos de qual tela usar.
+#! nomes dialogo
+
+[0] 87f48bb67d
+Toque na tela de baixo.{YESNO 0}
+
+[1] b33aa84310
+Olhe para a tela de baixo.{YESNO 1}
+
+[2] 5f7e92883f
+Use a tela de cima.{YESNO 2}
+
+[3] 2a0666c82a
+Olhe para a tela de cima.{YESNO 3}
