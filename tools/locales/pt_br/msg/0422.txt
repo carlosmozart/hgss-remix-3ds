@@ -1,0 +1,65 @@
+# Mistura de recordes na Sala União.
+#! nomes dialogo tela=205
+
+[0] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[1] df22ee3547
+ID: {STRVAR_1 54, 0, 0}
+
+[2] 0c5ef2b747
+Quando o grupo estiver pronto:\nBotão A: Continuar   Botão B: Voltar
+
+[3] c26ff91a89
+Este grupo está certo?
+
+[4] 1bc3885a6c
+Cancelar a mistura de recordes?
+
+[5] b2215d65de
+A mistura de recordes vai\nser cancelada.
+
+[6] 62b7665c11
+Alguém não pode mais continuar\nno grupo.
+
+[7] 5f3f45797d
+Não há ninguém no grupo. A mistura de\nrecordes vai ser cancelada.
+
+[8] f2da2015ef
+Aguarde.\n… … Botão B: Voltar
+
+[9] 870ce57078
+Alguém saiu do grupo. A mistura de\nrecordes vai ser cancelada.
+
+[10] 1bc3885a6c
+Cancelar a mistura de recordes?
+
+[11] b2215d65de
+A mistura de recordes vai\nser cancelada.
+
+[12] 947fa063c1
+Misturando recordes… Não desligue\no console!
+
+[13] 81b3559fcb
+Recordes misturados! Voltando para a\nSala União.
+
+[14] 8485596a11
+Se quem lidera sair, o grupo vai se\ndesfazer. Tudo bem?
+
+[15] c451a6d963
+{STRVAR_1 3, 0, 0} saiu.
+
+[16] b2cc990f5b
+{STRVAR_1 1, 0, 0}, que liderava, saiu. O grupo\nvai se desfazer.
+
+[17] 584c2ef58e
+Vamos misturar recordes!
+
+[18] f8332886a0
+Misturando recordes!
+
+[21] bc981983e7 largura=34
+Seguir
+
+[22] 1a2285d888 largura=24
+Sair

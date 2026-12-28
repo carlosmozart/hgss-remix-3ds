@@ -1,0 +1,131 @@
+# Clube de Comunicação: Coliseu e recepção da Sala União.
+#! nomes dialogo tela=120
+
+[0] 21092882fb
+Boas-vindas ao Coliseu do Clube de\nComunicação Pokémon.\rAqui você pode batalhar com os\nseus amigos.\r
+
+[1] ddcf2c5ac1
+Qual Modo de Batalha você quer?{YESNO 0}
+
+[2] fbea13953c
+Batalhar com quantos jogadores?{YESNO 0}
+
+[3] fdc3663c1f
+Fazer uma Batalha Múltipla de\nquatro jogadores?{YESNO 0}
+
+[4] c7c2640d45
+BATALHA MÚLTIPLA
+
+[5] 1507c40f04 largura=36
+VOLTAR
+
+[6] 35f4019115
+Existem cinco Modos de Batalha.\rA Batalha Individual é para dois\nTreinadores com um Pokémon ou\fmais cada.\rCada Treinador usa um Pokémon por vez\nna batalha.\rA Batalha Dupla é para dois Treinadores\ncom dois Pokémon ou mais cada.\rCada Treinador usa dois Pokémon por\nvez na batalha.\rA Batalha Mista é para dois Treinadores\ncom três Pokémon cada.\rCada um escolhe um Pokémon do\noponente, põe na própria equipe e\fentão os dois batalham.\rA Batalha Nivelada é para Pokémon acima\ndo Nv. 50.\rTodos os Pokémon ficam no Nv.\n50 durante a batalha.\rA Batalha Múltipla é para quatro\nTreinadores com um Pokémon ou\fmais cada.\rCada Treinador usa um Pokémon por vez\nna batalha.\r
+
+[10] fded1e6698
+Para uma Batalha Dupla, você precisa de\npelo menos dois Pokémon.
+
+[19] 8126de06a7
+COPA\n{STRVAR_1 26, 0, 0}
+
+[20] 7180dde8b9
+SEM\nLIMITES
+
+[22] dad39ba788 largura=36
+VOLTAR
+
+[23] ca03e26a4c
+DUPLA\nSEM LIMITES
+
+[24] 05a1f248a7 largura=122
+POKéMON ESPECIAIS
+
+[25] 4430895a08
+Para entrar na Copa GS, você precisa\nde um Pokémon especial.\r{STRVAR_1 3, 0, 0}, dos Pokémon que\nvocê encontrou…\r
+
+[26] e81e657e87
+{STRVAR_1 0, 0, 0}\r
+
+[27] 3a4419be11
+pode participar da competição.\r
+
+[28] 5e8597db21
+nenhum pode participar.\r
+
+[29] 45db9b7e03
+Volte sempre.
+
+[36] 8afb86b901
+Decidam qual de vocês dois vai liderar\no grupo.\rA outra pessoa deve escolher\n“ENTRAR NO GRUPO”.{YESNO 0}
+
+[57] 6bb5ab9a56
+Decidam quem de vocês quatro vai\nliderar o grupo.\rAs outras pessoas devem escolher\n“ENTRAR NO GRUPO”.{YESNO 0}
+
+[66] 2fc368c7e1
+O grupo está completo. Podem entrar\nna sala.
+
+[71] f82d49736b
+Boas-vindas à Sala União do Clube Sem\nFio Pokémon.\rAqui você pode interagir diretamente\ncom muitos Treinadores.\rQuer entrar na sala?
+
+[72] a310e05fe1
+Na Sala União, você encontra os\njogadores por perto que também\fentraram na sala.\rVocê pode levar dois Pokémon de até Nv.\n30 para uma batalha um contra um.\rTambém pode trocar os seus Pokémon\ncom outro Treinador.\rPode ainda misturar recordes ou\ndesenhar com outros jogadores.\rE pode conversar com quem estiver\nna sala.\r…Ou fazer amizades tocando nas\npalavras ditas.\rQuer entrar na sala?{YESNO 0}
+
+[77] 089fa16467
+Esperamos que você se divirta na\nSala União.\r
+
+[120] 542414b35d
+Quais regras você quer usar?{YESNO 0}
+
+[121] 6a57065581
+Batalhar na Copa {STRVAR_1 26, 0, 0}?{YESNO 0}
+
+[122] e99d258c2e
+Você precisa de pelo menos {STRVAR_1 50, 1, 0} Pokémon\nque sigam as regras da Copa {STRVAR_1 26, 0, 0}.
+
+[128] 8126de06a7
+COPA\n{STRVAR_1 26, 0, 0}
+
+[129] 1507c40f04 largura=36
+VOLTAR
+
+[130] f6fda10d33 largura=42
+PRONTO
+
+[131] 9077aa00ab largura=36
+REGRAS
+
+[136] e488dfca29
+É impossível formar uma equipe que\nsiga as regras da Copa {STRVAR_1 26, 0, 0} com o total de\fníveis até {STRVAR_1 52, 1, 0}.
+
+[138] cf4501f88a
+SEM LIMITES
+
+[139] 43ee420b50
+A comunicação sem fio do DS vai\nser iniciada.{YESNO 0}
+
+[140] 8d56110a12
+Para uma Batalha Múltipla, você precisa\nde pelo menos três Pokémon.
+
+[141] d90d946af6
+Para uma Batalha Mista, você precisa de\npelo menos três Pokémon.
+
+[142] 508a4d8dce
+Você tem pelo menos um Pokémon que não\npode ser levado.
+
+[144] 5b5c2f9362
+Pedimos desculpas pelo incômodo… Volte\nquando tiver saído da Equipe Rocket…
+
+[145] ea6d8e5f0f
+Você não pode ter mais de dois Pokémon\nlendários na Copa GS.
+
+[146] 87dc8cafb9
+Pedimos desculpas pelo incômodo… mas\npessoas com roupas pretas, pessoas\fque cometem crimes e membros da Equipe\fRocket não podem participar.
+
+[147] 6fdd2fd509
+Pedimos desculpas pelo incômodo.\rO Professor Elm, da Cidade de New Bark,\nnos avisou que o PICHU\rde orelha espetada não pode entrar.\rDeixe-o na sua Caixa do PC e venha\nde novo.
+
+[149] 08d7ca6cc5
+Olá! Vou explicar o que é o Cartão\nde Treinador.\rO seu Cartão de Treinador, junto com\nos seus Pokémon, claro, é a prova de\fque você segue o caminho de Treinador\fPokémon nas suas aventuras.\rEle registra sozinho todo tipo\nde informação.\rSe você tocar no Cartão, vai ver\no verso.\rVocê pode assinar o verso do Cartão.\rE pode mostrar a sua assinatura para\nquem encontrar na Sala União!\rMas, se assinar de novo, a assinatura\nantiga será apagada. Cuidado!
+
+[172] 1043a657d1
+Pedimos desculpas pelo incômodo.\rO Pokémon de Orelha Espetada que\nestá com você… Essa forma não\faparece no banco de dados do Centro\fPokémon, então, infelizmente, ele não\fpode passar.\rDeixe-o em uma Caixa do PC e volte.

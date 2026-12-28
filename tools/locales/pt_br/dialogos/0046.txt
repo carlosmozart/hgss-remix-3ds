@@ -1,0 +1,43 @@
+# Clube de Comunicação: Coliseu e recepção da Sala União.
+#! nomes dialogo tela=120
+[0] Boas-vindas ao Coliseu do Clube de Comunicação Pokémon.|Aqui você pode batalhar com os seus amigos.|
+[1] Qual Modo de Batalha você quer?
+[2] Batalhar com quantos jogadores?
+[3] Fazer uma Batalha Múltipla de quatro jogadores?
+[4] ~BATALHA MÚLTIPLA
+[5,129] ~36:VOLTAR
+[6] Existem cinco Modos de Batalha.|A Batalha Individual é para dois Treinadores com um Pokémon ou mais cada.|Cada Treinador usa um Pokémon por vez na batalha.|A Batalha Dupla é para dois Treinadores com dois Pokémon ou mais cada.|Cada Treinador usa dois Pokémon por vez na batalha.|A Batalha Mista é para dois Treinadores com três Pokémon cada.|Cada um escolhe um Pokémon do oponente, põe na própria equipe e então os dois batalham.|A Batalha Nivelada é para Pokémon acima do Nv. 50.|Todos os Pokémon ficam no Nv. 50 durante a batalha.|A Batalha Múltipla é para quatro Treinadores com um Pokémon ou mais cada.|Cada Treinador usa um Pokémon por vez na batalha.|
+[10] Para uma Batalha Dupla, você precisa de pelo menos dois Pokémon.
+[19,128] ~COPA//{V26, 0, 0}
+[20] ~SEM//LIMITES
+[22] ~36:VOLTAR
+[23] ~DUPLA//SEM LIMITES
+[24] ~122:POKéMON ESPECIAIS
+[25] Para entrar na Copa GS, você precisa de um Pokémon especial.|{V3, 0, 0}, dos Pokémon que você encontrou...|
+[26] {V0, 0, 0}|
+[27] pode participar da competição.|
+[28] nenhum pode participar.|
+[29] Volte sempre.
+[36] Decidam qual de vocês dois vai liderar o grupo.|A outra pessoa deve escolher “ENTRAR NO GRUPO”.
+[57] Decidam quem de vocês quatro vai liderar o grupo.|As outras pessoas devem escolher “ENTRAR NO GRUPO”.
+[66] O grupo está completo. Podem entrar na sala.
+[71] Boas-vindas à Sala União do Clube Sem Fio Pokémon.|Aqui você pode interagir diretamente com muitos Treinadores.|Quer entrar na sala?
+[72] Na Sala União, você encontra os jogadores por perto que também entraram na sala.|Você pode levar dois Pokémon de até Nv. 30 para uma batalha um contra um.|Também pode trocar os seus Pokémon com outro Treinador.|Pode ainda misturar recordes ou desenhar com outros jogadores.|E pode conversar com quem estiver na sala.|...Ou fazer amizades tocando nas palavras ditas.|Quer entrar na sala?
+[77] Esperamos que você se divirta na Sala União.|
+[120] Quais regras você quer usar?
+[121] Batalhar na Copa {V26, 0, 0}?
+[122] Você precisa de pelo menos {V50, 1, 0} Pokémon que sigam as regras da Copa {V26, 0, 0}.
+[130] ~42:PRONTO
+[131] ~36:REGRAS
+[136] É impossível formar uma equipe que siga as regras da Copa {V26, 0, 0} com o total de níveis até {V52, 1, 0}.
+[138] ~SEM LIMITES
+[139] A comunicação sem fio do DS vai ser iniciada.
+[140] Para uma Batalha Múltipla, você precisa de pelo menos três Pokémon.
+[141] Para uma Batalha Mista, você precisa de pelo menos três Pokémon.
+[142] Você tem pelo menos um Pokémon que não pode ser levado.
+[144] Pedimos desculpas pelo incômodo... Volte quando tiver saído da Equipe Rocket...
+[145] Você não pode ter mais de dois Pokémon lendários na Copa GS.
+[146] Pedimos desculpas pelo incômodo... mas pessoas com roupas pretas, pessoas que cometem crimes e membros da Equipe Rocket não podem participar.
+[147] Pedimos desculpas pelo incômodo.|O Professor Elm, da Cidade de New Bark, nos avisou que o PICHU|de orelha espetada não pode entrar.|Deixe-o na sua Caixa do PC e venha de novo.
+[149] Olá! Vou explicar o que é o Cartão de Treinador.|O seu Cartão de Treinador, junto com os seus Pokémon, claro, é a prova de que você segue o caminho de Treinador Pokémon nas suas aventuras.|Ele registra sozinho todo tipo de informação.|Se você tocar no Cartão, vai ver o verso.|Você pode assinar o verso do Cartão.|E pode mostrar a sua assinatura para quem encontrar na Sala União!|Mas, se assinar de novo, a assinatura antiga será apagada. Cuidado!
+[172] Pedimos desculpas pelo incômodo.|O Pokémon de Orelha Espetada que está com você... Essa forma não aparece no banco de dados do Centro Pokémon, então, infelizmente, ele não pode passar.|Deixe-o em uma Caixa do PC e volte.

@@ -346,7 +346,14 @@ Pokédex estão conferidas no console.
   - [x] A tela de escolha (`msg_0282` a `0284`) e as 100 frases que usam as palavras (`0292` a
         `0296`), em 28/12/2026.
   - [ ] Ver em jogo, com palavras longas nas frases.
-- [ ] Pokéwalker, GTS, Mystery Gift e Union Room.
+- [ ] Sala União:
+  - [x] Falas, convites e menus (`0738`), recepção e Coliseu (`0046`), mistura de recordes (`0422`)
+        e Troca Giratória (`0206`, `0207`), em 28/12/2026. Os cumprimentos em outros idiomas
+        ficam como no original.
+  - [x] Pessoa que cria e troca os grupos (`0204`) e janelas de espera e regras das batalhas e
+        do Pokéathlon em conexão (`0182`), em 28/12/2026.
+  - [ ] Ver em jogo: exige duas pessoas em conexão, menos a recepção e a atendente.
+- [ ] Pokéwalker, GTS e Mystery Gift.
 - [ ] **Gráficos com palavras:** inventário, depois ícones de tipo e condição,
       botões da tela de toque, títulos e logo. Só arte própria no repositório; o
       resto é redesenhado a partir da ROM do jogador.

@@ -1,0 +1,53 @@
+# Troca Giratória: formação do grupo.
+#! nomes dialogo tela=205
+
+[0] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[1] 622363ef31
+ID {STRVAR_1 54, 0, 0}
+
+[2] 0c5ef2b747
+Quando o grupo estiver pronto:\nBotão A: Continuar   Botão B: Voltar
+
+[3] 39088980af
+Este grupo está certo?
+
+[4] a570be1ba1
+Cancelar a Troca Giratória?
+
+[5] 07574d6f7c
+A Troca Giratória vai ser cancelada.
+
+[6] 30ca2df627
+Alguém saiu do grupo.
+
+[8] 7acc849495
+Aguarde.\nBotão B: Voltar
+
+[9] 3503457704
+Alguém saiu do grupo. A Troca Giratória\nvai ser cancelada.
+
+[11] 07574d6f7c
+A Troca Giratória vai ser cancelada.
+
+[12] 8ac9c524cf
+Misturando os recordes de todos… Não\ndesligue o console!
+
+[14] f74ac00a6f
+Se quem lidera sair, o grupo vai se\ndesfazer. Tudo bem?
+
+[15] c451a6d963
+{STRVAR_1 3, 0, 0} saiu.
+
+[16] 9cc7d72a9d
+{STRVAR_1 1, 0, 0}, que liderava, saiu. O grupo\nvai se desfazer.
+
+[17] 24e01b6f15
+Buscando Troca Giratória!
+
+[19] 8fff039853
+SIM
+
+[20] a0509b7780
+NÃO

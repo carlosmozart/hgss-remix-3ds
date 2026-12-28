@@ -1,0 +1,566 @@
+# Sala União: convites, conversas com outros jogadores, atendente e menus.
+#! nomes dialogo tela=48
+
+[7] 7d62341a24
+{STRVAR_1 28, 2, 0}{PAUSE 15}\r{STRVAR_1 3, 0, 0} chamou você.
+
+[8] cd83244981
+A conexão do chat caiu.
+
+[9] 739f68b1d2
+Aguardando a resposta de {STRVAR_1 3, 0, 0}…
+
+[10] 9a06416e8a
+O chat foi encerrado.
+
+[11] 811298eb5c
+{STRVAR_1 3, 0, 0} quer mostrar o Cartão\nde Treinador.\rQuer mostrar o seu também?{YESNO 0}
+
+[12] 1f6ea444c4
+Este é o Cartão de Treinador de\n{STRVAR_1 3, 0, 0}, que mora em\f{STRVAR_1 37, 4, 0},\f{STRVAR_1 36, 3, 0}.
+
+[13] cb521a4896
+Este é o Cartão de Treinador de\n{STRVAR_1 3, 0, 0}, que mora em\f{STRVAR_1 36, 3, 0}.\n
+
+[14] 8117b7dda8
+Este é o Cartão de Treinador de\n{STRVAR_1 3, 0, 0}, que mora em\f{STRVAR_1 37, 4, 0}.\n
+
+[15] d15591cb29
+Este é o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}.
+
+[16] 67528f60e1
+Aguardando a outra pessoa terminar.
+
+[17] 414e8db569
+Você recusou a oferta.
+
+[18] 4bc6b52347
+{STRVAR_1 3, 0, 0} convidou você\npara desenhar.\rQuer entrar e desenhar também?{YESNO 0}
+
+[19] fc0a4c0b59
+Vamos desenhar!
+
+[20] f4f9177562
+Você recusou o convite.
+
+[21] 4890a27987
+{STRVAR_1 3, 0, 0} desafiou você para\numa batalha.\rVai aceitar o desafio?{YESNO 0}
+
+[22] b4cdde0778
+A batalha vai começar.
+
+[23] 655c70020e
+Você recusou o desafio.
+
+[24] 2a6fbc7635
+Para batalhar, você precisa de dois\nPokémon de Nv. 30 ou menos.
+
+[25] 8a17ebfcce
+A batalha foi cancelada.
+
+[26] 39a92bda7b
+{STRVAR_1 3, 0, 0} quer fazer uma troca.\rVai aceitar a oferta?{YESNO 0}
+
+[27] ea2ffc04eb
+A troca vai começar.
+
+[28] 414e8db569
+Você recusou a oferta.
+
+[29] 282c01f648
+Para trocar, você precisa ter pelo\nmenos dois Pokémon na equipe.
+
+[30] 2ad372b314
+{STRVAR_1 3, 0, 0} convidou você para\nmisturar recordes.\rQuer misturar os seus recordes com\nos dessa pessoa?{YESNO 0}
+
+[31] 0c445ce281
+Vamos começar a misturar os recordes.
+
+[32] f4f9177562
+Você recusou o convite.
+
+[33] beaa39a039
+{STRVAR_1 3, 0, 0} convidou você para uma\nTroca Giratória.\rQuer participar da Troca Giratória?{YESNO 0}
+
+[34] 5bbd3d2065
+A Troca Giratória vai começar!
+
+[35] f4f9177562
+Você recusou o convite.
+
+[36] 873cf97cba
+Você não tem um Ovo.\nO convite foi recusado.
+
+[37] 8919a0f7b3
+{STRVAR_1 28, 2, 0}{PAUSE 15}\rAqui é {STRVAR_1 3, 0, 0}!\nQuer fazer alguma coisa?
+
+[38] 283bfe90b9
+Opa! Foi mal, mas tenho que fazer outra\ncoisa. Fica para outra hora, tá?
+
+[39] aeec653e5e
+Quer fazer mais alguma coisa?
+
+[40] fd0831dfef
+… … Parece que essa pessoa está\nsem tempo…
+
+[42] a1f269ad70
+Claro! Para começar, vou mostrar o meu\nCartão de Treinador.
+
+[43] 23b7e597a0
+Hã? O meu Cartão de Treinador…\nCadê ele?\rFoi mal! Mostro outra hora!
+
+[44] bcf1224624
+Estou mostrando o meu Cartão de\nTreinador para me apresentar.
+
+[45] 97aa01fbcc
+Espero conhecer você melhor!
+
+[46] 89abdb0c71
+Ah, quer desenhar comigo? Claro, só\nespera um pouquinho.
+
+[47] 182f8f0ad1
+Valeu por esperar! Vamos desenhar!
+
+[48] a4d552c1af
+Ah, foi mal! Agora não dá.\nA gente desenha outra hora.
+
+[49] f624937715
+{STRVAR_1 3, 0, 0}: A gente está desenhando\nagora.\rAh, já sei! {STRVAR_1 3, 1, 0}, quer\ndesenhar com a gente?{YESNO 0}
+
+[50] 23d2e9d889
+Ah, tudo bem. Pode vir falar comigo\nquando quiser, tá?
+
+[51] b58b4c3ab4
+Beleza! Vamos desenhar juntos!
+
+[53] 2b03dd81db
+A última letra do que você desenhar tem\nque ser a primeira do que eu desenhar?
+
+[54] 328d8703bb
+Para de desenhar caretas! Já estou\ncom dor de tanto rir!
+
+[55] 7478adfd8f
+Uau, você desenha bem!\nVou tentar imitar!
+
+[56] 5601be4c0f
+…Hum… O que é isso? Era para ser eu?
+
+[57] 963fd2297c
+Uma batalha? Claro, mas preciso de um\ntempo para me preparar.
+
+[58] 20eab25860
+Valeu por esperar! Vamos começar\na batalha!
+
+[59] 61487d1c98
+Foi mal! Parece que os meus Pokémon\nnão estão muito bem agora. A gente\fbatalha outra hora.
+
+[60] e39fd6f121
+Para batalhar, você precisa de dois\nPokémon de Nv. 30 ou menos.\r
+
+[61] 2ee24e5914
+Uau! Dá para ver que você batalha\nmuito bem!
+
+[62] 621c290547
+Você usou esse golpe?\nÉ uma boa estratégia!
+
+[63] 934454215b
+Mandou bem! Essa eu não esperava!
+
+[64] b930f0b842
+Ué! Como você usou esse Pokémon numa\nhora dessas?
+
+[65] b0cf78d7ca
+Quer trocar, é? Claro, só espera\num pouquinho.
+
+[66] e849eafbc2
+Beleza! Vamos trocar!
+
+[67] 012a48f0b0
+Foi mal! Não tenho nenhum Pokémon para\ntrocar agora.\rA gente troca outra hora.
+
+[68] ee3720f990
+Eba! Eu queria muito este Pokémon!
+
+[69] 429d8e58eb
+Finalmente consegui o Pokémon que eu\nqueria há tanto tempo.
+
+[70] cc5ef878ac
+Você não pode trocar se só tiver um\nPokémon na equipe.\r
+
+[71] f9102b909a
+Se quiser fazer alguma coisa comigo, é\nsó chamar!
+
+[72] bbf3aa7cfa
+Quer misturar recordes comigo? Beleza,\nsó preciso de um tempinho.
+
+[73] c0deabd6eb
+Valeu por esperar!\nEntão vamos misturar os recordes.
+
+[74] d17e04a58f
+Ah, foi mal. Tenho muita coisa para\nfazer agora. Fica para outra hora, tá?
+
+[75] 2a576822ea
+{STRVAR_1 3, 0, 0}: A gente vai misturar os\nrecordes agora.\rJá sei! {STRVAR_1 3, 1, 0}, quer misturar os\nseus com a gente também?{YESNO 0}
+
+[76] 23d2e9d889
+Ah, tudo bem. Pode vir falar comigo\nquando quiser, tá?
+
+[77] 71ef0abfe7
+Beleza! Vamos misturar os recordes!
+
+[79] 8363fddf19
+É divertido misturar recordes!
+
+[80] fc43c8a260
+Vou misturar recordes com todo mundo!
+
+[81] aacc308615
+Mistura tudo! Não para de misturar!
+
+[82] b5844d32fe
+Você também devia misturar recordes!
+
+[83] d7152e6626
+Troca Giratória? Claro! Só espera\num pouquinho!
+
+[84] 2b3aa9070f
+Tudo pronto! Vamos fazer uma\nTroca Giratória!
+
+[86] f973fc586a
+Para participar da Troca Giratória,\nvocê precisa de um Ovo.\r
+
+[87] 14dda3df67
+{STRVAR_1 3, 0, 0}: A gente vai fazer uma Troca\nGiratória agora.\rEi, {STRVAR_1 3, 1, 0}! Quer entrar na Troca\nGiratória também?
+
+[88] 0c672209bb
+Ah, tudo bem. Pode vir falar com a\ngente quando quiser!
+
+[89] cc8dc3f1e2
+Beleza! Vamos fazer uma Troca\nGiratória juntos!
+
+[92] ab2769d7f8
+Há um Ovo na sua equipe que não pode\nser trocado.
+
+[93] 62a86deb40
+A Troca Giratória é muito divertida!
+
+[94] bf05aff810
+Aí! Para aí!
+
+[95] 0ae8b81636
+O meu Ovo é demais!
+
+[96] 72d161fd78
+Isso! Consegui o Ovo que eu queria!
+
+[97] da24c373d7
+{STRVAR_1 28, 2, 0}{PAUSE 15}\rOi, aqui é {STRVAR_1 3, 0, 0}! Vamos fazer\nalguma coisa?
+
+[98] b42d09da30
+Ah! Desculpa, mas tenho que fazer\noutra coisa. Fica para outra hora, tá?
+
+[99] 40292610d3
+Vamos fazer outra coisa?
+
+[100] fd0831dfef
+… … Parece que essa pessoa está\nsem tempo…
+
+[102] 43803bea2e
+Para me apresentar, vou mostrar o meu\nCartão de Treinador.
+
+[103] be6ae0493c
+Ué? Onde foi que eu pus o meu Cartão\nde Treinador…?\rDesculpa! Mostro depois!
+
+[104] 9be887bb65
+A gente está mostrando os Cartões de\nTreinador para se conhecer.
+
+[105] 4cbd04b88c
+É um prazer conhecer você.\nApareça sempre!
+
+[106] 9dec42136a
+Quer desenhar comigo? Claro! Só me dá\num segundo…
+
+[107] e8bc050698
+Desculpa a demora! Vamos começar!
+
+[108] 774dd709a2
+Ah, desculpa!\nVamos desenhar outra hora!
+
+[109] 7a6da50b65
+{STRVAR_1 3, 0, 0}: A gente está desenhando\nagora.\rAh, já sei! {STRVAR_1 3, 1, 0}, quer desenhar\ncom a gente?
+
+[110] 2c8977dff6
+Ah… Pode vir quando quiser.
+
+[111] e3b53bbf86
+Certo! Desculpa a demora!\nVamos desenhar!
+
+[113] 82710ea884
+Uau! Você desenha muito bem!
+
+[114] 1415f9c231
+Ahaha! O que é isso?!
+
+[115] fd8eaa0c3e
+Adoro desenhar! Não consigo parar!
+
+[116] 4841abdc87
+Ops! Não consigo pintar sem sair\nda linha!
+
+[117] 963fd2297c
+Uma batalha? Claro, mas preciso de um\ntempo para me preparar.
+
+[118] e8bc050698
+Desculpa a demora! Vamos começar!
+
+[119] 7f3a84f531
+Sinto muito, mas os meus Pokémon não\nestão se sentindo bem…\rVamos batalhar outra hora.
+
+[120] e39fd6f121
+Para batalhar, você precisa de dois\nPokémon de Nv. 30 ou menos.\r
+
+[121] a9dc8069c5
+Esse Pokémon… Foi muito bem treinado!
+
+[122] 34a2f83188
+É isso aí! Este é o golpe certo agora!
+
+[123] a017b02dfc
+Que demais! Dá para batalhar\ndesse jeito?
+
+[124] 74cb71b26a
+Você troca de Pokémon na\nhora certinha!
+
+[125] 9baa7fc189
+Uma troca? Claro, mas preciso de um\ntempo para me preparar.
+
+[126] e8bc050698
+Desculpa a demora! Vamos começar!
+
+[127] 9e84185c0d
+Desculpa, mas não tenho nenhum\nPokémon para trocar agora…\rVamos trocar outra hora!
+
+[128] 8e1037d42d
+Estou trocando Pokémon agora.
+
+[129] 30a4542e7e
+Finalmente consegui numa troca o\nPokémon que eu queria!
+
+[130] e1c19f10e3
+Você não pode trocar se só tiver um\nPokémon na equipe.\r
+
+[131] 8233208daa
+Se quiser fazer alguma coisa comigo,\nnão precisa ter vergonha. É só chamar!
+
+[132] 0222e41684
+Quer misturar recordes? Claro!\nMas preciso de um tempinho!
+
+[133] e8bc050698
+Desculpa a demora! Vamos começar!
+
+[134] 1503479a8a
+Ah, desculpa! Vamos deixar para\noutra hora!
+
+[135] e0b3c95a4a
+{STRVAR_1 3, 0, 0}: A gente estava misturando\nos recordes.\rJá sei! {STRVAR_1 3, 1, 0}, quer misturar os\nseus com a gente também?
+
+[136] 2c8977dff6
+Ah… Pode vir quando quiser.
+
+[137] 129cd2a544
+Desculpa a demora!\nVamos misturar recordes!
+
+[138] 1503479a8a
+Ah, desculpa! Vamos deixar para\noutra hora!
+
+[139] 44da6b8b74
+É tão divertido misturar recordes!
+
+[140] a73176a2a5
+Vou continuar misturando!
+
+[141] e45c0b1413
+Vamos misturar tudo!
+
+[142] b53b8b6415
+O que será que vai acontecer?
+
+[143] 79fa3f58b6
+Troca Giratória? Claro! Pode esperar\num pouquinho?
+
+[144] 56322997fc
+Tudo pronto! Vamos começar a\nTroca Giratória!
+
+[146] 42c00a5ff1
+Para entrar na Troca Giratória, você\ntambém precisa trazer um Ovo.\r
+
+[147] 7cb4a8f98a
+{STRVAR_1 3, 0, 0}: A gente estava fazendo\nTrocas Giratórias.\r{STRVAR_1 3, 1, 0}, quer entrar e\nfazer também?
+
+[148] 0c672209bb
+Ah, tudo bem. Pode vir falar com a\ngente quando quiser!
+
+[149] cc8dc3f1e2
+Beleza! Vamos fazer uma Troca\nGiratória juntos!
+
+[152] ab2769d7f8
+Há um Ovo na sua equipe que não pode\nser trocado.
+
+[153] 6463969cad
+A gente está fazendo uma\nTroca Giratória!
+
+[154] 0ccc83e70e
+Ah! Girou de novo!
+
+[155] ff2209505d
+Lá se vai o Ovo que eu queria…
+
+[156] e4b83d4dc9
+Se tivesse parado ali, eu ganharia\numa Fruta.
+
+[157] 4c9067b0ee
+Boas-vindas à Sala União.\rSe precisar de ajuda com alguma\ncoisa, é só falar comigo!{YESNO 0}
+
+[158] e174b5b7a0
+Como posso ajudar?{YESNO 0}
+
+[159] e30513b0d4
+Sobre o que você quer saber?{YESNO 0}
+
+[160] c8c93b9f8b
+Na Sala União, você pode batalhar com\ndois Pokémon de Nv. 30 ou menos, à\fsua escolha.\rQuando vier aqui, recomendamos trazer\nPokémon que sigam essa regra.\r
+
+[161] 7f80dfac1d
+Você pode trocar Pokémon com\noutros jogadores.\rConhecer gente nova pode ser um atalho\npara conhecer Pokémon raros!\r
+
+[162] cc45481a6c
+Você pode se comunicar com outros\njogadores e misturar os seus recordes.\rO que acontece quando você\nmistura recordes?\rRecomendamos que experimente\npara ver!\rAté cinco jogadores podem participar.\nExperimente com a sua turma!\r
+
+[163] 87b40eda89
+Na Troca Giratória, cada participante\ntraz um Ovo para trocar com os outros.\rCom qual Ovo você vai ficar?\nQue Pokémon será que há nele?\fÉ emocionante e divertido!\rAté cinco jogadores podem participar.\nExperimente com a sua turma!\r
+
+[164] d0a41aaa01
+Você pode se reunir com outras pessoas\npara desenhar.\rTodo mundo desenha na mesma folha de\npapel ao mesmo tempo.\rUm desenho feito entre amigos com\ncerteza vai ser uma obra-prima\finesquecível!\rAté cinco jogadores podem participar.\nExperimente com a sua turma!\r
+
+[165] 28962349ed
+Para conversar com outras pessoas,\nescolha “CHAT” no menu.\rConheça outros jogadores aqui na\nSala União!\rConte como você é e o que gostaria\nde fazer.\rConverse, conheça gente e faça\nnovas amizades!\r
+
+[166] 20058e0429
+Oh! Alguém está chegando!\rEm vez de falar comigo, que tal puxar\nconversa com quem acabou de chegar?\r
+
+[168] 2e5d60e766
+Às vezes confundem você com\n{STRVAR_1 14, 0, 0} de verdade?\rÉ que você me passa essa impressão.\r
+
+[169] 42645e7676
+Olá!\rIsso mesmo! É importante cumprimentar\nas pessoas!\rSe alguém chegar, vamos receber bem!\r
+
+[170] 8076fdec7f
+Saudações!\r{STRVAR_1 28, 0, 0}? Que maravilha!\nTambém gosto muito!\rQuando você conhece alguém, a boa\neducação manda se apresentar.\rSe você se apresentar, também vai\nconhecer melhor a outra pessoa!\r
+
+[171] 04126ad8e5
+Seu estilo de Treinador é\n{STRVAR_1 28, 0, 0}?\fMas que interessante!\rSó que, infelizmente, não tenho\nnenhum Pokémon…\rÉ que eu prefiro assistir a batalhar.\r
+
+[172] d472ca4708
+Oh! {STRVAR_1 28, 0, 0}! Eu adoraria ter!\nTroca comigo, por favor!\r…\rNa verdade, era brincadeira.\rNão tenho nenhum Pokémon, então não\nposso trocar com ninguém…\r
+
+[173] 5f6a7a1a87
+{STRVAR_1 28, 0, 0}?\nEntendo que você queira…\rMas não espere que as pessoas façam\ntrocas só para agradar você.\rTambém é preciso pensar em qual\nPokémon a outra pessoa quer.\r
+
+[174] 33fa9f711d
+Boas-vindas à Sala União!\rSó estou eu aqui agora, mas traga a sua\nturma para se divertir!\rSe tiver tempo sobrando, também estou\naqui para conversar.\rÉ que tenho muito tempo sobrando…\r
+
+[175] 9f673e17b0
+Eu desenho muito bem!\rSe for {STRVAR_1 28, 0, 0}, deixe comigo!\nNinguém desenha melhor do que eu!\r
+
+[176] a19a191bbe
+Ah, você já vai…\r…\rVou sentir sua falta…\rVolte sempre!\r
+
+[177] 882c4315fd
+O que foi? Alguma coisa deixou você\npara baixo?\rQuando bate a tristeza, é muito melhor\nse divertir com os amigos do que ficar\fsem ninguém.\r
+
+[178] 4e800775c9
+{STRVAR_1 28, 0, 0}? Quero, sim!\r…Eu quero participar, mas estou\ntrabalhando, então não posso…\rAi, ai… {STRVAR_1 28, 0, 0}… Quem me dera…\r
+
+[179] 0cebfd985b
+{STRVAR_1 28, 0, 0}? Eu também quero!\rMas preciso ficar aqui e atender\nos visitantes…\rAproveite com a sua turma!\r
+
+[180] 1cb79bb924
+{STRVAR_1 28, 0, 0}? Está me convidando?\rAh, mas preciso ficar aqui e atender\nos visitantes.\rDesculpe. Eu adoraria aceitar, mas não\nposso mesmo.\r
+
+[181] 58ad50ec2d
+Isso mesmo!\rÀs vezes, o melhor é ir lá e convidar\nas pessoas.\rMas não insista demais nem pense só em\nvocê porque quer {STRVAR_1 28, 0, 0}.\r
+
+[182] 0598320a09
+Sim! Está tudo bem!\rNada é impossível.\rPense positivo e levante a cabeça!\r
+
+[183] 286c9ee955
+Todo mundo tem pelo menos uma coisa\nque não sabe fazer bem.\rNunca tente obrigar alguém a fazer o\nque não quer.\rAliás, {STRVAR_1 28, 0, 0} é uma coisa que\neu gostaria de fazer.\r
+
+[184] 634d887a5c
+Boa sorte! Espero que você goste de\nbatalhas sérias.\rNa Sala União não dá para ter\nbatalhas assim!\r
+
+[185] 75c1091199
+Quer conversar?\rBem, você não devia perder o seu tempo\nconversando comigo.\rVá falar com os outros jogadores.\rAfinal, não dá para fazer amizade sem\nconversar com as pessoas.\r
+
+[186] 9c7dd1f3fd
+Onde você está? Hum…\nBem na minha frente.\rOh! Será que você é um disfarce?\rE você de verdade está em outro lugar?\r…Que absurdo! Não me faça rir!\nOra essa!\r
+
+[187] ab95fa1dec
+Troca de {STRVAR_1 28, 0, 0}?\nParece divertido! Eu também adoraria.\rMas não adianta falar comigo. Não posso\ntrocar com ninguém.\r
+
+[188] e40060aa00
+Se você quer uma Batalha\n{STRVAR_1 28, 0, 0}, precisa\ftomar a iniciativa e falar com os\foutros jogadores.\rSem iniciativa, talvez você\nnunca tenha a chance de uma\fBatalha {STRVAR_1 28, 0, 0}!\r
+
+[189] 9c9cf99982
+INFO
+
+[191] bb1b38004d
+SAIR
+
+[192] ce9e1aaf32
+BATALHA
+
+[193] 91e044d0ff
+TROCA
+
+[194] 620218ee3e
+RECORDES
+
+[196] 7aab1bd826
+DESENHO
+
+[197] 26bc51b8c2
+CHAT
+
+[198] 1507c40f04
+VOLTAR
+
+[199] 6fb9dccf59
+Falando com {STRVAR_1 3, 0, 0}…
+
+[201] 283bfe90b9
+Opa! Foi mal, mas tenho que fazer outra\ncoisa. Fica para outra hora, tá?
+
+[202] 581245ae60
+Aguardando a escolha da outra pessoa.
+
+[208] 45bce4e4cf
+Amizade de {STRVAR_1 3, 0, 0}
+
+[209] 8edca439fe
+Amizade de {STRVAR_1 3, 1, 0}
+
+[210] cec42f4119
+Amizade de {STRVAR_1 3, 2, 0}
+
+[212] 69342c5c39
+Olá!
+
+[217] 5a97f851b1
+O-l-á-!
+
+[218] cac185f3ce
+Não dá para fazer uma Troca Giratória\ncom Pokémon Diamond ou Pearl.\r
+
+[219] 57f5f5efbc
+Menu

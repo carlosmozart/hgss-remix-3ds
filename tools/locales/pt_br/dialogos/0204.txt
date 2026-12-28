@@ -1,0 +1,29 @@
+# Grupos da Sala União. O nome do grupo ({STRVAR_34 3}) não entra na medida: deixe uns 60 px para ele.
+#! nomes dialogo tela=66
+[0] Oi! Como vai?|Você está no grupo {STRVAR_34 3, 1, 0},//que {V3, 0, 0} lidera, certo?|Quer sair dele e entrar em outro?
+[1] Oi! Como vai?|Você está no grupo {STRVAR_34 3, 1, 0},//que {V3, 0, 0} lidera, certo?|Quer sair dele e criar um novo?
+[2] Ei, você! Sei que é meio de repente, mas quer entrar em um grupo?|Em um grupo, você pode competir ou cooperar com os outros membros.|É muito divertido. Quer entrar?
+[3] Em qual grupo você quer entrar?
+[4] Ah. Que pena.
+[5] Ah, quer criar um grupo novo? Claro!|Só que o grupo que você criou antes vai se desfazer. Tudo bem?
+[6] Legal! Que nome você quer dar ao grupo?
+[7] Grupo {STRVAR_34 3, 0, 0}, é?//Que nome ótimo!|Quem lidera é {V3, 1, 0}. Espero que o grupo cresça bastante.
+[8] O grupo {STRVAR_34 3, 0, 0}?//Quem lidera é {V3, 1, 0}.//Quer entrar neste grupo?
+[9] Certo! {V3, 0, 0} agora faz parte//do grupo {STRVAR_34 3, 1, 0}.
+[10] Quando criar um grupo ou entrar em um, não deixe de visitar uma Sala União.|Misture recordes com os outros membros para o grupo ficar em sintonia.|No mesmo grupo, os eventos podem acontecer ao mesmo tempo para todos.|Jogar em grupo é muito mais divertido!|Qualquer pessoa pode criar um grupo, e qualquer pessoa pode entrar.|Chame bastante gente para todo mundo se divertir!
+[11] ~CRIAR GRUPO
+[12] ~ENTRAR
+[13] ~INFO
+[14,25] ~SAIR
+[15] ~GRUPO//{STRVAR_34 3, 0, 0}
+[16] ~GRUPO//{STRVAR_34 3, 1, 0}
+[17] ~GRUPO//{STRVAR_34 3, 2, 0}
+[18] ~GRUPO//{STRVAR_34 3, 3, 0}
+[19] ~GRUPO//{STRVAR_34 3, 4, 0}
+[20] ~GRUPO {STRVAR_34 3, 0, 0}
+[21] ~GRUPO {STRVAR_34 3, 1, 0}
+[22] ~GRUPO {STRVAR_34 3, 2, 0}
+[23] ~GRUPO {STRVAR_34 3, 3, 0}
+[24] ~GRUPO {STRVAR_34 3, 4, 0}
+[26] Esse grupo? {V3, 0, 0} já não tinha criado?
+[27] Já não existe outro grupo com esse nome?

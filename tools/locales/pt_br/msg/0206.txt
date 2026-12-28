@@ -1,0 +1,29 @@
+# Troca Giratória: mensagens da roda.
+#! nomes dialogo
+
+[0] 555c55570e
+Aguarde…
+
+[1] b14a41eeb9
+{STRVAR_1 1, 0, 0}
+
+[2] a8cf20e94f
+{STRVAR_1 1, 1, 0} recebeu o Ovo\nde {STRVAR_1 1, 2, 0}!
+
+[3] 19ebb7cfe4
+Parou em uma Área Bônus! Ganhou de\ngraça: {STRVAR_1 8, 0, 0}!
+
+[4] ee814a6eba
+Ah, não. A Bolsa está cheia… Não deu\npara levar a Fruta.
+
+[5] 487e8ed884
+Aguardando a comunicação.\nEspere um pouco.
+
+[10] 487e8ed884
+Aguardando a comunicação.\nEspere um pouco.
+
+[11] b12eaa7094
+Salvando… Não desligue o console.
+
+[12] 048e345268
+Há um Ovo que não pode ser trocado.\nA Troca Giratória vai ser cancelada.

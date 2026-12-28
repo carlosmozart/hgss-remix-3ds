@@ -1,0 +1,116 @@
+# Conexão sem fio: convites, espera, grupos, regras das Copas e circuitos do Pokéathlon.
+#! nomes dialogo tela=91
+[0] Parece que há algum problema...
+[1] Aguardando a resposta de {V3, 1, 0}...
+[2] Pedindo a {V3, 1, 0} para registrar você no grupo. Aguarde.
+[3] Quer sair do grupo?
+[4] {V3, 1, 0} respondeu: “OK.”
+[5] {V3, 1, 0} recusou...{PAUSE 120}
+[6] Você saiu do grupo.
+[8] Batalha Individual!//Aguardando a outra pessoa.
+[9] Batalha Dupla!//Aguardando a outra pessoa.
+[10] Batalha Múltipla!//Aguardando as outras pessoas.
+[11] Batalha Mista!//Aguardando a outra pessoa.
+[12] Batalha Nivelada!//Aguardando a outra pessoa.
+[13] Link do Safári!//Aguardando a outra pessoa.
+[14] Pokéathlon!//Aguardando a outra pessoa.
+[18] Torre de Batalha!//Aguardando a outra pessoa.
+[19] Fábrica de Batalha: Nível 50!//Aguardando a outra pessoa.
+[20] Fábrica de Batalha: Nível Livre!//Aguardando a outra pessoa.
+[21] Palco de Batalha!//Aguardando a outra pessoa.
+[22] Castelo de Batalha!//Aguardando a outra pessoa.
+[23] Arcade de Batalha!//Aguardando a outra pessoa.
+[15,17] ~198:Quando o grupo estiver pronto://Botão A: Continuar   Botão B: Voltar
+[25] {V3, 1, 0} chamou você.//Começar uma Batalha Individual?
+[26] {V3, 1, 0} chamou você.//Começar uma Batalha Dupla?
+[27] {V3, 1, 0} chamou você.//Começar uma Batalha Mista?
+[28] {V3, 1, 0} chamou você.//Começar uma Batalha Nivelada?
+[29] {V3, 1, 0} chamou você.//Começar o Link do Safári?
+[32] {V3, 1, 0} chamou você.//Encarar a Torre de Batalha?
+[33] {V3, 1, 0} chamou você.//Encarar a Fábrica de Batalha?
+[34] {V3, 1, 0} chamou você.//Encarar o Palco de Batalha?
+[35] {V3, 1, 0} chamou você.//Encarar o Castelo de Batalha?
+[36] {V3, 1, 0} chamou você.//Encarar o Arcade de Batalha?
+[30,31] {V3, 1, 0} chamou você.//Aceitar {V3, 1, 0} no grupo?
+[38] Batalha Múltipla!//Este grupo está certo?
+[39] Este grupo está certo?
+[42] Pokéathlon!//Este grupo está certo?
+[43] Cancelar a Batalha Múltipla com este grupo?
+[47] Cancelar o Pokéathlon com este grupo?
+[49] Escolha a Batalha Individual em que você quer entrar.
+[50] Escolha a Batalha Dupla em que você quer entrar.
+[51] Escolha a Batalha Múltipla em que você quer entrar.
+[52] Escolha a Batalha Mista em que você quer entrar.
+[53] Escolha a Batalha Nivelada em que você quer entrar.
+[54] Escolha o Link do Safári em que você quer entrar.
+[55] Escolha o Pokéathlon em que você quer entrar.
+[59] Escolha com quem você quer ir à Torre de Batalha.
+[60] Escolha com quem você quer ir à Fábrica de Batalha: Nível 50.
+[61] Escolha com quem você quer ir à Fábrica de Batalha: Nível Livre.
+[62] Escolha com quem você quer ir ao Palco de Batalha.
+[63] Escolha com quem você quer ir ao Castelo de Batalha.
+[64] Escolha com quem você quer ir ao Arcade de Batalha.
+[65] Alguém saiu do grupo.|Refaça o registro desde o começo.
+[68] O Pokéathlon com este grupo vai ser cancelado.
+[69] Você respondeu “OK” para {V3, 1, 0}.
+[70] Batalha Múltipla!//Aguardando o resto do grupo.
+[71] Aguardando o resto do grupo.
+[74] Pokéathlon!//Aguardando o resto do grupo.
+[75] ~{V3, 0, 0}//ID{V54, 1, 0}
+[76] ~{V51, 0, 0}:{V3, 1, 0}
+[77] ~{V51, 0, 0}:
+[78] ~ID{V54, 2, 0}
+[79] ~{V3, 0, 0}
+[80] ~Vagas://{V50, 0, 0}
+[81] ~62:{V50, 0, 0} Jogad.
+[83,88] ~48:PADRÃO
+[84] ~36:CHIQUE
+[85] ~36:MIRIM
+[86,89] ~30:LEVE
+[87,90,91] ~36:DUPLA
+[92] ~GS
+[93] ~Nº de Pokémon:
+[94] ~Nível:
+[95] ~Total de níveis:
+[96] ~Altura:
+[97] ~Peso:
+[98] ~Evoluídos:
+[99] ~Especiais:
+[100] ~Pokémon iguais:
+[101] ~Itens iguais:
+[102] ~{V50, 0, 0}
+[103,104] ~Máx. {V52, 0, 0}
+[105] ~Máx. {V50, 0, 0}’ {V50, 1, 0}”
+[106] ~Mín. {V50, 0, 0}’ {V50, 1, 0}”
+[107] ~Máx. {V51, 0, 0} lb
+[108] ~Mín. {V51, 0, 0} lb
+[109,111] ~54:Permitidos
+[110,112] ~54:Proibidos
+[113] ~Copa {V26, 0, 0}
+[114] ~SEM LIMITES
+[115] ~42:Limite 2
+[116] Vocês escolheram regras diferentes. Escolham as mesmas.
+[142] Circuito Velocidade e Salto!//Procurando outros jogadores.
+[143] Circuito Salto e Técnica!//Procurando outros jogadores.
+[144] Circuito Técnica e Força!//Procurando outros jogadores.
+[145] Circuito Força e Vigor!//Procurando outros jogadores.
+[146] Circuito Vigor e Velocidade!//Procurando outros jogadores.
+[147] Circuito Mestre!//Procurando outros jogadores.
+[148] Circuito Velocidade e Salto!//Escolham quem vai liderar.
+[149] Circuito Salto e Técnica!//Escolham quem vai liderar.
+[150] Circuito Técnica e Força!//Escolham quem vai liderar.
+[151] Circuito Força e Vigor!//Escolham quem vai liderar.
+[152] Circuito Vigor e Velocidade!//Escolham quem vai liderar.
+[153] Circuito Mestre!//Escolham quem vai liderar.
+[154] Circuito Velocidade e Salto!//Toque quando todos entrarem.
+[155] Circuito Salto e Técnica!//Toque quando todos entrarem.
+[156] Circuito Técnica e Força!//Toque quando todos entrarem.
+[157] Circuito Força e Vigor!//Toque quando todos entrarem.
+[158] Circuito Vigor e Velocidade!//Toque quando todos entrarem.
+[159] Circuito Mestre!//Toque quando todos entrarem.
+[160] Circuito Velocidade e Salto!//Aguardando o resto do grupo!
+[161] Circuito Salto e Técnica!//Aguardando o resto do grupo!
+[162] Circuito Técnica e Força!//Aguardando o resto do grupo!
+[163] Circuito Força e Vigor!//Aguardando o resto do grupo!
+[164] Circuito Vigor e Velocidade!//Aguardando o resto do grupo!
+[165] Circuito Mestre!//Aguardando o resto do grupo!

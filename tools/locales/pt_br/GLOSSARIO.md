@@ -391,6 +391,16 @@ Escolhas do projeto; não achei nome oficial para as Copas.
   (Own Tempo), ESPÍR. VITAL (Vital Spirit) e CORPO GELO (Ice Body).
 - Howling é MICROFONIA; Gommage, ESFOLIAÇÃO; Money Rate, JUROS; Ace Card, TRUNFO.
 
+### Sala União
+
+- Mix records é misturar recordes; Spin Trade, Troca Giratória; leader, quem lidera o grupo.
+- Menu: BATALHA, TROCA, RECORDES, DESENHO, CHAT. As falas partem das do emerald3ds, com “para” em vez
+  de “pra” e “está” em vez de “tá”, menos em “…, tá?”.
+- Regras das Copas (`0182.txt`): Permitidos e Proibidos; Limite 2; “N more needed” é Vagas: N.
+  Altura e peso ficam em pés e libras, porque o número vem do jogo.
+- JOIN GROUP é ENTRAR NO GRUPO e, no menu dos grupos (`0204.txt`), só ENTRAR, para caber.
+- Flat Battle é Batalha Nivelada; “’s friend”, Amizade de …, por ser neutro.
+
 ### Menu do port (L + R + Y)
 
 - Abas: VISUAL, BATALHA, JOGO, SISTEMA e TESTES. Nomes e explicações em

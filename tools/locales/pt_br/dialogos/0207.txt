@@ -1,0 +1,18 @@
+# Troca Giratória: formação do grupo.
+#! nomes dialogo tela=205
+[0] ~{V3, 0, 0}
+[1] ~ID {V54, 0, 0}
+[2] ~Quando o grupo estiver pronto://Botão A: Continuar   Botão B: Voltar
+[3] Este grupo está certo?
+[4] Cancelar a Troca Giratória?
+[5,11] A Troca Giratória vai ser cancelada.
+[6] Alguém saiu do grupo.
+[8] ~Aguarde.//Botão B: Voltar
+[9] Alguém saiu do grupo. A Troca Giratória vai ser cancelada.
+[12] Misturando os recordes de todos... Não desligue o console!
+[14] Se quem lidera sair, o grupo vai se desfazer. Tudo bem?
+[15] {V3, 0, 0} saiu.
+[16] {V1, 0, 0}, que liderava, saiu. O grupo vai se desfazer.
+[17] Buscando Troca Giratória!
+[19] ~SIM
+[20] ~NÃO

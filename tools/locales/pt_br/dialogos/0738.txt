@@ -1,0 +1,174 @@
+# Sala União: convites, conversas com outros jogadores, atendente e menus.
+#! nomes dialogo tela=48
+[7] {V28, 2, 0}{PAUSE 15}|{V3, 0, 0} chamou você.
+[8] A conexão do chat caiu.
+[9] Aguardando a resposta de {V3, 0, 0}...
+[10] O chat foi encerrado.
+[11] {V3, 0, 0} quer mostrar o Cartão de Treinador.|Quer mostrar o seu também?
+[12] Este é o Cartão de Treinador de {V3, 0, 0}, que mora em//{V37, 4, 0},//{V36, 3, 0}.
+[13] Este é o Cartão de Treinador de {V3, 0, 0}, que mora em//{V36, 3, 0}.
+[14] Este é o Cartão de Treinador de {V3, 0, 0}, que mora em//{V37, 4, 0}.
+[15] Este é o Cartão de Treinador de {V3, 0, 0}.
+[16] Aguardando a outra pessoa terminar.
+[17,28] Você recusou a oferta.
+[18] {V3, 0, 0} convidou você para desenhar.|Quer entrar e desenhar também?
+[19] Vamos desenhar!
+[20,32,35] Você recusou o convite.
+[21] {V3, 0, 0} desafiou você para uma batalha.|Vai aceitar o desafio?
+[22] A batalha vai começar.
+[23] Você recusou o desafio.
+[24] Para batalhar, você precisa de dois Pokémon de Nv. 30 ou menos.
+[25] A batalha foi cancelada.
+[26] {V3, 0, 0} quer fazer uma troca.|Vai aceitar a oferta?
+[27] A troca vai começar.
+[29] Para trocar, você precisa ter pelo menos dois Pokémon na equipe.
+[30] {V3, 0, 0} convidou você para misturar recordes.|Quer misturar os seus recordes com os dessa pessoa?
+[31] Vamos começar a misturar os recordes.
+[33] {V3, 0, 0} convidou você para uma Troca Giratória.|Quer participar da Troca Giratória?
+[34] A Troca Giratória vai começar!
+[36] Você não tem um Ovo. O convite foi recusado.
+[37] {V28, 2, 0}{PAUSE 15}|Aqui é {V3, 0, 0}! Quer fazer alguma coisa?
+[38,201] Opa! Foi mal, mas tenho que fazer outra coisa. Fica para outra hora, tá?
+[39] Quer fazer mais alguma coisa?
+[40,100] ... ... Parece que essa pessoa está sem tempo...
+[42] Claro! Para começar, vou mostrar o meu Cartão de Treinador.
+[43] Hã? O meu Cartão de Treinador... Cadê ele?|Foi mal! Mostro outra hora!
+[44] Estou mostrando o meu Cartão de Treinador para me apresentar.
+[45] Espero conhecer você melhor!
+[46] Ah, quer desenhar comigo? Claro, só espera um pouquinho.
+[47] Valeu por esperar! Vamos desenhar!
+[48] Ah, foi mal! Agora não dá. A gente desenha outra hora.
+[49] {V3, 0, 0}: A gente está desenhando agora.|Ah, já sei! {V3, 1, 0}, quer desenhar com a gente?
+[50,76] Ah, tudo bem. Pode vir falar comigo quando quiser, tá?
+[51] Beleza! Vamos desenhar juntos!
+[53] A última letra do que você desenhar tem que ser a primeira do que eu desenhar?
+[54] Para de desenhar caretas! Já estou com dor de tanto rir!
+[55] Uau, você desenha bem! Vou tentar imitar!
+[56] ...Hum... O que é isso? Era para ser eu?
+[57] Uma batalha? Claro, mas preciso de um tempo para me preparar.
+[58] Valeu por esperar! Vamos começar a batalha!
+[59] Foi mal! Parece que os meus Pokémon não estão muito bem agora. A gente batalha outra hora.
+[60,120] Para batalhar, você precisa de dois Pokémon de Nv. 30 ou menos.|
+[61] Uau! Dá para ver que você batalha muito bem!
+[62] Você usou esse golpe? É uma boa estratégia!
+[63] Mandou bem! Essa eu não esperava!
+[64] Ué! Como você usou esse Pokémon numa hora dessas?
+[65] Quer trocar, é? Claro, só espera um pouquinho.
+[66] Beleza! Vamos trocar!
+[67] Foi mal! Não tenho nenhum Pokémon para trocar agora.|A gente troca outra hora.
+[68] Eba! Eu queria muito este Pokémon!
+[69] Finalmente consegui o Pokémon que eu queria há tanto tempo.
+[70,130] Você não pode trocar se só tiver um Pokémon na equipe.|
+[71] Se quiser fazer alguma coisa comigo, é só chamar!
+[72] Quer misturar recordes comigo? Beleza, só preciso de um tempinho.
+[73] Valeu por esperar! Então vamos misturar os recordes.
+[74] Ah, foi mal. Tenho muita coisa para fazer agora. Fica para outra hora, tá?
+[75] {V3, 0, 0}: A gente vai misturar os recordes agora.|Já sei! {V3, 1, 0}, quer misturar os seus com a gente também?
+[77] Beleza! Vamos misturar os recordes!
+[79] É divertido misturar recordes!
+[80] Vou misturar recordes com todo mundo!
+[81] Mistura tudo! Não para de misturar!
+[82] Você também devia misturar recordes!
+[83] Troca Giratória? Claro! Só espera um pouquinho!
+[84] Tudo pronto! Vamos fazer uma Troca Giratória!
+[86] Para participar da Troca Giratória, você precisa de um Ovo.|
+[87] {V3, 0, 0}: A gente vai fazer uma Troca Giratória agora.|Ei, {V3, 1, 0}! Quer entrar na Troca Giratória também?
+[88,148] Ah, tudo bem. Pode vir falar com a gente quando quiser!
+[89,149] Beleza! Vamos fazer uma Troca Giratória juntos!
+[92,152] Há um Ovo na sua equipe que não pode ser trocado.
+[93] A Troca Giratória é muito divertida!
+[94] Aí! Para aí!
+[95] O meu Ovo é demais!
+[96] Isso! Consegui o Ovo que eu queria!
+[97] {V28, 2, 0}{PAUSE 15}|Oi, aqui é {V3, 0, 0}! Vamos fazer alguma coisa?
+[98] Ah! Desculpa, mas tenho que fazer outra coisa. Fica para outra hora, tá?
+[99] Vamos fazer outra coisa?
+[102] Para me apresentar, vou mostrar o meu Cartão de Treinador.
+[103] Ué? Onde foi que eu pus o meu Cartão de Treinador...?|Desculpa! Mostro depois!
+[104] A gente está mostrando os Cartões de Treinador para se conhecer.
+[105] É um prazer conhecer você. Apareça sempre!
+[106] Quer desenhar comigo? Claro! Só me dá um segundo...
+[107,118,126,133] Desculpa a demora! Vamos começar!
+[108] Ah, desculpa! Vamos desenhar outra hora!
+[109] {V3, 0, 0}: A gente está desenhando agora.|Ah, já sei! {V3, 1, 0}, quer desenhar com a gente?
+[110,136] Ah... Pode vir quando quiser.
+[111] Certo! Desculpa a demora! Vamos desenhar!
+[113] Uau! Você desenha muito bem!
+[114] Ahaha! O que é isso?!
+[115] Adoro desenhar! Não consigo parar!
+[116] Ops! Não consigo pintar sem sair da linha!
+[117] Uma batalha? Claro, mas preciso de um tempo para me preparar.
+[119] Sinto muito, mas os meus Pokémon não estão se sentindo bem...|Vamos batalhar outra hora.
+[121] Esse Pokémon... Foi muito bem treinado!
+[122] É isso aí! Este é o golpe certo agora!
+[123] Que demais! Dá para batalhar desse jeito?
+[124] Você troca de Pokémon na hora certinha!
+[125] Uma troca? Claro, mas preciso de um tempo para me preparar.
+[127] Desculpa, mas não tenho nenhum Pokémon para trocar agora...|Vamos trocar outra hora!
+[128] Estou trocando Pokémon agora.
+[129] Finalmente consegui numa troca o Pokémon que eu queria!
+[131] Se quiser fazer alguma coisa comigo, não precisa ter vergonha. É só chamar!
+[132] Quer misturar recordes? Claro! Mas preciso de um tempinho!
+[134,138] Ah, desculpa! Vamos deixar para outra hora!
+[135] {V3, 0, 0}: A gente estava misturando os recordes.|Já sei! {V3, 1, 0}, quer misturar os seus com a gente também?
+[137] Desculpa a demora! Vamos misturar recordes!
+[139] É tão divertido misturar recordes!
+[140] Vou continuar misturando!
+[141] Vamos misturar tudo!
+[142] O que será que vai acontecer?
+[143] Troca Giratória? Claro! Pode esperar um pouquinho?
+[144] Tudo pronto! Vamos começar a Troca Giratória!
+[146] Para entrar na Troca Giratória, você também precisa trazer um Ovo.|
+[147] {V3, 0, 0}: A gente estava fazendo Trocas Giratórias.|{V3, 1, 0}, quer entrar e fazer também?
+[153] A gente está fazendo uma Troca Giratória!
+[154] Ah! Girou de novo!
+[155] Lá se vai o Ovo que eu queria...
+[156] Se tivesse parado ali, eu ganharia uma Fruta.
+[157] Boas-vindas à Sala União.|Se precisar de ajuda com alguma coisa, é só falar comigo!
+[158] Como posso ajudar?
+[159] Sobre o que você quer saber?
+[160] Na Sala União, você pode batalhar com dois Pokémon de Nv. 30 ou menos, à sua escolha.|Quando vier aqui, recomendamos trazer Pokémon que sigam essa regra.|
+[161] Você pode trocar Pokémon com outros jogadores.|Conhecer gente nova pode ser um atalho para conhecer Pokémon raros!|
+[162] Você pode se comunicar com outros jogadores e misturar os seus recordes.|O que acontece quando você mistura recordes?|Recomendamos que experimente para ver!|Até cinco jogadores podem participar. Experimente com a sua turma!|
+[163] Na Troca Giratória, cada participante traz um Ovo para trocar com os outros.|Com qual Ovo você vai ficar? Que Pokémon será que há nele? É emocionante e divertido!|Até cinco jogadores podem participar. Experimente com a sua turma!|
+[164] Você pode se reunir com outras pessoas para desenhar.|Todo mundo desenha na mesma folha de papel ao mesmo tempo.|Um desenho feito entre amigos com certeza vai ser uma obra-prima inesquecível!|Até cinco jogadores podem participar. Experimente com a sua turma!|
+[165] Para conversar com outras pessoas, escolha “CHAT” no menu.|Conheça outros jogadores aqui na Sala União!|Conte como você é e o que gostaria de fazer.|Converse, conheça gente e faça novas amizades!|
+[166] Oh! Alguém está chegando!|Em vez de falar comigo, que tal puxar conversa com quem acabou de chegar?|
+[168] Às vezes confundem você com {V14, 0, 0} de verdade?|É que você me passa essa impressão.|
+[169] Olá!|Isso mesmo! É importante cumprimentar as pessoas!|Se alguém chegar, vamos receber bem!|
+[170] Saudações!|{V28, 0, 0}? Que maravilha! Também gosto muito!|Quando você conhece alguém, a boa educação manda se apresentar.|Se você se apresentar, também vai conhecer melhor a outra pessoa!|
+[171] Seu estilo de Treinador é {V28, 0, 0}? Mas que interessante!|Só que, infelizmente, não tenho nenhum Pokémon...|É que eu prefiro assistir a batalhar.|
+[172] Oh! {V28, 0, 0}! Eu adoraria ter! Troca comigo, por favor!|...|Na verdade, era brincadeira.|Não tenho nenhum Pokémon, então não posso trocar com ninguém...|
+[173] {V28, 0, 0}? Entendo que você queira...|Mas não espere que as pessoas façam trocas só para agradar você.|Também é preciso pensar em qual Pokémon a outra pessoa quer.|
+[174] Boas-vindas à Sala União!|Só estou eu aqui agora, mas traga a sua turma para se divertir!|Se tiver tempo sobrando, também estou aqui para conversar.|É que tenho muito tempo sobrando...|
+[175] Eu desenho muito bem!|Se for {V28, 0, 0}, deixe comigo! Ninguém desenha melhor do que eu!|
+[176] Ah, você já vai...|...|Vou sentir sua falta...|Volte sempre!|
+[177] O que foi? Alguma coisa deixou você para baixo?|Quando bate a tristeza, é muito melhor se divertir com os amigos do que ficar sem ninguém.|
+[178] {V28, 0, 0}? Quero, sim!|...Eu quero participar, mas estou trabalhando, então não posso...|Ai, ai... {V28, 0, 0}... Quem me dera...|
+[179] {V28, 0, 0}? Eu também quero!|Mas preciso ficar aqui e atender os visitantes...|Aproveite com a sua turma!|
+[180] {V28, 0, 0}? Está me convidando?|Ah, mas preciso ficar aqui e atender os visitantes.|Desculpe. Eu adoraria aceitar, mas não posso mesmo.|
+[181] Isso mesmo!|Às vezes, o melhor é ir lá e convidar as pessoas.|Mas não insista demais nem pense só em você porque quer {V28, 0, 0}.|
+[182] Sim! Está tudo bem!|Nada é impossível.|Pense positivo e levante a cabeça!|
+[183] Todo mundo tem pelo menos uma coisa que não sabe fazer bem.|Nunca tente obrigar alguém a fazer o que não quer.|Aliás, {V28, 0, 0} é uma coisa que eu gostaria de fazer.|
+[184] Boa sorte! Espero que você goste de batalhas sérias.|Na Sala União não dá para ter batalhas assim!|
+[185] Quer conversar?|Bem, você não devia perder o seu tempo conversando comigo.|Vá falar com os outros jogadores.|Afinal, não dá para fazer amizade sem conversar com as pessoas.|
+[186] Onde você está? Hum... Bem na minha frente.|Oh! Será que você é um disfarce?|E você de verdade está em outro lugar?|...Que absurdo! Não me faça rir! Ora essa!|
+[187] Troca de {V28, 0, 0}? Parece divertido! Eu também adoraria.|Mas não adianta falar comigo. Não posso trocar com ninguém.|
+[188] Se você quer uma Batalha {V28, 0, 0}, precisa tomar a iniciativa e falar com os outros jogadores.|Sem iniciativa, talvez você nunca tenha a chance de uma Batalha {V28, 0, 0}!|
+[189] ~INFO
+[191] ~SAIR
+[192] ~BATALHA
+[193] ~TROCA
+[194] ~RECORDES
+[196] ~DESENHO
+[197] ~CHAT
+[198] ~VOLTAR
+[199] Falando com {V3, 0, 0}...
+[202] Aguardando a escolha da outra pessoa.
+[208] Amizade de {V3, 0, 0}
+[209] Amizade de {V3, 1, 0}
+[210] Amizade de {V3, 2, 0}
+[212] Olá!
+[217] O-l-á-!
+[218] Não dá para fazer uma Troca Giratória com Pokémon Diamond ou Pearl.|
+[219] ~Menu

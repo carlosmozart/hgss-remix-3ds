@@ -1,0 +1,86 @@
+# Grupos da Sala União. O nome do grupo ({STRVAR_34 3}) não entra na medida: deixe uns 60 px para ele.
+#! nomes dialogo tela=66
+
+[0] 98d57fc7f0
+Oi! Como vai?\rVocê está no grupo {STRVAR_34 3, 1, 0},\nque {STRVAR_1 3, 0, 0} lidera, certo?\rQuer sair dele e entrar em outro?{YESNO 0}
+
+[1] 15f4411977
+Oi! Como vai?\rVocê está no grupo {STRVAR_34 3, 1, 0},\nque {STRVAR_1 3, 0, 0} lidera, certo?\rQuer sair dele e criar um novo?{YESNO 0}
+
+[2] b36c15f301
+Ei, você! Sei que é meio de repente, mas\nquer entrar em um grupo?\rEm um grupo, você pode competir ou\ncooperar com os outros membros.\rÉ muito divertido. Quer entrar?{YESNO 0}
+
+[3] 07f78b4250
+Em qual grupo você quer entrar?{YESNO 0}
+
+[4] 79dc84bb6b
+Ah. Que pena.
+
+[5] 49950e236e
+Ah, quer criar um grupo novo? Claro!\rSó que o grupo que você criou antes\nvai se desfazer. Tudo bem?{YESNO 0}
+
+[6] cde3f2096a
+Legal! Que nome você quer dar\nao grupo?
+
+[7] 35b9744290
+Grupo {STRVAR_34 3, 0, 0}, é?\nQue nome ótimo!\rQuem lidera é {STRVAR_1 3, 1, 0}. Espero que o\ngrupo cresça bastante.
+
+[8] bb775b371c
+O grupo {STRVAR_34 3, 0, 0}?\nQuem lidera é {STRVAR_1 3, 1, 0}.\fQuer entrar neste grupo?{YESNO 0}
+
+[9] b36a24cf97
+Certo! {STRVAR_1 3, 0, 0} agora faz parte\ndo grupo {STRVAR_34 3, 1, 0}.
+
+[10] 0a8d22e867
+Quando criar um grupo ou entrar em um,\nnão deixe de visitar uma Sala União.\rMisture recordes com os outros\nmembros para o grupo ficar em sintonia.\rNo mesmo grupo, os eventos podem\nacontecer ao mesmo tempo para todos.\rJogar em grupo é muito mais divertido!\rQualquer pessoa pode criar um grupo, e\nqualquer pessoa pode entrar.\rChame bastante gente para todo\nmundo se divertir!{YESNO 0}
+
+[11] 6ecbbd7562
+CRIAR GRUPO
+
+[12] 5536418619
+ENTRAR
+
+[13] 9c9cf99982
+INFO
+
+[14] bb1b38004d
+SAIR
+
+[15] 1e36988325
+GRUPO\n{STRVAR_34 3, 0, 0}
+
+[16] e9770e7b79
+GRUPO\n{STRVAR_34 3, 1, 0}
+
+[17] 70b4eec30a
+GRUPO\n{STRVAR_34 3, 2, 0}
+
+[18] 610c430ffa
+GRUPO\n{STRVAR_34 3, 3, 0}
+
+[19] f6586abfa2
+GRUPO\n{STRVAR_34 3, 4, 0}
+
+[20] bbc9ff95fa
+GRUPO {STRVAR_34 3, 0, 0}
+
+[21] 9792408b11
+GRUPO {STRVAR_34 3, 1, 0}
+
+[22] 55eedd3bb9
+GRUPO {STRVAR_34 3, 2, 0}
+
+[23] a536b8fba0
+GRUPO {STRVAR_34 3, 3, 0}
+
+[24] c858d1c755
+GRUPO {STRVAR_34 3, 4, 0}
+
+[25] bb1b38004d
+SAIR
+
+[26] d4d1f447d7
+Esse grupo? {STRVAR_1 3, 0, 0} já não\ntinha criado?
+
+[27] c59d3ffa64
+Já não existe outro grupo com\nesse nome?

@@ -1,0 +1,10 @@
+# Troca Giratória: mensagens da roda.
+#! nomes dialogo
+[0] Aguarde...
+[1] {V1, 0, 0}
+[2] {V1, 1, 0} recebeu o Ovo de {V1, 2, 0}!
+[3] Parou em uma Área Bônus! Ganhou de graça: {V8, 0, 0}!
+[4] Ah, não. A Bolsa está cheia... Não deu para levar a Fruta.
+[5,10] Aguardando a comunicação. Espere um pouco.
+[11] Salvando... Não desligue o console.
+[12] Há um Ovo que não pode ser trocado. A Troca Giratória vai ser cancelada.

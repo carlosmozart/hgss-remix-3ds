@@ -1,0 +1,371 @@
+# Conexão sem fio: convites, espera, grupos, regras das Copas e circuitos do Pokéathlon.
+#! nomes dialogo tela=91
+
+[0] 8be388d3b4
+Parece que há algum problema…
+
+[1] efc99a60c6
+Aguardando a resposta de {STRVAR_1 3, 1, 0}…
+
+[2] 287cbb59af
+Pedindo a {STRVAR_1 3, 1, 0} para registrar\nvocê no grupo. Aguarde.
+
+[3] 99e2422039
+Quer sair do grupo?{YESNO 0}
+
+[4] c1ac639ffe
+{STRVAR_1 3, 1, 0} respondeu: “OK.”
+
+[5] f45e76b74c
+{STRVAR_1 3, 1, 0} recusou…{PAUSE 120}
+
+[6] f16243cea1
+Você saiu do grupo.
+
+[8] e48eed78fa
+Batalha Individual!\nAguardando a outra pessoa.
+
+[9] 49dc03e3d2
+Batalha Dupla!\nAguardando a outra pessoa.
+
+[10] 4d2af8c2f0
+Batalha Múltipla!\nAguardando as outras pessoas.
+
+[11] 24db68405d
+Batalha Mista!\nAguardando a outra pessoa.
+
+[12] 1413849529
+Batalha Nivelada!\nAguardando a outra pessoa.
+
+[13] 8b5633ded7
+Link do Safári!\nAguardando a outra pessoa.
+
+[14] 7c85a9bb8b
+Pokéathlon!\nAguardando a outra pessoa.
+
+[15] 0c5ef2b747 largura=198
+Quando o grupo estiver pronto:\nBotão A: Continuar Botão B: Voltar
+
+[17] 0c5ef2b747 largura=198
+Quando o grupo estiver pronto:\nBotão A: Continuar Botão B: Voltar
+
+[18] 7c123d5859
+Torre de Batalha!\nAguardando a outra pessoa.
+
+[19] a4cbb54c4c
+Fábrica de Batalha: Nível 50!\nAguardando a outra pessoa.
+
+[20] 56f90d40fc
+Fábrica de Batalha: Nível Livre!\nAguardando a outra pessoa.
+
+[21] e6e2ee1b07
+Palco de Batalha!\nAguardando a outra pessoa.
+
+[22] d1c131324a
+Castelo de Batalha!\nAguardando a outra pessoa.
+
+[23] 6c8e59b8be
+Arcade de Batalha!\nAguardando a outra pessoa.
+
+[25] f687a3e632
+{STRVAR_1 3, 1, 0} chamou você.\nComeçar uma Batalha Individual?{YESNO 0}
+
+[26] 58a61d9476
+{STRVAR_1 3, 1, 0} chamou você.\nComeçar uma Batalha Dupla?{YESNO 0}
+
+[27] bd610d915e
+{STRVAR_1 3, 1, 0} chamou você.\nComeçar uma Batalha Mista?{YESNO 0}
+
+[28] 009e8c16ff
+{STRVAR_1 3, 1, 0} chamou você.\nComeçar uma Batalha Nivelada?{YESNO 0}
+
+[29] 34a4df8d09
+{STRVAR_1 3, 1, 0} chamou você.\nComeçar o Link do Safári?{YESNO 0}
+
+[30] 74eb51941b
+{STRVAR_1 3, 1, 0} chamou você.\nAceitar {STRVAR_1 3, 1, 0} no grupo?{YESNO 0}
+
+[31] 74eb51941b
+{STRVAR_1 3, 1, 0} chamou você.\nAceitar {STRVAR_1 3, 1, 0} no grupo?{YESNO 0}
+
+[32] 89f7ab13d9
+{STRVAR_1 3, 1, 0} chamou você.\nEncarar a Torre de Batalha?{YESNO 0}
+
+[33] c457b7fb3e
+{STRVAR_1 3, 1, 0} chamou você.\nEncarar a Fábrica de Batalha?{YESNO 0}
+
+[34] c1ec7ce8b9
+{STRVAR_1 3, 1, 0} chamou você.\nEncarar o Palco de Batalha?{YESNO 0}
+
+[35] 07003a8435
+{STRVAR_1 3, 1, 0} chamou você.\nEncarar o Castelo de Batalha?{YESNO 0}
+
+[36] 6008780c27
+{STRVAR_1 3, 1, 0} chamou você.\nEncarar o Arcade de Batalha?{YESNO 0}
+
+[38] e80f3018df
+Batalha Múltipla!\nEste grupo está certo?{YESNO 0}
+
+[39] 117965523e
+Este grupo está certo?{YESNO 0}
+
+[42] 22283e89d5
+Pokéathlon!\nEste grupo está certo?{YESNO 0}
+
+[43] b65b437e76
+Cancelar a Batalha Múltipla com\neste grupo?{YESNO 0}
+
+[47] c856ec081d
+Cancelar o Pokéathlon com\neste grupo?{YESNO 0}
+
+[49] bae55ecaec
+Escolha a Batalha Individual em que\nvocê quer entrar.{YESNO 0}
+
+[50] 1649544ae3
+Escolha a Batalha Dupla em que você\nquer entrar.{YESNO 0}
+
+[51] e4740932f0
+Escolha a Batalha Múltipla em que\nvocê quer entrar.{YESNO 0}
+
+[52] 1c232786e6
+Escolha a Batalha Mista em que você\nquer entrar.{YESNO 0}
+
+[53] 175c43c097
+Escolha a Batalha Nivelada em que\nvocê quer entrar.{YESNO 0}
+
+[54] f3d5e31fdd
+Escolha o Link do Safári em que você\nquer entrar.{YESNO 0}
+
+[55] 19ebfe918a
+Escolha o Pokéathlon em que você\nquer entrar.{YESNO 0}
+
+[59] 010bb45c2d
+Escolha com quem você quer ir à\nTorre de Batalha.{YESNO 0}
+
+[60] c9e9b3f877
+Escolha com quem você quer ir à\nFábrica de Batalha: Nível 50.{YESNO 0}
+
+[61] 30cf7a9f2b
+Escolha com quem você quer ir à\nFábrica de Batalha: Nível Livre.{YESNO 0}
+
+[62] 2838485c9b
+Escolha com quem você quer ir ao\nPalco de Batalha.{YESNO 0}
+
+[63] eafc68c86b
+Escolha com quem você quer ir ao\nCastelo de Batalha.{YESNO 0}
+
+[64] d5295be767
+Escolha com quem você quer ir ao\nArcade de Batalha.{YESNO 0}
+
+[65] 891099db4a
+Alguém saiu do grupo.\rRefaça o registro desde o começo.
+
+[68] d10eb7dd7c
+O Pokéathlon com este grupo vai\nser cancelado.
+
+[69] 8e2adc244a
+Você respondeu “OK” para {STRVAR_1 3, 1, 0}.
+
+[70] 13d6857a5f
+Batalha Múltipla!\nAguardando o resto do grupo.
+
+[71] 37e4baeafa
+Aguardando o resto do grupo.
+
+[74] ba14fa9a4a
+Pokéathlon!\nAguardando o resto do grupo.
+
+[75] 3219ee410c
+{STRVAR_1 3, 0, 0}\nID{STRVAR_1 54, 1, 0}
+
+[76] d88cdfd3a3
+{STRVAR_1 51, 0, 0}:{STRVAR_1 3, 1, 0}
+
+[77] 0b0301ed60
+{STRVAR_1 51, 0, 0}:
+
+[78] dcc18fbe9b
+ID{STRVAR_1 54, 2, 0}
+
+[79] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[80] 5c7603cb20
+Vagas:\n{STRVAR_1 50, 0, 0}
+
+[81] 2c313fca90 largura=62
+{STRVAR_1 50, 0, 0} Jogad.
+
+[83] dbee5d86e8 largura=48
+PADRÃO
+
+[84] 878997529a largura=36
+CHIQUE
+
+[85] 6cc203d32a largura=36
+MIRIM
+
+[86] 0ff676fc94 largura=30
+LEVE
+
+[87] 097274c5c7 largura=36
+DUPLA
+
+[88] dbee5d86e8 largura=48
+PADRÃO
+
+[89] 0ff676fc94 largura=30
+LEVE
+
+[90] 097274c5c7 largura=36
+DUPLA
+
+[91] 097274c5c7 largura=36
+DUPLA
+
+[92] b00288757d
+GS
+
+[93] e8682d42f4
+Nº de Pokémon:
+
+[94] 87e0ff88ae
+Nível:
+
+[95] cc87e5fc44
+Total de níveis:
+
+[96] c58a28e47a
+Altura:
+
+[97] d53879f401
+Peso:
+
+[98] 512c4f688c
+Evoluídos:
+
+[99] 444f785331
+Especiais:
+
+[100] 2a5237a37f
+Pokémon iguais:
+
+[101] 212e7e513a
+Itens iguais:
+
+[102] bc208da73a
+{STRVAR_1 50, 0, 0}
+
+[103] da626ea5af
+Máx. {STRVAR_1 52, 0, 0}
+
+[104] da626ea5af
+Máx. {STRVAR_1 52, 0, 0}
+
+[105] f92c511fad
+Máx. {STRVAR_1 50, 0, 0}’ {STRVAR_1 50, 1, 0}”
+
+[106] 056804316c
+Mín. {STRVAR_1 50, 0, 0}’ {STRVAR_1 50, 1, 0}”
+
+[107] 720e5da5a9
+Máx. {STRVAR_1 51, 0, 0} lb
+
+[108] f078e0150c
+Mín. {STRVAR_1 51, 0, 0} lb
+
+[109] 54011527ad largura=54
+Permitidos
+
+[110] c8cd83f62e largura=54
+Proibidos
+
+[111] 54011527ad largura=54
+Permitidos
+
+[112] c8cd83f62e largura=54
+Proibidos
+
+[113] 6bc9aca3e5
+Copa {STRVAR_1 26, 0, 0}
+
+[114] cf4501f88a
+SEM LIMITES
+
+[115] f5182dab4e largura=42
+Limite 2
+
+[116] 6efd812891
+Vocês escolheram regras diferentes.\nEscolham as mesmas.
+
+[142] e311f48965
+Circuito Velocidade e Salto!\nProcurando outros jogadores.{YESNO 0}
+
+[143] c67277a6ca
+Circuito Salto e Técnica!\nProcurando outros jogadores.{YESNO 0}
+
+[144] eddf828072
+Circuito Técnica e Força!\nProcurando outros jogadores.{YESNO 0}
+
+[145] 3b4e1c32c7
+Circuito Força e Vigor!\nProcurando outros jogadores.{YESNO 0}
+
+[146] e2add4753d
+Circuito Vigor e Velocidade!\nProcurando outros jogadores.{YESNO 0}
+
+[147] 3a4a5bc5cf
+Circuito Mestre!\nProcurando outros jogadores.{YESNO 0}
+
+[148] 1ebd5623d8
+Circuito Velocidade e Salto!\nEscolham quem vai liderar.{YESNO 0}
+
+[149] a5edebe871
+Circuito Salto e Técnica!\nEscolham quem vai liderar.{YESNO 0}
+
+[150] 29e48f4eb6
+Circuito Técnica e Força!\nEscolham quem vai liderar.{YESNO 0}
+
+[151] 1feaab7db6
+Circuito Força e Vigor!\nEscolham quem vai liderar.{YESNO 0}
+
+[152] 0aac5db7eb
+Circuito Vigor e Velocidade!\nEscolham quem vai liderar.{YESNO 0}
+
+[153] a3ee77deae
+Circuito Mestre!\nEscolham quem vai liderar.{YESNO 0}
+
+[154] 55a849198e
+Circuito Velocidade e Salto!\nToque quando todos entrarem.{YESNO 0}
+
+[155] da1f228c59
+Circuito Salto e Técnica!\nToque quando todos entrarem.{YESNO 0}
+
+[156] ddba190a91
+Circuito Técnica e Força!\nToque quando todos entrarem.{YESNO 0}
+
+[157] e4cfec0a73
+Circuito Força e Vigor!\nToque quando todos entrarem.{YESNO 0}
+
+[158] 97515b0140
+Circuito Vigor e Velocidade!\nToque quando todos entrarem.{YESNO 0}
+
+[159] fb2d5aa9d7
+Circuito Mestre!\nToque quando todos entrarem.{YESNO 0}
+
+[160] 0359e90961
+Circuito Velocidade e Salto!\nAguardando o resto do grupo!
+
+[161] eb3f0e6b30
+Circuito Salto e Técnica!\nAguardando o resto do grupo!
+
+[162] 6165007966
+Circuito Técnica e Força!\nAguardando o resto do grupo!
+
+[163] 82aac22ed9
+Circuito Força e Vigor!\nAguardando o resto do grupo!
+
+[164] 1998de304c
+Circuito Vigor e Velocidade!\nAguardando o resto do grupo!
+
+[165] b6dede4014
+Circuito Mestre!\nAguardando o resto do grupo!

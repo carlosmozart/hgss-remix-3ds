@@ -1,0 +1,21 @@
+# Mistura de recordes na Sala União.
+#! nomes dialogo tela=205
+[0] ~{V3, 0, 0}
+[1] ~ID: {V54, 0, 0}
+[2] ~Quando o grupo estiver pronto://Botão A: Continuar   Botão B: Voltar
+[3] Este grupo está certo?
+[4,10] Cancelar a mistura de recordes?
+[5,11] A mistura de recordes vai ser cancelada.
+[6] Alguém não pode mais continuar no grupo.
+[7] Não há ninguém no grupo. A mistura de recordes vai ser cancelada.
+[8] ~Aguarde.//... ... Botão B: Voltar
+[9] Alguém saiu do grupo. A mistura de recordes vai ser cancelada.
+[12] Misturando recordes... Não desligue o console!
+[13] Recordes misturados! Voltando para a Sala União.
+[14] Se quem lidera sair, o grupo vai se desfazer. Tudo bem?
+[15] {V3, 0, 0} saiu.
+[16] {V1, 0, 0}, que liderava, saiu. O grupo vai se desfazer.
+[17] Vamos misturar recordes!
+[18] Misturando recordes!
+[21] ~34:Seguir
+[22] ~24:Sair
