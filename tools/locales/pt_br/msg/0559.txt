@@ -43,7 +43,7 @@ Hmm…\rPode me dizer de que tipo de Treinador\nvocê mais gosta?\r
 Que tipo de Treinador você\nquer ser?{YESNO 0}
 
 [23] 2d77205597
-{STRVAR_1 14, 0, 0} é o tipo de Treinador\nque você quer ser?{YESNO 0}
+{STRVAR_1 14, 0, 0} é o tipo que\nvocê quer ser?{YESNO 0}
 
 [24] 24f00e91c6
 Entendi! Então {STRVAR_1 14, 0, 0} é o tipo\nde que você gosta.\rNesse caso, os outros também podem\npassar a ver você assim.\r

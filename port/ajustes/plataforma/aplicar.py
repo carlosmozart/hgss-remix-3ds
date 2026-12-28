@@ -112,8 +112,9 @@ troca('ribbons.c', 'void P3DS_RibbonDraw(unsigned *img) {\n', 'int P3DS_RibbonSh
 troca('ribbons.h', 'void P3DS_RibbonDraw(unsigned *img);\n', 'void P3DS_RibbonDraw(unsigned *img);\nint P3DS_RibbonShown(void); /* remix */\n')
 
 # --- texto nitido: palavras separadas numa mesma linha (as opcoes LENTA, MEDIA e RAPIDA) viravam um bloco so quando
-#     ficavam a ate 24 px, e as da direita saiam do lugar; dentro de uma frase, a distancia nao passa de uns 12
-troca('ss3ds_gametext.c', 'g2->y != prev->y || g2->x - prev->x > 24 || nameGap', 'g2->y != prev->y || g2->x - prev->x > 16 || nameGap')
+#     ficavam a ate 24 px, e as da direita saiam do lugar; dentro de uma frase, a distancia nao passa de uns 12 (com 16,
+#     TERRESTRE puxava VOADOR no Palco de Batalha)
+troca('ss3ds_gametext.c', 'g2->y != prev->y || g2->x - prev->x > 24 || nameGap', 'g2->y != prev->y || g2->x - prev->x > 14 || nameGap')
 
 # --- abas do menu: so o que foi aprovado, em portugues (menu_pt.py)
 ini = 'static const SAppTab kTabs[kTotalTabs]={\n'
@@ -211,6 +212,34 @@ if (ferramentas / 'localize_portuguese.py').exists():
     golpes, habilidades, naturezas = ({i: t[2] for i, t in localize_portuguese.ler_catalogo(localize_portuguese.CATALOGOS / n)[1].items()}
                                       for n in ('0750.txt', '0720.txt', '0034.txt'))
 painel_pt.aplicar(troca, carrega, textos, golpes, habilidades, naturezas)
+
+# --- DexNav: quem aparece na busca e um dos Selvagens visiveis (wild_vis). Com eles desligados, a busca ficava em
+#     "Procurando..." para sempre; agora o painel e o aviso dizem o que ligar.
+carrega('ss3ds_dexnav.h')
+carrega('ss3ds_pgmap.h')
+troca('ss3ds_dexnav.h', '  dnToast("Procurando %s", dnName(sp));',
+      '  if (P3DS_WildVisCfg(0)) dnToast("Procurando %s", dnName(sp)); else dnToast("Ligue os Selvagens vis\\355veis");')
+troca('ss3ds_pgmap.h', '    case 1: snprintf(l1, sizeof l1, "Procurando...");',
+      '    case 1: if (!P3DS_WildVisCfg(0)) { snprintf(l1, sizeof l1, "Ligue os Selvagens vis\\355veis"); snprintf(l2, sizeof l2, "Menu L + R + Y, aba BATALHA."); break; }\n'
+      '      snprintf(l1, sizeof l1, "Procurando...");')
+# --- Fala Facil: ao escolher a palavra, o jogo desloca a BG0 so nas 48 linhas de cima, linha a linha (HBlank). O port nao
+#     roda essa funcao e a caixa de texto e o SAIR subiam 48 linhas, por cima da lista. O texto nitido usa um so
+#     deslocamento por camada, entao nessa hora a BG0 mostra o texto do proprio DS.
+troca('render3ds.cpp', 'static void hbSnap(){static unsigned lastSeq,idle,logN;',
+      'extern "C" const char*P3DS_WideScreenName;\n'
+      'static void hbSnap(){static unsigned lastSeq,idle,logN;\n'
+      ' if(engineA.BGYPos[0]&&!strcmp(P3DS_WideScreenName,"easychat")){hbOn=true;hbReg=0x12;hbUnit=2;\n'
+      '  for(unsigned y=0;y<192;y++)hbVal[y]=y<48?engineA.BGYPos[0]:0;return;}')
+troca('ss3ds_gametext.c', 'unsigned cnt, hofs, vofs, W, H, cbase, sbase; };', 'unsigned cnt, hofs, vofs, W, H, cbase, sbase; int linha; };\n'
+      'extern const char *P3DS_WideScreenName;')
+troca('ss3ds_gametext.c', 'o->vofs = reg16(R + 0x12 + 4 * b) & 0x1FF;\n', 'o->vofs = reg16(R + 0x12 + 4 * b) & 0x1FF;\n'
+      '    o->linha = !eng && !b && o->vofs && !strcmp(P3DS_WideScreenName, "easychat"); /* remix: so as 48 linhas de cima */\n')
+troca('ss3ds_gametext.c', 'py = (unsigned)(sy + (int)g->vofs) & (g->H - 1);\n    const unsigned e',
+      'py = (unsigned)(sy + (g->linha && sy >= 48 ? 0 : (int)g->vofs)) & (g->H - 1);\n    const unsigned e')
+troca('ss3ds_gametext.c', '    return g.text && g.bpp8 == (int)w->bpp8', '    return !g.linha && g.text && g.bpp8 == (int)w->bpp8')
+# --- aviso de efetividade em dupla: golpe que so mostra quem usa (Danca Petala) nao marca o proprio Pokemon
+troca('render3ds.cpp', ' if(k<0)return;const int ty=P3DS_MoveHint[6+k];',
+      ' if(k<0||(!P3DS_TargetHint[3]&&!P3DS_TargetHint[5]))return;const int ty=P3DS_MoveHint[6+k];')
 
 for nome, texto in textos.items():
     destino = port / rel / nome

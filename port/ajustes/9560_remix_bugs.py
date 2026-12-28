@@ -18,7 +18,12 @@ LIGADO = 'P3DS_CfgInt("bug_fixes", 1)'
 
 def aplicar(caminho, include, trocas, extra=''):
     s = open(caminho).read()
-    if 'REMIX 9560' in s:
+    if 'REMIX 9560' in s: # arquivo ja alterado: faz so as trocas acrescentadas depois
+        for velho, novo, vezes in trocas:
+            if novo not in s and s.count(velho) == vezes:
+                s = s.replace(velho, novo)
+                open(caminho, 'w').write(s)
+                print('9560: troca nova em', caminho)
         return
     for velho, novo, vezes in trocas:
         if s.count(velho) != vezes:
@@ -40,6 +45,8 @@ aplicar('src/berry_pots_app.c', '#include "yes_no_prompt.h"\n', [
 # O valor comparado e o numero da mensagem (7, "Pokedex"), nao a posicao da linha (3).
 aplicar('src/field/overlay_01_021F3F50.c', '#include "text.h"\n', [
     ('if (valueId != 3 || ', 'if (valueId != 7 || ', 1),
+    # Defeito do port: lia a posicao anterior ao inicio da tabela e mostrava "TEMPO:" no lugar do nome do jogador.
+    ('labelPtr[-1]', '(i == 1 ? 0xD : labelPtr[-1])', 1),
 ])
 
 # --- com a opcao

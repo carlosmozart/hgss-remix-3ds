@@ -31,7 +31,7 @@ Vêm desligadas; ligue só para testar.
 |---|---|---|
 | SISTEMA | Menu inferior | 3 |
 | JOGO | Localizador da Pokédex, Aba de Ovos | 3 |
-| BATALHA | Busca DexNav | 3 |
+| BATALHA | Selvagens visíveis, Busca DexNav | 3 |
 | BATALHA | Aviso de efetividade, Estimativa de dano, Dados do inimigo | 4 |
 | BATALHA | Aviso de shiny, Contador de encontros, Dados da busca (ZR) | 4 e 5 |
 | JOGO | Lista de Fitas (X) | 6 |
@@ -42,17 +42,17 @@ Vêm desligadas; ligue só para testar.
 - [ ] Abas: MAPA, FONE, RÁDIO, EQUIPE, BOLSA e OVOS.
 - [ ] Lugares e itens com acento, sem espaço no meio da palavra.
 - [ ] RÁDIO: sintonizar um programa.
-- [ ] MAPA: tocar num lugar, abrir um Pokémon e começar uma busca do DexNav.
+- [ ] MAPA: tocar num lugar, abrir um Pokémon e começar uma busca do DexNav (visto no emulador em 28/12/2026). Sem os Selvagens visíveis, o painel pede para ligar.
 - [ ] OVOS: com dois Pokémon na Creche.
 - [ ] Save que nunca foi a Kanto: Kanto **não** aparece no mapa. **Este é o mais importante do painel.**
 
 ## 4. Batalha
 
 - [ ] Contra um selvagem, apertar Y e passar por todas as páginas: DADOS, CAPTURA, BUSCA e DANO.
-- [ ] Contra um treinador, o mesmo, com INIMIGO e EQUIPE.
+- [ ] Contra um treinador, o mesmo, com INIMIGO e EQUIPE. (visto no emulador em 28/12/2026)
 - [ ] Menu de golpes: “Eficaz x2”, “Resiste x1/2” e “Sem efeito”.
 - [ ] Habilidade, natureza e golpes em português nas páginas, e certos para aquele Pokémon.
-- [ ] Batalha em dupla: caixas de PS e aviso de efetividade.
+- [ ] Batalha em dupla: caixas de PS e aviso de efetividade. (visto no emulador em 28/12/2026)
 - [ ] Subir de nível, aprender um golpe e evoluir.
 
 ## 5. Busca de shiny (ZR)
@@ -65,7 +65,7 @@ Vêm desligadas; ligue só para testar.
 ## 6. Resumo, itens e cidades
 
 - [ ] X no resumo: a lista de fitas abre, muda de página e fecha. Nomes sem invadir a outra coluna.
-- [ ] Deixar um Repelente acabar tendo outro igual na Bolsa: “Usar outro Repelente?”. Responder Sim e Não.
+- [ ] Deixar um Repelente acabar tendo outro igual na Bolsa: “Usar outro Repelente?”. Responder Sim e Não. (visto no emulador em 28/12/2026)
 - [ ] Comprar 20 Poké Bolas de uma vez: vêm 2 Bolas Presenteadas.
 - [ ] Centro Pokémon: pergunta curta, cura e fim da conversa sem travar.
 - [ ] Casa dos selos: nomes dos Selos.
@@ -75,7 +75,7 @@ Vêm desligadas; ligue só para testar.
 
 ## 7. Fala Fácil
 
-- [ ] Escolher palavras por grupo e por letra: listas em ordem alfabética portuguesa.
+- [ ] Escolher palavras por grupo e por letra: listas em ordem alfabética portuguesa. (visto no emulador em 28/12/2026)
 - [ ] Letras com acento no lugar certo (por exemplo, Á junto de A).
 - [ ] Montar uma frase com palavras longas e ver se cabe.
 - [ ] Uma frase gravada antes da troca continua com as mesmas palavras.
@@ -84,16 +84,16 @@ Vêm desligadas; ligue só para testar.
 
 - [ ] Safári, Concurso de Captura de Insetos e provas do Pokéathlon.
 - [ ] Cenas da Equipe Rocket.
-- [ ] Fronteira de Batalha: roleta do Arcade e etiquetas CATEG. do Palco.
-- [ ] Registro de Batalhas: menu inicial, lista de locais e estatísticas.
+- [ ] Fronteira de Batalha: roleta do Arcade e etiquetas CATEG. do Palco. (visto no emulador em 28/12/2026)
+- [ ] Registro de Batalhas: menus e Registro da Fronteira vazio vistos no emulador; falta com vídeos e estatísticas.
 
 ## 9. Conexão
 
 Sozinho:
 
-- [ ] Menu inicial, opções de conexão: “Servidor do GTS” e “Configurar Wi-Fi”. B volta.
+- [ ] Menu inicial, AJUSTES DE CONEXÃO: “Servidor do GTS” e “Configurar Wi-Fi” (visto no emulador em 28/12/2026). B volta.
 - [ ] Pal Pad, Geonet e o começo do Pokéwalker e do Presente Misterioso.
-- [ ] Recepção e atendente da Sala União.
+- [ ] Recepção da Sala União: a conversa foi vista no emulador; falta entrar na sala.
 
 Com outra pessoa:
 

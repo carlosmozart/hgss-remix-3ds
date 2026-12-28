@@ -279,6 +279,17 @@ acentos. GOLPE vai de A a L e GOLPE 2, de M a Z, pelos nomes em português. Na l
 palavras de texto igual aparecem uma vez só. Quando o jogo está em inglês, a ordem é a original.
 Saves e trocas não mudam (`port/ajustes/9599_remix_fala_facil.py`).
 
+## Defeitos do port achados nos testes
+
+Corrigidos em 28/12/2026 e vistos no emulador:
+
+- **Caixa de salvar das recepções:** o nome do jogador saía como “TEMPO:” (`port/ajustes/9560_remix_bugs.py`).
+- **Fala Fácil:** a caixa de texto subia e cobria uma linha da lista de palavras (`port/ajustes/plataforma/aplicar.py`).
+- **Texto nítido:** no Palco de Batalha, VOADOR saía do lugar.
+- **Efetividade em dupla:** golpes como Dança Pétala marcavam o próprio Pokémon.
+- **Busca DexNav:** só acha Pokémon com os Selvagens visíveis ligados; agora o painel avisa.
+- **Menu inicial:** “Online Settings” virou AJUSTES DE CONEXÃO (`port/ajustes/9596_remix_menu_conexao.py`).
+
 ## Pedras de evolução em Goldenrod
 
 Pedido em 27/12/2026: vender as pedras em Goldenrod, liberadas conforme o número de

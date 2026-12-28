@@ -29,7 +29,7 @@ LINHAS = [
      ('98', 'Quantos por vez', 'Quantos selvagens podem aparecer no mapa ao mesmo tempo.'),
      ('128', 'Selvagens com vida', 'Eles ocupam espaço e seguem os próprios hábitos. “Sim + cidades” também povoa as cidades.'),
      ('100', 'Só batalhas visíveis', 'Com os Selvagens visíveis ligados, acaba o encontro surpresa: só batalha quem encostar em um.'),
-     ('kDexNavItem', 'Busca DexNav', 'No Localizador da Pokédex, toque em COMEÇAR A BUSCA e o Pokémon aparece onde vive. Chegue devagar, sem correr. Batalhar ou capturar em sequência melhora a chance de shiny, os IVs e os golpes.'),
+     ('kDexNavItem', 'Busca DexNav', 'No Localizador da Pokédex, toque em COMEÇAR A BUSCA e o Pokémon aparece onde vive. Chegue devagar, sem correr. A sequência melhora a chance de shiny, os IVs e os golpes. Precisa dos Selvagens visíveis.'),
      ('104', 'Chance de shiny', 'Chance de um selvagem ser shiny: 1/8192 é a do jogo original; números menores são mais fáceis.'),
      ('103', 'Aviso de shiny', 'Som e mensagem quando aparece um shiny, com os contadores da busca.'),
      ('63', 'Contador de encontros', 'Conta quantas vezes você encontrou cada espécie.'),

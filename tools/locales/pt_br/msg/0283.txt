@@ -2,7 +2,7 @@
 #! nomes dialogo tela=210
 
 [0] 22ba790400
-Escolha uma palavra ou frase.
+Escolha uma palavra.
 
 [1] 27470fbbe0
 O que sente no começo da batalha?

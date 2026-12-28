@@ -1,8 +1,8 @@
 # Equipe.
 #! largura=216 nomes
 
-[0] f6fda10d33 largura=56
-CONFIRMAR
+[0] f6fda10d33 largura=46
+PRONTO
 
 [1] 1507c40f04 largura=40
 VOLTAR

@@ -976,6 +976,21 @@ def registro(a: Arquivo) -> None:
         d.por(engorda(pontos, [(0, 1)]), x, y, 14)
         d.por(pontos, x, y, 1)
     q.salvar()
+    # BP ao lado do número grande vira PB: miolo vazado e três contornos, como no original
+    q = a.celula(71, 66, 10)
+    letras = ('######...#####.', '######...######', '##..##...##..##', '##..##...#####.', '######...#####.',
+              '#####....##..##', '##.......##..##', '##.......######', '##.......#####.')
+    miolo = {(x, y) for y, linha in enumerate(letras) for x, c in enumerate(linha) if c == '#'}
+    if [q.px[8][x] for x in (1, 2, 3, 4)] != [11, 12, 15, 0]:
+        sys.exit(f'{a.nome}: BP inesperado')
+    reta = (0, 1), (0, -1), (1, 0), (-1, 0)
+    perto = engorda(miolo)
+    meio = engorda(perto, reta)
+    d = Desenho(q.px, 0, 0, 32, 16)
+    d.trocar(set(range(16)), 0)
+    for pontos, cor in ((engorda(meio), 11), (meio, 12), (perto, 15), (miolo, 0)):
+        d.por(pontos, 4, 4, cor)
+    q.salvar()
 
 
 # ---------------------------------------------------------------- Fronteira de Batalha
