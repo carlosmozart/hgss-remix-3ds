@@ -1,4 +1,4 @@
 [0] Ah, não! Você me achou...|Descobriram o meu cantinho de paz, onde me recupero do cansaço dos holofotes!
 [1] O quê? Você não é da imprensa? Então deve ser do meu fã-clube.|Por que não disse logo? Hi, hi...|Você guarda segredo de que estou aqui, né?|Em troca, eu lhe dou isto!
-[2] Ela contém Asa de Aço!|Lembro que, na minha estreia, eu usava um vestido inspirado nesse golpe...|Ai, ai... Ser uma Ídola lendária dá tanto trabalho.|Faz tempo que me aposentei, mas vivem atrás de mim... como você!
+[2] Ela contém Asa de Aço!|Lembro que, na minha estreia, eu usava um vestido inspirado nesse golpe...|Ai, ai... Ser uma Estrela lendária dá tanto trabalho.|Faz tempo que me aposentei, mas vivem atrás de mim... como você!
 [3] FEAROW: Feero!

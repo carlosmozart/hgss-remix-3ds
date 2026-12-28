@@ -21,7 +21,7 @@
 [19] ~200:Os Dados de Usuário deste console foram salvos no cartão do jogo. De agora em diante, use este console para se conectar à Nintendo Wi-Fi Connection.
 [20] ~200:Não foi possível se conectar à Nintendo Wi-Fi Connection porque os Dados de Usuário do console e do cartão do jogo são diferentes.
 [21] ~200:Atualizar os Dados de Usuário da Nintendo Wi-Fi Connection salvos no cartão do jogo?//Se atualizar, você vai perder todos os dados que usava para se conectar à Nintendo Wi-Fi Connection.
-[22] ~200:Conectar-se à Nintendo Wi-Fi Connection para atualizar os Dados de Usuário?////Atenção://Todos os amigos registrados no Bloco de Amigos vão ser apagados.
+[22] ~200:Conectar-se à Nintendo Wi-Fi Connection para atualizar os Dados de Usuário?////Atenção://Todos os amigos registrados no Pal Pad vão ser apagados.
 [23] Conectando à Nintendo Wi-Fi Connection... Aguarde...
 [24] ~175:Não dá para usar a Nintendo Wi-Fi Connection com este nome.//Mude o nome de usuário.
 [25] Quer se desconectar da Nintendo Wi-Fi Connection?

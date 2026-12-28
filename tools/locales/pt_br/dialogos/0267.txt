@@ -2,18 +2,18 @@
 #! nomes dialogo
 [0] Oh, olá! Por aqui, por favor!|
 [1] Olá. É um prazer conhecer você.|Eu me chamo Teala e sou a guia do Clube Wi-Fi Pokémon.|Primeiro, preciso lhe dar isto.|
-[2] Este é o seu Bloco de Amigos. Nele você pode registrar os seus amigos.|Depois, você pode se conectar com eles pela Nintendo Wi-Fi Connection para trocar Pokémon, batalhar e muito mais.|Quer saber mais?
-[3] No segundo andar de um Centro Pokémon, você encontra pessoas para trocas e batalhas no Coliseu.|Você pode registrar essas pessoas como amigos no seu Bloco de Amigos.|Também dá para registrar os amigos digitando os Códigos de Amigo deles no Bloco.|Quer que eu repita?
+[2] Este é o seu Pal Pad. Nele você pode registrar os seus amigos.|Depois, você pode se conectar com eles pela Nintendo Wi-Fi Connection para trocar Pokémon, batalhar e muito mais.|Quer saber mais?
+[3] No segundo andar de um Centro Pokémon, você encontra pessoas para trocas e batalhas no Coliseu.|Você pode registrar essas pessoas como amigos no seu Pal Pad.|Também dá para registrar os amigos digitando os Códigos de Amigo deles no Pal Pad.|Quer que eu repita?
 [4] Espero que você goste de usar a Nintendo WFC!
 [5] Boas-vindas ao Clube Wi-Fi do Centro Pokémon!|Posso ajudar em alguma coisa?
-[6] Vou explicar como funciona o Clube Wi-Fi Pokémon.|No balcão do meio, você pode usar a Nintendo Wi-Fi Connection.|Pela Nintendo WFC, você pode trocar e batalhar com os amigos registrados no seu Bloco de Amigos.
+[6] Vou explicar como funciona o Clube Wi-Fi Pokémon.|No balcão do meio, você pode usar a Nintendo Wi-Fi Connection.|Pela Nintendo WFC, você pode trocar e batalhar com os amigos registrados no seu Pal Pad.
 [7] Boas-vindas ao Clube Wi-Fi Pokémon!|Quer usar a Nintendo Wi-Fi Connection?
 [8] ~73:Volte sempre.
 [9] Quer iniciar a Nintendo WFC?
 [10] Por aqui, por favor.|
-[11] ...Oh?|Sinto muito, mas não há nenhum amigo no seu Bloco de Amigos.|Sem amigos no Bloco, não dá para usar o Clube Wi-Fi.|Quer pelo menos receber o seu Código de Amigo?
-[12] ...Oh?|Sinto muito, mas não há nenhum amigo no seu Bloco de Amigos.|Sem amigos no Bloco, não dá para usar o Clube Wi-Fi.|Registre amigos no seu Bloco de Amigos e volte.
-[13] Em qualquer Clube Wi-Fi, você pode jogar pela Nintendo Wi-Fi Connection.|Com ela, você troca e batalha com os amigos registrados no seu Bloco de Amigos.|Há dois tipos de batalha: Individual ou Dupla.|Em cada uma, você escolhe um de três limites de nível: Livre, Nível 50 ou Nível 100.|No Nível 50 e no Nível 100, todos os Pokémon ficam nesse nível durante a batalha.|Conectar à Nintendo WFC?
+[11] ...Oh?|Sinto muito, mas não há nenhum amigo no seu Pal Pad.|Sem amigos no Pal Pad, não dá para usar o Clube Wi-Fi.|Quer pelo menos receber o seu Código de Amigo?
+[12] ...Oh?|Sinto muito, mas não há nenhum amigo no seu Pal Pad.|Sem amigos no Pal Pad, não dá para usar o Clube Wi-Fi.|Registre amigos no seu Pal Pad e volte.
+[13] Em qualquer Clube Wi-Fi, você pode jogar pela Nintendo Wi-Fi Connection.|Com ela, você troca e batalha com os amigos registrados no seu Pal Pad.|Há dois tipos de batalha: Individual ou Dupla.|Em cada uma, você escolhe um de três limites de nível: Livre, Nível 50 ou Nível 100.|No Nível 50 e no Nível 100, todos os Pokémon ficam nesse nível durante a batalha.|Conectar à Nintendo WFC?
 [14] ~64:CLUBE WI-FI
 [15,24] ~24:INFO
 [16,25] ~24:SAIR

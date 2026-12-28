@@ -368,15 +368,15 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
 
 ### Registro de Batalhas
 
-Escolhas do projeto; não achei nome oficial para as Copas.
+Escolhas do projeto. Das Copas, só a Little Cup tem nome oficial: Copinha.
 
 - Botões: VÍD. DE BATALHA, REG. FRONTEIRA (Registro da Fronteira), MEU VÍDEO, OUTROS VÍDEOS.
-- Copas: Padrão (Standard), Chique (Fancy), Mirim (Little), Leve (Light), Dupla (Double) e Outra
+- Copas: Padrão (Standard), Chique (Fancy), Copinha (Little), Leve (Light), Dupla (Double) e Outra
   Copa. No Restrictions é “sem limites”; Cup Match, “com Copa”.
 - Location, no perfil e na busca, é Região; Facility é o local da batalha.
 - Categorias das Caixas: Favorita, Legal, Fofa, Sugerida, Divertida e Especial (Select).
 - Estatísticas sem “Nº de”: “Ovos chocados”. Dr. Footstep é Dr. Pegada; Spin Trade, Troca
-  Giratória; Spheres, Esferas; Underground, Subterrâneo.
+  Giratória; Spheres, Esferas; Underground, Subsolo (oficial).
 
 ### Fala Fácil
 
@@ -395,7 +395,7 @@ Escolhas do projeto; não achei nome oficial para as Copas.
 ### Funções de conexão
 
 - Pokéwalker: Stroll é Passeio; Route, Rota; os nomes das Rotas (`0274.txt`) são escolhas do projeto.
-- Pal Pad é Bloco de Amigos; Wonder Card, Cartão Maravilha; leader, quem lidera; Offer, Oferecer.
+- Pal Pad fica em inglês, como no Brasil (Bloco de Amigos é de Portugal); Wonder Card, Cartão Maravilha; leader, quem lidera; Offer, Oferecer.
 - Praça Wi-Fi: Tap Toy é Brinquedo; Plaza Games, Jogos da Praça; Gula do SWALOT, Bola do MIME JR. e
   Estouro WOBBUFFET; Visitor Profiles, Perfis dos Visitantes; Footprint Stamp, Carimbo de Pegadas;
   Plaza Survey, Pesquisa da Praça; Float, Carro do Desfile.
@@ -420,6 +420,18 @@ Escolhas do projeto; não achei nome oficial para as Copas.
   Altura e peso ficam em pés e libras, porque o número vem do jogo.
 - JOIN GROUP é ENTRAR NO GRUPO e, no menu dos grupos (`0204.txt`), só ENTRAR, para caber.
 - Flat Battle é Batalha Nivelada; “’s friend”, Amizade de …, por ser neutro.
+
+### Últimos textos
+
+- Vasos de Frutas (`0248.txt`): REGAR, PLANTAR, ADUBAR e COLHER.
+- Quadro de recordes (`0421.txt`): win streak é vitórias seguidas; Link Multi, Múltipla em conexão.
+- ROTOM (`0802.txt`), nomes oficiais: CALOR (Heat), LAVAGEM (Wash), CONGELANTE (Frost), VENTILADOR (Fan) e CORTE (Mow).
+- Com artigo, a espécie é sempre “um” (`0238.txt`), e a classe vai por extenso (`0731.txt`).
+- Classes oficiais: Senhorita Aroma, Maníaco da Ruína, Dama de Sombrinha, Estrela (Idol), Modelo (Beauty) e
+  Poké Criança. As outras ficam como estão, por decisão do autor. Na Fala Fácil, IDOL é ÍDOLO, a palavra comum.
+- Conferido na Bulbapedia em 28/12/2026: Selo, Acessório, Registro de Batalhas, Terminal Global, Código de
+  Amigo, Palco, Castelo, Arcade e Torre de Batalha já eram os oficiais. Sem nome brasileiro lá: Backdrop,
+  Wonder Card, Mystery Gift, Record mixing, Flat Battle, Mulch, Berry Pots e as Rotas do Pokéwalker.
 
 ### Menu do port (L + R + Y)
 

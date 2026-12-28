@@ -1,0 +1,2714 @@
+# Treinadores da Torre de Batalha em conexão com um Diamond ou Pearl (começo, vitória e derrota).
+#! nomes dialogo
+
+[0] 3dfa14d9c1
+Lá vou eu!
+
+[1] 190283100b
+Isso aí!\r
+
+[2] 3dab39bde3
+Blé!\r
+
+[3] 404981cf78
+Ei! Está começando agora? Pode vir!
+
+[4] ba7efad537
+É, eu sabia. Você só está começando.\r
+
+[5] a3441c138e
+Blé!\nPerdi para quem só está começando!\r
+
+[6] 63df562561
+Vou te contar, bermuda é o máximo!\nConfortável e fácil de vestir!
+
+[7] 8f4d24d4d5
+Bermuda é a melhor coisa que existe!\r
+
+[8] d9da713be4
+Nunca vou parar de usar bermuda.\nPor ninguém!\r
+
+[9] 4a892410af
+Tenho uma regra: só uso minissaia!
+
+[10] 59e9c8b8bf
+Minissaia é o máximo!\r
+
+[11] cb96ef692e
+E qual é a sua regra?\r
+
+[12] 4cc7e38d30
+Adoro a minha minissaia!
+
+[13] e13b6e3c40
+Você cochilou no ponto!\r
+
+[14] a47196f78a
+A minissaia deixa as pernas mais\ncompridas! Isso é bom?\r
+
+[15] be7a33a54e
+Estou à procura de Acessórios\nlindinhos.
+
+[16] 0e92a0a87b
+Se achar algum Acessório bonito,\nme avise!\r
+
+[17] f78f8be96d
+Queria tanto me enfeitar!\r
+
+[18] 0a3a40730d
+Quero testar uma coisa que aprendi na\nescola particular.
+
+[19] 3ae5be93c1
+Isso! Funcionou direitinho!\r
+
+[20] 93e6aadda7
+Hum… Tem alguma coisa errada aqui.\r
+
+[21] c94a11c308
+Ahn… Uoar!
+
+[22] 2bc9fbfdaa
+Batalha é questão de embalo e força\nde vontade.\r
+
+[23] 7bf19e7f33
+Está bem, só força de vontade\nnão basta.\r
+
+[24] 4bcfef3ebd
+Estudo todo dia porque quero trabalhar\nno mundo inteiro.
+
+[25] 4682c173ee
+O meu sonho é do tamanho do mundo!\r
+
+[26] c7fb6dbd82
+Preciso estudar mais sobre\nbatalhas Pokémon.\r
+
+[27] b1aacef5a9
+Quando crescer, vou ser professora\nPokémon!
+
+[28] 75673b11a4
+Rã-ham! Você ainda tem muito\nque aprender!\r
+
+[29] 9c4d4a274c
+Rã-ham! Parece que ainda tenho muito\nque aprender!\r
+
+[30] 3eae18ade9
+Quando o assunto é Pokémon, eu\nsimplesmente não perco!
+
+[31] adfba4f809
+É a vitória do conhecimento!\r
+
+[32] 7d9cdf7faa
+Vou revisar a matéria! E a próxima lição\nvai ser a minha vingança!\r
+
+[33] b361403a55
+Ah, sua equipe parece fraca. Acho que\nganho esta.
+
+[34] 51ed0c9ecd
+Eu disse que ganhava!\r
+
+[35] 2d38ddb8e1
+Ai, essa doeu.\r
+
+[36] 557a7934f2
+Tudo bem, tudo bem.\nNão precisa dizer nada.
+
+[37] c32c810e43
+Tudo bem, tudo bem. Sei que você deu o\nmelhor de si.\r
+
+[38] 4e4cbf5bb5
+Tudo bem, tudo bem…\nNão precisa dizer nada…\r
+
+[39] e689a310b0
+Eu sou rico!
+
+[40] d9ab33abd2
+Mas é claro. Eu sou rico.\r
+
+[41] cc02f15437
+O que houve? Eu sou rico, não sou?\r
+
+[42] de34c5c49d
+Hum. Então você manda bem, é?
+
+[43] a2ed79e4dd
+Hum. Você não é grande coisa. Hum?\r
+
+[44] e663ca0cb6
+Hum. Você manda bem mesmo. Hum.\r
+
+[45] dbb80e23cf
+Ah, sim. Vou atacar agora.
+
+[46] ce656faaf6
+Consegui!\r
+
+[47] acfe7333fc
+Ah, que decepção.\r
+
+[48] bb838e2c62
+Finda está a sua aventura. Aproxime-se\ne leve uma sova!
+
+[49] a33cfef8ee
+Era favas contadas.\r
+
+[50] 83787f4270
+Oh, quão irritante! Em verdade, eu\nlhe agradeço.\r
+
+[51] 05dba4f5b7
+Que tédio…
+
+[52] 4f31f5db27
+Mas que tédio…\r
+
+[53] 5c895aac61
+Foi um bom jeito de perder tempo.\r
+
+[54] 0811d5e947
+Hã? Cadê todo mundo?
+
+[55] 8caefc4402
+Ei, pessoal! Onde vocês estão?!\r
+
+[56] ccdd158aea
+Vim acampar, mas acho que me perdi dos\nmeus amigos…\r
+
+[57] 4f61eafb25
+Ah! Você também não tem um Pokétch?
+
+[58] 154903e2ba
+Fiquei brincando com o meu Pokétch e\nvenci mesmo assim!\r
+
+[59] 3c6ca61fcf
+Fiquei brincando com o meu Pokétch\ne perdi…\r
+
+[60] 8eff26fb85
+Os meus Pokémon treinaram\nnas florestas.
+
+[61] 32f9eb5a8c
+É a força das florestas.\r
+
+[62] 344cff7ad6
+Vou voltar para a floresta.\r
+
+[63] 862d80464e
+Vou batalhar como se fosse\num piquenique!
+
+[64] f11ca582f6
+Lalalá!\r
+
+[65] f63ba885cd
+Fingir que é um piquenique não vai me\nfazer vencer.\r
+
+[66] bb31b1ecf8
+Oh-lá-lá! Aí vamos nós!
+
+[67] 1774d2806e
+Oh-lá-lá! Que alegria, venci!\r
+
+[68] 1c3ea6b815
+Oh-lá-lá! Nem a derrota me desanima!\r
+
+[69] f7759d7146
+Vou mostrar o que as batalhas têm\nde divertido.
+
+[70] efbbebb651
+Batalhar comigo foi divertido, não foi?\r
+
+[71] 88dd9fcd2b
+Puxa, que inspiração! Você é demais!\r
+
+[72] 40e19cd0e3
+E-eu sei nadar, viu? Não preciso da\nminha boia!
+
+[73] eddb6c152b
+É… É verdade!\r
+
+[74] fc219100b7
+Não… Não é mentira!\r
+
+[75] c97c68b57e
+Gosto mais de rio do que de mar.\nE você?
+
+[76] cd2632134d
+A água do rio é fria, mas é uma delícia.\r
+
+[77] 3d38a3376c
+Não gosto do mar porque a água salgada\narde nos olhos!\r
+
+[78] 0de6d6c815
+Vai, vai, vai! Vai, meu Pokémon!
+
+[79] fa124401ec
+É assim que se faz!\nMuito bem, meu Pokémon!\r
+
+[80] 815ed49b55
+Boa tentativa! Muito bem, meu Pokémon!\r
+
+[81] 2d1d297cad
+A areia da praia está pelando!\nSó consigo dizer “ai, ai, ai”!
+
+[82] 7f30e8839c
+Eu adoro o mar!\r
+
+[83] 404dc35dea
+Ai, ai, ai!\r
+
+[84] 7be684fde6
+Splish, splash!
+
+[85] 5f7c5ad39d
+Tchibum! Tchibum!\r
+
+[86] 71b4105f19
+Plaft, ploft!\r
+
+[87] aad729bc23
+Sou uma menina apaixonada pela boia!\nMuito prazer!
+
+[88] 5f85370f8e
+Obrigada! Sou uma menina apaixonada\npela boia!\r
+
+[89] f196520112
+Tchau! Sou uma menina apaixonada\npela boia!\r
+
+[90] 50fa24d8e6
+É isso aí! Estou sentindo! Entrei na\nsua sintonia!
+
+[91] d8faf6124b
+Tchã-rã!\r
+
+[92] 3e8d63c034
+Tch! A derrota tirou o meu ritmo!\r
+
+[93] 641e935350
+Rock? Jazz? Techno? Qualquer um serve\nde trilha sonora!
+
+[94] 5ed09ab3da
+Uhuuuuul!\r
+
+[95] 0109fa9246
+É, pois é… Você me deu vontade de\ncantar um blues…\r
+
+[96] 5985a4bc52
+Vamos começar o ensaio!
+
+[97] 77b9bd326d
+Dá para ver que lhe falta ensaio.\r
+
+[98] 0c659cb68f
+O meu sonho de uma turnê mundial…\nParece tão distante…\r
+
+[99] 2eabdc5714
+Ah, olá… Ora, que cachecol chique!
+
+[100] 4ab05eda60
+Onde você comprou esse cachecol?\r
+
+[101] 195f92b2e5
+Ah, você! Além do estilo, ainda manda\nbem com Pokémon! Que injustiça!\r
+
+[102] 5a5eb3dd14
+Obrigada pelo apoio!
+
+[103] 5629e40f4f
+Ué? Você não é do meu fã-clube?\r
+
+[104] e68d3185e2
+Que jeito horrível de tratar\numa Estrela…\r
+
+[105] e2cbd79cb6
+Lá, lalá, lá.
+
+[106] 8565225737
+Lá, lalalá. Lalalá, lá.\r
+
+[107] 3993c93a8c
+Tchauzinho, lalá!\r
+
+[108] f6f491cb0b
+Vamos ver quem ama mais os Pokémon,\nvocê ou eu.
+
+[109] d9b34adb70
+Fuhaha! Parece que o meu amor pelos\nPokémon venceu o seu!\r
+
+[110] 4a3cb302a3
+Grr… O seu amor pelos Pokémon é mais\nforte que o meu?\r
+
+[111] 6f15679496
+Olhe, os meus Pokémon são fortes\nde verdade.
+
+[112] c53c977300
+É melhor não me subestimar.\r
+
+[113] 9ca875540f
+Você tem uma força e tanto.\r
+
+[114] d382c0b4fd
+Certo, mostre o seu Pokémon favorito.\nVamos, sem timidez.
+
+[115] ef8a6bcbc3
+Entendi… É fofo, mas meio fraquinho.\r
+
+[116] 774f7746af
+Entendi! É fofo e, mesmo assim, forte.\r
+
+[117] 5ebaca0231
+Os meus Pokémon são fofos, mas não são\nmuito fortes!
+
+[118] 3dfe181c7e
+Ué? Vencemos? Sério?\r
+
+[119] e9a12f5b39
+Tudo bem. Gosto dos meus Pokémon, e é\nisso que importa.\r
+
+[120] 7ec67b44c5
+Tenho mimado demais a minha turma. Será\nque eles dão conta?
+
+[121] d5aa9ac905
+Oba, eles conseguiram! Sabia que podia\ncontar com a minha turma!\r
+
+[122] 95e2cceae8
+Mimar demais os Pokémon não é bom…\r
+
+[123] 6c06610e72
+Quer entrar para o nosso\nFã-Clube Pokémon?
+
+[124] f9a3356679
+Quem entra tem um monte de coisas\ndivertidas para fazer!\r
+
+[125] 7f3bec41c2
+Venha! Seja Pokéfã como eu!\r
+
+[126] fe8894595b
+Posso anotar o seu pedido?
+
+[127] 3a792ff372
+Ah, boa escolha. Uma derrota saindo.\r
+
+[128] 30deec52ae
+Ah, excelente escolha.\nUma vitória saindo.\r
+
+[129] dd4d536054
+O que eu queria mesmo era\nser cozinheiro.
+
+[130] 33c4eba830
+Mas olhe, até que gosto deste emprego.\r
+
+[131] 199ee1eea9
+Só acho difícil falar com desconhecidos.\r
+
+[132] 724f936e9d
+Nas batalhas e nos pedidos, rapidez\né tudo!
+
+[133] 4ca5f501ac
+Vapt-vupt! Derrota servida!\r
+
+[134] 8055178b7f
+Comida é como batalha: tem que\nservir quente!\r
+
+[135] 55457a9e0b
+O meu trabalho é servir os outros. Mas\naqui não vou servir ninguém.
+
+[136] 895242b6a9
+Mufufu.\r
+
+[137] f01fbc4a14
+Por que não me serviu? Assim você não\nfaz amizades!\r
+
+[138] 60b7b66f46
+Não é uma graça? O meu uniforme.
+
+[139] 0f4d744bec
+É o meu favorito!\r
+
+[140] a61db51d8f
+Você estragou o meu uniforme!\r
+
+[141] 150ef9f005
+Você manda bem, não é?
+
+[142] 2f21c3f7d0
+Ops. Fiquei um pouco decepcionada.\r
+
+[143] e1ebbc0a82
+Eu sabia que você tinha força.\r
+
+[144] 6a15d87db6
+Eu capturo e crio Pokémon de todo tipo.
+
+[145] e7290bcba6
+Viu? Criei todos muito bem.\r
+
+[146] 6fa4581cc5
+Preciso criar melhor os meus Pokémon!\r
+
+[147] 56b40e149d
+Vou pegar você com a minha rede!
+
+[148] 8be5ac1808
+Está no papo!\r
+
+[149] 40c28cec0c
+Ei! Não fuja!\r
+
+[150] 77d80002b8
+Onde será que tem um HERACROSS\ngigante?
+
+[151] 6891dd7d27
+Quero um HERACROSS enorme.\nTipo, tamanho família!\r
+
+[152] f2a00d7e39
+Se eu tivesse um HERACROSS gigante…\r
+
+[153] b45688f0e3
+Prepare-se para perder!
+
+[154] febfe0fb44
+O inimigo é meu!\r
+
+[155] 26f4e46893
+Estou em pedaços…\r
+
+[156] 9caf68c020
+Contemple a minha terrível\ntécnica ninja!
+
+[157] b042373dbb
+Haha! Você viu!\r
+
+[158] 728c0eef5d
+Você não caiu na minha conversa de\nninja de mentira!\r
+
+[159] ef970126a9
+Vou ser um ninja de verdade\nquando crescer!
+
+[160] 4930b07c81
+Excelente! Excelente!\r
+
+[161] 748bfcf736
+Mas o que um ninja de verdade faz?\r
+
+[162] 1dc2014247
+Será que vou atormentar você?
+
+[163] c697bbf395
+Eba! Eba!\r
+
+[164] 547930dc64
+Não! Não me atormente!\r
+
+[165] 0531c9f752
+Foi a minha mamãe que fez esta roupa.
+
+[166] 6c7faea79e
+Não é uma gracinha?\r
+
+[167] 2fd9be0e57
+A minha mamãe costura muito bem.\r
+
+[168] 43ad8b0ce4
+Vamos dar o nosso melhor, pessoal!
+
+[169] adbb0d280c
+Obrigada, pessoal!\r
+
+[170] e7aae90ef5
+Buááááá!\r
+
+[171] 26948aaeeb
+É, vamos batalhar, mas sem\nexagero, viu?
+
+[172] 067e77d61d
+Ei, calma, calma. O melhor é ser\nnatural, sacou?\r
+
+[173] a2f423ed9d
+Você precisa relaxar mais um pouco.\r
+
+[174] 1205a2593c
+Peixe, peixe, peixe, é comigo mesmo! Vou\npescar tudo!
+
+[175] 18dbe41ef1
+Kahahah! Estou em grande forma!\r
+
+[176] 574745855c
+Ah, não! Deixei escapar!\r
+
+[177] a01a6c562f
+Explorar ruínas não é só diversão!
+
+[178] 31324e8f2e
+Pelo seu nível, acho que você não daria\npara Maníaco da Ruína.\r
+
+[179] 66e0a0a837
+Nas ruínas, há perigo em todo canto!\r
+
+[180] bc5a9b0e3c
+Estes companheiros viajaram o\nmundo comigo!
+
+[181] a6ca14dcb4
+O que me diz? Bem fortes, não são?\r
+
+[182] 17fccc385b
+Talvez seja hora de pegar a estrada\nde novo…\r
+
+[183] 5b4d51fab1
+Ei, você! Olhe só isto!\nO meu Pokémon raro!
+
+[184] dd2080731c
+E não é só raro. Os meus Pokémon\ntambém são fortes!\r
+
+[185] e297e0b6ef
+Aiaiai! Ei! Espere! Não! Pare!\nNão encoste!\r
+
+[186] 2644e17374
+Tenha calma. Vou mostrar a minha\ncoleção particular!
+
+[187] 6f19c30c23
+Viu, viu? Não foram incríveis?\nSão o máximo dos máximos!\r
+
+[188] fb954e2507
+Ai, ai, ai… Os meus… Os meus Pokémon…\r
+
+[189] 770c1ade7e
+Olhe! A minha sombrinha favorita! Ah, e\nos meus lindos Pokémon!
+
+[190] dd6e0ae422
+Não são todos uma graça?\r
+
+[191] 54b0432190
+Só estou mostrando!\nNão vou dar nenhum!\r
+
+[192] 97a09fb260
+Você já viu um arco-íris?
+
+[193] 6e07befa8a
+Já imaginou o que existe além\ndo arco-íris?\r
+
+[194] 86fdfddf88
+Quando vejo um arco-íris, sinto que vem\ncoisa boa por aí.\r
+
+[195] ccecf4a94c
+Se você fosse o tempo, como\nestaria agora?
+
+[196] 27b76105fa
+Neste momento, estou ensolarada, sem\numa nuvem no céu!\r
+
+[197] 2ef0b33536
+Estou cheia de neblina…\r
+
+[198] 9235331f53
+Não gosto nada de Treinadores fracos!
+
+[199] 347b4f48e0
+Você não inspira muita confiança…\r
+
+[200] 567682d9a8
+Um Treinador Pokémon tem que ser forte\ne cheio de vida!\r
+
+[201] f8d2d65e07
+Ultimamente, ando com\nmuitas preocupações…
+
+[202] bfe5eacb06
+Vencer faz as minhas preocupações\nparecerem bobagem!\r
+
+[203] 6d90aa3c4b
+Você só me deu mais uma preocupação…\r
+
+[204] 1a3410c150
+Pode doer um pouquinho, mas é rápido.\nNão se mexa!
+
+[205] 7a0f8a31e5
+Pronto! Acabou!\r
+
+[206] 295be0c3a0
+Ai, não! Isso dói!\r
+
+[207] ebf116e0f8
+Snif… Snif, snif…
+
+[208] 4c823a14e7
+Snif, snif… Fung…\nAcho que estou resfriada…\r
+
+[209] d383b45e9e
+Snif… Snif, snif…\nO meu nariz está entupindo…\r
+
+[210] f35cdd27f6
+Snif…
+
+[211] 12320ee9df
+Que aroma será este?\r
+
+[212] 2061c8a00a
+Você está de perfume? Até que o cheiro\né bom!\r
+
+[213] 886d2f9c23
+Você vai perder, mas vai curtir um\naroma gostoso!
+
+[214] 1b772f2c6d
+Kyahaha! Quem mandou se encantar com\no meu aroma?\r
+
+[215] b2be085006
+Aaargh! Que raiva!\r
+
+[216] f1443d0951
+Que a minha guitarra uive!\nOuçam o meu grito!
+
+[217] 0279f0e005
+Yeah!\r
+
+[218] 63fd867a74
+Aaaaaah!\r
+
+[219] 9b7b5b3d6d
+Você devia pôr o que sente na música,\ncom sinceridade.
+
+[220] e32955b14c
+O que sinto agora? É puro rock!\r
+
+[221] 7ec3c7424d
+O que sinto agora é meio folk.\r
+
+[222] 0fc934d7d2
+Escute bem! O lema número um\ndos Ornitólogos!
+
+[223] 84abbabf79
+Na vitória, voe bem alto!\r
+
+[224] 0c185f0e2e
+Na derrota, descanse as asas!\r
+
+[225] 6d7c5c45cd
+Vamos dar o nosso melhor, você e eu!
+
+[226] 32d2d31a8f
+É, nós dois demos o nosso melhor!\r
+
+[227] e478a0baac
+Muito bem!\r
+
+[228] 3efcf61522
+Voe, voe, voe!\nVamos dominar esta batalha!
+
+[229] 42ce6d3e6a
+Zuuum!\r
+
+[230] 1a2f782c37
+Vamos cair!\r
+
+[231] bc8085732c
+Sou o Marinheiro dos Marinheiros! Nasci\nem alto-mar!
+
+[232] 3542860fc8
+As ondas me ninaram!\nO mar foi a minha mãe!\r
+
+[233] ce776682ff
+Urp… Uégh… Em terra, eu enjoo porque\nnada balança…\r
+
+[234] 005d332d55
+Eu amo mesmo o mar…
+
+[235] 5c8eef1444
+Ah… Estou ouvindo…\nO barulho das ondas…\r
+
+[236] 049b09e83c
+Quero ser um grande homem.\nGrande como o mar.\r
+
+[237] f7c39bc407
+Iarrú!
+
+[238] ebfe1a7ea4
+Vamos! Grite você também!\r
+
+[239] 335dd349ae
+Cof! Cof, cof!\nEngasguei de tanto gritar!\r
+
+[240] ad554f12b2
+Você devia seguir o estilo de vida\ndos Montanhistas!
+
+[241] 0a24ee9c1f
+Está vendo? Você adorou o meu estilo\nde vida, não é?\r
+
+[242] 8400c7c808
+Ora, vamos! Você devia admirar a vida\nque eu levo!\r
+
+[243] 6b502038dc
+Os meus Pokémon e eu somos Estrelas!
+
+[244] 7d2021eaac
+Podem falar o que quiserem!\nSomos Estrelas!\r
+
+[245] 358cdc2b56
+Na popularidade, nós ganhamos de você…\r
+
+[246] 8914e87f9f
+Olhe para mim! Todos os olhos em mim!
+
+[247] fb7460fca6
+Ah… É para isto que eu vivo…\r
+
+[248] 556017af01
+Virei Estrela porque queria que todos\nme vissem!\r
+
+[249] 00af814d05
+Gosto demais de batalhar… Podem me\ndemitir de Estrela…
+
+[250] 5a56579e86
+Batalhar é divertido demais!\r
+
+[251] a92d514002
+Não consigo evitar. Ninguém me segura\nlonge das batalhas.\r
+
+[252] 4a7265debe
+Corro uma maratona toda manhã!\nÉ ótimo!
+
+[253] 405a594312
+Com este corpo sarado, é fácil vencer!\r
+
+[254] 26c88079e4
+Perdi!\nMas ainda corro belas maratonas!\r
+
+[255] 582004be01
+Vou correr sem sair do lugar enquanto\nbatalho. Faz bem à saúde.
+
+[256] f27f046356
+Viva a boa saúde!\r
+
+[257] 46bec98f5b
+Ai! O meu tornozelo! Torci o tornozelo!\r
+
+[258] 5a18457365
+Saia da frente! Tenho entregas\na fazer!
+
+[259] f0020f29d0
+O quê? Quer que eu entregue você em\nalgum lugar também?\r
+
+[260] 13321b9e89
+Tanta entrega, todo dia… Estou com dor\naté no último músculo!\r
+
+[261] abe49b662c
+Fui eu que ergui os prédios\ndesta região.
+
+[262] 1b150cac88
+E aí, o que achou? Bacana, hein?\r
+
+[263] f4f099d351
+O meu sonho é fazer um prédio mais alto\nque uma montanha!\r
+
+[264] a50fc3a23b
+Está sentindo? É o cheiro de feno\ngrudado no meu corpo.
+
+[265] 6031a39371
+Opa!\r
+
+[266] 537fcc6b95
+Este é o doce cheiro de feno que os\nPokémon com certeza adoram.\r
+
+[267] 5d3df11b19
+Pode vir com tudo!\nO meu peito largo aguenta!
+
+[268] 07ffe279f1
+O quê? É só isso?\nPode vir com mais força!\r
+
+[269] 0ec7b977de
+Ui… Ai… Doeu… Parece que quebrou o\nmeu peito…\r
+
+[270] aafb3534eb
+Já não sou mais jovem. Não posso me\nesforçar demais.
+
+[271] a76bc326df
+O que me falta em juventude, me sobra\nem experiência.\r
+
+[272] 50af00e12c
+Ah, é bom ser jovem. Você tem um\nbrilho especial.\r
+
+[273] 0e3a860900
+Ei! Você aí! Você e eu, vamos batalhar!
+
+[274] cb2f448c01
+Já era!\r
+
+[275] 869c1f55ae
+Inacreditável!\r
+
+[276] 24ea6676e2
+Estes aqui são os meus Pokémon. Criei\ncom a mãe e o pai.
+
+[277] b5ac887842
+São fortes que só, não são?\r
+
+[278] 7ef7a22c69
+Eita! Perdemos essa!\r
+
+[279] cbca48c2a6
+Vou dar tudo de mim.\nTrate de acompanhar!
+
+[280] e37f666cac
+Ufa! Demos tudo de nós!\r
+
+[281] e78234890e
+É! A gente se esforçou, viu?\r
+
+[282] 165b5909c8
+Atenção, pessoal! Sorriam!
+
+[283] 9b53c3aa11
+Sorriso grande! Vamos!\r
+
+[284] f4745f3052
+Que belo sorriso! A sua pose de vitória\ntambém rende uma ótima foto!\r
+
+[285] 66ee7dbc74
+Zoom em você!
+
+[286] a848cd2688
+Foco perfeito!\r
+
+[287] 8feebacbb7
+Afastando, escurecendo…\r
+
+[288] 9e533ac575
+Esta câmera é bem pesada, na verdade.
+
+[289] b3d0f9d81e
+O meu ombro vive duro que nem pedra… A\ncâmera me deixou mais forte.\r
+
+[290] 21a3fe77e7
+Uf… Estou meio zonzo…\r
+
+[291] 4dcdedf5b5
+Olá! Batalhe comigo, por favor!
+
+[292] 74b758409f
+Obrigada pela ajuda!\r
+
+[293] 6273b98e39
+Agradeço pela lição!\r
+
+[294] 9b63d3ee64
+Faço qualquer coisa por uma\nboa reportagem!
+
+[295] b40921cf04
+Nas batalhas, eu também não desisto!\r
+
+[296] 95388538d0
+Pare! Por favor, pare! Vai quebrar o\nmeu microfone!\r
+
+[297] 49a2c6fa93
+A pergunta é: qual é a sua opinião\nsobre mim?
+
+[298] 3afc5fdff4
+“Que Treinadora forte!” É isso que\nestá pensando?\r
+
+[299] bec62276c3
+Estou ao vivo, fazendo uma reportagem\nsobre mim mesma!\r
+
+[300] 53b98174e2
+Vamos! Vamos correr! Juntos!
+
+[301] 4acdeee6be
+Goooooooool!\r
+
+[302] 082fac69bf
+Espere! Não me deixe para trás!\r
+
+[303] 5e49e7c78c
+Troca de marcha! Vamos atacar a toda\na velocidade!
+
+[304] 173b8c81d8
+Vruuuum!\r
+
+[305] f9ae8140ad
+Cabum!\r
+
+[306] 3ea70c66ea
+Consegue acompanhar os meus Pokémon\na toda?
+
+[307] c03d2dbb3d
+Muita lerdeza!\r
+
+[308] 6489d957ae
+Vou entrar numa zona além\nda velocidade!\r
+
+[309] 3742ff059c
+Prefiro pedalar com calma a ir a toda\na velocidade.
+
+[310] a46ce7a81a
+Vamos com calma.\r
+
+[311] 6114a2275c
+Você devia levar as coisas com\nmais calma…\r
+
+[312] 10da4c066f
+Só sei lutar com força total, mesmo\ncontra gente mais jovem!
+
+[313] 0af7e7f835
+É com força total que eu venço!\r
+
+[314] 35f8ba2c17
+Por favor! Deixe-me ser seu discípulo a\npartir de agora!\r
+
+[315] f3c9784382
+A alma arde, os punhos são de aço e o\nsuor cai em cascata!
+
+[316] 2a01f3dd8b
+Hrrumf!\r
+
+[317] b548549cd8
+Eu suei mais.\nIsso faz de mim o vencedor!\r
+
+[318] 5269c28bb7
+Em guarda!
+
+[319] 1a20b6e3e1
+Ainda aguento mais.\r
+
+[320] 2d87e71f10
+Urgh… Não se esqueça disto!\r
+
+[321] e53f07c746
+Ei! Venha!
+
+[322] c0f107212d
+Boa luta!\r
+
+[323] 222548a5b8
+Nada mal, você.\r
+
+[324] da3e1a0329
+A maior das minhas técnicas! Sinta toda\na força dela!
+
+[325] 8d57db63ad
+Eu sou o maior! Gwahahaha!\r
+
+[326] 831088dc15
+Caí derrotado? Gw-gwaaah!\r
+
+[327] 6dde6c2511
+Oi! Criança! Uma batalha, por favor!
+
+[328] 0859adb60b
+Criança! Agradeço de coração!\r
+
+[329] 9ec7e06799
+Criança!\nIsso me deixou muito chateado!\r
+
+[330] e9f56f19d0
+Eu, ahn…\nNa verdade, nunca aprendi caratê.
+
+[331] a4d292ba96
+Está brincando?!\nEu tenho talento natural?!\r
+
+[332] b4dac97172
+Ser Faixa-preta é legal, né? Então só\nme visto como um.\r
+
+[333] b2b0a96306
+Faz cinco anos que vim para as\nmontanhas. Meu cabelo está um matagal!
+
+[334] 5aab7a9dd7
+Eu tomo banho todo dia! Que ousadia!\r
+
+[335] 37a830215e
+Mais cinco anos…?\r
+
+[336] 79340aab6d
+Eu vi você rindo do meu tanquinho?
+
+[337] ea20cd14c6
+Você não aprecia a beleza\ndos músculos!\r
+
+[338] 29f92cb240
+Os músculos são a maior das belezas!\r
+
+[339] 1c36967a97
+No amor e nas batalhas, nunca provei\na derrota!
+
+[340] 90fa34bd9a
+Viu? Vencemos de novo!\r
+
+[341] 5ee20c95e9
+Perdi, e daí? Nem ligo! Tenho um\nencontro daqui a pouco, nem ligo!\r
+
+[342] 9c430a67e4
+É agora! Avancem! Todos ao ataque!
+
+[343] ac61e8dc6a
+O inimigo caiu! A vitória é nossa!\r
+
+[344] 3c0dd71c4c
+Recuar! Toquem a retirada!\r
+
+[345] 233fda3ca8
+A minha carreira de Treinador tem 75\nanos. Acha que pode vencer?
+
+[346] 530e6dc185
+Um brinde à minha história!\r
+
+[347] 4157346fc3
+A minha história de glórias…\r
+
+[348] e84e775c05
+Está na hora. Tudo pronto?
+
+[349] 7a5050f7f7
+Ah, foi uma batalha soberba.\r
+
+[350] 04855a83dc
+Tiro o chapéu para você.\r
+
+[351] 5ff1a6f757
+Ora… Que gracinha de criança…
+
+[352] cc6c46398f
+Ficou triste? Que gracinha…\r
+
+[353] 9bd4672ddd
+Entendi… Você é mais do que uma\nsimples gracinha.\r
+
+[354] 3150add32e
+Iááá!
+
+[355] 39b4e40522
+Um grito empolgante, não acha?\nPara mim, é revigorante.
+
+[356] 5a278e2abc
+Uf… Uf… Ai, ai… Estou exausta.\r
+
+[357] 1305c56f07
+Ser rica não me livra das preocupações…
+
+[358] ab116ceaa3
+Claro que ter dinheiro é bem melhor que\nser pobre, mas…\r
+
+[359] fe455d5f6c
+Festas luxuosas dia após dia… Cansa um\npouco, devo dizer.\r
+
+[360] e85739eaf5
+Conheça a derrota… Aprenda o que\né batalhar…
+
+[361] 8360ca31b0
+Vejo a sua força crescer cada\nvez mais…\r
+
+[362] a1217d28d4
+Aos derrotados, só resta sair\nde fininho…\r
+
+[363] 830b7a53ab
+Olhe nos meus olhos!
+
+[364] 4cab79bfa3
+Você caiu no meu feitiço!\r
+
+[365] 0f04e95d65
+O meu poder de sugestão não\nenfeitiçou você!\r
+
+[366] 6eae3a5b06
+…
+
+[367] d74d9fdc3e
+…Consegui.\r
+
+[368] cb49b6eb1e
+Concentrei a mente em silêncio…\r
+
+[369] e75113cf30
+Os meus poderes!\nNão há truque nenhum!
+
+[370] 8ff46b6110
+Este é o poder psíquico!\r
+
+[371] 38a853225b
+Não há truque mesmo…\r
+
+[372] 4840e7006b
+Tome tudo isto!
+
+[373] 37e1e4cc69
+Ahaha!\r
+
+[374] 0a3725e68b
+Gah!\r
+
+[375] 53347f10ae
+Feche os olhos e conte… Devagar…\nMais devagar…
+
+[376] fe7a9609d9
+Era a contagem regressiva para a\nminha vitória!\r
+
+[377] 364b1bc01a
+Tch… Achei que faria você dormir.\r
+
+[378] 29cdda5c29
+Eu vivo entre os Pokémon.
+
+[379] b8f985a2a1
+Nunca fui muito de batalhar, mas…\r
+
+[380] 698c3224c4
+É que não sou muito de batalhar.\r
+
+[381] 1c0f52aa71
+…São Pokémon que criei com o meu pai…
+
+[382] 4952d87edc
+…Pai, está vendo? Eu consegui…\r
+
+[383] 2717cef17b
+Pai, não dá… Preciso criá-los mais\num pouco…\r
+
+[384] 92e26eb25b
+Criar Pokémon exige muito\nesforço sincero!
+
+[385] d2b497c345
+Yahaha! Cuidei desses Pokémon com as\nminhas próprias mãos!\r
+
+[386] a810a6f6ab
+Uaah! Olhe o que você fez com os\nmeus Pokémon!\r
+
+[387] 5bdd550b41
+Quer dar uma olhada nos Pokémon\nque criei?
+
+[388] ec31921c69
+E aí? São fofos, não são?\r
+
+[389] cdd37a9f91
+Dê um desconto para uma garota!\r
+
+[390] bc92203ee5
+A minha especialidade é criar\nPokémon fofos!
+
+[391] 63e731f540
+Fofos, mas fortes! Certo?\r
+
+[392] c1e24ba1e4
+Ah, mas eles são tão fofos!\r
+
+[393] c54ceeb195
+Muito prazer! Quem me subestima se\ndá mal!
+
+[394] a6870cb16e
+Eu avisei!\r
+
+[395] 1d9aa68c9b
+Acho que subestimei você…\r
+
+[396] 8becd64b09
+Hum-hum… Devo dizer que gosto do\nseu olhar.
+
+[397] a6ee3733d9
+Mesmo na derrota, os seus olhos\ncontinuam límpidos. São joias!\r
+
+[398] 2ab930a6b7
+Os seus olhos brilham mais que qualquer\npedra preciosa lá de casa!\r
+
+[399] 281c93b07c
+Na sua idade, eu era bem destemido,\ndevo dizer.
+
+[400] 1df859efb1
+Você me lembra a minha juventude\naventureira.\r
+
+[401] 614e1d93e2
+Ouso dizer que você também tem\nmuita coragem!\r
+
+[402] 4c24bb2551
+Se quer correr para a mamãe, a hora\né agora!
+
+[403] f7713b3adf
+Geheheh!\r
+
+[404] b08dd1875d
+Buá! Quero a minha mamãe!\r
+
+[405] 564b3b5f72
+Batalhas não levam a nada! Pegue a\nminha mão! O que vale é o amor!
+
+[406] 2920907be6
+Eu não queria batalhar… Mas pegue a\nminha mão! O que vale é o amor!\r
+
+[407] 168ff671b7
+Batalhar é inútil! Pegue a minha mão!\nO que vale é o amor!\r
+
+[408] 095e24396f
+Deixei os óculos caírem.\nNão enxergo direito.
+
+[409] 4f96610c37
+Acho que venci. Não enxergo o bastante\npara saber.\r
+
+[410] 78e64af621
+Acho que perdi. Não enxergo o bastante\npara saber.\r
+
+[411] abaecaf990
+Devagar e sempre. Tudo começa pelas\ncoisas pequenas.
+
+[412] 012fba067e
+Foi devagar e sempre que eu venci!\r
+
+[413] f79e06eea2
+Mas eu fui devagar e sempre…\r
+
+[414] 71d77d2a5f
+Hehehehe…
+
+[415] 10a28a26d6
+Gehahahaha!\r
+
+[416] db9862faf8
+Buá, buá, buá…\r
+
+[417] 93ad2b652a
+Venham todos ver o meu espetaculoso\nshow de Pokémon!
+
+[418] 1aa94d4368
+Não foi divertido?\r
+
+[419] 186ff49626
+Nrrgh… Não achei graça.\r
+
+[420] b6df7b3946
+Vou treinar com você.
+
+[421] 9b4ee38b05
+Mostre garra! De pé!\r
+
+[422] 6a4f21005f
+Ótimo! Está bom assim!\r
+
+[423] 9b27e23589
+Para que complicar? Se é divertido,\npara que perguntar?
+
+[424] 757790a3a1
+Viu? Venço mesmo assim.\nNão vejo problema!\r
+
+[425] 2357fae794
+Perdi, e daí?\nSe é divertido, está valendo!\r
+
+[426] ffea319838
+Espero muito de você…\nNão me decepcione!
+
+[427] db7d9803c3
+Esperei demais…\r
+
+[428] bab66d289f
+Você tem qualidades.\r
+
+[429] b1351d3ded
+O meu papai e a minha mamãe também são\nótimos Treinadores.
+
+[430] c5a89698ee
+Está no sangue!\r
+
+[431] 7c60552e59
+Papai, mamãe! Me desculpem!\r
+
+[432] 13d2dec094
+Em qualquer batalha, eu dou tudo\nde mim.
+
+[433] ee35da2ceb
+Era inevitável!\r
+
+[434] 0e83b9cfb2
+Eu me rendo!\r
+
+[435] 9f135cf370
+É agora! A maior batalha da minha vida!\nNão posso perder!
+
+[436] 8c2d837aa7
+Uhul, é isso aí!\r
+
+[437] 766ff798d2
+Assim eu volto a ser só uma Garota…\r
+
+[438] 2cc45e4a24
+O amor pela natureza e pelos Pokémon\nfez de mim um Guarda!
+
+[439] 280c7e5a1a
+Também adoro batalhar!\r
+
+[440] de1994a317
+Ah… Ainda adoro batalhar também.\r
+
+[441] 5a5e02ec59
+Oi! Já pensou em seguir a carreira de\nGuarda Pokémon?
+
+[442] 3194415588
+Bom, com o seu nível, talvez\nnão consiga.\r
+
+[443] e6fa7a122b
+É, você leva jeito. Ser Guarda é\nmuito divertido!\r
+
+[444] a570ac26c4
+Ganhando ou perdendo, cada batalha só\nacontece uma vez!
+
+[445] da30e942a3
+Você se arrepende de algo?\r
+
+[446] a05b5d4dc1
+Não me arrependo de nada!\r
+
+[447] 33c5ae470b
+Jurei proteger a natureza e os Pokémon\nque vivem nela.
+
+[448] 6f944be162
+É uma vida difícil, mas todo dia tem\nalgo bom.\r
+
+[449] 1165aebbe5
+É uma carreira que vale a pena. O que\nvocê acha?\r
+
+[450] 61f49686af
+Os meus queridos Pokémon vão dar uma\nsurra em você!
+
+[451] 334651e2f6
+E então? Gostou da surra?\r
+
+[452] 66ffd3b427
+Puxa, que força a sua!\nFiquei meio atordoada!\r
+
+[453] aeaae5381b
+Nem dormi para bolar esta\nestratégia nova!
+
+[454] 6e8a923548
+A minha estratégia deu certo!\r
+
+[455] bd70137cf3
+Ah, mas… Eu precisava mesmo\ndormir hoje…\r
+
+[456] 8aa92cccb4
+O lema dos Domadores de Dragões!\nNúmero um!
+
+[457] 67594c1506
+Na vitória, ruja!\nRuja com o seu dragão!\r
+
+[458] 0ae9272c87
+Até na derrota, ruja! Ruja com o\nseu dragão!\r
+
+[459] 935c8c0c8d
+Poderoso! Como um dragão!
+
+[460] 59cf391de9
+Forte, eu sou!\r
+
+[461] f93a0106a1
+…Urf… Eu queria ser forte…\r
+
+[462] 7511b3449f
+Veja! Sinta!\nO poder supremo… Provavelmente!
+
+[463] 9b186b75d0
+Não existe derrota para mim, o\nsupremo… Provavelmente!\r
+
+[464] b08b3c25a1
+O título de provável supremo!\nEu o entrego a você!\r
+
+[465] e869c3537c
+Uau! Pokémon raros!
+
+[466] ac76975b23
+Hihihi… É nisso que dá baixar a guarda.\r
+
+[467] 3e5617d74e
+Tch. Não consegui enganar você.\r
+
+[468] 38d7c6b606
+Não suporto o frio, mas mando\nmuito bem.
+
+[469] 14773c7175
+B-brrr… Ua-uahaha. Venci, venci!\r
+
+[470] ea1e59f50e
+B-brrr… Urr… Estou ficando com sono…\r
+
+[471] eeeed9b6e9
+Os meus melhores Pokémon vão entrar\nem ação!
+
+[472] b858cf3041
+Que surpresa! Nada mal!\r
+
+[473] 7b2e8ad75e
+Gosto do bom senso que você mostra!\r
+
+[474] 1f0e5c3d1e
+A neve é maravilhosa! Tudo fica branco.
+
+[475] e9fd846e1f
+A neve é tão romântica!\r
+
+[476] a0da569c94
+Está ficando tudo branco…\r
+
+[477] d9ee232d44
+Este casaco não é uma graça? Só que\nele me atrapalha um pouco.
+
+[478] addf806f75
+É bem quentinho.\r
+
+[479] 46f81b2e19
+Parece que fui soterrada pela neve…\r
+
+[480] bc31a3420f
+Sou eu! O número um de todos os\ngarotos de bermuda!
+
+[481] 940ade9083
+Viu? Ser o número um é isso!\r
+
+[482] 733c801d36
+Droga… Eu sou o número um…\r
+
+[483] 1263bec262
+Sou eu! O único, o verdadeiro entre os\ngarotos de bermuda!
+
+[484] 4297bc267c
+Viu? Ser o único é isso!\r
+
+[485] 3eccc09d7a
+Ack… Eu sou o único…\r
+
+[486] 9b426d8dca
+Ahn… Muito prazer.
+
+[487] 71ed659b11
+Ai, ai… Vencemos? Ahn? D-desculpe.\r
+
+[488] 5d26d2f8f8
+É, ahn… O-obrigada…\r
+
+[489] f9877774d5
+Lá vou eu!
+
+[490] e77c0203f8
+Bravo!\r
+
+[491] 5bc32b18e2
+Aiê!\r
+
+[492] b1b2d2bab0
+Aprenda você também!
+
+[493] 582f18fef7
+A dura realidade das batalhas!\r
+
+[494] 510a1a6cb2
+A alegria da vitória!\r
+
+[495] 51001b3939
+Permita que eu estude você.
+
+[496] 57ca74a3db
+Você não me ensinou nada de novo.\r
+
+[497] 0c1f657fd1
+Agora entendi. Naquela hora, eu devia\nter usado aquele golpe.\r
+
+[498] ba0627b4ab
+O meu professor me deu dicas\nde batalha.
+
+[499] 3a71701ee2
+O meu professor tinha razão!\nFoi fácil demais!\r
+
+[500] b765412d18
+Ah, o meu professor errou!\nNada funcionou!\r
+
+[501] aae32ba505
+Por que estamos batalhando?\nNão entendo.
+
+[502] 99cc75a7f4
+Por quê? Eu não entendo.\r
+
+[503] 6e8ab08c3d
+Por que você venceu?\nE o que acontece agora?\r
+
+[504] 07796f0b84
+No fim das contas, Pokémon é só mais\numa marca. Já sabe quem vence, né?
+
+[505] 370adc1084
+Um resultado inevitável não\nme interessa.\r
+
+[506] 48da784361
+Mas como… Os meus… Os Pokémon que\neu criei…\r
+
+[507] 9044d83507
+Não há nada que eu não possa comprar.\nO dinheiro compra batalhas!
+
+[508] 1566c6defc
+Não há nada que o dinheiro não compre.\r
+
+[509] 68aeb0e08a
+Dou a minha mesada se você me\ndeixar vencer.\r
+
+[510] 09e0859048
+Sabe, não levo muito jeito para essa\nvida de dama…
+
+[511] 8b519744ec
+Gahahahah!\r
+
+[512] ef76073c69
+Que canalhice! Agora fiquei furiosa!\r
+
+[513] 3e98996acb
+Vou acabar com você num piscar\nde olhos!
+
+[514] 6aea799322
+Num piscar de olhos, acabou!\r
+
+[515] f456c974e8
+Num piscar de olhos, vou me retirar!\r
+
+[516] 564a54dd8c
+Croc-croc… Croc-croc…
+
+[517] b3eda1abc5
+Adoro estes Biscoitos de\nLava crocantes…\r
+
+[518] aa69f23d49
+No que estou pisando?\nEm Poké Bolas quebradas?\r
+
+[519] acc8083214
+O caminho do Caça-insetos!\nSeja testemunha!
+
+[520] 5c7858a014
+Este é o caminho do Caça-insetos!\r
+
+[521] 3004e33495
+Vivam os Caça-insetos!\r
+
+[522] c205d27d30
+Admire as técnicas secretas\ndos antigos!
+
+[523] 9cac37aa68
+Viu? O que achou?\nFicou de queixo caído?\r
+
+[524] b4fb4f6653
+É a minha deixa para sumir numa nuvem\nde fumaça.\r
+
+[525] a2a282e67b
+Estou vendo!
+
+[526] 0df7b2ed04
+Não pense mal de mim…\r
+
+[527] 4cdf4d669b
+Gyoeeeh!\r
+
+[528] 2f2357e328
+Pikaaa!
+
+[529] dfefb7c397
+Pikapikaaah!\r
+
+[530] 260ce8167e
+Pi pika…\r
+
+[531] f083c24df9
+Uma batalha? Nunca vou perder\npara você!
+
+[532] 8f77fc8bf0
+Uhul! Oba! Venci, venci!\r
+
+[533] 52f2cc8a31
+Urk… Perdemos…\r
+
+[534] 1ea669e00b
+Ser fofa é o meu trabalho!
+
+[535] 64f029a996
+Só de ser fofa, já ganho dinheiro!\r
+
+[536] 6c91570aa0
+Ugagaah! Que roubo descarado!\r
+
+[537] 5f14eb4882
+Pode apertar a minha mão! Vai ser uma\ngrande honra para você!
+
+[538] 4fa0574c06
+Se você vencesse, eu até daria\num autógrafo!\r
+
+[539] 8e610357b6
+Os meus empresários vão\nreclamar disto!\r
+
+[540] 0884687999
+Corra! Não pense! Corra!
+
+[541] 54e3bac63b
+Mais rápido! Mais! Mais! Mais rápido!\r
+
+[542] 11454eaaad
+Corra! Continue correndo por mim!\r
+
+[543] 3518c807f0
+E aí? Prazer.
+
+[544] 72accdecaa
+Beleza. Foi bom ver você.\r
+
+[545] d699b54722
+Beleza. Valeu pela visita.\r
+
+[546] 814f040ee1
+Os meus colegas me chamam de imperador\nda pesca!
+
+[547] cb3c308ef0
+Hoje fisguei mais um dos grandes!\r
+
+[548] 9399daba06
+Por que imperador da pesca?\nÉ uma antiga lenda chinesa…\r
+
+[549] 77717ba5cd
+Quando se é bom como eu, dá para\nvencer até dormindo.
+
+[550] 1739b3f469
+Zzz… Zzz…\r
+
+[551] 0ae66e9860
+Rooonc…\r
+
+[552] 6a8c61cefd
+Eu e a minha mãe viajamos à procura de\ntesouros perdidos.
+
+[553] aada1b072b
+No resto do tempo, a gente pesca e\ncuida da plantação todo santo dia.\r
+
+[554] 3df91675ff
+Que correria essa sua vida.\r
+
+[555] bf9ece2b43
+Vencer! É o que vou fazer hoje de\nnovo! E amanhã também!
+
+[556] a0d2f7a576
+Nahaha! Nahaha! Não vou perder nunca\nna vida!\r
+
+[557] 652dc7a1f1
+Nãããão! Sem essa! Eu não perdi!\r
+
+[558] 09d86e42da
+Permita que eu avalie o seu talento\npara colecionar.
+
+[559] d52c815c50
+Ainda falta algo. Recomendo que\ncontinue tentando.\r
+
+[560] ca9dd278cb
+Que bela coleção. Posso aliviar você\ndesse peso todo.\r
+
+[561] 9a5bfbe841
+Ali! Ali! E ali!
+
+[562] 3d4c645aa3
+Sim, senhor!\r
+
+[563] 5bb49612b9
+Uouououou!\r
+
+[564] 33a1d579c3
+Quero que você ouça!\nUm grito do coração!
+
+[565] a8014f5bf8
+Eu amo música!\r
+
+[566] ce9adf3e1f
+Quero ouvir um pedido de bis!\r
+
+[567] 5a23451e05
+Batalha? Estou dentro.
+
+[568] 61507a2e1e
+Uau. Muito bom.\r
+
+[569] 11be9d36b7
+Valeu mesmo.\r
+
+[570] 2f3543ad8b
+Vuush!
+
+[571] 98d3707a59
+Flap! Flap!\r
+
+[572] 130d02873f
+Vou depenar você por isso!\r
+
+[573] 0f7736109c
+Claro, vamos brigar!
+
+[574] 7d3102e418
+Vamos batalhar de novo!\r
+
+[575] 6eabaecefa
+Até que você não vai mal!\r
+
+[576] bc436a6800
+Olhar as ondas do mar quebrando…\ntraz lembranças.
+
+[577] da479a2f20
+Uoaaaaaar! Papai!\r
+
+[578] d03951bb35
+Uoaaaar! Mamãe!\r
+
+[579] 54caf1d25e
+Venha! Pode vir com tudo! Eu aguento!
+
+[580] e06b33af02
+E aí, o que achou? Fui grande demais\npara você?\r
+
+[581] 0516133db3
+Bom trabalho!\nVocê superou o meu tamanho!\r
+
+[582] 3f1caea57d
+Ei! Espere! Espere um pouco! Ainda não\nme concentrei!
+
+[583] 73e0cb8da9
+Hã? Já acabou? O quê? Eu venci, é isso?\r
+
+[584] 0befe36120
+Hã? Quê? Já acabou? O quê? Eu perdi,\né isso?\r
+
+[585] 5b7b5fcf76
+A minha bebida favorita é Leite Moomoo.\nTem aí?
+
+[586] 1eafd86731
+Wahaha! Venci! Vamos comemorar com\nLeite Moomoo!\r
+
+[587] 75b65b36a1
+Gwaah! Leite Moomoo!\nTragam Leite Moomoo!\r
+
+[588] 3dd847597c
+É a polícia! Mãos ao alto!
+
+[589] c92749bd38
+Dominado!\r
+
+[590] 63969fe80e
+Policial ferido!\r
+
+[591] 911bf1f0f3
+Não sou Policial de verdade.\nEu coleciono uniformes.
+
+[592] 0f54b9b470
+Um uniforme cairia bem em você. Procure\num de que goste.\r
+
+[593] 282b3138d2
+Devo dizer que batalhar é\numa maravilha.\r
+
+[594] 28b563b511
+Quem sabe o que o amanhã reserva?
+
+[595] 32400d51e1
+Um dia se perde, no outro se ganha.\nA vida é assim.\r
+
+[596] f1111b4513
+Amanhã posso vencer.\nÉ nisso que acredito.\r
+
+[597] 2d955554c4
+Vou dar tudo de mim nesta partida!
+
+[598] 243ba1b5fd
+É isso! Iarrú!\r
+
+[599] cb223c0f0a
+Acabou!\r
+
+[600] 59719dc03e
+O incansável Escoteiro resiste!
+
+[601] 79feb528ff
+Se quiser, pode entrar para o\nmeu fã-clube.\r
+
+[602] 1d6e3b4dfc
+Queria eu entrar para o seu fã-clube.\r
+
+[603] 99b97c82a2
+Acho que não tenho chance de vencer,\nmas tudo bem, vou batalhar.
+
+[604] ba2071c8b5
+Uau, eu não esperava vencer.\r
+
+[605] 7b871abbb1
+Eu sabia que ia perder. Me desculpe\npor isto.\r
+
+[606] db70b8578f
+Acho que você se interessou muito por\nmim, não foi?
+
+[607] 3f9f013392
+Você perdeu porque prestou atenção\ndemais em mim.\r
+
+[608] fe79f1ddee
+Por que venceu? Achei que você\ngostasse de mim.\r
+
+[609] 6b2a9338ab
+Ganhando ou perdendo, nada de\nguardar rancor.
+
+[610] 25c5758409
+Eba, eba, eba! Conseguimos!\r
+
+[611] d12fb7657d
+Ah, você! Nunca se esqueça disto!\r
+
+[612] 6109942afa
+Pokémon também é coisa de adulto…\nVou mostrar…
+
+[613] 4dd3e43af7
+O que achou? Tenho a alma de um velho\ncantor de blues?\r
+
+[614] d1515ac702
+Dói fundo, mas o destino do homem é\naguentar a dor…\r
+
+[615] 81596e66ba
+Isto aqui não é bem uma guitarra.
+
+[616] d4a3f9c199
+Bip, bup, bzzt…\r
+
+[617] c4d9f4297b
+Isto aqui é um teclado sintetizador.\r
+
+[618] 04b0fbf3a1
+No trabalho, às vezes viro Nadadora\nou Modelo.
+
+[619] af0b8d3a01
+Uma Estrela pode virar qualquer\npessoa!\r
+
+[620] 9a9a65e580
+Mas, no fundo… ainda sou uma Garota\nde minissaia!\r
+
+[621] 7266f982c6
+Vamos nos divertir. Detesto tudo que\ntem a ver com dor!
+
+[622] dbb7bff7fe
+Oba! Foi divertido!\r
+
+[623] 14d519e708
+Aiê! Cuidado! Você brinca bruto demais!\r
+
+[624] 6ac87a8986
+Vou acabar com isto!\nCom o meu Pokémon favorito!
+
+[625] df7c02491d
+O amor que tenho pelos meus Pokémon é\ncompleto e forte…\r
+
+[626] 04cd5bb32e
+Por quê? Por quê?! Por que eu perdi?!\r
+
+[627] f66323a65c
+Viver com Pokémon…\nTodo dia é o melhor dia.
+
+[628] f7d14bfbe3
+Ehehe… Pokémon são demais…\r
+
+[629] aaef24c0c4
+Perder não é problema. Ainda tenho os\nmeus Pokémon…\r
+
+[630] 0c21552421
+Tenho os meus Pokémon. Não preciso de\nmais nada.
+
+[631] a90029bd95
+Com os meus Pokémon, sou feliz todos\nos dias.\r
+
+[632] 738d1f5595
+Com você não é assim? Não é?\r
+
+[633] 366e87eb3d
+Nem parece, mas, no meu tempo, eu era\nmuito festeira.
+
+[634] 3007cfb34f
+Bom, eu ainda tenho o meu charme, viu?\r
+
+[635] aa2f411375
+Que saudade daquele tempo…\r
+
+[636] f83d5a7ab1
+Deem o seu melhor! Meus filhos amados!
+
+[637] 0628b06c54
+Wahaha! Muito bem!\nA mamãe está orgulhosa!\r
+
+[638] 75c765c0f7
+Os meus Pokémon são a minha\nfamília amada.\r
+
+[639] 4ac1d89efb
+Menino? Menina? Tanto faz. Vamos lá!
+
+[640] f6441eb67c
+Menino? Menina? Tanto faz, mas foi mal.\r
+
+[641] 77bb5c1498
+Menino? Menina? Tanto faz, mas você\ntem força!\r
+
+[642] af198e1873
+A sua cavalgada termina aqui.
+
+[643] 81c6ac1124
+Eu disse que acabava aqui.\r
+
+[644] ad94998d6e
+Foi demais para mim!\r
+
+[645] 97c372fa4f
+Vamos atrás da vitória!\nEi, ô, vamos nessa!
+
+[646] b3c333d504
+Eba! Vruvruum!\r
+
+[647] 8b3c50fb30
+Ah, perdemos… Snif…\r
+
+[648] 177a750716
+Quero apresentar os meus\nqueridos parceiros!
+
+[649] f1c2aaec49
+O que achou deles?\nDos meus queridos parceiros.\r
+
+[650] b9fc600ad4
+Ai, ai, ai… Os meus parceiros…\r
+
+[651] 053f9f0d3b
+Batalhar não é só vencer ou perder.
+
+[652] f82007f34c
+Bom, claro, fico feliz quando venço.\r
+
+[653] 6b9b1b7aa1
+O importante é o esforço que se faz.\r
+
+[654] b06333779d
+Não é bom ser dura demais… Mas mimar\ntambém não dá…
+
+[655] a7a48eb56d
+Ser Criadora Pokémon é um desafio\nprofundo e complexo.\r
+
+[656] 40b5727719
+O equilíbrio é a chave para criar\nbons Pokémon.\r
+
+[657] 5e15be7a0d
+Vou conferir como os seus\nPokémon cresceram.
+
+[658] e1398f858d
+Não basta! O seu jeito de treinar deixa\na desejar.\r
+
+[659] bbf94145d4
+Impressionante! Você criou os seus\nPokémon com muito cuidado.\r
+
+[660] 5a1ce46a17
+Vou vencer. Não é mentira.
+
+[661] 125907272d
+Viu?\r
+
+[662] 95c244df27
+Hã!\r
+
+[663] 8585fb93dd
+Fuaah! Fuaah!\nAcha que pode me vencer?
+
+[664] 7457910883
+Fuaah! Fuaah! Venci!\r
+
+[665] f4d087e9f4
+Fuaah!\r
+
+[666] d406307b02
+Agora peguei você. Desista.
+
+[667] c3b532f798
+Você não foi mal. Vamos nos ver\nde novo.\r
+
+[668] 84e84ea893
+Como pode…?\r
+
+[669] ab15d67a23
+Ei, ei! Vamos nos divertir!
+
+[670] 196079ba7f
+Obrigada! Vamos jogar de novo!\r
+
+[671] a79418cdc1
+Valeu! Jogue comigo de novo!\r
+
+[672] 14410fd937
+Você não leva jeito nenhum. É melhor\neu ensinar.
+
+[673] 3b5a8be206
+Não, não, assim não dá. De pé.\nNunca desista!\r
+
+[674] 3829da17e9
+Você tem talento. E se esforçou\nmuito. Excelente!\r
+
+[675] ed155d3de5
+Vou aumentar a potência ao máximo! Até\no onze!
+
+[676] 111d743b5e
+Ah, é! Estou eletrizado!\r
+
+[677] 974a2b841b
+Aiê! Levei um choque!\r
+
+[678] b01f7cc779
+Certo, pode vir!
+
+[679] 4237e28070
+Hah! Muito fraco! Continue tentando!\r
+
+[680] 2aa9eacc15
+Hoh! Que força a sua! Quero revanche!\r
+
+[681] 5f14c54c51
+Comigo, tem que ser a sério!
+
+[682] 067d48bc45
+Ué? É só isso?\r
+
+[683] 92cccaa337
+É… Notável…\r
+
+[684] 7ee2a9ed9b
+Ahaha! Que azar o seu! Quem vai lutar\ncom você sou eu!
+
+[685] 37e1e4cc69
+Ahaha!\r
+
+[686] 30836aa39e
+Aha… Ahaha…\r
+
+[687] 38969173ad
+Bateu o nervosismo?\nDeixe com o cara aqui!
+
+[688] 3d86cfb686
+Foi uma boa batalha. Espero ver você\nde novo.\r
+
+[689] 6e880435ee
+Ufa… O cara aqui não esperava perder.\r
+
+[690] 4feedb0459
+O poder da natureza! Vou mostrar\npara você!
+
+[691] 0c358c1e31
+Este é o poder da natureza!\r
+
+[692] 32d71615f4
+Proteja o meio ambiente…
+
+[693] afab0d3884
+Uma batalha comigo? Não sei do que você\nestá falando.
+
+[694] 5f61d0e580
+Viu? Eu sabia que ia dar nisso.\r
+
+[695] e06a546151
+Buu! Buu! Isto não está certo!\r
+
+[696] 9f3e79213a
+Fuhahaha! O seu próximo desafio\nsou eu!
+
+[697] 21ab414aa1
+Fuhahaha! Acreditou mesmo que poderia\nme derrotar?\r
+
+[698] aa034ed547
+Fuhahaha! Vamos nos ver de novo!\r
+
+[699] 7526e3c524
+Lá vão eles! Enfrente a minha equipe de\nPokémon bem treinados!
+
+[700] f2261a3f83
+Bravo! Eu sabia que os meus\nPokémon conseguiriam!\r
+
+[701] 72101bb090
+Ah, não! Que horror! O que você fez\ncom os meus Pokémon?!\r
+
+[702] 2142164be5
+Batalha é coisa séria! Nem um segundo\nde distração!
+
+[703] 44205ecd66
+Nunca baixe a guarda!\r
+
+[704] c865a4b7b5
+Parece que me distraí…\r
+
+[705] c812b3785c
+Ei!
+
+[706] 1b71596b9e
+Eeei!\r
+
+[707] 27bdc870a1
+Ei…\r
+
+[708] 75ae555f8f
+Eu sou forte, só isso.
+
+[709] 681cdbf235
+Venci, só isso.\r
+
+[710] 885c3947b7
+Perdi, só isso.\r
+
+[711] 9ce2c4eb54
+Xáá!
+
+[712] d991e43dba
+Huooh!\r
+
+[713] 3eb9f11de6
+Rauáá!\r
+
+[714] 1d81cfa952
+Estou aqui há anos, mas nunca me\ncanso disto.
+
+[715] eb6c9d1f97
+Talvez não pareça, mas ainda sou\ncriança. Estou na mesma série que você.\r
+
+[716] 14e3dc1602
+Quero continuar batalhando até de\ncabelos brancos.\r
+
+[717] 0da807f05e
+Vou deixar uma coisa bem clara…\nVocê não é capaz de me vencer.
+
+[718] 448981440e
+Eu não disse? Você não tem a menor\nchance de me vencer.\r
+
+[719] 9621ce14e2
+Como pode…? Só aquela menina da boia\ntinha me vencido…\r
+
+[720] 43e9fc3f3e
+Ora, ora, uma simples criança.
+
+[721] 6f4e4ca8f6
+As crianças de hoje… Tão descuidadas.\r
+
+[722] 91c426a322
+As crianças de hoje…\nTão cheias de energia.\r
+
+[723] 21dbb5fae6
+Quero que os meus filhos sejam\nTreinadores fortes e distintos.
+
+[724] 5c588958f2
+Não seria bom se os meus filhos só\nchegassem ao seu nível…\r
+
+[725] 9c4033b4b1
+Seria bom se eles tivessem o\nseu talento…\r
+
+[726] 6ecab4a245
+Contemple! O poder mistificopsíquico!
+
+[727] bcb3936ac7
+Está vendo? O poder mistificopsíquico!\r
+
+[728] 1da567bc69
+Não, mas… O poder mistificopsíquico…\r
+
+[729] 0812c42cad
+A minha família vai divertir você!
+
+[730] 4df3637d91
+Parem, minha família! Já chega!\r
+
+[731] b7d4f26c31
+Minha família amada…\r
+
+[732] ab91571300
+Gira, gira, gira…
+
+[733] be1e1b2e7c
+Ficou com tontura?\r
+
+[734] 798ef37a38
+Uuurgh… A minha cabeça está rodando…\r
+
+[735] 17a28728ec
+O meu irmão mais velho falou! Nos olhos!\nMire nos olhos!
+
+[736] 4352f9d4db
+Eba! Consegui! O plano do meu irmão\ndeu certo!
+
+[737] 1097695be6
+O meu irmão mandou baixar a precisão\ndo inimigo!
+
+[738] 7f5ba7569b
+Opa! Você parece forte.\nIsto vai ser divertido!
+
+[739] f71a550cd3
+Eu bem que achei! Você é forte!\r
+
+[740] 7556988f65
+É, você é forte mesmo. Continue assim!\r
+
+[741] 63b1b830d6
+Ah, boas-vindas! Hoje quem atende\nsou eu!
+
+[742] 2f8c8b0af4
+Quer fechar a conta?\r
+
+[743] 355236b95c
+Muito obrigado!\r
+
+[744] 39fb8a9d0b
+Olá. O que vai querer?
+
+[745] c6cfa09b94
+Muitíssimo obrigada!\r
+
+[746] 7271e4a62c
+Até mais ver!\r
+
+[747] e5bc4e9277
+Adoro quem é uma graça assim!\nVou servir muito bem!
+
+[748] f773651f8b
+E então, gostou do meu atendimento?\r
+
+[749] 99fe4bd6b9
+Ah, mas… Ainda não terminei de\nservir você.\r
+
+[750] 6c8a804a55
+Encarando…
+
+[751] e8f6826c88
+Tem uma coisa no seu nariz.\r
+
+[752] e5d0d1624c
+Você tem estilo mesmo. Não deu para\nnão encarar.\r
+
+[753] bc86aae87b
+Esperei muito por alguém como você.
+
+[754] 2aa3d4c5e8
+É, você é forte como pensei. Até me\ndeu trabalho!\r
+
+[755] 00b0eddb6d
+Eu sabia! Você é forte!\r
+
+[756] 60e906d0d3
+E agora, como devo conduzir\neste ataque?
+
+[757] e5dd4f552a
+Ora, ora, você precisa se esforçar mais\ndo que isso.\r
+
+[758] 11e3d8ee3f
+Ah, já acabou e está tudo bem? Certo,\nfica para a próxima.\r
+
+[759] fc5be7d5db
+Os meus Pokémon têm um sabor diferente\ndo comum.
+
+[760] 75fee4ee08
+Notou a diferença? A minha equipe\né encorpada.\r
+
+[761] 3a1b8518a6
+Notou a diferença? A minha equipe é\nseca e refrescante.\r
+
+[762] bb214b6c6a
+E aí? Você parece forte, hein!
+
+[763] 449fd0560a
+Esta empolgação está borbulhando\ndentro de mim!\r
+
+[764] 798bbf25b3
+Ui… Você é demais para mim.\r
+
+[765] 569c373a16
+Vruuuum! Veja, vou acelerar com tudo!
+
+[766] ba445a2e44
+Vruvruuuum! Ainda estou longe\ndo limite!\r
+
+[767] 44f545af61
+Vrrr… Vrruuu… Fiquei sem gasolina…\r
+
+[768] 75eb77fc17
+Trim, trim!
+
+[769] 96331094e3
+Screeeetch!\r
+
+[770] f7eab93a48
+Tum!\r
+
+[771] 597d1b13d3
+O meu sonho é pedalar com o\nmeu namorado.
+
+[772] 4960e7b064
+Mas nada de levar alguém na garupa!\r
+
+[773] ba81a8ca9b
+Queria tanto ter um namorado!\r
+
+[774] 43db92346c
+Qual é o seu motivo? O que trouxe\nvocê aqui?
+
+[775] 7edd429835
+Você perdeu. E agora, o que vai fazer?\r
+
+[776] e167ee3337
+Toque outra vez.\r
+
+[777] 4f71c82574
+Vamos manter esta partida seca.
+
+[778] fd8f16503b
+Admiro a sua técnica.\r
+
+[779] 0641ea0099
+Continuo humilde…\r
+
+[780] 0f40cd0321
+É sério? Uma batalha? E contra mim?
+
+[781] c8a3d961a2
+Hihihi! Você nem devia ter tentado!\r
+
+[782] 0d442766e4
+Uau em dobro!\r
+
+[783] a2bfc87028
+Vou dançar, cantar e prender a\nsua atenção!
+
+[784] 19ccab1b30
+Uhul, meu bem!\r
+
+[785] 6011f15b11
+Lá se foi o plano de prender a sua\natenção. Você acabou comigo!\r
+
+[786] c21929c155
+Preparar, já!
+
+[787] 4b40fec918
+O primeiro a cruzar a linha de chegada!\r
+
+[788] 6bd97c8b67
+Aaah! Espere por mim!\r
+
+[789] d879a0d0aa
+Você sabe me dizer por que estou aqui?
+
+[790] 9aa3a1ccaf
+Quer dizer, quem é você?\r
+
+[791] 3fd0198088
+Por que estou batalhando aqui?\r
+
+[792] dc30f50618
+A minha técnica com a vara de pescar é\na melhor de Sinnoh. Veja só!
+
+[793] dcf5073b4b
+Viu? Aposto que se surpreendeu!\r
+
+[794] 4fc0b97cdc
+A minha técnica com a vara não tem nada\na ver com batalhas…\r
+
+[795] 0f3e15636e
+Os dois amores da minha vida são pescar\ne batalhar.
+
+[796] b8517fd040
+É uma maravilha fisgar um peixão ou\nvencer uma grande batalha.\r
+
+[797] 97e5e824ed
+Nasci para pescar e batalhar!\r
+
+[798] 6828a99045
+Eu vim aqui de navio. Navio grande.
+
+[799] e8fa2c5943
+Sinnoh, eu gosto. Lugar muito bonito.\r
+
+[800] 5cec402832
+Você quer ir mar? Meu navio, a gente vê\ncoisas maravilhosas.\r
+
+[801] c4127ea2a6
+Hã? Vou lutar com você? Isto me deixa\nmeio nervoso…
+
+[802] ccd1a9b39f
+Que surpresa…\nNão achei que fosse vencer.\r
+
+[803] 1357bb33d4
+Viu, eu falei… Eu achava que você\nera forte.\r
+
+[804] 842ecf9f2a
+Hahah! Olá!
+
+[805] 5ffa5b9cac
+Hahah! Continue assim!\r
+
+[806] 2eb1fdda49
+Obrigado pelo seu tempo!\r
+
+[807] 131d7678b6
+Vamos ter espírito esportivo!\nSorriso grande!
+
+[808] 38c103cd70
+Ahaha! Ahaha! Vamos, ria você também!\r
+
+[809] 778e3bce89
+Fico alegre até na derrota!\nAhaha! Ahaha!\r
+
+[810] 6766629489
+Ânimo.
+
+[811] cd205b9e20
+Nada mal.\r
+
+[812] 61a6bd2900
+Você é forte.\r
+
+[813] 93479c605b
+A melhor parte de batalhar?\nO golpe final!
+
+[814] 787f88b40a
+Tome! Este é o meu golpe final!\r
+
+[815] 3b5ddd7f31
+Uf… Senti os seus últimos golpes…\r
+
+[816] 5ab9367bdb
+Ei, que estilo o seu!
+
+[817] 4366eb28fc
+Ei, você tentou, né?\r
+
+[818] 0e98fb7f69
+Ei, até que você é forte.\r
+
+[819] d7dc9ba5b2
+Escute! Este é o meu coral. Eu e os\nmeus Pokémon!
+
+[820] 0c91189985
+Chubi-dubi-duá!\r
+
+[821] eeb59152fc
+Ei, espere! Ainda não acabamos\nde cantar!\r
+
+[822] b98a6e586b
+Peguei dicas com amigos da internet\npara criar a minha tropa.
+
+[823] caf102fa2f
+Tenho que agradecer aos amigos da\ninternet. Só não sei quem são.\r
+
+[824] 7b86e9d935
+Que droga! Os amigos da internet me\ndeixaram na mão!\r
+
+[825] 33e6139def
+Me dá um minuto? Estou tentando\nescrever um e-mail.
+
+[826] df9b39a88f
+Preciso ir logo para casa ver o\nmeu e-mail.\r
+
+[827] 48f8a22cf0
+O que você pensa que está fazendo?\nQuero ir embora logo.\r
+
+[828] 15df949698
+Pai… Mãe… Por favor, olhem por mim…
+
+[829] 85ad60b89f
+Pai… Mãe… Vocês estavam vendo…?\r
+
+[830] 691da627fe
+Pai… Mãe… Por favor, me perdoem…\r
+
+[831] 4ea93c403a
+Olhe, não posso dizer que gosto muito\nde batalhar.
+
+[832] 7ba40565fd
+Venci, mas… Ainda estou tremendo…\r
+
+[833] e24a8ef78d
+Grr… Dá vontade de chorar de raiva…\r
+
+[834] 93a6ff8e7d
+É o poder da ciência!
+
+[835] 87f1be9e34
+Viu? Ficou de queixo caído? Este é o\npoder da ciência!\r
+
+[836] bddbfe6ad3
+É inconcebível… Como o poder da ciência\nfoi derrotado?\r
+
+[837] ee7ea4d815
+Avancem, meus Pokémon! Mostrem o\nfruto das nossas experiências!
+
+[838] ed81043e6e
+Sim, meus Pokémon provaram a minha\nteoria! Vou virar professor!\r
+
+[839] 6df96290e2
+Que tipo de experiência?\nIsso é confidencial.
+
+[840] dec37061ee
+Vou voltar à infância para\nesta batalha.
+
+[841] 09907e8033
+Gugu dadá.\r
+
+[842] 39e9c21a13
+Dadá…\r
+
+[843] c9fbaf3fdf
+Fuahahaha! Você chegou longe!
+
+[844] cc47184df3
+Fuahahahaha!\r
+
+[845] e71cd30aee
+Fuahahaha! Que sorte a sua ter\nesses amigos!\r
+
+[846] 6e7f495330
+Vou transformar você em sucata.
+
+[847] faf7bae43e
+Vou reciclar você.\r
+
+[848] 1b6dabd998
+Pense na ecologia. Pense verde.\r
+
+[849] 708738f157
+Mas claro! Boa ideia!\nTemos que fazer isso!
+
+[850] ccff1341a7
+Pá! Tudo pronto!\r
+
+[851] e365ff63a2
+Batalhar no trabalho… É um bom jeito de\nfazer uma pausa.\r
+
+[852] 07d6d78feb
+Vou tentar dar o meu melhor!\nPor favor, me dê esta chance!
+
+[853] 6d6a4dfae5
+Consegui! Alcancei o meu objetivo!\r
+
+[854] d15b39b7c2
+Dei o melhor de mim!\nObrigado pelo incentivo!\r
+
+[855] 562a1a3699
+A batalha é… uma carta de amor escrita\nna areia.
+
+[856] 603c19746a
+Entendeu o que estou tentando dizer?\nAcho que não.\r
+
+[857] 603c19746a
+Entendeu o que estou tentando dizer?\nAcho que não.\r
+
+[858] 6ddeee84d0
+Olá, você aí! É, você! Espere aí.\nEu disse para esperar!
+
+[859] 1617b6ee97
+Certo, isto não é hora de criança na\nrua. Já para casa, e rápido.\r
+
+[860] c913a9a558
+Não se mexe assim com um policial.\r
+
+[861] ad52451d02
+Ronc… Zzz…
+
+[862] 1796d60aca
+CLEFAIRY… Nham… Espere por mim… Ronc…\r
+
+[863] 5675caca64
+Nham… Ehehe… Rooonc…\r
+
+[864] 0e25cb1a8c
+Vamos manter a elegância!
+
+[865] e592bc2746
+Hum, sim!\r
+
+[866] d102a83271
+Você também leva muito jeito!\r
+
+[867] f11c4c0810
+Batalha não é coisa que se calcule.
+
+[868] 3df17fe34e
+O que eu disse? Quem vence, vence.\r
+
+[869] 79544468bb
+O que eu disse, hein?\nQuem perde, perde.\r
+
+[870] 77437333cd
+Muita coisa na vida não sai como a\ngente quer.
+
+[871] b6e8fc8e18
+Oba! Saiu como eu queria!\r
+
+[872] ef2180f792
+Viu…?\r
+
+[873] dcd4182645
+Não adianta correr nem se esconder!
+
+[874] 7293b5a986
+Já se sabia como ia terminar!\r
+
+[875] 25cf6ad877
+Adeus!\r
+
+[876] dad8c15b1f
+Espero Treinadores fortes aqui, faça\nchuva ou faça sol.
+
+[877] 9fa1f092fb
+Por causa disso, fiquei muito forte…\r
+
+[878] 59442c1284
+Será que não vem alguém forte…\nNão, esqueça. Que venha alguém bonito…\r
+
+[879] bb16d8827b
+Isto é para me proteger do sol.
+
+[880] 4e5cc89a55
+Sou forte nas batalhas, mas não\naguento o sol…\r
+
+[881] 6e957a737b
+Não quero queimar a minha pele.\r
+
+[882] fca7ba86ab
+Ora… Esses Pokémon são raros…
+
+[883] 5de3f9467f
+Esses eu nunca peguei… Os seus Pokémon\nsão diferentes mesmo.\r
+
+[884] 7391726b0d
+Ah, você é gente?\nVocê não é um Pokémon?\r
+
+[885] 95c0507742
+Vamos?
+
+[886] e8440b7c84
+Legal.\r
+
+[887] 50a7a76e8c
+Tchau.\r
+
+[888] f8634beccf
+Me vencer? Tente de novo daqui a\ndez anos!
+
+[889] fb8567525a
+Que falta de garra!\r
+
+[890] a71c97652c
+Que força! Você me inspira!\r
+
+[891] 5ad56fc2cf
+Cheiros doces me dão tanto sono…
+
+[892] e73dd01cc0
+…Uaah… Ué? Já acabou?\r
+
+[893] 0f5ed4f9e2
+…Uaah… Ah, é mesmo? Perdi?\r
+
+[894] ed3c3f1c19
+Será que aguenta? O meu talento\né ultraestelar.
+
+[895] 938c080241
+Não fique mal!\nO meu talento é ultraestelar!\r
+
+[896] 992eb4ebdb
+Você é uma estrela milagrosa!\r
+
+[897] 126ce420c1
+Só vivo para batalhar. Só a vitória me\ndá esperança.
+
+[898] 30d9cc1a53
+…Naturalmente.\r
+
+[899] 6fa31a0c9c
+Quem é você…?\r
+
+[916] 09bfbc0387
+Que batalha magnífica!\nVenha nos visitar de novo!\r
+
+[917] 22597477ff
+Perder para alguém tão extraordinário\ncomo você… Isso eu aceito.\r
+
+[919] 09bfbc0387
+Que batalha magnífica!\nVenha nos visitar de novo!\r
+
+[920] 22597477ff
+Perder para alguém tão extraordinário\ncomo você… Isso eu aceito.\r

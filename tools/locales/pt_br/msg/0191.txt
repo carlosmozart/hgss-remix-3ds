@@ -864,3 +864,78 @@ INDIVIDUAL
 
 [476] 6e4774eec6
 EM DUPLA
+
+[0] 690e290a9d
+ENVENENADO
+
+[1] 31f21df2f9
+PARALISADO
+
+[2] e0451ebec0
+ADORMECIDO
+
+[3] 583d305f2c
+QUEIMADO
+
+[4] d3737a6efb
+CONGELADO
+
+[10] ecaa9d3a46
+NIVELADA
+
+[59] 7aab1bd826
+DESENHO
+
+[130] 9c9cf99982
+INFORMAÇÕES
+
+[131] 91e044d0ff
+TROCA
+
+[133] d6774ba057
+OFERECER?
+
+[134] aec42a0c02
+PROCURAR?
+
+[135] 087026fcf3
+ENTENDI!
+
+[213] d14d55cebd
+ADUBO CRESC.{CURSOR_X 90}\n$200
+
+[214] 6e829218a0
+ADUBO ÚMIDO{CURSOR_X 90}\n$200
+
+[215] 293f22dc8c
+ADUBO FIRME{CURSOR_X 90}\n$200
+
+[216] ef49de1c71
+ADUBO VISCOSO{CURSOR_X 90}\n$200
+
+[445] 3148066590
+PEPITA\n$4.500
+
+[446] e2033f08e8
+PÉROLA\n$650
+
+[447] bbcd7f8bc3
+PÉROLA GRANDE\n$3.500
+
+[448] e34b53c8b1
+PÓ ESTELAR\n$900
+
+[449] 1feb05d038
+FRAG. ESTRELA\n$4.600
+
+[470] 7791f42be8 largura=214
+As Frutas crescem mais rápido, mas a\nterra também seca mais depressa.
+
+[471] a039609977 largura=214
+As Frutas maduras demoram mais\npara cair do pé.
+
+[472] ccd74bcf21 largura=214
+As Frutas crescem mais devagar e a\nterra demora mais para secar.
+
+[473] 3848a3238b largura=214
+Mais plantas novas nascem onde\nas velhas murcharam.

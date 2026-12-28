@@ -332,3 +332,21 @@ VOLTAR À LISTA
 
 [175] 7518b26b8e largura=130
 {STRVAR_1 51, 0, 0},{STRVAR_1 51, 1, 0} m
+
+[153] 3d7be39932 largura=80
+ROTOM
+
+[154] 58a3811bfb largura=80
+ROTOM CALOR
+
+[155] ba73338e88 largura=80
+ROTOM LAVAGEM
+
+[156] 7502c2cae9 largura=120
+ROTOM CONGELANTE
+
+[157] dc34afaed3 largura=120
+ROTOM VENTILADOR
+
+[158] 43b2d57954 largura=80
+ROTOM CORTE

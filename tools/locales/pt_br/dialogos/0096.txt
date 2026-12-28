@@ -41,7 +41,7 @@
 [73] Parabéns pela sua sequência de 50 vitórias! Os Pokémon da sua equipe ganharam Fitas especiais por esse feito!
 [74] Como você pode ver, a Fronteira de Batalha é um lugar incrível.|Sabe de uma coisa?|Parece que também existem lugares assim fora de Johto.
 [75] Agradecemos a sua participação!|Os seus Pokémon vão ser curados... Ai, ai!|Hoje eu não estou de serviço. Só vim me divertir.
-[76] Eu?|Acabei de estrear como Ídolo! Ainda não apareceu muito trabalho.|Então, sempre que tenho um tempo, venho aqui batalhar.
+[76] Eu?|Acabei de estrear como Estrela! Ainda não apareceu muito trabalho.|Então, sempre que tenho um tempo, venho aqui batalhar.
 [77] Treinei o meu pequenino até a gente não aguentar mais.|Ele vai conseguir 50 vitórias seguidas, com certeza...|Não é, PIKACHU?
 [78] PIKACHU: ...
 [79] Desde criança eu adoro este tipo de elevador transparente.|Ou não!|Quando eu era criança, nem se ouvia falar deste tipo de elevador!

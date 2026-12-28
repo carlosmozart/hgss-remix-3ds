@@ -31,7 +31,7 @@
 [52] ~190:Cartas enviadas
 [53] ~190:Pokémon selvagens atraídos com Mel Doce
 [54] ~190:Conversas com alguém na Praça Wi-Fi
-[55] ~190:Esferas enterradas no Subterrâneo
+[55] ~190:Esferas enterradas no Subsolo
 [56] ~190:Vezes que você assistiu à TV
 [57] ~190:Apelidos dados a Pokémon
 [58] ~190:Bolas Presenteadas recebidas

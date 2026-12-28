@@ -10,3 +10,5 @@
 [7] Trocar com qual foto?
 [8] As fotos escolhidas trocaram de lugar.
 [9] Quer mesmo apagar esta foto?
+[10] ~Foto de {V3, 0, 0}//Lugar: {V4, 1, 0}//Com: {V1, 2, 0}//{V51, 5, 0}/{V51, 4, 0}/{V53, 3, 0}
+[11] ~Foto de {V3, 0, 0}//Lugar: {V4, 1, 0}//Com: {V1, 2, 0} e amigos//{V51, 5, 0}/{V51, 4, 0}/{V53, 3, 0}

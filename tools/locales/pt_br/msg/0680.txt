@@ -73,7 +73,7 @@ Escute, escute!\rO meu {STRVAR_1 0, 10, 0}… é… tão bonito… e…\nhi, hi�
 Treinadora Ás
 
 [24] 61939b8678
-Beldade
+Modelo
 
 [25] 92a3e20f8c
 Rocket

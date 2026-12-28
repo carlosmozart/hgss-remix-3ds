@@ -114,8 +114,8 @@
 [140] ~130:Coliseu//Dupla, Copa Padrão
 [134] ~130:Coliseu//Individual, Copa Chique
 [141] ~130:Coliseu//Dupla, Copa Chique
-[135] ~130:Coliseu//Individual, Copa Mirim
-[142] ~130:Coliseu//Dupla, Copa Mirim
+[135] ~130:Coliseu//Individual, Copinha
+[142] ~130:Coliseu//Dupla, Copinha
 [136] ~130:Coliseu//Individual, Copa Leve
 [143] ~130:Coliseu//Dupla, Copa Leve
 [137] ~130:Coliseu//Individual, Copa Dupla
@@ -236,15 +236,15 @@
 [317] ~76:Caça-insetos
 [318] ~76:Treinador Ás
 [319] ~76:Valentão
-[320] ~76:Man. Ruínas
+[320] ~76:Man. da Ruína
 [321] ~76:Faixa-preta
 [322] ~76:Riquinho
 [323] ~76:Paranormal
 [324] ~76:Garota
 [325] ~76:Lutadora
-[326] ~76:Beldade
+[326] ~76:Modelo
 [327] ~76:Treinadora Ás
-[328] ~76:Ídolo
+[328] ~76:Estrela
 [329] ~76:Socialite
 [330] ~76:Vaqueira
 [331] ~76:Dama

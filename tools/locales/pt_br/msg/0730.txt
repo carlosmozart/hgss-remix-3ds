@@ -24,7 +24,7 @@ Piqueniqueira
 Caça-insetos
 
 [7] d16d7eaf82
-Dama Aromas
+Senhor. Aroma
 
 [8] 91e9aa60be
 Gêmeas
@@ -69,7 +69,7 @@ Pokéfã
 Pokéfã
 
 [22] 1fa3233881
-Poké Kid
+Poké Criança
 
 [23] dca34e30d3
 Rival
@@ -111,7 +111,7 @@ Cavalheiro
 Socialite
 
 [36] 61939b8678
-Beldade
+Modelo
 
 [37] e3199d2484
 Colecionador
@@ -147,7 +147,7 @@ Marinheiro
 Moça Quimono
 
 [48] a055bddf86
-Man. Ruínas
+Man. da Ruína
 
 [49] 0d32f6d295
 Paranormal
@@ -258,7 +258,7 @@ Cinegrafista
 Repórter
 
 [85] 71158795a4
-Ídolo
+Estrela
 
 [86] 7881bf71d2
 Campeão

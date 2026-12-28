@@ -299,13 +299,13 @@ Tem só três cordas. Sabe dizer o que é?\r
 O meu instrumento se chama shamisen.\r
 
 [99] 5908c434f3
-Nós, Ídolos adolescentes, temos um\ncódigo secreto bem rigoroso.
+Nós, Estrelas adolescentes, temos um\ncódigo secreto bem rigoroso.
 
 [100] ff8d263a1c
-Por exemplo, se uma Ídolo vence, tem\nque gritar e pular.\r
+Por exemplo, se uma Estrela vence, tem\nque gritar e pular.\r
 
 [101] 8c0e88c9a4
-Se uma Ídolo perde, nunca pode mostrar\nraiva. É proibidíssimo.\r
+Se uma Estrela perde, nunca pode\nmostrar raiva. É proibidíssimo.\r
 
 [102] a9b3ede54b
 Dance o monstro do Ataque Meteoro! É o\nmeu bordão!
@@ -314,13 +314,13 @@ Dance o monstro do Ataque Meteoro! É o\nmeu bordão!
 O meu Ataque Meteoro vai direto ao\nseu coração!\r
 
 [104] 4bc5e9098f
-Toda Ídolo precisa de um bordão, ainda\nmais logo depois da estreia.\r
+Toda Estrela precisa de um bordão,\nainda mais logo depois da estreia.\r
 
 [105] 0c7b518d95
 Que sorte enorme a sua, ter a chance\nde batalhar comigo.
 
 [106] 364702d52e
-Batalhar com uma Ídolo como eu já é\nsorte demais. Não percebe?\r
+Batalhar com uma Estrela como eu já é\nsorte demais. Não percebe?\r
 
 [107] 14f455e260
 Hã? Hã? Por que você venceu? Você sabe\nque quem vence sou eu!\r
@@ -749,7 +749,7 @@ Famosa é famosa, mesmo que seja só na\nminha cabeça.\r
 Quero ser o centro das atenções, eu e\nsó eu.\r
 
 [249] b3122610e8
-Vou me aposentar em breve… Nunca me\nadmiraram como Ídolo.
+Vou me aposentar em breve… Nunca me\nadmiraram como Estrela.
 
 [250] eb7a25df1c
 Vou brilhar como estrela das\nbatalhas Pokémon!\r
@@ -884,13 +884,13 @@ A nossa corajosa e linda Repórter\nvenceu! Viva eu!\r
 A nossa corajosa e linda Repórter foi\nderrotada. Tenha pena de mim!\r
 
 [294] dcef3b2b33
-Odeio admitir, mas eu também queria ser\numa Ídolo.
+Odeio admitir, mas eu também queria ser\numa Estrela.
 
 [295] 9587ad2f5b
-Eu não queria perder para uma Ídolo.\nIsso me fez treinar.\r
+Eu não queria perder para uma Estrela.\nIsso me fez treinar.\r
 
 [296] 7063fe11d4
-Que golpe… Eu me esforço muito mais do\nque qualquer Ídolo…\r
+Que golpe… Eu me esforço muito mais do\nque qualquer Estrela…\r
 
 [297] abfb449f29
 Este microfone fez de mim uma estrela.\nEle é tudo para mim.
@@ -1595,7 +1595,7 @@ Ela disse: “Você entende mesmo\nde moda”.\r
 Ela disse: “Isso só pode ser\nbrincadeira, né?”.\r
 
 [531] 62a110a869
-Acredita que dentro desta fantasia há\numa Beldade adulta?
+Acredita que dentro desta fantasia há\numa Modelo adulta?
 
 [532] 0a69fc3f53
 O meu sonho é viver como Pokémon um\ndia. Virar um Pokémon!\r
@@ -1856,10 +1856,10 @@ Número um do mundo, este é o meu\nsonho. Bem, para começar.
 Só não decidi em que devo ser o número\num do mundo.\r
 
 [618] 16a7650397
-Não sou uma Ídolo qualquer! Sou atriz!\nNão se esqueça disso!
+Não sou uma Estrela qualquer!\nSou atriz! Não se esqueça disso!
 
 [619] a2db932f1a
-A minha carreira não tem nada a ver com\na de uma Ídolo!\r
+A minha carreira não tem nada a ver com\na de uma Estrela!\r
 
 [620] b819b949ea
 Sou atriz… Soa tão deliciosamente bem…\r
@@ -2351,7 +2351,7 @@ Obrigada! Adoro o apoio de vocês!\r
 Você é mesmo meu fã?\r
 
 [783] 8b76cea02c
-Cansei de ser Ídolo. Quero voltar para\no interior…
+Cansei de ser Estrela. Quero voltar\npara o interior…
 
 [784] c41d1c6369
 Não posso parar agora! As crianças\nsonham em ser como eu!\r
@@ -2696,7 +2696,7 @@ Você está estragando o meu ritmo!\nA minha coreografia já era!\r
 Estou sempre pronta para o público.\nVenha no seu ritmo.
 
 [898] 6a0a44cfd3
-É por isso que me consideram a\nÍdolo perfeita.\r
+É por isso que me consideram a\nEstrela perfeita.\r
 
 [899] 5722e8b5c5
 Eu não sabia como é ruim perder.\nÉ a primeira vez.\r

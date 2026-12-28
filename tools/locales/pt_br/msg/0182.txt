@@ -202,8 +202,8 @@ PADRÃO
 [84] 878997529a largura=36
 CHIQUE
 
-[85] 6cc203d32a largura=36
-MIRIM
+[85] 6cc203d32a largura=48
+COPINHA
 
 [86] 0ff676fc94 largura=30
 LEVE

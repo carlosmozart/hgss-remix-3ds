@@ -115,7 +115,7 @@ Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rNão pos
 Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rGostaria que ficasse com este Cenário,\n“Fundo do Mar”.\rUse-o quando for enfeitar os seus\nPokémon com Acessórios.\r
 
 [38] b46ec5be98
-Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rGostaria que ficasse com este\nCenário, “Subterrâneo”.\rUse-o quando for enfeitar os seus\nPokémon com Acessórios.\r
+Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rGostaria que ficasse com este\nCenário, “Subsolo”.\rUse-o quando for enfeitar os seus\nPokémon com Acessórios.\r
 
 [39] 899e3aec31
 Hoje estou tão feliz que quero dividir a\nminha felicidade com você.\rGostaria que ficasse com este\nCenário, “Céu”.\rUse-o quando for enfeitar os seus\nPokémon com Acessórios.\r

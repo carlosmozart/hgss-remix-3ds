@@ -329,7 +329,7 @@ Coliseu\nIndividual, Copa Padrão
 Coliseu\nIndividual, Copa Chique
 
 [135] 21fca957c7 largura=130
-Coliseu\nIndividual, Copa Mirim
+Coliseu\nIndividual, Copinha
 
 [136] 1173f1121b largura=130
 Coliseu\nIndividual, Copa Leve
@@ -350,7 +350,7 @@ Coliseu\nDupla, Copa Padrão
 Coliseu\nDupla, Copa Chique
 
 [142] 94ee678ec5 largura=130
-Coliseu\nDupla, Copa Mirim
+Coliseu\nDupla, Copinha
 
 [143] e4b409b1e3 largura=130
 Coliseu\nDupla, Copa Leve
@@ -791,7 +791,7 @@ Treinador Ás
 Valentão
 
 [320] a055bddf86 largura=76
-Man. Ruínas
+Man. da Ruína
 
 [321] 5a22716a57 largura=76
 Faixa-preta
@@ -809,13 +809,13 @@ Garota
 Lutadora
 
 [326] 61939b8678 largura=76
-Beldade
+Modelo
 
 [327] b89a4babaa largura=76
 Treinadora Ás
 
 [328] 71158795a4 largura=76
-Ídolo
+Estrela
 
 [329] 4baa8b4539 largura=76
 Socialite

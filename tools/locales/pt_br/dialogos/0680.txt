@@ -23,7 +23,7 @@
 [21] Oi, Tania. Tudo bem? É a Liz. Estou bem, mas morrendo de tédio!|Hã... Foi engano? Opa! Desculpe!
 [22] Escute, escute!|O meu {V0, 10, 0}... é... tão bonito... e... hi, hi... tão demais... sim... mas... muito... iiih! E... adorável... simplesmente lindo... Ah, é demais! Abraçar... Dormindo... Isso mesmo... bonito... Ai, ai... Tão bonzinho... fofo...|...Opa! Olha a hora! Falei demais!|Desculpe por tomar tanto do seu tempo! Eu adoro conversar!
 [23] ~Treinadora Ás
-[24] ~Beldade
+[24] ~Modelo
 [25] ~Rocket
 [26] ~Professora
 [27] ~Nadadora♀

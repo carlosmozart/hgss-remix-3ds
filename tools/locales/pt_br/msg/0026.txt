@@ -95,7 +95,7 @@ Pokémon selvagens atraídos com\nMel Doce
 Conversas com alguém na\nPraça Wi-Fi
 
 [55] d99a5858ee largura=190
-Esferas enterradas\nno Subterrâneo
+Esferas enterradas no Subsolo
 
 [56] 055c57fd66 largura=190
 Vezes que você assistiu à TV

@@ -362,11 +362,11 @@ Pokédex estão conferidas no console.
 - [ ] Funções de conexão:
   - [x] Textos, em 28/12/2026: Pokéwalker (`0274`, `0275`, `0276`, `0280`), Presente Misterioso
         (`0247`), troca (`0179`, `0183`), migração para o Pal Park (`0301`), erros (`0041`, `0800`),
-        Clube Wi-Fi e Bloco de Amigos (`0267`, `0778`, `0779`), GTS (`0775`), Torre de Batalha Wi-Fi
+        Clube Wi-Fi e Pal Pad (`0267`, `0778`, `0779`), GTS (`0775`), Torre de Batalha Wi-Fi
         (`0028`, `0774`), Geonet e países (`0186`, `0780` a `0798`), Wii (`0188`) e Praça Wi-Fi
         (`0236`, `0753` a `0767`, `0776`, `0777`, `0801`).
   - [ ] Ver em jogo. Várias dependem dos servidores da Nintendo ou de outro aparelho; dá para ver
-        sem eles o Bloco de Amigos, a Geonet, o começo do Pokéwalker e do Presente Misterioso.
+        sem eles o Pal Pad, a Geonet, o começo do Pokéwalker e do Presente Misterioso.
   - [ ] Países e regiões seguem a ordem alfabética do inglês.
 - [ ] **Gráficos com palavras:** inventário, depois ícones de tipo e condição,
       botões da tela de toque, títulos e logo. Só arte própria no repositório; o
@@ -410,8 +410,14 @@ dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
       UNOWN (`0001`), Ruínas de Alph (`0002`), fotos (`0000`, `0030`) e Cápsulas (`0011`).
 - [x] **Treinadores:** `msg_0728` (1.685 de 1.717 textos).
 - [x] **Treinadores da Fronteira:** `msg_0724`, traduzido em 27/12/2026.
-- [ ] **Treinadores da Fronteira em conexão:** `msg_0723` (904 textos). Só aparece na
-      Torre por conexão com um Diamond ou Pearl; fica para a etapa de conexão.
+- [x] **Treinadores da Fronteira em conexão:** `msg_0723` (903 textos), em 28/12/2026. Só
+      aparece na Torre por conexão com um Diamond ou Pearl, então é difícil ver em jogo.
+- [x] **Restos**, em 28/12/2026: Vasos de Frutas (`0248`), quadro de recordes (`0421`), nomes de
+      Pokémon e de classes com artigo (`0238`, `0731`), legenda das fotos (`0000`), formas do
+      ROTOM (`0802`) e menus que faltavam (`0191`). Falta ver em jogo.
+- [x] Nomes de 28/12/2026 conferidos na Bulbapedia; os oficiais estão no glossário.
+- **Ficam como estão:** menus de teste (`0151` a `0178`, `0297`, `0299`, `0437`), nomes de
+  pessoas e de Pokémon, e os textos da Pokédex em outros idiomas (`0805` a `0827`).
 - [x] **Telefone:** Ethan e Lyra (`msg_0662`, `0663`) e os outros contatos.
 - [x] **Rádio:** `msg_0412` a `0419`.
 - [x] **Pokémon que segue o jogador:** `msg_0265` (759 falas), em 27/12/2026.

@@ -1,0 +1,83 @@
+# Quadro de recordes (Torre de Batalha e Pokémon).
+#! nomes tela=214
+
+[40] b3fe72709e
+{ALN_CENTER}APAGAR RECORDE
+
+[41] a406715ca6
+{ALN_CENTER}VOLTAR
+
+[44] afbd0fc246
+Vitórias: {STRVAR_1 53, 0, 0}
+
+[45] e3defe4209
+Vitórias: {STRVAR_1 50, 0, 0}
+
+[48] 1d5a6a30ec
+Escolha o recorde que quer apagar\ne aperte o Botão A ou X.
+
+[49] cb5af7fc24
+Apagar o recorde de {STRVAR_1 3, 0, 0}?\nTem certeza?
+
+[52] ce19bd4c8d
+Não dá para apagar o seu recorde.
+
+[53] 819d605550
+{ALN_CENTER}Recorde da Torre de Batalha
+
+[54] 1224d26ba6
+{ALN_CENTER}Vitórias seguidas: Individual
+
+[55] 819d605550
+{ALN_CENTER}Recorde da Torre de Batalha
+
+[56] cd1ac16b48
+{ALN_CENTER}Vitórias seguidas: Dupla
+
+[57] 819d605550
+{ALN_CENTER}Recorde da Torre de Batalha
+
+[58] dbd5259e6a
+{ALN_CENTER}Vitórias seguidas: Múltipla
+
+[59] 819d605550
+{ALN_CENTER}Recorde da Torre de Batalha
+
+[60] 5e28f6b44a
+{ALN_CENTER}Vitórias seguidas: Múltipla em conexão
+
+[61] 819d605550
+{ALN_CENTER}Recorde da Torre de Batalha
+
+[62] 36d23e1868
+{ALN_CENTER}Vitórias seguidas: Wi-Fi
+
+[63] 819d605550
+{ALN_CENTER}Recorde da Torre de Batalha
+
+[64] 1780949733
+{ALN_CENTER}Média de vitórias seguidas
+
+[65] e44e2c5200
+{ALN_CENTER}Recorde de Pokémon
+
+[66] 32ba433b8a
+{ALN_CENTER}Pokémon derrotados
+
+[67] e44e2c5200
+{ALN_CENTER}Recorde de Pokémon
+
+[68] 56b3c30d1a
+{ALN_CENTER}Pokémon capturados com Poké Bolas
+
+[69] e44e2c5200
+{ALN_CENTER}Recorde de Pokémon
+
+[70] ed3af321d8
+{ALN_CENTER}Pokémon nascidos de Ovos
+
+[71] e44e2c5200
+{ALN_CENTER}Recorde de Pokémon
+
+[72] 1b2e9469dc
+{ALN_CENTER}Pokémon pescados

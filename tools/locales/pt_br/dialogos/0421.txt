@@ -1,0 +1,21 @@
+# Quadro de recordes (Torre de Batalha e Pokémon).
+#! nomes tela=214
+[40] ~{ALN_CENTER}APAGAR RECORDE
+[41] ~{ALN_CENTER}VOLTAR
+[44] ~Vitórias: {V53, 0, 0}
+[45] ~Vitórias: {V50, 0, 0}
+[48] ~Escolha o recorde que quer apagar//e aperte o Botão A ou X.
+[49] ~Apagar o recorde de {V3, 0, 0}?//Tem certeza?
+[52] ~Não dá para apagar o seu recorde.
+[53,55,57,59,61,63] ~{ALN_CENTER}Recorde da Torre de Batalha
+[54] ~{ALN_CENTER}Vitórias seguidas: Individual
+[56] ~{ALN_CENTER}Vitórias seguidas: Dupla
+[58] ~{ALN_CENTER}Vitórias seguidas: Múltipla
+[60] ~{ALN_CENTER}Vitórias seguidas: Múltipla em conexão
+[62] ~{ALN_CENTER}Vitórias seguidas: Wi-Fi
+[64] ~{ALN_CENTER}Média de vitórias seguidas
+[65,67,69,71] ~{ALN_CENTER}Recorde de Pokémon
+[66] ~{ALN_CENTER}Pokémon derrotados
+[68] ~{ALN_CENTER}Pokémon capturados com Poké Bolas
+[70] ~{ALN_CENTER}Pokémon nascidos de Ovos
+[72] ~{ALN_CENTER}Pokémon pescados

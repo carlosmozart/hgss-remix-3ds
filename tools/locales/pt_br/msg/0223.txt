@@ -1242,7 +1242,7 @@ um {COLOR 255}Estojo de Moda{COLOR 0}
 uma {COLOR 255}Bolsa de Selos{COLOR 0}
 
 [437] 54bbcff40c
-um {COLOR 255}Bloco de Amigos{COLOR 0}
+um {COLOR 255}Pal Pad{COLOR 0}
 
 [438] 1ea9932c0f
 uma {COLOR 255}Chave da Usina{COLOR 0}

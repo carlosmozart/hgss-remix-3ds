@@ -1241,7 +1241,7 @@ Estojos de Moda
 Bolsas de Selos
 
 [437] 6671c092ec
-Blocos de Amigos
+Pal Pads
 
 [438] f4131c89cb
 Chaves da Usina

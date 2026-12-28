@@ -65,7 +65,7 @@ Não foi possível se conectar à\nNintendo Wi-Fi Connection porque os\nDados de
 Atualizar os Dados de Usuário da\nNintendo Wi-Fi Connection salvos no\ncartão do jogo?\nSe atualizar, você vai perder todos\nos dados que usava para se conectar\nà Nintendo Wi-Fi Connection.
 
 [22] a792502826 dialogo=0 largura=200
-Conectar-se à Nintendo Wi-Fi\nConnection para atualizar os Dados\nde Usuário?\n\nAtenção:\nTodos os amigos registrados no Bloco\nde Amigos vão ser apagados.
+Conectar-se à Nintendo Wi-Fi\nConnection para atualizar os Dados\nde Usuário?\n\nAtenção:\nTodos os amigos registrados no Pal\nPad vão ser apagados.
 
 [23] df1ae2068a
 Conectando à Nintendo Wi-Fi\nConnection… Aguarde…

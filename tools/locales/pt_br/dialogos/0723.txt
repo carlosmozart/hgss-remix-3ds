@@ -1,0 +1,903 @@
+# Treinadores da Torre de Batalha em conexão com um Diamond ou Pearl (começo, vitória e derrota).
+#! nomes dialogo
+[0] Lá vou eu!
+[1] Isso aí!
+[2] Blé!
+[3] Ei! Está começando agora? Pode vir!
+[4] É, eu sabia. Você só está começando.
+[5] Blé! Perdi para quem só está começando!
+[6] Vou te contar, bermuda é o máximo! Confortável e fácil de vestir!
+[7] Bermuda é a melhor coisa que existe!
+[8] Nunca vou parar de usar bermuda. Por ninguém!
+[9] Tenho uma regra: só uso minissaia!
+[10] Minissaia é o máximo!
+[11] E qual é a sua regra?
+[12] Adoro a minha minissaia!
+[13] Você cochilou no ponto!
+[14] A minissaia deixa as pernas mais compridas! Isso é bom?
+[15] Estou à procura de Acessórios lindinhos.
+[16] Se achar algum Acessório bonito, me avise!
+[17] Queria tanto me enfeitar!
+[18] Quero testar uma coisa que aprendi na escola particular.
+[19] Isso! Funcionou direitinho!
+[20] Hum... Tem alguma coisa errada aqui.
+[21] Ahn... Uoar!
+[22] Batalha é questão de embalo e força de vontade.
+[23] Está bem, só força de vontade não basta.
+[24] Estudo todo dia porque quero trabalhar no mundo inteiro.
+[25] O meu sonho é do tamanho do mundo!
+[26] Preciso estudar mais sobre batalhas Pokémon.
+[27] Quando crescer, vou ser professora Pokémon!
+[28] Rã-ham! Você ainda tem muito que aprender!
+[29] Rã-ham! Parece que ainda tenho muito que aprender!
+[30] Quando o assunto é Pokémon, eu simplesmente não perco!
+[31] É a vitória do conhecimento!
+[32] Vou revisar a matéria! E a próxima lição vai ser a minha vingança!
+[33] Ah, sua equipe parece fraca. Acho que ganho esta.
+[34] Eu disse que ganhava!
+[35] Ai, essa doeu.
+[36] Tudo bem, tudo bem. Não precisa dizer nada.
+[37] Tudo bem, tudo bem. Sei que você deu o melhor de si.
+[38] Tudo bem, tudo bem... Não precisa dizer nada...
+[39] Eu sou rico!
+[40] Mas é claro. Eu sou rico.
+[41] O que houve? Eu sou rico, não sou?
+[42] Hum. Então você manda bem, é?
+[43] Hum. Você não é grande coisa. Hum?
+[44] Hum. Você manda bem mesmo. Hum.
+[45] Ah, sim. Vou atacar agora.
+[46] Consegui!
+[47] Ah, que decepção.
+[48] Finda está a sua aventura. Aproxime-se e leve uma sova!
+[49] Era favas contadas.
+[50] Oh, quão irritante! Em verdade, eu lhe agradeço.
+[51] Que tédio...
+[52] Mas que tédio...
+[53] Foi um bom jeito de perder tempo.
+[54] Hã? Cadê todo mundo?
+[55] Ei, pessoal! Onde vocês estão?!
+[56] Vim acampar, mas acho que me perdi dos meus amigos...
+[57] Ah! Você também não tem um Pokétch?
+[58] Fiquei brincando com o meu Pokétch e venci mesmo assim!
+[59] Fiquei brincando com o meu Pokétch e perdi...
+[60] Os meus Pokémon treinaram nas florestas.
+[61] É a força das florestas.
+[62] Vou voltar para a floresta.
+[63] Vou batalhar como se fosse um piquenique!
+[64] Lalalá!
+[65] Fingir que é um piquenique não vai me fazer vencer.
+[66] Oh-lá-lá! Aí vamos nós!
+[67] Oh-lá-lá! Que alegria, venci!
+[68] Oh-lá-lá! Nem a derrota me desanima!
+[69] Vou mostrar o que as batalhas têm de divertido.
+[70] Batalhar comigo foi divertido, não foi?
+[71] Puxa, que inspiração! Você é demais!
+[72] E-eu sei nadar, viu? Não preciso da minha boia!
+[73] É... É verdade!
+[74] Não... Não é mentira!
+[75] Gosto mais de rio do que de mar. E você?
+[76] A água do rio é fria, mas é uma delícia.
+[77] Não gosto do mar porque a água salgada arde nos olhos!
+[78] Vai, vai, vai! Vai, meu Pokémon!
+[79] É assim que se faz! Muito bem, meu Pokémon!
+[80] Boa tentativa! Muito bem, meu Pokémon!
+[81] A areia da praia está pelando! Só consigo dizer “ai, ai, ai”!
+[82] Eu adoro o mar!
+[83] Ai, ai, ai!
+[84] Splish, splash!
+[85] Tchibum! Tchibum!
+[86] Plaft, ploft!
+[87] Sou uma menina apaixonada pela boia! Muito prazer!
+[88] Obrigada! Sou uma menina apaixonada pela boia!
+[89] Tchau! Sou uma menina apaixonada pela boia!
+[90] É isso aí! Estou sentindo! Entrei na sua sintonia!
+[91] Tchã-rã!
+[92] Tch! A derrota tirou o meu ritmo!
+[93] Rock? Jazz? Techno? Qualquer um serve de trilha sonora!
+[94] Uhuuuuul!
+[95] É, pois é... Você me deu vontade de cantar um blues...
+[96] Vamos começar o ensaio!
+[97] Dá para ver que lhe falta ensaio.
+[98] O meu sonho de uma turnê mundial... Parece tão distante...
+[99] Ah, olá... Ora, que cachecol chique!
+[100] Onde você comprou esse cachecol?
+[101] Ah, você! Além do estilo, ainda manda bem com Pokémon! Que injustiça!
+[102] Obrigada pelo apoio!
+[103] Ué? Você não é do meu fã-clube?
+[104] Que jeito horrível de tratar uma Estrela...
+[105] Lá, lalá, lá.
+[106] Lá, lalalá. Lalalá, lá.
+[107] Tchauzinho, lalá!
+[108] Vamos ver quem ama mais os Pokémon, você ou eu.
+[109] Fuhaha! Parece que o meu amor pelos Pokémon venceu o seu!
+[110] Grr... O seu amor pelos Pokémon é mais forte que o meu?
+[111] Olhe, os meus Pokémon são fortes de verdade.
+[112] É melhor não me subestimar.
+[113] Você tem uma força e tanto.
+[114] Certo, mostre o seu Pokémon favorito. Vamos, sem timidez.
+[115] Entendi... É fofo, mas meio fraquinho.
+[116] Entendi! É fofo e, mesmo assim, forte.
+[117] Os meus Pokémon são fofos, mas não são muito fortes!
+[118] Ué? Vencemos? Sério?
+[119] Tudo bem. Gosto dos meus Pokémon, e é isso que importa.
+[120] Tenho mimado demais a minha turma. Será que eles dão conta?
+[121] Oba, eles conseguiram! Sabia que podia contar com a minha turma!
+[122] Mimar demais os Pokémon não é bom...
+[123] Quer entrar para o nosso Fã-Clube Pokémon?
+[124] Quem entra tem um monte de coisas divertidas para fazer!
+[125] Venha! Seja Pokéfã como eu!
+[126] Posso anotar o seu pedido?
+[127] Ah, boa escolha. Uma derrota saindo.
+[128] Ah, excelente escolha. Uma vitória saindo.
+[129] O que eu queria mesmo era ser cozinheiro.
+[130] Mas olhe, até que gosto deste emprego.
+[131] Só acho difícil falar com desconhecidos.
+[132] Nas batalhas e nos pedidos, rapidez é tudo!
+[133] Vapt-vupt! Derrota servida!
+[134] Comida é como batalha: tem que servir quente!
+[135] O meu trabalho é servir os outros. Mas aqui não vou servir ninguém.
+[136] Mufufu.
+[137] Por que não me serviu? Assim você não faz amizades!
+[138] Não é uma graça? O meu uniforme.
+[139] É o meu favorito!
+[140] Você estragou o meu uniforme!
+[141] Você manda bem, não é?
+[142] Ops. Fiquei um pouco decepcionada.
+[143] Eu sabia que você tinha força.
+[144] Eu capturo e crio Pokémon de todo tipo.
+[145] Viu? Criei todos muito bem.
+[146] Preciso criar melhor os meus Pokémon!
+[147] Vou pegar você com a minha rede!
+[148] Está no papo!
+[149] Ei! Não fuja!
+[150] Onde será que tem um HERACROSS gigante?
+[151] Quero um HERACROSS enorme. Tipo, tamanho família!
+[152] Se eu tivesse um HERACROSS gigante...
+[153] Prepare-se para perder!
+[154] O inimigo é meu!
+[155] Estou em pedaços...
+[156] Contemple a minha terrível técnica ninja!
+[157] Haha! Você viu!
+[158] Você não caiu na minha conversa de ninja de mentira!
+[159] Vou ser um ninja de verdade quando crescer!
+[160] Excelente! Excelente!
+[161] Mas o que um ninja de verdade faz?
+[162] Será que vou atormentar você?
+[163] Eba! Eba!
+[164] Não! Não me atormente!
+[165] Foi a minha mamãe que fez esta roupa.
+[166] Não é uma gracinha?
+[167] A minha mamãe costura muito bem.
+[168] Vamos dar o nosso melhor, pessoal!
+[169] Obrigada, pessoal!
+[170] Buááááá!
+[171] É, vamos batalhar, mas sem exagero, viu?
+[172] Ei, calma, calma. O melhor é ser natural, sacou?
+[173] Você precisa relaxar mais um pouco.
+[174] Peixe, peixe, peixe, é comigo mesmo! Vou pescar tudo!
+[175] Kahahah! Estou em grande forma!
+[176] Ah, não! Deixei escapar!
+[177] Explorar ruínas não é só diversão!
+[178] Pelo seu nível, acho que você não daria para Maníaco da Ruína.
+[179] Nas ruínas, há perigo em todo canto!
+[180] Estes companheiros viajaram o mundo comigo!
+[181] O que me diz? Bem fortes, não são?
+[182] Talvez seja hora de pegar a estrada de novo...
+[183] Ei, você! Olhe só isto! O meu Pokémon raro!
+[184] E não é só raro. Os meus Pokémon também são fortes!
+[185] Aiaiai! Ei! Espere! Não! Pare! Não encoste!
+[186] Tenha calma. Vou mostrar a minha coleção particular!
+[187] Viu, viu? Não foram incríveis? São o máximo dos máximos!
+[188] Ai, ai, ai... Os meus... Os meus Pokémon...
+[189] Olhe! A minha sombrinha favorita! Ah, e os meus lindos Pokémon!
+[190] Não são todos uma graça?
+[191] Só estou mostrando! Não vou dar nenhum!
+[192] Você já viu um arco-íris?
+[193] Já imaginou o que existe além do arco-íris?
+[194] Quando vejo um arco-íris, sinto que vem coisa boa por aí.
+[195] Se você fosse o tempo, como estaria agora?
+[196] Neste momento, estou ensolarada, sem uma nuvem no céu!
+[197] Estou cheia de neblina...
+[198] Não gosto nada de Treinadores fracos!
+[199] Você não inspira muita confiança...
+[200] Um Treinador Pokémon tem que ser forte e cheio de vida!
+[201] Ultimamente, ando com muitas preocupações...
+[202] Vencer faz as minhas preocupações parecerem bobagem!
+[203] Você só me deu mais uma preocupação...
+[204] Pode doer um pouquinho, mas é rápido. Não se mexa!
+[205] Pronto! Acabou!
+[206] Ai, não! Isso dói!
+[207] Snif... Snif, snif...
+[208] Snif, snif... Fung... Acho que estou resfriada...
+[209] Snif... Snif, snif... O meu nariz está entupindo...
+[210] Snif...
+[211] Que aroma será este?
+[212] Você está de perfume? Até que o cheiro é bom!
+[213] Você vai perder, mas vai curtir um aroma gostoso!
+[214] Kyahaha! Quem mandou se encantar com o meu aroma?
+[215] Aaargh! Que raiva!
+[216] Que a minha guitarra uive! Ouçam o meu grito!
+[217] Yeah!
+[218] Aaaaaah!
+[219] Você devia pôr o que sente na música, com sinceridade.
+[220] O que sinto agora? É puro rock!
+[221] O que sinto agora é meio folk.
+[222] Escute bem! O lema número um dos Ornitólogos!
+[223] Na vitória, voe bem alto!
+[224] Na derrota, descanse as asas!
+[225] Vamos dar o nosso melhor, você e eu!
+[226] É, nós dois demos o nosso melhor!
+[227] Muito bem!
+[228] Voe, voe, voe! Vamos dominar esta batalha!
+[229] Zuuum!
+[230] Vamos cair!
+[231] Sou o Marinheiro dos Marinheiros! Nasci em alto-mar!
+[232] As ondas me ninaram! O mar foi a minha mãe!
+[233] Urp... Uégh... Em terra, eu enjoo porque nada balança...
+[234] Eu amo mesmo o mar...
+[235] Ah... Estou ouvindo... O barulho das ondas...
+[236] Quero ser um grande homem. Grande como o mar.
+[237] Iarrú!
+[238] Vamos! Grite você também!
+[239] Cof! Cof, cof! Engasguei de tanto gritar!
+[240] Você devia seguir o estilo de vida dos Montanhistas!
+[241] Está vendo? Você adorou o meu estilo de vida, não é?
+[242] Ora, vamos! Você devia admirar a vida que eu levo!
+[243] Os meus Pokémon e eu somos Estrelas!
+[244] Podem falar o que quiserem! Somos Estrelas!
+[245] Na popularidade, nós ganhamos de você...
+[246] Olhe para mim! Todos os olhos em mim!
+[247] Ah... É para isto que eu vivo...
+[248] Virei Estrela porque queria que todos me vissem!
+[249] Gosto demais de batalhar... Podem me demitir de Estrela...
+[250] Batalhar é divertido demais!
+[251] Não consigo evitar. Ninguém me segura longe das batalhas.
+[252] Corro uma maratona toda manhã! É ótimo!
+[253] Com este corpo sarado, é fácil vencer!
+[254] Perdi! Mas ainda corro belas maratonas!
+[255] Vou correr sem sair do lugar enquanto batalho. Faz bem à saúde.
+[256] Viva a boa saúde!
+[257] Ai! O meu tornozelo! Torci o tornozelo!
+[258] Saia da frente! Tenho entregas a fazer!
+[259] O quê? Quer que eu entregue você em algum lugar também?
+[260] Tanta entrega, todo dia... Estou com dor até no último músculo!
+[261] Fui eu que ergui os prédios desta região.
+[262] E aí, o que achou? Bacana, hein?
+[263] O meu sonho é fazer um prédio mais alto que uma montanha!
+[264] Está sentindo? É o cheiro de feno grudado no meu corpo.
+[265] Opa!
+[266] Este é o doce cheiro de feno que os Pokémon com certeza adoram.
+[267] Pode vir com tudo! O meu peito largo aguenta!
+[268] O quê? É só isso? Pode vir com mais força!
+[269] Ui... Ai... Doeu... Parece que quebrou o meu peito...
+[270] Já não sou mais jovem. Não posso me esforçar demais.
+[271] O que me falta em juventude, me sobra em experiência.
+[272] Ah, é bom ser jovem. Você tem um brilho especial.
+[273] Ei! Você aí! Você e eu, vamos batalhar!
+[274] Já era!
+[275] Inacreditável!
+[276] Estes aqui são os meus Pokémon. Criei com a mãe e o pai.
+[277] São fortes que só, não são?
+[278] Eita! Perdemos essa!
+[279] Vou dar tudo de mim. Trate de acompanhar!
+[280] Ufa! Demos tudo de nós!
+[281] É! A gente se esforçou, viu?
+[282] Atenção, pessoal! Sorriam!
+[283] Sorriso grande! Vamos!
+[284] Que belo sorriso! A sua pose de vitória também rende uma ótima foto!
+[285] Zoom em você!
+[286] Foco perfeito!
+[287] Afastando, escurecendo...
+[288] Esta câmera é bem pesada, na verdade.
+[289] O meu ombro vive duro que nem pedra... A câmera me deixou mais forte.
+[290] Uf... Estou meio zonzo...
+[291] Olá! Batalhe comigo, por favor!
+[292] Obrigada pela ajuda!
+[293] Agradeço pela lição!
+[294] Faço qualquer coisa por uma boa reportagem!
+[295] Nas batalhas, eu também não desisto!
+[296] Pare! Por favor, pare! Vai quebrar o meu microfone!
+[297] A pergunta é: qual é a sua opinião sobre mim?
+[298] “Que Treinadora forte!” É isso que está pensando?
+[299] Estou ao vivo, fazendo uma reportagem sobre mim mesma!
+[300] Vamos! Vamos correr! Juntos!
+[301] Goooooooool!
+[302] Espere! Não me deixe para trás!
+[303] Troca de marcha! Vamos atacar a toda a velocidade!
+[304] Vruuuum!
+[305] Cabum!
+[306] Consegue acompanhar os meus Pokémon a toda?
+[307] Muita lerdeza!
+[308] Vou entrar numa zona além da velocidade!
+[309] Prefiro pedalar com calma a ir a toda a velocidade.
+[310] Vamos com calma.
+[311] Você devia levar as coisas com mais calma...
+[312] Só sei lutar com força total, mesmo contra gente mais jovem!
+[313] É com força total que eu venço!
+[314] Por favor! Deixe-me ser seu discípulo a partir de agora!
+[315] A alma arde, os punhos são de aço e o suor cai em cascata!
+[316] Hrrumf!
+[317] Eu suei mais. Isso faz de mim o vencedor!
+[318] Em guarda!
+[319] Ainda aguento mais.
+[320] Urgh... Não se esqueça disto!
+[321] Ei! Venha!
+[322] Boa luta!
+[323] Nada mal, você.
+[324] A maior das minhas técnicas! Sinta toda a força dela!
+[325] Eu sou o maior! Gwahahaha!
+[326] Caí derrotado? Gw-gwaaah!
+[327] Oi! Criança! Uma batalha, por favor!
+[328] Criança! Agradeço de coração!
+[329] Criança! Isso me deixou muito chateado!
+[330] Eu, ahn... Na verdade, nunca aprendi caratê.
+[331] Está brincando?! Eu tenho talento natural?!
+[332] Ser Faixa-preta é legal, né? Então só me visto como um.
+[333] Faz cinco anos que vim para as montanhas. Meu cabelo está um matagal!
+[334] Eu tomo banho todo dia! Que ousadia!
+[335] Mais cinco anos...?
+[336] Eu vi você rindo do meu tanquinho?
+[337] Você não aprecia a beleza dos músculos!
+[338] Os músculos são a maior das belezas!
+[339] No amor e nas batalhas, nunca provei a derrota!
+[340] Viu? Vencemos de novo!
+[341] Perdi, e daí? Nem ligo! Tenho um encontro daqui a pouco, nem ligo!
+[342] É agora! Avancem! Todos ao ataque!
+[343] O inimigo caiu! A vitória é nossa!
+[344] Recuar! Toquem a retirada!
+[345] A minha carreira de Treinador tem 75 anos. Acha que pode vencer?
+[346] Um brinde à minha história!
+[347] A minha história de glórias...
+[348] Está na hora. Tudo pronto?
+[349] Ah, foi uma batalha soberba.
+[350] Tiro o chapéu para você.
+[351] Ora... Que gracinha de criança...
+[352] Ficou triste? Que gracinha...
+[353] Entendi... Você é mais do que uma simples gracinha.
+[354] Iááá!
+[355] Um grito empolgante, não acha? Para mim, é revigorante.
+[356] Uf... Uf... Ai, ai... Estou exausta.
+[357] Ser rica não me livra das preocupações...
+[358] Claro que ter dinheiro é bem melhor que ser pobre, mas...
+[359] Festas luxuosas dia após dia... Cansa um pouco, devo dizer.
+[360] Conheça a derrota... Aprenda o que é batalhar...
+[361] Vejo a sua força crescer cada vez mais...
+[362] Aos derrotados, só resta sair de fininho...
+[363] Olhe nos meus olhos!
+[364] Você caiu no meu feitiço!
+[365] O meu poder de sugestão não enfeitiçou você!
+[366] ...
+[367] ...Consegui.
+[368] Concentrei a mente em silêncio...
+[369] Os meus poderes! Não há truque nenhum!
+[370] Este é o poder psíquico!
+[371] Não há truque mesmo...
+[372] Tome tudo isto!
+[373] Ahaha!
+[374] Gah!
+[375] Feche os olhos e conte... Devagar... Mais devagar...
+[376] Era a contagem regressiva para a minha vitória!
+[377] Tch... Achei que faria você dormir.
+[378] Eu vivo entre os Pokémon.
+[379] Nunca fui muito de batalhar, mas...
+[380] É que não sou muito de batalhar.
+[381] ...São Pokémon que criei com o meu pai...
+[382] ...Pai, está vendo? Eu consegui...
+[383] Pai, não dá... Preciso criá-los mais um pouco...
+[384] Criar Pokémon exige muito esforço sincero!
+[385] Yahaha! Cuidei desses Pokémon com as minhas próprias mãos!
+[386] Uaah! Olhe o que você fez com os meus Pokémon!
+[387] Quer dar uma olhada nos Pokémon que criei?
+[388] E aí? São fofos, não são?
+[389] Dê um desconto para uma garota!
+[390] A minha especialidade é criar Pokémon fofos!
+[391] Fofos, mas fortes! Certo?
+[392] Ah, mas eles são tão fofos!
+[393] Muito prazer! Quem me subestima se dá mal!
+[394] Eu avisei!
+[395] Acho que subestimei você...
+[396] Hum-hum... Devo dizer que gosto do seu olhar.
+[397] Mesmo na derrota, os seus olhos continuam límpidos. São joias!
+[398] Os seus olhos brilham mais que qualquer pedra preciosa lá de casa!
+[399] Na sua idade, eu era bem destemido, devo dizer.
+[400] Você me lembra a minha juventude aventureira.
+[401] Ouso dizer que você também tem muita coragem!
+[402] Se quer correr para a mamãe, a hora é agora!
+[403] Geheheh!
+[404] Buá! Quero a minha mamãe!
+[405] Batalhas não levam a nada! Pegue a minha mão! O que vale é o amor!
+[406] Eu não queria batalhar... Mas pegue a minha mão! O que vale é o amor!
+[407] Batalhar é inútil! Pegue a minha mão! O que vale é o amor!
+[408] Deixei os óculos caírem. Não enxergo direito.
+[409] Acho que venci. Não enxergo o bastante para saber.
+[410] Acho que perdi. Não enxergo o bastante para saber.
+[411] Devagar e sempre. Tudo começa pelas coisas pequenas.
+[412] Foi devagar e sempre que eu venci!
+[413] Mas eu fui devagar e sempre...
+[414] Hehehehe...
+[415] Gehahahaha!
+[416] Buá, buá, buá...
+[417] Venham todos ver o meu espetaculoso show de Pokémon!
+[418] Não foi divertido?
+[419] Nrrgh... Não achei graça.
+[420] Vou treinar com você.
+[421] Mostre garra! De pé!
+[422] Ótimo! Está bom assim!
+[423] Para que complicar? Se é divertido, para que perguntar?
+[424] Viu? Venço mesmo assim. Não vejo problema!
+[425] Perdi, e daí? Se é divertido, está valendo!
+[426] Espero muito de você... Não me decepcione!
+[427] Esperei demais...
+[428] Você tem qualidades.
+[429] O meu papai e a minha mamãe também são ótimos Treinadores.
+[430] Está no sangue!
+[431] Papai, mamãe! Me desculpem!
+[432] Em qualquer batalha, eu dou tudo de mim.
+[433] Era inevitável!
+[434] Eu me rendo!
+[435] É agora! A maior batalha da minha vida! Não posso perder!
+[436] Uhul, é isso aí!
+[437] Assim eu volto a ser só uma Garota...
+[438] O amor pela natureza e pelos Pokémon fez de mim um Guarda!
+[439] Também adoro batalhar!
+[440] Ah... Ainda adoro batalhar também.
+[441] Oi! Já pensou em seguir a carreira de Guarda Pokémon?
+[442] Bom, com o seu nível, talvez não consiga.
+[443] É, você leva jeito. Ser Guarda é muito divertido!
+[444] Ganhando ou perdendo, cada batalha só acontece uma vez!
+[445] Você se arrepende de algo?
+[446] Não me arrependo de nada!
+[447] Jurei proteger a natureza e os Pokémon que vivem nela.
+[448] É uma vida difícil, mas todo dia tem algo bom.
+[449] É uma carreira que vale a pena. O que você acha?
+[450] Os meus queridos Pokémon vão dar uma surra em você!
+[451] E então? Gostou da surra?
+[452] Puxa, que força a sua! Fiquei meio atordoada!
+[453] Nem dormi para bolar esta estratégia nova!
+[454] A minha estratégia deu certo!
+[455] Ah, mas... Eu precisava mesmo dormir hoje...
+[456] O lema dos Domadores de Dragões! Número um!
+[457] Na vitória, ruja! Ruja com o seu dragão!
+[458] Até na derrota, ruja! Ruja com o seu dragão!
+[459] Poderoso! Como um dragão!
+[460] Forte, eu sou!
+[461] ...Urf... Eu queria ser forte...
+[462] Veja! Sinta! O poder supremo... Provavelmente!
+[463] Não existe derrota para mim, o supremo... Provavelmente!
+[464] O título de provável supremo! Eu o entrego a você!
+[465] Uau! Pokémon raros!
+[466] Hihihi... É nisso que dá baixar a guarda.
+[467] Tch. Não consegui enganar você.
+[468] Não suporto o frio, mas mando muito bem.
+[469] B-brrr... Ua-uahaha. Venci, venci!
+[470] B-brrr... Urr... Estou ficando com sono...
+[471] Os meus melhores Pokémon vão entrar em ação!
+[472] Que surpresa! Nada mal!
+[473] Gosto do bom senso que você mostra!
+[474] A neve é maravilhosa! Tudo fica branco.
+[475] A neve é tão romântica!
+[476] Está ficando tudo branco...
+[477] Este casaco não é uma graça? Só que ele me atrapalha um pouco.
+[478] É bem quentinho.
+[479] Parece que fui soterrada pela neve...
+[480] Sou eu! O número um de todos os garotos de bermuda!
+[481] Viu? Ser o número um é isso!
+[482] Droga... Eu sou o número um...
+[483] Sou eu! O único, o verdadeiro entre os garotos de bermuda!
+[484] Viu? Ser o único é isso!
+[485] Ack... Eu sou o único...
+[486] Ahn... Muito prazer.
+[487] Ai, ai... Vencemos? Ahn? D-desculpe.
+[488] É, ahn... O-obrigada...
+[489] Lá vou eu!
+[490] Bravo!
+[491] Aiê!
+[492] Aprenda você também!
+[493] A dura realidade das batalhas!
+[494] A alegria da vitória!
+[495] Permita que eu estude você.
+[496] Você não me ensinou nada de novo.
+[497] Agora entendi. Naquela hora, eu devia ter usado aquele golpe.
+[498] O meu professor me deu dicas de batalha.
+[499] O meu professor tinha razão! Foi fácil demais!
+[500] Ah, o meu professor errou! Nada funcionou!
+[501] Por que estamos batalhando? Não entendo.
+[502] Por quê? Eu não entendo.
+[503] Por que você venceu? E o que acontece agora?
+[504] No fim das contas, Pokémon é só mais uma marca. Já sabe quem vence, né?
+[505] Um resultado inevitável não me interessa.
+[506] Mas como... Os meus... Os Pokémon que eu criei...
+[507] Não há nada que eu não possa comprar. O dinheiro compra batalhas!
+[508] Não há nada que o dinheiro não compre.
+[509] Dou a minha mesada se você me deixar vencer.
+[510] Sabe, não levo muito jeito para essa vida de dama...
+[511] Gahahahah!
+[512] Que canalhice! Agora fiquei furiosa!
+[513] Vou acabar com você num piscar de olhos!
+[514] Num piscar de olhos, acabou!
+[515] Num piscar de olhos, vou me retirar!
+[516] Croc-croc... Croc-croc...
+[517] Adoro estes Biscoitos de Lava crocantes...
+[518] No que estou pisando? Em Poké Bolas quebradas?
+[519] O caminho do Caça-insetos! Seja testemunha!
+[520] Este é o caminho do Caça-insetos!
+[521] Vivam os Caça-insetos!
+[522] Admire as técnicas secretas dos antigos!
+[523] Viu? O que achou? Ficou de queixo caído?
+[524] É a minha deixa para sumir numa nuvem de fumaça.
+[525] Estou vendo!
+[526] Não pense mal de mim...
+[527] Gyoeeeh!
+[528] Pikaaa!
+[529] Pikapikaaah!
+[530] Pi pika...
+[531] Uma batalha? Nunca vou perder para você!
+[532] Uhul! Oba! Venci, venci!
+[533] Urk... Perdemos...
+[534] Ser fofa é o meu trabalho!
+[535] Só de ser fofa, já ganho dinheiro!
+[536] Ugagaah! Que roubo descarado!
+[537] Pode apertar a minha mão! Vai ser uma grande honra para você!
+[538] Se você vencesse, eu até daria um autógrafo!
+[539] Os meus empresários vão reclamar disto!
+[540] Corra! Não pense! Corra!
+[541] Mais rápido! Mais! Mais! Mais rápido!
+[542] Corra! Continue correndo por mim!
+[543] E aí? Prazer.
+[544] Beleza. Foi bom ver você.
+[545] Beleza. Valeu pela visita.
+[546] Os meus colegas me chamam de imperador da pesca!
+[547] Hoje fisguei mais um dos grandes!
+[548] Por que imperador da pesca? É uma antiga lenda chinesa...
+[549] Quando se é bom como eu, dá para vencer até dormindo.
+[550] Zzz... Zzz...
+[551] Rooonc...
+[552] Eu e a minha mãe viajamos à procura de tesouros perdidos.
+[553] No resto do tempo, a gente pesca e cuida da plantação todo santo dia.
+[554] Que correria essa sua vida.
+[555] Vencer! É o que vou fazer hoje de novo! E amanhã também!
+[556] Nahaha! Nahaha! Não vou perder nunca na vida!
+[557] Nãããão! Sem essa! Eu não perdi!
+[558] Permita que eu avalie o seu talento para colecionar.
+[559] Ainda falta algo. Recomendo que continue tentando.
+[560] Que bela coleção. Posso aliviar você desse peso todo.
+[561] Ali! Ali! E ali!
+[562] Sim, senhor!
+[563] Uouououou!
+[564] Quero que você ouça! Um grito do coração!
+[565] Eu amo música!
+[566] Quero ouvir um pedido de bis!
+[567] Batalha? Estou dentro.
+[568] Uau. Muito bom.
+[569] Valeu mesmo.
+[570] Vuush!
+[571] Flap! Flap!
+[572] Vou depenar você por isso!
+[573] Claro, vamos brigar!
+[574] Vamos batalhar de novo!
+[575] Até que você não vai mal!
+[576] Olhar as ondas do mar quebrando... traz lembranças.
+[577] Uoaaaaaar! Papai!
+[578] Uoaaaar! Mamãe!
+[579] Venha! Pode vir com tudo! Eu aguento!
+[580] E aí, o que achou? Fui grande demais para você?
+[581] Bom trabalho! Você superou o meu tamanho!
+[582] Ei! Espere! Espere um pouco! Ainda não me concentrei!
+[583] Hã? Já acabou? O quê? Eu venci, é isso?
+[584] Hã? Quê? Já acabou? O quê? Eu perdi, é isso?
+[585] A minha bebida favorita é Leite Moomoo. Tem aí?
+[586] Wahaha! Venci! Vamos comemorar com Leite Moomoo!
+[587] Gwaah! Leite Moomoo! Tragam Leite Moomoo!
+[588] É a polícia! Mãos ao alto!
+[589] Dominado!
+[590] Policial ferido!
+[591] Não sou Policial de verdade. Eu coleciono uniformes.
+[592] Um uniforme cairia bem em você. Procure um de que goste.
+[593] Devo dizer que batalhar é uma maravilha.
+[594] Quem sabe o que o amanhã reserva?
+[595] Um dia se perde, no outro se ganha. A vida é assim.
+[596] Amanhã posso vencer. É nisso que acredito.
+[597] Vou dar tudo de mim nesta partida!
+[598] É isso! Iarrú!
+[599] Acabou!
+[600] O incansável Escoteiro resiste!
+[601] Se quiser, pode entrar para o meu fã-clube.
+[602] Queria eu entrar para o seu fã-clube.
+[603] Acho que não tenho chance de vencer, mas tudo bem, vou batalhar.
+[604] Uau, eu não esperava vencer.
+[605] Eu sabia que ia perder. Me desculpe por isto.
+[606] Acho que você se interessou muito por mim, não foi?
+[607] Você perdeu porque prestou atenção demais em mim.
+[608] Por que venceu? Achei que você gostasse de mim.
+[609] Ganhando ou perdendo, nada de guardar rancor.
+[610] Eba, eba, eba! Conseguimos!
+[611] Ah, você! Nunca se esqueça disto!
+[612] Pokémon também é coisa de adulto... Vou mostrar...
+[613] O que achou? Tenho a alma de um velho cantor de blues?
+[614] Dói fundo, mas o destino do homem é aguentar a dor...
+[615] Isto aqui não é bem uma guitarra.
+[616] Bip, bup, bzzt...
+[617] Isto aqui é um teclado sintetizador.
+[618] No trabalho, às vezes viro Nadadora ou Modelo.
+[619] Uma Estrela pode virar qualquer pessoa!
+[620] Mas, no fundo... ainda sou uma Garota de minissaia!
+[621] Vamos nos divertir. Detesto tudo que tem a ver com dor!
+[622] Oba! Foi divertido!
+[623] Aiê! Cuidado! Você brinca bruto demais!
+[624] Vou acabar com isto! Com o meu Pokémon favorito!
+[625] O amor que tenho pelos meus Pokémon é completo e forte...
+[626] Por quê? Por quê?! Por que eu perdi?!
+[627] Viver com Pokémon... Todo dia é o melhor dia.
+[628] Ehehe... Pokémon são demais...
+[629] Perder não é problema. Ainda tenho os meus Pokémon...
+[630] Tenho os meus Pokémon. Não preciso de mais nada.
+[631] Com os meus Pokémon, sou feliz todos os dias.
+[632] Com você não é assim? Não é?
+[633] Nem parece, mas, no meu tempo, eu era muito festeira.
+[634] Bom, eu ainda tenho o meu charme, viu?
+[635] Que saudade daquele tempo...
+[636] Deem o seu melhor! Meus filhos amados!
+[637] Wahaha! Muito bem! A mamãe está orgulhosa!
+[638] Os meus Pokémon são a minha família amada.
+[639] Menino? Menina? Tanto faz. Vamos lá!
+[640] Menino? Menina? Tanto faz, mas foi mal.
+[641] Menino? Menina? Tanto faz, mas você tem força!
+[642] A sua cavalgada termina aqui.
+[643] Eu disse que acabava aqui.
+[644] Foi demais para mim!
+[645] Vamos atrás da vitória! Ei, ô, vamos nessa!
+[646] Eba! Vruvruum!
+[647] Ah, perdemos... Snif...
+[648] Quero apresentar os meus queridos parceiros!
+[649] O que achou deles? Dos meus queridos parceiros.
+[650] Ai, ai, ai... Os meus parceiros...
+[651] Batalhar não é só vencer ou perder.
+[652] Bom, claro, fico feliz quando venço.
+[653] O importante é o esforço que se faz.
+[654] Não é bom ser dura demais... Mas mimar também não dá...
+[655] Ser Criadora Pokémon é um desafio profundo e complexo.
+[656] O equilíbrio é a chave para criar bons Pokémon.
+[657] Vou conferir como os seus Pokémon cresceram.
+[658] Não basta! O seu jeito de treinar deixa a desejar.
+[659] Impressionante! Você criou os seus Pokémon com muito cuidado.
+[660] Vou vencer. Não é mentira.
+[661] Viu?
+[662] Hã!
+[663] Fuaah! Fuaah! Acha que pode me vencer?
+[664] Fuaah! Fuaah! Venci!
+[665] Fuaah!
+[666] Agora peguei você. Desista.
+[667] Você não foi mal. Vamos nos ver de novo.
+[668] Como pode...?
+[669] Ei, ei! Vamos nos divertir!
+[670] Obrigada! Vamos jogar de novo!
+[671] Valeu! Jogue comigo de novo!
+[672] Você não leva jeito nenhum. É melhor eu ensinar.
+[673] Não, não, assim não dá. De pé. Nunca desista!
+[674] Você tem talento. E se esforçou muito. Excelente!
+[675] Vou aumentar a potência ao máximo! Até o onze!
+[676] Ah, é! Estou eletrizado!
+[677] Aiê! Levei um choque!
+[678] Certo, pode vir!
+[679] Hah! Muito fraco! Continue tentando!
+[680] Hoh! Que força a sua! Quero revanche!
+[681] Comigo, tem que ser a sério!
+[682] Ué? É só isso?
+[683] É... Notável...
+[684] Ahaha! Que azar o seu! Quem vai lutar com você sou eu!
+[685] Ahaha!
+[686] Aha... Ahaha...
+[687] Bateu o nervosismo? Deixe com o cara aqui!
+[688] Foi uma boa batalha. Espero ver você de novo.
+[689] Ufa... O cara aqui não esperava perder.
+[690] O poder da natureza! Vou mostrar para você!
+[691] Este é o poder da natureza!
+[692] Proteja o meio ambiente...
+[693] Uma batalha comigo? Não sei do que você está falando.
+[694] Viu? Eu sabia que ia dar nisso.
+[695] Buu! Buu! Isto não está certo!
+[696] Fuhahaha! O seu próximo desafio sou eu!
+[697] Fuhahaha! Acreditou mesmo que poderia me derrotar?
+[698] Fuhahaha! Vamos nos ver de novo!
+[699] Lá vão eles! Enfrente a minha equipe de Pokémon bem treinados!
+[700] Bravo! Eu sabia que os meus Pokémon conseguiriam!
+[701] Ah, não! Que horror! O que você fez com os meus Pokémon?!
+[702] Batalha é coisa séria! Nem um segundo de distração!
+[703] Nunca baixe a guarda!
+[704] Parece que me distraí...
+[705] Ei!
+[706] Eeei!
+[707] Ei...
+[708] Eu sou forte, só isso.
+[709] Venci, só isso.
+[710] Perdi, só isso.
+[711] Xáá!
+[712] Huooh!
+[713] Rauáá!
+[714] Estou aqui há anos, mas nunca me canso disto.
+[715] Talvez não pareça, mas ainda sou criança. Estou na mesma série que você.
+[716] Quero continuar batalhando até de cabelos brancos.
+[717] Vou deixar uma coisa bem clara... Você não é capaz de me vencer.
+[718] Eu não disse? Você não tem a menor chance de me vencer.
+[719] Como pode...? Só aquela menina da boia tinha me vencido...
+[720] Ora, ora, uma simples criança.
+[721] As crianças de hoje... Tão descuidadas.
+[722] As crianças de hoje... Tão cheias de energia.
+[723] Quero que os meus filhos sejam Treinadores fortes e distintos.
+[724] Não seria bom se os meus filhos só chegassem ao seu nível...
+[725] Seria bom se eles tivessem o seu talento...
+[726] Contemple! O poder mistificopsíquico!
+[727] Está vendo? O poder mistificopsíquico!
+[728] Não, mas... O poder mistificopsíquico...
+[729] A minha família vai divertir você!
+[730] Parem, minha família! Já chega!
+[731] Minha família amada...
+[732] Gira, gira, gira...
+[733] Ficou com tontura?
+[734] Uuurgh... A minha cabeça está rodando...
+[735] O meu irmão mais velho falou! Nos olhos! Mire nos olhos!
+[736] Eba! Consegui! O plano do meu irmão deu certo!
+[737] O meu irmão mandou baixar a precisão do inimigo!
+[738] Opa! Você parece forte. Isto vai ser divertido!
+[739] Eu bem que achei! Você é forte!
+[740] É, você é forte mesmo. Continue assim!
+[741] Ah, boas-vindas! Hoje quem atende sou eu!
+[742] Quer fechar a conta?
+[743] Muito obrigado!
+[744] Olá. O que vai querer?
+[745] Muitíssimo obrigada!
+[746] Até mais ver!
+[747] Adoro quem é uma graça assim! Vou servir muito bem!
+[748] E então, gostou do meu atendimento?
+[749] Ah, mas... Ainda não terminei de servir você.
+[750] Encarando...
+[751] Tem uma coisa no seu nariz.
+[752] Você tem estilo mesmo. Não deu para não encarar.
+[753] Esperei muito por alguém como você.
+[754] É, você é forte como pensei. Até me deu trabalho!
+[755] Eu sabia! Você é forte!
+[756] E agora, como devo conduzir este ataque?
+[757] Ora, ora, você precisa se esforçar mais do que isso.
+[758] Ah, já acabou e está tudo bem? Certo, fica para a próxima.
+[759] Os meus Pokémon têm um sabor diferente do comum.
+[760] Notou a diferença? A minha equipe é encorpada.
+[761] Notou a diferença? A minha equipe é seca e refrescante.
+[762] E aí? Você parece forte, hein!
+[763] Esta empolgação está borbulhando dentro de mim!
+[764] Ui... Você é demais para mim.
+[765] Vruuuum! Veja, vou acelerar com tudo!
+[766] Vruvruuuum! Ainda estou longe do limite!
+[767] Vrrr... Vrruuu... Fiquei sem gasolina...
+[768] Trim, trim!
+[769] Screeeetch!
+[770] Tum!
+[771] O meu sonho é pedalar com o meu namorado.
+[772] Mas nada de levar alguém na garupa!
+[773] Queria tanto ter um namorado!
+[774] Qual é o seu motivo? O que trouxe você aqui?
+[775] Você perdeu. E agora, o que vai fazer?
+[776] Toque outra vez.
+[777] Vamos manter esta partida seca.
+[778] Admiro a sua técnica.
+[779] Continuo humilde...
+[780] É sério? Uma batalha? E contra mim?
+[781] Hihihi! Você nem devia ter tentado!
+[782] Uau em dobro!
+[783] Vou dançar, cantar e prender a sua atenção!
+[784] Uhul, meu bem!
+[785] Lá se foi o plano de prender a sua atenção. Você acabou comigo!
+[786] Preparar, já!
+[787] O primeiro a cruzar a linha de chegada!
+[788] Aaah! Espere por mim!
+[789] Você sabe me dizer por que estou aqui?
+[790] Quer dizer, quem é você?
+[791] Por que estou batalhando aqui?
+[792] A minha técnica com a vara de pescar é a melhor de Sinnoh. Veja só!
+[793] Viu? Aposto que se surpreendeu!
+[794] A minha técnica com a vara não tem nada a ver com batalhas...
+[795] Os dois amores da minha vida são pescar e batalhar.
+[796] É uma maravilha fisgar um peixão ou vencer uma grande batalha.
+[797] Nasci para pescar e batalhar!
+[798] Eu vim aqui de navio. Navio grande.
+[799] Sinnoh, eu gosto. Lugar muito bonito.
+[800] Você quer ir mar? Meu navio, a gente vê coisas maravilhosas.
+[801] Hã? Vou lutar com você? Isto me deixa meio nervoso...
+[802] Que surpresa... Não achei que fosse vencer.
+[803] Viu, eu falei... Eu achava que você era forte.
+[804] Hahah! Olá!
+[805] Hahah! Continue assim!
+[806] Obrigado pelo seu tempo!
+[807] Vamos ter espírito esportivo! Sorriso grande!
+[808] Ahaha! Ahaha! Vamos, ria você também!
+[809] Fico alegre até na derrota! Ahaha! Ahaha!
+[810] Ânimo.
+[811] Nada mal.
+[812] Você é forte.
+[813] A melhor parte de batalhar? O golpe final!
+[814] Tome! Este é o meu golpe final!
+[815] Uf... Senti os seus últimos golpes...
+[816] Ei, que estilo o seu!
+[817] Ei, você tentou, né?
+[818] Ei, até que você é forte.
+[819] Escute! Este é o meu coral. Eu e os meus Pokémon!
+[820] Chubi-dubi-duá!
+[821] Ei, espere! Ainda não acabamos de cantar!
+[822] Peguei dicas com amigos da internet para criar a minha tropa.
+[823] Tenho que agradecer aos amigos da internet. Só não sei quem são.
+[824] Que droga! Os amigos da internet me deixaram na mão!
+[825] Me dá um minuto? Estou tentando escrever um e-mail.
+[826] Preciso ir logo para casa ver o meu e-mail.
+[827] O que você pensa que está fazendo? Quero ir embora logo.
+[828] Pai... Mãe... Por favor, olhem por mim...
+[829] Pai... Mãe... Vocês estavam vendo...?
+[830] Pai... Mãe... Por favor, me perdoem...
+[831] Olhe, não posso dizer que gosto muito de batalhar.
+[832] Venci, mas... Ainda estou tremendo...
+[833] Grr... Dá vontade de chorar de raiva...
+[834] É o poder da ciência!
+[835] Viu? Ficou de queixo caído? Este é o poder da ciência!
+[836] É inconcebível... Como o poder da ciência foi derrotado?
+[837] Avancem, meus Pokémon! Mostrem o fruto das nossas experiências!
+[838] Sim, meus Pokémon provaram a minha teoria! Vou virar professor!
+[839] Que tipo de experiência? Isso é confidencial.
+[840] Vou voltar à infância para esta batalha.
+[841] Gugu dadá.
+[842] Dadá...
+[843] Fuahahaha! Você chegou longe!
+[844] Fuahahahaha!
+[845] Fuahahaha! Que sorte a sua ter esses amigos!
+[846] Vou transformar você em sucata.
+[847] Vou reciclar você.
+[848] Pense na ecologia. Pense verde.
+[849] Mas claro! Boa ideia! Temos que fazer isso!
+[850] Pá! Tudo pronto!
+[851] Batalhar no trabalho... É um bom jeito de fazer uma pausa.
+[852] Vou tentar dar o meu melhor! Por favor, me dê esta chance!
+[853] Consegui! Alcancei o meu objetivo!
+[854] Dei o melhor de mim! Obrigado pelo incentivo!
+[855] A batalha é... uma carta de amor escrita na areia.
+[856,857] Entendeu o que estou tentando dizer? Acho que não.
+[858] Olá, você aí! É, você! Espere aí. Eu disse para esperar!
+[859] Certo, isto não é hora de criança na rua. Já para casa, e rápido.
+[860] Não se mexe assim com um policial.
+[861] Ronc... Zzz...
+[862] CLEFAIRY... Nham... Espere por mim... Ronc...
+[863] Nham... Ehehe... Rooonc...
+[864] Vamos manter a elegância!
+[865] Hum, sim!
+[866] Você também leva muito jeito!
+[867] Batalha não é coisa que se calcule.
+[868] O que eu disse? Quem vence, vence.
+[869] O que eu disse, hein? Quem perde, perde.
+[870] Muita coisa na vida não sai como a gente quer.
+[871] Oba! Saiu como eu queria!
+[872] Viu...?
+[873] Não adianta correr nem se esconder!
+[874] Já se sabia como ia terminar!
+[875] Adeus!
+[876] Espero Treinadores fortes aqui, faça chuva ou faça sol.
+[877] Por causa disso, fiquei muito forte...
+[878] Será que não vem alguém forte... Não, esqueça. Que venha alguém bonito...
+[879] Isto é para me proteger do sol.
+[880] Sou forte nas batalhas, mas não aguento o sol...
+[881] Não quero queimar a minha pele.
+[882] Ora... Esses Pokémon são raros...
+[883] Esses eu nunca peguei... Os seus Pokémon são diferentes mesmo.
+[884] Ah, você é gente? Você não é um Pokémon?
+[885] Vamos?
+[886] Legal.
+[887] Tchau.
+[888] Me vencer? Tente de novo daqui a dez anos!
+[889] Que falta de garra!
+[890] Que força! Você me inspira!
+[891] Cheiros doces me dão tanto sono...
+[892] ...Uaah... Ué? Já acabou?
+[893] ...Uaah... Ah, é mesmo? Perdi?
+[894] Será que aguenta? O meu talento é ultraestelar.
+[895] Não fique mal! O meu talento é ultraestelar!
+[896] Você é uma estrela milagrosa!
+[897] Só vivo para batalhar. Só a vitória me dá esperança.
+[898] ...Naturalmente.
+[899] Quem é você...?
+[916,919] Que batalha magnífica! Venha nos visitar de novo!
+[917,920] Perder para alguém tão extraordinário como você... Isso eu aceito.

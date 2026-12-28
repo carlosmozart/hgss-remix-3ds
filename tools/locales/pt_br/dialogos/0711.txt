@@ -7,7 +7,7 @@
 [5] Você está por perto e, mesmo assim, me liga?|Sou tão “deslumbrante” que você precisa manter distância?
 [6] Outro dia, eu via o meu {V0, 10, 0} comer umas Frutas. Ele parecia gostar tanto que resolvi provar.|Não sei se a gente devia comer aquilo, mas estava uma delícia!|Muito bem! Juízo!
 [7] Ultimamente, tenho topado com {V0, 11, 0} selvagens com frequência. É fácil dar conta deles.|Muito bem! Juízo!
-[8] Ah, é, outro dia eu batalhava com um {V0, 11, 0}... Ele fugiu quando me distraí com uma Beldade que passava.|Aprenda com o meu erro: preste sempre atenção no que está fazendo!|Muito bem! Juízo!
+[8] Ah, é, outro dia eu batalhava com um {V0, 11, 0}... Ele fugiu quando me distraí com uma Modelo que passava.|Aprenda com o meu erro: preste sempre atenção no que está fazendo!|Muito bem! Juízo!
 [9] Vamos lá, vamos batalhar agora mesmo!|Estou na {V4, 3, 0}. Se tiver disposição, apareça!
 [10] Alô! Você não esqueceu a nossa batalha, esqueceu?|{V4, 3, 0}! Estou esperando!
 [11] Por que será que eu gosto tanto de montanhas...|Não seria errado dizer que também gosto dos Pokémon que vivem nelas.|Mas aposto que o principal motivo é que simplesmente gosto de montanhas.|Não faço ideia do que passa na cabeça de um Nadador♂...

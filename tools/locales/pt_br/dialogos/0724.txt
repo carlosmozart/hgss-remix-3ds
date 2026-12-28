@@ -99,14 +99,14 @@
 [96] Isto que eu tenho aqui não é um violão. É tradicional e japonês.
 [97] Tem só três cordas. Sabe dizer o que é?
 [98] O meu instrumento se chama shamisen.
-[99] Nós, Ídolos adolescentes, temos um código secreto bem rigoroso.
-[100] Por exemplo, se uma Ídolo vence, tem que gritar e pular.
-[101] Se uma Ídolo perde, nunca pode mostrar raiva. É proibidíssimo.
+[99] Nós, Estrelas adolescentes, temos um código secreto bem rigoroso.
+[100] Por exemplo, se uma Estrela vence, tem que gritar e pular.
+[101] Se uma Estrela perde, nunca pode mostrar raiva. É proibidíssimo.
 [102] Dance o monstro do Ataque Meteoro! É o meu bordão!
 [103] O meu Ataque Meteoro vai direto ao seu coração!
-[104] Toda Ídolo precisa de um bordão, ainda mais logo depois da estreia.
+[104] Toda Estrela precisa de um bordão, ainda mais logo depois da estreia.
 [105] Que sorte enorme a sua, ter a chance de batalhar comigo.
-[106] Batalhar com uma Ídolo como eu já é sorte demais. Não percebe?
+[106] Batalhar com uma Estrela como eu já é sorte demais. Não percebe?
 [107] Hã? Hã? Por que você venceu? Você sabe que quem vence sou eu!
 [108] Creque... Craque... Heheheh. Deixe eu me alongar para esta.
 [109] Rá! Fraco, até para uma piada!
@@ -249,7 +249,7 @@
 [246] Eu mesma me fiz famosa. Algum problema com isso?
 [247] Famosa é famosa, mesmo que seja só na minha cabeça.
 [248] Quero ser o centro das atenções, eu e só eu.
-[249] Vou me aposentar em breve... Nunca me admiraram como Ídolo.
+[249] Vou me aposentar em breve... Nunca me admiraram como Estrela.
 [250] Vou brilhar como estrela das batalhas Pokémon!
 [251] Eu queria terminar a carreira vencendo esta batalha...
 [252] Acho que treinar Pokémon se parece muito com uma maratona. Concorda?
@@ -294,9 +294,9 @@
 [291] Vou trazer ao vivo a cobertura da batalha que vem aí!
 [292] A nossa corajosa e linda Repórter venceu! Viva eu!
 [293] A nossa corajosa e linda Repórter foi derrotada. Tenha pena de mim!
-[294] Odeio admitir, mas eu também queria ser uma Ídolo.
-[295] Eu não queria perder para uma Ídolo. Isso me fez treinar.
-[296] Que golpe... Eu me esforço muito mais do que qualquer Ídolo...
+[294] Odeio admitir, mas eu também queria ser uma Estrela.
+[295] Eu não queria perder para uma Estrela. Isso me fez treinar.
+[296] Que golpe... Eu me esforço muito mais do que qualquer Estrela...
 [297] Este microfone fez de mim uma estrela. Ele é tudo para mim.
 [298] Nem para batalhar eu largo este microfone.
 [299] ...Tum. Bzzzzt...
@@ -531,7 +531,7 @@
 [528] Uma vez vi uma moça usando a mesma roupa que eu.
 [529] Ela disse: “Você entende mesmo de moda”.
 [530] Ela disse: “Isso só pode ser brincadeira, né?”.
-[531] Acredita que dentro desta fantasia há uma Beldade adulta?
+[531] Acredita que dentro desta fantasia há uma Modelo adulta?
 [532] O meu sonho é viver como Pokémon um dia. Virar um Pokémon!
 [533] Sou adulta, mas quero ser um Pokémon. Isso é estranho?
 [534] Estou no auge da fama, então a minha agenda está lotada!
@@ -618,8 +618,8 @@
 [615] Número um do mundo, este é o meu sonho. Bem, para começar.
 [616] “Número um do mundo” soa muito bem, não acha?
 [617] Só não decidi em que devo ser o número um do mundo.
-[618] Não sou uma Ídolo qualquer! Sou atriz! Não se esqueça disso!
-[619] A minha carreira não tem nada a ver com a de uma Ídolo!
+[618] Não sou uma Estrela qualquer! Sou atriz! Não se esqueça disso!
+[619] A minha carreira não tem nada a ver com a de uma Estrela!
 [620] Sou atriz... Soa tão deliciosamente bem...
 [621] Não vamos ficar muito tempo aqui, então vamos nos divertir!
 [622] Obrigada! Foi tããão divertido! Tomara que a gente repita!
@@ -783,7 +783,7 @@
 [780] Hoje tenho uma surpresa especial para todos os meus fãs!
 [781] Obrigada! Adoro o apoio de vocês!
 [782] Você é mesmo meu fã?
-[783] Cansei de ser Ídolo. Quero voltar para o interior...
+[783] Cansei de ser Estrela. Quero voltar para o interior...
 [784] Não posso parar agora! As crianças sonham em ser como eu!
 [785] Que saudade de ouvir a voz da minha mãe...
 [786] Não existe outro igual a mim. É isso que estou dizendo.
@@ -898,7 +898,7 @@
 [895] Danço com paixão e precisão. Como poderia haver um ponto fraco?
 [896] Você está estragando o meu ritmo! A minha coreografia já era!
 [897] Estou sempre pronta para o público. Venha no seu ritmo.
-[898] É por isso que me consideram a Ídolo perfeita.
+[898] É por isso que me consideram a Estrela perfeita.
 [899] Eu não sabia como é ruim perder. É a primeira vez.
 [916,919] Ah, que maravilha! Foi fantástico! Volte sempre!
 [917,920] Não me importo de perder para um Treinador espetacular!

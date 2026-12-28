@@ -30,3 +30,9 @@ As fotos escolhidas trocaram de lugar.
 
 [9] 6cf2bd2a76
 Quer mesmo apagar esta foto?
+
+[10] eca9fd4943 dialogo=0
+Foto de {STRVAR_1 3, 0, 0}\nLugar: {STRVAR_1 4, 1, 0}\nCom: {STRVAR_1 1, 2, 0}\n{STRVAR_1 51, 5, 0}/{STRVAR_1 51, 4, 0}/{STRVAR_1 53, 3, 0}
+
+[11] 09a6552882 dialogo=0
+Foto de {STRVAR_1 3, 0, 0}\nLugar: {STRVAR_1 4, 1, 0}\nCom: {STRVAR_1 1, 2, 0} e amigos\n{STRVAR_1 51, 5, 0}/{STRVAR_1 51, 4, 0}/{STRVAR_1 53, 3, 0}

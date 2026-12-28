@@ -8,10 +8,10 @@ Oh, olá! Por aqui, por favor!\r
 Olá. É um prazer conhecer você.\rEu me chamo Teala e sou a guia do Clube\nWi-Fi Pokémon.\rPrimeiro, preciso lhe dar isto.\r
 
 [2] 3425c14508
-Este é o seu Bloco de Amigos. Nele você\npode registrar os seus amigos.\rDepois, você pode se conectar com eles\npela Nintendo Wi-Fi Connection para\ftrocar Pokémon, batalhar e muito mais.\rQuer saber mais?{YESNO 0}
+Este é o seu Pal Pad. Nele você pode\nregistrar os seus amigos.\rDepois, você pode se conectar com eles\npela Nintendo Wi-Fi Connection para\ftrocar Pokémon, batalhar e muito mais.\rQuer saber mais?{YESNO 0}
 
 [3] 58ce3bc8d6
-No segundo andar de um Centro\nPokémon, você encontra pessoas para\ftrocas e batalhas no Coliseu.\rVocê pode registrar essas pessoas\ncomo amigos no seu Bloco de Amigos.\rTambém dá para registrar os amigos\ndigitando os Códigos de Amigo deles\fno Bloco.\rQuer que eu repita?{YESNO 0}
+No segundo andar de um Centro\nPokémon, você encontra pessoas para\ftrocas e batalhas no Coliseu.\rVocê pode registrar essas pessoas\ncomo amigos no seu Pal Pad.\rTambém dá para registrar os amigos\ndigitando os Códigos de Amigo deles no\fPal Pad.\rQuer que eu repita?{YESNO 0}
 
 [4] c65cbe4a19
 Espero que você goste de usar a\nNintendo WFC!
@@ -20,7 +20,7 @@ Espero que você goste de usar a\nNintendo WFC!
 Boas-vindas ao Clube Wi-Fi do\nCentro Pokémon!\rPosso ajudar em alguma coisa?{YESNO 0}
 
 [6] c8dfc7aac2
-Vou explicar como funciona o Clube\nWi-Fi Pokémon.\rNo balcão do meio, você pode usar a\nNintendo Wi-Fi Connection.\rPela Nintendo WFC, você pode\ntrocar e batalhar com os amigos\fregistrados no seu Bloco de Amigos.{YESNO 0}
+Vou explicar como funciona o Clube\nWi-Fi Pokémon.\rNo balcão do meio, você pode usar a\nNintendo Wi-Fi Connection.\rPela Nintendo WFC, você pode\ntrocar e batalhar com os amigos\fregistrados no seu Pal Pad.{YESNO 0}
 
 [7] 4bac140faa
 Boas-vindas ao Clube Wi-Fi Pokémon!\rQuer usar a Nintendo\nWi-Fi Connection?{YESNO 0}
@@ -35,13 +35,13 @@ Quer iniciar a Nintendo WFC?{YESNO 0}
 Por aqui, por favor.\r
 
 [11] 93f4bb264d
-…Oh?\rSinto muito, mas não há nenhum amigo no\nseu Bloco de Amigos.\rSem amigos no Bloco, não dá para usar o\nClube Wi-Fi.\rQuer pelo menos receber o seu\nCódigo de Amigo?{YESNO 0}
+…Oh?\rSinto muito, mas não há nenhum amigo no\nseu Pal Pad.\rSem amigos no Pal Pad, não dá para usar\no Clube Wi-Fi.\rQuer pelo menos receber o seu\nCódigo de Amigo?{YESNO 0}
 
 [12] b7d607e129
-…Oh?\rSinto muito, mas não há nenhum amigo no\nseu Bloco de Amigos.\rSem amigos no Bloco, não dá para usar o\nClube Wi-Fi.\rRegistre amigos no seu Bloco de Amigos\ne volte.
+…Oh?\rSinto muito, mas não há nenhum amigo no\nseu Pal Pad.\rSem amigos no Pal Pad, não dá para usar\no Clube Wi-Fi.\rRegistre amigos no seu Pal Pad e volte.
 
 [13] f0b58284a9
-Em qualquer Clube Wi-Fi, você pode\njogar pela Nintendo Wi-Fi Connection.\rCom ela, você troca e batalha com\nos amigos registrados no seu Bloco\fde Amigos.\rHá dois tipos de batalha: Individual\nou Dupla.\rEm cada uma, você escolhe um de três\nlimites de nível: Livre, Nível 50 ou\fNível 100.\rNo Nível 50 e no Nível 100, todos os\nPokémon ficam nesse nível durante\fa batalha.\rConectar à Nintendo WFC?{YESNO 0}
+Em qualquer Clube Wi-Fi, você pode\njogar pela Nintendo Wi-Fi Connection.\rCom ela, você troca e batalha com os\namigos registrados no seu Pal Pad.\rHá dois tipos de batalha: Individual\nou Dupla.\rEm cada uma, você escolhe um de três\nlimites de nível: Livre, Nível 50 ou\fNível 100.\rNo Nível 50 e no Nível 100, todos os\nPokémon ficam nesse nível durante\fa batalha.\rConectar à Nintendo WFC?{YESNO 0}
 
 [14] 6c90e23fcd largura=64
 CLUBE WI-FI

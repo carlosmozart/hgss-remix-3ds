@@ -1,6 +1,6 @@
-# Bloco de Amigos.
+# Pal Pad.
 #! nomes dialogo
-[0] ~36:AMIGOS
+[0] ~40:PAL PAD
 [1] ~108:VER LISTA DE AMIGOS
 [2] ~115:REGISTRAR CÓD. AMIGO
 [3,50] ~112:CÓDIGO DE {V3, 0, 0}
@@ -49,7 +49,7 @@
 [59] Esse Código de Amigo já foi registrado antes.
 [60] Código de Amigo de {V3, 0, 0}://{V53, 1, 0} {V53, 2, 0} {V53, 3, 0}
 [61] ~79:VER CÓD. AMIGO
-[62] Registrar {V3, 0, 0} no seu Bloco de Amigos?
+[62] Registrar {V3, 0, 0} no seu Pal Pad?
 [63] A sua lista de amigos está cheia. Quer apagar alguém?
 [64] Desistir de registrar//{V3, 0, 0}?
 [65] Apagar os dados de {V3, 0, 0} da sua lista de amigos?

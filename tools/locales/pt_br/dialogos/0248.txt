@@ -1,0 +1,26 @@
+# Vasos de Frutas.
+#! nomes dialogo tela=210
+[0] ~VOLTAR
+[1] ~SAIR
+[2] ~REGAR
+[3] ~PLANTAR
+[4] ~ADUBAR
+[5] ~COLHER
+[6] ~Toque em um dos//Vasos de Frutas.
+[7] ~Você não tem Frutas!
+[8] ~Você não tem adubo!
+[9] ~Use os botões para a esquerda e//para a direita ou toque para mover.
+[10] ~É uma terra fofa.
+[11] ~{V8, 2, 0} na terra!
+[12] ~A Fruta {V8, 0, 0} foi plantada!
+[13] ~A Fruta {V8, 0, 0} brotou.
+[14] ~A planta da Fruta {V8, 0, 0}//está crescendo.
+[15] ~A planta da Fruta {V8, 0, 0}//está em flor!
+[16] ~Frutas {V8, 0, 0}: {V51, 1, 0}!
+[17] ~{V8, 2, 0} foi espalhado//na terra.
+[18] ~A Fruta {V8, 0, 0} foi plantada//na terra fofa.
+[19] ~Pronto! Que beleza!
+[20] ~Frutas {V8, 0, 0} colhidas!//Quantidade: {V51, 1, 0}
+[21] ~Você guardou as Frutas {V8, 0, 0}!//A terra está fofa de novo.
+[22] ~A Bolsa está cheia. As Frutas//{V8, 0, 0} ficaram no vaso.
+[28] ~NENHUMA

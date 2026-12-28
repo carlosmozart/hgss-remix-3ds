@@ -47,7 +47,7 @@ Sala de Biscoito
 Fundo do Mar
 
 [15] 64c6ff868b
-Subterrâneo
+Subsolo
 
 [16] b3d97fd6de
 Céu

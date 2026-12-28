@@ -1,0 +1,389 @@
+# Classe de treinador com artigo (“um Jovem”), usada na escolha da aparência na Sala União.
+#! nomes tela=160
+
+[0] 83a376b42a
+um Treinador ₧₦
+
+[1] 83a376b42a
+um Treinador ₧₦
+
+[2] b3cad693a0
+um Jovem
+
+[3] cbdb1f5fab
+uma Garota
+
+[4] 12f65d3db6
+um Escoteiro
+
+[5] 7aca6e3e43
+uma Piqueniqueira
+
+[6] 02b7086588
+um Caça-insetos
+
+[7] 72cefd3f03
+uma Senhorita Aroma
+
+[8] 089d233752
+as Gêmeas
+
+[9] 0d7033fc2a
+um Montanhista
+
+[10] de449a339c
+uma Lutadora
+
+[11] b962b41959
+um Pescador
+
+[12] dc5f5bdccf
+um Ciclista
+
+[13] dc5f5bdccf
+uma Ciclista
+
+[14] fc642abffd
+um Faixa-preta
+
+[15] 4c602d1359
+uma Artista
+
+[16] 1d65b902f5
+um Criador ₧₦
+
+[17] 1d65b902f5
+uma Criadora ₧₦
+
+[18] 356165329a
+uma Vaqueira
+
+[19] 651e55e8aa
+um Corredor
+
+[20] 6dab41e3cd
+um Pokéfã
+
+[21] 6dab41e3cd
+uma Pokéfã
+
+[22] 24e922e8c8
+uma Poké Criança
+
+[23] acdbee1628
+um Rival
+
+[24] d34abb94ed
+um Treinador Ás
+
+[25] d34abb94ed
+uma Treinadora Ás
+
+[26] 581365703a
+uma Garçonete
+
+[27] 8b2ed9fd06
+um Veterano
+
+[28] a7ae302924
+um Menino Ninja
+
+[29] 8abee4f72f
+um Domador de Dragões
+
+[30] 2305cc824d
+um Ornitólogo
+
+[31] f914b32564
+um Malabarista
+
+[32] 875bd1a393
+um Riquinho
+
+[33] 18f209930a
+uma Dama
+
+[34] bdf09f584b
+um Cavalheiro
+
+[35] ce22b0a72b
+uma Socialite
+
+[36] 4a3349d736
+uma Modelo
+
+[37] 61be69e6c3
+um Colecionador
+
+[38] 7d87132f78
+um Policial
+
+[39] 583d09b07b
+um Guarda ₧₦
+
+[40] 583d09b07b
+uma Guarda ₧₦
+
+[41] c6bc00ecec
+um Cientista
+
+[42] 63a2e2e74c
+um Nadador♂
+
+[43] d2ec80e8d8
+uma Nadadora♀
+
+[44] 85c0b71a3c
+um Nadador Mirim
+
+[45] 85c0b71a3c
+uma Nadadora Mirim
+
+[46] c415ec5b0d
+um Marinheiro
+
+[47] 8906073122
+uma Moça de Quimono
+
+[48] f77056d47f
+um Maníaco da Ruína
+
+[49] 228ccfab60
+um Paranormal
+
+[50] 228ccfab60
+uma Paranormal
+
+[51] 3d0d570280
+um Detetive
+
+[52] 2923a186f5
+um Guitarrista
+
+[53] d34abb94ed
+um Treinador Ás
+
+[54] d34abb94ed
+uma Treinadora Ás
+
+[55] 4a793eb058
+um membro da Equipe Rocket
+
+[56] be2c8dc060
+uma Esquiadora
+
+[57] 55e447eaf7
+um Valentão
+
+[58] ff9d963ece
+um Palhaço
+
+[59] 59c21e37db
+um Operário
+
+[60] 5c45ad22ce
+um Estudante
+
+[61] 5c45ad22ce
+uma Estudante
+
+[62] 4a793eb058
+um membro da Equipe Rocket
+
+[63] 63641a2e36
+um Ladrão
+
+[64] 7640e534cc
+um Cospe-fogo
+
+[65] 779c67d676
+um Motoqueiro
+
+[66] 07a59b7d59
+um Líder
+
+[67] 07a59b7d59
+um Líder
+
+[68] 66a4b2a9ce
+um Pokémaníaco
+
+[69] 2305cc824d
+um Ornitólogo
+
+[70] 07a59b7d59
+um Líder
+
+[71] b65a0da047
+um Rancheiro
+
+[72] 07a59b7d59
+um Líder
+
+[73] 07a59b7d59
+um Líder
+
+[74] 07a59b7d59
+um Líder
+
+[75] 07a59b7d59
+um Líder
+
+[76] 07a59b7d59
+um Líder
+
+[77] a1b475e7ee
+uma Professora
+
+[78] cace3704c9
+um Supernerd
+
+[79] 05a425180b
+um Sábio
+
+[80] 237ab3d6ec
+uma Dama de Sombrinha
+
+[81] a71f02b539
+um Garçom
+
+[82] 40c8c6b93f
+uma Médium
+
+[83] 38139c10d9
+um Cinegrafista
+
+[84] e68f42e559
+uma Repórter
+
+[85] 019b4092d4
+uma Estrela
+
+[86] 0fb590c0b6
+um Campeão
+
+[87] 625f49f818
+um membro da Elite dos Quatro
+
+[88] 625f49f818
+um membro da Elite dos Quatro
+
+[89] 625f49f818
+um membro da Elite dos Quatro
+
+[90] 83a376b42a
+um Treinador ₧₦
+
+[91] 83a376b42a
+um Treinador ₧₦
+
+[92] 83a376b42a
+um Treinador ₧₦
+
+[93] 83a376b42a
+um Treinador ₧₦
+
+[94] 83a376b42a
+um Treinador ₧₦
+
+[95] 83a376b42a
+um Treinador ₧₦
+
+[96] 83a376b42a
+um Treinador ₧₦
+
+[97] 2a8bcdb3f0
+um Magnata da Torre
+
+[98] 07a59b7d59
+um Líder
+
+[99] 41748b5668
+uma Dama do Palco
+
+[100] a2a94450cc
+um Chefe da Fábrica
+
+[101] 83fae7c274
+uma Deusa da Roleta
+
+[102] 4522a0b6f4
+um Mordomo do Castelo
+
+[103] 07a59b7d59
+um Líder
+
+[104] 07a59b7d59
+um Líder
+
+[105] 07a59b7d59
+um Líder
+
+[106] 07a59b7d59
+um Líder
+
+[107] 07a59b7d59
+um Líder
+
+[108] 07a59b7d59
+um Líder
+
+[109] 83a376b42a
+um Treinador ₧₦
+
+[110] 07a59b7d59
+um Líder
+
+[111] 964c7498f8
+um Ancião
+
+[112] 625f49f818
+um membro da Elite dos Quatro
+
+[113] c6bc00ecec
+um Cientista
+
+[114] 56173e712b
+uma Executiva
+
+[115] 525c127eb8
+um Snowboarder
+
+[116] 56173e712b
+um Executivo
+
+[117] 56173e712b
+um Executivo
+
+[118] 56173e712b
+um Executivo
+
+[119] 381c6a1db2
+um Passante
+
+[120] b9d6a4e45f
+um Homem Misterioso
+
+[121] f575b395c2
+uma Dupla
+
+[122] 83ae5a0f6a
+um Casal Jovem
+
+[123] 83a376b42a
+um Treinador ₧₦
+
+[124] d71f049be4
+um Chefe da Equipe Rocket
+
+[125] 83a376b42a
+um Treinador ₧₦
+
+[126] 83a376b42a
+um Treinador ₧₦
+
+[127] 83a376b42a
+um Treinador ₧₦
+
+[128] 83a376b42a
+um Treinador ₧₦

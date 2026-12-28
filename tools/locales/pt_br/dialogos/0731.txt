@@ -1,0 +1,131 @@
+# Classe de treinador com artigo (“um Jovem”), usada na escolha da aparência na Sala União.
+#! nomes tela=160
+[0] ~um Treinador ₧₦
+[1] ~um Treinador ₧₦
+[2] ~um Jovem
+[3] ~uma Garota
+[4] ~um Escoteiro
+[5] ~uma Piqueniqueira
+[6] ~um Caça-insetos
+[7] ~uma Senhorita Aroma
+[8] ~as Gêmeas
+[9] ~um Montanhista
+[10] ~uma Lutadora
+[11] ~um Pescador
+[12] ~um Ciclista
+[13] ~uma Ciclista
+[14] ~um Faixa-preta
+[15] ~uma Artista
+[16] ~um Criador ₧₦
+[17] ~uma Criadora ₧₦
+[18] ~uma Vaqueira
+[19] ~um Corredor
+[20] ~um Pokéfã
+[21] ~uma Pokéfã
+[22] ~uma Poké Criança
+[23] ~um Rival
+[24] ~um Treinador Ás
+[25] ~uma Treinadora Ás
+[26] ~uma Garçonete
+[27] ~um Veterano
+[28] ~um Menino Ninja
+[29] ~um Domador de Dragões
+[30] ~um Ornitólogo
+[31] ~um Malabarista
+[32] ~um Riquinho
+[33] ~uma Dama
+[34] ~um Cavalheiro
+[35] ~uma Socialite
+[36] ~uma Modelo
+[37] ~um Colecionador
+[38] ~um Policial
+[39] ~um Guarda ₧₦
+[40] ~uma Guarda ₧₦
+[41] ~um Cientista
+[42] ~um Nadador♂
+[43] ~uma Nadadora♀
+[44] ~um Nadador Mirim
+[45] ~uma Nadadora Mirim
+[46] ~um Marinheiro
+[47] ~uma Moça de Quimono
+[48] ~um Maníaco da Ruína
+[49] ~um Paranormal
+[50] ~uma Paranormal
+[51] ~um Detetive
+[52] ~um Guitarrista
+[53] ~um Treinador Ás
+[54] ~uma Treinadora Ás
+[55] ~um membro da Equipe Rocket
+[56] ~uma Esquiadora
+[57] ~um Valentão
+[58] ~um Palhaço
+[59] ~um Operário
+[60] ~um Estudante
+[61] ~uma Estudante
+[62] ~um membro da Equipe Rocket
+[63] ~um Ladrão
+[64] ~um Cospe-fogo
+[65] ~um Motoqueiro
+[66] ~um Líder
+[67] ~um Líder
+[68] ~um Pokémaníaco
+[69] ~um Ornitólogo
+[70] ~um Líder
+[71] ~um Rancheiro
+[72] ~um Líder
+[73] ~um Líder
+[74] ~um Líder
+[75] ~um Líder
+[76] ~um Líder
+[77] ~uma Professora
+[78] ~um Supernerd
+[79] ~um Sábio
+[80] ~uma Dama de Sombrinha
+[81] ~um Garçom
+[82] ~uma Médium
+[83] ~um Cinegrafista
+[84] ~uma Repórter
+[85] ~uma Estrela
+[86] ~um Campeão
+[87] ~um membro da Elite dos Quatro
+[88] ~um membro da Elite dos Quatro
+[89] ~um membro da Elite dos Quatro
+[90] ~um Treinador ₧₦
+[91] ~um Treinador ₧₦
+[92] ~um Treinador ₧₦
+[93] ~um Treinador ₧₦
+[94] ~um Treinador ₧₦
+[95] ~um Treinador ₧₦
+[96] ~um Treinador ₧₦
+[97] ~um Magnata da Torre
+[98] ~um Líder
+[99] ~uma Dama do Palco
+[100] ~um Chefe da Fábrica
+[101] ~uma Deusa da Roleta
+[102] ~um Mordomo do Castelo
+[103] ~um Líder
+[104] ~um Líder
+[105] ~um Líder
+[106] ~um Líder
+[107] ~um Líder
+[108] ~um Líder
+[109] ~um Treinador ₧₦
+[110] ~um Líder
+[111] ~um Ancião
+[112] ~um membro da Elite dos Quatro
+[113] ~um Cientista
+[114] ~uma Executiva
+[115] ~um Snowboarder
+[116] ~um Executivo
+[117] ~um Executivo
+[118] ~um Executivo
+[119] ~um Passante
+[120] ~um Homem Misterioso
+[121] ~uma Dupla
+[122] ~um Casal Jovem
+[123] ~um Treinador ₧₦
+[124] ~um Chefe da Equipe Rocket
+[125] ~um Treinador ₧₦
+[126] ~um Treinador ₧₦
+[127] ~um Treinador ₧₦
+[128] ~um Treinador ₧₦

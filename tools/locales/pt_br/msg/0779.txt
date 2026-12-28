@@ -1,8 +1,8 @@
-# Bloco de Amigos.
+# Pal Pad.
 #! nomes dialogo
 
-[0] 8aafb9bb45 largura=36
-AMIGOS
+[0] 8aafb9bb45 largura=40
+PAL PAD
 
 [1] dad43f1aa7 largura=108
 VER LISTA DE AMIGOS
@@ -182,7 +182,7 @@ Código de Amigo de {STRVAR_1 3, 0, 0}:\n{STRVAR_1 53, 1, 0} {STRVAR_1 53, 2, 0}
 VER CÓD. AMIGO
 
 [62] 0fed96c0e8
-Registrar {STRVAR_1 3, 0, 0} no seu Bloco\nde Amigos?
+Registrar {STRVAR_1 3, 0, 0} no seu Pal Pad?
 
 [63] 40fc8cd51f
 A sua lista de amigos está cheia. Quer\napagar alguém?

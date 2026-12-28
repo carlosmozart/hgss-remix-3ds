@@ -25,7 +25,7 @@ Outro dia, eu via o meu {STRVAR_1 0, 10, 0}\ncomer umas Frutas. Ele parecia gost
 Ultimamente, tenho topado com\n{STRVAR_1 0, 11, 0} selvagens com frequência. É\ffácil dar conta deles.\rMuito bem! Juízo!
 
 [8] 7b416c934d
-Ah, é, outro dia eu batalhava com um\n{STRVAR_1 0, 11, 0}… Ele fugiu quando me distraí\fcom uma Beldade que passava.\rAprenda com o meu erro: preste sempre\natenção no que está fazendo!\rMuito bem! Juízo!
+Ah, é, outro dia eu batalhava com um\n{STRVAR_1 0, 11, 0}… Ele fugiu quando me distraí\fcom uma Modelo que passava.\rAprenda com o meu erro: preste sempre\natenção no que está fazendo!\rMuito bem! Juízo!
 
 [9] 72f51f71f5
 Vamos lá, vamos batalhar agora mesmo!\rEstou na {STRVAR_1 4, 3, 0}. Se tiver\ndisposição, apareça!

@@ -137,7 +137,7 @@ Como você pode ver, a Fronteira de\nBatalha é um lugar incrível.\rSabe de uma
 Agradecemos a sua participação!\rOs seus Pokémon vão ser curados…\nAi, ai!\rHoje eu não estou de serviço. Só vim\nme divertir.
 
 [76] 6e4f047fa1
-Eu?\rAcabei de estrear como Ídolo! Ainda não\napareceu muito trabalho.\rEntão, sempre que tenho um tempo,\nvenho aqui batalhar.
+Eu?\rAcabei de estrear como Estrela! Ainda\nnão apareceu muito trabalho.\rEntão, sempre que tenho um tempo,\nvenho aqui batalhar.
 
 [77] 6b4014d0e4
 Treinei o meu pequenino até a gente não\naguentar mais.\rEle vai conseguir 50 vitórias seguidas,\ncom certeza…\rNão é, PIKACHU?

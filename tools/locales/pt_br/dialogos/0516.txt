@@ -32,7 +32,7 @@
 [35] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Preciso coroar você com esta... Coroa.|Ah, antes que entenda errado, é um Acessório para Pokémon.
 [36] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Não posso deixar de lhe dar esta Tiara.|Ah, antes que entenda errado, é um Acessório para Pokémon.
 [37] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Gostaria que ficasse com este Cenário, “Fundo do Mar”.|Use-o quando for enfeitar os seus Pokémon com Acessórios.
-[38] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Gostaria que ficasse com este Cenário, “Subterrâneo”.|Use-o quando for enfeitar os seus Pokémon com Acessórios.
+[38] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Gostaria que ficasse com este Cenário, “Subsolo”.|Use-o quando for enfeitar os seus Pokémon com Acessórios.
 [39] Hoje estou tão feliz que quero dividir a minha felicidade com você.|Gostaria que ficasse com este Cenário, “Céu”.|Use-o quando for enfeitar os seus Pokémon com Acessórios.
 [40] Além do Pokéathlon e da Zona de Safári, ainda há a Fronteira de Batalha e o Pal Park...|As outras pessoas trabalham tanto... Que sonho... Esta região faz o meu coração palpitar.
 [41] Vim ver o Show de Captura de {P}...|Uau, {P}! Você existe mesmo?

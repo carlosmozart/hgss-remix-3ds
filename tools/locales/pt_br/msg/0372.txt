@@ -7,7 +7,7 @@ Ah, não! Você me achou…\rDescobriram o meu cantinho de\npaz, onde me recuper
 O quê? Você não é da imprensa? Então\ndeve ser do meu fã-clube.\rPor que não disse logo? Hi, hi…\rVocê guarda segredo de que estou\naqui, né?\rEm troca, eu lhe dou isto!\r
 
 [2] 4052be0c39
-Ela contém Asa de Aço!\rLembro que, na minha estreia, eu usava\num vestido inspirado nesse golpe…\rAi, ai… Ser uma Ídola lendária dá\ntanto trabalho.\rFaz tempo que me aposentei, mas vivem\natrás de mim… como você!
+Ela contém Asa de Aço!\rLembro que, na minha estreia, eu usava\num vestido inspirado nesse golpe…\rAi, ai… Ser uma Estrela lendária dá\ntanto trabalho.\rFaz tempo que me aposentei, mas vivem\natrás de mim… como você!
 
 [3] 91035a1d1f
 FEAROW: Feero!

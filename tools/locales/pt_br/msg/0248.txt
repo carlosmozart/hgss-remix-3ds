@@ -1,0 +1,74 @@
+# Vasos de Frutas.
+#! nomes dialogo tela=210
+
+[0] 1507c40f04
+VOLTAR
+
+[1] bb1b38004d
+SAIR
+
+[2] f4a1a28697
+REGAR
+
+[3] b87f62447e
+PLANTAR
+
+[4] 82a162bb04
+ADUBAR
+
+[5] 73f28468d8
+COLHER
+
+[6] a406c953cc dialogo=0
+Toque em um dos\nVasos de Frutas.\n
+
+[7] c140678406
+Você não tem Frutas!
+
+[8] 993d4c250e
+Você não tem adubo!
+
+[9] ce41ce8652
+Use os botões para a esquerda e\npara a direita ou toque para mover.
+
+[10] 29514e5aa4
+É uma terra fofa.
+
+[11] 5020994a12
+{STRVAR_1 8, 2, 0} na terra!
+
+[12] 6beb86cd2a
+A Fruta {STRVAR_1 8, 0, 0} foi plantada!
+
+[13] 30c8a09593
+A Fruta {STRVAR_1 8, 0, 0} brotou.
+
+[14] 5bdde99875
+A planta da Fruta {STRVAR_1 8, 0, 0}\nestá crescendo.
+
+[15] 1c7c99caf6
+A planta da Fruta {STRVAR_1 8, 0, 0}\nestá em flor!
+
+[16] 2c0271af47
+Frutas {STRVAR_1 8, 0, 0}: {STRVAR_1 51, 1, 0}!
+
+[17] c87328faf6
+{STRVAR_1 8, 2, 0} foi espalhado\nna terra.
+
+[18] cbc3591c1b
+A Fruta {STRVAR_1 8, 0, 0} foi plantada\nna terra fofa.
+
+[19] 9b2b012dd6
+Pronto! Que beleza!
+
+[20] 9e15c4bbcd
+Frutas {STRVAR_1 8, 0, 0} colhidas!\nQuantidade: {STRVAR_1 51, 1, 0}
+
+[21] e359ff6e56
+Você guardou as Frutas {STRVAR_1 8, 0, 0}!\nA terra está fofa de novo.
+
+[22] 3dc5bdaa68
+A Bolsa está cheia. As Frutas\n{STRVAR_1 8, 0, 0} ficaram no vaso.
+
+[28] 0654a028e5
+NENHUMA
