@@ -447,7 +447,7 @@ Estes textos estão no código do port, não na ROM.
 - [x] Dados de batalha, captura, dano e busca (Y na batalha) e aviso de efetividade no
       menu de golpes. Habilidades e naturezas vêm dos catálogos `0720` e `0034`.
   - [ ] Compilar e ver no jogo: as páginas contra um selvagem e contra um treinador.
-  - [ ] Página de busca fora da batalha (ZR, `ss3ds_huntui.h`).
+  - [x] Página de busca de shiny fora da batalha (ZR). Falta compilar e ver no jogo.
 - [x] Mapa de encontros e DexNav (`painel_pt.py`).
 - [ ] Conquistas, fitas, tarefas diárias e festivais.
 - [ ] Tela de abertura, avisos e mensagens de erro.

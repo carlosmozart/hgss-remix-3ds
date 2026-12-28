@@ -109,10 +109,30 @@ TEXTOS = {
         ('NO RADIO CARD YET', 'Ainda sem Cartão de Rádio', 0), ('NO POKEGEAR YET', 'Ainda sem Pokégear', 0), ('NO MAP SPOT', 'Sem lugar no mapa', 0),
         ('READY', 'Pronto', 0), ('CANNOT FLY HERE', 'Não dá para Voar aqui', 0), ('NEED STORM BADGE', 'Precisa da Insígnia da Tempestade', 0),
         ('NO POKEMON FOR FLY', 'Nenhum Pokémon sabe Voar', 0), ('TAKE A STEP FIRST', 'Dê um passo primeiro', 0), ('NO RUNNING SHOES YET', 'Ainda sem Tênis de Corrida', 0),
-        ('SHINY POKEMON!', 'Um Pokémon shiny!', 0),
+        ('SHINY POKEMON!', 'Um Pokémon shiny!', 0), ('HUNT UNPINNED', 'Busca desmarcada', 0), ('HUNT SET', 'Busca marcada', 0), ('HUNT COUNTER RESET', 'Contador zerado', 0),
         # aviso de efetividade no menu de golpes; em maiusculas, a fonte 3x5 de reserva, que so tem ASCII
         ('No effect', 'Sem efeito', 90), ('Resist x1/4', 'Resiste x1/4', 90), ('Resist x1/2', 'Resiste x1/2', 90), ('Super x2', 'Eficaz x2', 90), ('Super x4', 'Eficaz x4', 90),
         ('NO EFFECT', 'SEM EFEITO', 0), ('RESIST X1/4', 'RESISTE X1/4', 0), ('RESIST X1/2', 'RESISTE X1/2', 0), ('SUPER X2', 'EFICAZ X2', 0), ('SUPER X4', 'EFICAZ X4', 0),
+    ],
+    'ss3ds_huntui.h': [  # busca de shiny fora da batalha (ZR)
+        ('HUNT', 'BUSCA', 43), ('TOTALS', 'TOTAIS', 43), ('TOP', 'MAIS', 43), ('RECENT', 'NOVOS', 43),
+        ('X: UNPIN', 'X: DESMARCAR', 84), ('X: SET HUNT', 'X: MARCAR BUSCA', 84), ('Y: ALL ON', 'Y: TODAS SIM', 60), ('Y: ALL', 'Y: TODAS', 60),
+        ('TAP AGAIN', 'TOQUE DE NOVO', 66), ('RESET', 'ZERAR', 66),
+        ('No hunts recorded yet', 'Nenhuma busca registrada ainda', 236), ('Meet a wild Pokemon, or press Y', 'Encontre um selvagem ou aperte Y', 236),
+        ('to pick any species to hunt.', 'para escolher qualquer espécie.', 236), ('PINNED', 'MARCADA', 60), ('CURRENT', 'ATUAL', 60), ('HUNT: %s', 'BUSCA: %s', 0),
+        ('Since the last shiny', 'Desde o último shiny', 180), ('Met', 'Vistos', 36), ('Resets', 'Reinícios', 46),
+        ('Odds 1 in %s', 'Chance: 1 em %s', 100), ('since %s', 'desde %s', 90), ('not met yet', 'ainda não visto', 110),
+        ('Chance of a shiny by now', 'Chance de já ter aparecido', 190), ('%d%% mark', 'Marca de %d%%', 90),
+        ('%s  passed', '%s  (já passou)', 0), ('%s  (%s to go)', '%s  (faltam %s)', 0), ('Shiny wild cheat is on', 'O truque de shiny está ligado', 232),
+        ('Pace %d an hour', 'Ritmo: %d por hora', 105), ('~%s to 50%%', '~%s até 50%%', 0), ('Hunted %s', 'Tempo de busca: %s', 0),
+        ('Last shiny came after %s', 'O último shiny levou %s encontros', 0), ('Up/Down: any species', 'Cima/Baixo: todas', 110), ('Up/Down: species', 'Cima/Baixo: espécie', 110),
+        ('HUNT STATS', 'DADOS DA BUSCA', 190), ('Species met', 'Espécies', 66), ('Encounters', 'Encontros', 66), ('Shinies', 'Shinies', 66), ('Soft resets', 'Reinícios', 66),
+        ('Hunt time', 'Tempo', 66), ('Met per shiny', 'Vistos/shiny', 66), ('Luckiest shiny', 'Shiny mais rápido', 90), ('%s after %s', '%s em %s', 0), ('none yet', 'nenhum ainda', 100),
+        ('Longest dry run', 'Maior espera', 90), ('Pinned hunt', 'Busca marcada', 75), ('Current hunt', 'Busca atual', 75), ('%s, %s since shiny', '%s, %s desde o shiny', 0),
+        ('Hunting since', 'Buscando desde', 100), ('MOST MET', 'MAIS ENCONTRADOS', 190), ('No wild encounters yet', 'Nenhum encontro ainda', 236),
+        ('FIRST MET, NEWEST', 'ENCONTRADOS HÁ POUCO', 190), ('%s met', '%s vistos', 0), ('LUCKIEST SHINIES', 'SHINIES MAIS RÁPIDOS', 190),
+        ('No shiny yet. Keep hunting!', 'Nenhum shiny ainda. Continue!', 236), ('Shinies show here, fewest encounters first.', 'Eles ficam aqui, os mais rápidos primeiro.', 236),
+        ('after %s', 'em %s', 0),
     ],
     'hunt.c': [('SHINY POKEMON!', 'Um Pokémon shiny!', 0)],
     'ss3ds_catchui.h': [
@@ -222,6 +242,9 @@ def aplicar(troca, carrega, textos, golpes, habilidades, naturezas):
     troca(c, 'T.draw(b, 60, 68, o.ability', 'T.draw(b, 64, 68, o.ability')
     troca(c, 'pill(T, b, 112, y0 + 5, 138, y0 + 17', 'pill(T, b, 104, y0 + 5, 138, y0 + 17')
     troca(c, 'h.start / 10000, h.start / 100 % 100, h.start % 100)', 'h.start % 100, h.start / 100 % 100, h.start / 10000)')
+    h = 'ss3ds_huntui.h'
+    troca(h, '"%04d-%02d-%02d", d / 10000, d / 100 % 100, d % 100)', '"%02d/%02d/%04d", d % 100, d / 100 % 100, d / 10000)')
+    troca(h, "o[k++] = ',';", "o[k++] = '.';")
     ingles = '"Hardy","Lonely","Brave","Adamant","Naughty","Bold","Docile","Relaxed","Impish","Lax","Timid","Hasty","Serious","Jolly","Naive","Modest","Mild","Quiet","Bashful","Rash","Calm","Gentle","Sassy","Careful","Quirky"'
     if naturezas:
         troca(r, 'nat[25]={%s}' % ingles, 'nat[25]={%s}' % lista(naturezas[i] for i in range(25)))

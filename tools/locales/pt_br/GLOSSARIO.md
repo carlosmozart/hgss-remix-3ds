@@ -461,3 +461,5 @@ Os textos ficam em `port/ajustes/plataforma/painel_pt.py`, com a largura de cada
 - O nível é “Nv.” e HP é PS. O `log.txt` continua em inglês.
 - Páginas Y da batalha: DADOS, CAPTURA, BUSCA, DANO, INIMIGO, EQUIPE. Efetividade: Sem efeito,
   Resiste x1/2 e x1/4, Eficaz x2 e x4. O tipo TERRESTRE é TERREST., porque a placa tem 44 px.
+- Busca de shiny (ZR): BUSCA, TOTAIS, MAIS, NOVOS, SHINY. Pin é marcar, Soft reset é reinício.
+  Datas em dia/mês/ano e milhar com ponto.
