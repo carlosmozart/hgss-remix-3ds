@@ -18,11 +18,16 @@ rel = 'soulsilver3ds/platform/'
 textos = {}
 sys.path.insert(0, str(aqui))
 import menu_pt  # noqa: E402
+import painel_pt  # noqa: E402
+
+
+def carrega(nome):
+    if nome not in textos:
+        textos[nome] = subprocess.run(['git', '-C', str(port), 'show', 'HEAD:' + posixpath.normpath(rel + nome)], check=True, capture_output=True).stdout.decode()
 
 
 def troca(nome, velho, novo):
-    if nome not in textos:
-        textos[nome] = subprocess.run(['git', '-C', str(port), 'show', 'HEAD:' + posixpath.normpath(rel + nome)], check=True, capture_output=True).stdout.decode()
+    carrega(nome)
     if textos[nome].count(velho) != 1:
         sys.exit(f'base limpa: {nome}: esperava uma vez, achei {textos[nome].count(velho)}: {velho[:90]!r}')
     textos[nome] = textos[nome].replace(velho, novo)
@@ -196,6 +201,15 @@ troca(w, 'WL_MOVE(0x1, 0, 192, 0, 256, -32), WL_OBJS(0, 192, 0, 256, -32) };',
       'WL_MOVE(0x1, 0, 192, 0, 256, -32), WL_OBJS(0, 192, 0, 256, -32),\n    WL_MOVE(0x4 | WL_SCREEN, 0, 192, 0, 256, 32) };')
 troca(w, 'WL_MOVE(0x1, 0, 192, 0, 16, -32), WL_FILL(0x1, 0, 192, -16, 48, 16), WL_MOVE(0x1, 0, 192, 16, 256, 32),',
       'WL_MOVE(0x1, 0, 256, 0, 16, -32), WL_FILL(0x1, 0, 256, -16, 16, 16), WL_FILL(0x1, 0, 256, 240, 272, 239), WL_MOVE(0x1, 0, 256, 240, 256, 32),')
+
+# --- painel da tela de baixo em portugues (painel_pt.py); por ultimo, porque as trocas acima procuram o ingles
+golpes = {}
+ferramentas = aqui.parents[2] / 'tools'
+if (ferramentas / 'localize_portuguese.py').exists():
+    sys.path.insert(0, str(ferramentas))
+    import localize_portuguese
+    golpes = {i: t[2] for i, t in localize_portuguese.ler_catalogo(localize_portuguese.CATALOGOS / '0750.txt')[1].items()}
+painel_pt.aplicar(troca, carrega, textos, golpes)
 
 for nome, texto in textos.items():
     destino = port / rel / nome

@@ -449,3 +449,13 @@ Escolhas do projeto. Das Copas, só a Little Cup tem nome oficial: Copinha.
 - Pokéathlon: FIM!, NOVO RECORDE!, PRONTO?, RODADA, GANHE PONTOS, VOLTAS:, TROCAR, PAF! (Hit),
   PEGOU! (Get), GOL!, JOGADOR, PONTOS e 1º a 12º.
 - Ficam em inglês: marcas e enfeites (POKéATHLON, SILPH CO.), EXP, “Lv”, OK, SELECT e START.
+
+## Painel inferior do port
+
+Os textos ficam em `port/ajustes/plataforma/painel_pt.py`, com a largura de cada um.
+
+- Coluna: POKéDEX, POKéMON, BOLSA, GEAR, CARTÃO, SALVAR, OPÇÕES, MAPA, CORRER.
+- Abas: MAPA, FONE, RÁDIO, EQUIPE, BOLSA, OVOS. BOXES é CAIXAS e WX é CLIMA.
+- DexNav: Search é busca, Chain é sequência, Brilliant é brilhante e Egg move é golpe de Ovo.
+  Shiny continua shiny, para não confundir com brilhante.
+- O nível é “Nv.” e HP é PS. O `log.txt` continua em inglês.

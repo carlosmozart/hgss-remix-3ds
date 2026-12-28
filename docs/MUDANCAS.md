@@ -54,7 +54,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | Clima e estações | Clima extra e árvores por estação | `ambient_weather`, `seasonal_trees` |
 | Música contínua | Não abaixa durante os sons | `steady_music` |
 | Chance de shiny | De 1/8192 a 1/1024 | `shiny_rate` |
-| PC em qualquer lugar | Abre as caixas pelo menu da equipe, como nos jogos atuais. Confirmado em 27/12/2026 e visto funcionando no Azahar; o botão BOXES e o aviso do port ainda estão em inglês | `mobile_pc` |
+| PC em qualquer lugar | Abre as caixas pelo menu da equipe, como nos jogos atuais. Confirmado em 27/12/2026 e visto funcionando no Azahar; o botão agora se chama CAIXAS; falta compilar e ver | `mobile_pc` |
 | Segurar B no texto | Mostra o texto na hora e avança; nunca escolhe uma resposta | `text_hold_b` |
 | Pular a abertura no reinício | Vai direto ao menu depois de L+R+START+SELECT | `reset_skip_intro` |
 | ZL liga a corrida | Atalho para o botão de corrida da tela de toque | `zl_run` |

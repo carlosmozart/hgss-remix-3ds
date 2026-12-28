@@ -1,0 +1,238 @@
+"""Remix: painel da tela de baixo (mapa, telefone, radio, equipe, bolsa, ovos, DexNav, clima) em portugues. Usado por aplicar.py.
+
+    python3 painel_pt.py [PASTA_DO_PORT]    # confere larguras e codigos; com a pasta, confere tambem se cada texto existe la
+
+TEXTOS: arquivo -> (ingles, portugues, largura maxima em pixels do DS; 0 = o proprio port corta ou acomoda).
+O registro (log.txt) continua em ingles: o que esta dentro de PSPNativeMemLog(...) nao muda."""
+import re
+
+TEXTOS = {
+    'ss3ds_pgmap.h': [
+        ('Caught', 'Capturados', 52), ('Seen', 'Vistos', 52), ('Trainers', 'Treinadores', 52), ('Items', 'Itens', 52),
+        ('Hidden', 'Ocultos', 52), ('Visited', 'Visitados', 52), ('Nothing to collect here', 'Nada para coletar aqui', 170),
+        ('BUG-CATCHING CONTEST', 'CONCURSO DE INSETOS', 170), ('TIME  %d min left', 'TEMPO  %d min', 90), ('TIME UP', 'FIM DO TEMPO', 90),
+        ('BALLS  %d / 20', 'BOLAS  %d / 20', 90), ('%s Lv%d', '%s Nv. %d', 0), ('none yet', 'nenhum ainda', 80),
+        ('ROAMING NOW', 'À SOLTA AGORA', 170), ('Take a step to look.', 'Dê um passo para ver.', 170), ('None out yet.', 'Nenhum por enquanto.', 170),
+        ('somewhere', 'algum lugar', 0), ('EMPTY', 'VAZIA', 80), ('1 POKEMON', '1 POKéMON', 80), ('EGG READY', 'OVO PRONTO', 80),
+        ('2 POKEMON', '2 POKéMON', 80), ('NO MATCH', 'NÃO COMBINAM', 80), ('DAY-CARE', 'CRECHE', 80),
+        ('Leave two Pokemon to find eggs.', 'Deixe dois Pokémon para ter Ovos.', 170), ('One Pokemon: needs a partner.', 'Um Pokémon: falta um par.', 170),
+        ('These two cannot breed.', 'Esses dois não combinam.', 170), ('Egg waiting! %d%% per roll', 'Ovo à espera! %d%% por teste', 170),
+        ('Egg %d%% per roll, next in %d steps', 'Ovo: %d%%, teste em %d passos', 170),
+        ('Masuda: YES, shiny 1/1638', 'Masuda: SIM, shiny 1/1638', 170), ('Masuda: no, shiny 1/8192', 'Masuda: não, shiny 1/8192', 170),
+        ('PROGRESS', 'PROGRESSO', 70), ('%d/%d places', '%d/%d lugares', 65), ('Take a step to count.', 'Dê um passo para contar.', 170),
+        ('JOHTO TOTALS', 'TOTAIS DE JOHTO', 170), ('PLACES VISITED  %d', 'LUGARES VISITADOS  %d', 170),
+        ('Visit places to list them here.', 'Os lugares visitados ficam aqui.', 170), ('COMPLETE', 'COMPLETO', 54),
+        ('ANY', 'TODOS', 29), ('MORN', 'MANHÃ', 29), ('DAY', 'DIA', 29), ('NITE', 'NOITE', 29),
+        ('MAP', 'MAPA', 25), ('LIST', 'LISTA', 25), ('1 place', '1 lugar', 70), ('%d places', '%d lugares', 70),
+        ('SEARCH LV %d', 'BUSCA NV. %d', 90), ('BRILLIANT', 'BRILHANTE', 60), ('CHAIN %d', 'SEQUÊNCIA %d', 75), ('best %d', 'recorde %d', 52),
+        ('next bonus at %d', 'próximo bônus em %d', 125), ('Perfect IVs', 'IVs máximos', 62), ('Egg move', 'Golpe de Ovo', 57), ('Held item', 'Com item', 57),
+        ('Not searching', 'Sem busca', 165), ('START: it shows up where it lives', 'Comece: ele aparece onde vive.', 165),
+        ('Searching...', 'Procurando...', 165), ('Walk where it lives (LIST shows where)', 'Ande onde ele vive (veja a LISTA).', 165),
+        ('Not on this map right now', 'Não está neste mapa agora', 165), ('LIST shows where and when', 'A LISTA mostra onde e quando.', 165),
+        ('A brilliant one is near!', 'Um brilhante está perto!', 165), ('It is close by!', 'Ele está por perto!', 165),
+        ('Sneak up. Running scares it.', 'Chegue devagar; correr assusta.', 165), ('Lv %d', 'Nv. %d', 0), ('  holds an item', '  tem um item', 0),
+        ('Egg move: %s', 'Golpe de Ovo: %s', 0), ('No egg move this time', 'Sem golpe de Ovo desta vez', 165),
+        ('STOP SEARCH', 'PARAR A BUSCA', 160), ('START SEARCH', 'COMEÇAR A BUSCA', 160),
+        ('chance not known', 'chance desconhecida', 94), ('chances need hook 0286', 'falta o gancho 0286', 94),
+        ('Smash', 'Pedra', 0), ('Old rod', 'V. Antiga', 0), ('Good rod', 'V. Boa', 0), ('Super rod', 'Supervara', 0),
+        ('Grass %d%%', 'Grama %d%%', 94), ('Grass M%d D%d N%d%%', 'Grama M%d D%d N%d%%', 0),
+        ('Not found in the wild here', 'Não aparece na natureza aqui', 170), ('NEXT >', 'PRÓX. >', 39), ('< PREV', '< ANT.', 39),
+        ('%d/%d  (%d places)', '%d/%d  (%d lugares)', 86),
+        ('WX', 'CLIMA', 29), ('Waiting for forecast', 'Esperando a previsão', 170), ('Clear in this view', 'Tempo aberto aqui', 170),
+        ('Seasonal radar', 'Radar da estação', 170), ('Spring', 'Primavera', 60), ('Summer', 'Verão', 60), ('Autumn', 'Outono', 60), ('Winter', 'Inverno', 60),
+        ('Forecast', 'Previsão', 80), ('Rain', 'Chuva', 36), ('Snow', 'Neve', 36), ('Mist', 'Neblina', 36),
+        ('AREAS %d/%d', 'ÁREAS %d/%d', 60), ('No sub-areas here.', 'Não há outras áreas aqui.', 175), ('+%d more', 'mais %d', 55),
+        ('CAUGHT %d/%d', 'CAPTURADOS %d/%d', 90), ('WILD', 'SELVAGENS', 60), ('TAP=FIND  %s', 'TOQUE=BUSCAR  %s', 0),
+        ('No wild Pokemon here.', 'Não há selvagens aqui.', 175), ('Wild list needs hook 0084,', 'A lista precisa do gancho 0084,', 175),
+        ('not in this build.', 'que não está nesta versão.', 175), ('VISITED', 'VISITADO', 60), ('NOT YET', 'AINDA NÃO', 60),
+        ('FLY', 'VOAR', 28), ('WILD POKEMON', 'SELVAGENS', 65),
+    ],
+    'ss3ds_pgextra.h': [
+        ('Mom', 'Mamãe', 0), ('Day-Care Man', 'Sr. Creche', 0), ('Day-Care Lady', 'Sra. Creche', 0), ('Bike Shop', 'Bicicletaria', 0),
+        ('MAP', 'MAPA', 0), ('PHONE', 'FONE', 0), ('RADIO', 'RÁDIO', 0), ('PARTY', 'EQUIPE', 0), ('BAG', 'BOLSA', 0), ('EGGS', 'OVOS', 0),
+        ('EGG', 'OVO', 0), ('Phone: ', 'Tel.: ', 0), ('TAP TO CALL (%d)', 'TOQUE E LIGUE (%d)', 110), ('PLACE', 'LUGAR', 50), ('REMATCH', 'REVANCHE', 50),
+        ('Contacts load after', 'Os contatos aparecem depois', 170), ('your first step in the field.', 'do seu primeiro passo.', 170),
+        ('No phone numbers yet.', 'Nenhum número ainda.', 170), ('Trainers and friends you', 'Quem você registrar', 170), ('register show up here.', 'aparece aqui.', 170),
+        ('GB Sounds', 'Sons de Game Boy', 0), ('Pokemon March', 'Marcha Pokémon', 0), ('Pokemon Lullaby', 'Canção de Ninar Pokémon', 0),
+        ('Hoenn Sound', 'Som de Hoenn', 0), ('Sinnoh Sound', 'Som de Sinnoh', 0),
+        ('POKEMON MUSIC', 'MÚSICA POKéMON', 153), ('POKEMON TALK', 'CONVERSA POKéMON', 153), ('THAT TOWN, THESE PEOPLE', 'AQUELA CIDADE, AQUELA GENTE', 153),
+        ('TRAINER PROFILES', 'PERFIL DE TREINADOR', 153), ('POKEMON SEARCH PARTY', 'PATRULHA DE BUSCA POKéMON', 153),
+        ('SERIAL RADIO DRAMA', 'A MINISSÉRIE DO RÁDIO', 153), ("BUENA'S PASSWORD", 'SENHA DA BUENA', 153), ('POKE FLUTE', 'POKéFLAUTA', 153),
+        ('UNOWN RADIO', 'RÁDIO UNOWN', 153), ('ROCKET RADIO', 'RÁDIO ROCKET', 153), ('MAHOGANY SIGNAL', 'SINAL DE MAHOGANY', 125),
+        ('SUN', 'DOM', 0), ('MON', 'SEG', 0), ('TUE', 'TER', 0), ('WED', 'QUA', 0), ('THU', 'QUI', 0), ('FRI', 'SEX', 0), ('SAT', 'SÁB', 0),
+        ('JOHTO RADIO', 'RÁDIO DE JOHTO', 125), ('KANTO RADIO', 'RÁDIO DE KANTO', 125), ('KANTO + EXPN CARD', 'KANTO + CARTÃO EXPN', 125),
+        ('NO SIGNAL HERE', 'SEM SINAL AQUI', 125), ('RUINS OF ALPH', 'RUÍNAS DE ALPH', 125), ('ROCKET TAKEOVER', 'INVASÃO ROCKET', 125),
+        ('Radio info loads after', 'A programação aparece depois', 170), ('No Radio Card yet.', 'Ainda sem Cartão de Rádio.', 170),
+        ('The Pokegear radio unlocks', 'O rádio da Pokégear funciona', 170), ('when you get it.', 'quando você tiver um.', 170),
+        ('No radio signal here.', 'Sem sinal de rádio aqui.', 170), ('The Pokegear cannot pick up', 'A Pokégear não pega nenhuma', 170),
+        ('a station in this place.', 'estação neste lugar.', 170), ('Today: %s', 'Hoje: %s', 0), ('Changes at %02d:00', 'Muda às %02d:00', 153),
+        ('On the air all day', 'No ar o dia todo', 153),
+        ('ITEMS', 'ITENS', 115), ('MEDICINE', 'REMÉDIOS', 115), ('POKE BALLS', 'POKé BOLAS', 115), ('TMs & HMs', 'MTs e MOs', 115), ('BERRIES', 'FRUTAS', 115),
+        ('MAIL', 'CARTAS', 115), ('BATTLE ITEMS', 'ITENS DE BATALHA', 115), ('KEY ITEMS', 'ITENS CHAVE', 115),
+        ('Reading your save...', 'Lendo o seu jogo...', 170), ('No data from the game yet.', 'O jogo ainda não mandou dados.', 170),
+        ('Hook 0167 is missing from', 'Falta o gancho 0167 nesta', 170), ('this build, or the field', 'versão, ou você não está', 170), ('is not running.', 'andando pelo mapa.', 170),
+        ('USED %s', 'Usou: %s', 0), ('NEW LEAD: OPENING MENU', 'Novo líder: abrindo o menu', 0), ("IT WON'T HAVE ANY EFFECT", 'Não vai ter efeito nenhum', 0),
+        ('NONE LEFT', 'Acabou', 0), ("CAN'T DO THAT", 'Não dá para fazer isso', 0), ('NOT RIGHT NOW', 'Agora não dá', 0),
+        ('CANCEL', 'VOLTAR', 100), ('BOXES', 'CAIXAS', 45), ('USE %s ON:', 'USAR %s EM:', 0), ('SWAP WITH:', 'TROCAR COM:', 100),
+        ('Lv%d  HP %d/%d', 'Nv. %d  PS %d/%d', 0), ('SWITCH', 'TROCAR', 110), ('OPEN MENU', 'ABRIR MENU', 110), ('USE ON...', 'USAR EM...', 110), ('OPEN BAG', 'ABRIR BOLSA', 110),
+        ('TAP TO OPEN', 'TOQUE PARA ABRIR', 110), ('No Pokemon in the party.', 'Nenhum Pokémon na equipe.', 170),
+        ('It has not hatched yet.', 'Ainda não chocou.', 170), ('Lv%d', 'Nv. %d', 40),
+        ('FNT', 'DES', 20), ('SLP', 'DOR', 20), ('PSN', 'ENV', 20), ('BRN', 'QUE', 20), ('FRZ', 'CON', 20),
+        ('Nothing in this pocket.', 'Não há nada neste bolso.', 170),
+        ('BREEDING', 'OVOS E CRECHE', 170), ('Waiting for breeding data', 'Esperando os dados da Creche', 150), ('Take a step in the field.', 'Dê um passo pelo mapa.', 150),
+        ('DAY-CARE', 'CRECHE', 150), ('%s  Lv%d', '%s  Nv. %d', 0), ('+%d levels', '+%d níveis', 50), ('Empty', 'Vazia', 155), ('Needs a partner', 'Falta um par', 155),
+        ('These two cannot breed', 'Esses dois não combinam', 155), ('Egg ready | Party full', 'Ovo pronto | Equipe cheia', 155), ('Egg ready to pick up!', 'Ovo pronto para buscar!', 155),
+        ('%d%% egg chance | %d steps to roll', 'Ovo: %d%% | teste em %d passos', 155),
+        ('Masuda bonus | 5x shiny odds', 'Bônus Masuda | shiny 5x', 160), ('Masuda bonus inactive', 'Sem bônus Masuda', 160),
+        ('PARTY EGGS  %d', 'OVOS NA EQUIPE  %d', 90), ('2x HATCH SPEED', 'CHOCA 2x', 65), ('No eggs in your party', 'Nenhum Ovo na equipe', 160),
+        ('Slot %d', 'Lugar %d', 63), ('#%d  %d cycles', '#%d  %d ciclos', 63), ('~%d steps', '~%d passos', 63), ('Hatches soon', 'Quase!', 63),
+        ('Opening Pokegear...', 'Abrindo a Pokégear...', 170), ('Unknown caller', 'Desconhecido', 90), ('ANSWER', 'ATENDER', 50),
+    ],
+    'ss3ds_minimap.h': [
+        ('TOWN', 'CIDADE', 0), ('ROUTE', 'ROTA', 0), ('CAVE', 'CAVERNA', 0), ('INSIDE', 'INTERIOR', 0), ('UNDERGROUND', 'SUBTERRÂNEO', 0),
+        ('WALK AROUND TO LOCATE YOU', 'ANDE PARA SE LOCALIZAR', 175), ('%s   MAP %d', '%s   MAPA %d', 175), ('NOTHING EXPLORED YET', 'NADA EXPLORADO AINDA', 175),
+        ('INDOORS', 'INTERIOR', 175), ('PATH WALKED HERE', 'CAMINHO PERCORRIDO', 175), ('LOCATING...', 'LOCALIZANDO...', 120),
+    ],
+    'ss3ds_blnative.h': [('BOXES', 'CAIXAS', 0), ('NEW', 'NOVO', 0), ('NO SHOES', 'SEM TÊNIS', 0)],
+    'ss3ds_dexnav.h': [
+        ('DEXNAV IS OFF', 'O DexNav está desligado', 0), ('SEARCH STOPPED', 'Busca parada', 0), ('SEARCHING %s', 'Procurando %s', 0),
+        ('NO %s HERE NOW', '%s não está aqui agora', 0), ('A BRILLIANT ONE!', 'Um brilhante!', 0), ('SOMETHING STIRS...', 'Algo se mexeu...', 0),
+        ('THE GRASS RUSTLES...', 'O mato balançou...', 0), ('SNEAK UP ON IT!', 'Chegue bem devagar!', 0), ('SOMETHING IS NEAR...', 'Tem algo por perto...', 0),
+        ('LV%d', 'Nv. %d', 0), (' EGG', ', golpe de Ovo', 0), (' ITEM', ', item', 0), ('%s CHAIN LOST', '%s Sequência perdida', 0),
+        ('IT FLED!', 'Ele fugiu!', 0), ('IT RAN AWAY!', 'Ele fugiu!', 0), ('IT GOT AWAY!', 'Ele escapou!', 0),
+        ('CHAIN %d! NEXT IS BIG', 'Sequência %d! O próximo vale muito', 0), ('CHAIN %d! ODDS UP', 'Sequência %d! A chance subiu', 0), ('CHAIN %d', 'Sequência %d', 0),
+    ],
+    'psp_ctru.c': [('NOT UNLOCKED YET', 'Ainda não liberado', 0), ('RUN ON', 'Corrida ligada', 0), ('RUN OFF', 'Corrida desligada', 0)],
+    'render3ds.cpp': [
+        ('NOT RIGHT NOW', 'Agora não dá', 0), ('NOT NOW', 'Agora não dá', 0), ('NOT AVAILABLE YET', 'Ainda não disponível', 0),
+        ('NO RADIO CARD YET', 'Ainda sem Cartão de Rádio', 0), ('NO POKEGEAR YET', 'Ainda sem Pokégear', 0), ('NO MAP SPOT', 'Sem lugar no mapa', 0),
+        ('READY', 'Pronto', 0), ('CANNOT FLY HERE', 'Não dá para Voar aqui', 0), ('NEED STORM BADGE', 'Precisa da Insígnia da Tempestade', 0),
+        ('NO POKEMON FOR FLY', 'Nenhum Pokémon sabe Voar', 0), ('TAKE A STEP FIRST', 'Dê um passo primeiro', 0), ('NO RUNNING SHOES YET', 'Ainda sem Tênis de Corrida', 0),
+    ],
+}
+
+# coluna da direita: fonte propria do port, de 9 linhas; estas letras faltavam. A POKeGEAR nao cabe e usa a forma curta.
+COLUNA = ['POKéDEX', 'POKéMON', 'BOLSA', 'POKéGEAR', 'CARTÃO', 'SALVAR', 'OPÇÕES', 'MAPA', 'ITEM 1', 'CORRER', 'ITEM 2']
+CURTAS = ['DEX', 'PKMN', 'BOLSA', 'GEAR', 'CARTÃO', 'SALVAR', 'OPÇÕES', 'MAPA', '1', 'CORRER', '2']
+ABAS_CURTAS = ['MAP', 'TEL', 'FM', 'PKM', 'BAG', 'OVO']  # so quando a palavra inteira nao cabe ao lado do icone
+LETRAS = {
+    'Q': '.##. #..# #..# #..# #..# #..# #.## #..# .###', 'Z': '#### ...# ...# ..#. ..#. .#.. #... #... ####',
+    'Á': '..#. .#.. .##. #..# #..# #### #..# #..# #..#', 'Ã': '.#.# #.#. .##. #..# #..# #### #..# #..# #..#',
+    'Õ': '.#.# #.#. .##. #..# #..# #..# #..# #..# .##.', 'Ê': '.##. #..# #### #... ###. #... #... #... ####',
+    'é': '..#. .#.. #### #... ###. #... #... #... ####', 'Ç': '.##. #..# #... #... #... #..# .##. ..#. .#..',
+}
+
+# nomes de Kanto como o textos_pt.narc os mostra (em maiusculas so as letras sem acento, como o port faz)
+KANTO = ['ILHA CINNABAR', 'ILHAS SEAFOAM', 'CAVERNA DIGLETT', 'CAVERNA CERULEAN', 'FLORESTA VIRIDIAN', 'MONTE DA LUA', 'TúNEL DE PEDRA', 'USINA DE FORçA']
+
+FICHA = re.compile(r'"(?:[^"\\\n]|\\.)*"|/\*.*?\*/|//[^\n]*|\'(?:[^\'\\\n]|\\.)+\'|PSPNativeMemLog\(|[()]', re.S)
+
+
+def em_c(t):
+    return ''.join('\\' + c if c in '"\\' else c if ord(c) < 128 else '\\%03o' % ord(c) for c in t)
+
+
+def traduzir(nome, texto):
+    """Troca os textos inteiros entre aspas, fora dos comentarios e do registro. Para se algum nao aparecer."""
+    mapa = {em_c(en): em_c(pt) for en, pt, _ in TEXTOS[nome]}
+    vistos, saida, fim, nivel, registro = set(), [], 0, 0, None
+    for m in FICHA.finditer(texto):
+        s = m[0]
+        if s == '(' or s == 'PSPNativeMemLog(':
+            nivel += 1
+            if s != '(' and registro is None:
+                registro = nivel
+        elif s == ')':
+            if registro == nivel:
+                registro = None
+            nivel -= 1
+        elif s[0] == '"' and registro is None and s[1:-1] in mapa:
+            vistos.add(s[1:-1])
+            saida += [texto[fim:m.start()], '"%s"' % mapa[s[1:-1]]]
+            fim = m.end()
+    if set(mapa) - vistos:
+        raise SystemExit(f'painel: {nome}: textos nao encontrados: {sorted(set(mapa) - vistos)}')
+    return ''.join(saida) + texto[fim:]
+
+
+def aplicar(troca, carrega, textos, golpes):
+    """troca(arquivo, velho, novo), carrega(arquivo) e textos: os de aplicar.py. golpes: numero -> nome em portugues."""
+    r, m, x, n, d = 'render3ds.cpp', 'ss3ds_pgmap.h', 'ss3ds_pgextra.h', 'ss3ds_blnative.h', 'ss3ds_dexnav.h'
+    lista = lambda v: ','.join('"%s"' % em_c(t) for t in v)
+    troca(r, 'kBl[kBlButtonCount]={"POKEDEX","POKEMON","BAG","POKEGEAR","TRAINER","SAVE","OPTIONS","MAP","ITEM 1","RUN","ITEM 2"}', 'kBl[kBlButtonCount]={%s}' % lista(COLUNA))
+    troca(r, 'kBlA[kBlButtonCount]={"DEX","PKMN","BAG","GEAR","CARD","SAVE","OPTS","MAP","1","RUN","2"}', 'kBlA[kBlButtonCount]={%s}' % lista(CURTAS))
+    troca(r, 'lb[9]=P3DS_PgShoes!=1?"NO SHOES":runNow?"RUN ON":"RUN OFF";', 'lb[9]=P3DS_PgShoes!=1?"%s":runNow?"CORRER: SIM":"CORRER: N\\303O";' % em_c('SEM TÊNIS'))
+    troca(r, '(ppChrome?"NO SHOES":"--"):(runNow?(ppChrome?"RUN ON":"ON"):(ppChrome?"RUN OFF":"OFF"))', '(ppChrome?"%s":"--"):(runNow?"SIM":"N\\303O")' % em_c('SEM TÊNIS'))
+    troca(r, 'lb[3]="ANSWER";al[3]="CALL";', 'lb[3]="ATENDER";al[3]="TEL";')
+    troca(r, 'P3DS_Toast(P3DS_RunToggle?"RUN ON":"RUN OFF")', 'P3DS_Toast(P3DS_RunToggle?"Corrida ligada":"Corrida desligada")')
+    #   avisos ja escritos com minusculas saem como estao; os do port, todos em maiusculas, continuam sendo ajeitados
+    troca(r, ' if(gameFont)prettyLab(text,toastText,sizeof text);\n',
+          ' bool pronto=false;for(const char*q=toastText;*q;q++)if(*q>=\'a\'&&*q<=\'z\')pronto=true; /* remix */\n'
+          ' if(gameFont&&pronto)snprintf(text,sizeof text,"%s",toastText);\n else if(gameFont)prettyLab(text,toastText,sizeof text);\n')
+    troca(d, "  for (char *c = t; *c; c++) if (*c >= 'a' && *c <= 'z') *c -= 32;\n", '')
+    troca(x, " for (char *c = t; *c; c++) if (*c >= 'a' && *c <= 'z') *c -= 32;", '')
+    #   letras da coluna; POKeDEX e POKeMON ja vem com o acento
+    troca(n, "  { '-', { ", ''.join("  { (char)0x%02X, { %s } },\n" % (ord(k), ', '.join('"%s"' % l for l in v.split())) for k, v in LETRAS.items()) + "  { '-', { ")
+    #   botao do clima e barras do progresso: palavras maiores
+    troca(m, 'p.wxX1 = x + 22;', 'p.wxX1 = x + 34;')
+    troca(m, 'x + (22 - suiSWidth(T, "WX")) / 2', 'x + (34 - suiSWidth(T, "WX")) / 2')
+    troca(m, '(gXtOn ? p.xtX0 : p.achX0) - 26, ty + 2', '(gXtOn ? p.xtX0 : p.achX0) - 38, ty + 2')
+    troca(m, 'pgBar(b, x0 + 66, ry + 4', 'pgBar(b, x0 + 72, ry + 4')
+    #   Kanto era reconhecido so pelos nomes em ingles
+    troca(m, '    "SEAFOAM", "DIGLETT", ', '    %s, /* remix */\n    "SEAFOAM", "DIGLETT", ' % lista(KANTO))
+    troca(m, '  if (!strncmp(u, "ROUTE ", 6)) { const int r = atoi(u + 6);', '  const int rota = !strncmp(u, "ROTA ", 5) ? 5 : !strncmp(u, "ROUTE ", 6) ? 6 : 0; /* remix */\n  if (rota) { const int r = atoi(u + rota);')
+    troca(m, 'return pgIsKanto(i) && strncmp(P3DS_PgName[i], "Route", 5)', 'return pgIsKanto(i) && strncmp(P3DS_PgName[i], "Rota", 4) && strncmp(P3DS_PgName[i], "Route", 5)')
+    for nome in TEXTOS:
+        carrega(nome)
+        textos[nome] = traduzir(nome, textos[nome])
+    troca(x, 'kPxTabShort[kPxMaxTab] = { "MAPA", "TEL", "FM", "PKM", "BOLSA", "OVO" }', 'kPxTabShort[kPxMaxTab] = { %s }' % lista(ABAS_CURTAS))
+    #   nomes dos golpes: os mesmos do jogo (0750), sem outra tabela
+    if golpes:
+        g = 'p3ds_movenames.h'
+        carrega(g)
+        ini = textos[g].index('={') + 2
+        nomes = re.findall(r'"((?:[^"\\]|\\.)*)"', textos[g][ini:])
+        novos = [em_c(golpes[i]) if i and i in golpes else t for i, t in enumerate(nomes)]
+        textos[g] = textos[g][:ini] + ','.join('"%s"' % t for t in novos) + '};\n'
+
+
+def larg_coluna(t):
+    largas = {'M': 5, 'T': 5, 'V': 5, 'W': 5, 'X': 4, 'Y': 5, 'I': 3, '1': 3, '-': 3, ' ': 2}
+    return sum(largas.get(c, 4) for c in t) + len(t) - 1
+
+
+def conferir(pasta=None):
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools'))
+    import localize_portuguese as L
+    codigos = lambda t: re.findall(r'%(?:%|0?\d*[ds])', t)
+    limpo = lambda t: re.sub(r'%0?\d*d', '88', t).replace('%%', '0').replace('%s', '').translate(str.maketrans('%+<>|#~', '0------'))
+    ds = lambda t: (L.largura(limpo(t)) * 4 + 4) // 5
+    erros = []
+    for nome, lista in TEXTOS.items():
+        if len({en for en, _, _ in lista}) != len(lista):
+            erros.append(f'{nome}: texto repetido')
+        for en, pt, limite in lista:
+            if codigos(en) != codigos(pt):
+                erros.append(f'{nome}: codigos diferentes: {en!r} -> {pt!r}')
+            if any(ord(c) > 255 for c in pt):
+                erros.append(f'{nome}: letra fora da fonte: {pt!r}')
+            if limite and ds(pt) > limite:
+                erros.append(f'{nome}: {ds(pt)} px, cabem {limite}: {pt!r}')
+    for t in COLUNA[:3] + COLUNA[4:8] + ['GEAR', 'ATENDER']:
+        if larg_coluna(t) > 38:
+            erros.append(f'coluna: {larg_coluna(t)} px, cabem 38: {t}')
+    for k, v in LETRAS.items():
+        if [len(l) for l in v.split()] != [4] * 9:
+            erros.append(f'letra {k}: desenho errado')
+    if pasta:
+        for nome in TEXTOS:
+            traduzir(nome, (Path(pasta) / 'soulsilver3ds/platform' / nome).read_text(encoding='utf-8'))
+    print('\n'.join(erros) or f'painel: tudo cabe ({sum(map(len, TEXTOS.values()))} textos)')
+    return not erros
+
+
+if __name__ == '__main__':
+    import sys
+    raise SystemExit(not conferir(*sys.argv[1:2]))

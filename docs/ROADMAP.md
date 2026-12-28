@@ -333,7 +333,8 @@ Pokédex estão conferidas no console.
         (PS, Nv, PB) e etiquetas de categoria do Palco. Falta ver no jogo.
 - [x] Pokéathlon, Safári e Fronteira de Batalha.
 - [x] Menu de configurações do port (L + R + Y): `port/ajustes/plataforma/menu_pt.py`.
-- [ ] Botões do painel inferior do port (BOXES, SEARCH, WX) e páginas Y da batalha.
+- [x] Painel inferior do port: `port/ajustes/plataforma/painel_pt.py` (ver a Fase 7).
+- [ ] Páginas Y da batalha.
 - [x] Voltorb Flip (`msg_0039`) e Concurso de Insetos (`msg_0246`), em 27/12/2026.
 - [x] Registro de Batalhas (`msg_0013`, `msg_0026`), em 28/12/2026: vídeos, buscas, rankings,
       erros de conexão e as estatísticas do Registro da Fronteira.
@@ -436,10 +437,15 @@ Estes textos estão no código do port, não na ROM.
       emerald3ds, escolhida na compilação ou nas configurações.
 - [ ] Tabelas fixas de espécies, golpes, habilidades e áreas: preferir ler os
       nomes do arquivo de mensagens, para não haver duas traduções.
-- [ ] Configurações: abas, linhas e descrições.
-- [ ] Painel da tela de toque: mapa, equipe, bolsa, telefone e rádio.
+- [x] Configurações: abas, linhas e descrições (`menu_pt.py`).
+- [x] Painel da tela de toque: coluna de botões, mapa, telefone, rádio, equipe, bolsa,
+      ovos, clima, DexNav e seus avisos (`painel_pt.py`). Os lugares e os itens vêm do
+      jogo, agora com acento (ajuste `9592`), e os golpes vêm do catálogo `0750`.
+  - [ ] Compilar com o `painel_pt.py` e o ajuste `9592`.
+  - [ ] Ver no jogo: a coluna de botões, as abas, uma busca no DexNav, o rádio, a Creche
+        e, em Kanto, se as áreas continuam escondidas até a primeira visita.
 - [ ] Dados de batalha, captura e dano.
-- [ ] Mapa de encontros e DexNav.
+- [x] Mapa de encontros e DexNav (`painel_pt.py`).
 - [ ] Conquistas, fitas, tarefas diárias e festivais.
 - [ ] Tela de abertura, avisos e mensagens de erro.
 - [ ] Registros internos (`log.txt`) ficam em inglês, para relatar erros ao autor.
