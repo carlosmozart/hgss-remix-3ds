@@ -1,4 +1,4 @@
-# Fala Fácil: vida e passatempos. A ordem alfabética das listas ainda é a do inglês.
+# Fala Fácil: vida e passatempos. A ordem das listas vem de tools/ordem_fala_facil.py.
 #! nomes dialogo tela=72 largura=72
 
 [0] 009285ed4f

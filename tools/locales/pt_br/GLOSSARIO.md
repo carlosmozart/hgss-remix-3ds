@@ -387,6 +387,8 @@ Escolhas do projeto; não achei nome oficial para as Copas.
   (Tough Words) e UNIÃO. Confirm é PRONTO, para caber no botão.
 - Frases (`dialogos/0292.txt` a `0296.txt`): a palavra pode ser de qualquer gênero e número, então
   não leva artigo nem adjetivo que dependa dela, sempre que der.
+- Habilidades (`0721.txt`): as de `0720.txt` em maiúsculas. Para caber em 72 px, RITMO PRÓP.
+  (Own Tempo), ESPÍR. VITAL (Vital Spirit) e CORPO GELO (Ice Body).
 - Howling é MICROFONIA; Gommage, ESFOLIAÇÃO; Money Rate, JUROS; Ace Card, TRUNFO.
 
 ### Menu do port (L + R + Y)

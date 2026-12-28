@@ -1,4 +1,4 @@
-# Fala Fácil: Sala União. A ordem alfabética das listas ainda é a do inglês.
+# Fala Fácil: Sala União. A ordem das listas vem de tools/ordem_fala_facil.py.
 #! nomes dialogo tela=72 largura=72
 [0] ~INDIVIDUAL
 [1] ~DUPLA

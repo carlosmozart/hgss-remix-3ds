@@ -341,6 +341,7 @@ Pokédex estão conferidas no console.
   - [x] Ordem alfabética portuguesa nas listas por grupo e por letra, em 28/12/2026 (ajuste
         `9599`, gerado por `tools/ordem_fala_facil.py`). As palavras são guardadas como
         números, então saves e trocas não mudam. Testado no computador, fora do jogo.
+  - [x] Nomes das Habilidades em maiúsculas (`msg_0721`), os mesmos do `0720`, em 28/12/2026.
   - [ ] Compilar o jogo com o ajuste `9599`.
   - [x] A tela de escolha (`msg_0282` a `0284`) e as 100 frases que usam as palavras (`0292` a
         `0296`), em 28/12/2026.

@@ -1,4 +1,4 @@
-# Fala Fácil: treinador e batalha. A ordem alfabética das listas ainda é a do inglês.
+# Fala Fácil: treinador e batalha. A ordem das listas vem de tools/ordem_fala_facil.py.
 #! nomes dialogo tela=72 largura=72
 
 [0] b2f336131b
