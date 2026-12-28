@@ -377,6 +377,14 @@ Escolhas do projeto; não achei nome oficial para as Copas.
 - Estatísticas sem “Nº de”: “Ovos chocados”. Dr. Footstep é Dr. Pegada; Spin Trade, Troca
   Giratória; Spheres, Esferas; Underground, Subterrâneo.
 
+### Fala Fácil
+
+- As palavras (`dialogos/0285.txt` a `0291.txt`) seguem o emerald3ds: maiúsculas, até 72 px, forma
+  neutra quando há e masculino quando não há.
+- Diferenças: BOAS-VINDAS em vez de BEM-VINDO, por ser neutro; RENDER-SE em vez de RENDER.
+- Sala União: INDIVIDUAL, DUPLA, MISTA, MÚLTIPLA; CÓD. AMIGO (Friend Code) e CHAT DE VOZ.
+- Howling é MICROFONIA; Gommage, ESFOLIAÇÃO; Money Rate, JUROS; Ace Card, TRUNFO.
+
 ### Menu do port (L + R + Y)
 
 - Abas: VISUAL, BATALHA, JOGO, SISTEMA e TESTES. Nomes e explicações em

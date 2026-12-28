@@ -1,0 +1,109 @@
+# Fala Fácil: cumprimentos e vozes. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+[0] ~KONNICHIWA
+[1] ~OLÁ
+[2] ~BONJOUR
+[3] ~CIAO
+[4] ~HALLO
+[5] ~HOLA
+[6] ~PACIÊNCIA
+[7] ~AAH
+[8] ~AHAHA
+[9] ~HÃ?
+[10] ~OBRIGADO
+[11] ~SEM PROBLEMA
+[12] ~NÃÃO
+[13] ~SIM
+[14] ~LÁ VAI
+[15] ~VAMOS
+[16] ~AÍ VOU EU
+[17] ~É
+[18] ~BOAS-VINDAS
+[19] ~ARGH
+[20] ~DEIXA EU VER
+[21] ~HUMM
+[22] ~EITA
+[23] ~GRRRAAAR!
+[24] ~UAU
+[25] ~RISO ABAFADO
+[26] ~RISO FOFO
+[27] ~SURREAL
+[28] ~CHORA
+[29] ~OK
+[30] ~CONCORDO
+[31] ~HEIN?
+[32] ~BUÁÁ
+[33] ~HEHEHE
+[34] ~EI
+[35] ~AH, SIM
+[36] ~NOSSA!
+[37] ~EEEI
+[38] ~SAUDAÇÕES
+[39] ~OPS
+[40] ~MUITO BEM
+[41] ~MINHA NOSSA
+[42] ~IIH
+[43] ~IÁÁÁ
+[44] ~RISADINHA
+[45] ~ME DÁ
+[46] ~GUAHAHAHA
+[47] ~AFF
+[48] ~DESCULPA
+[49] ~ME PERDOE
+[50] ~SINTO MUITO
+[51] ~EI!
+[52] ~ADEUS
+[53] ~VALEU
+[54] ~CHEGUEI
+[55] ~PRANTO
+[56] ~PERDÃO
+[57] ~MIL PERDÕES
+[58] ~ATÉ MAIS
+[59] ~COM LICENÇA
+[60] ~ENTÃO TÁ
+[61] ~TSC
+[62] ~CORAR
+[63] ~PODE IR
+[64] ~SAÚDE
+[65] ~EI?
+[66] ~E AÍ?
+[67] ~HÃ?
+[68] ~NÃO
+[69] ~SUSPIRO
+[70] ~OIÊ
+[71] ~AHAM
+[72] ~TÁ, TÁ
+[73] ~TCHAU
+[74] ~PRAZER
+[75] ~HAHAHA
+[76] ~AIIIÊ
+[77] ~RIÁÁ
+[78] ~MUAHAHAHA
+[79] ~KKK
+[80] ~BUFO
+[81] ~HUMF
+[82] ~EI
+[83] ~HE-HE-HE
+[84] ~HEH
+[85] ~HOHOHO
+[86] ~AÍ ESTÁ
+[87] ~AI, AI
+[88] ~ATÉ LOGO
+[89] ~BRAVO
+[90] ~MUFUFU
+[91] ~HMMM
+[92] ~ALÔ?
+[93] ~OI, OI
+[94] ~NEM PENSAR
+[95] ~IUPI
+[96] ~FALA AÍ
+[97] ~BOAS-VINDAS
+[98] ~OK
+[99] ~ABRAÇOS
+[100] ~LALALÁ
+[101] ~ÊÊ
+[102] ~UÁÁÁ
+[103] ~UAU
+[104] ~BU!
+[105] ~UAHAHA
+[106] ~…

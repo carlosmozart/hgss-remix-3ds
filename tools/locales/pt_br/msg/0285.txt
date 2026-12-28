@@ -1,0 +1,116 @@
+# Fala Fácil: treinador e batalha. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+
+[0] b2f336131b
+CONFRONTO
+
+[1] 2bd8d3e7d0
+Nº 1
+
+[2] 9d753e97ce
+PREPARAÇÃO
+
+[3] 725ac89c26
+VENCE
+
+[4] df02320017
+SEM CHANCE
+
+[5] 9ee6f5d16c
+ESPÍRITO
+
+[6] 233f8e0815
+TRUNFO
+
+[7] 0a8665e24c
+VAMOS LÁ
+
+[8] df86d4b6db
+ATACAR
+
+[9] 31f550ac3f
+RENDER-SE
+
+[10] 64cbf7e194
+CORAGEM
+
+[11] fcbfa876c2
+TALENTO
+
+[12] b571d21b72
+ESTRATÉGIA
+
+[13] ce71241b2a
+PARTIDA
+
+[14] 6f5794b900
+VITÓRIA
+
+[15] 173d63cb15
+SENTIDO
+
+[16] db2cccb472
+CONTRA
+
+[17] 44f17af7e2
+LUTA
+
+[18] c2b6b521a7
+PODER
+
+[19] e9166b5b8a
+DESAFIO
+
+[20] f38464c067
+FORTE
+
+[21] e0b17863d0
+PEGA LEVE
+
+[22] 7a6f74ccd8
+OPONENTE
+
+[23] 331e71d760
+GÊNIO
+
+[24] b9da8246f5
+LENDA
+
+[25] ce9e1aaf32
+BATALHA
+
+[26] bc62a1966b
+LUTAR
+
+[27] 6ee3d114d7
+REVIVER
+
+[28] 4c6c9e97e2
+PONTOS
+
+[29] 41e4df808c
+SÉRIO
+
+[30] 72ab4b12b8
+DERROTA
+
+[31] b51dab963d
+PARCEIRO
+
+[32] aaaff748ef
+INVENCÍVEL
+
+[33] 493f11f4dd
+FÁCIL
+
+[34] ad3bf419c6
+FRACO
+
+[35] 5ed4e3cebc
+MOLEZA
+
+[36] 3bf08a84f1
+GOLPE
+
+[37] 6df205ccba
+TREINADOR

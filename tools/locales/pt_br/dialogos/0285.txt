@@ -1,0 +1,40 @@
+# Fala Fácil: treinador e batalha. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+[0] ~CONFRONTO
+[1] ~Nº 1
+[2] ~PREPARAÇÃO
+[3] ~VENCE
+[4] ~SEM CHANCE
+[5] ~ESPÍRITO
+[6] ~TRUNFO
+[7] ~VAMOS LÁ
+[8] ~ATACAR
+[9] ~RENDER-SE
+[10] ~CORAGEM
+[11] ~TALENTO
+[12] ~ESTRATÉGIA
+[13] ~PARTIDA
+[14] ~VITÓRIA
+[15] ~SENTIDO
+[16] ~CONTRA
+[17] ~LUTA
+[18] ~PODER
+[19] ~DESAFIO
+[20] ~FORTE
+[21] ~PEGA LEVE
+[22] ~OPONENTE
+[23] ~GÊNIO
+[24] ~LENDA
+[25] ~BATALHA
+[26] ~LUTAR
+[27] ~REVIVER
+[28] ~PONTOS
+[29] ~SÉRIO
+[30] ~DERROTA
+[31] ~PARCEIRO
+[32] ~INVENCÍVEL
+[33] ~FÁCIL
+[34] ~FRACO
+[35] ~MOLEZA
+[36] ~GOLPE
+[37] ~TREINADOR

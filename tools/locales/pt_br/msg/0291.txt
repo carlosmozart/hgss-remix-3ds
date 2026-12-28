@@ -1,0 +1,71 @@
+# Fala Fácil: Sala União. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+
+[0] 36fb236688
+INDIVIDUAL
+
+[1] 097274c5c7
+DUPLA
+
+[2] 94554fb98e
+MISTA
+
+[3] acbae79ba5
+MÚLTIPLA
+
+[4] dd37a17fcf
+NÍVEL 50
+
+[5] 40a5ce8c46
+NÍVEL 100
+
+[6] c2df12bd72
+COLISEU
+
+[7] 79892c9525
+POKéMON
+
+[8] 4c495879a1
+DESENHO
+
+[9] 31355a2868
+REGISTRO
+
+[10] fb939d7dad
+PEGUEI
+
+[11] 26bc51b8c2
+PAPO
+
+[12] dbf844f672
+CÓD. AMIGO
+
+[13] adecadb5b8
+CONEXÃO
+
+[14] b79286866b
+CHAT DE VOZ
+
+[15] 8a648c3b2d
+WI-FI
+
+[16] a44028b4e5
+SUBTERRÂNEO
+
+[17] 363cb5cb9b
+UNIÃO
+
+[18] 49abb001e9
+POFFIN
+
+[19] 22f1dfb18d
+CONCURSO
+
+[20] fbd1b89e76
+TORRE BAT.
+
+[21] 535f9bbd4d
+GTS
+
+[22] ff13338a1b
+BASE SECRETA

@@ -1,0 +1,34 @@
+# Fala Fácil: palavras difíceis. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+[0] ~TONS TERRA
+[1] ~IMPLANTE
+[2] ~RAZÃO ÁUREA
+[3] ~ANTOLOGIA
+[4] ~ESTIBORDO
+[5] ~JUROS
+[6] ~RESOLUÇÃO
+[7] ~CADENZA
+[8] ~EDUCAÇÃO
+[9] ~CUBISMO
+[10] ~PONTO-CRUZ
+[11] ~ARTÉRIA
+[12] ~MASSA ÓSSEA
+[13] ~ESFOLIAÇÃO
+[14] ~STREAMING
+[15] ~CONDUÇÃO
+[16] ~COPYRIGHT
+[17] ~TWO-STEP
+[18] ~CONTORNO
+[19] ~NEUTRINO
+[20] ~MICROFONIA
+[21] ~PLANILHA
+[22] ~GMT
+[23] ~IRRITAÇÃO
+[24] ~FRACTAIS
+[25] ~FLAMBADO
+[26] ~AÇÕES
+[27] ~NÍVEL DE PH
+[28] ~VETOR
+[29] ~POLIFENOL
+[30] ~UBÍQUO
+[31] ~SONO REM

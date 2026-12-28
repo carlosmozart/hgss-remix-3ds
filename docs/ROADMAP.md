@@ -336,7 +336,12 @@ Pokédex estão conferidas no console.
   - [ ] Ver em jogo: o menu inicial, a lista de locais de batalha e as estatísticas. Vários
         botões e nomes de locais ficaram mais largos que os do inglês.
 - [ ] Condições, tipos e atributos com as abreviações do glossário.
-- [ ] Fala Fácil, com a ordem alfabética refeita.
+- [ ] Fala Fácil:
+  - [x] As 389 palavras (`msg_0285` a `0291`), em 28/12/2026; 246 vieram do emerald3ds.
+  - [ ] Refazer a ordem alfabética das listas, que ainda é a do inglês. Conferir antes, no
+        código, que o save e as trocas guardam as palavras como números.
+  - [ ] A tela de escolha (`msg_0282` a `0284`) e as frases que usam as palavras (`0292` em diante).
+  - [ ] Ver em jogo.
 - [ ] Pokéwalker, GTS, Mystery Gift e Union Room.
 - [ ] **Gráficos com palavras:** inventário, depois ícones de tipo e condição,
       botões da tela de toque, títulos e logo. Só arte própria no repositório; o

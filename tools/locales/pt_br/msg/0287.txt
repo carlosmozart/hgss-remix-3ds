@@ -1,0 +1,323 @@
+# Fala Fácil: cumprimentos e vozes. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+
+[0] 152f0a6e6b
+KONNICHIWA
+
+[1] c65f99f8c5
+OLÁ
+
+[2] 9d44a553d8
+BONJOUR
+
+[3] 269d81f32e
+CIAO
+
+[4] 163f5910b9
+HALLO
+
+[5] 261c5ad457
+HOLA
+
+[6] 518aa2f480
+PACIÊNCIA
+
+[7] 9441127469
+AAH
+
+[8] a1fc74370c
+AHAHA
+
+[9] 012c8efd07
+HÃ?
+
+[10] ffa4516bff
+OBRIGADO
+
+[11] b3088a8909
+SEM PROBLEMA
+
+[12] 0bf3c3d382
+NÃÃO
+
+[13] 8fff039853
+SIM
+
+[14] d83d276396
+LÁ VAI
+
+[15] 8432635fd2
+VAMOS
+
+[16] a93324ae72
+AÍ VOU EU
+
+[17] aef62a01cc
+É
+
+[18] 0139615b45
+BOAS-VINDAS
+
+[19] be4c4992c3
+ARGH
+
+[20] c5757ba87f
+DEIXA EU VER
+
+[21] a4a616525a
+HUMM
+
+[22] 816cb64019
+EITA
+
+[23] cd4b063beb
+GRRRAAAR!
+
+[24] eef81420a3
+UAU
+
+[25] a3f955c6bb
+RISO ABAFADO
+
+[26] 6699c9d2b5
+RISO FOFO
+
+[27] b8829ce170
+SURREAL
+
+[28] 341f1ea3c5
+CHORA
+
+[29] 9ce3bd4224
+OK
+
+[30] 2fb7c47c43
+CONCORDO
+
+[31] 5831b746ea
+HEIN?
+
+[32] 7fcaa7b7ba
+BUÁÁ
+
+[33] f3f665443e
+HEHEHE
+
+[34] a880c390a6
+EI
+
+[35] 14dfd9af43
+AH, SIM
+
+[36] f99647838c
+NOSSA!
+
+[37] 0ed3441a16
+EEEI
+
+[38] e2c3787421
+SAUDAÇÕES
+
+[39] 6ad21d0a20
+OPS
+
+[40] 09ed688d70
+MUITO BEM
+
+[41] e3272b27f0
+MINHA NOSSA
+
+[42] 1ac80603d8
+IIH
+
+[43] e38344607e
+IÁÁÁ
+
+[44] f1f7affb14
+RISADINHA
+
+[45] 7d32d0972e
+ME DÁ
+
+[46] 58a7db81d0
+GUAHAHAHA
+
+[47] a789f2f919
+AFF
+
+[48] 08b4b7de83
+DESCULPA
+
+[49] 1840f257a8
+ME PERDOE
+
+[50] fa2c1e5777
+SINTO MUITO
+
+[51] d99032d2fa
+EI!
+
+[52] 24cdc930cf
+ADEUS
+
+[53] 04209ee721
+VALEU
+
+[54] c46be5082b
+CHEGUEI
+
+[55] bb61f7c00d
+PRANTO
+
+[56] 7a25a3522c
+PERDÃO
+
+[57] d085d9d813
+MIL PERDÕES
+
+[58] c23aca1285
+ATÉ MAIS
+
+[59] 8047baa862
+COM LICENÇA
+
+[60] 9de3b3cfa0
+ENTÃO TÁ
+
+[61] e984a7c683
+TSC
+
+[62] f58156ee25
+CORAR
+
+[63] c07dacf64b
+PODE IR
+
+[64] 3ecc70e50d
+SAÚDE
+
+[65] 46261e4523
+EI?
+
+[66] 61049bed93
+E AÍ?
+
+[67] 012c8efd07
+HÃ?
+
+[68] a0509b7780
+NÃO
+
+[69] bdedbbabc6
+SUSPIRO
+
+[70] 253420c115
+OIÊ
+
+[71] fc84357dc5
+AHAM
+
+[72] cca20c4607
+TÁ, TÁ
+
+[73] c46b7d7e0f
+TCHAU
+
+[74] 71e1412641
+PRAZER
+
+[75] 92e9fd1a04
+HAHAHA
+
+[76] 7cde0b22ed
+AIIIÊ
+
+[77] d54832b3de
+RIÁÁ
+
+[78] 9f7eac0e0d
+MUAHAHAHA
+
+[79] 8a30407962
+KKK
+
+[80] 27512a5c43
+BUFO
+
+[81] 7946c5716e
+HUMF
+
+[82] a880c390a6
+EI
+
+[83] 80127a474a
+HE-HE-HE
+
+[84] 2ad74d51d6
+HEH
+
+[85] acc72f6222
+HOHOHO
+
+[86] 941379bfd6
+AÍ ESTÁ
+
+[87] 995752b5e5
+AI, AI
+
+[88] cebab85864
+ATÉ LOGO
+
+[89] d5d8bd5bbe
+BRAVO
+
+[90] b5cd52599d
+MUFUFU
+
+[91] 251f18d4e6
+HMMM
+
+[92] 9f5318dfe4
+ALÔ?
+
+[93] 8144227787
+OI, OI
+
+[94] 461abd8c08
+NEM PENSAR
+
+[95] 5aba460ca2
+IUPI
+
+[96] 5cd0bd9220
+FALA AÍ
+
+[97] 0139615b45
+BOAS-VINDAS
+
+[98] 9ce3bd4224
+OK
+
+[99] d18950862c
+ABRAÇOS
+
+[100] e0f0d17d40
+LALALÁ
+
+[101] 09c150cda7
+ÊÊ
+
+[102] fdd6678a6f
+UÁÁÁ
+
+[103] eef81420a3
+UAU
+
+[104] 059171b975
+BU!
+
+[105] c889f91805
+UAHAHA
+
+[106] 6eae3a5b06
+…

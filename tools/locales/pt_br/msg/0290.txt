@@ -1,0 +1,98 @@
+# Fala Fácil: palavras difíceis. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+
+[0] 66114c5321
+TONS TERRA
+
+[1] 16849f1f5e
+IMPLANTE
+
+[2] 9d773c636f
+RAZÃO ÁUREA
+
+[3] 0c46541778
+ANTOLOGIA
+
+[4] 3c9b12a950
+ESTIBORDO
+
+[5] 035154b2bb
+JUROS
+
+[6] 637e3133ea
+RESOLUÇÃO
+
+[7] fb1acfd07c
+CADENZA
+
+[8] 593583b7da
+EDUCAÇÃO
+
+[9] 6a9fff5312
+CUBISMO
+
+[10] fefef6d565
+PONTO-CRUZ
+
+[11] 944d638ae4
+ARTÉRIA
+
+[12] 2f636096f9
+MASSA ÓSSEA
+
+[13] 9dfabb8576
+ESFOLIAÇÃO
+
+[14] 0247ce357c
+STREAMING
+
+[15] a7ed3adccc
+CONDUÇÃO
+
+[16] e352fc138c
+COPYRIGHT
+
+[17] 4b87ffd671
+TWO-STEP
+
+[18] c13514c117
+CONTORNO
+
+[19] 66f44785bd
+NEUTRINO
+
+[20] f961fce68f
+MICROFONIA
+
+[21] afda478b88
+PLANILHA
+
+[22] d84234ce9f
+GMT
+
+[23] 74d5c79b6b
+IRRITAÇÃO
+
+[24] a696e54a4c
+FRACTAIS
+
+[25] f28924fc4e
+FLAMBADO
+
+[26] d2396b3c0d
+AÇÕES
+
+[27] 089514d961
+NÍVEL DE PH
+
+[28] 4d521d9c0e
+VETOR
+
+[29] bb02f2f17b
+POLIFENOL
+
+[30] 529faab3e6
+UBÍQUO
+
+[31] b33cd9ff4b
+SONO REM

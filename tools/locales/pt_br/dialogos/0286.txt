@@ -1,0 +1,40 @@
+# Fala Fácil: pessoas. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+[0] ~OPONENTE
+[1] ~EU
+[2] ~VOCÊ
+[3] ~MÃE
+[4] ~AVÔ
+[5] ~TIO
+[6] ~PAI
+[7] ~GAROTO
+[8] ~ADULTO
+[9] ~IRMÃO
+[10] ~IRMÃ
+[11] ~AVÓ
+[12] ~TIA
+[13] ~PAIS
+[14] ~IDOSO
+[15] ~MIM
+[16] ~GAROTA
+[17] ~MOÇA
+[18] ~FAMÍLIA
+[19] ~ELA
+[20] ~ELE
+[21] ~VOCÊ
+[22] ~IRMÃOS
+[23] ~CRIANÇAS
+[24] ~SR.
+[25] ~SRA.
+[26] ~EU MESMO
+[27] ~QUEM
+[28] ~AMIGO
+[29] ~ALIADO
+[30] ~PESSOA
+[31] ~CRIANÇAS
+[32] ~EU
+[33] ~TODO MUNDO
+[34] ~RIVAL
+[35] ~EU
+[36] ~EU
+[37] ~BEBÊ

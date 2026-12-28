@@ -1,0 +1,116 @@
+# Fala Fácil: pessoas. A ordem alfabética das listas ainda é a do inglês.
+#! nomes dialogo tela=72 largura=72
+
+[0] 9749741ff0
+OPONENTE
+
+[1] ca73ab6556
+EU
+
+[2] af319eaa7d
+VOCÊ
+
+[3] e84950a2fd
+MÃE
+
+[4] 6c0d6831f5
+AVÔ
+
+[5] bb2f5307be
+TIO
+
+[6] 0128860a58
+PAI
+
+[7] 0858b75d3b
+GAROTO
+
+[8] e48969c468
+ADULTO
+
+[9] bde0dc2907
+IRMÃO
+
+[10] d14baf2654
+IRMÃ
+
+[11] 778aef8293
+AVÓ
+
+[12] 6f24627ca6
+TIA
+
+[13] f14bb8d473
+PAIS
+
+[14] df9f267672
+IDOSO
+
+[15] b4d362cfcf
+MIM
+
+[16] 333d234676
+GAROTA
+
+[17] bdd102dc32
+MOÇA
+
+[18] d77ba39cee
+FAMÍLIA
+
+[19] 0fb91ddda3
+ELA
+
+[20] e91e1b3075
+ELE
+
+[21] af319eaa7d
+VOCÊ
+
+[22] 22d61b8ddc
+IRMÃOS
+
+[23] e4100ce7c2
+CRIANÇAS
+
+[24] c55fb312c6
+SR.
+
+[25] 257ee7926e
+SRA.
+
+[26] 0083d0a825
+EU MESMO
+
+[27] 66be473b78
+QUEM
+
+[28] 1ea03fc165
+AMIGO
+
+[29] f5802d0c76
+ALIADO
+
+[30] 1a25d6db02
+PESSOA
+
+[31] e4100ce7c2
+CRIANÇAS
+
+[32] ca73ab6556
+EU
+
+[33] 9bb5cfa8a9
+TODO MUNDO
+
+[34] fc89e199b4
+RIVAL
+
+[35] ca73ab6556
+EU
+
+[36] ca73ab6556
+EU
+
+[37] 76e7400910
+BEBÊ
