@@ -391,6 +391,13 @@ Escolhas do projeto; não achei nome oficial para as Copas.
   (Own Tempo), ESPÍR. VITAL (Vital Spirit) e CORPO GELO (Ice Body).
 - Howling é MICROFONIA; Gommage, ESFOLIAÇÃO; Money Rate, JUROS; Ace Card, TRUNFO.
 
+### Selos, Acessórios e Cenários
+
+- Escolhas do projeto, sem nome oficial encontrado. Selo + tipo + letra: Selo Coração A; os das letras, Selo A.
+  Ele-Seal é Selo Raio; Song, Canção; Twinkle, Cintilante.
+- Backdrop é Cenário (e não Fundo). Barrette é Presilha; Specs, Óculos; Fluff, Tufo.
+- Os nomes na lista (`0216.txt`) são abreviados acima de 86 px; com artigo (`0217.txt`), por extenso.
+
 ### Sala União
 
 - Mix records é misturar recordes; Spin Trade, Troca Giratória; leader, quem lidera o grupo.

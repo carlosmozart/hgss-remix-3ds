@@ -1,0 +1,242 @@
+# Nomes dos Selos. O nome mais largo em inglês tem 68 px; a faixa do Estojo aceita mais.
+#! largura=80 codigos=32 unicos
+
+[1] af9a7fcb6b
+Selo Coração A
+
+[2] dc5ca056ad
+Selo Coração B
+
+[3] c6aa35537c
+Selo Coração C
+
+[4] a6c82a899b
+Selo Coração D
+
+[5] 84e8e06491
+Selo Coração E
+
+[6] 592ce94b0c
+Selo Coração F
+
+[7] 40d36ac21f
+Selo Estrela A
+
+[8] a85b97ef84
+Selo Estrela B
+
+[9] 964f2a298e
+Selo Estrela C
+
+[10] eb3ac31da7
+Selo Estrela D
+
+[11] f69c29dc6a
+Selo Estrela E
+
+[12] 1f884c2332
+Selo Estrela F
+
+[13] 5f7873dfcc
+Selo Linha A
+
+[14] 7a1b11252a
+Selo Linha B
+
+[15] 64bfeb7cac
+Selo Linha C
+
+[16] d43dee0899
+Selo Linha D
+
+[17] 2e66925dc1
+Selo Fumaça A
+
+[18] 687df27b28
+Selo Fumaça B
+
+[19] c87678c914
+Selo Fumaça C
+
+[20] a435579c66
+Selo Fumaça D
+
+[21] 6743d26575
+Selo Raio A
+
+[22] a39d03fb36
+Selo Raio B
+
+[23] 9247fd876b
+Selo Raio C
+
+[24] f0c5ff33dc
+Selo Raio D
+
+[25] 16be853fbf
+Selo Espuma A
+
+[26] bb42215851
+Selo Espuma B
+
+[27] 12839dad37
+Selo Espuma C
+
+[28] 4884b40882
+Selo Espuma D
+
+[29] dada489ff6
+Selo Fogo A
+
+[30] 6135aa5970
+Selo Fogo B
+
+[31] 6257a2ef98
+Selo Fogo C
+
+[32] 7dc0581f0d
+Selo Fogo D
+
+[33] 0d0b74802c
+Selo Festa A
+
+[34] 2d81636791
+Selo Festa B
+
+[35] 1e639cdf91
+Selo Festa C
+
+[36] 4588e28fe1
+Selo Festa D
+
+[37] 38b6a6f314
+Selo Flora A
+
+[38] 1d4033b10c
+Selo Flora B
+
+[39] 1ac8ba7669
+Selo Flora C
+
+[40] 1fd484983b
+Selo Flora D
+
+[41] 2f8e67886b
+Selo Flora E
+
+[42] cea74ef156
+Selo Flora F
+
+[43] 873ea39dab
+Selo Canção A
+
+[44] 4a7e15d916
+Selo Canção B
+
+[45] 3ed28f6545
+Selo Canção C
+
+[46] f5f59ae831
+Selo Canção D
+
+[47] 4ce5e8d1c4
+Selo Canção E
+
+[48] e2524b43f6
+Selo Canção F
+
+[49] 9634720679
+Selo Canção G
+
+[50] 819e7cd981
+Selo A
+
+[51] f94d7d4890
+Selo B
+
+[52] 97d19e274f
+Selo C
+
+[53] 1ad687dc24
+Selo D
+
+[54] 2db63da43c
+Selo E
+
+[55] a9d3e11813
+Selo F
+
+[56] c6ae1eb4ad
+Selo G
+
+[57] 84cbc7c69a
+Selo H
+
+[58] af863e1641
+Selo I
+
+[59] 2ca6eed103
+Selo J
+
+[60] 794177f2b2
+Selo K
+
+[61] 8e85d56e17
+Selo L
+
+[62] 8502c6c9c0
+Selo M
+
+[63] 453f185733
+Selo N
+
+[64] b3e88c25e8
+Selo O
+
+[65] 49ff577949
+Selo P
+
+[66] d0517d9439
+Selo Q
+
+[67] b6540b5f27
+Selo R
+
+[68] 7e07e90662
+Selo S
+
+[69] daedf78ba3
+Selo T
+
+[70] 21f502af4c
+Selo U
+
+[71] d3126f25f2
+Selo V
+
+[72] f67bd788f4
+Selo W
+
+[73] 0abb64bada
+Selo X
+
+[74] a8580500b2
+Selo Y
+
+[75] 35c6973119
+Selo Z
+
+[76] d8deed9f09
+Selo Choque
+
+[77] f21ca9bf04
+Selo Misterioso
+
+[78] 002b4cd83a
+Selo Líquido
+
+[79] 678bdf6c2f
+Selo Explosão
+
+[80] d6d5fb57f8
+Selo Cintilante

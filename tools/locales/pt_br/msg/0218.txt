@@ -1,0 +1,56 @@
+# Nomes dos Cenários para enfeitar Pokémon.
+#! largura=91 codigos=32 unicos
+
+[0] 1010eccd8e
+Enfeitar
+
+[1] 508b61bc1e
+Rancho
+
+[2] e604bed7ee
+Cidade à Noite
+
+[3] ec65d8ee93
+Cidade Nevada
+
+[4] 88e7a725f7
+Ardente
+
+[5] 19a7100892
+Espaço Sideral
+
+[6] 559b271cb1
+Nuvem Cúmulo
+
+[7] f6db3f96e9
+Deserto
+
+[8] 69b7775af7
+Campo de Flores
+
+[9] 7397e9245b
+Sala do Futuro
+
+[10] 836471556a
+Mar Aberto
+
+[11] 7a1fb0c09c
+Escuridão Total
+
+[12] 9afcfffb8f
+Sala de Tatame
+
+[13] 26625e433c
+Sala de Biscoito
+
+[14] 9a24004c88
+Fundo do Mar
+
+[15] 64c6ff868b
+Subterrâneo
+
+[16] b3d97fd6de
+Céu
+
+[17] c98d5502da
+Teatro

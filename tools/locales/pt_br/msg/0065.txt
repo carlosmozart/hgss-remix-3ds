@@ -112,7 +112,7 @@ Sinto muito. Nenhum número bateu…
 O último número bateu. Você ganhou o\nquarto prêmio!\r
 
 [37] 69e119a4ca
-Você ganhou um novo Fundo para usar\nnos Provadores.
+Você ganhou um novo Cenário para usar\nnos Provadores.
 
 [38] 7f2be092d8
 Os dois últimos números bateram. Você\nganhou o terceiro prêmio!\r

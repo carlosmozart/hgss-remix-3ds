@@ -1,0 +1,242 @@
+# Nomes dos Selos no plural.
+#! largura=92 codigos=32 unicos
+
+[1] 3e40c519c2
+Selos Coração A
+
+[2] 4c922f383e
+Selos Coração B
+
+[3] c1b84cce60
+Selos Coração C
+
+[4] a2a2c8337d
+Selos Coração D
+
+[5] 021e97ca1c
+Selos Coração E
+
+[6] ff1e0e85cf
+Selos Coração F
+
+[7] ea48c5e4c7
+Selos Estrela A
+
+[8] 6321171c1c
+Selos Estrela B
+
+[9] b8eed42bee
+Selos Estrela C
+
+[10] cb349333ff
+Selos Estrela D
+
+[11] 35f40c8ba3
+Selos Estrela E
+
+[12] a6747a1931
+Selos Estrela F
+
+[13] 7733a711dc
+Selos Linha A
+
+[14] 7ee624f3db
+Selos Linha B
+
+[15] 0569549901
+Selos Linha C
+
+[16] fe0ce7e7a3
+Selos Linha D
+
+[17] 9a9340c7fb
+Selos Fumaça A
+
+[18] 171873d9ad
+Selos Fumaça B
+
+[19] 16c3573a83
+Selos Fumaça C
+
+[20] 4078db9455
+Selos Fumaça D
+
+[21] 6916938d75
+Selos Raio A
+
+[22] 94904711e7
+Selos Raio B
+
+[23] bcee5f4fd1
+Selos Raio C
+
+[24] 424a819e00
+Selos Raio D
+
+[25] 4f16127b66
+Selos Espuma A
+
+[26] 0603fbb2bd
+Selos Espuma B
+
+[27] 43832e4a3b
+Selos Espuma C
+
+[28] 546687c961
+Selos Espuma D
+
+[29] afb18c2321
+Selos Fogo A
+
+[30] 7ec0bbf5d5
+Selos Fogo B
+
+[31] c1a6f07ecc
+Selos Fogo C
+
+[32] 985d237473
+Selos Fogo D
+
+[33] f75cea32b5
+Selos Festa A
+
+[34] cf46824646
+Selos Festa B
+
+[35] 5148fc36ba
+Selos Festa C
+
+[36] 59702dd99f
+Selos Festa D
+
+[37] 11866a7329
+Selos Flora A
+
+[38] c04b59ced1
+Selos Flora B
+
+[39] 8e6b24fc30
+Selos Flora C
+
+[40] aff72ad1c9
+Selos Flora D
+
+[41] 2a5b83145f
+Selos Flora E
+
+[42] ff51eb04d9
+Selos Flora F
+
+[43] c9471a1c63
+Selos Canção A
+
+[44] 9e32db4596
+Selos Canção B
+
+[45] ac2fe25a03
+Selos Canção C
+
+[46] 05448625f0
+Selos Canção D
+
+[47] 4528992800
+Selos Canção E
+
+[48] e222b84c63
+Selos Canção F
+
+[49] ba2e620b77
+Selos Canção G
+
+[50] b5847e0e2c
+Selos A
+
+[51] 8ad1ce1a39
+Selos B
+
+[52] ae250a43b6
+Selos C
+
+[53] e80f0dc81a
+Selos D
+
+[54] 745db7e1c8
+Selos E
+
+[55] cb38a637c3
+Selos F
+
+[56] 68f657b36c
+Selos G
+
+[57] 223809080e
+Selos H
+
+[58] 0601d07cf7
+Selos I
+
+[59] 4b80802ec6
+Selos J
+
+[60] 64a99370b4
+Selos K
+
+[61] f7b7cb7f3c
+Selos L
+
+[62] 033cf90116
+Selos M
+
+[63] 48479d9c31
+Selos N
+
+[64] edb9294c02
+Selos O
+
+[65] d50b3d169d
+Selos P
+
+[66] e5cee7cbcc
+Selos Q
+
+[67] 7b494c86eb
+Selos R
+
+[68] 37d2288af1
+Selos S
+
+[69] 3158becd77
+Selos T
+
+[70] 6b6b118a15
+Selos U
+
+[71] 8f32598b0e
+Selos V
+
+[72] 64f2d905d5
+Selos W
+
+[73] 0bf7e9be6c
+Selos X
+
+[74] 9ff7c38875
+Selos Y
+
+[75] 352a8df1b4
+Selos Z
+
+[76] bb135722e8
+Selos Choque
+
+[77] b43bcb7edf
+Selos Misteriosos
+
+[78] c85dad6db2
+Selos Líquidos
+
+[79] ebfe1b87eb
+Selos Explosão
+
+[80] f1b851f3f2
+Selos Cintilantes

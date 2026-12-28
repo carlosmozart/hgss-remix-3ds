@@ -35,7 +35,7 @@
 [34] Parabéns!|O Nº ID de {V1, 0, 0}, que está no seu PC, bate com o do bilhete!
 [35] Sinto muito. Nenhum número bateu...
 [36] O último número bateu. Você ganhou o quarto prêmio!
-[37] Você ganhou um novo Fundo para usar nos Provadores.
+[37] Você ganhou um novo Cenário para usar nos Provadores.
 [38] Os dois últimos números bateram. Você ganhou o terceiro prêmio!
 [39] Os três últimos números bateram. Você ganhou o segundo prêmio!
 [40] Os quatro últimos números bateram. Você ganhou o primeiro prêmio!

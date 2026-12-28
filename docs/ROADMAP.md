@@ -346,6 +346,8 @@ Pokédex estão conferidas no console.
   - [x] A tela de escolha (`msg_0282` a `0284`) e as 100 frases que usam as palavras (`0292` a
         `0296`), em 28/12/2026.
   - [ ] Ver em jogo, com palavras longas nas frases.
+- [x] Nomes dos Selos (`0015`, `0016`), Acessórios (`0216`, `0217`) e Cenários (`0218`), em
+      28/12/2026. Falta ver em jogo e traduzir a tela de enfeitar (`0215`).
 - [ ] Sala União:
   - [x] Falas, convites e menus (`0738`), recepção e Coliseu (`0046`), mistura de recordes (`0422`)
         e Troca Giratória (`0206`, `0207`), em 28/12/2026. Os cumprimentos em outros idiomas
@@ -631,5 +633,5 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir o que ainda aparece em inglês na campanha: nomes de Selos e
-   Acessórios, e as funções de conexão, com as imagens delas.
+2. Traduzir o que ainda aparece em inglês na campanha: as funções
+   de conexão, com as imagens delas.

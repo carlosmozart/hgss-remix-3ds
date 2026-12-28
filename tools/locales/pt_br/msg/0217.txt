@@ -1,0 +1,302 @@
+# Acessórios com artigo, por extenso, para o meio das frases.
+#! largura=135 codigos=32 unicos
+
+[0] a22a54bc06
+um {COLOR 255}Tufo Branco{COLOR 0}
+
+[1] 153066a675
+um {COLOR 255}Tufo Amarelo{COLOR 0}
+
+[2] 7d954ebcab
+um {COLOR 255}Tufo Rosa{COLOR 0}
+
+[3] 2f6d5e775b
+um {COLOR 255}Tufo Marrom{COLOR 0}
+
+[4] b2bf906268
+um {COLOR 255}Tufo Preto{COLOR 0}
+
+[5] 53e4d463f9
+um {COLOR 255}Tufo Laranja{COLOR 0}
+
+[6] d1ee00312c
+uma {COLOR 255}Pedrinha Redonda{COLOR 0}
+
+[7] 3407b6e534
+uma {COLOR 255}Pedra Brilhante{COLOR 0}
+
+[8] a26e666e5d
+uma {COLOR 255}Pedrinha Torta{COLOR 0}
+
+[9] 6a963a832b
+uma {COLOR 255}Pedra Pontuda{COLOR 0}
+
+[10] 8ed190a314
+uma {COLOR 255}Pedrinha Preta{COLOR 0}
+
+[11] 766ec8a389
+uma {COLOR 255}Mini Pedrinha{COLOR 0}
+
+[12] 35675a8423
+uma {COLOR 255}Escama Rosa{COLOR 0}
+
+[13] ae9ea3c40a
+uma {COLOR 255}Escama Azul{COLOR 0}
+
+[14] 09b4fa2aba
+uma {COLOR 255}Escama Verde{COLOR 0}
+
+[15] 0c9cca7773
+uma {COLOR 255}Escama Roxa{COLOR 0}
+
+[16] 35b2ec0f33
+uma {COLOR 255}Escama Grande{COLOR 0}
+
+[17] 1c216ad5b6
+uma {COLOR 255}Escama Fina{COLOR 0}
+
+[18] 89728eebd4
+uma {COLOR 255}Pena Azul{COLOR 0}
+
+[19] 70534fe5ed
+uma {COLOR 255}Pena Vermelha{COLOR 0}
+
+[20] c4152963de
+uma {COLOR 255}Pena Amarela{COLOR 0}
+
+[21] 1f3e08c3a2
+uma {COLOR 255}Pena Branca{COLOR 0}
+
+[22] c44296baf3
+um {COLOR 255}Bigode Preto{COLOR 0}
+
+[23] 8dfbe44c36
+um {COLOR 255}Bigode Branco{COLOR 0}
+
+[24] d4952ad08e
+uma {COLOR 255}Barba Preta{COLOR 0}
+
+[25] 40b3ce2484
+uma {COLOR 255}Barba Branca{COLOR 0}
+
+[26] fbc45592b2
+uma {COLOR 255}Folha Pequena{COLOR 0}
+
+[27] 61f35dd17d
+uma {COLOR 255}Folha Grande{COLOR 0}
+
+[28] 7557d1ea39
+uma {COLOR 255}Folha Estreita{COLOR 0}
+
+[29] a1a1bd548e
+uma {COLOR 255}Garra Caída{COLOR 0}
+
+[30] 14eb4ee23d
+um {COLOR 255}Chifre Caído{COLOR 0}
+
+[31] ff5f29299d
+um {COLOR 255}Cogumelo Fino{COLOR 0}
+
+[32] d50c99e093
+um {COLOR 255}Cogumelo Grosso{COLOR 0}
+
+[33] b1384cc81e
+um {COLOR 255}Toco{COLOR 0}
+
+[34] 9ab00890d9
+um {COLOR 255}Orvalho Bonito{COLOR 0}
+
+[35] 0cf8292e09
+um {COLOR 255}Cristal de Neve{COLOR 0}
+
+[36] e44638a905
+umas {COLOR 255}Faíscas{COLOR 0}
+
+[37] 4abf09fe9f
+um {COLOR 255}Fogo Reluzente{COLOR 0}
+
+[38] 34d2bd52ff
+um {COLOR 255}Fogo Místico{COLOR 0}
+
+[39] f844b82fc5
+a {COLOR 255}Determinação{COLOR 0}
+
+[40] c7d638a002
+uma {COLOR 255}Colher Peculiar{COLOR 0}
+
+[41] 2c2b32f923
+uma {COLOR 255}Fumaça Fofa{COLOR 0}
+
+[42] b8d3b723b7
+um {COLOR 255}Extrato de Veneno{COLOR 0}
+
+[43] 79f91e9d11
+uma {COLOR 255}Moeda da Riqueza{COLOR 0}
+
+[44] 21e081d738
+uma {COLOR 255}Coisa Sinistra{COLOR 0}
+
+[45] 0470e7389e
+uma {COLOR 255}Mola{COLOR 0}
+
+[46] c42c61e0b4
+uma {COLOR 255}Concha{COLOR 0}
+
+[47] 577e39f333
+uma {COLOR 255}Nota Cantarolada{COLOR 0}
+
+[48] 85be33aff6
+um {COLOR 255}Pó Brilhante{COLOR 0}
+
+[49] b472f16468
+um {COLOR 255}Pó Cintilante{COLOR 0}
+
+[50] 6357ba31fa
+uma {COLOR 255}Flor Vermelha{COLOR 0}
+
+[51] 731bb78f4d
+uma {COLOR 255}Flor Rosa{COLOR 0}
+
+[52] a0cbb1ab40
+uma {COLOR 255}Flor Branca{COLOR 0}
+
+[53] fd72d231c3
+uma {COLOR 255}Flor Azul{COLOR 0}
+
+[54] 2fdc120c1e
+uma {COLOR 255}Flor Laranja{COLOR 0}
+
+[55] 5addd42ee8
+uma {COLOR 255}Flor Amarela{COLOR 0}
+
+[56] d25be7afdc
+uns {COLOR 255}Óculos Malucos{COLOR 0}
+
+[57] 77fb8cb46b
+uns {COLOR 255}Óculos Escuros{COLOR 0}
+
+[58] d207d496da
+uns {COLOR 255}Óculos de Gala{COLOR 0}
+
+[59] 9afec88ce5
+uma {COLOR 255}Bala Doce{COLOR 0}
+
+[60] ec96cdb97e
+uns {COLOR 255}Confetes{COLOR 0}
+
+[61] 05723cc8fe
+uma {COLOR 255}Sombrinha Colorida{COLOR 0}
+
+[62] 74374ce9ef
+um {COLOR 255}Guarda-chuva Velho{COLOR 0}
+
+[63] 242cf01e3c
+um {COLOR 255}Holofote{COLOR 0}
+
+[64] c64c508c3b
+uma {COLOR 255}Capa{COLOR 0}
+
+[65] 05113f408c
+um {COLOR 255}Microfone de Pé{COLOR 0}
+
+[66] 9366e3200e
+uma {COLOR 255}Prancha de Surfe{COLOR 0}
+
+[67] 60ad338c55
+um {COLOR 255}Tapete{COLOR 0}
+
+[68] da9ced2cad
+um {COLOR 255}Cano Retrô{COLOR 0}
+
+[69] 484f740d9a
+uma {COLOR 255}Cama Fofinha{COLOR 0}
+
+[70] f09772406d
+um {COLOR 255}Globo Espelhado{COLOR 0}
+
+[71] f3c16173cd
+um {COLOR 255}Painel de Fotos{COLOR 0}
+
+[72] de91993b47
+uma {COLOR 255}Presilha Rosa{COLOR 0}
+
+[73] 3ba01c2fd4
+uma {COLOR 255}Presilha Vermelha{COLOR 0}
+
+[74] 0129dafdac
+uma {COLOR 255}Presilha Azul{COLOR 0}
+
+[75] aec2bb0859
+uma {COLOR 255}Presilha Amarela{COLOR 0}
+
+[76] 464300babc
+uma {COLOR 255}Presilha Verde{COLOR 0}
+
+[77] 42d44f2e7a
+um {COLOR 255}Balão Rosa{COLOR 0}
+
+[78] c4624f5f27
+uns {COLOR 255}Balões Vermelhos{COLOR 0}
+
+[79] cdfa65f242
+uns {COLOR 255}Balões Azuis{COLOR 0}
+
+[80] 2f863ab0f7
+um {COLOR 255}Balão Amarelo{COLOR 0}
+
+[81] de062ec73e
+uns {COLOR 255}Balões Verdes{COLOR 0}
+
+[82] 39a4e7f949
+uma {COLOR 255}Touca de Renda{COLOR 0}
+
+[83] f8d9a8127e
+uma {COLOR 255}Cartola{COLOR 0}
+
+[84] d33d6f63b0
+um {COLOR 255}Véu de Seda{COLOR 0}
+
+[85] 3546469a97
+uma {COLOR 255}Faixa Heroica{COLOR 0}
+
+[86] 3552182ed6
+um {COLOR 255}Chapéu de Professor{COLOR 0}
+
+[87] 2c863ccbc6
+um {COLOR 255}Palco de Flores{COLOR 0}
+
+[88] 6457cfdaca
+um {COLOR 255}Pedestal de Ouro{COLOR 0}
+
+[89] 61f0d24b77
+um {COLOR 255}Palco de Vidro{COLOR 0}
+
+[90] 0a693fa6f9
+um {COLOR 255}Pódio de Prêmio{COLOR 0}
+
+[91] 2eee715f9c
+um {COLOR 255}Palco de Cubos{COLOR 0}
+
+[92] dff2bc651a
+uma {COLOR 255}Máscara de TURTWIG{COLOR 0}
+
+[93] fbf7797950
+uma {COLOR 255}Máscara de CHIMCHAR{COLOR 0}
+
+[94] 2a74560e2e
+uma {COLOR 255}Máscara de PIPLUP{COLOR 0}
+
+[95] e0cc16d9c6
+uma {COLOR 255}Árvore Grande{COLOR 0}
+
+[96] fc2a9af4c5
+uma {COLOR 255}Bandeira{COLOR 0}
+
+[97] 3cd897ce5b
+uma {COLOR 255}Coroa{COLOR 0}
+
+[98] 1a050af505
+uma {COLOR 255}Tiara{COLOR 0}
+
+[99] e0294aa49e
+um {COLOR 255}Cometa{COLOR 0}

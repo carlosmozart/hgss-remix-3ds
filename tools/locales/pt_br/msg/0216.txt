@@ -1,0 +1,303 @@
+# Nomes dos Acessórios, abreviados quando não cabem.
+# O nome mais largo em inglês tem 86 px.
+#! largura=86 codigos=32 unicos
+
+[0] d05887fccd
+Tufo Branco
+
+[1] 4c6446eca1
+Tufo Amarelo
+
+[2] 22c016052a
+Tufo Rosa
+
+[3] a3d33db860
+Tufo Marrom
+
+[4] b12291fae8
+Tufo Preto
+
+[5] 0446aef0b5
+Tufo Laranja
+
+[6] e52c829c8d
+Pedrinha Red.
+
+[7] 1ece4a14c4
+Pedra Brilhante
+
+[8] d863aa3f6f
+Pedrinha Torta
+
+[9] b35e7ad9ec
+Pedra Pontuda
+
+[10] 0e33d40fa1
+Pedrinha Preta
+
+[11] 7cc84c8f22
+Mini Pedrinha
+
+[12] f0cd7f251a
+Escama Rosa
+
+[13] 3371c2722b
+Escama Azul
+
+[14] 6682cfb125
+Escama Verde
+
+[15] 737b2c1b89
+Escama Roxa
+
+[16] a50d1985d2
+Escama Grande
+
+[17] 19f668db0b
+Escama Fina
+
+[18] a3598b7df6
+Pena Azul
+
+[19] d6b04cdcdd
+Pena Vermelha
+
+[20] df32c0d614
+Pena Amarela
+
+[21] a7eb7dcebd
+Pena Branca
+
+[22] dbb4e85a53
+Bigode Preto
+
+[23] 23babf76ce
+Bigode Branco
+
+[24] 2702c2d1bf
+Barba Preta
+
+[25] 3b8a790ebc
+Barba Branca
+
+[26] af82d3ae23
+Folha Pequena
+
+[27] 37c2780726
+Folha Grande
+
+[28] 78ad4aceba
+Folha Estreita
+
+[29] 93626c2fd3
+Garra Caída
+
+[30] c1c2793111
+Chifre Caído
+
+[31] 3ae97aae31
+Cogumelo Fino
+
+[32] d63d24cefc
+Cogumelo Grosso
+
+[33] 8d274746c8
+Toco
+
+[34] df5e2eaa8a
+Orvalho Bonito
+
+[35] 71dd771e1f
+Cristal de Neve
+
+[36] 45bfc012fb
+Faíscas
+
+[37] 9eea73617d
+Fogo Reluzente
+
+[38] 67f6c75a39
+Fogo Místico
+
+[39] e11aa1d405
+Determinação
+
+[40] 8f773bec27
+Colher Peculiar
+
+[41] ee8de30833
+Fumaça Fofa
+
+[42] 4f888b8146
+Extrato Veneno
+
+[43] a84db5e352
+Moeda Riqueza
+
+[44] 3c630fc4d7
+Coisa Sinistra
+
+[45] 89677615c2
+Mola
+
+[46] 72daf36f2c
+Concha
+
+[47] a475f69449
+Nota Cantarol.
+
+[48] 77a53e7d1a
+Pó Brilhante
+
+[49] f5381a85b7
+Pó Cintilante
+
+[50] 9a94227fac
+Flor Vermelha
+
+[51] 52dd2d64f0
+Flor Rosa
+
+[52] 10d649860b
+Flor Branca
+
+[53] ef88e33693
+Flor Azul
+
+[54] a28d14c1d9
+Flor Laranja
+
+[55] 75c234a57d
+Flor Amarela
+
+[56] dc050ce4a0
+Óculos Malucos
+
+[57] 5998fc8bb1
+Óculos Escuros
+
+[58] 623d4a3a42
+Óculos de Gala
+
+[59] 4bbc12d147
+Bala Doce
+
+[60] 79141e063e
+Confetes
+
+[61] 11229a2ae3
+Sombrinha Cor.
+
+[62] 0553e60778
+Guarda-ch. Vel.
+
+[63] 14ab8041d7
+Holofote
+
+[64] d5ffb218bc
+Capa
+
+[65] 3bbe25f559
+Microfone de Pé
+
+[66] d4ea277689
+Prancha Surfe
+
+[67] 1f7a7a64c1
+Tapete
+
+[68] f7d5bd9b9c
+Cano Retrô
+
+[69] 64527cf40b
+Cama Fofinha
+
+[70] 402c62bea4
+Globo Espelhado
+
+[71] 4b71bde443
+Painel de Fotos
+
+[72] 3acd95b236
+Presilha Rosa
+
+[73] c0463d30e9
+Presilha Verm.
+
+[74] 8f783ae5cf
+Presilha Azul
+
+[75] 30ca0ac707
+Presilha Amar.
+
+[76] ddc79b6b50
+Presilha Verde
+
+[77] fd4485320b
+Balão Rosa
+
+[78] 894ee3b325
+Balões Verm.
+
+[79] ca453f33e2
+Balões Azuis
+
+[80] 469743e8fa
+Balão Amarelo
+
+[81] 581a1947ab
+Balões Verdes
+
+[82] 8ff7258ac0
+Touca de Renda
+
+[83] f2d046811d
+Cartola
+
+[84] f21761a666
+Véu de Seda
+
+[85] cea2580367
+Faixa Heroica
+
+[86] 281717132c
+Chapéu Prof.
+
+[87] b2d51c5404
+Palco de Flores
+
+[88] 03029bf8d6
+Pedestal Ouro
+
+[89] b9111eb0e0
+Palco de Vidro
+
+[90] 8057ab4385
+Pódio de Prêmio
+
+[91] 7678e42336
+Palco de Cubos
+
+[92] e6440428fe
+Másc. TURTWIG
+
+[93] 4e731fd81e
+Másc. CHIMCHAR
+
+[94] fcf57944b0
+Másc. PIPLUP
+
+[95] dffca2f880
+Árvore Grande
+
+[96] a774409a00
+Bandeira
+
+[97] 410494f2cf
+Coroa
+
+[98] f81ef643c5
+Tiara
+
+[99] 524a6de9a5
+Cometa
