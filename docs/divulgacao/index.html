@@ -253,7 +253,7 @@ $('rota').innerHTML=[
 ['Pokémon de evento','Um personagem entrega depois da Liga, cada um com a sua missão curta.'],
 ['Últimos detalhes em português','Os selos de tipo da Pokédex e o teclado de nomes com acentos.'],
 ['Conexão com outra pessoa','Testar trocas, batalhas e a Sala União entre dois consoles.'],
-['Mais defeitos do original','Grama invisível, a Kate da Rota 34, a pedra em que dá para surfar e outros.'],
+['Mais defeitos corrigidos do original','Grama invisível, a Kate da Rota 34, a pedra em que dá para surfar e outros.'],
 ['HeartGold','A outra versão, com os seus lendários e encontros.'],
 ['Versão 1.0','O jogo completo e revisado. Só depois dela vamos estudar o 3DS comum.']
 ].map(r=>`<li><h3>${r[0]}</h3><p>${r[1]}</p></li>`).join('');
@@ -265,7 +265,7 @@ $('passos').innerHTML=[
 ['Instale as ferramentas','Só na primeira vez. O script baixa o compilador de 3DS e o port, sempre na mesma versão.','sudo bash tools/fase1/compilar.sh preparar',''],
 ['Monte o jogo','Troque o primeiro caminho pelo da sua ROM. No Ubuntu, <code>C:\\</code> vira <code>/mnt/c/</code>. O script confere se é a SoulSilver americana e só lê o arquivo.','bash tools/fase1/compilar.sh compilar "/mnt/c/Jogos/SoulSilver.nds" /mnt/c/HGSS-Remix','O SHA-1 esperado é <code>f8dc38ea20c17541a43b58c5e6d18c1732c7e582</code>. Se der outro, a cópia é de outra região ou está alterada.'],
 ['Copie para o cartão SD','Coloque estes arquivos na pasta <code>/3ds/soulsilver3ds/</code> do cartão. A sua ROM precisa ter o nome <code>soulsilver.nds</code>.','soulsilver3ds.3dsx\ntextos_pt.narc\nzukan_pt.narc\nimagens_pt.bin\nsoulsilver.nds','Se já existe um save lá, guarde uma cópia no computador antes.'],
-['Abra e escolha as suas opções','Abra o jogo pelo Homebrew Launcher. Deixe de lado o <code>.cia</code> que também é gerado: ele ainda não foi aprovado no console, e uma versão antiga travou o menu HOME. Na primeira vez, ele prepara um arquivo e demora mais. Já dentro do jogo, L + R + Y abre o menu, e a aba REMIX tem as funções novas.','','Sem som? Rode uma vez o homebrew DSP1. Os arquivos que você montou contêm partes do jogo: são para uso pessoal, não para compartilhar.']
+['Abra e escolha as suas opções','Abra o jogo pelo Homebrew Launcher. A montagem gera também um <code>.cia</code>, para instalar no menu HOME. Ele está em teste: uma versão antiga travou o menu, então prefira o <code>.3dsx</code> por enquanto. Na primeira vez, ele prepara um arquivo e demora mais. Já dentro do jogo, L + R + Y abre o menu, e a aba REMIX tem as funções novas.','','Sem som? Rode uma vez o homebrew DSP1. Os arquivos que você montou contêm partes do jogo: são para uso pessoal, não para compartilhar.']
 ].map(p=>`<li><div><h3>${p[0]}</h3><p>${p[1]}</p>${p[2]?`<div class="cod"><pre>${e(p[2])}</pre><button>Copiar</button></div>`:''}${p[3]?`<p>${p[3]}</p>`:''}</div></li>`).join('');
 $('passos').addEventListener('click',async v=>{const b=v.target.closest('button');if(!b)return;const p=b.previousElementSibling;
  try{await navigator.clipboard.writeText(p.textContent);b.textContent='Copiado'}catch{getSelection().selectAllChildren(p);b.textContent='Selecionado'}setTimeout(()=>b.textContent='Copiar',1800)});

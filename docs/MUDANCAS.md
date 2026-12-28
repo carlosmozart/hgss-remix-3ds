@@ -310,7 +310,10 @@ Pedido em 27/12/2026:
   logotipo.
   Em 28/12/2026 o New 3DS travou com o pacote versão 8, que tinha este Lugia, e a imagem não apareceu. Causa não
   confirmada; um banner do Lugia maior já tinha travado o menu HOME do autor do port. O pacote versão 9 usa o banner
-  parado até o teste no console; o `compilar.sh` já o escolhe (`BANNER=flat`).
+  parado; o `compilar.sh` já o escolhe (`BANNER=flat`). Em 28/12/2026 o pacote versão 11, com ele, abriu no New 3DS.
+- **Imagem e som do menu HOME:** o banner parado mostra o logo provisório do remix (`remix_banner.png`) e toca a música do
+  encontro com o Lugia, com o grito por cima. O som é tirado da ROM de cada pessoa na montagem (`remix_som.py`) e não fica
+  no repositório. Se falhar, a montagem avisa e usa o toque do port. Falta ver no console.
 
 ## Medida do MAGIKARP em centímetros
 
