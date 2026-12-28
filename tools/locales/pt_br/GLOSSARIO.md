@@ -399,6 +399,8 @@ Escolhas do projeto; não achei nome oficial para as Copas.
   Estouro WOBBUFFET; Visitor Profiles, Perfis dos Visitantes; Footprint Stamp, Carimbo de Pegadas;
   Plaza Survey, Pesquisa da Praça; Float, Carro do Desfile.
 - Nintendo Wi-Fi Connection, Nintendo WFC, GTS e Geonet não se traduzem.
+- Imagens: READY? é PRONTO?; START!, JÁ!; TIME UP!, FIM!; WIN, LOSE e DRAW, VENCEU, PERDEU e EMPATE;
+  CANCEL, VOLTAR; VS. RECORDER, REG. BATALHAS; GLOBAL MODE e BROWSE MODE, MODO GLOBAL e MODO CONSULTA.
 - Wi-Fi Battle Room é Sala de Batalha; Rank, Categoria, como no Palco.
 
 ### Selos, Acessórios e Cenários

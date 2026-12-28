@@ -25,7 +25,7 @@ LETRAS = {
     'I': '# # # # #', 'J': '..# ..# ..# #.# ###', 'L': '#.. #.. #.. #.. ###', 'M': '#...# ##.## #.#.# #...# #...#', 'N': '#..# ##.# #.## #..# #..#',
     'O': '### #.# #.# #.# ###', 'P': '### #.# ### #.. #..', 'Q': '### #.# #.# ### ..#', 'R': '### #.# ##. #.# #.#',
     'S': '### #.. ### ..# ###', 'T': '### .#. .#. .#. .#.', 'U': '#.# #.# #.# #.# ###', 'V': '#.# #.# #.# #.# .#.',
-    'X': '#.# #.# .#. #.# #.#', 'Z': '### ..# .#. #.. ###', '!': '# # # . #', '?': '### ..# .## ... .#.', ':': '. # . # .', ' ': '. . . . .',
+    'X': '#.# #.# .#. #.# #.#', 'Z': '### ..# .#. #.. ###', '!': '# # # . #', '?': '### ..# .## ... .#.', ':': '. # . # .', '.': '. . . . #', ' ': '. . . . .',
 }
 SEM_ACENTO = {'Á': 'A', 'É': 'E', 'Í': 'I', 'Ú': 'U', 'Ã': 'A', 'Ç': 'C'}
 
@@ -192,6 +192,9 @@ class Arquivo:
 
     def celula(self, ncer: int, folha: int, qual: int, so=None) -> Quadro:
         return celula(self.dados(ncer), self.blocos(folha), qual, so)
+
+    def trocar_dados(self, i: int, novo: bytes) -> None:
+        self.crus[i] = comprimir(novo) if self.crus[i][:1] == b'\x10' else bytes(novo)
 
     def fechar(self) -> bytes:
         for i, x in self.abertos.items():
@@ -746,10 +749,240 @@ def gol(a: Arquivo) -> None:
     q.salvar()
 
 
+# ---------------------------------------------------------------- funções de conexão
+class Celula:
+    """As peças (OAM) de uma célula de um NCER, para mudar de lugar ou de blocos."""
+
+    def __init__(self, dados: bytearray, qual: int):
+        s = dados.index(b'KBEC')
+        total, atrib, onde, modo = struct.unpack_from('<HHII', dados, s + 8)
+        ini, tam = s + 8 + onde, 16 if atrib & 1 else 8
+        n, _, onde = struct.unpack_from('<HHI', dados, ini + qual * tam)
+        self.dados, self.passo, self.n, self.ini = dados, 1 << modo if modo < 4 else 1, n, ini + total * tam + onde
+
+    def x(self, j: int) -> int:
+        b = struct.unpack_from('<H', self.dados, self.ini + 6 * j + 2)[0] & 511
+        return b - 512 * (b >> 8)
+
+    def bloco(self, j: int) -> int:
+        return (struct.unpack_from('<H', self.dados, self.ini + 6 * j + 4)[0] & 1023) * self.passo
+
+    def mudar(self, j: int, x: int, bloco: int | None = None) -> None:
+        onde = self.ini + 6 * j + 2
+        b, c = struct.unpack_from('<HH', self.dados, onde)
+        if bloco is not None:
+            if bloco % self.passo:
+                raise ValueError('bloco fora do passo')
+            c = c & ~1023 | bloco // self.passo
+        struct.pack_into('<HH', self.dados, onde, b & ~511 | x & 511, c)
+
+
+class Pontos:
+    """O letreiro de pontos de luz dos jogos da Praça: cada ponto ocupa 4x4 pixels e muda com os vizinhos."""
+
+    def __init__(self, quadros):
+        self.vistos = [{}, {}, {}]
+        for q in quadros:
+            m = self.ler(q)
+            for y in range(1, q.h // 4 - 1):
+                for x in range(1, q.w // 4 - 1):
+                    if 4 <= y < 12:
+                        p = tuple(tuple(q.px[y * 4 + j][x * 4:x * 4 + 4]) for j in range(4))
+                        for d, k in zip(self.vistos, self.chaves(m, x, y)):
+                            d.setdefault(k, Counter())[p] += 1
+
+    @staticmethod
+    def ler(q) -> set:
+        return {(x, y) for y in range(4, 12) for x in range(q.w // 4) if q.px[y * 4 + 1][x * 4 + 1] == 9}
+
+    @staticmethod
+    def chaves(m, x, y):
+        v = tuple((x + i, y + j) in m for j in (-1, 0, 1) for i in (-1, 0, 1))
+        return v, (v[1], v[3], v[4], v[5], v[7]), v[4]
+
+    def pintar(self, q, m, dx: int = 0) -> None:
+        """q: só as peças do letreiro; dx: a distância, em pixels, da esquerda do quadro inteiro."""
+        for y in range(q.h // 4):
+            for x in range(q.w // 4):
+                gx, gy = x + (q.x0 - dx) // 4, y + (q.y0 + 32) // 4
+                for d, k in zip(self.vistos, self.chaves(m, gx, gy)):
+                    if k in d:
+                        for j, l in enumerate(d[k].most_common(1)[0][0]):
+                            q.px[y * 4 + j][x * 4:x * 4 + 4] = l
+                        break
+
+
+def luzes(texto: str) -> set:
+    """O texto em pontos de luz, 8 linhas, no meio dos 64 pontos."""
+    if texto == 'JÁ!':
+        linhas = ('....##....##..##', '....##...##...##', '....##........##', '....##.######.##', '....##.##..##.##', '##..##.######...', '##..##.##..##.##',
+                  '######.##..##.##')
+        pontos, larg = {(x, y) for y, l in enumerate(linhas) for x, c in enumerate(l) if c == '#'}, 16
+    else:
+        pontos, larg = palavra(texto, (2, 2, 2), (2, 1, 2, 1, 2))
+    return {(x + (64 - larg) // 2, y + 4) for x, y in pontos}
+
+
+def letreiro(a: Arquivo, por_letra: bool) -> None:
+    """READY?, START! e TIME UP!. por_letra: cada letra é uma peça de 32x32 (Gula do SWALOT); senão, peças da largura toda."""
+    f = a.blocos(2)
+    antes = {c: a.celula(1, 2, c) for c in range(1, 17)}
+    pts = Pontos(antes.values())
+    ncer = bytearray(a.dados(1))
+    fundo = set(range(32))
+    pecas = {c: [j for j in range(Celula(ncer, c).n) if Celula(ncer, c).bloco(j) not in fundo] for c in (*range(1, 9), 15, 16)}
+    pronto, velho = luzes('PRONTO?'), Pontos.ler(antes[8])
+    textos = {15: luzes('JÁ!'), 16: luzes('FIM!')}
+    for c in range(1, 9):
+        # O texto sobe por trás da borda: acha quanto falta para chegar ao lugar.
+        m = Pontos.ler(antes[c])
+        fim = max(y for _, y in m)
+        achou = [s for s in range(9) if {(x, y + s) for x, y in velho if y + s <= fim} == m]
+        if len(achou) != 1:
+            sys.exit(f'{a.nome}: quadro {c} do letreiro inesperado')
+        textos[c] = {(x, y + achou[0]) for x, y in pronto if y + achou[0] <= fim}
+    if por_letra:
+        livres = sorted({Celula(ncer, c).bloco(j) for c in (8, 15, 16) for j in pecas[c]})
+        for c in range(1, 9):
+            cel = Celula(ncer, c)
+            colunas = sorted({cel.x(j) for j in pecas[c]})
+            if len(colunas) != 6:
+                sys.exit(f'{a.nome}: peças inesperadas no letreiro')
+            for j in pecas[c]:
+                cel.mudar(j, 32 * colunas.index(cel.x(j)) - 96, livres[colunas.index(cel.x(j))] if c == 8 else None)
+        livres = livres[6:]
+        for c in (15, 16):
+            cel, usadas = Celula(ncer, c), sorted({x // 8 for x, _ in textos[c]})
+            outras = [k for k in range(8) if k not in usadas]
+            for j, k in zip(pecas[c], usadas + outras):
+                cel.mudar(j, 32 * k - 128, livres.pop(0) if k in usadas else 8)  # 8: o miolo apagado do letreiro
+        a.trocar_dados(1, bytes(ncer))
+    for c, m in textos.items():
+        so = [j for j in pecas[c] if Celula(ncer, c).bloco(j) not in fundo]
+        q = a.celula(1, 2, c, so)
+        pts.pintar(q, m, -128)
+        q.salvar()
+        if Pontos.ler(a.celula(1, 2, c)) != m:
+            sys.exit(f'{a.nome}: o texto não coube no quadro {c}')
+
+
+def gula(a: Arquivo) -> None:
+    letreiro(a, True)
+
+
+def estouro(a: Arquivo) -> None:
+    letreiro(a, False)
+    for qual, cheio in ((12, 13), (13, 7), (14, 9), (15, 3)):  # 1st, 2nd, 3rd, 4th
+        q = a.celula(13, 12, qual)
+        resto = {(x, y) for y, l in enumerate(q.px) for x, c in enumerate(l) if c}
+        numero, fila = set(), [min(resto)]
+        while fila:
+            p = fila.pop()
+            if p in resto:
+                resto.remove(p)
+                numero.add(p)
+                fila += [(p[0] + i, p[1] + j) for i, j in VIZINHOS]
+        if not resto:
+            sys.exit(f'{a.nome}: número grudado nas letras')
+        for x, y in resto:
+            q.px[y][x] = 0
+        x0, y0 = max(x for x, _ in numero) + (2 if qual < 15 else 1), min(y for _, y in numero) + 1
+        anel = {(x, y) for x in range(7) for y in range(7) if x < 2 or x > 4 or y < 2 or y > 4} - {(0, 0), (6, 0), (0, 6), (6, 6)}
+        anel |= {(x, 9 + y) for x in range(7) for y in range(2)}
+        d = Desenho(q.px, 0, 0, q.w, q.h)
+        fora = engorda(anel)
+        d.por(engorda(fora, [(0, 1)]), x0 + 1, y0, 3, so=(0,))
+        d.por(fora, x0 + 1, y0, 1)
+        d.por(anel, x0 + 1, y0, cheio)
+        q.salvar()
+
+
+def resultado(a: Arquivo) -> None:
+    for qual, texto, de, ate in ((0, 'VENCEU', 1, 2), (1, 'PERDEU', 4, 5), (2, 'EMPATE', 7, 8)):
+        q = a.celula(6, 5, qual)
+        if not any(de in l for l in q.px):
+            sys.exit(f'{a.nome}: placa {qual} inesperada')
+        for l in q.px:
+            l[:] = [0] * len(l)
+        pontos, larg = palavra(texto, (3, 3, 3) if q.w > 64 else (2, 2, 2), (3, 3, 4, 3, 3), 4, cantos=True)
+        d = Desenho(q.px, 0, 0, q.w, q.h)
+        x, m = d.centro(larg), engorda(pontos)
+        d.por(engorda(m, [(1, 0), (1, 1), (0, 1), (0, 2), (1, 2)]), x, 7, 15)
+        d.por(m, x, 7, 13)
+        d.por(pontos, x, 7, lambda y: de if y < 15 else ate)
+        q.salvar()
+
+
+def voltar(a: Arquivo) -> None:
+    # A palavra é uma peça transparente só (blocos 28 a 39), posta por cima dos quatro botões.
+    f = a.blocos(30)
+    q = Quadro(f, [(i % 4 * 8, i // 4 * 8, 28 + i, 0, 0) for i in range(8)] + [(32 + i % 2 * 8, i // 2 * 8, 36 + i, 0, 0) for i in range(4)])
+    x0, y0, x1, y1 = caixa(q.px, (1, 2, 3))
+    if {v for l in q.px for v in l} != {0, 1, 2, 3}:
+        sys.exit(f'{a.nome}: palavra inesperada no botão')
+    d = Desenho(q.px, x0, y0, x1, y1)
+    d.trocar((1, 2, 3), 0)
+    pontos, larg = palavra('VOLTAR', (2, 1, 2), (1, 2, 1, 3, 1), 2, cantos=True)
+    x = d.centro(larg)
+    d.por(engorda(pontos, [(1, 0), (0, 1), (1, 1)]), x, y0 + 1, 3)
+    d.por(engorda(pontos, [(-1, 0), (0, -1), (-1, -1)]) - pontos, x, y0 + 1, 1)
+    d.por(pontos, x, y0 + 1, 2)
+    q.salvar()
+
+
+def largada(a: Arquivo) -> None:
+    q = a.celula(17, 16, 8)
+    d = Desenho(q.px, 6, 4, 90, 28)
+    d.trocar((7, 9, 11, 13), 1)
+    x = d.centro(12 + 4 + 12 + 4 + 4)
+    for c, cor in (('J', 7), ('Á', 13), ('!', 9)):
+        pontos, larg = palavra(c, (4, 4, 4), (3, 3, 3, 3, 3), cantos=True)
+        d.por(pontos, x, 11, cor)
+        x += larg + 4
+    q.salvar()
+
+
+def registro(a: Arquivo) -> None:
+    """Abertura do Registro de Batalhas: o nome e o modo, e o selo dos Pontos de Batalha."""
+    for folha, modos in ((54, ((12, 'MODO GLOBAL'),)), (67, ((12, 'MODO GLOBAL'), (16, 'MODO CONSULTA')))):
+        f = a.blocos(folha)
+        q = faixa(f, 32 + 0, 32, 2)
+        d = Desenho(q.px, 0, 0, 128, 16)
+        d.trocar(set(range(16)), 1)
+        pontos, larg = palavra('REG. BATALHAS', (2, 2, 2), (2, 2, 2, 2, 2), 2)
+        x, m = d.centro(larg), pontos
+        aneis = [m := engorda(m) for _ in range(3)]
+        for p, cor in zip(reversed(aneis), (10, 11, 12)):
+            d.por(p, x, 3, cor)
+        d.por(pontos, x, 3, lambda y: 14 if y in (3, 12) else 15)
+        q.salvar()
+        for linha, texto in modos:
+            q = faixa(f, linha * 8, 32, 1)
+            d = Desenho(q.px, 31, 0, 96, 8) if linha == 12 else Desenho(q.px, 30, 0, 98, 8)
+            if {q.px[y][x] for y in range(8) for x in (d.x0 - 1, d.x1 + 1)} - {1, 8, 10, 11, 13}:
+                sys.exit(f'{a.nome}: enfeite inesperado')
+            d.trocar(set(range(16)), 1)
+            pontos, larg = palavra(texto, (1, 2, 1), (1, 1, 1, 2, 1))
+            x = d.centro(larg)
+            d.por({(i, j) for i, j in engorda(pontos) if 0 <= j + 1 < 8}, x, 1, 11)
+            d.por(pontos, x, 1, 12)
+            q.salvar()
+    q = Quadro(a.blocos(62), [(i % 4 * 8, i // 4 * 8, 12 + i % 4 + i // 4 * 32, 0, 0) for i in range(16)])
+    for texto, y, cols in (('PONTOS', 16, (1, 2, 1)), ('BATALHA', 24, (1, 1, 1))):
+        d = Desenho(q.px, 0, y, 32, y + 8)
+        d.trocar((1, 14), 6)
+        pontos, larg = palavra(texto, cols, (1, 2, 1, 2, 1))
+        x = d.centro(larg)
+        d.por(engorda(pontos, [(0, 1)]), x, y, 14)
+        d.por(pontos, x, y, 1)
+    q.salvar()
+
+
 GRAFICOS = {
     'a/0/0/8': batalha, 'a/0/3/9': resumo, 'a/1/6/2': atributos, 'a/0/3/1': nome, 'a/0/4/9': cartao, 'a/1/4/3': pokegear, 'a/1/4/5': celular,
     'a/1/5/2': simnao, 'a/0/2/1': menu_equipe, 'a/0/7/1': equipe_batalha, 'a/1/5/3': provas, 'a/1/5/6': barreira, 'a/1/6/7': ringue,
-    'a/1/7/8': revezamento, 'a/2/1/7': neve, 'a/2/2/4': captura, 'a/2/3/4': gol,
+    'a/1/7/8': revezamento, 'a/2/1/7': neve, 'a/2/2/4': captura, 'a/2/3/4': gol, 'a/1/8/9': gula, 'a/1/9/8': estouro, 'a/1/0/4': resultado,
+    'a/1/1/3': voltar, 'a/2/1/5': largada, 'a/1/9/1': registro,
 }
 
 
