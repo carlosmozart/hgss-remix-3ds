@@ -347,6 +347,14 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
 - As falas dos oponentes servem a treinadores de um só gênero: siga o da classe (treinador = linha ÷ 3). Quem
   joga continua neutro.
 
+### Creche, Concurso, Vira-VOLTORB e Pokémon que segue
+
+- Voltorb Flip é Vira-VOLTORB; Memo é notas; Quit é Sair. Coins continuam Fichas.
+- Sport Ball é Bola Parque, como no nome do item; Contest Helper é Ajudante do Concurso.
+- Nas falas do Pokémon que segue (`dialogos/0265.txt`), o apelido não tem gênero: “está
+  com medo”, “parece sentir frio”, e não “assustado” nem “cansada”. Com “O seu Pokémon”,
+  o masculino concorda com a palavra Pokémon e vale para todos.
+
 ### Menu do port (L + R + Y)
 
 - Abas: VISUAL, BATALHA, JOGO, SISTEMA e TESTES. Nomes e explicações em

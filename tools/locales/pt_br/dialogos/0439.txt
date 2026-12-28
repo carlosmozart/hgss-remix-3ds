@@ -1,0 +1,40 @@
+# Creche Pokémon da Rota 34.
+#! nomes dialogo
+[0] Eu sou o Sr. Creche.|Aqui cuidamos dos preciosos Pokémon de outros Treinadores.|Se quiser que a gente crie os seus Pokémon, fale com a minha esposa.
+[1] Ah, é você!|A gente estava criando os seus Pokémon e, minha nossa, que surpresa!|O seu Pokémon estava com um Ovo!|Não sabemos como foi parar ali, mas estava com o seu Pokémon.|Você quer o Ovo, não quer?
+[2] Ah, é você! Que bom ver você. {V0, 0, 0} vai muito bem.
+[3] Então eu fico com ele. Obrigado!
+[4] Você não tem espaço para ele agora... Volte quando abrir um lugar.
+[5] {V3, 0, 0} recebeu o Ovo do Sr. Creche.
+[6] Cuide bem dele.
+[9] Ah, é você! Que bom ver você!|{V0, 0, 0} e {V0, 1, 0} vão muito bem.
+[10] Olhe que eu fico mesmo com ele. Você quer este Ovo, não quer?
+[11] Cuide bem dele!|É que acho que nunca mais vamos encontrar outro...|Não, não, vamos encontrar outro, sim. Tenho certeza absoluta!
+[12] Está bem, então eu fico com ele. Obrigado.|É que acho que nunca mais vamos encontrar outro...|Não, não, vamos encontrar outro, sim. Tenho certeza absoluta!
+[13,14] {V3, 0, 0}... Se a gente estiver cuidando dos seus Pokémon e vir algum deles com um Ovo, quer que eu avise por telefone? Pode ser?
+[15] Pode deixar com a gente!|Se quiser que criemos algum Pokémon, deixe com a minha esposa.
+[16] Entendi. Tudo bem.|Se quiser que criemos algum Pokémon, deixe com a minha esposa.
+[17,47] Os dois parecem se dar muito bem.
+[18,48] Os dois parecem se dar bem.
+[19,49] Os dois não parecem gostar muito um do outro.
+[20,50] Os dois preferem brincar com outros Pokémon a brincar um com o outro...
+[21] Eu sou a Sra. Creche. Podemos criar Pokémon para você.|Quer que a gente crie um Pokémon seu?
+[22] Qual Pokémon devemos criar para você?
+[23,41] Certo, vamos criar {V0, 0, 0} por um tempo.|Volte mais tarde para buscar.
+[24] Podemos criar dois Pokémon seus. Quer que a gente crie mais um?
+[25] Ah, aí está você! O meu marido estava à sua procura.
+[26] Ah, tudo bem, então. Volte sempre.
+[27] Você não tem dinheiro suficiente...
+[28] Quer levar o outro de volta também?
+[29] Muito bem. Volte sempre.
+[30] Ah, é você! Que bom ver você. Bem, sobre os seus Pokémon...
+[31] {V0, 0, 0} cresceu. Níveis ganhos: {V51, 1, 0}!
+[32] A sua equipe de Pokémon está cheia. Abra um espaço e volte aqui.
+[33] Se quiser {V0, 0, 0} de volta, vai custar ${V53, 1, 0}. Pode ser?
+[34] Excelente! Aqui está o seu Pokémon.
+[35] {V3, 1, 0} buscou {V0, 0, 0} com a Sra. Creche.
+[36] Hã? Mas você só tem um Pokémon aí.|Você não pode sair por aí sem nenhum Pokémon. Volte outra hora.
+[37] Quer o seu Pokémon de volta?
+[38] Se deixar esse Pokémon comigo, com o que você vai batalhar?|Volte outra hora.
+[39] Hã? Ora, ora.|Se deixar esse Pokémon comigo, você vai ficar com um só.|Se me permite dizer, é melhor capturar mais alguns antes.
+[40] Ora, ora. Isso aí é só um Ovo!

@@ -1,0 +1,725 @@
+# O Pokémon que segue você. Sem concordância de gênero com o apelido.
+#! nomes dialogo
+[0] Hã? {V1, 0, 0} está segurando alguma coisa...|Quer pegar?
+[1] {V1, 0, 0} parece feliz por ter achado alguma coisa!
+[2] Ah! Parece importante demais para largar!
+[3] {V1, 0, 0} entregou tudo com alegria!
+[4] .................. Hã?|{V1, 0, 0} está segurando uma estranha Folha Brilhante...
+[5] Está olhando para cá e fazendo que sim com a cabeça.
+[6] Um som estranho vem de {V1, 0, 0}...
+[7] {V1, 0, 0} está rosnando como se quisesse falar...
+[8] Hum? Parece que ouviu um rugido ao longe!
+[9] {V1, 0, 0} quase esqueceu que estava segurando isto: {V8, 4, 0}!
+[10] {V1, 0, 0} cutucou {V3, 2, 0}! Quer cutucar de volta?
+[11] {V1, 0, 0} está mexendo em tudo por aí...
+[12] {V1, 0, 0} não desgruda dos seus pés.
+[13] {V1, 0, 0} de repente ficou uma fera!
+[14] {V1, 0, 0} pulou de susto!
+[15] {V1, 0, 0} parece meio para baixo...
+[16] {V1, 0, 0} vem para cá com alguma coisa na boca. Quer tirar o item da boca?
+[17] {V1, 0, 0} se aconchega em você, tremendo de frio!
+[18] {V1, 0, 0} está muito feliz!
+[19] {V1, 0, 0} parece sentir um certo alívio!
+[20] {V1, 0, 0} parece muito feliz por estar tão perto!
+[21] {V1, 0, 0} parece feliz da vida!
+[22] {V1, 0, 0} está com muita empolgação!
+[23] {V1, 0, 0} deu um pulinho!
+[24] {V1, 0, 0} está bem feliz!
+[25] {V1, 0, 0} parece sentir um certo nervosismo... Quer dizer alguma coisa?
+[26] {V1, 0, 0} levou um susto e parou com as travessuras!
+[27] {V1, 0, 0} está seguindo você bem de perto! Quer fazer um carinho?
+[28] {V1, 0, 0} está prestando muita atenção em tudo ao redor!
+[29] {V1, 0, 0} parece sentir muita satisfação!
+[30] {V1, 0, 0} se distraiu e deu de cabeça em você!
+[31] {V1, 0, 0} parece querer brincar e olha para você com esperança. Vai ceder?
+[32] {V1, 0, 0} de repente empurrou você! Vai dar uma bronca?
+[33] {V1, 0, 0} parece estar cochilando... Quer chamar pelo nome?
+[34] {V1, 0, 0} olha para você com cara de paisagem.
+[35] {V1, 0, 0} rolou em uma moita e está com folhas por toda parte! Quer ajudar a levantar?
+[36] {V1, 0, 0} de repente chegou bem perto de você! Quer dar um pouco de carinho?
+[37] {V1, 0, 0} está olhando para cá sem expressão... Quer chamar pelo nome?
+[38] {V1, 0, 0} parece querer ir na frente!
+[39] {V1, 0, 0} quer atenção agora! Quer entrar na brincadeira?
+[40] {V1, 0, 0} parece sentir uma certa inquietação e não para no lugar. Quer dizer algo para acalmar?
+[41] {V1, 0, 0} parece sonhar de olhos abertos. Quer chamar?
+[42] {V1, 0, 0} parece querer voltar para o Laboratório.
+[43] {V1, 0, 0} de repente começou a chegar mais perto!
+[44] {V1, 0, 0} está mastigando os seus sapatos! Quer dar uma bronca?
+[45] A folha de {V1, 0, 0} está um pouco murcha.
+[46] As bochechas de {V1, 0, 0} estão ficando coradas!
+[47] {V1, 0, 0} parece ter dificuldade para mover o corpo!
+[48] {V1, 0, 0} acompanha você sem perder o ritmo!
+[49] {V1, 0, 0} parece querer brincar com {V3, 2, 0}!
+[50] {V1, 0, 0} olha para você com adoração!
+[51] {V1, 0, 0} está dando tudo de si para acompanhar você!
+[52] {V1, 0, 0} está pulando de alegria!
+[53] {V1, 0, 0} se aconchega em você com alegria!
+[54] {V1, 0, 0} parece muito feliz!
+[55] {V1, 0, 0} parece adorar caminhar com você!
+[56] {V1, 0, 0} se esforçou ainda mais!
+[57] {V1, 0, 0} deu uma volta no lugar!
+[58] {V1, 0, 0} está com toda a atenção em você.
+[59] {V1, 0, 0} se virou para você e sorriu!
+[60] {V1, 0, 0} está mostrando a sua agilidade!
+[61] {V1, 0, 0} está saltitando de alegria!
+[62] {V1, 0, 0} parece estar muito feliz!
+[63] {V1, 0, 0} está pulando por aí sem nenhuma preocupação!
+[64] {V1, 0, 0} se mexe com alegria!
+[65] {V1, 0, 0} está olhando direto para cá!
+[66] {V1, 0, 0} desviou o olhar...
+[67] {V1, 0, 0} está fuçando na Bolsa de {V3, 2, 0}! Quer dar uma bronca?
+[68] {V1, 0, 0} está olhando bem nos olhos de {V3, 2, 0}.
+[69] {V1, 0, 0} abriu um sorriso alegre para você!
+[70] {V1, 0, 0} cumprimentou o seu oponente!
+[71] {V1, 0, 0} soltou um grito!
+[72] {V1, 0, 0} encarou o seu oponente e gritou bem alto!
+[73] {V1, 0, 0} está intimidando o seu oponente!
+[74] {V1, 0, 0} está lançando um olhar feroz ao seu oponente!
+[75] {V1, 0, 0} está encarando o seu oponente!
+[76] {V1, 0, 0} parece ter muito interesse em Amphy!
+[77] {V1, 0, 0} parece querer brincar com Amphy!
+[78] {V1, 0, 0} cumprimentou Amphy!
+[79] {V1, 0, 0} parece ter interesse em Amphy...
+[80] {V1, 0, 0} começou a bocejar... ...está quase bocejando... quase... Esqueça.
+[81] {V1, 0, 0} está contemplando o sol da manhã...
+[82] {V1, 0, 0} tentou morder as suas pernas!
+[83] {V1, 0, 0} está mordiscando os seus pés!
+[84] {V1, 0, 0} mastigou os seus pés! Quer dar uma bronca?
+[85] {V1, 0, 0} mordiscou os seus pés! Quer mostrar que não gostou?
+[86] {V1, 0, 0} está olhando para a sua cabeça sem expressão.
+[87] {V1, 0, 0} está examinando a área com cuidado!
+[88] {V1, 0, 0} está observando a área!
+[89] {V1, 0, 0} não parece gostar de tanto calor...
+[90] {V1, 0, 0} está de cabeça baixa por causa do calor.
+[91] {V1, 0, 0} parece estar adorando o calor!
+[92] {V1, 0, 0} parece feliz com a chuva!
+[93] {V1, 0, 0} está muito feliz com a chuva!
+[94] {V1, 0, 0} parece levar um grande susto com a chuva!
+[95] {V1, 0, 0} parece que vai cair!
+[96] {V1, 0, 0} está soltando fogo com vigor!
+[97] {V1, 0, 0} de repente se irritou!
+[98] {V1, 0, 0} de repente rugiu!
+[99] {V1, 0, 0} de repente se virou e começou a latir!
+[100] {V1, 0, 0} de repente se virou!
+[101,103] {V1, 0, 0} brinca de mordiscar o chão.
+[102] {V1, 0, 0} brinca de tocar no chão.
+[104] {V1, 0, 0} brinca de rolar uma pedrinha.
+[105] {V1, 0, 0} está sentindo os cheiros do ar em volta.
+[106] {V1, 0, 0} olhou para a rocha com surpresa!
+[107] {V1, 0, 0} está olhando para cima de boca aberta.
+[108] {V1, 0, 0} está olhando para cima com a boca escancarada.
+[109] {V1, 0, 0} está alegre!
+[110] {V1, 0, 0} está balançando os braços e gritando!
+[111,112] {V1, 0, 0} soltou um rugido!
+[113] {V1, 0, 0} está olhando para o mar.
+[114] {V1, 0, 0} se empolgou ao ver o mar!
+[115] {V1, 0, 0} ficou tão feliz que começou a dançar!
+[116] {V1, 0, 0} ficou tão feliz que começou a rolar pelo chão.
+[117] {V1, 0, 0} parece muito feliz em ver você.
+[118] {V1, 0, 0} parece muito feliz e está rolando por aí!
+[119] {V1, 0, 0} parece muito feliz e está pulando por aí!
+[120] {V1, 0, 0} está espirrando água com alegria!
+[121,741] {V1, 0, 0} parece querer andar de trem!
+[122] {V1, 0, 0} se enroscou nos galhos e quase caiu!
+[123] {V1, 0, 0} levou um susto quando um galho bateu!
+[124] {V1, 0, 0} abriu bem a boca!
+[125] {V1, 0, 0} gritou bem alto!
+[126] {V1, 0, 0} deu um bocejo enorme!
+[127] {V1, 0, 0} está olhando para o fundo...
+[128] {V1, 0, 0} está olhando para o fundo e tremendo...
+[129] {V1, 0, 0} rugiu!
+[130] {V1, 0, 0} está brincando nas folhas caídas.
+[131] {V1, 0, 0} está de olho na armadilha.
+[132] {V1, 0, 0} começou a cutucar a sua barriga!
+[133] Uma gota de suor aparece no rosto de {V1, 0, 0}...
+[134] {V1, 0, 0} está com medo do penhasco...
+[135] {V1, 0, 0} parece ter uma sensação eletrizante!
+[136] {V1, 0, 0} recuperou o fôlego!
+[137,573] {V1, 0, 0} está tremendo!
+[138] {V1, 0, 0} não tira os olhos da correnteza do rio.
+[139] {V1, 0, 0} soltou um grito de luta!
+[140] {V1, 0, 0} está ouvindo o som da máquina.
+[141] {V1, 0, 0} parece querer tocar na máquina!
+[142] {V1, 0, 0} está olhando fixamente para a máquina.
+[143] {V1, 0, 0} está encarando o capanga da Equipe Rocket!
+[144] {V1, 0, 0} de repente latiu!
+[145] {V1, 0, 0} se movimentou e mostrou o que sabe!
+[146] {V1, 0, 0} parece ter muito interesse!
+[147] {V1, 0, 0} está olhando em volta sem parar.
+[148] {V1, 0, 0} anda por aí ouvindo os diferentes sons.
+[149] {V1, 0, 0} anda por aí procurando alguma coisa.
+[150] {V1, 0, 0} está andando por aí.
+[151] {V1, 0, 0} anda por aí apreciando a paisagem da floresta.
+[152] {V1, 0, 0} anda por aí ouvindo o som da água corrente.
+[153] {V1, 0, 0} anda por aí observando a área.
+[154] {V1, 0, 0} parece ter muito interesse na árvore.
+[155] {V1, 0, 0} está se enchendo de coragem!
+[156] {V1, 0, 0} está ficando com os nervos à flor da pele.
+[157] {V1, 0, 0} brinca de arrancar pedacinhos de grama.
+[158] {V1, 0, 0} está mastigando a grama.
+[159] {V1, 0, 0} brinca de arrancar a grama!
+[160] {V1, 0, 0} não tira os olhos do chão, que parece prestes a desabar.
+[161] {V1, 0, 0} não tira os olhos do teto, que parece prestes a desabar.
+[162] {V1, 0, 0} está abrindo a boca o máximo que pode.
+[163] {V1, 0, 0} está batendo os dentes!
+[164] {V1, 0, 0} virou a cabeça e soltou um berro de luta!
+[165] {V1, 0, 0} está se esforçando muito para acompanhar você...
+[166] {V1, 0, 0} rolou em círculos!
+[167] {V1, 0, 0} está farejando o ar e sentindo o cheiro da maré.
+[168] {V1, 0, 0} está de guarda!
+[169] {V1, 0, 0} está vendendo saúde!
+[170] {V1, 0, 0} deu um cumprimento caloroso!
+[171] {V1, 0, 0} pulou bem alto de alegria!
+[172] {V1, 0, 0} está tocando no gelo.
+[173] {V1, 0, 0} está roendo o gelo.
+[174] {V1, 0, 0} está arranhando o chão como se procurasse alguma coisa.
+[175] {V1, 0, 0} se virou para cá e está olhando fixamente.
+[176] {V1, 0, 0} se virou para cá e deu um sorriso.
+[177] {V1, 0, 0} se virou para cá e fez que sim com a cabeça.
+[178] {V1, 0, 0} está olhando para a luz do sol entre as árvores.
+[179] {V1, 0, 0} está rolando por aí.
+[180] {V1, 0, 0} está com medo e se encostou em {V3, 2, 0}!
+[181] {V1, 0, 0} está com medo e se encostou em você!
+[182] {V1, 0, 0} se animou com o frio!
+[183] {V1, 0, 0} não parece gostar do frio...
+[184] {V1, 0, 0} está comemorando o frio com alegria!
+[185] {V1, 0, 0} se encolheu um pouco por causa do frio...
+[186] {V1, 0, 0} parece se sentir melhor com a brisa do mar!
+[187] {V1, 0, 0} está olhando para baixo com nervosismo!
+[188] {V1, 0, 0} olhou para baixo e levou um susto!
+[189] {V1, 0, 0} acendeu a cauda de fogo!
+[190] {V1, 0, 0} parece ter interesse em Bicicletas!
+[191] {V1, 0, 0} está olhando para as pegadas de {V3, 2, 0}.
+[192] {V1, 0, 0} está olhando fixamente para o reflexo do próprio rosto.
+[193] {V1, 0, 0} está olhando para o reflexo do próprio rosto.
+[194] {V1, 0, 0} não parece nada feliz em se molhar...
+[195] {V1, 0, 0} está farejando o chão.
+[196] {V1, 0, 0} não para de cutucar o chão.
+[197] {V1, 0, 0} não para de olhar para baixo.
+[198] {V1, 0, 0} está cutucando o chão.
+[199] {V1, 0, 0} brinca de cavar o chão.
+[200] {V1, 0, 0} cutuca o chão sem parar.
+[201] {V1, 0, 0} parece estar se aquecendo...
+[202] {V1, 0, 0} está andando com cuidado!
+[203] {V1, 0, 0} está em um silêncio nervoso...
+[204] {V1, 0, 0} parece feliz demais!
+[205] {V1, 0, 0} parece sentir um pouco de nervosismo.
+[206] {V1, 0, 0} está com um pouco de empolgação!
+[207] {V1, 0, 0} caiu e se irritou um pouco!
+[208] {V1, 0, 0} parece sentir um pouco de cansaço.
+[209] {V1, 0, 0} corre de um lado para o outro, mostrando a sua velocidade!
+[210] {V1, 0, 0} pareceu tremer um pouco de susto!
+[211] {V1, 0, 0} escorregou e esbarrou em você!
+[212] {V1, 0, 0} sente um certo nervosismo com o espaço apertado!
+[213] {V1, 0, 0} toma cuidado com o lugar fechado!
+[214] {V1, 0, 0} se preocupa com a ideia de sair!
+[215] {V1, 0, 0} está feliz em ver o lado de fora!
+[216] {V1, 0, 0} está com muita vontade de ver o lado de fora!
+[217] {V1, 0, 0} está cutucando você porque quer ver o lado de fora!
+[218] {V1, 0, 0} parece se deslumbrar ao ver o céu!
+[219] {V1, 0, 0} está olhando para o alto da montanha...
+[220] {V1, 0, 0} gritou, olhando para a montanha alta!
+[221] {V1, 0, 0} parece se preocupar com a cachoeira!
+[222] {V1, 0, 0} está ouvindo o som da cachoeira.
+[223] {V1, 0, 0} parece ouvir alguma coisa dentro da cachoeira...
+[224] {V1, 0, 0} parece ter achado alguma coisa dentro da cachoeira...?
+[225] {V1, 0, 0} seguiu em bom ritmo para mostrar a sua resistência!
+[226] {V1, 0, 0} está sentindo uma presença estranha...
+[227] {V1, 0, 0} está farejando as esteiras de palha no chão.
+[228] {V1, 0, 0} está ouvindo os sons do prédio.
+[229] {V1, 0, 0} está olhando para o alto da torre.
+[230] {V1, 0, 0} está rosnando baixinho...
+[231] {V1, 0, 0} se esforça para mostrar o seu grande poder!
+[232] {V1, 0, 0} está com cara de poucos amigos...
+[233] {V1, 0, 0} sente um leve nervosismo...
+[234] {V1, 0, 0} está com um pouco de medo.
+[235] {V1, 0, 0} parece ter levado um choquinho!
+[236] {V1, 0, 0} parece hesitar um pouco...
+[237] {V1, 0, 0} está assistindo à pescaria com atenção.
+[238] {V1, 0, 0} estalou o cipó!
+[239] {V1, 0, 0} balançou o cipó!
+[240] {V1, 0, 0} está olhando fixamente para os produtos à venda!
+[241] {V1, 0, 0} olhou para o teto com surpresa!
+[242] {V1, 0, 0} estava olhando para o teto e quase caiu!
+[243,742] {V1, 0, 0} está olhando para o teto.
+[244] {V1, 0, 0} olhou para longe e latiu!
+[245] {V1, 0, 0} parece sentir muito calor...
+[246] {V1, 0, 0} cumprimentou a sua mãe!
+[247,533] {V1, 0, 0} parece muito alegre!
+[248] {V1, 0, 0} parece sentir muito frio!
+[249] {V1, 0, 0} parece estar se divertindo de verdade!
+[250] {V1, 0, 0} está brincando na areia!
+[251] {V1, 0, 0} se diverte ao se enroscar no mato alto!
+[252] {V1, 0, 0} se enroscou no mato alto!
+[253] {V1, 0, 0} está tropeçando no mato alto!
+[254] {V1, 0, 0} está mordendo o mato alto!
+[255] {V1, 0, 0} está olhando fixamente para o mar agitado.
+[256] {V1, 0, 0} parece ter medo de alguma coisa...
+[257] {V1, 0, 0} levou um susto com um som repentino!
+[258] {V1, 0, 0} sentiu algo estranho e levou um susto!
+[259] {V1, 0, 0} está sentindo alguma coisa...
+[260] {V1, 0, 0} parece ter achado alguma coisa!
+[261] {V1, 0, 0} está ouvindo o som das ondas com atenção.
+[262] {V1, 0, 0} está olhando as ondas com alegria!
+[263] {V1, 0, 0} parece ouvir um som estranho.
+[264] {V1, 0, 0} parece incrivelmente feliz!
+[265] {V1, 0, 0} parece sentir raiva por algum motivo!
+[266] {V1, 0, 0} sente nervosismo por algum motivo!
+[267] {V1, 0, 0} parece sentir um pouco de frio...
+[268] {V1, 0, 0} parece estar gostando um pouco disto!
+[269] {V1, 0, 0} parece ter um pouco de vergonha.
+[270] {V1, 0, 0} parece muito feliz por algum motivo!
+[271] {V1, 0, 0} está farejando um cheiro com desconfiança.
+[272] {V1, 0, 0} está olhando para cá e sorrindo.
+[273] {V1, 0, 0} está relaxando.
+[274] {V1, 0, 0} se deslumbrou com o brilho da ponte!
+[275] {V1, 0, 0} está dançando em volta do pilar!
+[276] {V1, 0, 0} tomou impulso para correr!
+[277] {V1, 0, 0} parece ter se escondido atrás de você de vergonha!
+[278] {V1, 0, 0} fugiu de vergonha!
+[279] {V1, 0, 0} está brincando com uma folha!
+[280] {V1, 0, 0} parece relaxar com o som das folhas ao vento...
+[281] {V1, 0, 0} parece ouvir o som das folhas ao vento.
+[282] {V1, 0, 0} brinca de tocar nas folhas.
+[283] {V1, 0, 0} protegeu os olhos da luz cintilante!
+[284,285] {V1, 0, 0} está dançando e espirrando água!
+[286] {V1, 0, 0} salta por aí para mostrar como pula alto!
+[287] {V1, 0, 0} está pulando por aí!
+[288] {V1, 0, 0} parece sentir inquietação e está cutucando {V3, 2, 0}.
+[289] {V1, 0, 0} está olhando para a máquina de um jeito estranho.
+[290] {V1, 0, 0} cumprimentou os dois!
+[291] {V1, 0, 0} olhou para os dois e gritou.
+[292] {V1, 0, 0} está balançando com o barco!
+[293] {V1, 0, 0} está com tontura!
+[294] {V1, 0, 0} está com tremedeira...
+[295] {V1, 0, 0} está olhando fixamente para a fonte.
+[296] {V1, 0, 0} está olhando para a fonte com alegria!
+[297] {V1, 0, 0} está encarando a estátua do PERSIAN!
+[298] {V1, 0, 0} está olhando para a estátua do PERSIAN e uivando!
+[299,722] {V1, 0, 0} soltou no ar uma nuvem de esporos em forma de anel!
+[300] {V1, 0, 0} está farejando a grama do pasto.
+[301] {V1, 0, 0} está olhando direto para a Liga Pokémon.
+[302] {V1, 0, 0} cuspiu fogo!
+[303] {V1, 0, 0} soltou fogo e gritou!
+[304] {V1, 0, 0} está olhando para o chão que desmorona.
+[305] {V1, 0, 0} parece estar gostando do passeio de barco!
+[306] {V1, 0, 0} continua se sentindo muito bem!
+[307] {V1, 0, 0} ainda não quer descer do barco!
+[308] {V1, 0, 0} está feliz ao ver a água na janela!
+[309] {V1, 0, 0} olha em volta sem parar, como se tivesse perdido o caminho.
+[310] {V1, 0, 0} ouve com cuidado os sons ao redor!
+[311] {V1, 0, 0} não para de olhar em volta.
+[312] {V1, 0, 0} está olhando em volta com a cabeça nas nuvens.
+[313] {V1, 0, 0} não para de olhar para o lago!
+[314] {V1, 0, 0} levou um susto com a água pingando!
+[315] {V1, 0, 0} está brincando na poça!
+[316] {V1, 0, 0} escorregou na água e quase caiu!
+[317] {V1, 0, 0} cuspiu um jato de água!
+[318] {V1, 0, 0} mexe as orelhas, ouvindo o som do vento.
+[319] {V1, 0, 0} cumprimentou todo mundo!
+[320] {V1, 0, 0} reparou no chapéu de palha.
+[321] {V1, 0, 0} se concentrou com um olhar afiado!
+[322] {V1, 0, 0} está em silêncio, com uma expressão tranquila...
+[323] {V1, 0, 0} apertou com força o que está segurando: {V8, 4, 0}!
+[324] {V1, 0, 0} está olhando para o que está segurando: {V8, 4, 0}!
+[325] {V1, 0, 0} está olhando fixamente para o que está segurando: {V8, 4, 0}!
+[326] {V1, 0, 0} está gritando para os monitores!
+[327] {V1, 0, 0} não para de olhar para a floresta.
+[328] A queimadura de {V1, 0, 0} parece doer!
+[329,330] {V1, 0, 0} parece ter achado alguma coisa na montanha!
+[331,332] {V1, 0, 0} está olhando fixamente para a montanha.
+[333] {V1, 0, 0} olha para a montanha como se não visse a hora de subir.
+[334,419] {V1, 0, 0} está com muita vontade!
+[335] {V1, 0, 0} está com mais vontade ainda!
+[336] {V1, 0, 0} está voando pelo céu com elegância!
+[337] {V1, 0, 0} está contemplando o céu vermelho...
+[338] {V1, 0, 0} rolou pelo chão!
+[339] {V1, 0, 0} escorregou no chão e parece que vai cair!
+[340] {V1, 0, 0} levou um susto com os barulhos do chão!
+[341,342] {V1, 0, 0} está cheirando o chão.
+[343] {V1, 0, 0} se virou devagar para olhar o seu rosto.
+[344] {V1, 0, 0} está relaxando com todo o conforto.
+[345] {V1, 0, 0} está cambaleando e parece que vai cair.
+[346] {V1, 0, 0} está de olho no pilar que balança.
+[347] {V1, 0, 0} está dançando com o balanço do navio!
+[348] {V1, 0, 0} está contemplando o céu noturno...
+[349] {V1, 0, 0} está com muita calma e confiança.
+[350] {V1, 0, 0} bocejou bem alto.
+[351] {V1, 0, 0} chegou mais perto de {V3, 2, 0}!
+[352] {V1, 0, 0} esbarrou em {V3, 2, 0}!
+[353] {V1, 0, 0} está observando o rosto de {V3, 2, 0}.
+[354] {V1, 0, 0} está dizendo oi!
+[355] {V1, 0, 0} está cutucando os seus pés.
+[356] {V1, 0, 0} está de vigia!
+[357] {V1, 0, 0} corre o risco de cair!
+[358] {V1, 0, 0} está cuspindo fogo com vigor!
+[359] {V1, 0, 0} parece estar prestes a cair!
+[360] {V1, 0, 0} levou um susto com o próprio reflexo!
+[361] {V1, 0, 0} está cantando com alegria!
+[362] {V1, 0, 0} está feliz, mas com vergonha!
+[363] {V1, 0, 0} deu um bocejo bem alto!
+[364] {V1, 0, 0} está cutucando a sua barriga.
+[365] {V1, 0, 0} está olhando fixamente para o rosto de {V3, 2, 0}.
+[366] {V1, 0, 0} cumprimentou FARFETCH’D!
+[367] {V1, 0, 0} sente uma brisa suave e gostosa.
+[368] {V1, 0, 0} não para de olhar para o prédio.
+[369] {V1, 0, 0} está cheirando a grama.
+[370] {V1, 0, 0} está feliz por ter achado uma pedra na grama!
+[371] {V1, 0, 0} está se protegendo da chuva no mato.
+[372] {V1, 0, 0} está rolando na grama.
+[373] {V1, 0, 0} está espirrando água na grama molhada.
+[374] {V1, 0, 0} parece ter se prendido nas moitas!
+[375] {V1, 0, 0} levou um susto com os sons da moita!
+[376] {V1, 0, 0} está notando o cheiro da grama.
+[377] {V1, 0, 0} está olhando para a grama.
+[378] {V1, 0, 0} está pisoteando a grama!
+[379] {V1, 0, 0} está arrancando a grama!
+[380] {V1, 0, 0} está mexendo a mandíbula.
+[381] {V1, 0, 0} está com a boca bem fechada.
+[382] {V1, 0, 0} está abrindo e fechando a boca.
+[383] {V1, 0, 0} cumprimentou a Mary!
+[384] {V1, 0, 0} está farejando a sala.
+[385] {V1, 0, 0} vem junto com alegria!
+[386] {V1, 0, 0} está tremendo de frio...
+[387] {V1, 0, 0} está espiando lá embaixo.
+[388] {V1, 0, 0} parece ter um pouco de medo...
+[389] {V1, 0, 0} escorregou e parece que vai cair!
+[390] {V1, 0, 0} parece adorar deslizar por aí!
+[391] {V1, 0, 0} está olhando para fora e fazendo festa!
+[392,577] {V1, 0, 0} está olhando fixamente para o céu.
+[393] {V1, 0, 0} está olhando para o céu.
+[394,534] {V1, 0, 0} está olhando fixamente para longe.
+[395] {V1, 0, 0} está tremendo por causa do veneno...
+[396,519] {V1, 0, 0} está em plena alegria!
+[397] {V1, 0, 0} estava dando pulos!
+[398] {V1, 0, 0} sente alguma coisa...
+[399] {V1, 0, 0} sente alguma coisa e está uivando!
+[400] {V1, 0, 0} está olhando com paciência para o nada.
+[401] {V1, 0, 0} segue em frente só na força de vontade.
+[402] {V1, 0, 0} está lutando contra o sono...
+[403] A cabeça de {V1, 0, 0} balança enquanto o sono chega...
+[404] {V1, 0, 0} está com cara de sono...
+[405] {V1, 0, 0} está dançando com muita animação!
+[406] {V1, 0, 0} está mexendo a folha.
+[407] {V1, 0, 0} está balançando a folha.
+[408] {V1, 0, 0} está jogando uma folha para lá e para cá!
+[409] {V1, 0, 0} parece querer brincar com MARILL!
+[410] {V1, 0, 0} soltou uma bola de fogo.
+[411] {V1, 0, 0} soltou umas bolas de fogo.
+[412] {V1, 0, 0} está cuspindo fogo!
+[413] {V1, 0, 0} está tentando tocar na máquina.
+[414] {V1, 0, 0} se preocupa com a sua mãe!
+[415] {V1, 0, 0} está espirrando água na poça!
+[416] {V1, 0, 0} está olhando para os reflexos na água.
+[417] {V1, 0, 0} está dizendo oi para todo mundo!
+[418] {V1, 0, 0} está sem jeito na frente de todo mundo...
+[420] {V1, 0, 0} está com toda a calma!
+[421] {V1, 0, 0} parece achar que {V3, 2, 0} sumiu!
+[422] ...... Parece que o seu Pokémon espirrou!
+[423] ...... O seu Pokémon reparou que os seus sapatos estão meio sujos.
+[424] ...... O seu Pokémon parece sentir um pouco de frio.
+[425] ...... Parece que comeu alguma coisa estranha. Está com uma cara esquisita...
+[426] ...... O seu Pokémon levou um susto com alguma coisa.
+[427] ...... O seu Pokémon está com medo de alguma coisa.
+[428] ...... O seu Pokémon parece sentir um cheiro bom.
+[429] ...... O seu Pokémon está olhando para o céu vermelho.
+[430] ...... O seu Pokémon está olhando para o barco que balança.
+[431] ...Ah! Vai mexer nas prateleiras! Quer dar uma bronca?
+[432] ...Ah! Parece que vai aprontar com os itens! Quer dar uma bronca?
+[433] ...... O seu Pokémon está olhando para cá de cara feia.
+[434] ...... O seu Pokémon parece assustado com as prateleiras, que podem cair!
+[435] ...... As prateleiras ficaram uma bagunça.
+[436] ...... O seu Pokémon não quer olhar nos seus olhos.
+[437] ...... O seu Pokémon não vem, mesmo com você chamando.
+[438] Ah! {V1, 0, 0} está com um pedaço de papel na boca! Quer dar uma bronca?
+[439] Ah! {V1, 0, 0} está com o fio na boca! Quer dar uma bronca?
+[440] Ah! {V1, 0, 0} está mexendo em um interruptor! Quer mandar parar?
+[441] Ah! Está escorregando e veio se apoiar aqui!
+[442] Ah! Está roubando comida! Quer dar uma bronca?
+[443] Ah! Comeu alguma coisa! Quer abrir a boca dele?
+[444] Ah! A sua Bolsa está com um pouco de terra...
+[445] Ah! Tem uma folha aqui!
+[446] O seu Pokémon está contemplando o sol da manhã com alegria!
+[447] O seu Pokémon está soprando areia para o alto!
+[448,449] O seu Pokémon está olhando para as pegadas de {V3, 2, 0} com alegria!
+[450] O seu Pokémon não gosta de espirrar água no chão...
+[451] O seu Pokémon está feliz por espirrar água no chão!
+[452] O seu Pokémon está com calor e animado!
+[453] O seu Pokémon não parece gostar de tanto calor...
+[454] Cuidado! Parece que o seu Pokémon vai cair...
+[455] Cuidado! Parece que o chão pode desabar, e ele pode cair.
+[456] O seu Pokémon quase escorregou e caiu!
+[457] {V1, 0, 0} não sai de perto de você.
+[458] {V1, 0, 0} começou a girar no lugar.
+[459] O seu Pokémon parece feliz com o tempo bom!
+[460] Snif, snif! Alguma coisa cheira bem!
+[461,535] {V1, 0, 0} de repente uivou!
+[462] O seu Pokémon levou um susto quando você falou com ele de repente!
+[463] O seu Pokémon está cumprimentando a Strawberry!
+[464] O seu Pokémon está dançando com você!
+[465] {V1, 0, 0} de repente ficou com raiva!
+[466] O seu Pokémon está olhando para vários itens.
+[467] {V1, 0, 0} está cavando o chão com alegria!
+[468] {V1, 0, 0} começou a raspar as pedras!
+[469] {V1, 0, 0} se diverte batendo pedras uma na outra!
+[470] {V1, 0, 0} se diverte rolando por aí!
+[471] {V1, 0, 0} começou a socar o chão até ficar plano!
+[472] {V1, 0, 0} começou a dançar e cambalear de um jeito estranho.
+[473,475] {V1, 0, 0} balançou e dançou com mistério.
+[474] {V1, 0, 0} começou a dançar e balançar de um jeito estranho.
+[476] O seu Pokémon está olhando fixamente para o mar!
+[477] O seu Pokémon está resmungando de alegria.
+[478] O seu Pokémon bocejou bem alto!
+[479,582] {V1, 0, 0} fez a torre tremer com a sua voz!
+[480,609] {V1, 0, 0} uivou bem alto!
+[481] Parece que a brisa vem daqui.
+[482] O seu Pokémon está assistindo à dança com empolgação!
+[483] O seu Pokémon não para de olhar para a lembrança.
+[484] {V1, 0, 0} está com muita disposição!
+[485] {V1, 0, 0} balança com alegria o que está segurando, {V8, 4, 0}, e canta.
+[486] {V1, 0, 0} está dançando por aí com alegria!
+[487] O seu Pokémon esticou o corpo e está relaxando.
+[488] O seu Pokémon está bem e com sono.
+[489] {V1, 0, 0} uivou com toda a força!
+[490] O seu Pokémon não para de procurar alguma coisa.
+[491] O seu Pokémon não para de examinar as prateleiras.
+[492] O seu Pokémon observa os cata-ventos girando com certa preocupação.
+[493] O seu Pokémon sentiu cheiro de fumaça.
+[494] O seu Pokémon está sentindo o perfume das flores.
+[495] O seu Pokémon está sentindo o cheiro do chão.
+[496] Snif, snif! Será que tem alguma coisa por perto?
+[497] {V1, 0, 0} está farejando a menina.
+[498] Snif, snif! Alguma coisa cheira muito bem!
+[499] O seu Pokémon está cheirando as flores.
+[500] {V1, 0, 0} lançou um olhar radiante para você!
+[501] {V1, 0, 0} está saltando mais do que o normal!
+[502] O seu Pokémon parece surpreso ao tocar no gelo!
+[503] {V1, 0, 0} está olhando fixamente para o seu oponente!
+[504] O seu Pokémon está olhando fixamente para o quadro-negro... Mas não parece entender.
+[505] {V1, 0, 0} está mexendo no lixo...
+[506] {V1, 0, 0} parece ter curiosidade pelo outro lado da cerca.
+[507] {V1, 0, 0} parece muito feliz com o frio!
+[508] {V1, 0, 0} se aconchegou para se esquentar!
+[509] {V1, 0, 0} chegou mais perto, porque parece sentir frio.
+[510] {V1, 0, 0} está olhando fixamente para as prateleiras.
+[511] O seu Pokémon está muito preocupado com a sala de baixo.
+[512] O seu Pokémon não se mexe.
+[513] O seu Pokémon está rolando um parafuso de Bicicleta.
+[514] O seu Pokémon parece feliz por estar todo molhado!
+[515] {V1, 0, 0} não parece gostar de se molhar...
+[516,608] {V1, 0, 0} fez a torre tremer com o seu grito!
+[517,581,613] {V1, 0, 0} rugiu bem alto!
+[518] {V1, 0, 0} dançou uma dança maravilhosa!
+[520] {V1, 0, 0} dançou lindamente!
+[521] {V1, 0, 0} dançou com alegria!
+[522] O seu Pokémon parece feliz por ter achado alguma coisa lá fora!
+[523] {V1, 0, 0} não parece muito feliz...
+[524] {V1, 0, 0} se animou porque esfriou um pouco!
+[525] {V1, 0, 0} pareceu levar um sustinho.
+[526] O seu Pokémon está babando um pouco...
+[527] O seu Pokémon tropeçou e quase caiu!
+[528] O seu Pokémon parece gostar de deslizar por aí!
+[529] O seu Pokémon está tentando empurrar você!
+[530] O seu Pokémon se esticou e relaxou!
+[531] {V1, 0, 0} faz barulho enquanto cava o chão com alegria!
+[532] {V1, 0, 0} está raspando o chão com força!
+[536] {V1, 0, 0} parece se empolgar!
+[537] Parece que o seu Pokémon está cantando alguma coisa?
+[538] Será que tem um riacho por perto?
+[539] O seu Pokémon está alerta por causa de alguma coisa...
+[540] O seu Pokémon parece feliz por ter achado alguma coisa!
+[541] O seu Pokémon está olhando fixamente para o nada...
+[542] O seu Pokémon não parece muito feliz.
+[543] {V1, 0, 0} parece feliz de verdade!
+[544] {V1, 0, 0} parece tão feliz que está dançando.
+[545] O seu Pokémon está bravo com alguma coisa!
+[546] O seu Pokémon parece sentir um cheiro bom!
+[547] O seu Pokémon parece ouvir alguma coisa na parede...
+[548] De repente soprou um vento frio!
+[549] O seu Pokémon parece sentir muito calor...
+[550] {V1, 0, 0} parece sentir um pouco de claustrofobia.
+[551] {V1, 0, 0} parece estar com vergonha.
+[552] {V1, 0, 0} olha para você com alegria e sorri!
+[553] {V1, 0, 0} está se enterrando no chão com alegria!
+[554] {V1, 0, 0} está cantando e cantarolando!
+[555] O seu Pokémon está com uma pétala de flor no rosto!
+[556] O seu Pokémon parece querer ir para o mar o quanto antes!
+[557] {V1, 0, 0} está fazendo cara de raiva!
+[558] {V1, 0, 0} de repente começou a dançar!
+[559,564,571] {V1, 0, 0} está olhando para o alto, para o céu...
+[560,566] {V1, 0, 0} se divertiu dançando!
+[561,567] {V1, 0, 0} ficou tão feliz que se pôs a dançar!
+[562] {V1, 0, 0} está tremendo de ansiedade!
+[563,570] {V1, 0, 0} de repente dançou!
+[565] O seu Pokémon se diverte espirrando água!
+[568] O seu Pokémon olhou para cá com surpresa!
+[569] O seu Pokémon pulou de susto!
+[572] O seu Pokémon parece se divertir dando pulos!
+[574] {V1, 0, 0} está se sacudindo!
+[575] O seu Pokémon parece adorar como é macio!
+[576] O seu Pokémon se virou para o outro lado com cara de desafio...
+[578] {V1, 0, 0} está espiando os dois.
+[579] Ptu! Parece que tinha lixo ali!
+[580] Tem alguma coisa com cheiro estranho...
+[583] {V1, 0, 0} está olhando para o céu e gritando!
+[584] O seu Pokémon está contemplando o lindo céu estrelado com alegria!
+[585] O seu Pokémon não olhou para onde ia e esbarrou em você!
+[586] O seu Pokémon ainda não parece ter certeza...
+[587] {V1, 0, 0} balançou e dançou à vontade.
+[588] {V1, 0, 0} balançou e dançou de um jeito estranho.
+[589] {V1, 0, 0} estremeceu!
+[590] {V1, 0, 0} parece se preparar para um grande confronto!
+[591] O seu Pokémon não para de olhar em volta.
+[592] O seu Pokémon está desconfiado e não para de olhar em volta.
+[593] {V1, 0, 0} parece feliz por se molhar!
+[594] {V1, 0, 0} não parece feliz por se molhar...
+[595] {V1, 0, 0} parece se refrescar muito com a água!
+[596] O seu Pokémon está brincando e espirrando água!
+[597] {V1, 0, 0} de repente gritou!
+[598] {V1, 0, 0} deu um tapa no chão!
+[599] {V1, 0, 0} olhou para o teto e uivou!
+[600] {V1, 0, 0} de repente começou a girar!
+[601] {V1, 0, 0} de repente começou a gritar!
+[602] {V1, 0, 0} tremeu.
+[603] Está olhando para o que tem nas mãos, {V8, 4, 0}, e babando...
+[604] O seu Pokémon quer dar à sua mãe o que está segurando: {V8, 4, 0}!
+[605] O seu Pokémon está olhando fixamente para o topo da montanha.
+[606] O seu Pokémon está olhando para o céu vermelho com alegria!
+[607] O seu Pokémon está encantado com o céu noturno!
+[610] {V1, 0, 0} dançou uma dança divertida!
+[611] {V1, 0, 0} dançou por aí com muita alegria!
+[612] {V1, 0, 0} soltou uma rajada de fogo e mostrou muita vontade!
+[614] Opa! {V1, 0, 0} de repente abraçou você!
+[615] Opa! {V1, 0, 0} de repente quer brincar!
+[616] Opa! {V1, 0, 0} de repente dançou de alegria!
+[617] Opa! De repente soprou um vento frio! E agora parece feliz?
+[618] Opa! O seu Pokémon de repente se aconchegou em você! Quer fazer carinho na cabeça?
+[619] Uah! O seu Pokémon de repente espirrou água!
+[620] Uah! O seu Pokémon de repente uivou!
+[621] Hã? O seu Pokémon achou alguma coisa no topo da montanha?
+[622] O seu Pokémon parece ter levado um choquinho!
+[623] O seu Pokémon está gritando de alegria!
+[624] ...O seu Pokémon parece um pouco entediado.
+[625] O seu Pokémon parece um pouco triste!
+[626] Ah! O seu Pokémon parece ter comido alguma coisa que não caiu bem...
+[627] Uah! O seu Pokémon levou um susto e tanto!
+[628] ...O seu Pokémon parece meio endurecido e não consegue se mexer.
+[629] O seu Pokémon parece estar se divertindo muito!
+[630] ...O seu Pokémon está muito, muito bravo!
+[631] O seu Pokémon está feliz como nunca!
+[632] Ah! O seu Pokémon parece que vai chorar!
+[633] O seu Pokémon parece pensativo e desanimado...
+[634] ...Parece que o seu Pokémon está exagerando um pouco.
+[635,647] O seu Pokémon levou um susto tão grande que pulou!
+[636,648] O seu Pokémon está com o olhar perdido e babando...
+[637] Que bom! O seu Pokémon está saltitando de alegria!
+[638] Uah! O seu Pokémon se arrepiou!
+[639] Uah! O seu Pokémon esfregou o rosto no seu!
+[640] Ah! O seu Pokémon parece que vai chorar...
+[641] O seu Pokémon parece tão feliz!
+[642] O seu Pokémon está atordoado...
+[643] O seu Pokémon parece se divertir brincando com {V3, 2, 0}!
+[644] O seu Pokémon está resmungando porque quer mais atenção.
+[645] O seu Pokémon se sente mais seguro só de ver o rosto de {V3, 2, 0}.
+[646] Ah! O seu Pokémon pareceu que ia cair...
+[649,653] O seu Pokémon parece um pouco abatido...
+[650] O seu Pokémon começou a mastigar o outro sapato!
+[651] O seu Pokémon parece ter levado um sustinho!
+[652] O seu Pokémon acha graça em ficar cutucando você...
+[654] Ah! O seu Pokémon comeu alguma coisa ruim e está tentando cuspir!
+[655] ...O seu Pokémon parece estar refletindo sobre alguma coisa.
+[656] Agora está lambendo...
+[657] O seu Pokémon parecia estar refletindo sobre alguma coisa.
+[658] Ah! O seu Pokémon parece surpreso com as prateleiras, que vão quebrar!
+[659] O seu Pokémon abriu a boca e caiu um pedaço de papel.
+[660,666,668] Ai! Parece que tem alguma coisa presa na garganta dele... Não para de cuspir.
+[661] O seu Pokémon parece um pouco envergonhado.
+[662] Ai! O seu Pokémon parece ter levado um choque.
+[663] O seu Pokémon parou, mas parece curioso com aquele interruptor.
+[664] Clanc!|...Mas... Parece que não aconteceu nada.
+[665] O seu Pokémon não se mexe, mas está babando muito...
+[667] O seu Pokémon tirou um pedaço de lixo da boca!
+[669] O seu Pokémon começou a girar de alegria!
+[670] ...O seu Pokémon parece um pouco solitário.
+[671] O seu Pokémon está pulando de alegria!
+[672] O seu Pokémon fez careta e cuspiu lixo!
+[673,682,683] O seu Pokémon gritou de susto!
+[674] O seu Pokémon gritou de alegria!
+[675] O seu Pokémon está dando pulos de alegria!
+[676] O seu Pokémon está gritando em resposta!
+[677] O seu Pokémon fez um barulho estranho de susto!
+[678] O seu Pokémon dançou por aí com alegria!
+[679] O seu Pokémon parece feliz e está empurrando você!
+[680] O seu Pokémon respondeu bem alto!
+[681] O seu Pokémon parece muito feliz por você ter brincado com ele!
+[684] O seu Pokémon está rangendo os dentes de arrependimento!
+[685] O seu Pokémon rosna baixinho enquanto reflete...
+[686] O seu Pokémon tirou lixo da boca!
+[687] O seu Pokémon está girando sem parar de tanta felicidade!
+[688] {V1, 0, 0} está dançando como as Moças de Quimono.
+[689] {V1, 0, 0} dançou junto com as Moças de Quimono!
+[690] {V1, 0, 0} aproveitou para mostrar a sua força!
+[691] {V1, 0, 0} brilhou junto com Amphy!
+[692] {V1, 0, 0} está totalmente imóvel... imitando uma árvore!
+[693] {V1, 0, 0} está totalmente imóvel. Talvez esteja imitando uma árvore...
+[694] {V1, 0, 0} está balançando um dedo e dançando!
+[695] {V1, 0, 0} olha para o elevador e sente um leve enjoo.
+[696] {V1, 0, 0} começou a correr para lá e para cá!
+[697] {V1, 0, 0} andou de lado!
+[698] {V1, 0, 0} começou a bufar pelo nariz de empolgação!
+[699] {V1, 0, 0} se diverte balançando para a frente e para trás.
+[700] {V1, 0, 0} de repente começou a chorar baixinho!
+[701] {V1, 0, 0} está pulando com energia!
+[702] {V1, 0, 0} está revirando a lata de lixo...
+[703] {V1, 0, 0} parece triste, de algum modo...
+[704] {V1, 0, 0} está tremendo de medo.
+[705] {V1, 0, 0} não se mexe nem olha para nada, como se meditasse.
+[706] {V1, 0, 0} está pulando por aí com alegria!
+[707] {V1, 0, 0} parece querer brincar com outros Pokémon!
+[708] {V1, 0, 0} balançou a barriga.
+[709] {V1, 0, 0} gaguejou alguma coisa...
+[710] {V1, 0, 0} abriu bem a boca e uivou!
+[711] {V1, 0, 0} mostrou as garras e RUUUUGIIIIUUU!
+[712] {V1, 0, 0} moveu o corpo comprido e soltou um enorme rugido!
+[713] {V1, 0, 0} olhou para o céu e gritou bem alto!
+[714] O corpo de {V1, 0, 0} tremeu com um grande rugido!
+[715] {V1, 0, 0} reuniu forças e soltou um rugido gigantesco!
+[716] {V1, 0, 0} solta faíscas e pula em círculos com alegria!
+[717] {V1, 0, 0} se diverte dançando com muita ginga!
+[718] {V1, 0, 0} não tira os olhos do rosto de {V3, 2, 0}.
+[719] {V1, 0, 0} está farejando {V3, 2, 0}.
+[720] {V1, 0, 0} está olhando para cá e sorrindo!
+[721] {V1, 0, 0} ainda não parece ter se acostumado com o próprio nome.
+[723] {V1, 0, 0} está se agarrando à árvore!
+[724] ...Hã? A aparência de {V1, 0, 0}... Não mudou!
+[725] {V1, 0, 0} está esticando os cipós e se enrolando neles! Parece divertido!
+[726] {V1, 0, 0} dançou melhor do que as Moças de Quimono!
+[727] O seu Pokémon parece sentir um cheiro familiar que dá saudade...
+[728] {V1, 0, 0} está relaxando bastante.
+[729] {V1, 0, 0} não para de olhar para o laboratório.
+[730] O seu Pokémon parece preocupado com a máquina ligada.
+[731] {V1, 0, 0} está com vontade de sobra!
+[732] {V1, 0, 0} está de ótimo humor!
+[733] {V1, 0, 0} se interessa pelo que tem dentro do estojo.
+[734] {V1, 0, 0} não para de olhar para a rocha.
+[735] {V1, 0, 0} está correndo na beira da piscina!
+[736] Por que está se aquecendo?
+[737] {V1, 0, 0} cumprimentou SLOWBRO!
+[738] {V1, 0, 0} cumprimentou BAYLEEF!
+[739] {V1, 0, 0} não tira os olhos do mar.
+[740] {V1, 0, 0} parece querer andar de barco!
+[743] {V1, 0, 0} levou um susto com o rangido do chão!
+[744] {V1, 0, 0} imitou {V3, 2, 0}!
+[745] ...... ...... ......|...... ...... ......|...... ...... ......|...... ...... {V1, 0, 0} fez que sim com a cabeça, em silêncio!
+[746] {V1, 0, 0} parece feliz por ter tomado um banho!
+[747] {V1, 0, 0} não parece feliz por ter tomado um banho...
+[748] {V1, 0, 0} está babando...
+[749,754] {V1, 0, 0} engoliu em seco.
+[750] {V1, 0, 0} sente nervosismo e um pouco de claustrofobia.
+[751] {V1, 0, 0} parece ter esbarrado em alguma coisa!
+[752] {V1, 0, 0} parece querer brincar com AIPOM!
+[753] {V1, 0, 0} está rolando uma pedra por aí.
+[755] {V1, 0, 0} fez que sim com a cabeça, devagar.
+[756] {V1, 0, 0} soltou um grito de batalha!
+[757] {V1, 0, 0} está se concentrando...
+[758] {V1, 0, 0} de repente soltou um grito de batalha!

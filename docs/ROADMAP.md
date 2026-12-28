@@ -325,7 +325,8 @@ Pokédex estão conferidas no console.
 - [x] Pokéathlon, Safári e Fronteira de Batalha.
 - [x] Menu de configurações do port (L + R + Y): `port/ajustes/plataforma/menu_pt.py`.
 - [ ] Botões do painel inferior do port (BOXES, SEARCH, WX) e páginas Y da batalha.
-- [ ] Voltorb Flip, Concurso de Insetos e Registro de Batalhas.
+- [x] Voltorb Flip (`msg_0039`) e Concurso de Insetos (`msg_0246`), em 27/12/2026.
+- [ ] Registro de Batalhas (`msg_0013`, `msg_0026`).
 - [ ] Condições, tipos e atributos com as abreviações do glossário.
 - [ ] Fala Fácil, com a ordem alfabética refeita.
 - [ ] Pokéwalker, GTS, Mystery Gift e Union Room.
@@ -364,14 +365,14 @@ dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
       D32) traduzidos em 27/12/2026.
 - [ ] **8. Eventos:** Sinjoh Ruins (D51), Embedded Tower (D52) e os demais.
 - [ ] **Textos comuns:** Centro Pokémon (`msg_0040`), placas e objetos traduzidos.
-      Faltam a Creche (`msg_0439`) e os irmãos da semana (`msg_0752`).
+      A Creche (`msg_0439`) também. Faltam os irmãos da semana (`msg_0752`).
 - [x] **Treinadores:** `msg_0728` (1.685 de 1.717 textos).
 - [x] **Treinadores da Fronteira:** `msg_0724`, traduzido em 27/12/2026.
 - [ ] **Treinadores da Fronteira em conexão:** `msg_0723` (904 textos). Só aparece na
       Torre por conexão com um Diamond ou Pearl; fica para a etapa de conexão.
 - [x] **Telefone:** Ethan e Lyra (`msg_0662`, `0663`) e os outros contatos.
 - [x] **Rádio:** `msg_0412` a `0419`.
-- [ ] **Pokémon que segue o jogador:** `msg_0265` e relacionados.
+- [x] **Pokémon que segue o jogador:** `msg_0265` (759 falas), em 27/12/2026.
 
 Regras do emerald3ds que continuam: "você" e tom informal; texto que serve para
 menino e menina não flexiona gênero; nomes de personagens ficam como estão.
@@ -602,6 +603,5 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir o que ainda aparece em inglês na campanha: Creche (`msg_0439`), Pokémon
-   que segue o jogador (`msg_0265`), Concurso de Insetos (`msg_0246`), Voltorb Flip
-   (`msg_0039`), irmãos da semana (`msg_0752`), Sinjoh (D51) e créditos (`msg_0440`).
+2. Traduzir o que ainda aparece em inglês na campanha: irmãos da
+   semana (`msg_0752`), Sinjoh (D51), créditos (`msg_0440`) e imagens com palavras.

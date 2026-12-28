@@ -1,0 +1,2279 @@
+# O Pokémon que segue você. Sem concordância de gênero com o apelido.
+#! nomes dialogo
+
+[0] 868549f0b1
+Hã? {STRVAR_1 1, 0, 0} está segurando\nalguma coisa…\rQuer pegar?{YESNO 0}
+
+[1] 925e4af1f1
+{STRVAR_1 1, 0, 0} parece feliz por ter achado\nalguma coisa!
+
+[2] bde021209d
+Ah! Parece importante demais\npara largar!
+
+[3] 3ada6462c9
+{STRVAR_1 1, 0, 0} entregou tudo com alegria!
+
+[4] 2e889a64f4
+……………… Hã?\r{STRVAR_1 1, 0, 0} está segurando uma\nestranha Folha Brilhante…
+
+[5] 33cda4fcbd
+Está olhando para cá e fazendo que sim\ncom a cabeça.
+
+[6] 5afc75475c
+Um som estranho vem de {STRVAR_1 1, 0, 0}…
+
+[7] 7f129c60eb
+{STRVAR_1 1, 0, 0} está rosnando como se\nquisesse falar…
+
+[8] 29a9e7b0df
+Hum? Parece que ouviu um rugido\nao longe!
+
+[9] 77eb4b8f1c
+{STRVAR_1 1, 0, 0} quase esqueceu que estava\nsegurando isto: {STRVAR_1 8, 4, 0}!
+
+[10] 39918fd787
+{STRVAR_1 1, 0, 0} cutucou {STRVAR_1 3, 2, 0}!\nQuer cutucar de volta?{YESNO 0}
+
+[11] ab123804f8
+{STRVAR_1 1, 0, 0} está mexendo em tudo\npor aí…
+
+[12] c6137a008f
+{STRVAR_1 1, 0, 0} não desgruda dos seus pés.
+
+[13] c3884ca336
+{STRVAR_1 1, 0, 0} de repente ficou uma fera!
+
+[14] e95e55833d
+{STRVAR_1 1, 0, 0} pulou de susto!
+
+[15] 4b97727c1a
+{STRVAR_1 1, 0, 0} parece meio para baixo…
+
+[16] adb15a5091
+{STRVAR_1 1, 0, 0} vem para cá com alguma\ncoisa na boca. Quer tirar o item\fda boca?{YESNO 0}
+
+[17] c06112f980
+{STRVAR_1 1, 0, 0} se aconchega em você,\ntremendo de frio!
+
+[18] e2a8dea039
+{STRVAR_1 1, 0, 0} está muito feliz!
+
+[19] 63db017d2e
+{STRVAR_1 1, 0, 0} parece sentir um\ncerto alívio!
+
+[20] 8f21c183d4
+{STRVAR_1 1, 0, 0} parece muito feliz por\nestar tão perto!
+
+[21] 343e65feb4
+{STRVAR_1 1, 0, 0} parece feliz da vida!
+
+[22] a81f859cda
+{STRVAR_1 1, 0, 0} está com muita empolgação!
+
+[23] 52b316fc8f
+{STRVAR_1 1, 0, 0} deu um pulinho!
+
+[24] f503c95a34
+{STRVAR_1 1, 0, 0} está bem feliz!
+
+[25] 35d84fb505
+{STRVAR_1 1, 0, 0} parece sentir um certo\nnervosismo…\fQuer dizer alguma coisa?{YESNO 0}
+
+[26] de86e5adaa
+{STRVAR_1 1, 0, 0} levou um susto e parou com\nas travessuras!
+
+[27] 1536471fa3
+{STRVAR_1 1, 0, 0} está seguindo você bem\nde perto! Quer fazer um carinho?{YESNO 0}
+
+[28] 6bd0493f3a
+{STRVAR_1 1, 0, 0} está prestando muita\natenção em tudo ao redor!
+
+[29] 400ba2cc76
+{STRVAR_1 1, 0, 0} parece sentir\nmuita satisfação!
+
+[30] 3d6f767800
+{STRVAR_1 1, 0, 0} se distraiu e deu de cabeça\nem você!
+
+[31] 125aa5eaef
+{STRVAR_1 1, 0, 0} parece querer brincar e\nolha para você com esperança.\fVai ceder?{YESNO 0}
+
+[32] 5186613c2f
+{STRVAR_1 1, 0, 0} de repente empurrou\nvocê! Vai dar uma bronca?{YESNO 0}
+
+[33] d5bb9fbf62
+{STRVAR_1 1, 0, 0} parece estar\ncochilando… Quer chamar pelo nome?{YESNO 0}
+
+[34] 049bc477c7
+{STRVAR_1 1, 0, 0} olha para você com cara\nde paisagem.
+
+[35] d897518c39
+{STRVAR_1 1, 0, 0} rolou em uma moita e\nestá com folhas por toda parte!\fQuer ajudar a levantar?{YESNO 0}
+
+[36] f772c47e54
+{STRVAR_1 1, 0, 0} de repente chegou bem\nperto de você! Quer dar um pouco\fde carinho?{YESNO 0}
+
+[37] 3016227011
+{STRVAR_1 1, 0, 0} está olhando para\ncá sem expressão… Quer chamar\fpelo nome?{YESNO 0}
+
+[38] 0c2ff98f2f
+{STRVAR_1 1, 0, 0} parece querer ir na frente!
+
+[39] 58228382db
+{STRVAR_1 1, 0, 0} quer atenção agora!\nQuer entrar na brincadeira?{YESNO 0}
+
+[40] f9158e9a68
+{STRVAR_1 1, 0, 0} parece sentir uma certa\ninquietação e não para no lugar.\fQuer dizer algo para acalmar?{YESNO 0}
+
+[41] 720c26c2b0
+{STRVAR_1 1, 0, 0} parece sonhar de olhos\nabertos. Quer chamar?{YESNO 0}
+
+[42] 982f3da662
+{STRVAR_1 1, 0, 0} parece querer voltar para\no Laboratório.
+
+[43] 977c29f36e
+{STRVAR_1 1, 0, 0} de repente começou a\nchegar mais perto!
+
+[44] e12c047f6a
+{STRVAR_1 1, 0, 0} está mastigando os seus\nsapatos! Quer dar uma bronca?{YESNO 0}
+
+[45] 2dfa26911d
+A folha de {STRVAR_1 1, 0, 0} está um\npouco murcha.
+
+[46] f1285d5aa2
+As bochechas de {STRVAR_1 1, 0, 0} estão\nficando coradas!
+
+[47] 3c33063e3b
+{STRVAR_1 1, 0, 0} parece ter dificuldade para\nmover o corpo!
+
+[48] f708dce908
+{STRVAR_1 1, 0, 0} acompanha você sem perder\no ritmo!
+
+[49] 89b5e19132
+{STRVAR_1 1, 0, 0} parece querer brincar\ncom {STRVAR_1 3, 2, 0}!
+
+[50] c5fa9c1245
+{STRVAR_1 1, 0, 0} olha para você\ncom adoração!
+
+[51] d84e70ce9d
+{STRVAR_1 1, 0, 0} está dando tudo de si para\nacompanhar você!
+
+[52] 01223da827
+{STRVAR_1 1, 0, 0} está pulando de alegria!
+
+[53] 5fd5b3a12b
+{STRVAR_1 1, 0, 0} se aconchega em você\ncom alegria!
+
+[54] c86c90803b
+{STRVAR_1 1, 0, 0} parece muito feliz!
+
+[55] 797f1a021e
+{STRVAR_1 1, 0, 0} parece adorar caminhar\ncom você!
+
+[56] 3cfc378e98
+{STRVAR_1 1, 0, 0} se esforçou ainda mais!
+
+[57] dcaa8d8079
+{STRVAR_1 1, 0, 0} deu uma volta no lugar!
+
+[58] b606ff7eaf
+{STRVAR_1 1, 0, 0} está com toda a atenção\nem você.
+
+[59] 13576a2375
+{STRVAR_1 1, 0, 0} se virou para você\ne sorriu!
+
+[60] 576c8227a0
+{STRVAR_1 1, 0, 0} está mostrando a\nsua agilidade!
+
+[61] 4febaa9b74
+{STRVAR_1 1, 0, 0} está saltitando de alegria!
+
+[62] 41766a4d35
+{STRVAR_1 1, 0, 0} parece estar muito feliz!
+
+[63] 78c0f7822d
+{STRVAR_1 1, 0, 0} está pulando por aí sem\nnenhuma preocupação!
+
+[64] 1e958d9394
+{STRVAR_1 1, 0, 0} se mexe com alegria!
+
+[65] a63c7c9a61
+{STRVAR_1 1, 0, 0} está olhando direto\npara cá!
+
+[66] 2554366fc2
+{STRVAR_1 1, 0, 0} desviou o olhar…
+
+[67] 41cf6ad2a3
+{STRVAR_1 1, 0, 0} está fuçando na Bolsa\nde {STRVAR_1 3, 2, 0}!\fQuer dar uma bronca?{YESNO 0}
+
+[68] e89e156767
+{STRVAR_1 1, 0, 0} está olhando bem nos olhos\nde {STRVAR_1 3, 2, 0}.
+
+[69] 10f39d1356
+{STRVAR_1 1, 0, 0} abriu um sorriso alegre\npara você!
+
+[70] 62f9b0a1c3
+{STRVAR_1 1, 0, 0} cumprimentou o\nseu oponente!
+
+[71] 854581a5f1
+{STRVAR_1 1, 0, 0} soltou um grito!
+
+[72] b734c71085
+{STRVAR_1 1, 0, 0} encarou o seu oponente e\ngritou bem alto!
+
+[73] 7c7fe5369d
+{STRVAR_1 1, 0, 0} está intimidando o\nseu oponente!
+
+[74] 483e388da1
+{STRVAR_1 1, 0, 0} está lançando um olhar\nferoz ao seu oponente!
+
+[75] 37d807bd89
+{STRVAR_1 1, 0, 0} está encarando o\nseu oponente!
+
+[76] 7f6e4b9744
+{STRVAR_1 1, 0, 0} parece ter muito interesse\nem Amphy!
+
+[77] 7935ea297f
+{STRVAR_1 1, 0, 0} parece querer brincar\ncom Amphy!
+
+[78] fa277f006a
+{STRVAR_1 1, 0, 0} cumprimentou Amphy!
+
+[79] e168e59f12
+{STRVAR_1 1, 0, 0} parece ter interesse\nem Amphy…
+
+[80] 11e8415f42
+{STRVAR_1 1, 0, 0} começou a bocejar… …está\nquase bocejando… quase… Esqueça.
+
+[81] 113e51fa06
+{STRVAR_1 1, 0, 0} está contemplando o sol\nda manhã…
+
+[82] 6b7e0e1f7f
+{STRVAR_1 1, 0, 0} tentou morder as\nsuas pernas!
+
+[83] 6a868bb1c1
+{STRVAR_1 1, 0, 0} está mordiscando os\nseus pés!
+
+[84] 63cb4ae8fc
+{STRVAR_1 1, 0, 0} mastigou os seus pés!\nQuer dar uma bronca?{YESNO 0}
+
+[85] 53d6a2de27
+{STRVAR_1 1, 0, 0} mordiscou os seus pés!\nQuer mostrar que não gostou?{YESNO 0}
+
+[86] 9a93f3562c
+{STRVAR_1 1, 0, 0} está olhando para a sua\ncabeça sem expressão.
+
+[87] 456f4b7b70
+{STRVAR_1 1, 0, 0} está examinando a área\ncom cuidado!
+
+[88] 60e2e1d83a
+{STRVAR_1 1, 0, 0} está observando a área!
+
+[89] ff2e018c89
+{STRVAR_1 1, 0, 0} não parece gostar de\ntanto calor…
+
+[90] 8dfad048e3
+{STRVAR_1 1, 0, 0} está de cabeça baixa por\ncausa do calor.
+
+[91] 01cf124912
+{STRVAR_1 1, 0, 0} parece estar adorando\no calor!
+
+[92] f4ccd0a25e
+{STRVAR_1 1, 0, 0} parece feliz com a chuva!
+
+[93] 6f097d3ed9
+{STRVAR_1 1, 0, 0} está muito feliz com\na chuva!
+
+[94] 0b2d17f2aa
+{STRVAR_1 1, 0, 0} parece levar um grande\nsusto com a chuva!
+
+[95] 55d580dbfc
+{STRVAR_1 1, 0, 0} parece que vai cair!
+
+[96] b5beeb5b18
+{STRVAR_1 1, 0, 0} está soltando fogo\ncom vigor!
+
+[97] e03816b72f
+{STRVAR_1 1, 0, 0} de repente se irritou!
+
+[98] 294b381ead
+{STRVAR_1 1, 0, 0} de repente rugiu!
+
+[99] 198119f05d
+{STRVAR_1 1, 0, 0} de repente se virou e\ncomeçou a latir!
+
+[100] 487d292d6c
+{STRVAR_1 1, 0, 0} de repente se virou!
+
+[101] b42a3d243a
+{STRVAR_1 1, 0, 0} brinca de mordiscar o chão.
+
+[102] 069d4b3252
+{STRVAR_1 1, 0, 0} brinca de tocar no chão.
+
+[103] b42a3d243a
+{STRVAR_1 1, 0, 0} brinca de mordiscar o chão.
+
+[104] 7972cb33de
+{STRVAR_1 1, 0, 0} brinca de rolar\numa pedrinha.
+
+[105] 23293a8a8b
+{STRVAR_1 1, 0, 0} está sentindo os cheiros do\nar em volta.
+
+[106] a029da8b5a
+{STRVAR_1 1, 0, 0} olhou para a rocha\ncom surpresa!
+
+[107] c50bd6d17e
+{STRVAR_1 1, 0, 0} está olhando para cima de\nboca aberta.
+
+[108] 75f460c36e
+{STRVAR_1 1, 0, 0} está olhando para cima com\na boca escancarada.
+
+[109] dbe06d966c
+{STRVAR_1 1, 0, 0} está alegre!
+
+[110] 113dc681c8
+{STRVAR_1 1, 0, 0} está balançando os braços\ne gritando!
+
+[111] 2c584461eb
+{STRVAR_1 1, 0, 0} soltou um rugido!
+
+[112] 2c584461eb
+{STRVAR_1 1, 0, 0} soltou um rugido!
+
+[113] fbcb881dff
+{STRVAR_1 1, 0, 0} está olhando para o mar.
+
+[114] 946dbdaafc
+{STRVAR_1 1, 0, 0} se empolgou ao ver o mar!
+
+[115] 563bec9e1e
+{STRVAR_1 1, 0, 0} ficou tão feliz que começou\na dançar!
+
+[116] 65d7b79e77
+{STRVAR_1 1, 0, 0} ficou tão feliz que começou\na rolar pelo chão.
+
+[117] 5e665b777c
+{STRVAR_1 1, 0, 0} parece muito feliz em\nver você.
+
+[118] 472d5ce248
+{STRVAR_1 1, 0, 0} parece muito feliz e está\nrolando por aí!
+
+[119] 72285983ec
+{STRVAR_1 1, 0, 0} parece muito feliz e está\npulando por aí!
+
+[120] 1197111fd6
+{STRVAR_1 1, 0, 0} está espirrando água\ncom alegria!
+
+[121] ed1b5c34c3
+{STRVAR_1 1, 0, 0} parece querer andar\nde trem!
+
+[122] 625ffcca37
+{STRVAR_1 1, 0, 0} se enroscou nos galhos e\nquase caiu!
+
+[123] db485989b1
+{STRVAR_1 1, 0, 0} levou um susto quando um\ngalho bateu!
+
+[124] fb505fb4e4
+{STRVAR_1 1, 0, 0} abriu bem a boca!
+
+[125] c90afab920
+{STRVAR_1 1, 0, 0} gritou bem alto!
+
+[126] ee9dd5379c
+{STRVAR_1 1, 0, 0} deu um bocejo enorme!
+
+[127] cec7853d5f
+{STRVAR_1 1, 0, 0} está olhando para o fundo…
+
+[128] bc55a95f4d
+{STRVAR_1 1, 0, 0} está olhando para o fundo\ne tremendo…
+
+[129] 9171921c37
+{STRVAR_1 1, 0, 0} rugiu!
+
+[130] 4932b5eb13
+{STRVAR_1 1, 0, 0} está brincando nas\nfolhas caídas.
+
+[131] 16d0927920
+{STRVAR_1 1, 0, 0} está de olho na armadilha.
+
+[132] 7b510c6255
+{STRVAR_1 1, 0, 0} começou a cutucar a\nsua barriga!
+
+[133] ade0552761
+Uma gota de suor aparece no rosto\nde {STRVAR_1 1, 0, 0}…
+
+[134] b3bd932286
+{STRVAR_1 1, 0, 0} está com medo do penhasco…
+
+[135] 04c0ed7b0a
+{STRVAR_1 1, 0, 0} parece ter uma\nsensação eletrizante!
+
+[136] 5d485e77c2
+{STRVAR_1 1, 0, 0} recuperou o fôlego!
+
+[137] 45f674d800
+{STRVAR_1 1, 0, 0} está tremendo!
+
+[138] 7030837675
+{STRVAR_1 1, 0, 0} não tira os olhos da\ncorrenteza do rio.
+
+[139] 469cb6fbe9
+{STRVAR_1 1, 0, 0} soltou um grito de luta!
+
+[140] 564eb65636
+{STRVAR_1 1, 0, 0} está ouvindo o som\nda máquina.
+
+[141] aa4f49a59c
+{STRVAR_1 1, 0, 0} parece querer tocar\nna máquina!
+
+[142] 800e7fda27
+{STRVAR_1 1, 0, 0} está olhando fixamente para\na máquina.
+
+[143] 11aba2e3ea
+{STRVAR_1 1, 0, 0} está encarando o capanga\nda Equipe Rocket!
+
+[144] 2e9301a7d4
+{STRVAR_1 1, 0, 0} de repente latiu!
+
+[145] 78f0fdc2a0
+{STRVAR_1 1, 0, 0} se movimentou e mostrou o\nque sabe!
+
+[146] 1d679f89ae
+{STRVAR_1 1, 0, 0} parece ter muito interesse!
+
+[147] 39abf4ebbc
+{STRVAR_1 1, 0, 0} está olhando em volta\nsem parar.
+
+[148] 41a31315bf
+{STRVAR_1 1, 0, 0} anda por aí ouvindo os\ndiferentes sons.
+
+[149] 1e4dc30915
+{STRVAR_1 1, 0, 0} anda por aí procurando\nalguma coisa.
+
+[150] b0b3cbf751
+{STRVAR_1 1, 0, 0} está andando por aí.
+
+[151] e9d4bed985
+{STRVAR_1 1, 0, 0} anda por aí apreciando a\npaisagem da floresta.
+
+[152] 1735340fc3
+{STRVAR_1 1, 0, 0} anda por aí ouvindo o som\nda água corrente.
+
+[153] 9aa8164371
+{STRVAR_1 1, 0, 0} anda por aí observando\na área.
+
+[154] 2ab44d49e3
+{STRVAR_1 1, 0, 0} parece ter muito interesse\nna árvore.
+
+[155] 45fb5e0a33
+{STRVAR_1 1, 0, 0} está se enchendo\nde coragem!
+
+[156] 0f6b54c670
+{STRVAR_1 1, 0, 0} está ficando com os nervos\nà flor da pele.
+
+[157] dac94e174f
+{STRVAR_1 1, 0, 0} brinca de arrancar\npedacinhos de grama.
+
+[158] 731f67609a
+{STRVAR_1 1, 0, 0} está mastigando a grama.
+
+[159] 289882f2ee
+{STRVAR_1 1, 0, 0} brinca de arrancar\na grama!
+
+[160] cff26d617f
+{STRVAR_1 1, 0, 0} não tira os olhos do chão,\nque parece prestes a desabar.
+
+[161] 7ba61639b8
+{STRVAR_1 1, 0, 0} não tira os olhos do teto,\nque parece prestes a desabar.
+
+[162] 5bfd8e8958
+{STRVAR_1 1, 0, 0} está abrindo a boca o\nmáximo que pode.
+
+[163] 3ca37e9f61
+{STRVAR_1 1, 0, 0} está batendo os dentes!
+
+[164] cc9a900b7f
+{STRVAR_1 1, 0, 0} virou a cabeça e soltou um\nberro de luta!
+
+[165] e87f89866d
+{STRVAR_1 1, 0, 0} está se esforçando muito\npara acompanhar você…
+
+[166] 84f40fac3a
+{STRVAR_1 1, 0, 0} rolou em círculos!
+
+[167] 590d1b36c6
+{STRVAR_1 1, 0, 0} está farejando o ar e\nsentindo o cheiro da maré.
+
+[168] c160958fec
+{STRVAR_1 1, 0, 0} está de guarda!
+
+[169] ce2b494111
+{STRVAR_1 1, 0, 0} está vendendo saúde!
+
+[170] 2e6e065067
+{STRVAR_1 1, 0, 0} deu um cumprimento\ncaloroso!
+
+[171] 551fd86a21
+{STRVAR_1 1, 0, 0} pulou bem alto de alegria!
+
+[172] 3585426636
+{STRVAR_1 1, 0, 0} está tocando no gelo.
+
+[173] 29ddaa6903
+{STRVAR_1 1, 0, 0} está roendo o gelo.
+
+[174] 51ff1b5262
+{STRVAR_1 1, 0, 0} está arranhando o chão\ncomo se procurasse alguma coisa.
+
+[175] c37987336b
+{STRVAR_1 1, 0, 0} se virou para cá e está\nolhando fixamente.
+
+[176] c813d40a76
+{STRVAR_1 1, 0, 0} se virou para cá e deu\num sorriso.
+
+[177] f54b5f5916
+{STRVAR_1 1, 0, 0} se virou para cá e fez que\nsim com a cabeça.
+
+[178] e8343b5ae4
+{STRVAR_1 1, 0, 0} está olhando para a luz do\nsol entre as árvores.
+
+[179] af5d2de196
+{STRVAR_1 1, 0, 0} está rolando por aí.
+
+[180] 57a2033cf1
+{STRVAR_1 1, 0, 0} está com medo e se\nencostou em {STRVAR_1 3, 2, 0}!
+
+[181] 9c48da41d8
+{STRVAR_1 1, 0, 0} está com medo e se\nencostou em você!
+
+[182] fc5bb83ab8
+{STRVAR_1 1, 0, 0} se animou com o frio!
+
+[183] c48d735e2d
+{STRVAR_1 1, 0, 0} não parece gostar do frio…
+
+[184] e20574b896
+{STRVAR_1 1, 0, 0} está comemorando o frio\ncom alegria!
+
+[185] 5220ec48ec
+{STRVAR_1 1, 0, 0} se encolheu um pouco por\ncausa do frio…
+
+[186] 5ba650f36b
+{STRVAR_1 1, 0, 0} parece se sentir melhor com\na brisa do mar!
+
+[187] a4a8a0144d
+{STRVAR_1 1, 0, 0} está olhando para baixo\ncom nervosismo!
+
+[188] a3cb5b0667
+{STRVAR_1 1, 0, 0} olhou para baixo e levou\num susto!
+
+[189] dacc4ac241
+{STRVAR_1 1, 0, 0} acendeu a cauda de fogo!
+
+[190] bfb8815aab
+{STRVAR_1 1, 0, 0} parece ter interesse\nem Bicicletas!
+
+[191] 849b4c012e
+{STRVAR_1 1, 0, 0} está olhando para as\npegadas de {STRVAR_1 3, 2, 0}.
+
+[192] e05bf129a4
+{STRVAR_1 1, 0, 0} está olhando fixamente para\no reflexo do próprio rosto.
+
+[193] c2ed21cf8f
+{STRVAR_1 1, 0, 0} está olhando para o reflexo\ndo próprio rosto.
+
+[194] 75609484d1
+{STRVAR_1 1, 0, 0} não parece nada feliz em\nse molhar…
+
+[195] b91689a5a3
+{STRVAR_1 1, 0, 0} está farejando o chão.
+
+[196] ac71610ab1
+{STRVAR_1 1, 0, 0} não para de cutucar\no chão.
+
+[197] f68dc2d2b3
+{STRVAR_1 1, 0, 0} não para de olhar\npara baixo.
+
+[198] 0ef0fdcfac
+{STRVAR_1 1, 0, 0} está cutucando o chão.
+
+[199] b946423447
+{STRVAR_1 1, 0, 0} brinca de cavar o chão.
+
+[200] 716e9d05fa
+{STRVAR_1 1, 0, 0} cutuca o chão sem parar.
+
+[201] c1655bb14a
+{STRVAR_1 1, 0, 0} parece estar se aquecendo…
+
+[202] ed6e46509b
+{STRVAR_1 1, 0, 0} está andando com cuidado!
+
+[203] 81113ce650
+{STRVAR_1 1, 0, 0} está em um silêncio\nnervoso…
+
+[204] 41766a4d35
+{STRVAR_1 1, 0, 0} parece feliz demais!
+
+[205] 3222fcb2ec
+{STRVAR_1 1, 0, 0} parece sentir um pouco\nde nervosismo.
+
+[206] 651f50b340
+{STRVAR_1 1, 0, 0} está com um pouco\nde empolgação!
+
+[207] 6843b5379c
+{STRVAR_1 1, 0, 0} caiu e se irritou um pouco!
+
+[208] 6454fbb52a
+{STRVAR_1 1, 0, 0} parece sentir um pouco\nde cansaço.
+
+[209] 3acc505260
+{STRVAR_1 1, 0, 0} corre de um lado para o\noutro, mostrando a sua velocidade!
+
+[210] 142c2bf0f1
+{STRVAR_1 1, 0, 0} pareceu tremer um pouco\nde susto!
+
+[211] 2e96b997f8
+{STRVAR_1 1, 0, 0} escorregou e esbarrou\nem você!
+
+[212] a9762fc521
+{STRVAR_1 1, 0, 0} sente um certo nervosismo\ncom o espaço apertado!
+
+[213] 3bbd3886bd
+{STRVAR_1 1, 0, 0} toma cuidado com o\nlugar fechado!
+
+[214] ee733e12d2
+{STRVAR_1 1, 0, 0} se preocupa com a ideia\nde sair!
+
+[215] 2b4ece97f0
+{STRVAR_1 1, 0, 0} está feliz em ver o lado\nde fora!
+
+[216] ddd2c7346b
+{STRVAR_1 1, 0, 0} está com muita vontade de\nver o lado de fora!
+
+[217] 732933b04c
+{STRVAR_1 1, 0, 0} está cutucando você porque\nquer ver o lado de fora!
+
+[218] e983546a63
+{STRVAR_1 1, 0, 0} parece se deslumbrar ao\nver o céu!
+
+[219] 9dbc1cc060
+{STRVAR_1 1, 0, 0} está olhando para o alto\nda montanha…
+
+[220] 7d14bae830
+{STRVAR_1 1, 0, 0} gritou, olhando para a\nmontanha alta!
+
+[221] b5028af0a1
+{STRVAR_1 1, 0, 0} parece se preocupar com\na cachoeira!
+
+[222] 2db7ded363
+{STRVAR_1 1, 0, 0} está ouvindo o som\nda cachoeira.
+
+[223] 6162b7cd34
+{STRVAR_1 1, 0, 0} parece ouvir alguma coisa\ndentro da cachoeira…
+
+[224] 27cb07afd5
+{STRVAR_1 1, 0, 0} parece ter achado alguma\ncoisa dentro da cachoeira…?
+
+[225] 9065abe918
+{STRVAR_1 1, 0, 0} seguiu em bom ritmo para\nmostrar a sua resistência!
+
+[226] 8fcba5afb2
+{STRVAR_1 1, 0, 0} está sentindo uma\npresença estranha…
+
+[227] c1a4bac5e0
+{STRVAR_1 1, 0, 0} está farejando as esteiras\nde palha no chão.
+
+[228] 0cc8dc57de
+{STRVAR_1 1, 0, 0} está ouvindo os sons\ndo prédio.
+
+[229] 3a59fe36d0
+{STRVAR_1 1, 0, 0} está olhando para o alto\nda torre.
+
+[230] dedbc29ec9
+{STRVAR_1 1, 0, 0} está rosnando baixinho…
+
+[231] 9016bb0d7c
+{STRVAR_1 1, 0, 0} se esforça para mostrar o\nseu grande poder!
+
+[232] 05607ca2d4
+{STRVAR_1 1, 0, 0} está com cara de\npoucos amigos…
+
+[233] 56788c37e7
+{STRVAR_1 1, 0, 0} sente um leve nervosismo…
+
+[234] f7479fe4e7
+{STRVAR_1 1, 0, 0} está com um pouco de medo.
+
+[235] aeaff70858
+{STRVAR_1 1, 0, 0} parece ter levado\num choquinho!
+
+[236] 62678b5e3d
+{STRVAR_1 1, 0, 0} parece hesitar um pouco…
+
+[237] 503b8270c1
+{STRVAR_1 1, 0, 0} está assistindo à pescaria\ncom atenção.
+
+[238] 475ac19aaa
+{STRVAR_1 1, 0, 0} estalou o cipó!
+
+[239] 2a6f43e6b6
+{STRVAR_1 1, 0, 0} balançou o cipó!
+
+[240] 0e7e7f6bf8
+{STRVAR_1 1, 0, 0} está olhando fixamente para\nos produtos à venda!
+
+[241] 96b5698812
+{STRVAR_1 1, 0, 0} olhou para o teto\ncom surpresa!
+
+[242] a6e513b5a3
+{STRVAR_1 1, 0, 0} estava olhando para o teto\ne quase caiu!
+
+[243] 77644f8ffd
+{STRVAR_1 1, 0, 0} está olhando para o teto.
+
+[244] 6a5b2143a5
+{STRVAR_1 1, 0, 0} olhou para longe e latiu!
+
+[245] 4013beb304
+{STRVAR_1 1, 0, 0} parece sentir muito calor…
+
+[246] ad61753346
+{STRVAR_1 1, 0, 0} cumprimentou a sua mãe!
+
+[247] ac073c259a
+{STRVAR_1 1, 0, 0} parece muito alegre!
+
+[248] ced187b04d
+{STRVAR_1 1, 0, 0} parece sentir muito frio!
+
+[249] fe6e779439
+{STRVAR_1 1, 0, 0} parece estar se divertindo\nde verdade!
+
+[250] bbe421328f
+{STRVAR_1 1, 0, 0} está brincando na areia!
+
+[251] 291f0de5a8
+{STRVAR_1 1, 0, 0} se diverte ao se enroscar\nno mato alto!
+
+[252] ccdc5fef84
+{STRVAR_1 1, 0, 0} se enroscou no mato alto!
+
+[253] f37f1a951f
+{STRVAR_1 1, 0, 0} está tropeçando no\nmato alto!
+
+[254] 46cca44af6
+{STRVAR_1 1, 0, 0} está mordendo o mato alto!
+
+[255] a35adc4282
+{STRVAR_1 1, 0, 0} está olhando fixamente para\no mar agitado.
+
+[256] aaa7a1b268
+{STRVAR_1 1, 0, 0} parece ter medo de\nalguma coisa…
+
+[257] 4e454fd690
+{STRVAR_1 1, 0, 0} levou um susto com um\nsom repentino!
+
+[258] 6b18a78c84
+{STRVAR_1 1, 0, 0} sentiu algo estranho e\nlevou um susto!
+
+[259] a46c831061
+{STRVAR_1 1, 0, 0} está sentindo alguma coisa…
+
+[260] 56ed03bb85
+{STRVAR_1 1, 0, 0} parece ter achado\nalguma coisa!
+
+[261] 0442388f2a
+{STRVAR_1 1, 0, 0} está ouvindo o som das\nondas com atenção.
+
+[262] 65bdb482b0
+{STRVAR_1 1, 0, 0} está olhando as ondas\ncom alegria!
+
+[263] d80e02e534
+{STRVAR_1 1, 0, 0} parece ouvir um\nsom estranho.
+
+[264] 317483806b
+{STRVAR_1 1, 0, 0} parece incrivelmente feliz!
+
+[265] 8ac06a0633
+{STRVAR_1 1, 0, 0} parece sentir raiva por\nalgum motivo!
+
+[266] b05ca096c6
+{STRVAR_1 1, 0, 0} sente nervosismo por\nalgum motivo!
+
+[267] 4db3a9110a
+{STRVAR_1 1, 0, 0} parece sentir um pouco\nde frio…
+
+[268] 1668aba570
+{STRVAR_1 1, 0, 0} parece estar gostando um\npouco disto!
+
+[269] 5ca4ae4b34
+{STRVAR_1 1, 0, 0} parece ter um pouco\nde vergonha.
+
+[270] d0458837e3
+{STRVAR_1 1, 0, 0} parece muito feliz por\nalgum motivo!
+
+[271] f160d34795
+{STRVAR_1 1, 0, 0} está farejando um cheiro\ncom desconfiança.
+
+[272] 093dca3759
+{STRVAR_1 1, 0, 0} está olhando para cá\ne sorrindo.
+
+[273] a3f15d34f7
+{STRVAR_1 1, 0, 0} está relaxando.
+
+[274] 5b36ecde9f
+{STRVAR_1 1, 0, 0} se deslumbrou com o brilho\nda ponte!
+
+[275] c26761f2cd
+{STRVAR_1 1, 0, 0} está dançando em volta\ndo pilar!
+
+[276] e904225a8b
+{STRVAR_1 1, 0, 0} tomou impulso para correr!
+
+[277] 0373bc35f2
+{STRVAR_1 1, 0, 0} parece ter se escondido\natrás de você de vergonha!
+
+[278] 93eca59b2e
+{STRVAR_1 1, 0, 0} fugiu de vergonha!
+
+[279] 5300334b8c
+{STRVAR_1 1, 0, 0} está brincando com\numa folha!
+
+[280] 77cd9a82cf
+{STRVAR_1 1, 0, 0} parece relaxar com o som\ndas folhas ao vento…
+
+[281] c7a3c96f8a
+{STRVAR_1 1, 0, 0} parece ouvir o som das\nfolhas ao vento.
+
+[282] 4f4493428b
+{STRVAR_1 1, 0, 0} brinca de tocar nas folhas.
+
+[283] 029ae06899
+{STRVAR_1 1, 0, 0} protegeu os olhos da\nluz cintilante!
+
+[284] ad6f403272
+{STRVAR_1 1, 0, 0} está dançando e\nespirrando água!
+
+[285] ad6f403272
+{STRVAR_1 1, 0, 0} está dançando e\nespirrando água!
+
+[286] 1d48f7c443
+{STRVAR_1 1, 0, 0} salta por aí para mostrar\ncomo pula alto!
+
+[287] 74928a0e50
+{STRVAR_1 1, 0, 0} está pulando por aí!
+
+[288] 1c81743420
+{STRVAR_1 1, 0, 0} parece sentir inquietação e\nestá cutucando {STRVAR_1 3, 2, 0}.
+
+[289] 93464fc532
+{STRVAR_1 1, 0, 0} está olhando para a máquina\nde um jeito estranho.
+
+[290] 597948fbb5
+{STRVAR_1 1, 0, 0} cumprimentou os dois!
+
+[291] 60569119bc
+{STRVAR_1 1, 0, 0} olhou para os dois e gritou.
+
+[292] bf52fa16ef
+{STRVAR_1 1, 0, 0} está balançando com\no barco!
+
+[293] 968643cf43
+{STRVAR_1 1, 0, 0} está com tontura!
+
+[294] d1413bffae
+{STRVAR_1 1, 0, 0} está com tremedeira…
+
+[295] 25be062b98
+{STRVAR_1 1, 0, 0} está olhando fixamente para\na fonte.
+
+[296] 184449ee1d
+{STRVAR_1 1, 0, 0} está olhando para a fonte\ncom alegria!
+
+[297] 37604c2db2
+{STRVAR_1 1, 0, 0} está encarando a estátua\ndo PERSIAN!
+
+[298] e9bf0bd293
+{STRVAR_1 1, 0, 0} está olhando para a\nestátua do PERSIAN e uivando!
+
+[299] 23522bf716
+{STRVAR_1 1, 0, 0} soltou no ar uma nuvem de\nesporos em forma de anel!
+
+[300] c10d5464cd
+{STRVAR_1 1, 0, 0} está farejando a grama\ndo pasto.
+
+[301] 8c5641307e
+{STRVAR_1 1, 0, 0} está olhando direto para a\nLiga Pokémon.
+
+[302] 6ada1e44b6
+{STRVAR_1 1, 0, 0} cuspiu fogo!
+
+[303] 0b1f2af631
+{STRVAR_1 1, 0, 0} soltou fogo e gritou!
+
+[304] dd5d631f7d
+{STRVAR_1 1, 0, 0} está olhando para o chão\nque desmorona.
+
+[305] a74f9d0504
+{STRVAR_1 1, 0, 0} parece estar gostando do\npasseio de barco!
+
+[306] e0047a3138
+{STRVAR_1 1, 0, 0} continua se sentindo\nmuito bem!
+
+[307] 5b9e00e199
+{STRVAR_1 1, 0, 0} ainda não quer descer\ndo barco!
+
+[308] 1261e0ab4c
+{STRVAR_1 1, 0, 0} está feliz ao ver a água\nna janela!
+
+[309] f70a56df88
+{STRVAR_1 1, 0, 0} olha em volta sem parar,\ncomo se tivesse perdido o caminho.
+
+[310] b84390bd3b
+{STRVAR_1 1, 0, 0} ouve com cuidado os sons\nao redor!
+
+[311] a8025a4e61
+{STRVAR_1 1, 0, 0} não para de olhar em volta.
+
+[312] 7e07e8b9ec
+{STRVAR_1 1, 0, 0} está olhando em volta com a\ncabeça nas nuvens.
+
+[313] 665e20107b
+{STRVAR_1 1, 0, 0} não para de olhar para\no lago!
+
+[314] 5d75180bad
+{STRVAR_1 1, 0, 0} levou um susto com a\nágua pingando!
+
+[315] 418ba026dc
+{STRVAR_1 1, 0, 0} está brincando na poça!
+
+[316] 49fa8a32d6
+{STRVAR_1 1, 0, 0} escorregou na água e\nquase caiu!
+
+[317] a3b6eabc1a
+{STRVAR_1 1, 0, 0} cuspiu um jato de água!
+
+[318] 733468fd0e
+{STRVAR_1 1, 0, 0} mexe as orelhas, ouvindo o\nsom do vento.
+
+[319] a185f81721
+{STRVAR_1 1, 0, 0} cumprimentou todo mundo!
+
+[320] 1ec98580a6
+{STRVAR_1 1, 0, 0} reparou no chapéu\nde palha.
+
+[321] 9215453475
+{STRVAR_1 1, 0, 0} se concentrou com um\nolhar afiado!
+
+[322] 6a3a8d5ef2
+{STRVAR_1 1, 0, 0} está em silêncio, com uma\nexpressão tranquila…
+
+[323] 40991d94d2
+{STRVAR_1 1, 0, 0} apertou com força o que\nestá segurando: {STRVAR_1 8, 4, 0}!
+
+[324] 75040d30b4
+{STRVAR_1 1, 0, 0} está olhando para o que\nestá segurando: {STRVAR_1 8, 4, 0}!
+
+[325] 783bdc8649
+{STRVAR_1 1, 0, 0} está olhando fixamente para\no que está segurando: {STRVAR_1 8, 4, 0}!
+
+[326] 18ada30f27
+{STRVAR_1 1, 0, 0} está gritando para\nos monitores!
+
+[327] a89e8a8f98
+{STRVAR_1 1, 0, 0} não para de olhar para\na floresta.
+
+[328] c3bc5d6f6c
+A queimadura de {STRVAR_1 1, 0, 0}\nparece doer!
+
+[329] 707b516c75
+{STRVAR_1 1, 0, 0} parece ter achado alguma\ncoisa na montanha!
+
+[330] 707b516c75
+{STRVAR_1 1, 0, 0} parece ter achado alguma\ncoisa na montanha!
+
+[331] dfa19d2038
+{STRVAR_1 1, 0, 0} está olhando fixamente para\na montanha.
+
+[332] dfa19d2038
+{STRVAR_1 1, 0, 0} está olhando fixamente para\na montanha.
+
+[333] 8d0fade898
+{STRVAR_1 1, 0, 0} olha para a montanha como\nse não visse a hora de subir.
+
+[334] 7fd4327364
+{STRVAR_1 1, 0, 0} está com muita vontade!
+
+[335] e92e08fad7
+{STRVAR_1 1, 0, 0} está com mais\nvontade ainda!
+
+[336] 196cae75ec
+{STRVAR_1 1, 0, 0} está voando pelo céu\ncom elegância!
+
+[337] e022ae2241
+{STRVAR_1 1, 0, 0} está contemplando o\ncéu vermelho…
+
+[338] 79cd994a3e
+{STRVAR_1 1, 0, 0} rolou pelo chão!
+
+[339] 99b7e51fa8
+{STRVAR_1 1, 0, 0} escorregou no chão e\nparece que vai cair!
+
+[340] 2ade79a508
+{STRVAR_1 1, 0, 0} levou um susto com os\nbarulhos do chão!
+
+[341] 0d50b3e702
+{STRVAR_1 1, 0, 0} está cheirando o chão.
+
+[342] 0d50b3e702
+{STRVAR_1 1, 0, 0} está cheirando o chão.
+
+[343] 88127526b1
+{STRVAR_1 1, 0, 0} se virou devagar para olhar\no seu rosto.
+
+[344] cd44f1a19f
+{STRVAR_1 1, 0, 0} está relaxando com todo\no conforto.
+
+[345] f377facac1
+{STRVAR_1 1, 0, 0} está cambaleando e parece\nque vai cair.
+
+[346] f5a93961cf
+{STRVAR_1 1, 0, 0} está de olho no pilar\nque balança.
+
+[347] 0156c68447
+{STRVAR_1 1, 0, 0} está dançando com o\nbalanço do navio!
+
+[348] 57bee65960
+{STRVAR_1 1, 0, 0} está contemplando o\ncéu noturno…
+
+[349] 6f71269a0c
+{STRVAR_1 1, 0, 0} está com muita calma\ne confiança.
+
+[350] 07871e95f2
+{STRVAR_1 1, 0, 0} bocejou bem alto.
+
+[351] b68fec1204
+{STRVAR_1 1, 0, 0} chegou mais perto\nde {STRVAR_1 3, 2, 0}!
+
+[352] 8392dd1ee9
+{STRVAR_1 1, 0, 0} esbarrou em {STRVAR_1 3, 2, 0}!
+
+[353] ccb976f609
+{STRVAR_1 1, 0, 0} está observando o rosto\nde {STRVAR_1 3, 2, 0}.
+
+[354] e0c78e86cc
+{STRVAR_1 1, 0, 0} está dizendo oi!
+
+[355] 1cd57c9ad7
+{STRVAR_1 1, 0, 0} está cutucando os\nseus pés.
+
+[356] b5a83cc4c0
+{STRVAR_1 1, 0, 0} está de vigia!
+
+[357] efd59a9d38
+{STRVAR_1 1, 0, 0} corre o risco de cair!
+
+[358] f35e45f180
+{STRVAR_1 1, 0, 0} está cuspindo fogo\ncom vigor!
+
+[359] 071b6be8f7
+{STRVAR_1 1, 0, 0} parece estar prestes\na cair!
+
+[360] 0f9287b5de
+{STRVAR_1 1, 0, 0} levou um susto com o\npróprio reflexo!
+
+[361] 18b1515241
+{STRVAR_1 1, 0, 0} está cantando com alegria!
+
+[362] 224666bf01
+{STRVAR_1 1, 0, 0} está feliz, mas\ncom vergonha!
+
+[363] d0ffd85992
+{STRVAR_1 1, 0, 0} deu um bocejo bem alto!
+
+[364] 09f4831193
+{STRVAR_1 1, 0, 0} está cutucando a\nsua barriga.
+
+[365] 98a8b9f4ff
+{STRVAR_1 1, 0, 0} está olhando fixamente para\no rosto de {STRVAR_1 3, 2, 0}.
+
+[366] 7b0a2ae113
+{STRVAR_1 1, 0, 0} cumprimentou FARFETCH’D!
+
+[367] c0e392fcba
+{STRVAR_1 1, 0, 0} sente uma brisa suave\ne gostosa.
+
+[368] 1804f96f09
+{STRVAR_1 1, 0, 0} não para de olhar para\no prédio.
+
+[369] e2595a27aa
+{STRVAR_1 1, 0, 0} está cheirando a grama.
+
+[370] 27eefba8b9
+{STRVAR_1 1, 0, 0} está feliz por ter achado\numa pedra na grama!
+
+[371] 1fa93d3093
+{STRVAR_1 1, 0, 0} está se protegendo da\nchuva no mato.
+
+[372] 3abe97e8f4
+{STRVAR_1 1, 0, 0} está rolando na grama.
+
+[373] dc8a8e99fe
+{STRVAR_1 1, 0, 0} está espirrando água na\ngrama molhada.
+
+[374] 46982159a3
+{STRVAR_1 1, 0, 0} parece ter se prendido\nnas moitas!
+
+[375] a80b73ae9b
+{STRVAR_1 1, 0, 0} levou um susto com os sons\nda moita!
+
+[376] ba5eb4397a
+{STRVAR_1 1, 0, 0} está notando o cheiro\nda grama.
+
+[377] 1bd19ef858
+{STRVAR_1 1, 0, 0} está olhando para a grama.
+
+[378] 6603d0338d
+{STRVAR_1 1, 0, 0} está pisoteando a grama!
+
+[379] 410a1c5137
+{STRVAR_1 1, 0, 0} está arrancando a grama!
+
+[380] d375a015f9
+{STRVAR_1 1, 0, 0} está mexendo a mandíbula.
+
+[381] abaaaee6dc
+{STRVAR_1 1, 0, 0} está com a boca\nbem fechada.
+
+[382] dc0d0178be
+{STRVAR_1 1, 0, 0} está abrindo e fechando\na boca.
+
+[383] b3e5109802
+{STRVAR_1 1, 0, 0} cumprimentou a Mary!
+
+[384] c3947b79df
+{STRVAR_1 1, 0, 0} está farejando a sala.
+
+[385] 6bb78146f9
+{STRVAR_1 1, 0, 0} vem junto com alegria!
+
+[386] f5f62de155
+{STRVAR_1 1, 0, 0} está tremendo de frio…
+
+[387] f52ae4e9d8
+{STRVAR_1 1, 0, 0} está espiando lá embaixo.
+
+[388] 1b5db0e62d
+{STRVAR_1 1, 0, 0} parece ter um pouco\nde medo…
+
+[389] 3a31df9cc4
+{STRVAR_1 1, 0, 0} escorregou e parece que\nvai cair!
+
+[390] 3646aaea1f
+{STRVAR_1 1, 0, 0} parece adorar deslizar\npor aí!
+
+[391] f87e27bf5c
+{STRVAR_1 1, 0, 0} está olhando para fora e\nfazendo festa!
+
+[392] 5d6912e2f0
+{STRVAR_1 1, 0, 0} está olhando fixamente para\no céu.
+
+[393] 2da4cdba81
+{STRVAR_1 1, 0, 0} está olhando para o céu.
+
+[394] c3340da12d
+{STRVAR_1 1, 0, 0} está olhando fixamente\npara longe.
+
+[395] d9b9dfad31
+{STRVAR_1 1, 0, 0} está tremendo por causa\ndo veneno…
+
+[396] f503c95a34
+{STRVAR_1 1, 0, 0} está em plena alegria!
+
+[397] 4ee7d8fe89
+{STRVAR_1 1, 0, 0} estava dando pulos!
+
+[398] a8fd639511
+{STRVAR_1 1, 0, 0} sente alguma coisa…
+
+[399] 4fe20680f7
+{STRVAR_1 1, 0, 0} sente alguma coisa e\nestá uivando!
+
+[400] 3ce6fbcc47
+{STRVAR_1 1, 0, 0} está olhando com paciência\npara o nada.
+
+[401] 404f928e2e
+{STRVAR_1 1, 0, 0} segue em frente só na força\nde vontade.
+
+[402] 2f6409cefb
+{STRVAR_1 1, 0, 0} está lutando contra\no sono…
+
+[403] b159cd5153
+A cabeça de {STRVAR_1 1, 0, 0} balança\nenquanto o sono chega…
+
+[404] 5bc71496ce
+{STRVAR_1 1, 0, 0} está com cara de sono…
+
+[405] 553440f603
+{STRVAR_1 1, 0, 0} está dançando com\nmuita animação!
+
+[406] fc59b26e5b
+{STRVAR_1 1, 0, 0} está mexendo a folha.
+
+[407] 5d13bb143b
+{STRVAR_1 1, 0, 0} está balançando a folha.
+
+[408] 6ebf82314b
+{STRVAR_1 1, 0, 0} está jogando uma folha para\nlá e para cá!
+
+[409] fcbb0c390d
+{STRVAR_1 1, 0, 0} parece querer brincar\ncom MARILL!
+
+[410] b94d831ec7
+{STRVAR_1 1, 0, 0} soltou uma bola de fogo.
+
+[411] faaabec7da
+{STRVAR_1 1, 0, 0} soltou umas bolas de fogo.
+
+[412] b0b7a67a9b
+{STRVAR_1 1, 0, 0} está cuspindo fogo!
+
+[413] f5853200a5
+{STRVAR_1 1, 0, 0} está tentando tocar\nna máquina.
+
+[414] c4d5819b7d
+{STRVAR_1 1, 0, 0} se preocupa com a sua mãe!
+
+[415] 900f7d07d5
+{STRVAR_1 1, 0, 0} está espirrando água\nna poça!
+
+[416] 5995a7c061
+{STRVAR_1 1, 0, 0} está olhando para os\nreflexos na água.
+
+[417] 4a718d7f7b
+{STRVAR_1 1, 0, 0} está dizendo oi para\ntodo mundo!
+
+[418] c3bd65fe09
+{STRVAR_1 1, 0, 0} está sem jeito na frente de\ntodo mundo…
+
+[419] 7fd4327364
+{STRVAR_1 1, 0, 0} está com muita vontade!
+
+[420] e281ec50ce
+{STRVAR_1 1, 0, 0} está com toda a calma!
+
+[421] de8485d5c3
+{STRVAR_1 1, 0, 0} parece achar que\n{STRVAR_1 3, 2, 0} sumiu!
+
+[422] 6b6f46396c
+…… Parece que o seu Pokémon espirrou!
+
+[423] 2527b95b23
+…… O seu Pokémon reparou que os seus\nsapatos estão meio sujos.
+
+[424] 58f98304a5
+…… O seu Pokémon parece sentir um\npouco de frio.
+
+[425] 6f2d5861c9
+…… Parece que comeu alguma coisa\nestranha. Está com uma cara esquisita…
+
+[426] 19c5a2ba6a
+…… O seu Pokémon levou um susto com\nalguma coisa.
+
+[427] 5f763bb87b
+…… O seu Pokémon está com medo de\nalguma coisa.
+
+[428] 38db8e6dfb
+…… O seu Pokémon parece sentir um\ncheiro bom.
+
+[429] b84e943366
+…… O seu Pokémon está olhando para o\ncéu vermelho.
+
+[430] 0048b78a65
+…… O seu Pokémon está olhando para o\nbarco que balança.
+
+[431] d1e5102745
+…Ah! Vai mexer nas prateleiras!\nQuer dar uma bronca?{YESNO 0}
+
+[432] 681bc6d8dc
+…Ah! Parece que vai aprontar com os\nitens! Quer dar uma bronca?
+
+[433] fdb01b5ede
+…… O seu Pokémon está olhando para cá\nde cara feia.
+
+[434] 8ebbfd3061
+…… O seu Pokémon parece assustado com\nas prateleiras, que podem cair!\n
+
+[435] 88ab681eee
+…… As prateleiras ficaram uma bagunça.
+
+[436] d821609476
+…… O seu Pokémon não quer olhar nos\nseus olhos.
+
+[437] a319950c72
+…… O seu Pokémon não vem, mesmo com\nvocê chamando.
+
+[438] e49513e399
+Ah! {STRVAR_1 1, 0, 0} está com um pedaço\nde papel na boca!\fQuer dar uma bronca?{YESNO 0}
+
+[439] d7895bbb71
+Ah! {STRVAR_1 1, 0, 0} está com o fio na\nboca! Quer dar uma bronca?{YESNO 0}
+
+[440] d798a3b559
+Ah! {STRVAR_1 1, 0, 0} está mexendo em um\ninterruptor! Quer mandar parar?{YESNO 0}
+
+[441] 4d6c6a9344
+Ah! Está escorregando e veio se\napoiar aqui!
+
+[442] 9a39498f89
+Ah! Está roubando comida! Quer dar\numa bronca?{YESNO 0}
+
+[443] ac5174bf98
+Ah! Comeu alguma coisa! Quer abrir\na boca dele?{YESNO 0}
+
+[444] 6724a5ea7f
+Ah! A sua Bolsa está com um pouco\nde terra…
+
+[445] f72bf33b43
+Ah! Tem uma folha aqui!
+
+[446] 986dfb76ff
+O seu Pokémon está contemplando o sol\nda manhã com alegria!
+
+[447] c3dfc7240a
+O seu Pokémon está soprando areia para\no alto!
+
+[448] 2508fb80ba
+O seu Pokémon está olhando para as\npegadas de {STRVAR_1 3, 2, 0} com alegria!
+
+[449] 2508fb80ba
+O seu Pokémon está olhando para as\npegadas de {STRVAR_1 3, 2, 0} com alegria!
+
+[450] 56b1ee0ebd
+O seu Pokémon não gosta de espirrar\nágua no chão…
+
+[451] 3d2628afff
+O seu Pokémon está feliz por espirrar\nágua no chão!
+
+[452] 5d4ef2f4a2
+O seu Pokémon está com calor\ne animado!
+
+[453] 9bf4b4260d
+O seu Pokémon não parece gostar de\ntanto calor…
+
+[454] 4b0d8468b8
+Cuidado! Parece que o seu Pokémon\nvai cair…
+
+[455] cab868c80e
+Cuidado! Parece que o chão pode\ndesabar, e ele pode cair.
+
+[456] 3613ce1274
+O seu Pokémon quase escorregou e caiu!
+
+[457] 4652be3cde
+{STRVAR_1 1, 0, 0} não sai de perto de você.
+
+[458] 31c97654a7
+{STRVAR_1 1, 0, 0} começou a girar no lugar.
+
+[459] 7d7a498b07
+O seu Pokémon parece feliz com o\ntempo bom!
+
+[460] be49e25ab7
+Snif, snif! Alguma coisa cheira bem!
+
+[461] 0c57160e08
+{STRVAR_1 1, 0, 0} de repente uivou!
+
+[462] 7ac470a0b6
+O seu Pokémon levou um susto quando\nvocê falou com ele de repente!
+
+[463] 068793fee2
+O seu Pokémon está cumprimentando\na Strawberry!
+
+[464] 2616a02fe8
+O seu Pokémon está dançando com você!
+
+[465] 93ef85ce52
+{STRVAR_1 1, 0, 0} de repente ficou com raiva!
+
+[466] 87b7ba14e7
+O seu Pokémon está olhando para\nvários itens.
+
+[467] 1ab2a17213
+{STRVAR_1 1, 0, 0} está cavando o chão\ncom alegria!
+
+[468] 9529af8a1a
+{STRVAR_1 1, 0, 0} começou a raspar\nas pedras!
+
+[469] 496d493aaf
+{STRVAR_1 1, 0, 0} se diverte batendo pedras\numa na outra!
+
+[470] ce2b82cf50
+{STRVAR_1 1, 0, 0} se diverte rolando por aí!
+
+[471] 9de9faf26f
+{STRVAR_1 1, 0, 0} começou a socar o chão até\nficar plano!
+
+[472] a52766392a
+{STRVAR_1 1, 0, 0} começou a dançar e\ncambalear de um jeito estranho.
+
+[473] 0389c8e52a
+{STRVAR_1 1, 0, 0} balançou e dançou\ncom mistério.
+
+[474] 966a6a7117
+{STRVAR_1 1, 0, 0} começou a dançar e\nbalançar de um jeito estranho.
+
+[475] 0389c8e52a
+{STRVAR_1 1, 0, 0} balançou e dançou\ncom mistério.
+
+[476] 8fee201b5b
+O seu Pokémon está olhando fixamente\npara o mar!
+
+[477] 885bc25b55
+O seu Pokémon está resmungando\nde alegria.
+
+[478] b31d2a4a42
+O seu Pokémon bocejou bem alto!
+
+[479] bcacb0a1a1
+{STRVAR_1 1, 0, 0} fez a torre tremer com a\nsua voz!
+
+[480] 7bf8f989bc
+{STRVAR_1 1, 0, 0} uivou bem alto!
+
+[481] ba4654880b
+Parece que a brisa vem daqui.
+
+[482] 093a0a333e
+O seu Pokémon está assistindo à dança\ncom empolgação!
+
+[483] bc4a620d51
+O seu Pokémon não para de olhar para\na lembrança.
+
+[484] 687733f38b
+{STRVAR_1 1, 0, 0} está com muita disposição!
+
+[485] 3435bd3e87
+{STRVAR_1 1, 0, 0} balança com alegria o\nque está segurando, {STRVAR_1 8, 4, 0},\fe canta.
+
+[486] 1ff980bd78
+{STRVAR_1 1, 0, 0} está dançando por aí\ncom alegria!
+
+[487] 1dc9fd2d4b
+O seu Pokémon esticou o corpo e\nestá relaxando.
+
+[488] 0b26d44239
+O seu Pokémon está bem e com sono.
+
+[489] 2e55676c69
+{STRVAR_1 1, 0, 0} uivou com toda a força!
+
+[490] 9420f9fbc3
+O seu Pokémon não para de procurar\nalguma coisa.
+
+[491] 61e8d70584
+O seu Pokémon não para de examinar\nas prateleiras.
+
+[492] f31290bba2
+O seu Pokémon observa os cata-ventos\ngirando com certa preocupação.
+
+[493] 4864e07ea4
+O seu Pokémon sentiu cheiro de fumaça.
+
+[494] ded25a03e1
+O seu Pokémon está sentindo o perfume\ndas flores.
+
+[495] 4f3f5ac68d
+O seu Pokémon está sentindo o cheiro\ndo chão.
+
+[496] 273571c428
+Snif, snif! Será que tem alguma coisa\npor perto?
+
+[497] 6b5de32c9d
+{STRVAR_1 1, 0, 0} está farejando a menina.
+
+[498] e9a7aaa4ab
+Snif, snif! Alguma coisa cheira\nmuito bem!
+
+[499] 322bd37fc0
+O seu Pokémon está cheirando\nas flores.
+
+[500] 3e15f9cc7d
+{STRVAR_1 1, 0, 0} lançou um olhar radiante\npara você!
+
+[501] 9467b26633
+{STRVAR_1 1, 0, 0} está saltando mais do que\no normal!
+
+[502] d272c06a90
+O seu Pokémon parece surpreso ao\ntocar no gelo!
+
+[503] 3e1f2f0872
+{STRVAR_1 1, 0, 0} está olhando fixamente para\no seu oponente!
+
+[504] 9d679c2c0b
+O seu Pokémon está olhando fixamente\npara o quadro-negro…\fMas não parece entender.
+
+[505] 4b3aa746c2
+{STRVAR_1 1, 0, 0} está mexendo no lixo…
+
+[506] 5815b08220
+{STRVAR_1 1, 0, 0} parece ter curiosidade pelo\noutro lado da cerca.
+
+[507] fed2112e05
+{STRVAR_1 1, 0, 0} parece muito feliz com\no frio!
+
+[508] 407f6724ae
+{STRVAR_1 1, 0, 0} se aconchegou para\nse esquentar!
+
+[509] 3188e9f8ae
+{STRVAR_1 1, 0, 0} chegou mais perto, porque\nparece sentir frio.
+
+[510] 5eea5029a2
+{STRVAR_1 1, 0, 0} está olhando fixamente para\nas prateleiras.
+
+[511] 7cf17e082e
+O seu Pokémon está muito preocupado\ncom a sala de baixo.
+
+[512] f19ae85ca4
+O seu Pokémon não se mexe.
+
+[513] 5190b7746f
+O seu Pokémon está rolando um parafuso\nde Bicicleta.
+
+[514] bbeb56c8ad
+O seu Pokémon parece feliz por estar\ntodo molhado!
+
+[515] 6fafbd0df1
+{STRVAR_1 1, 0, 0} não parece gostar de\nse molhar…
+
+[516] 66b0859188
+{STRVAR_1 1, 0, 0} fez a torre tremer com o\nseu grito!
+
+[517] e279248213
+{STRVAR_1 1, 0, 0} rugiu bem alto!
+
+[518] 383c65528e
+{STRVAR_1 1, 0, 0} dançou uma\ndança maravilhosa!
+
+[519] f503c95a34
+{STRVAR_1 1, 0, 0} está em plena alegria!
+
+[520] aaaa27de18
+{STRVAR_1 1, 0, 0} dançou lindamente!
+
+[521] 17950df00b
+{STRVAR_1 1, 0, 0} dançou com alegria!
+
+[522] c93d764636
+O seu Pokémon parece feliz por ter\nachado alguma coisa lá fora!
+
+[523] c4f9c09a6c
+{STRVAR_1 1, 0, 0} não parece muito feliz…
+
+[524] 35cefd04d8
+{STRVAR_1 1, 0, 0} se animou porque esfriou\num pouco!
+
+[525] 0bb191b899
+{STRVAR_1 1, 0, 0} pareceu levar um sustinho.
+
+[526] 57f25230d6
+O seu Pokémon está babando um pouco…
+
+[527] 0709fb423b
+O seu Pokémon tropeçou e quase caiu!
+
+[528] b5fafe2bcc
+O seu Pokémon parece gostar de\ndeslizar por aí!
+
+[529] 5803b50ac4
+O seu Pokémon está tentando\nempurrar você!
+
+[530] 4234cc4c46
+O seu Pokémon se esticou e relaxou!
+
+[531] ef4469df52
+{STRVAR_1 1, 0, 0} faz barulho enquanto cava\no chão com alegria!
+
+[532] a64c098418
+{STRVAR_1 1, 0, 0} está raspando o chão\ncom força!
+
+[533] ac073c259a
+{STRVAR_1 1, 0, 0} parece muito alegre!
+
+[534] 3c093ae98a
+{STRVAR_1 1, 0, 0} está olhando fixamente\npara longe.
+
+[535] 0c57160e08
+{STRVAR_1 1, 0, 0} de repente uivou!
+
+[536] 1049352017
+{STRVAR_1 1, 0, 0} parece se empolgar!
+
+[537] 5644366e90
+Parece que o seu Pokémon está\ncantando alguma coisa?
+
+[538] 0ef44236d9
+Será que tem um riacho por perto?
+
+[539] dba9338c99
+O seu Pokémon está alerta por causa de\nalguma coisa…
+
+[540] 8937484567
+O seu Pokémon parece feliz por ter\nachado alguma coisa!
+
+[541] 1963ad95cd
+O seu Pokémon está olhando fixamente\npara o nada…
+
+[542] 284a47563c
+O seu Pokémon não parece muito feliz.
+
+[543] ac073c259a
+{STRVAR_1 1, 0, 0} parece feliz de verdade!
+
+[544] 09ccb47b3c
+{STRVAR_1 1, 0, 0} parece tão feliz que\nestá dançando.
+
+[545] 21277c2ffb
+O seu Pokémon está bravo com\nalguma coisa!
+
+[546] e35dfb5f7e
+O seu Pokémon parece sentir um\ncheiro bom!
+
+[547] 6d8798047f
+O seu Pokémon parece ouvir alguma coisa\nna parede…
+
+[548] a1757bfef9
+De repente soprou um vento frio!
+
+[549] 9ce9417d29
+O seu Pokémon parece sentir\nmuito calor…
+
+[550] f18c5bbbd5
+{STRVAR_1 1, 0, 0} parece sentir um pouco\nde claustrofobia.
+
+[551] 6238467a0a
+{STRVAR_1 1, 0, 0} parece estar com vergonha.
+
+[552] a65818d572
+{STRVAR_1 1, 0, 0} olha para você com alegria\ne sorri!
+
+[553] d3adbf4bb2
+{STRVAR_1 1, 0, 0} está se enterrando no chão\ncom alegria!
+
+[554] 6a1c1de43b
+{STRVAR_1 1, 0, 0} está cantando\ne cantarolando!
+
+[555] e5440f599a
+O seu Pokémon está com uma pétala de\nflor no rosto!
+
+[556] 4a87fc538f
+O seu Pokémon parece querer ir para o\nmar o quanto antes!
+
+[557] 55949a3eca
+{STRVAR_1 1, 0, 0} está fazendo cara de raiva!
+
+[558] 0ff0d35377
+{STRVAR_1 1, 0, 0} de repente começou\na dançar!
+
+[559] 652a71404c
+{STRVAR_1 1, 0, 0} está olhando para o alto,\npara o céu…
+
+[560] 3b4cef0980
+{STRVAR_1 1, 0, 0} se divertiu dançando!
+
+[561] b3e31eb09f
+{STRVAR_1 1, 0, 0} ficou tão feliz que se pôs\na dançar!
+
+[562] 5cd93a9204
+{STRVAR_1 1, 0, 0} está tremendo\nde ansiedade!
+
+[563] 8355a76b07
+{STRVAR_1 1, 0, 0} de repente dançou!
+
+[564] 652a71404c
+{STRVAR_1 1, 0, 0} está olhando para o alto,\npara o céu…
+
+[565] 7bcf589673
+O seu Pokémon se diverte espirrando\nágua!
+
+[566] 3b4cef0980
+{STRVAR_1 1, 0, 0} se divertiu dançando!
+
+[567] b3e31eb09f
+{STRVAR_1 1, 0, 0} ficou tão feliz que se pôs\na dançar!
+
+[568] 89cc18c4e1
+O seu Pokémon olhou para cá\ncom surpresa!
+
+[569] 1a37d3f56b
+O seu Pokémon pulou de susto!
+
+[570] 8355a76b07
+{STRVAR_1 1, 0, 0} de repente dançou!
+
+[571] 652a71404c
+{STRVAR_1 1, 0, 0} está olhando para o alto,\npara o céu…
+
+[572] 39010d1d22
+O seu Pokémon parece se divertir\ndando pulos!
+
+[573] 45f674d800
+{STRVAR_1 1, 0, 0} está tremendo!
+
+[574] b6fd006447
+{STRVAR_1 1, 0, 0} está se sacudindo!
+
+[575] cffb9d9d3e
+O seu Pokémon parece adorar como\né macio!
+
+[576] 9c1965d471
+O seu Pokémon se virou para o outro\nlado com cara de desafio…
+
+[577] 5d6912e2f0
+{STRVAR_1 1, 0, 0} está olhando fixamente para\no céu.
+
+[578] 498466e0a6
+{STRVAR_1 1, 0, 0} está espiando os dois.
+
+[579] e1889f2c21
+Ptu! Parece que tinha lixo ali!
+
+[580] 5617a8b472
+Tem alguma coisa com cheiro estranho…
+
+[581] e279248213
+{STRVAR_1 1, 0, 0} rugiu bem alto!
+
+[582] bcacb0a1a1
+{STRVAR_1 1, 0, 0} fez a torre tremer com a\nsua voz!
+
+[583] 2a3bb11b64
+{STRVAR_1 1, 0, 0} está olhando para o céu\ne gritando!
+
+[584] 1e31acfcf7
+O seu Pokémon está contemplando o\nlindo céu estrelado com alegria!
+
+[585] e13688cb2f
+O seu Pokémon não olhou para onde ia e\nesbarrou em você!
+
+[586] b974e52daf
+O seu Pokémon ainda não parece\nter certeza…
+
+[587] f5ef374ba8
+{STRVAR_1 1, 0, 0} balançou e dançou\nà vontade.
+
+[588] eb035afca8
+{STRVAR_1 1, 0, 0} balançou e dançou de um\njeito estranho.
+
+[589] 66001a4f76
+{STRVAR_1 1, 0, 0} estremeceu!
+
+[590] 6e89b359e5
+{STRVAR_1 1, 0, 0} parece se preparar para um\ngrande confronto!
+
+[591] 1fd3924e55
+O seu Pokémon não para de olhar\nem volta.
+
+[592] c1fa36b7a0
+O seu Pokémon está desconfiado e não\npara de olhar em volta.
+
+[593] 782eb294c1
+{STRVAR_1 1, 0, 0} parece feliz por se molhar!
+
+[594] 3a52b202be
+{STRVAR_1 1, 0, 0} não parece feliz por\nse molhar…
+
+[595] 12c3c68f86
+{STRVAR_1 1, 0, 0} parece se refrescar muito\ncom a água!
+
+[596] 7a50eefdf1
+O seu Pokémon está brincando e\nespirrando água!
+
+[597] d3e790b501
+{STRVAR_1 1, 0, 0} de repente gritou!
+
+[598] fc6d888e37
+{STRVAR_1 1, 0, 0} deu um tapa no chão!
+
+[599] a23aaf771f
+{STRVAR_1 1, 0, 0} olhou para o teto e uivou!
+
+[600] 05e46b750b
+{STRVAR_1 1, 0, 0} de repente começou\na girar!
+
+[601] 70a26943b8
+{STRVAR_1 1, 0, 0} de repente começou\na gritar!
+
+[602] 7ffeeab907
+{STRVAR_1 1, 0, 0} tremeu.
+
+[603] d82e9e10fc
+Está olhando para o que tem nas mãos,\n{STRVAR_1 8, 4, 0}, e babando…
+
+[604] 7ea5f8ef44
+O seu Pokémon quer dar à sua mãe o que\nestá segurando: {STRVAR_1 8, 4, 0}!
+
+[605] d9a89aa9e2
+O seu Pokémon está olhando fixamente\npara o topo da montanha.
+
+[606] 5771df8db5
+O seu Pokémon está olhando para o céu\nvermelho com alegria!
+
+[607] e52754b957
+O seu Pokémon está encantado com o\ncéu noturno!
+
+[608] c8fd5694ad
+{STRVAR_1 1, 0, 0} fez a torre tremer com o\nseu grito!
+
+[609] 7bf8f989bc
+{STRVAR_1 1, 0, 0} uivou bem alto!
+
+[610] 184de52d18
+{STRVAR_1 1, 0, 0} dançou uma dança divertida!
+
+[611] 6d1dfb7fac
+{STRVAR_1 1, 0, 0} dançou por aí com\nmuita alegria!
+
+[612] f4f15c4e84
+{STRVAR_1 1, 0, 0} soltou uma rajada de fogo e\nmostrou muita vontade!
+
+[613] e279248213
+{STRVAR_1 1, 0, 0} rugiu bem alto!
+
+[614] a4bc19ce9d
+Opa! {STRVAR_1 1, 0, 0} de repente\nabraçou você!
+
+[615] b0d8dc6d88
+Opa! {STRVAR_1 1, 0, 0} de repente\nquer brincar!
+
+[616] e9915c3a97
+Opa! {STRVAR_1 1, 0, 0} de repente dançou\nde alegria!
+
+[617] 87f9edd3f0
+Opa! De repente soprou um vento frio!\nE agora parece feliz?
+
+[618] 10721ca297
+Opa! O seu Pokémon de repente se\naconchegou em você! Quer fazer\fcarinho na cabeça?{YESNO 0}
+
+[619] 4abd098ed3
+Uah! O seu Pokémon de repente\nespirrou água!
+
+[620] 89e8c23ae0
+Uah! O seu Pokémon de repente uivou!
+
+[621] c52cbd6511
+Hã? O seu Pokémon achou alguma coisa\nno topo da montanha?
+
+[622] 334b7d6663
+O seu Pokémon parece ter levado\num choquinho!
+
+[623] 6e70547532
+O seu Pokémon está gritando de alegria!
+
+[624] 76928a5cb0
+…O seu Pokémon parece um\npouco entediado.
+
+[625] 0bd3fe69d5
+O seu Pokémon parece um pouco triste!
+
+[626] d2b62f244c
+Ah! O seu Pokémon parece ter comido\nalguma coisa que não caiu bem…
+
+[627] a8bc561f15
+Uah! O seu Pokémon levou um susto\ne tanto!
+
+[628] b2780acd58
+…O seu Pokémon parece meio endurecido\ne não consegue se mexer.
+
+[629] 6ccd268f9f
+O seu Pokémon parece estar se\ndivertindo muito!
+
+[630] 8d8a60de2a
+…O seu Pokémon está muito,\nmuito bravo!
+
+[631] b2efb3fa0a
+O seu Pokémon está feliz como nunca!
+
+[632] 8db91cc119
+Ah! O seu Pokémon parece que\nvai chorar!
+
+[633] 059679254b
+O seu Pokémon parece pensativo\ne desanimado…
+
+[634] f3c8373f0b
+…Parece que o seu Pokémon está\nexagerando um pouco.
+
+[635] 8b2cc83be3
+O seu Pokémon levou um susto tão\ngrande que pulou!
+
+[636] 5468b24442
+O seu Pokémon está com o olhar perdido\ne babando…
+
+[637] a0f9233f21
+Que bom! O seu Pokémon está saltitando\nde alegria!
+
+[638] ae3b189763
+Uah! O seu Pokémon se arrepiou!
+
+[639] 2250c8463e
+Uah! O seu Pokémon esfregou o rosto\nno seu!
+
+[640] 7e5e8c8dd4
+Ah! O seu Pokémon parece que\nvai chorar…
+
+[641] 62ee3c719e
+O seu Pokémon parece tão feliz!
+
+[642] a003733ab6
+O seu Pokémon está atordoado…
+
+[643] d2ddc608dd
+O seu Pokémon parece se divertir\nbrincando com {STRVAR_1 3, 2, 0}!
+
+[644] 56a82a9700
+O seu Pokémon está resmungando porque\nquer mais atenção.
+
+[645] 173eefc589
+O seu Pokémon se sente mais seguro só\nde ver o rosto de {STRVAR_1 3, 2, 0}.
+
+[646] 1f2c455650
+Ah! O seu Pokémon pareceu que ia cair…
+
+[647] 8b2cc83be3
+O seu Pokémon levou um susto tão\ngrande que pulou!
+
+[648] 5468b24442
+O seu Pokémon está com o olhar perdido\ne babando…
+
+[649] 349ef3e69d
+O seu Pokémon parece um pouco abatido…
+
+[650] 3205c19f2f
+O seu Pokémon começou a mastigar o\noutro sapato!
+
+[651] 18e963b21b
+O seu Pokémon parece ter levado\num sustinho!
+
+[652] 3f95d76353
+O seu Pokémon acha graça em ficar\ncutucando você…
+
+[653] 349ef3e69d
+O seu Pokémon parece um pouco abatido…
+
+[654] 202c855b7f
+Ah! O seu Pokémon comeu alguma coisa\nruim e está tentando cuspir!
+
+[655] 9cd39cecd9
+…O seu Pokémon parece estar refletindo\nsobre alguma coisa.
+
+[656] 68be437758
+Agora está lambendo…
+
+[657] 84374fa1e1
+O seu Pokémon parecia estar refletindo\nsobre alguma coisa.
+
+[658] f88cf6b10e
+Ah! O seu Pokémon parece surpreso com\nas prateleiras, que vão quebrar!
+
+[659] a96e12049a
+O seu Pokémon abriu a boca e caiu um\npedaço de papel.
+
+[660] 4c7f87d0b1
+Ai! Parece que tem alguma coisa presa\nna garganta dele… Não para de cuspir.
+
+[661] 7c010e0297
+O seu Pokémon parece um\npouco envergonhado.
+
+[662] 97f9b66f1e
+Ai! O seu Pokémon parece ter levado\num choque.
+
+[663] 29453d4891
+O seu Pokémon parou, mas parece\ncurioso com aquele interruptor.
+
+[664] 03bd89aa77
+Clanc!\r…Mas… Parece que não aconteceu nada.
+
+[665] 2f7eea535d
+O seu Pokémon não se mexe, mas está\nbabando muito…
+
+[666] 4c7f87d0b1
+Ai! Parece que tem alguma coisa presa\nna garganta dele… Não para de cuspir.
+
+[667] 514d258648
+O seu Pokémon tirou um pedaço de lixo\nda boca!
+
+[668] 4c7f87d0b1
+Ai! Parece que tem alguma coisa presa\nna garganta dele… Não para de cuspir.
+
+[669] 869b0b8bdc
+O seu Pokémon começou a girar\nde alegria!
+
+[670] 45e22102a8
+…O seu Pokémon parece um\npouco solitário.
+
+[671] b7ba5831a0
+O seu Pokémon está pulando de alegria!
+
+[672] ecf66b6892
+O seu Pokémon fez careta e cuspiu lixo!
+
+[673] f5b4d30ff5
+O seu Pokémon gritou de susto!
+
+[674] 038ffba4ff
+O seu Pokémon gritou de alegria!
+
+[675] d5d54f2745
+O seu Pokémon está dando pulos\nde alegria!
+
+[676] 5ff10fc539
+O seu Pokémon está gritando\nem resposta!
+
+[677] 561fa03322
+O seu Pokémon fez um barulho estranho\nde susto!
+
+[678] a0119c565d
+O seu Pokémon dançou por aí\ncom alegria!
+
+[679] 8c2776330a
+O seu Pokémon parece feliz e está\nempurrando você!
+
+[680] a5ebf18a6c
+O seu Pokémon respondeu bem alto!
+
+[681] adb4813f04
+O seu Pokémon parece muito feliz por\nvocê ter brincado com ele!
+
+[682] f5b4d30ff5
+O seu Pokémon gritou de susto!
+
+[683] f5b4d30ff5
+O seu Pokémon gritou de susto!
+
+[684] d0d64a9a90
+O seu Pokémon está rangendo os dentes\nde arrependimento!
+
+[685] 03162469f7
+O seu Pokémon rosna baixinho\nenquanto reflete…
+
+[686] b42953e4f1
+O seu Pokémon tirou lixo da boca!
+
+[687] e2ad4dfe43
+O seu Pokémon está girando sem parar\nde tanta felicidade!
+
+[688] 59a17b73e7
+{STRVAR_1 1, 0, 0} está dançando como as\nMoças de Quimono.
+
+[689] a5e8f0712d
+{STRVAR_1 1, 0, 0} dançou junto com as Moças\nde Quimono!
+
+[690] d8d22ebba2
+{STRVAR_1 1, 0, 0} aproveitou para mostrar a\nsua força!
+
+[691] 1ae709104c
+{STRVAR_1 1, 0, 0} brilhou junto com Amphy!
+
+[692] 8f27669c12
+{STRVAR_1 1, 0, 0} está totalmente imóvel…\nimitando uma árvore!
+
+[693] 4239db737f
+{STRVAR_1 1, 0, 0} está totalmente imóvel.\nTalvez esteja imitando uma árvore…
+
+[694] 8d0cff14e3
+{STRVAR_1 1, 0, 0} está balançando um dedo\ne dançando!
+
+[695] 29b7e849ef
+{STRVAR_1 1, 0, 0} olha para o elevador e\nsente um leve enjoo.
+
+[696] 33edf099ac
+{STRVAR_1 1, 0, 0} começou a correr para lá e\npara cá!
+
+[697] da45bff2c8
+{STRVAR_1 1, 0, 0} andou de lado!
+
+[698] 57d3243aa8
+{STRVAR_1 1, 0, 0} começou a bufar pelo nariz\nde empolgação!
+
+[699] d987abfeff
+{STRVAR_1 1, 0, 0} se diverte balançando para\na frente e para trás.
+
+[700] f61b9ab5a2
+{STRVAR_1 1, 0, 0} de repente começou a\nchorar baixinho!
+
+[701] 1c2dfee1b3
+{STRVAR_1 1, 0, 0} está pulando com energia!
+
+[702] 6962484eff
+{STRVAR_1 1, 0, 0} está revirando a lata\nde lixo…
+
+[703] 00162157b6
+{STRVAR_1 1, 0, 0} parece triste, de\nalgum modo…
+
+[704] f6ef03dbda
+{STRVAR_1 1, 0, 0} está tremendo de medo.
+
+[705] eb6fe9b81a
+{STRVAR_1 1, 0, 0} não se mexe nem olha para\nnada, como se meditasse.
+
+[706] 39e1f6515c
+{STRVAR_1 1, 0, 0} está pulando por aí\ncom alegria!
+
+[707] a3d80a4ce3
+{STRVAR_1 1, 0, 0} parece querer brincar com\noutros Pokémon!
+
+[708] e32034ab0f
+{STRVAR_1 1, 0, 0} balançou a barriga.
+
+[709] bad0e6dbb1
+{STRVAR_1 1, 0, 0} gaguejou alguma coisa…
+
+[710] 417ccc34a7
+{STRVAR_1 1, 0, 0} abriu bem a boca e uivou!
+
+[711] 3a58ecdf15
+{STRVAR_1 1, 0, 0} mostrou as garras\ne RUUUUGIIIIUUU!
+
+[712] 2dd823285a
+{STRVAR_1 1, 0, 0} moveu o corpo comprido e\nsoltou um enorme rugido!
+
+[713] 2ec129fb83
+{STRVAR_1 1, 0, 0} olhou para o céu e gritou\nbem alto!
+
+[714] a2519b0cfe
+O corpo de {STRVAR_1 1, 0, 0} tremeu com um\ngrande rugido!
+
+[715] b54e54d8b1
+{STRVAR_1 1, 0, 0} reuniu forças e soltou um\nrugido gigantesco!
+
+[716] 850701ec30
+{STRVAR_1 1, 0, 0} solta faíscas e pula em\ncírculos com alegria!
+
+[717] f510dd665c
+{STRVAR_1 1, 0, 0} se diverte dançando com\nmuita ginga!
+
+[718] 3b88cfecde
+{STRVAR_1 1, 0, 0} não tira os olhos do rosto\nde {STRVAR_1 3, 2, 0}.
+
+[719] 5b7c105d2d
+{STRVAR_1 1, 0, 0} está farejando {STRVAR_1 3, 2, 0}.
+
+[720] 2a6bb9d4b3
+{STRVAR_1 1, 0, 0} está olhando para cá\ne sorrindo!
+
+[721] 4f9b55ec47
+{STRVAR_1 1, 0, 0} ainda não parece ter se\nacostumado com o próprio nome.
+
+[722] 23522bf716
+{STRVAR_1 1, 0, 0} soltou no ar uma nuvem de\nesporos em forma de anel!
+
+[723] b5e8398a0e
+{STRVAR_1 1, 0, 0} está se agarrando\nà árvore!
+
+[724] 4694885d66
+…Hã? A aparência de {STRVAR_1 1, 0, 0}…\nNão mudou!
+
+[725] 0e7931c213
+{STRVAR_1 1, 0, 0} está esticando os cipós e\nse enrolando neles! Parece divertido!
+
+[726] d831d24a93
+{STRVAR_1 1, 0, 0} dançou melhor do que as\nMoças de Quimono!
+
+[727] 25416fd8db
+O seu Pokémon parece sentir um cheiro\nfamiliar que dá saudade…
+
+[728] f963394a37
+{STRVAR_1 1, 0, 0} está relaxando bastante.
+
+[729] f701cdac5a
+{STRVAR_1 1, 0, 0} não para de olhar para\no laboratório.
+
+[730] bc479a0599
+O seu Pokémon parece preocupado com a\nmáquina ligada.
+
+[731] b7c76bfa3d
+{STRVAR_1 1, 0, 0} está com vontade de sobra!
+
+[732] 7e6ef5bccb
+{STRVAR_1 1, 0, 0} está de ótimo humor!
+
+[733] e2fc5ee2c6
+{STRVAR_1 1, 0, 0} se interessa pelo que tem\ndentro do estojo.
+
+[734] 95d34292ab
+{STRVAR_1 1, 0, 0} não para de olhar para\na rocha.
+
+[735] e342c2fced
+{STRVAR_1 1, 0, 0} está correndo na beira\nda piscina!
+
+[736] 351a075dd6
+Por que está se aquecendo?
+
+[737] cc3c95efc4
+{STRVAR_1 1, 0, 0} cumprimentou SLOWBRO!
+
+[738] a6a8e8e422
+{STRVAR_1 1, 0, 0} cumprimentou BAYLEEF!
+
+[739] 9a30a99ce8
+{STRVAR_1 1, 0, 0} não tira os olhos do mar.
+
+[740] 933ec96485
+{STRVAR_1 1, 0, 0} parece querer andar\nde barco!
+
+[741] ed1b5c34c3
+{STRVAR_1 1, 0, 0} parece querer andar\nde trem!
+
+[742] 5d8e477681
+{STRVAR_1 1, 0, 0} está olhando para o teto.
+
+[743] 0f622e5123
+{STRVAR_1 1, 0, 0} levou um susto com o\nrangido do chão!
+
+[744] 30e1d5c867
+{STRVAR_1 1, 0, 0} imitou {STRVAR_1 3, 2, 0}!
+
+[745] 06ca8d5546
+…… …… ……\r…… …… ……\r…… …… ……\r…… …… {STRVAR_1 1, 0, 0} fez que sim com a\ncabeça, em silêncio!
+
+[746] f16556cf13
+{STRVAR_1 1, 0, 0} parece feliz por ter tomado\num banho!
+
+[747] 3928d78ed9
+{STRVAR_1 1, 0, 0} não parece feliz por ter\ntomado um banho…
+
+[748] 67849a37f8
+{STRVAR_1 1, 0, 0} está babando…
+
+[749] 8dd100e078
+{STRVAR_1 1, 0, 0} engoliu em seco.
+
+[750] 59e3934eee
+{STRVAR_1 1, 0, 0} sente nervosismo e um\npouco de claustrofobia.
+
+[751] da54a01e88
+{STRVAR_1 1, 0, 0} parece ter esbarrado em\nalguma coisa!
+
+[752] 9518f56066
+{STRVAR_1 1, 0, 0} parece querer brincar\ncom AIPOM!
+
+[753] 8d6c331952
+{STRVAR_1 1, 0, 0} está rolando uma pedra\npor aí.
+
+[754] 8dd100e078
+{STRVAR_1 1, 0, 0} engoliu em seco.
+
+[755] 4e2c2b32c9
+{STRVAR_1 1, 0, 0} fez que sim com a\ncabeça, devagar.
+
+[756] c8be35270c
+{STRVAR_1 1, 0, 0} soltou um grito de batalha!
+
+[757] 5b6436c06d
+{STRVAR_1 1, 0, 0} está se concentrando…
+
+[758] 4a8118daad
+{STRVAR_1 1, 0, 0} de repente soltou um grito\nde batalha!

@@ -1,0 +1,68 @@
+# Concurso de Captura de Insetos, no Parque Nacional.
+#! nomes dialogo
+[0] Dim-dom! O tempo acabou! O Concurso de Captura de Insetos terminou.
+[1] Dim-dom! As suas Bolas acabaram. O Concurso de Captura de Insetos terminou.
+[3,23] Minutos restantes: {V51, 0, 0}! Quer terminar agora?
+[4] Hoje é terça-feira.|Isso quer dizer que é dia de Concurso de Captura de Insetos.|As regras são simples.|Use um dos seus Pokémon e capture um Pokémon do tipo Inseto para ser avaliado.|Quer participar?
+[5] Hoje é quinta-feira.|Isso quer dizer que é dia de Concurso de Captura de Insetos.|As regras são simples.|Use um dos seus Pokémon e capture um Pokémon do tipo Inseto para ser avaliado.|Quer participar?
+[6] Hoje é sábado.|Isso quer dizer que é dia de Concurso de Captura de Insetos.|As regras são simples.|Use um dos seus Pokémon e capture um Pokémon do tipo Inseto para ser avaliado.|Quer participar?
+[7] O Concurso de Captura de Insetos acontece às terças, quintas e sábados.|Além de ganhar um prêmio só por participar, você fica com o último Pokémon inseto que capturar.
+[10] Ops... Você tem mais de um Pokémon.|Vai ter que usar {V1, 0, 0}, o primeiro da sua equipe.|Tudo bem para você?
+[13] Certo, vamos guardar os seus outros Pokémon enquanto você compete.|Os Pokémon de {V3, 0, 0} ficaram com o Ajudante do Concurso.
+[14] Aqui estão as Bolas Parque do Concurso.|{V3, 0, 0} recebeu 20 Bolas Parque!
+[15] Vence quem capturar o Pokémon inseto mais forte.|Você tem 20 minutos.|Se as Bolas Parque acabarem, acabou para você.|Você pode ficar com o último Pokémon que capturar.|Agora vá e capture o Pokémon do tipo Inseto mais forte que encontrar!
+[16] Ah, não!|Lamento, mas você não tem espaço para capturar mais Pokémon.
+[17] Tudo bem. Esperamos que você participe em outra ocasião.
+[18] O Concurso de Captura de Insetos de hoje terminou.|Esperamos que você participe de novo em outra ocasião.
+[19] Alguns Pokémon só aparecem no Parque.
+[20,44] {V3, 0, 0}?|Aqui está o prêmio que guardamos para você.
+[21,41,45] Ops... A sua Bolsa está cheia, {V3, 0, 0}.|Vamos guardar o seu prêmio. Abra espaço e volte aqui.
+[22,42] Esperamos que você participe de um Concurso de Captura de Insetos em outra ocasião!
+[26] Certo. Então volte lá para fora e termine.
+[27] Certo. Espere no Parque Nacional pelo anúncio dos vencedores.
+[28] Mude a ordem dos seus Pokémon e volte aqui.
+[29] Agora vamos avaliar os Pokémon que vocês capturaram.|...... ......|Já escolhemos os vencedores! Tudo pronto para saber?
+[30] Em terceiro lugar, {V3, 0, 0}, que capturou {V0, 1, 0} se contorcendo sem parar!
+[31] Em terceiro lugar, {V14, 2, 0} {V3, 0, 0}, que capturou {V0, 1, 0} se contorcendo sem parar!
+[32] A pontuação foi de {V52, 3, 0} pontos!
+[33] Em segundo lugar, {V3, 0, 0}, que capturou {V0, 1, 0} se debatendo com força!
+[34] Em segundo lugar, {V14, 2, 0} {V3, 0, 0}, que capturou {V0, 1, 0} se debatendo com força!
+[35] E quem vence este Concurso de Captura de Insetos é...|{V3, 0, 0}, que capturou {V0, 1, 0} de dar inveja!
+[36] E quem vence este Concurso de Captura de Insetos é...|{V14, 2, 0} {V3, 0, 0}, que capturou {V0, 1, 0} de dar inveja!
+[37] Pelo primeiro lugar, {V3, 0, 0} ganha este prêmio: {V8, 3, 0}!
+[38] Pelo segundo lugar, {V3, 0, 0} ganha este prêmio: {V8, 3, 0}!
+[39] Pelo terceiro lugar, {V3, 0, 0} ganha este prêmio: {V8, 3, 0}!
+[40] Os demais ganham um prêmio de consolação: {V8, 3, 0}!
+[43] Quer dar um apelido ao Pokémon {V0, 1, 0} que você capturou?
+[46] A sua equipe está cheia, então {V1, 5, 0} foi para a sua Caixa no PC do Bill.
+[47] Vamos devolver os Pokémon que guardamos para você. Aqui estão!
+[48] Don: Entendeu? Eu vou vencer! Não me atrapalhe.
+[49] Don: Aqui a sorte conta muito.|Nunca se sabe se vão aparecer Pokémon.
+[50] Don: Você venceu? Foi você!?|Que inveja... Vencer deve ser demais...
+[51] Ed: O meu PARASECT faz os Pokémon dormirem com Esporo.
+[52] Ed: Não dá para vencer com Pokémon cansados ou com poucos PS.
+[53] Ed: Que inveja de você. Desta vez não consegui.
+[54] Abby: Venho treinando Pokémon que causam problemas de condição para este concurso.
+[55] Abby: Ouvi dizer que Pokémon de cores bonitas ajudam a vencer. Será que é verdade?
+[56] Abby: Que maravilha! Você está brilhando agora. Está mesmo!
+[57] William: Vencer? Prefiro encontrar Pokémon raros.
+[58] William: Bom, estou satisfeito, porque capturei um Pokémon que eu queria.
+[59] William: Foi você que venceu? O que você capturou? Mostre, mostre!
+[60] Benny: ...... ...... ...... ...... ...... Psiu!|Você vai espantar o SCYTHER. Falo com você depois.
+[61] Benny: Olha, uma vez capturei um SCYTHER, mas não venci.
+[62] Benny: Só vim ver como estavam as coisas hoje, sabe?|Da próxima vez vou dar tudo de mim!
+[63] Barry: Primeiro enfraqueça o Pokémon inseto e só depois jogue a Poké Bola.
+[64] Barry: É mais fácil vencer com um Pokémon inseto de nível alto. Mas acho que eles também olham outras coisas.
+[65] Barry: Esse Pokémon que você capturou... É incrível!
+[66] Cindy: Eu amo Pokémon insetos!
+[67] Cindy: Eu amo Pokémon insetos!|Já falei isso?
+[68] Cindy: Parabéns pela vitória! Aliás...|Já falei que eu amo Pokémon insetos?
+[69] Josh: Coleciono Pokémon insetos desde bebê.|Não tem como eu perder!
+[70] Josh: Ouvi dizer que alguém venceu com um CATERPIE!
+[71] Josh: O nome é Concurso de Captura de Insetos, não Concurso de Captura de Pássaros!|Logo você devia saber disso. Afinal, você venceu!
+[72] Samuel: O quê? Se tem tempo para conversar, vá procurar Pokémon insetos.
+[73] Samuel: Pois é... Achei que a minha pontuação seria maior...
+[74] Samuel: Que decepção... Não vou esquecer esta derrota e...
+[75] Kipp: Estudei muito os Pokémon insetos. A vitória é minha, com certeza.
+[76] Kipp: Eu estudo muito, mas não basta para vencer.
+[77] Kipp: Pode me dar umas dicas? Eu quero vencer!

@@ -1,0 +1,215 @@
+# Concurso de Captura de Insetos, no Parque Nacional.
+#! nomes dialogo
+
+[0] e4919707c0
+Dim-dom! O tempo acabou! O Concurso de\nCaptura de Insetos terminou.\r
+
+[1] 6ac701e22c
+Dim-dom!\nAs suas Bolas acabaram. O Concurso de\fCaptura de Insetos terminou.\r
+
+[3] bac9008817
+Minutos restantes: {STRVAR_1 51, 0, 0}!\nQuer terminar agora?{YESNO 0}
+
+[4] 91cc94d056
+Hoje é terça-feira.\rIsso quer dizer que é dia de Concurso\nde Captura de Insetos.\rAs regras são simples.\rUse um dos seus Pokémon e capture\num Pokémon do tipo Inseto para\fser avaliado.\rQuer participar?{YESNO 0}
+
+[5] d4604866e7
+Hoje é quinta-feira.\rIsso quer dizer que é dia de Concurso\nde Captura de Insetos.\rAs regras são simples.\rUse um dos seus Pokémon e capture\num Pokémon do tipo Inseto para\fser avaliado.\rQuer participar?{YESNO 0}
+
+[6] 11831c5352
+Hoje é sábado.\rIsso quer dizer que é dia de Concurso\nde Captura de Insetos.\rAs regras são simples.\rUse um dos seus Pokémon e capture\num Pokémon do tipo Inseto para\fser avaliado.\rQuer participar?{YESNO 0}
+
+[7] 44c757e5a6
+O Concurso de Captura de Insetos\nacontece às terças, quintas e sábados.\rAlém de ganhar um prêmio só por\nparticipar, você fica com o último\fPokémon inseto que capturar.
+
+[10] 21701cd043
+Ops… Você tem mais de um Pokémon.\rVai ter que usar {STRVAR_1 1, 0, 0}, o primeiro\nda sua equipe.\rTudo bem para você?{YESNO 0}
+
+[13] 1901daf180
+Certo, vamos guardar os seus outros\nPokémon enquanto você compete.\rOs Pokémon de {STRVAR_1 3, 0, 0} ficaram com o\nAjudante do Concurso.\r
+
+[14] 0511ff3123
+Aqui estão as Bolas Parque\ndo Concurso.\r{STRVAR_1 3, 0, 0} recebeu 20 Bolas Parque!\r
+
+[15] 532410991a
+Vence quem capturar o Pokémon inseto\nmais forte.\rVocê tem 20 minutos.\rSe as Bolas Parque acabarem, acabou\npara você.\rVocê pode ficar com o último Pokémon\nque capturar.\rAgora vá e capture o Pokémon do tipo\nInseto mais forte que encontrar!\r
+
+[16] 9d37911a91
+Ah, não!\rLamento, mas você não tem espaço para\ncapturar mais Pokémon.
+
+[17] 545b1c0f81
+Tudo bem. Esperamos que você participe\nem outra ocasião.
+
+[18] 65406aad46
+O Concurso de Captura de Insetos de\nhoje terminou.\rEsperamos que você participe de novo\nem outra ocasião.
+
+[19] 8dc930436c
+Alguns Pokémon só aparecem no Parque.
+
+[20] af2c708864
+{STRVAR_1 3, 0, 0}?\rAqui está o prêmio que guardamos\npara você.\r
+
+[21] bf04050819
+Ops…\nA sua Bolsa está cheia, {STRVAR_1 3, 0, 0}.\rVamos guardar o seu prêmio.\nAbra espaço e volte aqui.
+
+[22] 2698793e6d
+Esperamos que você participe de um\nConcurso de Captura de Insetos em\foutra ocasião!
+
+[23] 23f261c0d6
+Minutos restantes: {STRVAR_1 51, 0, 0}!\nQuer terminar agora?{YESNO 0}
+
+[26] 7e1d8c089f
+Certo. Então volte lá para fora\ne termine.\r
+
+[27] 4252555552
+Certo. Espere no Parque Nacional pelo\nanúncio dos vencedores.\r
+
+[28] 86853ad042
+Mude a ordem dos seus Pokémon e\nvolte aqui.
+
+[29] 5fcec7c031
+Agora vamos avaliar os Pokémon que\nvocês capturaram.\r…… ……\rJá escolhemos os vencedores!\nTudo pronto para saber?\r
+
+[30] ce5e263903
+Em terceiro lugar, {STRVAR_1 3, 0, 0}, que\ncapturou {STRVAR_1 0, 1, 0} se contorcendo\fsem parar!\r
+
+[31] beb8fc2049
+Em terceiro lugar, {STRVAR_1 14, 2, 0}\n{STRVAR_1 3, 0, 0}, que capturou {STRVAR_1 0, 1, 0}\fse contorcendo sem parar!\r
+
+[32] ca2b72a0ab
+A pontuação foi de {STRVAR_1 52, 3, 0} pontos!\r
+
+[33] 159f382e22
+Em segundo lugar, {STRVAR_1 3, 0, 0}, que\ncapturou {STRVAR_1 0, 1, 0} se debatendo\fcom força!\r
+
+[34] a432c7dc6d
+Em segundo lugar, {STRVAR_1 14, 2, 0}\n{STRVAR_1 3, 0, 0}, que capturou {STRVAR_1 0, 1, 0}\fse debatendo com força!\r
+
+[35] edb4ad16f1
+E quem vence este Concurso de Captura\nde Insetos é…\r{STRVAR_1 3, 0, 0}, que capturou {STRVAR_1 0, 1, 0}\nde dar inveja!\r
+
+[36] 5ccb239c98
+E quem vence este Concurso de Captura\nde Insetos é…\r{STRVAR_1 14, 2, 0} {STRVAR_1 3, 0, 0}, que\ncapturou {STRVAR_1 0, 1, 0} de dar inveja!\r
+
+[37] fdeeae5670
+Pelo primeiro lugar, {STRVAR_1 3, 0, 0} ganha\neste prêmio: {STRVAR_1 8, 3, 0}!\r
+
+[38] 47dfb1f999
+Pelo segundo lugar, {STRVAR_1 3, 0, 0} ganha\neste prêmio: {STRVAR_1 8, 3, 0}!\r
+
+[39] 2f11f70a4a
+Pelo terceiro lugar, {STRVAR_1 3, 0, 0} ganha\neste prêmio: {STRVAR_1 8, 3, 0}!\r
+
+[40] d29616aa23
+Os demais ganham um prêmio de\nconsolação: {STRVAR_1 8, 3, 0}!\r
+
+[41] a0de1542d5
+Ops…\nA sua Bolsa está cheia, {STRVAR_1 3, 0, 0}.\rVamos guardar o seu prêmio.\nAbra espaço e volte aqui.\r
+
+[42] 6bc20f91a7
+Esperamos que você participe de um\nConcurso de Captura de Insetos em\foutra ocasião!\r
+
+[43] 2ea89d054f
+Quer dar um apelido ao Pokémon\n{STRVAR_1 0, 1, 0} que você capturou?{YESNO 0}
+
+[44] af2c708864
+{STRVAR_1 3, 0, 0}?\rAqui está o prêmio que guardamos\npara você.\r
+
+[45] a0de1542d5
+Ops…\nA sua Bolsa está cheia, {STRVAR_1 3, 0, 0}.\rVamos guardar o seu prêmio.\nAbra espaço e volte aqui.\r
+
+[46] 831985dfa6
+A sua equipe está cheia, então\n{STRVAR_1 1, 5, 0} foi para a sua Caixa no PC\fdo Bill.\r
+
+[47] 1d1c65ac8f
+Vamos devolver os Pokémon que\nguardamos para você. Aqui estão!\r
+
+[48] 891645e4b8
+Don: Entendeu? Eu vou vencer!\nNão me atrapalhe.
+
+[49] 3d400aac83
+Don: Aqui a sorte conta muito.\rNunca se sabe se vão aparecer\nPokémon.
+
+[50] 7d80a5e0f4
+Don: Você venceu? Foi você!?\rQue inveja… Vencer deve ser demais…
+
+[51] 1237968adb
+Ed: O meu PARASECT faz os Pokémon\ndormirem com Esporo.
+
+[52] 174a44f197
+Ed: Não dá para vencer com Pokémon\ncansados ou com poucos PS.
+
+[53] 80a13c2824
+Ed: Que inveja de você. Desta vez\nnão consegui.
+
+[54] d662e51ac2
+Abby: Venho treinando Pokémon que\ncausam problemas de condição para\feste concurso.
+
+[55] efd3b5862f
+Abby: Ouvi dizer que Pokémon de cores\nbonitas ajudam a vencer. Será que\fé verdade?
+
+[56] 9733629ca2
+Abby: Que maravilha!\nVocê está brilhando agora. Está mesmo!
+
+[57] ce0ba56e18
+William: Vencer? Prefiro encontrar\nPokémon raros.
+
+[58] a7c6f17692
+William: Bom, estou satisfeito, porque\ncapturei um Pokémon que eu queria.
+
+[59] 5d7e573e56
+William: Foi você que venceu? O que você\ncapturou? Mostre, mostre!
+
+[60] ec06ea0f3d
+Benny: …… …… …… …… …… Psiu!\rVocê vai espantar o SCYTHER. Falo com\nvocê depois.
+
+[61] ae4c4aaf7c
+Benny: Olha, uma vez capturei um\nSCYTHER, mas não venci.
+
+[62] 1c6daf0dd7
+Benny: Só vim ver como estavam as\ncoisas hoje, sabe?\rDa próxima vez vou dar tudo de mim!
+
+[63] 20e319ef09
+Barry: Primeiro enfraqueça o Pokémon\ninseto e só depois jogue a Poké Bola.
+
+[64] 38367af4c4
+Barry: É mais fácil vencer com um\nPokémon inseto de nível alto. Mas acho\fque eles também olham outras coisas.
+
+[65] 98916a7827
+Barry: Esse Pokémon que você\ncapturou… É incrível!
+
+[66] c6c2ceac6d
+Cindy: Eu amo Pokémon insetos!
+
+[67] 0eb0dbda7a
+Cindy: Eu amo Pokémon insetos!\rJá falei isso?
+
+[68] ea6470752d
+Cindy: Parabéns pela vitória! Aliás…\rJá falei que eu amo Pokémon insetos?
+
+[69] 870cbc6a97
+Josh: Coleciono Pokémon insetos\ndesde bebê.\rNão tem como eu perder!
+
+[70] 2dfa6bd131
+Josh: Ouvi dizer que alguém venceu com\num CATERPIE!
+
+[71] 349631b76d
+Josh: O nome é Concurso de Captura\nde Insetos, não Concurso de Captura\fde Pássaros!\rLogo você devia saber disso. Afinal,\nvocê venceu!
+
+[72] 037e743daa
+Samuel: O quê?\nSe tem tempo para conversar, vá\fprocurar Pokémon insetos.
+
+[73] 829160f24c
+Samuel: Pois é… Achei que a minha\npontuação seria maior…
+
+[74] f326abe496
+Samuel: Que decepção…\nNão vou esquecer esta derrota e…
+
+[75] 9463f5b5f2
+Kipp: Estudei muito os Pokémon insetos.\nA vitória é minha, com certeza.
+
+[76] 2db5220f12
+Kipp: Eu estudo muito, mas não basta\npara vencer.
+
+[77] fba582bcc3
+Kipp: Pode me dar umas dicas?\nEu quero vencer!

@@ -1,0 +1,43 @@
+# Vira-VOLTORB, no Salão de Jogos. Coins são Fichas.
+#! nomes dialogo tela=230
+[0] ~Vira-VOLTORB Nv. {V50, 0, 0}
+[1] ~Vire as cartas e junte Fichas!
+[2] ~...x1! ...x2! ...x3!
+[3] ~Fim de jogo! 0!
+[4] ~{ALN_CENTER}{V3, 0, 0}://{ALN_CENTER}Fichas guardadas
+[5] ~{ALN_CENTER}Fichas ganhas//{ALN_CENTER}neste jogo
+[6] ~{ALN_CENTER}Abrir//{ALN_CENTER}notas
+[7] ~{ALN_CENTER}Fechar//{ALN_CENTER}notas
+[8] ~Sair
+[9] ~{ALN_CENTER}Os números ao lado das cartas//{ALN_CENTER}mostram a soma dos números//{ALN_CENTER}escondidos e o total de VOLTORB.
+[10] ~{ALN_CENTER}Toque em “Abrir notas” para anotar.//{ALN_CENTER}Toque na carta para marcar ou apagar.
+[11] ~{ALN_CENTER}Virando as cartas nesta ordem,//{ALN_CENTER}você junta: 3 x 1 x 2 x 1 x 3...//{ALN_CENTER}Um total de 18 Fichas! E então...
+[12] ~{ALN_CENTER}Se você escolher “Sair”,//{ALN_CENTER}fica com essas 18 Fichas.
+[13] ~{ALN_CENTER}Mas, se achar um VOLTORB,//{ALN_CENTER}você perde todas as Fichas!
+[14] Você juntou 50.000 Fichas. Não é possível juntar mais.
+[15,16] Quer jogar Vira-VOLTORB Nv. {V50, 0, 0}?
+[17] ~Jogar
+[18] ~Informações
+[19] ~Sair
+[20] O que você quer saber?
+[21] ~Como jogar
+[22] ~Dica!
+[23] ~Sobre as notas
+[24] ~Voltar
+[25] No Vira-VOLTORB, você vira cartas para achar os números escondidos embaixo delas.|As cartas escondem números de 1 a 3... e VOLTORB também.|O primeiro número que você virar dá essa quantidade de Fichas.|Daí em diante, cada número que você achar multiplica o total de Fichas juntadas.|Se for um 2, o seu total é multiplicado por “x2”.|Se for um 3, o seu total é multiplicado por “x3”.|Mas, se você virar um VOLTORB, é fim de jogo.|Quando isso acontece, você perde todas as Fichas juntadas no jogo atual.|Se escolher “Sair”, você deixa o jogo.|Se chegar a um ponto difícil, pode ser melhor parar mais cedo.|Quando achar todas as cartas 2 e 3 escondidas, você completa o jogo.|Depois de virar todas essas cartas, você passa para o próximo nível.|Quanto maior o nível, mais Fichas você pode ganhar. Boa sorte!
+[26] Os números ao lado do painel dão uma pista dos números escondidos atrás das cartas.|Quanto maior o número, maior a chance de haver números altos naquela linha ou coluna.|Do mesmo jeito, dá para saber quantos VOLTORB há na linha ou coluna.|Pense bem nos totais de números e de VOLTORB antes de virar as cartas.
+[27] Escolha “Abrir notas” para marcar as cartas.|Você pode marcar as cartas com números de 1 a 3 e também com um VOLTORB.|Quando tiver uma ideia dos números escondidos atrás das cartas, toque em|“Abrir notas” e escolha as cartas para marcar.|Se quiser tirar uma marca, toque nela de novo e ela some.
+[28] Será esta a última carta?!
+[29] Será o que você espera?!
+[30] {V50, 0, 0}! Fichas recebidas: {V50, 0, 0}!
+[31] x{V50, 0, 0}! Fichas recebidas: {V53, 1, 0}!
+[32] Ah, não! Você ficou sem Fichas!
+[33] Jogo completo!|Você achou todas as cartas x2 e x3 escondidas.|Isso quer dizer que você achou todas as Fichas deste jogo, então ele terminou.
+[34] Fichas que você leva se parar agora: {V53, 0, 0}! Quer parar?
+[37] Você não achou nenhuma Ficha! Quer mesmo parar?
+[40] Fichas recebidas por {V3, 1, 0}: {V53, 0, 0}!
+[41] Você subiu para o Jogo Nv. {V50, 0, 0}!
+[42] Parabéns!|No próximo jogo, você pode ganhar ainda mais Fichas!
+[43] Você desceu para o Jogo Nv. {V50, 0, 0}.
+[46] ~Mesa nº {V51, 0, 0}
+[47] ~Nível do próximo jogo: {V50, 1, 0}

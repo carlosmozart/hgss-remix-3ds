@@ -1,0 +1,134 @@
+# Creche Pokémon da Rota 34.
+#! nomes dialogo
+
+[0] ea6c9eaf91
+Eu sou o Sr. Creche.\rAqui cuidamos dos preciosos Pokémon de\noutros Treinadores.\rSe quiser que a gente crie os seus\nPokémon, fale com a minha esposa.
+
+[1] 94ec58c2d0
+Ah, é você!\rA gente estava criando os seus Pokémon\ne, minha nossa, que surpresa!\rO seu Pokémon estava com um Ovo!\rNão sabemos como foi parar ali, mas\nestava com o seu Pokémon.\rVocê quer o Ovo, não quer?{YESNO 0}
+
+[2] 95a0e4f466
+Ah, é você! Que bom ver você.\n{STRVAR_1 0, 0, 0} vai muito bem.
+
+[3] 1c233ee4cc
+Então eu fico com ele. Obrigado!
+
+[4] eb320e08da
+Você não tem espaço para ele agora…\nVolte quando abrir um lugar.
+
+[5] 6bfc0b55cd
+{STRVAR_1 3, 0, 0} recebeu o Ovo do\nSr. Creche.
+
+[6] e45e3cdc8c
+Cuide bem dele.
+
+[9] 47a8d28015
+Ah, é você! Que bom ver você!\r{STRVAR_1 0, 0, 0} e {STRVAR_1 0, 1, 0} vão muito bem.\r
+
+[10] b1c8c7c798
+Olhe que eu fico mesmo com ele. Você\nquer este Ovo, não quer?{YESNO 0}
+
+[11] daedcf3123
+Cuide bem dele!\rÉ que acho que nunca mais vamos\nencontrar outro…\rNão, não, vamos encontrar outro, sim.\nTenho certeza absoluta!\r
+
+[12] 55c53b790f
+Está bem, então eu fico com\nele. Obrigado.\rÉ que acho que nunca mais vamos\nencontrar outro…\rNão, não, vamos encontrar outro, sim.\nTenho certeza absoluta!\r
+
+[13] fc33e09b03
+{STRVAR_1 3, 0, 0}… Se a gente estiver\ncuidando dos seus Pokémon e vir\falgum deles com um Ovo, quer que eu\favise por telefone? Pode ser?{YESNO 0}
+
+[14] fc33e09b03
+{STRVAR_1 3, 0, 0}… Se a gente estiver\ncuidando dos seus Pokémon e vir\falgum deles com um Ovo, quer que eu\favise por telefone? Pode ser?{YESNO 0}
+
+[15] 5c79868184
+Pode deixar com a gente!\rSe quiser que criemos algum Pokémon,\ndeixe com a minha esposa.
+
+[16] 1381e39d29
+Entendi. Tudo bem.\rSe quiser que criemos algum Pokémon,\ndeixe com a minha esposa.
+
+[17] c0ee175b2c
+Os dois parecem se dar muito bem.
+
+[18] cc3f94185d
+Os dois parecem se dar bem.
+
+[19] 4d4dfe2df9
+Os dois não parecem gostar muito um\ndo outro.
+
+[20] 1b5b82461f
+Os dois preferem brincar com outros\nPokémon a brincar um com o outro…
+
+[21] 4114c8b7f6
+Eu sou a Sra. Creche. Podemos criar\nPokémon para você.\rQuer que a gente crie um\nPokémon seu?{YESNO 0}
+
+[22] 4fc3cadd3e
+Qual Pokémon devemos criar para você?\r
+
+[23] 18daf9ed91
+Certo, vamos criar {STRVAR_1 0, 0, 0} por\num tempo.\rVolte mais tarde para buscar.\r
+
+[24] f05b77ab33
+Podemos criar dois Pokémon seus.\nQuer que a gente crie mais um?{YESNO 0}
+
+[25] e71ba408a6
+Ah, aí está você! O meu marido estava à\nsua procura.
+
+[26] 2c12b286e2
+Ah, tudo bem, então. Volte sempre.
+
+[27] 12fcb60b6e
+Você não tem dinheiro suficiente…
+
+[28] be70f6c68e
+Quer levar o outro de volta também?{YESNO 0}
+
+[29] a5aa01927f
+Muito bem. Volte sempre.
+
+[30] 9fd73a74c1
+Ah, é você! Que bom ver você.\nBem, sobre os seus Pokémon…\r
+
+[31] e0883652a6
+{STRVAR_1 0, 0, 0} cresceu. Níveis ganhos: {STRVAR_1 51, 1, 0}!\r
+
+[32] c279f67c7a
+A sua equipe de Pokémon está cheia.\nAbra um espaço e volte aqui.
+
+[33] f21b427b0d
+Se quiser {STRVAR_1 0, 0, 0} de volta, vai\ncustar ${STRVAR_1 53, 1, 0}. Pode ser?{YESNO 0}
+
+[34] 1df8cde67d
+Excelente! Aqui está o seu Pokémon.\r
+
+[35] d13ba3a66d
+{STRVAR_1 3, 1, 0} buscou {STRVAR_1 0, 0, 0} com a\nSra. Creche.\r
+
+[36] aef42dc2ee
+Hã? Mas você só tem um Pokémon aí.\rVocê não pode sair por aí sem nenhum\nPokémon. Volte outra hora.
+
+[37] 97865610ad
+Quer o seu Pokémon de volta?{YESNO 0}
+
+[38] 7f8c2f3c13
+Se deixar esse Pokémon comigo, com o\nque você vai batalhar?\rVolte outra hora.
+
+[39] 7c46fe2c1e
+Hã? Ora, ora.\rSe deixar esse Pokémon comigo, você vai\nficar com um só.\rSe me permite dizer, é melhor capturar\nmais alguns antes.
+
+[40] f10b014c9c
+Ora, ora. Isso aí é só um Ovo!
+
+[41] ef6f956f20
+Certo, vamos criar {STRVAR_1 0, 0, 0} por\num tempo.\rVolte mais tarde para buscar.
+
+[47] 3f9f7f785d
+Os dois parecem se dar muito bem.\r
+
+[48] 42ae534621
+Os dois parecem se dar bem.\r
+
+[49] 63f2ccbe17
+Os dois não parecem gostar muito um\ndo outro.\r
+
+[50] db7d55b76c
+Os dois preferem brincar com outros\nPokémon a brincar um com o outro…\r

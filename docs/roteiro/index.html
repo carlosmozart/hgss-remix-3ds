@@ -97,10 +97,10 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 <script>
 /* DADOS: esta é a parte que muda. Tarefa = [estado, texto, nota]; f feito, a em andamento, p pendente, v depende do autor. */
 const DATA='27/12/2026';
-const AGORA='A Fronteira de Batalha e o menu de opções (L + R + Y) estão em português. Metade dos textos do jogo está pronta.';
-const DEPOIS='Traduzir o que ainda aparece em inglês na campanha: Creche, Pokémon que segue você, Concurso de Insetos, Voltorb Flip e eventos.';
-const VOCE='Conferir no New 3DS o Lugia novo, a tela do nome e as falas do Oak com o pacote versão 4, e escolher as funções das hackroms Recharged.';
-const TEXTOS=[22222,43730];
+const AGORA='A Creche, as falas do Pokémon que segue você, o Concurso de Insetos e o Vira-VOLTORB estão em português.';
+const DEPOIS='Traduzir o que ainda aparece em inglês na campanha: irmãos da semana, Ruínas Sinjoh, créditos e imagens com palavras.';
+const VOCE='Conferir no New 3DS o Lugia novo, a tela do nome e as falas do Oak com o pacote versão 6, e escolher as funções das hackroms Recharged.';
+const TEXTOS=[23138,43730];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
 ['f','Começar por SoulSilver (US)','HeartGold fica na fase 10'],['f','Usar o port nativo de New 3DS como base'],['f','Escolher as mudanças do jogo','Você decidiu uma a uma, em docs/MUDANCAS.md'],['v','Caixa dos termos','Sugestão: “Poção”, “Rota 29”, como no HGSS'],['v','Nome do projeto'],['v','Contato com o autor do port','Sugestão: propor cedo o suporte a idiomas']]},
@@ -115,7 +115,7 @@ const FASES=[
 {n:'Menus e batalha',x:570,y:290,pr:'nenhuma tela comum mostrar inglês nem texto cortado',t:[
 ['f','Menu principal, opções, menu Start e salvar'],['f','Bolsa e equipe'],['f','Resumo, PC, Cartas e loja'],['f','Mensagens da batalha'],['p','Ver em jogo: treinador, dupla, subida de nível e evolução'],['f','Pokégear: telefone, rádio, mapa e cartões','Falta ver um programa de rádio; o dia da semana é imagem em inglês'],['f','Pokédex: botões, busca, ordem e listas','Botões e títulos em imagem são redesenhados a partir da sua ROM'],['f','Safári, Pokéathlon, Caixa Bolotas e suco','Revisar na sua campanha'],['f','Fronteira de Batalha','Revisar na sua campanha'],['f','Menu de opções do port (L + R + Y)','Faltam os botões do Menu inferior'],['p','Voltorb Flip e Concurso de Insetos'],['p','Pokéwalker, GTS, Mystery Gift e Union Room'],['p','Fala Fácil, com a ordem alfabética'],['p','Batalha por conexão e gravações'],['p','Gráficos com palavras: YES e NO, tipos, títulos e logo'],['p','Teclado de nomes com acentos']]},
 {n:'Diálogos',x:655,y:370,pr:'os oito blocos tiverem sido jogados em português',t:[
-['f','1. New Bark a Violet','Revisar na sua campanha'],['f','2. Azalea e Goldenrod','Revisar na sua campanha'],['f','3. Ecruteak, Olivine e Cianwood','Revisar na sua campanha'],['f','4. Mahogany e Blackthorn','Revisar na sua campanha'],['f','5. Liga Pokémon','Falta a rolagem dos créditos; revisar na sua campanha'],['f','6. Kanto','Revisar na sua campanha'],['f','7a. Safári e Pokéathlon','Revisar na sua campanha'],['f','7b. Fronteira de Batalha','Falta só o conjunto de falas usado em conexão com Diamond e Pearl'],['p','8. Eventos'],['f','Treinadores','1.685 de 1.717 textos'],['f','Telefone e rádio'],['p','Pokémon que segue o jogador'],['a','Textos comuns: placas, objetos e Centro Pokémon','Faltam a Creche e os irmãos da semana']]},
+['f','1. New Bark a Violet','Revisar na sua campanha'],['f','2. Azalea e Goldenrod','Revisar na sua campanha'],['f','3. Ecruteak, Olivine e Cianwood','Revisar na sua campanha'],['f','4. Mahogany e Blackthorn','Revisar na sua campanha'],['f','5. Liga Pokémon','Falta a rolagem dos créditos; revisar na sua campanha'],['f','6. Kanto','Revisar na sua campanha'],['f','7a. Safári e Pokéathlon','Revisar na sua campanha'],['f','7b. Fronteira de Batalha','Falta só o conjunto de falas usado em conexão com Diamond e Pearl'],['p','8. Eventos'],['f','Treinadores','1.685 de 1.717 textos'],['f','Telefone e rádio'],['f','Pokémon que segue o jogador','759 falas'],['f','Creche, Concurso de Insetos e Vira-VOLTORB','Revisar na sua campanha'],['a','Textos comuns: placas, objetos e Centro Pokémon','Faltam os irmãos da semana']]},
 {n:'Interface do port',x:708,y:482,pr:'a tela de baixo e as configurações estiverem em português',t:[
 ['p','Função de texto com inglês e português'],['p','Configurações: abas, linhas e descrições'],['p','Painel da tela de toque'],['p','Dados de batalha, captura e dano'],['p','Mapa de encontros e DexNav'],['p','Abertura, avisos e mensagens de erro']]},
 {n:'Bugs do original',x:825,y:405,pr:'cada erro conhecido estiver corrigido ou com um motivo para ficar',t:[

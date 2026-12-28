@@ -1,0 +1,128 @@
+# Vira-VOLTORB, no Salão de Jogos. Coins são Fichas.
+#! nomes dialogo tela=230
+
+[0] 4225c45dc4
+{ALN_CENTER}Vira-VOLTORB Nv. {STRVAR_1 50, 0, 0}
+
+[1] c01dcedbbd
+{ALN_CENTER}Vire as cartas e junte Fichas!
+
+[2] 028cad1eae
+…x1! …x2! …x3!
+
+[3] 98e1f4208a
+Fim de jogo! 0!
+
+[4] 5033b77eb6
+{ALN_CENTER}{STRVAR_1 3, 0, 0}:\n{ALN_CENTER}Fichas guardadas
+
+[5] 8e84dc8a1d
+{ALN_CENTER}Fichas ganhas\n{ALN_CENTER}neste jogo
+
+[6] 3d6239c5b5
+{ALN_CENTER}Abrir\n{ALN_CENTER}notas
+
+[7] 18b2243bea
+{ALN_CENTER}Fechar\n{ALN_CENTER}notas
+
+[8] e6d6f0a505
+{ALN_CENTER}Sair
+
+[9] db5aff996b dialogo=0
+{ALN_CENTER}Os números ao lado das cartas\n{ALN_CENTER}mostram a soma dos números\n{ALN_CENTER}escondidos e o total de VOLTORB.
+
+[10] 5c1fdf4fec
+{ALN_CENTER}Toque em “Abrir notas” para anotar.\n{ALN_CENTER}Toque na carta para marcar ou apagar.
+
+[11] 43938ab382 dialogo=0
+{ALN_CENTER}Virando as cartas nesta ordem,\n{ALN_CENTER}você junta: 3 x 1 x 2 x 1 x 3…\n{ALN_CENTER}Um total de 18 Fichas! E então…
+
+[12] 1e51422f75
+{ALN_CENTER}Se você escolher “Sair”,\n{ALN_CENTER}fica com essas 18 Fichas.
+
+[13] 4972f67552
+{ALN_CENTER}Mas, se achar um VOLTORB,\n{ALN_CENTER}você perde todas as Fichas!
+
+[14] 7671737b53
+Você juntou 50.000 Fichas.\nNão é possível juntar mais.\r
+
+[15] 6c35c7abe9
+Quer jogar Vira-VOLTORB Nv. {STRVAR_1 50, 0, 0}?
+
+[16] 6c35c7abe9
+Quer jogar Vira-VOLTORB Nv. {STRVAR_1 50, 0, 0}?
+
+[17] 5d12bd5355
+Jogar
+
+[18] 0f8a11ac71
+Informações
+
+[19] 1a2285d888
+Sair
+
+[20] add6857872
+O que você quer saber?
+
+[21] 9686238f5a
+Como jogar
+
+[22] 19f3713263
+Dica!
+
+[23] e95287ee46
+Sobre as notas
+
+[24] 24f096b221
+Voltar
+
+[25] ec4d90fb9f
+No Vira-VOLTORB, você vira cartas\npara achar os números escondidos\fembaixo delas.\rAs cartas escondem números de 1 a 3… e\nVOLTORB também.\rO primeiro número que você virar dá\nessa quantidade de Fichas.\rDaí em diante, cada número que\nvocê achar multiplica o total de\fFichas juntadas.\rSe for um 2, o seu total é multiplicado\npor “x2”.\rSe for um 3, o seu total é multiplicado\npor “x3”.\rMas, se você virar um VOLTORB, é fim\nde jogo.\rQuando isso acontece, você perde todas\nas Fichas juntadas no jogo atual.\rSe escolher “Sair”, você deixa o jogo.\rSe chegar a um ponto difícil, pode ser\nmelhor parar mais cedo.\rQuando achar todas as cartas 2 e 3\nescondidas, você completa o jogo.\rDepois de virar todas essas cartas,\nvocê passa para o próximo nível.\rQuanto maior o nível, mais Fichas você\npode ganhar. Boa sorte!\r
+
+[26] e53d096d58
+Os números ao lado do painel dão uma\npista dos números escondidos atrás\fdas cartas.\rQuanto maior o número, maior a chance\nde haver números altos naquela linha\fou coluna.\rDo mesmo jeito, dá para saber quantos\nVOLTORB há na linha ou coluna.\rPense bem nos totais de números e de\nVOLTORB antes de virar as cartas.\r
+
+[27] f51ea32b10
+Escolha “Abrir notas” para marcar\nas cartas.\rVocê pode marcar as cartas com\nnúmeros de 1 a 3 e também com\fum VOLTORB.\rQuando tiver uma ideia dos números\nescondidos atrás das cartas, toque em\r“Abrir notas” e escolha as cartas\npara marcar.\rSe quiser tirar uma marca, toque nela\nde novo e ela some.\r
+
+[28] 2d878087a3
+Será esta a última carta?!
+
+[29] b2b995b69e
+Será o que você espera?!
+
+[30] 9be8e680b1
+{STRVAR_1 50, 0, 0}! Fichas recebidas: {STRVAR_1 50, 0, 0}!
+
+[31] e5eeda521a
+x{STRVAR_1 50, 0, 0}! Fichas recebidas: {STRVAR_1 53, 1, 0}!
+
+[32] 8939a70a06
+Ah, não! Você ficou sem Fichas!
+
+[33] 00e03dd4b6
+Jogo completo!\rVocê achou todas as cartas x2 e\nx3 escondidas.\rIsso quer dizer que você achou\ntodas as Fichas deste jogo, então\fele terminou.\r
+
+[34] fef00ad28d
+Fichas que você leva se parar agora:\n{STRVAR_1 53, 0, 0}! Quer parar?
+
+[37] ec6c3170a3
+Você não achou nenhuma Ficha!\nQuer mesmo parar?
+
+[40] c4b63b7f0e
+Fichas recebidas por {STRVAR_1 3, 1, 0}: {STRVAR_1 53, 0, 0}!\r
+
+[41] b85199adce
+Você subiu para o Jogo Nv. {STRVAR_1 50, 0, 0}!\r
+
+[42] 5aa6fafe0d
+Parabéns!\rNo próximo jogo, você pode ganhar ainda\nmais Fichas!\r
+
+[43] 316c692f26
+Você desceu para o Jogo Nv. {STRVAR_1 50, 0, 0}.\r
+
+[46] 1857843f79
+Mesa nº {STRVAR_1 51, 0, 0}
+
+[47] 5613f00ca3
+Nível do próximo jogo: {STRVAR_1 50, 1, 0}
