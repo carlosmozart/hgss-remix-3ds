@@ -978,11 +978,130 @@ def registro(a: Arquivo) -> None:
     q.salvar()
 
 
+# ---------------------------------------------------------------- Fronteira de Batalha
+def manchas(px, cores, x0: int, y0: int, x1: int, y1: int, menor: int = 1) -> list[set]:
+    """Os grupos de pontos vizinhos com as cores dadas, da esquerda para a direita."""
+    resto = {(x, y) for y in range(y0, y1) for x in range(x0, x1) if px[y][x] in cores}
+    saida = []
+    while resto:
+        fila, m = [resto.pop()], set()
+        while fila:
+            x, y = fila.pop()
+            m.add((x, y))
+            for v in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+                if v in resto:
+                    resto.remove(v)
+                    fila.append(v)
+        if len(m) >= menor:
+            saida.append(m)
+    return sorted(saida, key=min)
+
+
+def limites(m: set) -> tuple[int, int, int, int]:
+    return min(x for x, _ in m), min(y for _, y in m), max(x for x, _ in m) + 1, max(y for _, y in m) + 1
+
+
+def mover(m: set, dx: int) -> set:
+    return {(x + dx, y) for x, y in m}
+
+
+def trocadas(b: set, p: set) -> set:
+    """BP vira PB: o P vai para o começo e o B para o fim, no mesmo espaço."""
+    return mover(p, limites(b)[0] - limites(p)[0]) | mover(b, limites(p)[2] - limites(b)[2])
+
+
+def amacia(m: set) -> set:
+    """Tira os cantos salientes."""
+    return {(x, y) for x, y in m if ((x - 1, y) in m or (x + 1, y) in m) and ((x, y - 1) in m or (x, y + 1) in m)
+            and all((x + i, y) in m or (x, y + j) in m for i in (-1, 1) for j in (-1, 1))}
+
+
+def roleta(a: Arquivo) -> None:
+    """Telões do Arcade de Batalha (HP, Lv, BP, BP+) e etiquetas RANK do Palco de Batalha."""
+    for folha, cores, regiao, qual in ((93, (0x35, 0x0d), (30, 8, 112, 38), 'PS'), (93, (0x35, 0x0d), (142, 8, 224, 38), 'PS'),
+                                       (101, (2, 8), (34, 0, 122, 41), 'Nv'), (101, (2, 8), (130, 0, 222, 41), 'Nv'),
+                                       (113, (0x0b, 2), (40, 8, 114, 36), 'PB'), (113, (0x0b, 2), (28, 86, 100, 112), 'PB'),
+                                       (115, (9, 2), (38, 8, 98, 36), 'PB'), (115, (9, 2), (38, 88, 98, 116), 'PB')):
+        q = faixa(a.blocos(folha), 0, 32, 16)
+        letras = [m for m in manchas(q.px, cores, *regiao, 60) if limites(m)[2] - limites(m)[0] > 20]
+        if len(letras) != 2:
+            sys.exit(f'{a.nome}: palavra inesperada no telão {folha}')
+        um, dois = letras
+        x0, y0, x1, y1 = limites(um | dois)
+        tinta = {y: next(q.px[y][x] for x in range(x0, x1) if (x, y) in um | dois) for y in range(y0, y1)}
+        fundo = {y: q.px[y][x0 - 1] for y in range(y0, y1)}
+        if qual == 'PB':
+            novo = mover(trocadas(um, dois), -4 if folha == 115 else 0)  # longe do sinal de mais
+        elif qual == 'PS':
+            pontos, larg = palavra('PS', (11, 6, 11), (6, 3, 6, 3, 6), 9)
+            novo = {((x0 + x1 - larg) // 2 + x, y0 + y) for x, y in amacia(amacia(pontos))}
+        else:
+            alt = y1 - y0
+            pontos, larg = palavra('N', (12, 12, 12), (alt - 4, 1, 1, 1, 1))
+            novo = {(x0 + x, y0 + y) for x, y in pontos}
+            if x0 + larg > limites(dois)[0] - 3:
+                sys.exit(f'{a.nome}: o N encosta no v')
+            novo |= dois
+        for x, y in um | dois:
+            q.px[y][x] = fundo[y]
+        for x, y in novo:
+            q.px[y][x] = tinta[y]
+        q.salvar()
+    q = faixa(a.blocos(23), 0, 32, 12)
+    # O bloco do meio da etiqueta se repete na tela: o texto só pode usar os três primeiros, e as mesmas 4 linhas.
+    linhas = '### .#. ### ### ### .', '#.. #.# .#. ##. #.. .', '#.. ### .#. #.. #.# .', '### #.# .#. ### ### #'
+    for y in (16, 75):
+        d = Desenho(q.px, 51, y, 86, y + 4)
+        d.trocar((15,), 13)
+        if {v for l in q.px[y:y + 4] for v in l[51:86]} != {13}:
+            sys.exit(f'{a.nome}: etiqueta inesperada')
+        d.por({(i, j) for j, l in enumerate(linhas) for i, c in enumerate(l) if c == '#'}, 51, y, 15)
+    q.salvar()
+
+
+def quadradinhos(a: Arquivo) -> None:
+    """Quadrados da roleta do Arcade de Batalha: -HP, +Lv e BP, em duas cores cada."""
+    for qual, texto in ((0, 'PS'), (18, 'PS'), (16, 'Nv'), (34, 'Nv'), (56, 'PB')):
+        q = a.celula(20, 18, qual)
+        px = q.px
+        tinta = {y: next((v for v in px[y] if v in (4, 5)), 0) for y in range(32)}
+        cheio = {y: tinta[y] or 9 - tinta.get(y + 1, 0) or 9 - tinta[y - 1] for y in range(32)}
+        if texto == 'PB':
+            dentro = [m for m in manchas(px, (12, 15), 3, 5, 29, 26, 12) if not any(px[y + j][x + i] in (10, 11) for x, y in m for i, j in VIZINHOS)]
+            if len(dentro) != 2:
+                sys.exit(f'{a.nome}: quadrado {qual} inesperado')
+            letras = trocadas(*dentro)
+            borda = engorda(engorda(letras, [(1, 0), (-1, 0), (0, 1), (0, -1)]))
+            m = borda - letras
+        else:
+            letras = manchas(px, (4, 5), 3, 8, 29, 23)
+            if len(letras) != 3:
+                sys.exit(f'{a.nome}: quadrado {qual} inesperado')
+            pontos, _ = palavra(texto[0], (3, 2, 3), (3, 2, 3, 2, 3))
+            x0, y0, _, _ = limites(letras[1])
+            m = letras[0] | {(x0 + x, y0 + y) for x, y in pontos}
+            if texto == 'PS':
+                x0, y0, _, _ = limites(letras[2])
+                m |= {(x0 + x, y0 + y) for x, y in amacia(palavra('S', (3, 2, 3), (3, 2, 3, 2, 3))[0])}
+            else:
+                m |= letras[2]
+            letras, borda = set(), m
+        for y in range(5, 26):
+            for x in range(3, 29):
+                if px[y][x] in (4, 5, 12, 15):
+                    px[y][x] = 10 if y % 2 else 11
+        for x, y in engorda(borda):
+            px[y][x] = 12 if y % 2 else 15
+        for x, y in m:
+            px[y][x] = cheio[y]
+        q.salvar()
+
+
 GRAFICOS = {
     'a/0/0/8': batalha, 'a/0/3/9': resumo, 'a/1/6/2': atributos, 'a/0/3/1': nome, 'a/0/4/9': cartao, 'a/1/4/3': pokegear, 'a/1/4/5': celular,
     'a/1/5/2': simnao, 'a/0/2/1': menu_equipe, 'a/0/7/1': equipe_batalha, 'a/1/5/3': provas, 'a/1/5/6': barreira, 'a/1/6/7': ringue,
     'a/1/7/8': revezamento, 'a/2/1/7': neve, 'a/2/2/4': captura, 'a/2/3/4': gol, 'a/1/8/9': gula, 'a/1/9/8': estouro, 'a/1/0/4': resultado,
-    'a/1/1/3': voltar, 'a/2/1/5': largada, 'a/1/9/1': registro,
+    'a/1/1/3': voltar, 'a/2/1/5': largada, 'a/1/9/1': registro, 'a/1/8/3': roleta, 'a/1/8/4': quadradinhos,
 }
 
 

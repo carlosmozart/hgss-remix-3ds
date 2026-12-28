@@ -322,13 +322,15 @@ Pokédex estão conferidas no console.
       `textos_pt.narc`. Serve de modelo para os outros gráficos com palavras.
 - [x] Demais imagens com palavras: `tools/imagens_portugues.py` redesenha tipos, estados,
       PS, Cartão de Treinador, teclado do nome, dias do Pokégear, Sim e Não, categorias de
-      Concurso e placas do Pokéathlon em 23 arquivos da ROM e gera `imagens_pt.bin`. As
+      Concurso e placas do Pokéathlon em 25 arquivos da ROM e gera `imagens_pt.bin`. As
       peças da barra da batalha ficam no código (ajuste `9598`). Os nomes estão no glossário.
   - [ ] Ver em jogo as placas das outras provas do Pokéathlon; as da Barreira de Choque foram
         vistas no Azahar. Ver também as caixas da batalha em dupla.
   - [x] Imagens das funções de conexão, em 28/12/2026: letreiros da Gula do SWALOT e do Estouro
         WOBBUFFET, colocações, resultado da batalha em conexão, botões e abertura do Registro
         de Batalhas. Falta ver no jogo.
+  - [x] Imagens da Fronteira de Batalha, em 28/12/2026: telões e quadrados da roleta do Arcade
+        (PS, Nv, PB) e etiquetas de categoria do Palco. Falta ver no jogo.
 - [x] Pokéathlon, Safári e Fronteira de Batalha.
 - [x] Menu de configurações do port (L + R + Y): `port/ajustes/plataforma/menu_pt.py`.
 - [ ] Botões do painel inferior do port (BOXES, SEARCH, WX) e páginas Y da batalha.

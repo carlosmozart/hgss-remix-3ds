@@ -342,6 +342,7 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
   (Dahlia). Na classe de treinador, a forma curta (`msg/0730.txt`).
 - Pontos de Batalha (PB); Pontos do Castelo (“pt.” nas telas); Central de Trocas.
 - Sala e Salão de Batalha (Room e Salon); Categoria (Rank); Nível 50 e Nível Livre.
+- Imagens: na roleta do Arcade, HP é PS, Lv é Nv e BP é PB; no Palco, RANK é CATEG., para caber na etiqueta.
 - Estampa Dourada e Prateada; Monitor de Desempenho; sequência de vitórias; Vídeo de
   Batalha; Registro de Batalhas.
 - As falas dos oponentes servem a treinadores de um só gênero: siga o da classe (treinador = linha ÷ 3). Quem
