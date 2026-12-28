@@ -1,0 +1,833 @@
+# Registro de Batalhas: Vídeos de Batalha, Dados de Caixa, Dados de Moda e rankings.
+#! nomes dialogo tela=142
+
+[0] 294f220e64 largura=88
+VÍD. DE BATALHA
+
+[1] a819ad44a5 largura=88
+REG. FRONTEIRA
+
+[2] 1507c40f04 largura=88
+VOLTAR
+
+[3] bb1b38004d largura=88
+SAIR
+
+[4] 7432321d89 largura=88
+MEU VÍDEO
+
+[5] 874878aa98 largura=88
+OUTROS VÍDEOS
+
+[6] 8ae8c4eb50 largura=88
+APAGAR VÍDEOS
+
+[7] 80c37fbf1a largura=112
+VÍDEO DE {STRVAR_1 3, 0, 0}
+
+[8] 5bc604777a largura=36
+VAZIO
+
+[9] e351043edb
+{STRVAR_1 53, 0, 0}
+
+[10] f5552713f8 largura=40
+Batalha
+
+[11] 5c72a4b1ca
+Vídeo nº: {STRVAR_1 51, 0, 0}-{STRVAR_1 54, 1, 0}-{STRVAR_1 54, 2, 0}
+
+[12] 89a9ca2701
+Vídeo nº: {STRVAR_1 51, 0, 0}-{STRVAR_1 54, 1, 0}-{STRVAR_1 54, 2, 0} ☆
+
+[13] 7a008aba37 largura=118
+PERFIL DE {STRVAR_1 3, 0, 0}
+
+[15] 590ce8ebae
+Nascimento: {STRVAR_34 16, 0, 0}
+
+[16] d219c68101
+Região
+
+[17] 2da1bb05ca
+Frase
+
+[21] eca5e2a8ae
+Sem registro
+
+[22] afd1dc1f5e
+{STRVAR_1 36, 0, 0}
+
+[23] dbd92b4f95
+{STRVAR_1 37, 0, 0}
+
+[24] 08766c1b74
+{STRVAR_1 28, 0, 0} {STRVAR_1 28, 1, 0}
+
+[28] a925b8565d largura=165
+CAIXA FAVORITA DE {STRVAR_1 3, 0, 0}
+
+[29] ee9fb73a1e largura=165
+CAIXA LEGAL DE {STRVAR_1 3, 0, 0}
+
+[30] 4e005ad215 largura=165
+CAIXA FOFA DE {STRVAR_1 3, 0, 0}
+
+[31] 6f246fd92a largura=165
+CAIXA SUGERIDA DE {STRVAR_1 3, 0, 0}
+
+[32] 7fd974e288 largura=165
+CAIXA DIVERTIDA DE {STRVAR_1 3, 0, 0}
+
+[33] b507b3b94e largura=165
+CAIXA ESPECIAL DE {STRVAR_1 3, 0, 0}
+
+[34] 82417a0e80
+Próximo\nPokémon
+
+[39] f288d3655f largura=116
+APAGAR MEU VÍDEO
+
+[40] 43e9fdb936 largura=116
+APAGAR OUTROS VÍDEOS
+
+[41] 5bc604777a largura=36
+VAZIO
+
+[48] 9357af3647 largura=116
+BUSCAR POR BATALHA
+
+[49] 8773a2fa5c largura=116
+BUSCAR POR POKéMON
+
+[50] 51a6e7a0ba largura=116
+BUSCAR POR REGIÃO
+
+[51] b3e9b80cc4 largura=116
+ENVIAR FOTO
+
+[52] 2e9e610708 largura=116
+VER FOTOS
+
+[53] a2469c4782 largura=116
+ENVIAR
+
+[56] 78d5302250
+{STRVAR_1 3, 0, 0}\n{STRVAR_1 28, 1, 0}
+
+[58] 26dbc454bf largura=116
+ENVIAR CAIXA
+
+[59] 6977dae9a1 largura=116
+VER CAIXAS
+
+[60] 0832c9df58 largura=54
+FAVORITA
+
+[61] 2991fd24ef largura=54
+LEGAL
+
+[62] 4b766bb69f largura=54
+FOFA
+
+[63] 6e9893e7c1 largura=54
+SUGERIDA
+
+[64] 2beb23b3e3 largura=54
+DIVERTIDA
+
+[65] a4942c26d0 largura=54
+ESPECIAL
+
+[68] 3c01bdbb26
+ABC
+
+[69] 6dae29c06c
+DEF
+
+[70] 6a1445cd6f
+GHI
+
+[71] ba84012ed2
+JKL
+
+[72] 6cbc40b016
+MNO
+
+[73] 24080245ac
+PQR
+
+[74] 29755d667f
+STU
+
+[75] b6c8b00486
+VWX
+
+[76] b38b1b4250
+YZ
+
+[78] f3e11812f2 largura=116
+RANKING DA SEMANA
+
+[79] 674b891e71 largura=116
+RANKING ANTERIOR
+
+[80] 26a0b42ab6 largura=116
+MUDAR RANKING
+
+[81] 5cdfdf5bdc largura=116
+MUDAR EQUIPE
+
+[82] a9e566cc95 largura=124
+Por classe
+
+[83] cbc8ffdfce largura=124
+Por mês de nascimento
+
+[84] e51f69bfdb largura=124
+Por Pokémon favorito
+
+[85] 159323df00
+{STRVAR_1 3, 1, 0}: {STRVAR_1 14, 0, 0}
+
+[86] 55e2563935
+{STRVAR_1 3, 1, 0}: {STRVAR_34 16, 0, 0}
+
+[87] 9654ff449f
+{STRVAR_1 3, 1, 0}: {STRVAR_1 0, 0, 0}
+
+[88] 53d38bbd57
+{STRVAR_1 51, 0, 0}: {STRVAR_1 14, 1, 0}
+
+[89] 1b4f867f77
+{STRVAR_1 51, 0, 0}: {STRVAR_1 51, 1, 0}
+
+[90] d432094049
+{STRVAR_1 51, 0, 0}: {STRVAR_1 0, 1, 0}
+
+[91] b5ecf49127
+SEMANA PASSADA!
+
+[92] c2df12bd72 largura=88
+COLISEU
+
+[93] 50cfeb960e largura=88
+FRONT. BATALHA
+
+[94] 508156a39b largura=36
+SALVAR
+
+[95] f5f392c5c2
+VER VÍDEO\nDE BATALHA
+
+[97] 9089c08b17
+VÍDEOS DE BATALHA\nEM DESTAQUE: COLISEU
+
+[98] fb2a48ca08
+VÍDEOS DE BATALHA\nEM DESTAQUE: FRONTEIRA
+
+[99] 05a79f06cf
+:
+
+[100] bd4b34c818 largura=180
+Onde quer salvar o Vídeo\nde Batalha de {STRVAR_1 3, 0, 0}?
+
+[102] 1d15619ce1 largura=204
+Quer apagar o Vídeo de\nBatalha de {STRVAR_1 3, 0, 0}?
+
+[103] ed4db590dc largura=116
+VER VÍDEOS
+
+[104] 7322911b52 largura=116
+ENVIAR VÍDEO
+
+[105] 31c0f3ceae largura=116
+30 MAIS NOVOS
+
+[106] a62a7a3d23 largura=116
+BUSCAR
+
+[107] 37940bb929 largura=116
+BUSCAR POR NÚMERO
+
+[108] 9357af3647 largura=116
+BUSCAR POR BATALHA
+
+[109] 8773a2fa5c largura=116
+BUSCAR POR POKéMON
+
+[110] 51a6e7a0ba largura=116
+BUSCAR POR REGIÃO
+
+[111] d9e172ae23 largura=116
+OK!
+
+[112] 03fc307158
+Digite o número do vídeo.
+
+[113] d5ffdf8704
+Escolha o local da batalha.
+
+[114] a4109eaf48
+Escolha o Pokémon.
+
+[115] c2fbe961a8
+Escolha o que você quer buscar.
+
+[116] 98142c27c9
+Nada foi escolhido para a busca.
+
+[117] 4469a9e7ac
+Carregando o Vídeo de Batalha…
+
+[118] 64a11e9188
+Nenhum Vídeo de Batalha encontrado…
+
+[119] f325184dcd
+Enviando o Vídeo de Batalha…
+
+[121] 9ecca6c165 largura=76
+VER PERFIL
+
+[122] 283c7953ff largura=76
+FECHAR PERFIL
+
+[123] b747cc5dad largura=132
+30 VÍDEOS MAIS NOVOS
+
+[124] e96253f9cf
+Escolha o que você quer buscar.
+
+[125] 0646f4afd9 largura=54
+Indefinido
+
+[126] 939f383359
+VÍDEOS DE BATALHA\nENCONTRADOS
+
+[127] f2efa001a7
+Esse Vídeo de Batalha já foi enviado.\nToque na tela de baixo para continuar.
+
+[128] be079317f0
+Você não registrou a sua região.
+
+[129] afac96a968
+Não há Vídeo de Batalha para enviar.
+
+[130] 8fff039853 largura=18
+SIM
+
+[131] a0509b7780 largura=18
+NÃO
+
+[132] 00407f7b06 largura=130
+Coliseu\nIndividual, sem limites
+
+[133] 10e9347b08 largura=130
+Coliseu\nIndividual, Copa Padrão
+
+[134] 2e113dfa5c largura=130
+Coliseu\nIndividual, Copa Chique
+
+[135] 21fca957c7 largura=130
+Coliseu\nIndividual, Copa Mirim
+
+[136] 1173f1121b largura=130
+Coliseu\nIndividual, Copa Leve
+
+[137] dd6afcbc7d largura=130
+Coliseu\nIndividual, Copa Dupla
+
+[138] 32c830b770 largura=130
+Coliseu\nIndividual, Outra Copa
+
+[139] 143af695cd largura=130
+Coliseu\nDupla, sem limites
+
+[140] cc05d6a54a largura=130
+Coliseu\nDupla, Copa Padrão
+
+[141] 2d02a41079 largura=130
+Coliseu\nDupla, Copa Chique
+
+[142] 94ee678ec5 largura=130
+Coliseu\nDupla, Copa Mirim
+
+[143] e4b409b1e3 largura=130
+Coliseu\nDupla, Copa Leve
+
+[144] f40c459800 largura=130
+Coliseu\nDupla, Copa Dupla
+
+[145] c4472b3fac largura=130
+Coliseu\nDupla, Outra Copa
+
+[146] 485ac8f5c6 largura=125
+Coliseu\nMúltipla
+
+[147] 7493c7e63e largura=125
+Torre de Batalha\nIndividual
+
+[148] 6cde415973 largura=125
+Torre de Batalha\nDupla
+
+[149] a2b731729b largura=125
+Torre de Batalha\nMúltipla
+
+[150] b52085de63 largura=125
+Fábrica de Batalha\nNível 50, Individual
+
+[151] 111098c234 largura=125
+Fábrica de Batalha\nNível 50, Dupla
+
+[152] 786b24a24e largura=125
+Fábrica de Batalha\nNível 50, Múltipla
+
+[153] 05519ef131 largura=125
+Fábrica de Batalha\nNível Livre, Individual
+
+[154] cd62600668 largura=125
+Fábrica de Batalha\nNível Livre, Dupla
+
+[155] 8a610c5091 largura=125
+Fábrica de Batalha\nNível Livre, Múltipla
+
+[156] b472f147a2 largura=125
+Palco de Batalha\nIndividual
+
+[157] 6b4c49f930 largura=125
+Palco de Batalha\nDupla
+
+[158] 94aa74a0d2 largura=125
+Palco de Batalha\nMúltipla
+
+[159] e9667373cc largura=125
+Castelo de Batalha\nIndividual
+
+[160] 9c121575d1 largura=125
+Castelo de Batalha\nDupla
+
+[161] b3de538d9d largura=125
+Castelo de Batalha\nMúltipla
+
+[162] cb69d9108d largura=125
+Arcade de Batalha\nIndividual
+
+[163] af5ce51d0d largura=125
+Arcade de Batalha\nDupla
+
+[164] af0412cad8 largura=125
+Arcade de Batalha\nMúltipla
+
+[165] 00407f7b06 largura=125
+Coliseu\nIndividual, sem limites
+
+[166] b9a45e624a largura=125
+Coliseu\nIndividual, com Copa
+
+[167] 143af695cd largura=125
+Coliseu\nDupla, sem limites
+
+[168] 248a01823c largura=125
+Coliseu\nDupla, com Copa
+
+[169] 53ef230a7c
+1: Coliseu\n    Individual, sem limites
+
+[170] 672081711c
+2: Coliseu\n    Individual, com Copa
+
+[171] cd0cd1ea95
+3: Coliseu\n    Dupla, sem limites
+
+[172] a1f74a45af
+4: Coliseu\n    Dupla, com Copa
+
+[173] 67d0e909ef
+5: Coliseu\n    Múltipla
+
+[174] 202bbec246
+6: Torre de Batalha\n    Individual
+
+[175] dfc8f4d183
+7: Torre de Batalha\n    Dupla
+
+[176] 48037a7517
+8: Torre de Batalha\n    Múltipla
+
+[177] c6e3ad8f8f
+9: Fábrica de Batalha\n    Nível 50, Individual
+
+[178] 62438f7fd7
+10: Fábrica de Batalha\n      Nível 50, Dupla
+
+[179] f65993a04f
+11: Fábrica de Batalha\n      Nível 50, Múltipla
+
+[180] c9d9848ac3
+12: Fábrica de Batalha\n      Nível Livre, Individual
+
+[181] e20705aef3
+13: Fábrica de Batalha\n      Nível Livre, Dupla
+
+[182] b3d964c858
+14: Fábrica de Batalha\n      Nível Livre, Múltipla
+
+[183] a79a4b7643
+15: Palco de Batalha\n      Individual
+
+[184] 9cbc382d42
+16: Palco de Batalha\n      Dupla
+
+[185] 9981685832
+17: Palco de Batalha\n      Múltipla
+
+[186] fb0fb3598a
+18: Castelo de Batalha\n      Individual
+
+[187] edf7060d63
+19: Castelo de Batalha\n      Dupla
+
+[188] 96a9298300
+20: Castelo de Batalha\n      Múltipla
+
+[189] 73ffe9c0ec
+21: Arcade de Batalha\n      Individual
+
+[190] fe30aec23f
+22: Arcade de Batalha\n      Dupla
+
+[191] 8e37e9d456
+23: Arcade de Batalha\n      Múltipla
+
+[192] 655bbb351f
+TOQUE AQUI!
+
+[193] 2adf70500b
+Quer se desconectar da\nNintendo Wi-Fi Connection?
+
+[195] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[196] 7f048ec851
+Esses dados já estão registrados.\nToque na tela de baixo para continuar.
+
+[197] 738e8d6baf
+Parece haver um problema com os\nDados de Moda.
+
+[198] 2a7c2491a0
+Parece haver um problema com os\ndados do perfil.
+
+[199] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[201] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[202] 240b20c524
+Parece haver um problema com o\nPokémon escolhido.
+
+[203] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[205] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[206] 7f048ec851
+Esses dados já estão registrados.\nToque na tela de baixo para continuar.
+
+[207] 8fb1e579d8
+Parece haver um problema com os\nDados de Caixa.
+
+[208] 2a7c2491a0
+Parece haver um problema com os\ndados do perfil.
+
+[209] 12ac0c6c1f
+Parece haver um problema com a\nsua equipe.
+
+[210] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[212] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[213] 12ac0c6c1f
+Parece haver um problema com a\nsua equipe.
+
+[214] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[216] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[217] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[219] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[220] 452e998492
+Não foi possível receber o ranking.\nToque na tela de baixo para continuar.
+
+[221] 35c7219d07
+Parece haver um problema com o\nseu registro do ranking.
+
+[222] 2a7c2491a0
+Parece haver um problema com os\ndados do perfil.
+
+[223] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[225] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[226] 7f048ec851
+Esses dados já estão registrados.\nToque na tela de baixo para continuar.
+
+[227] f8a6e7c84b
+Parece haver um problema com o\nVídeo de Batalha.
+
+[228] 2a7c2491a0
+Parece haver um problema com os\ndados do perfil.
+
+[229] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[230] 7035b068cf
+Parece haver um problema com os\nseus Pokémon. Nada foi enviado.
+
+[231] 51173fa02a
+Parece haver um problema com os\nPokémon de alguém. Nada foi enviado.
+
+[233] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[234] aee1635fab
+Parece haver um problema com a\nbusca escolhida.
+
+[235] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[237] c8c0b67f90
+Erro de autenticação. Espere um pouco\nantes de se conectar de novo.
+
+[238] 13c6ff1590
+Nenhum Vídeo de Batalha encontrado…\nToque na tela de baixo para continuar.
+
+[239] aba7adb1ec
+Ocorreu um erro.\nToque na tela de baixo para continuar.
+
+[245] d8c7d52140
+Ocorreu um erro.\nCódigo de erro: 10601
+
+[246] 067a05bd0a
+Ocorreu um erro.\nCódigo de erro: 10602
+
+[247] 695ea937f4
+Ocorreu um erro.\nCódigo de erro: 10603
+
+[248] 6daee0232b
+Ocorreu um erro.\nCódigo de erro: 10604
+
+[249] 27926dca32
+Não foi possível conectar.\nCódigo de erro: 10605
+
+[250] 91db9a00b8
+Ocorreu um erro.\nCódigo de erro: 10606
+
+[251] 77b85a1a82
+Não foi possível conectar.\nCódigo de erro: 10607
+
+[252] ecc4b55b1e
+Ocorreu um erro.\nCódigo de erro: 10608
+
+[253] 2227eccde8
+Ocorreu um erro.\nCódigo de erro: 10609
+
+[254] 053c9945ae
+Não houve resposta.\nCódigo de erro: 10610
+
+[255] 207b557d28
+Não houve resposta.\nCódigo de erro: 10611
+
+[256] 4eadb018b1
+Não houve resposta.\nCódigo de erro: 10612
+
+[257] 314e8b580c
+A comunicação foi interrompida.\nCódigo de erro: 10613
+
+[258] b167c06ba6
+Não foi possível conectar.\nCódigo de erro: 10614
+
+[266] 5d13cad85d
+A conexão com o servidor caiu.\nToque na tela de baixo para continuar.
+
+[269] 6c410b3237
+Não há nada salvo.\nToque na tela de baixo para continuar.
+
+[270] 281e9d8e29
+Escolha uma Caixa.
+
+[271] 36caaa2911
+Não dá para enviar uma Caixa vazia.
+
+[272] 2da6be93fd
+Para onde você quer enviar?
+
+[273] 1dce38f818
+Só dá para enviar uma Caixa por vez.
+
+[274] d79fbaeecc
+Essa Caixa já foi enviada.
+
+[275] 370676f93b
+Qual categoria você quer ver?
+
+[276] eba7fd886c
+Não foi possível apagar os dados…
+
+[277] 0f81e88ab3
+Esse Vídeo de Batalha já está salvo.\nToque na tela de baixo para continuar.
+
+[278] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[279] c9b181597e
+Recebendo o ranking…
+
+[280] 0b564e2e88
+Enviando os dados salvos…
+
+[281] 22eec4d307
+Os dados foram salvos.\nToque na tela de baixo para continuar.
+
+[282] 7635b9d90b
+Quer apagar o Vídeo de Batalha\nde {STRVAR_1 3, 0, 0}?
+
+[283] 18975f3943
+Quer mesmo apagar estes dados?
+
+[284] e25ba8887d
+Apagando os dados…\nSalvando… Não desligue o console.
+
+[285] 9503aa7096
+Os dados foram apagados.\nToque na tela de baixo para continuar.
+
+[286] 985442b646
+Enviando os seus Dados de Moda…
+
+[287] ee08ba5528
+Recebendo Dados de Moda…
+
+[288] 63554d7c5d
+Enviando os seus Dados de Caixa…
+
+[289] ec858cdc4c
+Recebendo Dados de Caixa…
+
+[290] f31dfd4a1d
+Não há dados salvos para enviar.\nTire uma foto no Túnel Goldenrod.
+
+[291] fd09ace228
+Esses dados já foram enviados.\nToque na tela de baixo para continuar.
+
+[292] b47e8ee52b
+Recebendo Vídeos de Batalha…
+
+[293] fb6668f614
+Nenhum dado encontrado…\nToque na tela de baixo para continuar.
+
+[294] 02ff95e079
+Nenhuma Caixa encontrada…\nToque na tela de baixo para continuar.
+
+[295] 053d1ac8b4 dialogo=0 largura=216
+O seu Vídeo de Batalha foi enviado.\nVídeo nº: {STRVAR_1 51, 0, 0}-{STRVAR_1 54, 1, 0}-{STRVAR_1 54, 2, 0}\n
+
+[296] fd88b6619d
+O jogo será salvo antes de você\nver os Vídeos de Batalha.
+
+[297] 5bdc94f0e8
+Apagando e salvando muitos dados…\nNão desligue o console.
+
+[298] a39b36105b
+Salvando muitos dados…\nNão desligue o console.
+
+[299] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[300] afc5b15316
+Não há dados de ranking…\nToque na tela de baixo para continuar.
+
+[301] 7ab600cea8
+Quer enviar o seu Vídeo de Batalha?
+
+[310] 28e4e887bc largura=186
+20 ÚLTIMAS CAIXAS FAVORITAS
+
+[311] 756f61360c largura=186
+20 ÚLTIMAS CAIXAS LEGAIS
+
+[312] 748681ee8d largura=186
+20 ÚLTIMAS CAIXAS FOFAS
+
+[313] 9b92d64b41 largura=186
+20 ÚLTIMAS CAIXAS SUGERIDAS
+
+[314] 7a3c8d31ab largura=186
+20 ÚLTIMAS CAIXAS DIVERTIDAS
+
+[315] d736e08aaf largura=186
+20 ÚLTIMAS CAIXAS ESPECIAIS
+
+[316] 4ec0a13965 largura=76
+Estudante
+
+[317] 74ef1895cf largura=76
+Caça-insetos
+
+[318] a27ae9ed3e largura=76
+Treinador Ás
+
+[319] 955342183e largura=76
+Valentão
+
+[320] a055bddf86 largura=76
+Man. Ruínas
+
+[321] 5a22716a57 largura=76
+Faixa-preta
+
+[322] f038fb73ab largura=76
+Riquinho
+
+[323] 2ed527873c largura=76
+Paranormal
+
+[324] dca792755a largura=76
+Garota
+
+[325] d395636cf1 largura=76
+Lutadora
+
+[326] 61939b8678 largura=76
+Beldade
+
+[327] b89a4babaa largura=76
+Treinadora Ás
+
+[328] 71158795a4 largura=76
+Ídolo
+
+[329] 4baa8b4539 largura=76
+Socialite
+
+[330] 795b021516 largura=76
+Vaqueira
+
+[331] fc40dd4181 largura=76
+Dama
+
+[332] d6ec6ca787
+Goldver
+
+[333] 2e0f99a6c3
+Ignorar região

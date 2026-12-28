@@ -331,7 +331,10 @@ Pokédex estão conferidas no console.
 - [x] Menu de configurações do port (L + R + Y): `port/ajustes/plataforma/menu_pt.py`.
 - [ ] Botões do painel inferior do port (BOXES, SEARCH, WX) e páginas Y da batalha.
 - [x] Voltorb Flip (`msg_0039`) e Concurso de Insetos (`msg_0246`), em 27/12/2026.
-- [ ] Registro de Batalhas (`msg_0013`, `msg_0026`).
+- [x] Registro de Batalhas (`msg_0013`, `msg_0026`), em 28/12/2026: vídeos, buscas, rankings,
+      erros de conexão e as estatísticas do Registro da Fronteira.
+  - [ ] Ver em jogo: o menu inicial, a lista de locais de batalha e as estatísticas. Vários
+        botões e nomes de locais ficaram mais largos que os do inglês.
 - [ ] Condições, tipos e atributos com as abreviações do glossário.
 - [ ] Fala Fácil, com a ordem alfabética refeita.
 - [ ] Pokéwalker, GTS, Mystery Gift e Union Room.
@@ -612,6 +615,5 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir o que ainda aparece em inglês na campanha: Registro de
-   Batalhas (`msg_0013`, `msg_0026`), nomes de Selos e Acessórios, e as funções de
-   conexão, com as imagens delas.
+2. Traduzir o que ainda aparece em inglês na campanha: nomes de Selos e
+   Acessórios, e as funções de conexão, com as imagens delas.

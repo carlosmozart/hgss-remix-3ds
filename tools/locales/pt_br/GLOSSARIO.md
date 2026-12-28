@@ -365,6 +365,18 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
 - Datas na ordem dia, mês, ano (04 jul. 2026). No Cartão: SALDO, PONTOS, V e D.
 - Scratch-Off Card é Raspadinha; Photo Album é Álbum de Fotos.
 
+### Registro de Batalhas
+
+Escolhas do projeto; não achei nome oficial para as Copas.
+
+- Botões: VÍD. DE BATALHA, REG. FRONTEIRA (Registro da Fronteira), MEU VÍDEO, OUTROS VÍDEOS.
+- Copas: Padrão (Standard), Chique (Fancy), Mirim (Little), Leve (Light), Dupla (Double) e Outra
+  Copa. No Restrictions é “sem limites”; Cup Match, “com Copa”.
+- Location, no perfil e na busca, é Região; Facility é o local da batalha.
+- Categorias das Caixas: Favorita, Legal, Fofa, Sugerida, Divertida e Especial (Select).
+- Estatísticas sem “Nº de”: “Ovos chocados”. Dr. Footstep é Dr. Pegada; Spin Trade, Troca
+  Giratória; Spheres, Esferas; Underground, Subterrâneo.
+
 ### Menu do port (L + R + Y)
 
 - Abas: VISUAL, BATALHA, JOGO, SISTEMA e TESTES. Nomes e explicações em

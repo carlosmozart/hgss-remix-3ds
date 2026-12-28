@@ -1,0 +1,197 @@
+# Registro da Fronteira e outras estatísticas do Registro de Batalhas.
+#! nomes dialogo tela=21
+
+[0] 72fc5e9d0b largura=190
+Entradas no Hall da Fama
+
+[14] 506253d5eb largura=190
+Concursos disputados sem amigos
+
+[15] 95c12e0c96 largura=190
+Concursos disputados com amigos
+
+[16] b815d6a17d largura=190
+Concursos vencidos sem amigos
+
+[17] d71310da0d largura=190
+Concursos vencidos com amigos
+
+[23] f01f3ff5a8 largura=190
+Pokémon selvagens que fugiram
+
+[25] 0b8fc21dc4 largura=190
+Frutas plantadas
+
+[26] 3654976c7b largura=190
+Passos dados
+
+[27] 602d7528ad largura=190
+Batalhas com Pokémon selvagens
+
+[28] 4819826eb3 largura=190
+Batalhas com Treinadores (sem a\nSala União e a Fronteira)
+
+[29] a484f37118 largura=190
+Pokémon capturados
+
+[30] 39ac9b08cc largura=190
+Pokémon pescados
+
+[31] 3a0434190e largura=190
+Ovos chocados
+
+[32] b67016a11f largura=190
+Pokémon seus que evoluíram
+
+[33] 56759cfab3 largura=190
+Prêmios máximos nos caça-níqueis
+
+[34] 08df175d3a largura=190
+Desafios na Torre de Batalha
+
+[39] 6a03656d44 largura=190
+Trocas de Pokémon concluídas\nno GTS
+
+[40] 92a9ca4caf largura=190
+Batalhas vencidas pela Nintendo\nWi-Fi Connection
+
+[42] da84349280 largura=190
+Batalhas empatadas pela Nintendo\nWi-Fi Connection
+
+[43] 48b189501a largura=190
+Batalhas vencidas na Torre\nde Batalha
+
+[44] c320dc2eb8 largura=190
+Total gasto em compras
+
+[45] f1ad26a9f9 largura=190
+Pokémon deixados na\nCreche Pokémon
+
+[46] ab36176594 largura=190
+Pokémon derrotados
+
+[47] 599494baa2 largura=190
+Pokémon oferecidos no GTS
+
+[48] 266373fb54 largura=190
+Trocas de Pokémon com amigos no\nClube Wi-Fi
+
+[49] 6084a68484 largura=190
+Vezes que você assinou o Cartão\nde Treinador
+
+[50] 5351026e9a largura=190
+Pokémon extraídos de Fósseis
+
+[51] cfaa4b8411 largura=190
+Pegadas examinadas pelo Dr. Pegada
+
+[52] 7edb40838f largura=190
+Cartas enviadas
+
+[53] 915f5f5c61 largura=190
+Pokémon selvagens atraídos com\nMel Doce
+
+[54] fcda86e884 largura=190
+Conversas com alguém na\nPraça Wi-Fi
+
+[55] d99a5858ee largura=190
+Esferas enterradas\nno Subterrâneo
+
+[56] 055c57fd66 largura=190
+Vezes que você assistiu à TV
+
+[57] d7bc8f01f3 largura=190
+Apelidos dados a Pokémon
+
+[58] 87d84b6cb2 largura=190
+Bolas Presenteadas recebidas
+
+[59] 167b193192 largura=190
+Itens achados por Pokémon na\nPraça Amity
+
+[60] f56e981092 largura=190
+Poffins feitos sem ajuda
+
+[61] dd276a0645 largura=190
+Poffins feitos com amigos
+
+[62] c18747831e largura=190
+Fotos tiradas para os Dados\nde Moda
+
+[63] 27d3f187dc largura=190
+Pedras empurradas com a MO Força
+
+[64] 2b3e02579c largura=190
+Vezes que você atolou no pântano
+
+[65] 2990d31d1c largura=190
+Batalhas com o rival e os Líderes\nna Arena de Luta
+
+[66] d584ba6972 largura=190
+Locais desafiados na Fronteira\nde Batalha
+
+[67] e5d4e659c6 largura=190
+Encontros com os Cérebros\nda Fronteira
+
+[68] 1180fca692 largura=190
+Vitórias na Fábrica de Batalha
+
+[69] aaa020c64b largura=190
+Vitórias no Castelo de Batalha
+
+[70] caa89c9fb0 largura=190
+Vitórias no Palco de Batalha
+
+[71] 53732363af largura=190
+Vitórias no Arcade de Batalha
+
+[72] f3f30ceba5 largura=190
+Trocas de Pokémon na Fábrica\nde Batalha
+
+[73] bcb1423b52 largura=190
+Pontos do Castelo ganhos no\nCastelo de Batalha
+
+[74] 44eb21b9bf largura=190
+Vitórias sobre Pokémon de\nCategoria 10 no Palco de Batalha
+
+[75] ec5f3c94e2 largura=190
+PB ganhos na roleta do Arcade\nde Batalha
+
+[76] 599ff110c1 largura=190
+Total de PB ganhos
+
+[77] 529d71869d largura=190
+Total de PB gastos
+
+[78] cc5dec4ab7 largura=190
+Jogos disputados na Praça Wi-Fi
+
+[79] 5dd20d3e61 largura=190
+Ovos trocados na Troca Giratória
+
+[80] 23845beb65 largura=190
+Fragmentos de Estrela trocados na\nFundição Fuego
+
+[139] 8abf3ad8ea
+${STRVAR_1 59, 2, 0}
+
+[168] f570b76940
+{STRVAR_1 59, 2, 0} pt.
+
+[170] d5519adf3c
+{STRVAR_1 59, 2, 0} PB
+
+[171] d5519adf3c
+{STRVAR_1 59, 2, 0} PB
+
+[172] d5519adf3c
+{STRVAR_1 59, 2, 0} PB
+
+[176] d5519adf3c
+{STRVAR_1 59, 2, 0} PB
+
+[178] d5519adf3c
+{STRVAR_1 59, 2, 0} PB
+
+[179] d5519adf3c
+{STRVAR_1 59, 2, 0} PB

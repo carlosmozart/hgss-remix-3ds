@@ -1,0 +1,252 @@
+# Registro de Batalhas: Vídeos de Batalha, Dados de Caixa, Dados de Moda e rankings.
+#! nomes dialogo tela=142
+[0] ~88:VÍD. DE BATALHA
+[1] ~88:REG. FRONTEIRA
+[2] ~88:VOLTAR
+[3] ~88:SAIR
+[4] ~88:MEU VÍDEO
+[5] ~88:OUTROS VÍDEOS
+[6] ~88:APAGAR VÍDEOS
+[7] ~112:VÍDEO DE {V3, 0, 0}
+[8,41] ~36:VAZIO
+[9] ~{V53, 0, 0}
+[10] ~40:Batalha
+[11] ~Vídeo nº: {V51, 0, 0}-{V54, 1, 0}-{V54, 2, 0}
+[12] ~Vídeo nº: {V51, 0, 0}-{V54, 1, 0}-{V54, 2, 0} ☆
+[13] ~118:PERFIL DE {V3, 0, 0}
+[15] ~Nascimento: {STRVAR_34 16, 0, 0}
+[16] ~Região
+[17] ~Frase
+[21] ~Sem registro
+[22] ~{V36, 0, 0}
+[23] ~{V37, 0, 0}
+[24] ~{V28, 0, 0} {V28, 1, 0}
+[28] ~165:CAIXA FAVORITA DE {V3, 0, 0}
+[60] ~54:FAVORITA
+[310] ~186:20 ÚLTIMAS CAIXAS FAVORITAS
+[29] ~165:CAIXA LEGAL DE {V3, 0, 0}
+[61] ~54:LEGAL
+[311] ~186:20 ÚLTIMAS CAIXAS LEGAIS
+[30] ~165:CAIXA FOFA DE {V3, 0, 0}
+[62] ~54:FOFA
+[312] ~186:20 ÚLTIMAS CAIXAS FOFAS
+[31] ~165:CAIXA SUGERIDA DE {V3, 0, 0}
+[63] ~54:SUGERIDA
+[313] ~186:20 ÚLTIMAS CAIXAS SUGERIDAS
+[32] ~165:CAIXA DIVERTIDA DE {V3, 0, 0}
+[64] ~54:DIVERTIDA
+[314] ~186:20 ÚLTIMAS CAIXAS DIVERTIDAS
+[33] ~165:CAIXA ESPECIAL DE {V3, 0, 0}
+[65] ~54:ESPECIAL
+[315] ~186:20 ÚLTIMAS CAIXAS ESPECIAIS
+[34] ~Próximo//Pokémon
+[39] ~116:APAGAR MEU VÍDEO
+[40] ~116:APAGAR OUTROS VÍDEOS
+[48,108] ~116:BUSCAR POR BATALHA
+[49,109] ~116:BUSCAR POR POKéMON
+[50,110] ~116:BUSCAR POR REGIÃO
+[103] ~116:VER VÍDEOS
+[104] ~116:ENVIAR VÍDEO
+[105] ~116:30 MAIS NOVOS
+[106] ~116:BUSCAR
+[107] ~116:BUSCAR POR NÚMERO
+[111] ~116:OK!
+[51] ~116:ENVIAR FOTO
+[52] ~116:VER FOTOS
+[53] ~116:ENVIAR
+[58] ~116:ENVIAR CAIXA
+[59] ~116:VER CAIXAS
+[78] ~116:RANKING DA SEMANA
+[79] ~116:RANKING ANTERIOR
+[80] ~116:MUDAR RANKING
+[81] ~116:MUDAR EQUIPE
+[56] ~{V3, 0, 0}//{V28, 1, 0}
+[68] ~ABC
+[69] ~DEF
+[70] ~GHI
+[71] ~JKL
+[72] ~MNO
+[73] ~PQR
+[74] ~STU
+[75] ~VWX
+[76] ~YZ
+[82] ~124:Por classe
+[83] ~124:Por mês de nascimento
+[84] ~124:Por Pokémon favorito
+[85] ~{V3, 1, 0}: {V14, 0, 0}
+[86] ~{V3, 1, 0}: {STRVAR_34 16, 0, 0}
+[87] ~{V3, 1, 0}: {V0, 0, 0}
+[88] ~{V51, 0, 0}: {V14, 1, 0}
+[89] ~{V51, 0, 0}: {V51, 1, 0}
+[90] ~{V51, 0, 0}: {V0, 1, 0}
+[91] ~SEMANA PASSADA!
+[92] ~88:COLISEU
+[93] ~88:FRONT. BATALHA
+[94] ~36:SALVAR
+[95] ~VER VÍDEO//DE BATALHA
+[97] ~VÍDEOS DE BATALHA//EM DESTAQUE: COLISEU
+[98] ~VÍDEOS DE BATALHA//EM DESTAQUE: FRONTEIRA
+[99] ~:
+[100] ~180:Onde quer salvar o Vídeo//de Batalha de {V3, 0, 0}?
+[102] ~204:Quer apagar o Vídeo de//Batalha de {V3, 0, 0}?
+[112] Digite o número do vídeo.
+[113] Escolha o local da batalha.
+[114] Escolha o Pokémon.
+[115] Escolha o que você quer buscar.
+[116] Nada foi escolhido para a busca.
+[117] Carregando o Vídeo de Batalha...
+[118] Nenhum Vídeo de Batalha encontrado...
+[119] Enviando o Vídeo de Batalha...
+[124] Escolha o que você quer buscar.
+[128] Você não registrou a sua região.
+[129] Não há Vídeo de Batalha para enviar.
+[121] ~76:VER PERFIL
+[122] ~76:FECHAR PERFIL
+[123] ~132:30 VÍDEOS MAIS NOVOS
+[125] ~54:Indefinido
+[126] ~VÍDEOS DE BATALHA//ENCONTRADOS
+[127] Esse Vídeo de Batalha já foi enviado.//Toque na tela de baixo para continuar.
+[130] ~18:SIM
+[131] ~18:NÃO
+[132] ~130:Coliseu//Individual, sem limites
+[139] ~130:Coliseu//Dupla, sem limites
+[133] ~130:Coliseu//Individual, Copa Padrão
+[140] ~130:Coliseu//Dupla, Copa Padrão
+[134] ~130:Coliseu//Individual, Copa Chique
+[141] ~130:Coliseu//Dupla, Copa Chique
+[135] ~130:Coliseu//Individual, Copa Mirim
+[142] ~130:Coliseu//Dupla, Copa Mirim
+[136] ~130:Coliseu//Individual, Copa Leve
+[143] ~130:Coliseu//Dupla, Copa Leve
+[137] ~130:Coliseu//Individual, Copa Dupla
+[144] ~130:Coliseu//Dupla, Copa Dupla
+[138] ~130:Coliseu//Individual, Outra Copa
+[145] ~130:Coliseu//Dupla, Outra Copa
+[146] ~125:Coliseu//Múltipla
+[147] ~125:Torre de Batalha//Individual
+[148] ~125:Torre de Batalha//Dupla
+[149] ~125:Torre de Batalha//Múltipla
+[150] ~125:Fábrica de Batalha//Nível 50, Individual
+[153] ~125:Fábrica de Batalha//Nível Livre, Individual
+[151] ~125:Fábrica de Batalha//Nível 50, Dupla
+[154] ~125:Fábrica de Batalha//Nível Livre, Dupla
+[152] ~125:Fábrica de Batalha//Nível 50, Múltipla
+[155] ~125:Fábrica de Batalha//Nível Livre, Múltipla
+[156] ~125:Palco de Batalha//Individual
+[157] ~125:Palco de Batalha//Dupla
+[158] ~125:Palco de Batalha//Múltipla
+[159] ~125:Castelo de Batalha//Individual
+[160] ~125:Castelo de Batalha//Dupla
+[161] ~125:Castelo de Batalha//Múltipla
+[162] ~125:Arcade de Batalha//Individual
+[163] ~125:Arcade de Batalha//Dupla
+[164] ~125:Arcade de Batalha//Múltipla
+[165] ~125:Coliseu//Individual, sem limites
+[166] ~125:Coliseu//Individual, com Copa
+[167] ~125:Coliseu//Dupla, sem limites
+[168] ~125:Coliseu//Dupla, com Copa
+[169] ~~1: Coliseu//^^^^Individual, sem limites
+[170] ~~2: Coliseu//^^^^Individual, com Copa
+[171] ~~3: Coliseu//^^^^Dupla, sem limites
+[172] ~~4: Coliseu//^^^^Dupla, com Copa
+[173] ~~5: Coliseu//^^^^Múltipla
+[174] ~~6: Torre de Batalha//^^^^Individual
+[175] ~~7: Torre de Batalha//^^^^Dupla
+[176] ~~8: Torre de Batalha//^^^^Múltipla
+[177] ~~9: Fábrica de Batalha//^^^^Nível 50, Individual
+[178] ~~10: Fábrica de Batalha//^^^^^^Nível 50, Dupla
+[179] ~~11: Fábrica de Batalha//^^^^^^Nível 50, Múltipla
+[180] ~~12: Fábrica de Batalha//^^^^^^Nível Livre, Individual
+[181] ~~13: Fábrica de Batalha//^^^^^^Nível Livre, Dupla
+[182] ~~14: Fábrica de Batalha//^^^^^^Nível Livre, Múltipla
+[183] ~~15: Palco de Batalha//^^^^^^Individual
+[184] ~~16: Palco de Batalha//^^^^^^Dupla
+[185] ~~17: Palco de Batalha//^^^^^^Múltipla
+[186] ~~18: Castelo de Batalha//^^^^^^Individual
+[187] ~~19: Castelo de Batalha//^^^^^^Dupla
+[188] ~~20: Castelo de Batalha//^^^^^^Múltipla
+[189] ~~21: Arcade de Batalha//^^^^^^Individual
+[190] ~~22: Arcade de Batalha//^^^^^^Dupla
+[191] ~~23: Arcade de Batalha//^^^^^^Múltipla
+[192] ~TOQUE AQUI!
+[193] Quer se desconectar da//Nintendo Wi-Fi Connection?
+[195,201,205,212,216,219,225,233,237] Erro de autenticação. Espere um pouco//antes de se conectar de novo.
+[196,206,226] Esses dados já estão registrados.//Toque na tela de baixo para continuar.
+[197] Parece haver um problema com os//Dados de Moda.
+[198,208,222,228] Parece haver um problema com os//dados do perfil.
+[202] Parece haver um problema com o//Pokémon escolhido.
+[207] Parece haver um problema com os//Dados de Caixa.
+[209,213] Parece haver um problema com a//sua equipe.
+[221] Parece haver um problema com o//seu registro do ranking.
+[227] Parece haver um problema com o//Vídeo de Batalha.
+[230] Parece haver um problema com os//seus Pokémon. Nada foi enviado.
+[231] Parece haver um problema com os//Pokémon de alguém. Nada foi enviado.
+[234] Parece haver um problema com a//busca escolhida.
+[199,203,210,214,217,223,229,235,239] Ocorreu um erro.//Toque na tela de baixo para continuar.
+[220] Não foi possível receber o ranking.//Toque na tela de baixo para continuar.
+[238] Nenhum Vídeo de Batalha encontrado...//Toque na tela de baixo para continuar.
+[245] Ocorreu um erro.//Código de erro: 10601
+[246] Ocorreu um erro.//Código de erro: 10602
+[247] Ocorreu um erro.//Código de erro: 10603
+[248] Ocorreu um erro.//Código de erro: 10604
+[249] Não foi possível conectar.//Código de erro: 10605
+[250] Ocorreu um erro.//Código de erro: 10606
+[251] Não foi possível conectar.//Código de erro: 10607
+[252] Ocorreu um erro.//Código de erro: 10608
+[253] Ocorreu um erro.//Código de erro: 10609
+[254] Não houve resposta.//Código de erro: 10610
+[255] Não houve resposta.//Código de erro: 10611
+[256] Não houve resposta.//Código de erro: 10612
+[257] A comunicação foi interrompida.//Código de erro: 10613
+[258] Não foi possível conectar.//Código de erro: 10614
+[266] A conexão com o servidor caiu.//Toque na tela de baixo para continuar.
+[269] Não há nada salvo.//Toque na tela de baixo para continuar.
+[270] Escolha uma Caixa.
+[271] Não dá para enviar uma Caixa vazia.
+[272] Para onde você quer enviar?
+[273] Só dá para enviar uma Caixa por vez.
+[274] Essa Caixa já foi enviada.
+[275] Qual categoria você quer ver?
+[276] Não foi possível apagar os dados...
+[279] Recebendo o ranking...
+[280] Enviando os dados salvos...
+[283] Quer mesmo apagar estes dados?
+[286] Enviando os seus Dados de Moda...
+[287] Recebendo Dados de Moda...
+[288] Enviando os seus Dados de Caixa...
+[289] Recebendo Dados de Caixa...
+[292] Recebendo Vídeos de Batalha...
+[301] Quer enviar o seu Vídeo de Batalha?
+[277] Esse Vídeo de Batalha já está salvo.//Toque na tela de baixo para continuar.
+[278,299] Salvando...//Não desligue o console.
+[281] Os dados foram salvos.//Toque na tela de baixo para continuar.
+[282] Quer apagar o Vídeo de Batalha//de {V3, 0, 0}?
+[284] Apagando os dados...//Salvando... Não desligue o console.
+[285] Os dados foram apagados.//Toque na tela de baixo para continuar.
+[290] Não há dados salvos para enviar.//Tire uma foto no Túnel Goldenrod.
+[291] Esses dados já foram enviados.//Toque na tela de baixo para continuar.
+[293] Nenhum dado encontrado...//Toque na tela de baixo para continuar.
+[294] Nenhuma Caixa encontrada...//Toque na tela de baixo para continuar.
+[295] ~216:O seu Vídeo de Batalha foi enviado.//Vídeo nº: {V51, 0, 0}-{V54, 1, 0}-{V54, 2, 0}
+[296] O jogo será salvo antes de você//ver os Vídeos de Batalha.
+[297] Apagando e salvando muitos dados...//Não desligue o console.
+[298] Salvando muitos dados...//Não desligue o console.
+[300] Não há dados de ranking...//Toque na tela de baixo para continuar.
+[316] ~76:Estudante
+[317] ~76:Caça-insetos
+[318] ~76:Treinador Ás
+[319] ~76:Valentão
+[320] ~76:Man. Ruínas
+[321] ~76:Faixa-preta
+[322] ~76:Riquinho
+[323] ~76:Paranormal
+[324] ~76:Garota
+[325] ~76:Lutadora
+[326] ~76:Beldade
+[327] ~76:Treinadora Ás
+[328] ~76:Ídolo
+[329] ~76:Socialite
+[330] ~76:Vaqueira
+[331] ~76:Dama
+[332] ~Goldver
+[333] ~Ignorar região

@@ -15,6 +15,7 @@ entradas novas são acrescentadas e as que já estão em msg/0040.txt não mudam
     |                          espera o botão e limpa a caixa
     //                         quebra de linha forçada
     ~Linha um//Linha dois      tela ou botão: só as quebras que você puser
+    ~~1: Um//^^^dois           ~~ se a tela começa com número; ^ é um espaço que não some
     ~218:texto corrido          tela com quebra automática nessa largura
     =3 menino>menina ; o>a     copia o texto 3 com trocas
     {P} {R}                    nome do jogador e do rival
@@ -73,8 +74,8 @@ def montar_texto(texto: str, sim_nao: bool = False, corrido: int = 0) -> str:
         return '\\n'.join(x for parte in texto[largura.end():].split('//')
                          for x in (quebrar(parte.strip(), int(largura[1])) if parte.strip() else ['']))
     if texto[0] == '~':
-        return '\\r'.join('\\n'.join(linha.strip() for linha in pagina.split('//'))
-                         for pagina in texto[1:].split('|'))
+        return '\\r'.join('\\n'.join(linha.strip().replace('^', ' ') for linha in pagina.split('//'))
+                         for pagina in texto.lstrip('~').split('|'))
     if corrido:
         return '\\n'.join(x for parte in texto.split('//') for x in quebrar(parte.strip(), corrido))
     paginas = []

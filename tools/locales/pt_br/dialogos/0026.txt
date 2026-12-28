@@ -1,0 +1,62 @@
+# Registro da Fronteira e outras estatísticas do Registro de Batalhas.
+#! nomes dialogo tela=21
+[0] ~190:Entradas no Hall da Fama
+[14] ~190:Concursos disputados sem amigos
+[15] ~190:Concursos disputados com amigos
+[16] ~190:Concursos vencidos sem amigos
+[17] ~190:Concursos vencidos com amigos
+[23] ~190:Pokémon selvagens que fugiram
+[25] ~190:Frutas plantadas
+[26] ~190:Passos dados
+[27] ~190:Batalhas com Pokémon selvagens
+[28] ~190:Batalhas com Treinadores (sem a Sala União e a Fronteira)
+[29] ~190:Pokémon capturados
+[30] ~190:Pokémon pescados
+[31] ~190:Ovos chocados
+[32] ~190:Pokémon seus que evoluíram
+[33] ~190:Prêmios máximos nos caça-níqueis
+[34] ~190:Desafios na Torre de Batalha
+[39] ~190:Trocas de Pokémon concluídas no GTS
+[40] ~190:Batalhas vencidas pela Nintendo Wi-Fi Connection
+[42] ~190:Batalhas empatadas pela Nintendo Wi-Fi Connection
+[43] ~190:Batalhas vencidas na Torre de Batalha
+[44] ~190:Total gasto em compras
+[45] ~190:Pokémon deixados na Creche Pokémon
+[46] ~190:Pokémon derrotados
+[47] ~190:Pokémon oferecidos no GTS
+[48] ~190:Trocas de Pokémon com amigos no Clube Wi-Fi
+[49] ~190:Vezes que você assinou o Cartão de Treinador
+[50] ~190:Pokémon extraídos de Fósseis
+[51] ~190:Pegadas examinadas pelo Dr. Pegada
+[52] ~190:Cartas enviadas
+[53] ~190:Pokémon selvagens atraídos com Mel Doce
+[54] ~190:Conversas com alguém na Praça Wi-Fi
+[55] ~190:Esferas enterradas no Subterrâneo
+[56] ~190:Vezes que você assistiu à TV
+[57] ~190:Apelidos dados a Pokémon
+[58] ~190:Bolas Presenteadas recebidas
+[59] ~190:Itens achados por Pokémon na Praça Amity
+[60] ~190:Poffins feitos sem ajuda
+[61] ~190:Poffins feitos com amigos
+[62] ~190:Fotos tiradas para os Dados de Moda
+[63] ~190:Pedras empurradas com a MO Força
+[64] ~190:Vezes que você atolou no pântano
+[65] ~190:Batalhas com o rival e os Líderes na Arena de Luta
+[66] ~190:Locais desafiados na Fronteira de Batalha
+[67] ~190:Encontros com os Cérebros da Fronteira
+[68] ~190:Vitórias na Fábrica de Batalha
+[69] ~190:Vitórias no Castelo de Batalha
+[70] ~190:Vitórias no Palco de Batalha
+[71] ~190:Vitórias no Arcade de Batalha
+[72] ~190:Trocas de Pokémon na Fábrica de Batalha
+[73] ~190:Pontos do Castelo ganhos no Castelo de Batalha
+[74] ~190:Vitórias sobre Pokémon de Categoria 10 no Palco de Batalha
+[75] ~190:PB ganhos na roleta do Arcade de Batalha
+[76] ~190:Total de PB ganhos
+[77] ~190:Total de PB gastos
+[78] ~190:Jogos disputados na Praça Wi-Fi
+[79] ~190:Ovos trocados na Troca Giratória
+[80] ~190:Fragmentos de Estrela trocados na Fundição Fuego
+[139] ~${V59, 2, 0}
+[168] ~{V59, 2, 0} pt.
+[170,171,172,176,178,179] ~{V59, 2, 0} PB
