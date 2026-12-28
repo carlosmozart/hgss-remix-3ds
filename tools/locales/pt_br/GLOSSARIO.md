@@ -459,3 +459,5 @@ Os textos ficam em `port/ajustes/plataforma/painel_pt.py`, com a largura de cada
 - DexNav: Search é busca, Chain é sequência, Brilliant é brilhante e Egg move é golpe de Ovo.
   Shiny continua shiny, para não confundir com brilhante.
 - O nível é “Nv.” e HP é PS. O `log.txt` continua em inglês.
+- Páginas Y da batalha: DADOS, CAPTURA, BUSCA, DANO, INIMIGO, EQUIPE. Efetividade: Sem efeito,
+  Resiste x1/2 e x1/4, Eficaz x2 e x4. O tipo TERRESTRE é TERREST., porque a placa tem 44 px.

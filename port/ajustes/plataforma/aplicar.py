@@ -203,13 +203,14 @@ troca(w, 'WL_MOVE(0x1, 0, 192, 0, 16, -32), WL_FILL(0x1, 0, 192, -16, 48, 16), W
       'WL_MOVE(0x1, 0, 256, 0, 16, -32), WL_FILL(0x1, 0, 256, -16, 16, 16), WL_FILL(0x1, 0, 256, 240, 272, 239), WL_MOVE(0x1, 0, 256, 240, 256, 32),')
 
 # --- painel da tela de baixo em portugues (painel_pt.py); por ultimo, porque as trocas acima procuram o ingles
-golpes = {}
+golpes, habilidades, naturezas = {}, {}, {}
 ferramentas = aqui.parents[2] / 'tools'
 if (ferramentas / 'localize_portuguese.py').exists():
     sys.path.insert(0, str(ferramentas))
     import localize_portuguese
-    golpes = {i: t[2] for i, t in localize_portuguese.ler_catalogo(localize_portuguese.CATALOGOS / '0750.txt')[1].items()}
-painel_pt.aplicar(troca, carrega, textos, golpes)
+    golpes, habilidades, naturezas = ({i: t[2] for i, t in localize_portuguese.ler_catalogo(localize_portuguese.CATALOGOS / n)[1].items()}
+                                      for n in ('0750.txt', '0720.txt', '0034.txt'))
+painel_pt.aplicar(troca, carrega, textos, golpes, habilidades, naturezas)
 
 for nome, texto in textos.items():
     destino = port / rel / nome

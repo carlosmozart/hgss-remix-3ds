@@ -1,4 +1,5 @@
-"""Remix: painel da tela de baixo (mapa, telefone, radio, equipe, bolsa, ovos, DexNav, clima) em portugues. Usado por aplicar.py.
+"""Remix: painel da tela de baixo (mapa, telefone, radio, equipe, bolsa, ovos, DexNav, clima) e as paginas Y da batalha
+(dados, captura, dano, busca) em portugues. Usado por aplicar.py.
 
     python3 painel_pt.py [PASTA_DO_PORT]    # confere larguras e codigos; com a pasta, confere tambem se cada texto existe la
 
@@ -108,6 +109,39 @@ TEXTOS = {
         ('NO RADIO CARD YET', 'Ainda sem Cartão de Rádio', 0), ('NO POKEGEAR YET', 'Ainda sem Pokégear', 0), ('NO MAP SPOT', 'Sem lugar no mapa', 0),
         ('READY', 'Pronto', 0), ('CANNOT FLY HERE', 'Não dá para Voar aqui', 0), ('NEED STORM BADGE', 'Precisa da Insígnia da Tempestade', 0),
         ('NO POKEMON FOR FLY', 'Nenhum Pokémon sabe Voar', 0), ('TAKE A STEP FIRST', 'Dê um passo primeiro', 0), ('NO RUNNING SHOES YET', 'Ainda sem Tênis de Corrida', 0),
+        ('SHINY POKEMON!', 'Um Pokémon shiny!', 0),
+        # aviso de efetividade no menu de golpes; em maiusculas, a fonte 3x5 de reserva, que so tem ASCII
+        ('No effect', 'Sem efeito', 90), ('Resist x1/4', 'Resiste x1/4', 90), ('Resist x1/2', 'Resiste x1/2', 90), ('Super x2', 'Eficaz x2', 90), ('Super x4', 'Eficaz x4', 90),
+        ('NO EFFECT', 'SEM EFEITO', 0), ('RESIST X1/4', 'RESISTE X1/4', 0), ('RESIST X1/2', 'RESISTE X1/2', 0), ('SUPER X2', 'EFICAZ X2', 0), ('SUPER X4', 'EFICAZ X4', 0),
+    ],
+    'hunt.c': [('SHINY POKEMON!', 'Um Pokémon shiny!', 0)],
+    'ss3ds_catchui.h': [
+        ('INFO', 'DADOS', 55), ('CATCH', 'CAPTURA', 55), ('HUNT', 'BUSCA', 55), ('DAMAGE', 'DANO', 55), ('FOE', 'INIMIGO', 55), ('PARTY', 'EQUIPE', 55),
+        ('FIGHT', 'LUTADOR', 42), ('FLYING', 'VOADOR', 42), ('POISON', 'VENENOSO', 42), ('GROUND', 'TERREST.', 42), ('ROCK', 'PEDRA', 42), ('BUG', 'INSETO', 42),
+        ('GHOST', 'FANTASMA', 42), ('STEEL', 'AÇO', 42), ('FIRE', 'FOGO', 42), ('WATER', 'ÁGUA', 42), ('GRASS', 'PLANTA', 42), ('ELECTRIC', 'ELÉTRICO', 42),
+        ('PSYCHIC', 'PSÍQUICO', 42), ('ICE', 'GELO', 42), ('DRAGON', 'DRAGÃO', 42), ('DARK', 'SOMBRIO', 42),
+        ('Outstanding', 'Extraordinário', 130), ('Relatively superior', 'Relativamente superior', 130), ('Above average', 'Acima da média', 130), ('Decent', 'Razoável', 130),
+        ('Asleep', 'Dormindo', 52), ('Frozen', 'Congelado', 52), ('Paralyzed', 'Paralisado', 52), ('Burned', 'Queimado', 52), ('Poisoned', 'Envenenado', 52), ('Healthy', 'Saudável', 52),
+        ('CAUGHT', 'CAPTURADO', 48), ('NEW', 'NOVO', 48), ('Catch rate %d', 'Taxa de captura %d', 140),
+        ('Very easy', 'Muito fácil', 80), ('Easy', 'Fácil', 80), ('Medium', 'Média', 80), ('Hard', 'Difícil', 80), ('Very hard', 'Muito difícil', 80),
+        ('Lv%d  %s', 'Nv. %d  %s', 0), ('Lv%d', 'Nv. %d', 0), ('HP', 'PS', 18), ('WILD %s', '%s SELVAGEM', 0), ('Ability', 'Habilidade', 50),
+        ('Pokerus %s', 'Pokérus: %s', 0), ('yes', 'sim', 0), ('cured', 'curado', 0), ('no', 'não', 0),
+        ('Individual values', 'Valores individuais', 120), ('Met %d times', 'Visto %d vezes', 100),
+        ('Attack', 'Ataque', 54), ('Defense', 'Defesa', 54), ('Sp. Atk', 'Atq. Esp.', 54), ('Sp. Def', 'Def. Esp.', 54), ('Speed', 'Velocidade', 54),
+        ('Chance per throw, this turn', 'Chance por arremesso neste turno', 232),
+        ('Poke Ball', 'Poké Bola', 80), ('Great Ball', 'Grande Bola', 80), ('Ultra Ball', 'Ultra Bola', 80), ('Quick Ball', 'Bola Rápida', 80),
+        ('Timer Ball', 'Bola Tempo', 80), ('Nest Ball', 'Bola de Ninho', 80), ('Dusk Ball', 'Bola Penumbra', 80), ('Net Ball', 'Bola Tela', 80),
+        ("TRAINER'S %s", '%s INIMIGO', 0), ('Holds an item', 'Tem um item', 65), ('FOE PARTY', 'EQUIPE INIMIGA', 190), ('OUT', 'ATIVO', 28), ('FNT', 'DES', 34),
+        ('No effect', 'Sem efeito', 90), ('Resist x1/4', 'Resiste x1/4', 90), ('Resist x1/2', 'Resiste x1/2', 90), ('Super x2', 'Eficaz x2', 90), ('Super x4', 'Eficaz x4', 90),
+        ('YOUR MOVES VS %s', 'SEUS GOLPES EM %s', 0), ('Speed  you %d   foe %d', 'Veloc.: você %d, inimigo %d', 138),
+        ('Rough: no crits, items, abilities, weather', 'Não conta crítico, item, Habilidade e clima', 232),
+        ('You move first', 'Você age antes', 78), ('Foe moves first', 'Ele age antes', 78), ('Speed tie', 'Empate', 78),
+        ('Status move', 'Golpe de status', 180), ('Damage varies', 'O dano varia', 180), ('KO!', 'KO!', 26), ('may KO', 'KO?', 26),
+        ('HUNT: %s', 'BUSCA: %s', 0), ('Encounters', 'Encontros', 78), ('Since shiny', 'Desde o shiny', 78), ('Soft resets', 'Reinícios', 78), ('Shinies', 'Shinies', 78),
+        ('Odds 1 in %d per wild encounter', 'Chance de 1 em %d por encontro', 232), ('Chance of a shiny by now', 'Chance de já ter aparecido', 190),
+        ('Last shiny came after %d encounters', 'O último shiny levou %d encontros', 232), ('50%% by %d, 90%% by %d encounters', '50%% até %d, 90%% até %d encontros', 232),
+        ('Time %dh %02dm   Started %04d-%02d-%02d', 'Tempo %dh %02dm   Início %02d/%02d/%04d', 232), ('Time %dh %02dm', 'Tempo %dh %02dm', 232),
+        ('Shiny wild cheat is on.', 'O truque de shiny está ligado.', 232),
     ],
 }
 
@@ -155,8 +189,8 @@ def traduzir(nome, texto):
     return ''.join(saida) + texto[fim:]
 
 
-def aplicar(troca, carrega, textos, golpes):
-    """troca(arquivo, velho, novo), carrega(arquivo) e textos: os de aplicar.py. golpes: numero -> nome em portugues."""
+def aplicar(troca, carrega, textos, golpes, habilidades, naturezas):
+    """troca(arquivo, velho, novo), carrega(arquivo) e textos: os de aplicar.py. golpes, habilidades e naturezas: numero -> nome em portugues."""
     r, m, x, n, d = 'render3ds.cpp', 'ss3ds_pgmap.h', 'ss3ds_pgextra.h', 'ss3ds_blnative.h', 'ss3ds_dexnav.h'
     lista = lambda v: ','.join('"%s"' % em_c(t) for t in v)
     troca(r, 'kBl[kBlButtonCount]={"POKEDEX","POKEMON","BAG","POKEGEAR","TRAINER","SAVE","OPTIONS","MAP","ITEM 1","RUN","ITEM 2"}', 'kBl[kBlButtonCount]={%s}' % lista(COLUNA))
@@ -182,18 +216,30 @@ def aplicar(troca, carrega, textos, golpes):
     troca(m, '    "SEAFOAM", "DIGLETT", ', '    %s, /* remix */\n    "SEAFOAM", "DIGLETT", ' % lista(KANTO))
     troca(m, '  if (!strncmp(u, "ROUTE ", 6)) { const int r = atoi(u + 6);', '  const int rota = !strncmp(u, "ROTA ", 5) ? 5 : !strncmp(u, "ROUTE ", 6) ? 6 : 0; /* remix */\n  if (rota) { const int r = atoi(u + rota);')
     troca(m, 'return pgIsKanto(i) && strncmp(P3DS_PgName[i], "Route", 5)', 'return pgIsKanto(i) && strncmp(P3DS_PgName[i], "Rota", 4) && strncmp(P3DS_PgName[i], "Route", 5)')
+    #   paginas Y da batalha: "Habilidade" e "ATIVO" sao mais largos, e a data e dia/mes/ano
+    c = 'ss3ds_catchui.h'
+    troca(c, 'T.draw(b, 60, 68, w.ability', 'T.draw(b, 64, 68, w.ability')
+    troca(c, 'T.draw(b, 60, 68, o.ability', 'T.draw(b, 64, 68, o.ability')
+    troca(c, 'pill(T, b, 112, y0 + 5, 138, y0 + 17', 'pill(T, b, 104, y0 + 5, 138, y0 + 17')
+    troca(c, 'h.start / 10000, h.start / 100 % 100, h.start % 100)', 'h.start % 100, h.start / 100 % 100, h.start / 10000)')
+    ingles = '"Hardy","Lonely","Brave","Adamant","Naughty","Bold","Docile","Relaxed","Impish","Lax","Timid","Hasty","Serious","Jolly","Naive","Modest","Mild","Quiet","Bashful","Rash","Calm","Gentle","Sassy","Careful","Quirky"'
+    if naturezas:
+        troca(r, 'nat[25]={%s}' % ingles, 'nat[25]={%s}' % lista(naturezas[i] for i in range(25)))
     for nome in TEXTOS:
         carrega(nome)
         textos[nome] = traduzir(nome, textos[nome])
     troca(x, 'kPxTabShort[kPxMaxTab] = { "MAPA", "TEL", "FM", "PKM", "BOLSA", "OVO" }', 'kPxTabShort[kPxMaxTab] = { %s }' % lista(ABAS_CURTAS))
-    #   nomes dos golpes: os mesmos do jogo (0750), sem outra tabela
-    if golpes:
-        g = 'p3ds_movenames.h'
+    #   nomes dos golpes (0750) e das Habilidades (0720): os mesmos do jogo, sem outra tabela
+    for g, tabela in (('p3ds_movenames.h', golpes), ('p3ds_abilnames.h', habilidades)):
+        if not tabela:
+            continue
         carrega(g)
         ini = textos[g].index('={') + 2
-        nomes = re.findall(r'"((?:[^"\\]|\\.)*)"', textos[g][ini:])
-        novos = [em_c(golpes[i]) if i and i in golpes else t for i, t in enumerate(nomes)]
-        textos[g] = textos[g][:ini] + ','.join('"%s"' % t for t in novos) + '};\n'
+        fim = textos[g].index('}', ini)  # o arquivo das Habilidades tem outra tabela depois: a das especies
+        nomes = re.findall(r'"((?:[^"\\]|\\.)*)"', textos[g][ini:fim])
+        if max(tabela) >= len(nomes):
+            raise SystemExit(f'painel: {g}: tabela menor que a do jogo')
+        textos[g] = textos[g][:ini] + ','.join('"%s"' % (em_c(tabela[n]) if n and n in tabela else t) for n, t in enumerate(nomes)) + textos[g][fim:]
 
 
 def larg_coluna(t):
@@ -214,7 +260,7 @@ def conferir(pasta=None):
         if len({en for en, _, _ in lista}) != len(lista):
             erros.append(f'{nome}: texto repetido')
         for en, pt, limite in lista:
-            if codigos(en) != codigos(pt):
+            if codigos(en) != codigos(pt) and 'Started' not in en:  # a data muda de ordem em aplicar()
                 erros.append(f'{nome}: codigos diferentes: {en!r} -> {pt!r}')
             if any(ord(c) > 255 for c in pt):
                 erros.append(f'{nome}: letra fora da fonte: {pt!r}')

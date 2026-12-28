@@ -334,7 +334,7 @@ Pokédex estão conferidas no console.
 - [x] Pokéathlon, Safári e Fronteira de Batalha.
 - [x] Menu de configurações do port (L + R + Y): `port/ajustes/plataforma/menu_pt.py`.
 - [x] Painel inferior do port: `port/ajustes/plataforma/painel_pt.py` (ver a Fase 7).
-- [ ] Páginas Y da batalha.
+- [x] Páginas Y da batalha e aviso de efetividade: também no `painel_pt.py`.
 - [x] Voltorb Flip (`msg_0039`) e Concurso de Insetos (`msg_0246`), em 27/12/2026.
 - [x] Registro de Batalhas (`msg_0013`, `msg_0026`), em 28/12/2026: vídeos, buscas, rankings,
       erros de conexão e as estatísticas do Registro da Fronteira.
@@ -444,7 +444,10 @@ Estes textos estão no código do port, não na ROM.
   - [ ] Compilar com o `painel_pt.py` e o ajuste `9592`.
   - [ ] Ver no jogo: a coluna de botões, as abas, uma busca no DexNav, o rádio, a Creche
         e, em Kanto, se as áreas continuam escondidas até a primeira visita.
-- [ ] Dados de batalha, captura e dano.
+- [x] Dados de batalha, captura, dano e busca (Y na batalha) e aviso de efetividade no
+      menu de golpes. Habilidades e naturezas vêm dos catálogos `0720` e `0034`.
+  - [ ] Compilar e ver no jogo: as páginas contra um selvagem e contra um treinador.
+  - [ ] Página de busca fora da batalha (ZR, `ss3ds_huntui.h`).
 - [x] Mapa de encontros e DexNav (`painel_pt.py`).
 - [ ] Conquistas, fitas, tarefas diárias e festivais.
 - [ ] Tela de abertura, avisos e mensagens de erro.
