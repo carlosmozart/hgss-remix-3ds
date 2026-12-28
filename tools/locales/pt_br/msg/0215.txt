@@ -1,0 +1,23 @@
+# Tela de enfeitar Pokémon com Acessórios.
+#! nomes dialogo tela=200
+
+[0] cdb74cd999 largura=42
+PRONTO!
+
+[1] 7d1e0b3aea
+O seu Pokémon está enfeitado?
+
+[2] a4391b86b5
+Quer salvar este visual?
+
+[3] b5dc093602
+Não há mais espaço.
+
+[45] 023d4a1452
+{STRVAR_1 28, 0, 0}
+
+[46] 8c54252fe3
+Em comunicação. Aguarde…
+
+[47] f82f0b9104
+Os seus Acessórios aparecem do lado\nesquerdo da tela de baixo.\rToque em um Acessório, arraste até\no seu Pokémon, à direita, e ponha no\flugar que quiser.\rDá para pôr dez Acessórios.\nUse os botões de seta para procurar os\fque combinam.\rTroque o Cenário com o botão quadrado\nno centro, à direita.\rTudo certo? Vamos enfeitar!
