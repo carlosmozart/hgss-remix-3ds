@@ -506,20 +506,20 @@ A lista, com o efeito e a chave de cada função, está em
 
 ### Novas, do remix
 
-- [ ] Exp. Share da Geração 6, depois de obter o item.
+- [x] Exp. Share da Geração 6, depois de obter o item. Falta testar no console.
 - [ ] Pokémon de evento entregues por um NPC depois da Liga.
-- [ ] RELEMBRAR no menu do Pokémon, como no emerald3ds.
-- [ ] As 14 funções aprovadas do emerald3ds, em
-      [MUDANCAS.md](MUDANCAS.md#vindas-do-emerald3ds). Começar pelas de esforço
-      pequeno.
-- [ ] As 9 funções aprovadas dos jogos atuais (5 prontas; faltam testes no console), em
+- [x] RELEMBRAR no menu do Pokémon, como no emerald3ds. Falta testar no console.
+- [x] As 14 funções aprovadas do emerald3ds, em
+      [MUDANCAS.md](MUDANCAS.md#vindas-do-emerald3ds). Falta testar no console.
+- [x] As 9 funções aprovadas dos jogos atuais (faltam testes no console), em
       [MUDANCAS.md](MUDANCAS.md#dos-jogos-atuais).
 
 - [x] Novas equipes dos líderes e da Elite Four, como opção, em [CHEFES.md](CHEFES.md)
       (ajuste `9570`). Falta testar no console.
-- [ ] Encontros selvagens otimizados, em
-      [BALANCEAMENTO.md](BALANCEAMENTO.md).
-- [ ] Escolher entre as 14 ideias das hackroms Recharged, em
+- [x] Encontros selvagens otimizados, em
+      [BALANCEAMENTO.md](BALANCEAMENTO.md). Falta testar no console.
+- [ ] Selos de tipo da Pokédex, ainda em inglês (“PSYCHC”).
+- [x] Escolher entre as 14 ideias das hackroms Recharged (7 aprovadas e programadas), em
       [MUDANCAS.md](MUDANCAS.md#das-hackroms-recharged).
 
 **Pronto quando:** cada função aprovada tem chave, descrição em português, teste

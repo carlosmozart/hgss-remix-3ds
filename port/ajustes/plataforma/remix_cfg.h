@@ -20,7 +20,7 @@ static const RemixCfgRow kRemixStart[] = {
        redesenhada a toa (~27 ms). A comparacao completa das entradas (BottomSame) ja decide quando redesenhar. */
     { "bottom_vramgen", 0 },
     /* ligadas */
-    { "repel_prompt", 1 }, { "battery_warn", 1 }, { "premier_10", 1 }, { "everstone_sure", 1 }, { "center_fast", 1 }, { "bug_fixes", 1 },
+    { "repel_prompt", 1 }, { "battery_warn", 1 }, { "premier_10", 1 }, { "everstone_sure", 1 }, { "center_fast", 1 }, { "bug_fixes", 1 }, { "party_heal", 1 }, { "use_many", 1 }, { "last_ball", 1 },
     { "wide_layouts", 1 }, { "wide_battle", 1 }, { "wide_boxes", 1 }, { "wide_menu_screens", 1 }, { "wide_menus", 1 }, { "wide_pokedex", 1 }, { "wide_pc", 1 },
     /* opcoes */
     { "friend_anytime", 0 }, { "forget_hms", 0 }, { "walker_shiny", 0 }, { "vitamin_max", 0 }, { "destiny_knot", 0 },
@@ -30,6 +30,10 @@ static const RemixCfgRow kRemixStart[] = {
     { "fast_text", 0 }, { "bottom_menu", 0 }, { "ambient_weather", 0 }, { "seasonal_trees", 0 }, { "steady_music", 0 }, { "mobile_pc", 0 },
     { "text_hold_b", 0 }, { "zl_run", 0 }, { "reset_skip_intro", 0 }, { "ribbon_check", 0 }, { "breed_tab", 0 }, { "audio_even", 0 },
     { "battle_area", 0 }, { "battle_boxes", 0 }, { "slot2", 0 },
+    { "exp_mult", 0 }, { "exp_share6", 0 }, { "catch_exp", 0 }, { "level_cap", 0 }, { "hp_type", 0 }, { "pickup_note", 0 },
+    { "no_field_poison", 0 }, { "no_idle_calls", 0 }, { "release_item", 0 },
+    { "relearn", 0 }, { "party_rename", 0 }, { "swap_items", 0 }, { "battle_field", 0 },
+    { "bag_sort", 0 }, { "more_reg", 0 }, { "daycare_pc", 0 }, { "berry_time", 0 }, { "daily_leaders", 0 }, { "dex_items", 0 }, { "dex_bonus", 0 }, { "shiny_icon", 0 }, { "catch_swap", 0 }, { "speaker_name", 0 },
     /* imagem e medicao */
     { "weather_fx", 0 }, { "long_showers", 0 }, { "fps_counter", 0 },
 };

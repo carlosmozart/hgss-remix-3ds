@@ -1,0 +1,2 @@
+# HGSS Remix 9566: aviso do Compart. Exp. novo (docs/MUDANCAS.md).
+step remix-9566 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9566_remix_avisos.py' && for f in 'src/battle/battle_command.c battle__battle_command.o 12' 'src/application/pokedex/ov18_021E8BF4.c application__pokedex__ov18_021E8BF4.o 18' 'src/party_menu_sprites.c party_menu_sprites.o none'; do bash rebuild_game_object.sh \$f || exit 1; done"

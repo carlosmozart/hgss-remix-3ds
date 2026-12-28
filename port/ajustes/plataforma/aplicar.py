@@ -95,6 +95,26 @@ troca(r, ' if(i==kB2Item){P3DS_B2SetCfg(v);BLINV;return;}', ' if(i==kB2Item){P3D
 troca(r, 'static int menuGet(int i){\n', '#define REMIX_LINHA(i) (((i)>=27&&(i)<=29)||(i)==24||(i)==113||(i)==70||(i)==78||(i)==114||(i)==118||(i)==83) /* remix */\nstatic int menuGet(int i){\n if(REMIX_LINHA(i))return P3DS_CfgInt(mItems[i].key,0)!=0; /* remix */\n')
 troca(r, 'static void menuSet(int i,int v){\n', 'static void menuSet(int i,int v){\n if(REMIX_LINHA(i)){P3DS_CfgWrite(mItems[i].key,v!=0);return;} /* remix */\n')
 
+# --- opcoes novas (menu_pt.NOVAS): entram depois da ultima linha. MENU_N continua o numero de linhas do port, porque ele
+#     conta varias a partir do fim; MENU_T e o total
+troca(r, '#define MENU_N ((int)(sizeof mItems/sizeof mItems[0]))', '#define MENU_T ((int)(sizeof mItems/sizeof mItems[0]))\n#define MENU_N (MENU_T-%d) /* remix */\nenum{%s};'
+      % (len(menu_pt.NOVAS), ','.join('%s=MENU_N+%d' % (x[0], i) for i, x in enumerate(menu_pt.NOVAS))))
+troca(r, ' {"CHRISTMAS","xmas",2,{"OFF","ON"}},\n', ' {"CHRISTMAS","xmas",2,{"OFF","ON"}},\n' + ''.join(
+      ' {"%s","%s",%d,{%s}}, /* remix */\n' % (x[1], x[2], len(x[3]), ','.join('"%s"' % v for v in x[3])) for x in menu_pt.NOVAS))
+troca(r, 'enum{N=MENU_N};int val[N];', 'enum{N=MENU_T};int val[N];')
+troca(r, ' if(REMIX_LINHA(i))return', ' if(i>=MENU_N){const int v=P3DS_CfgInt(mItems[i].key,0);return v<0||v>=mItems[i].n?0:v;} /* remix */\n if(REMIX_LINHA(i))return')
+troca(r, ' if(REMIX_LINHA(i)){P3DS', ' if(i>=MENU_N){P3DS_CfgWrite(mItems[i].key,v);return;} /* remix */\n if(REMIX_LINHA(i)){P3DS')
+troca(r, 'enum { kPlayerTabs = 4, kTotalTabs = 5 };', 'enum { kPlayerTabs = %d, kTotalTabs = %d };' % (menu_pt.ABAS_JOGADOR, len(menu_pt.ABAS)))
+troca(r, 'enum { kMaxTabRows = 26 };', 'enum { kMaxTabRows = 40 };')
+
+# --- resumo: tipo e poder do Poder Oculto do Pokemon na tela, para GetMoveAttr (gancho 9561)
+troca('ss3ds_glue.c', '    if (P3DS_SummaryIvsCfg()) {\n        for', '    { extern int RemixPoderOculto(int, int, int, int, int, int); /* remix */\n'
+      '      remixPO = RemixPoderOculto((int)GetMonData(mon, 70, 0), (int)GetMonData(mon, 71, 0), (int)GetMonData(mon, 72, 0), (int)GetMonData(mon, 73, 0), (int)GetMonData(mon, 74, 0), (int)GetMonData(mon, 75, 0)); }\n'
+      '    if (P3DS_SummaryIvsCfg()) {\n        for')
+troca('ss3ds_glue.c', 'unsigned int SS3DS_SummaryRelease(unsigned int mon', '''static int remixPO; /* remix */
+int P3DS_RemixPO(void) { extern int P3DS_CfgInt(const char *, int); return P3DS_SumAlive > 0 && P3DS_CfgInt("hp_type", 0) ? remixPO : 0; }
+unsigned int SS3DS_SummaryRelease(unsigned int mon''')
+
 # --- town_life: 0 nada, 1 parceiro e festivais, 2 parceiro, 3 festivais (gancho 9520)
 troca(r, '"town_life",5,{"OFF","ALL","SHOPS","PARTNER","FESTIVALS"}', '"town_life",4,{"OFF","ALL","PARTNER","FESTIVALS"}')
 troca(r, 'townLifeV=v<0?0:v>4?4:v;PSPNativeMemLog("[TOWNLIFE] town_life=%d (0 off, 1 all, 2 shops, 3 partner, 4 festivals)"',
@@ -203,6 +223,66 @@ troca(w, 'WL_MOVE(0x1, 0, 192, 0, 256, -32), WL_OBJS(0, 192, 0, 256, -32) };',
 troca(w, 'WL_MOVE(0x1, 0, 192, 0, 16, -32), WL_FILL(0x1, 0, 192, -16, 48, 16), WL_MOVE(0x1, 0, 192, 16, 256, 32),',
       'WL_MOVE(0x1, 0, 256, 0, 16, -32), WL_FILL(0x1, 0, 256, -16, 16, 16), WL_FILL(0x1, 0, 256, 240, 272, 239), WL_MOVE(0x1, 0, 256, 240, 256, 32),')
 
+# --- painel Y da batalha: pagina CAMPO (battle_field, gancho 9563) com atributos, clima e turnos
+cat = 'ss3ds_catchui.h'
+troca('psp_ctru.c', 'volatile int P3DS_DmgInfo[32];', 'volatile int P3DS_CampoInfo[48]; /* remix: gancho 9563 */\nvolatile int P3DS_DmgInfo[32];')
+troca(cat, 'P_FOE, P_PARTY };', 'P_FOE, P_PARTY, P_CAMPO };')
+troca(cat, 'kPageName[6] = {', 'kPageName[7] = {')
+troca(cat, '"FOE", "PARTY" };', '"FOE", "PARTY", "CAMPO" };')
+troca(cat, '/* ---- damage check ---- */\n', r"""/* ---- remix: CAMPO ---- */
+static void campoPage(uint32_t *b, const SUiText &T, const int *p, const char *const *golpe, int nTab, const int *tabs, int cur) {
+  static const char *const clima[6] = { "Sem clima", "Chuva", "Tempestade de areia", "Sol forte", "Granizo", "Neblina" };
+  static const char *const atr[7] = { "Ataque", "Defesa", "Velocidade", "Atq. Esp.", "Def. Esp.", "Precis\343o", "Evas\343o" };
+  static const uint8_t ordem[7] = { 0, 1, 3, 4, 2, 5, 6 };
+  static const short nome[8] = { 115, 113, 219, 54, 366, 191, 390, 446 };
+  char l[160]; frame(b, T, "CAMPO", "", 0, nTab, tabs, cur);
+  card(b, 4, 25, 252, 42);
+  if (p[2] > 0) snprintf(l, sizeof l, "%s: %d turno%s", clima[p[1] % 6], p[2], p[2] == 1 ? "" : "s"); else snprintf(l, sizeof l, "%s", clima[p[1] % 6]);
+  T.draw(b, 12, 27, l, p[1] ? kGold : kDim, kSh);
+  l[0] = 0; if (p[4]) snprintf(l, sizeof l, "%s %d", golpe[433], p[4]); else if (p[3]) snprintf(l, sizeof l, "%s %d", golpe[356], p[3]);
+  if (l[0]) right(T, b, 244, 27, l, kTx, kSh);
+  const bool dupla = p[30] || p[31]; card(b, 4, 45, 252, 113);
+  for (int c = 0; c < 2; c++) { right(T, b, (dupla ? 98 : 88) + c * 122 - (dupla ? 14 : 0), 47, "Voc\352", kDim, kSh); right(T, b, 126 + c * 122, 47, "Rival", kDim, kSh); }
+  for (int k = 0; k < 7; k++) { const int c = k / 4, x = 12 + c * 122, y = 59 + (k % 4) * 13; T.draw(b, x, y, atr[ordem[k]], kTx, kSh);
+    for (int q = 0; q < 4; q++) { static const uint8_t lut[4] = { 0, 2, 1, 3 }; if (q % 2 && !dupla) continue; const int at = lut[q]; if (!p[28 + at]) continue;
+      const int v = ((p[24 + at] >> (4 * ordem[k])) & 15) - 6; snprintf(l, sizeof l, v ? "%+d" : "0", v);
+      right(T, b, (dupla ? x + 58 + q * 18 : x + 74 + (q / 2) * 34), y, l, v > 0 ? CC_RGB(84, 220, 120) : v < 0 ? CC_RGB(255, 140, 110) : kDim, kSh); } }
+  card(b, 4, 116, 252, 169);
+  for (int lado = 0; lado < 2; lado++) { const int *e = p + 8 + 8 * lado; int x = 52, y = 118 + lado * 25; bool tem = false; T.draw(b, 12, y, lado ? "Rival" : "Voc\352", kGold, kSh);
+    for (int k = 0; k < 8; k++) if (e[k]) { if (k == 7) snprintf(l, sizeof l, "%s", golpe[nome[k]]); else snprintf(l, sizeof l, "%s %s%d", golpe[nome[k]], k == 5 || k == 6 ? "x" : "", e[k]);
+      const int w = T.width(l); if (tem && x + w > 246) { if (y > 118 + lado * 25) break; x = 52; y += 12; } T.draw(b, x, y, l, kTx, kSh); x += w + 8; tem = true; }
+    if (!tem) T.draw(b, 52, y, "Nenhum efeito", kDim, kSh); } }
+
+/* ---- damage check ---- */
+""")
+troca(r, 'extern "C" volatile int P3DS_DmgInfo[32];\n', 'extern "C" volatile int P3DS_DmgInfo[32];\nextern "C" volatile int P3DS_CampoInfo[48]; /* remix */\n')
+troca(r, 'int pg,n,kinds[4];u32 key;', 'int pg,n,kinds[6];u32 key;')
+troca(r, 'char wn[24],wab[24],fn[24],fab[24],dn[24],hn[24];bool huntPg,dmgPg;', 'char wn[24],wab[24],fn[24],fab[24],dn[24],hn[24];bool huntPg,dmgPg,campoPg;int campo[48];')
+troca(r, ' int k=0;if(tr){kinds[k++]=cc::P_FOE;', ' D.campoPg=P3DS_CfgInt("battle_field",0)&&P3DS_CampoInfo[0];for(int i=0;i<48;i++)D.campo[i]=P3DS_CampoInfo[i];\n'
+      ' int k=0;if(D.campoPg&&!P3DS_CfgInt("catch_overlay",0)&&!P3DS_HuntOn()){}else if(tr){kinds[k++]=cc::P_FOE;')
+troca(r, ' if(D.dmgPg)kinds[k++]=cc::P_DMG;*n=k;}', ' if(D.dmgPg)kinds[k++]=cc::P_DMG;if(D.campoPg)kinds[k++]=cc::P_CAMPO;*n=k;}')
+troca(r, 'mx(D.dm.d,32);\n', 'mx(D.dm.d,32);if(D.campoPg)mx(D.campo,48);\n')
+troca(r, 'cyGather(D,&tr,cy.kinds,&cy.n);cy.img=', 'cyGather(D,&tr,cy.kinds,&cy.n);if(!cy.n)return;cy.img=')
+troca(r, 'static CyData D;bool tr;int kinds[4],n;cyGather(D,&tr,kinds,&n);', 'static CyData D;bool tr;int kinds[6],n;cyGather(D,&tr,kinds,&n);if(!n){cyClose("no page");return nullptr;}')
+troca(r, 'case cc::P_FOE:cc::foePage(', 'case cc::P_CAMPO:cc::campoPage(cy.img,T,D.campo,kP3dsMove,cy.n,cy.kinds,cy.pg);break;\n   case cc::P_FOE:cc::foePage(')
+troca(r, '(P3DS_CfgInt("catch_overlay",0)||P3DS_HuntOn()))cyOpen();', '(P3DS_CfgInt("catch_overlay",0)||P3DS_CfgInt("battle_field",0)||P3DS_HuntOn()))cyOpen();')
+
+# --- nome de quem fala (speaker_name, gancho 9565): etiqueta encostada na caixa de texto
+troca('psp_ctru.c', 'volatile int P3DS_CampoInfo[48];', 'volatile char P3DS_FalaNome[24]; /* remix: gancho 9565 */\nvolatile int P3DS_CampoInfo[48];')
+troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""extern "C" volatile char P3DS_FalaNome[24];
+static void drawFala(u32*img){ /* remix */
+ char t[24];for(int i=0;i<24;i++)t[i]=P3DS_FalaNome[i];t[23]=0;
+ if(!t[0]||!P3DS_InField||P3DS_InBattle||!useGF())return;
+ const int w=P3DS_GameFontWidth(1,t)+16,x0=8,y0=125,h=19;topTouch();
+ for(int y=0;y<h;y++)for(int x=0;x<w;x++){
+  const int cx=x<w-1-x?x:w-1-x,cy=y;if(cx+cy<2)continue;   /* cantos de cima cortados */
+  const bool borda=!y||!cx||cx+cy==2;
+  img[(y0+y)*256+x0+x]=borda?kMsgFg:0x00F8F8F8u;}
+ P3DS_GameFontDraw(img,256,256,192,x0+8,y0+2,t,kMsgFg,kMsgSh,1,1);}
+static void drawToast(u32*img,u64 now){
+""")
+troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')
+
 # --- painel da tela de baixo em portugues (painel_pt.py); por ultimo, porque as trocas acima procuram o ingles
 golpes, habilidades, naturezas = {}, {}, {}
 ferramentas = aqui.parents[2] / 'tools'
@@ -284,6 +364,8 @@ for funcao, nome in (('ov18_021EFD00', 'AlturaTexto'), ('ov18_021EFDB4', 'PesoTe
     remix_troca(funcao, '\tpush {r3, r4, r5, r6, r7, lr}\n', '\tpush {r3, r4, r5, r6, r7, lr}\n\tadd r4, r0, #0\n\tadd r5, r1, #0\n\tadd r6, r2, #0\n'
                 '\tbl RemixDex' + nome + '\n\tcmp r0, #0\n\tbeq _Remix' + nome + '\n\tpop {r3, r4, r5, r6, r7, pc}\n_Remix' + nome + ':\n'
                 '\tadd r0, r4, #0\n\tadd r1, r5, #0\n\tadd r2, r6, #0\n')
+# Soltar no PC: guarda o item (gancho 9561).
+remix_troca('ov14_021EC150', '\tbl ov14_021E6100\n', '\tbl RemixSoltar\n')
 # Fala Facil: as listas do menu sao refeitas na ordem portuguesa (RemixFalaFacil, gancho 9599).
 remix_troca('sub_02091880', '\tbl sub_02091B44\n\tadd r0, r4, #0\n', '\tbl sub_02091B44\n\tadd r0, r4, #0\n\tbl RemixFalaFacil\n\tadd r0, r4, #0\n')
 ''' + FIM + ALVO)
@@ -291,9 +373,23 @@ if (tradutor / 'port.py').read_text() != s:
     (tradutor / 'port.py').write_text(s)
     print('base limpa: alterado port.py do tradutor')
 args = json.loads((tradutor / 'arg-overrides.json').read_text())
-novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, 'RemixFalaFacil': 1, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
+novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, 'RemixFalaFacil': 1, 'RemixSoltar': 3, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
 if novos != args:
     (tradutor / 'arg-overrides.json').write_text(json.dumps(novos, indent=1) + '\n')
+
+# --- arquivos novos do remix (remix_*.o): sempre na memoria, fora dos overlays. Sem isto, remontar as bibliotecas para em
+#     "Unclassified object".
+#     Com a arvore ja preparada, altera a copia dela: a do port nao tem o caminho da ROM e seria copiada por cima.
+reg = port / 'pspoke/.work/tree/test_out/soulsilver-native-overlays/build_registry.py'
+if not reg.exists():
+    reg = port / 'pspoke/port/soulsilver-native-overlays/build_registry.py'
+s = reg.read_text()
+VELHO, NOVO = "re.match(r'unk_(?:data_)?020[0-9a-fA-F]+\\.o$',name)", "re.match(r'(?:remix_\\w+|unk_(?:data_)?020[0-9a-fA-F]+)\\.o$',name)"
+if NOVO not in s:
+    if s.count(VELHO) != 1:
+        sys.exit('base limpa: build_registry.py: classificacao nao encontrada')
+    reg.write_text(s.replace(VELHO, NOVO))
+    print('base limpa: alterado build_registry.py')
 
 # --- banner 3D do menu HOME: contorno preto e olho do Lugia
 ban = port / 'tools/banner3d'

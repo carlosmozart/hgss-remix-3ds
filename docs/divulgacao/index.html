@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>HGSS Remix</title>
+<meta name="claude:search" content="Página de divulgação do HGSS Remix, um projeto de fã que leva Pokémon SoulSilver ao New 3DS em português do Brasil. Mostra as funções prontas com busca e filtros, o que ainda vem, uma demonstração em caixas de diálogo e o passo a passo para montar o jogo com a própria ROM. Visual em pixel art, com torre, bordos vermelhos e pôr do sol.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Nunito+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#0c2b2f);--ink:light-dark(#17343a,#eef7f0);--mut:light-dark(#4b676b,#a9c9c4);--teal:#0f6670;--deep:#0a4650;--red:light-dark(#c23a22,#ff8f73);--gold:#f6c445;--line:light-dark(#d9d3bd,#24535a);--card:light-dark(#ffffff,#123b41);--leaf:#d8452e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Jersey 15","Courier New",monospace;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(40px,6vw,60px);max-width:26ch}h3{font-size:29px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1180px;margin:auto}.in>h2+p{margin-top:14px;font-size:18px}
+button,.bt{font:400 23px/1.1 "Jersey 15","Courier New",monospace;min-height:48px;padding:12px 18px;border-radius:8px;border:3px solid #17343a;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:#fff;color:#17343a}
+:is(button,a,input,summary):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* capa */
+.capa{position:relative;height:min(92svh,780px);min-height:600px;overflow:hidden;background:#2a7f93;color:#fff}
+.capa canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.capa .in{position:relative;height:100%;display:flex;flex-direction:column;padding:clamp(24px,5vw,56px) max(5vw,16px) 24px;max-width:1300px}
+h1{font-size:clamp(68px,11vw,124px);text-shadow:0 4px 0 #0a4650}
+.capa .sub{font-size:clamp(18px,2.4vw,23px);font-weight:600;max-width:27ch;margin-top:12px;line-height:1.35;text-shadow:0 2px 0 #0a4650}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.acoes .bt:first-child{background:var(--gold)}
+.fala{margin-top:auto;position:relative;width:min(100%,680px);align-self:center}
+.cx{background:#fdfdfb;color:#33454a;border:4px solid #17343a;border-radius:10px;box-shadow:inset 0 0 0 4px #e0a63a;padding:18px 22px;font:400 24px/1.35 "Jersey 15","Courier New",monospace}
+.tag{display:inline-block;background:#fdfdfb;color:#33454a;border:4px solid #17343a;border-bottom:0;border-radius:8px 8px 0 0;padding:5px 14px 3px;margin:0 0 -4px 14px;position:relative;font:400 23px/1.2 "Jersey 15","Courier New",monospace}
+
+/* numeros */
+.num{background:var(--leaf);color:#fff;padding-block:30px}.num .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px}
+.num b{display:block;font:400 clamp(44px,7vw,72px)/1 "Jersey 15","Courier New",monospace}.num span{display:block;margin-top:6px;line-height:1.35}
+
+/* demonstracao */
+.demo{background:var(--teal);color:#fff}.pal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;margin-top:28px;align-items:stretch}
+.esc{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.esc button{background:#16b768;color:#fff;border-color:#063f2a;box-shadow:inset 0 -6px 0 #0d8a4c;text-shadow:0 2px 0 #075c33;padding:14px 8px 18px;font-size:22px}
+.esc button[aria-pressed=true]{background:#e4483a;box-shadow:inset 0 -6px 0 #a82a20;text-shadow:0 2px 0 #7d1a12}
+.tela{position:relative;border:10px solid #17272b;border-radius:16px;overflow:hidden;min-height:370px;background:#6fc3b4;display:flex;flex-direction:column;justify-content:flex-end;padding:14px}
+.tela canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.tela>div{position:relative}.avi{position:absolute!important;top:14px;left:14px;right:14px;display:flex;justify-content:center}.avi .cx{padding:8px 16px;font-size:23px}
+.nota{margin-top:14px;font-size:15px}
+
+/* funcoes */
+.filt{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}.filt input{flex:1 1 240px;font:16px "Nunito Sans",sans-serif;min-height:48px;padding:10px 14px;border:3px solid var(--ink);border-radius:8px;background:var(--card);color:var(--ink)}
+.filt button{background:var(--card);color:var(--ink);border-color:var(--ink);font-size:21px}.filt button[aria-pressed=true]{background:var(--gold);color:#17343a;border-color:#17343a}
+.conta{color:var(--mut);font-size:15px}
+.grupo{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px 32px;padding:26px 0;border-top:3px solid var(--ink);margin-top:22px}
+.grupo h3{color:var(--red);font-size:33px}.grupo ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px}
+.grupo b{font-weight:800;display:block;line-height:1.3}.grupo li p{font-size:16px;line-height:1.45;color:var(--mut)}
+.et{display:inline-block;font-size:13px;font-weight:800;padding:1px 8px;border-radius:5px;margin-top:6px;border:2px solid currentColor}.et.l{background:#16844f;color:#fff;border-color:#16844f}
+
+/* futuro */
+.fut{background:var(--deep);color:#fff}.rota{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px}
+.rota li{border-top:6px dotted var(--gold);padding-top:22px;position:relative}.rota li::before{content:"";position:absolute;top:-15px;left:0;width:18px;height:18px;background:#fff;border:4px solid var(--leaf);border-radius:50%}
+.rota p{margin-top:8px;font-size:16px;color:#d5ebe6}
+
+/* montar */
+.pre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:26px 0 10px}.pre b{font:400 27px/1.15 "Jersey 15",monospace;color:var(--red);display:block;margin-bottom:4px}.pre p{font-size:16px}
+.passos{list-style:none;counter-reset:p;margin:22px 0 0;padding:0}.passos>li{counter-increment:p;display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 14px;padding:22px 0;border-top:2px solid var(--line)}
+.passos>li::before{content:counter(p);font:400 61px/1 "Jersey 15",monospace;color:var(--red)}.passos p{margin-top:6px}
+.cod{position:relative;margin-top:12px;background:#0a2f36;color:#e9fff4;border-radius:8px;display:flex;align-items:stretch}.cod pre{margin:0;padding:14px 16px;overflow-x:auto;flex:1;font:15px/1.5 ui-monospace,Consolas,monospace}
+.cod button{flex:none;border:0;border-radius:0 8px 8px 0;background:var(--gold);font-size:20px;padding:8px 14px}
+.patch{background:var(--gold);color:#2b2204}.patch .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px 40px}.patch p+p{margin-top:12px}.patch p{font-size:17px}
+code{font:15px ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+
+/* perguntas e rodape */
+details{border-top:2px solid var(--line);padding:4px 0}details:last-of-type{border-bottom:2px solid var(--line)}summary{font:400 26px/1.25 "Jersey 15",monospace;padding:14px 0;cursor:pointer}details p{padding-bottom:16px}
+footer{background:#17272b;color:#d8e6e3;font-size:16px}footer .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}footer h3{color:#fff;margin-bottom:8px}footer p+p{margin-top:10px}
+@media(max-width:820px){.pal,.patch .in,.grupo{grid-template-columns:minmax(0,1fr)}.rota,.pre{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grupo ul,.rota,.pre,footer .in{grid-template-columns:minmax(0,1fr)}.num .in{grid-template-columns:minmax(0,1fr)}.num .in>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;align-items:center}.num span{margin:0}.passos>li{grid-template-columns:minmax(0,1fr)}.cod{flex-direction:column}.cod button{border-radius:0 0 8px 8px}.cx{font-size:22px;padding:14px 16px}.capa{min-height:640px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+
+<header class="capa"><canvas id="cena" role="img" aria-label="Pôr do sol em pixel art: uma torre de sete andares entre bordos vermelhos, o mar com um redemoinho e um pássaro prateado diante do sol"></canvas>
+<div class="in"><h1>HGSS Remix</h1>
+<p class="sub">Pokémon SoulSilver no New 3DS, em português do Brasil e do seu jeito.</p>
+<div class="acoes"><a class="bt" href="#funcoes">Ver as funções</a><a class="bt" href="#montar">Montar o jogo</a></div>
+<div class="fala"><span class="tag">Projeto de fã</span><div class="cx">A aventura começa igual à do original. Quem escolhe o que muda é você!</div></div></div></header>
+
+<section class="band num"><div class="in">
+<div><b>30.190</b><span>textos em português, dos diálogos à Pokédex</span></div>
+<div><b id="nf"></b><span>funções e ajustes prontos, quase todos opcionais</span></div>
+<div><b>15</b><span>defeitos do jogo original corrigidos</span></div></div></section>
+
+<section class="band demo" id="ver"><div class="in"><h2>Veja como fica</h2><p>Toque em uma função. As frases são as que aparecem no jogo; o cenário é um desenho desta página.</p>
+<div class="pal"><div class="esc" id="esc"></div><div class="tela" aria-live="polite"><canvas id="mapa" aria-hidden="true"></canvas><div class="avi" id="avi"></div><div id="dia"></div></div></div>
+<p class="nota" id="nota"></p></div></section>
+
+<section class="band" id="funcoes"><div class="in"><h2>O que já está pronto</h2>
+<p>Durante o jogo, aperte L + R + Y para abrir o menu e ligar o que quiser. Tudo foi feito para a SoulSilver americana. Quase tudo já foi visto em emulador; o teste completo no New 3DS ainda está em andamento.</p>
+<div class="filt"><input id="busca" type="search" placeholder="Buscar: shiny, Bolsa, Ovo…" aria-label="Buscar função"><button data-f="" aria-pressed="true">Todas</button><button data-f="l" aria-pressed="false">Já ligadas</button><button data-f="r" aria-pressed="false">Feitas pelo remix</button></div>
+<p class="conta" id="conta" aria-live="polite"></p><div id="lista"></div></div></section>
+
+<section class="band fut" id="futuro"><div class="in"><h2>O que ainda vem</h2><p>Sem data prometida. Cada parte sai quando estiver testada.</p><ol class="rota" id="rota"></ol></div></section>
+
+<section class="band" id="montar"><div class="in"><h2>Monte o jogo com a sua ROM</h2>
+<p>O projeto não distribui ROM nem jogo pronto. Você usa a cópia do seu próprio cartucho, e o seu computador monta o resto. Por enquanto é um caminho para quem não se assusta com comandos; o instalador fácil está nos planos.</p>
+<div class="pre">
+<div><b>Console</b><p>New 3DS, New 3DS XL ou New 2DS XL, <a href="https://3ds.hacks.guide/">desbloqueado</a>.</p></div>
+<div><b>Computador</b><p>Windows 10 ou 11, internet e uns 20 GB livres (com folga). O ideal são 16 GB de memória.</p></div>
+<div><b>Cartucho</b><p>SoulSilver americana. O GodMode9, no 3DS desbloqueado, copia o cartucho para um arquivo <code>.nds</code>.</p></div>
+<div><b>Tempo</b><p id="tempo">A primeira montagem baixa muita coisa e pode passar de uma hora. As seguintes são mais rápidas.</p></div></div>
+<ol class="passos" id="passos"></ol></div></section>
+
+<section class="band patch"><div class="in"><h2>E um site de patch, como no GBA?</h2><div>
+<p>Para este jogo, ainda não funciona. Um patch de GBA altera a ROM e devolve outra ROM. O remix não é uma ROM de DS alterada: é um programa novo de 3DS, montado a partir do código, que lê a sua ROM.</p>
+<p>Um patch do programa inteiro levaria junto código do jogo original, e isso não vamos distribuir. Por isso a montagem acontece no seu computador.</p>
+<p>Para hacks de GBA e de DS que vêm em IPS, BPS, UPS ou xdelta, o <a href="https://www.marcrobledo.com/RomPatcher.js/">Rom Patcher JS</a> aplica o patch no navegador. Só não serve para o HGSS Remix.</p></div></div></section>
+
+<section class="band" id="duvidas"><div class="in"><h2>Perguntas de quem vai jogar</h2><div style="margin-top:26px">
+<details open><summary>Roda no 3DS comum?</summary><p>Não. O port usa a memória e o processador maiores da linha New. Uma adaptação só será estudada depois da versão 1.0, sem garantia.</p></details>
+<details><summary>Já posso jogar do começo ao fim?</summary><p>Ainda não prometemos isso. A campanha está traduzida e muitas telas foram conferidas em emulador, mas ninguém terminou o jogo nesta versão. Guarde cópias do save e espere defeitos.</p></details>
+<details><summary>Os Pokémon continuam legais?</summary><p>Quase sempre. O menu avisa quando uma opção pode ser acusada pelo PKHeX, como vitaminas até 252 e parte dos encontros antecipados. No modo “Só legais”, o jogo usa apenas os encontros que ele aceita.</p></details>
+<details><summary>Funciona com HeartGold?</summary><p>Ainda não. O remix começou por SoulSilver, e HeartGold vem depois.</p></details>
+<details><summary>Dá para jogar em inglês?</summary><p>Sim. Sem os arquivos em português no cartão SD, o jogo usa os textos em inglês da sua ROM.</p></details>
+<details><summary>Onde baixo a ROM?</summary><p>Não indicamos nem enviamos ROM. Use a cópia do seu cartucho.</p></details></div></div></section>
+
+<footer class="band"><div class="in"><div><h3>Feito sobre o trabalho de muita gente</h3>
+<p>O HGSS Remix é um projeto independente de Carlos Mozart, baseado no <a href="https://github.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds">port nativo de unowncollectables</a>. Usa também o <a href="https://github.com/IbrahimIrfan/pspoke">pspoke</a>, de IbrahimIrfan, e a <a href="https://github.com/pret/pokeheartgold">decompilação do pret</a>.</p>
+<p><a href="https://github.com/carlosmozart/hgss-remix-3ds/blob/main/docs/CREDITOS.md">Todos os créditos</a> · <a href="https://github.com/carlosmozart/hgss-remix-3ds">Código no GitHub</a>, com licença GPL-3.0. Parte do código foi escrita com ajuda do Claude, da Anthropic.</p></div>
+<div><h3>Projeto de fã, sem fins lucrativos</h3><p>Pokémon pertence à Nintendo, Game Freak, Creatures e The Pokémon Company. O projeto não tem ligação com elas nem com o pret.</p><p>As ilustrações desta página são originais. Informações de 28 de dezembro de 2026.</p></div></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),e=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+/* [nome, descrição, marcas]: l começa ligada, r feita pelo remix, x experimental. Sem r: veio do port. */
+const F=[
+['Tradução',[
+['Campanha inteira','Johto, Liga Pokémon e Kanto, com as falas de treinadores, telefone e rádio.','lr'],
+['Pokédex','Textos, categorias e medidas em metros e quilos.','lr'],
+['Batalhas e menus','Golpes, itens, Habilidades, Bolsa, equipe, resumo e PC, com os nomes oficiais do Brasil.','lr'],
+['Safári, Pokéathlon e Fronteira','Regras, recepções, prêmios e falas.','lr'],
+['Imagens com palavras','Tipos, condições, Cartão de Treinador e botões redesenhados a partir da sua ROM.','lr'],
+['Fala Fácil em ordem alfabética','As listas seguem a ordem do português.','lr']]],
+['Batalha',[
+['Página CAMPO','Atributos alterados, clima, barreiras e turnos que faltam.','r'],
+['Última Bola','L mostra a última Poké Bola usada; L de novo joga.','lr'],
+['Aviso de efetividade','Diz no menu se o golpe é efetivo.',''],
+['Estimativa de dano','O dano provável de cada golpe seu.',''],
+['Dados do inimigo','Detalhes do rival e a chance de captura.',''],
+['Tipo do Poder Oculto','Tipo e poder verdadeiros, no resumo e na batalha.','r'],
+['Cenário e câmera','Mostra atrás dos Pokémon o lugar em que você está.','x'],
+['Batalhas a 60 quadros','Mais imagens 3D por segundo, sem mudar a velocidade do jogo.','']]],
+['Equipe e experiência',[
+['Compart. Exp. novo','Depois de ganhar o item: regra da Geração 6 ou equilibrada.','r'],
+['EXP extra','1,25X, 1,5X ou 2X.','r'],
+['EXP por captura','Capturar também dá experiência.','r'],
+['Limite de nível','Ninguém passa do nível do próximo líder.','r'],
+['Relembrar golpes','Pelo menu do Pokémon, com a opção de incluir as evoluções anteriores.','r'],
+['Apelido no menu','Mude o apelido sem ir ao Avaliador de Nomes.','r'],
+['Curar a equipe','Y duas vezes usa os remédios da Bolsa.','lr'],
+['Evolução por troca','Também no nível 36 ou usando o item. Trocar continua valendo.','l'],
+['Amizade a toda hora','Budew, Riolu e Chingling evoluem de dia ou de noite.','r'],
+['IVs e EVs no resumo','Os valores exatos.',''],
+['Vitaminas até 252','Em vez de parar em 100.','r'],
+['Lista de Fitas','As que o Pokémon tem e as que faltam.','']]],
+['Bolsa e itens',[
+['Organizar a Bolsa','Por tipo ou por nome.','r'],
+['Usar vários de uma vez','Escolha quantos Doces Raros ou vitaminas.','lr'],
+['Trocar itens','Passe o item de um Pokémon direto para outro.','r'],
+['Mais itens registrados','Quatro atalhos em vez de dois.','r'],
+['Guardar item ao soltar','O item do Pokémon solto volta para a Bolsa.','r'],
+['Aviso da Habilidade Pegar','Quem achou item depois da batalha.','r'],
+['Tempo das Frutas','O que está no vaso e quanto falta.','r'],
+['Bola Presenteada','Uma a cada 10 Poké Bolas compradas de uma vez.','lr'],
+['Pedras em Goldenrod','À venda com 4, 5 e 7 insígnias.','lr'],
+['Aviso do Repelente','Pergunta se você quer usar outro.','l']]],
+['Captura e shiny',[
+['Trocar na captura','Com seis na equipe, escolha quem vai para o PC.','r'],
+['Estrela nos shiny','No ícone da equipe, do PC e da batalha.','r'],
+['Itens na Pokédex','O que os selvagens da espécie trazem.','r'],
+['Bônus da Pokédex','Com a Nacional completa: mais Ovos e o triplo da chance de shiny.','r'],
+['Selvagens visíveis','Eles andam pelo mapa. Encoste para batalhar.',''],
+['Busca DexNav','Procure uma espécie e aumente a sequência.',''],
+['Chance de shiny','De 1/8192 a 1/1024.',''],
+['Aviso e contador de shiny','Som, mensagem e totais da sua busca.',''],
+['Shiny no Pokéwalker','Usa a chance que você escolheu.','r']]],
+['Explorar',[
+['PC em qualquer lugar','Abra as Caixas pela tela da equipe.',''],
+['MTs reutilizáveis','Ensinar não gasta a MT.',''],
+['Campo sem MO','Basta alguém da equipe poder aprender o golpe.',''],
+['Esquecer MOs','Sem ir ao Apagador de Golpes.','r'],
+['Painel de toque','Mapa, equipe, Bolsa e telefone na tela de baixo.',''],
+['Tocar para voar','Escolha o destino no mapa.',''],
+['Localizador da Pokédex','Onde, quando e com que frequência cada espécie aparece.',''],
+['Errantes e Ovos','Siga os lendários errantes e a chance de Ovo no mapa.',''],
+['Sem veneno no mapa','Andar não tira mais PS.','r'],
+['Ajuda no Concurso','Detalhes do Concurso de Captura de Insetos.',''],
+['Reações do parceiro','Ele nota o clima e os lugares.','']]],
+['Creche',[
+['Da Creche para o PC','Com seis na equipe, o Ovo vai para uma Caixa.','r'],
+['Pedra da Eternidade','Sempre passa a Natureza para o Ovo.','lr'],
+['Laço Destino','Passa cinco IVs, em vez de três.','r'],
+['Aba de Ovos','Chance de Ovo e passos para chocar.','']]],
+['Desafio e equilíbrio',[
+['Chefes mais difíceis','Líderes, Elite dos Quatro e Lance com equipes novas, acima do seu nível.','r'],
+['Revanche diária','Com 16 insígnias, ligue para um líder em qualquer dia e hora.','r'],
+['Johto mais cedo','Slugma, Murkrow, Houndour, Sneasel e Larvitar antes da Liga.','r']]],
+['Ritmo e conversas',[
+['Centro Pokémon rápido','Uma pergunta curta e pronto.','lr'],
+['Texto mais rápido','2X, 4X ou na hora.',''],
+['Segurar B','Passa o texto e nunca escolhe por você.',''],
+['Nome de quem fala','Uma etiqueta sobre a caixa de texto.','r'],
+['Sem ligações de conversa','Só tocam as da história.','r'],
+['Correr com ZL','Liga e desliga os tênis.',''],
+['Pular a abertura','Ao reiniciar pelos botões.','']]],
+['Tela, som e sistema',[
+['Tela larga','O campo, as batalhas e os menus usam a tela de cima inteira.','l'],
+['3D do console','Força, estilo e distância ajustáveis.',''],
+['Clima e estações','Chuva, neve, neblina e árvores que mudam.',''],
+['Som constante','A música não some perto da água, e o volume fica parelho.',''],
+['Cópias do save','Oito em rodízio, e a opção de exportar.',''],
+['Cartucho de GBA','Escolha um jogo de GBA do cartão SD para o Pal Park.',''],
+['Aviso de bateria','Uma mensagem antes de acabar.','l']]],
+['Defeitos corrigidos',[
+['Na batalha','Bola Pesada, Presas de Fogo, clima ácido, Ira, Pressão, Esfera Climática e ícones de condição.','lr'],
+['Na inteligência dos rivais','Troca depois de um nocaute e escolha de alvo em dupla.','lr'],
+['No resto do jogo','Loteria, tempo de jogo em 999 horas, ligações, adubo, Orvalho da Alma e tela de salvar.','lr'],
+['Velocidade','A barra de PS e as entradas em batalha não se arrastam mais.','lr']]]
+];
+const todas=F.flatMap(g=>g[1]);$('nf').textContent=F.slice(1,-1).flatMap(g=>g[1]).length;
+let fil='';
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function lista(){const q=norm($('busca').value.trim());let n=0;
+ $('lista').innerHTML=F.map(([g,l])=>{const v=l.filter(f=>(!fil||f[2].includes(fil))&&(!q||norm(g+' '+f[0]+' '+f[1]).includes(q)));n+=v.length;
+  return v.length?`<section class="grupo"><h3>${g}</h3><ul>${v.map(f=>`<li><b>${e(f[0])}</b><p>${e(f[1])}</p>${f[2].includes('l')?`<span class="et l">${g==='Tradução'||g==='Defeitos corrigidos'?'Incluído':'Já ligada'}</span>`:`<span class="et">${f[2].includes('x')?'Opção experimental':'Opção'}</span>`}${f[2].includes('r')?'':' <span class="et">Do port</span>'}</li>`).join('')}</ul></section>`:''}).join('');
+ $('conta').textContent=n?`${n} de ${todas.length} itens. “Do port” marca o que já existia no port original e foi traduzido.`:'Nada encontrado. Tente outra palavra.'}
+$('busca').addEventListener('input',lista);
+document.querySelectorAll('.filt button').forEach(b=>b.addEventListener('click',()=>{fil=b.dataset.f;document.querySelectorAll('.filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));lista()}));lista();
+
+/* demonstração: [botão, aviso, etiqueta, fala, nota] */
+const D=[
+['Nome de quem fala','','Kate','Desculpe por partirmos para cima de você.','O nome sai da fala e vira uma etiqueta, como nos jogos atuais.'],
+['Usar vários','','','Usar quantos? 5 de 20<br>Cima e baixo: 1. Lados: 10.','Vale para Doces Raros e vitaminas. Golpes novos e evoluções continuam aparecendo.'],
+['Itens na Pokédex','Traz: Fruta Chilan (5%)','','','Aparece nos detalhes de uma espécie que você já capturou. Este é o RATICATE.'],
+['Tempo das Frutas','Fruta Cheri: pronta em 12 h','','Toque em um dos Vasos de Frutas.','Chega de abrir o vaso só para conferir.'],
+['Limite de nível','Limite: nível 19','','Usar quantos? 1 de 3<br>Cima e baixo: 1. Lados: 10.','Com duas insígnias, a equipe para no nível da Whitney.'],
+['Creche para o PC','O Pokémon foi para o PC','','Excelente! Aqui está o seu Pokémon.','Mesmo com seis na equipe, a Creche entrega.']];
+$('esc').innerHTML=D.map((d,i)=>`<button data-i="${i}">${d[0]}</button>`).join('');
+function demo(i){const d=D[i];document.querySelectorAll('#esc button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ $('avi').innerHTML=d[1]?`<div class="cx">${d[1]}</div>`:'';$('dia').innerHTML=(d[2]?`<span class="tag">${d[2]}</span>`:'')+(d[3]?`<div class="cx">${d[3]}</div>`:'');$('nota').textContent=d[4]}
+$('esc').addEventListener('click',v=>{const b=v.target.closest('button');if(b)demo(+b.dataset.i)});demo(0);
+
+$('rota').innerHTML=[
+['Teste no New 3DS','Jogar a campanha no console, do primeiro Pokémon aos créditos, e corrigir o que aparecer.'],
+['Beta 0.0.1','A primeira versão para outras pessoas, com guia e lista de problemas conhecidos.'],
+['Instalador fácil','Uma janela que pede a sua ROM, monta o jogo e copia para o cartão SD.'],
+['Pokémon de evento','Um personagem entrega depois da Liga, cada um com a sua missão curta.'],
+['Últimos detalhes em português','Os selos de tipo da Pokédex e o teclado de nomes com acentos.'],
+['Conexão com outra pessoa','Testar trocas, batalhas e a Sala União entre dois consoles.'],
+['Mais defeitos do original','Grama invisível, a Kate da Rota 34, a pedra em que dá para surfar e outros.'],
+['HeartGold','A outra versão, com os seus lendários e encontros.'],
+['Versão 1.0','O jogo completo e revisado. Só depois dela vamos estudar o 3DS comum.']
+].map(r=>`<li><h3>${r[0]}</h3><p>${r[1]}</p></li>`).join('');
+
+/* passos: [título, texto, comando, depois] */
+$('passos').innerHTML=[
+['Instale o Ubuntu no Windows','Abra o PowerShell como administrador, rode o comando e reinicie. Na primeira abertura, o Ubuntu pede para criar um usuário e uma senha.','wsl --install -d Ubuntu-24.04','Se o PC tem 16 GB ou menos, crie o arquivo <code>.wslconfig</code> na sua pasta de usuário com as linhas <code>[wsl2]</code>, <code>memory=12GB</code> e <code>swap=16GB</code>. Um arquivo muito grande precisa disso para compilar. Com 8 GB, use <code>memory=6GB</code> e <code>swap=20GB</code>.'],
+['Baixe o projeto','No terminal do Ubuntu. O segundo comando busca os textos de referência que as ferramentas consultam.','git clone https://github.com/carlosmozart/hgss-remix-3ds.git\ncd hgss-remix-3ds\npython3 tools/baixar_base.py',''],
+['Instale as ferramentas','Só na primeira vez. O script baixa o compilador de 3DS e o port, sempre na mesma versão.','sudo bash tools/fase1/compilar.sh preparar',''],
+['Monte o jogo','Troque o primeiro caminho pelo da sua ROM. No Ubuntu, <code>C:\\</code> vira <code>/mnt/c/</code>. O script confere se é a SoulSilver americana e só lê o arquivo.','bash tools/fase1/compilar.sh compilar "/mnt/c/Jogos/SoulSilver.nds" /mnt/c/HGSS-Remix','O SHA-1 esperado é <code>f8dc38ea20c17541a43b58c5e6d18c1732c7e582</code>. Se der outro, a cópia é de outra região ou está alterada.'],
+['Copie para o cartão SD','Coloque estes arquivos na pasta <code>/3ds/soulsilver3ds/</code> do cartão. A sua ROM precisa ter o nome <code>soulsilver.nds</code>.','soulsilver3ds.3dsx\ntextos_pt.narc\nzukan_pt.narc\nimagens_pt.bin\nsoulsilver.nds','Se já existe um save lá, guarde uma cópia no computador antes.'],
+['Abra e escolha as suas opções','Abra o jogo pelo Homebrew Launcher. Deixe de lado o <code>.cia</code> que também é gerado: ele ainda não foi aprovado no console, e uma versão antiga travou o menu HOME. Na primeira vez, ele prepara um arquivo e demora mais. Já dentro do jogo, L + R + Y abre o menu, e a aba REMIX tem as funções novas.','','Sem som? Rode uma vez o homebrew DSP1. Os arquivos que você montou contêm partes do jogo: são para uso pessoal, não para compartilhar.']
+].map(p=>`<li><div><h3>${p[0]}</h3><p>${p[1]}</p>${p[2]?`<div class="cod"><pre>${e(p[2])}</pre><button>Copiar</button></div>`:''}${p[3]?`<p>${p[3]}</p>`:''}</div></li>`).join('');
+$('passos').addEventListener('click',async v=>{const b=v.target.closest('button');if(!b)return;const p=b.previousElementSibling;
+ try{await navigator.clipboard.writeText(p.textContent);b.textContent='Copiado'}catch{getSelection().selectAllChildren(p);b.textContent='Selecionado'}setTimeout(()=>b.textContent='Copiar',1800)});
+
+/* pixel art */
+const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+function disco(c,x,y,r,cor,ry=r){c.fillStyle=cor;for(let j=-Math.floor(ry);j<=ry;j++){const w=Math.round(r*Math.sqrt(Math.max(0,1-(j/ry)**2)));c.fillRect(Math.round(x)-w,Math.round(y)+j,w*2+1,1)}}
+function bordo(c,x,y,t,R,p){c.fillStyle='#4a2a2a';c.fillRect(x-Math.ceil(t/12),y-t,Math.ceil(t/6),t);c.fillStyle='#6d3d32';c.fillRect(x-Math.ceil(t/12),y-t,Math.ceil(t/14),t);
+ const b=[];for(let i=0;i<9;i++)b.push([x+(R()-.5)*t*1.05,y-t*(.85+R()*.65),t*(.24+R()*.13)]);
+ b.forEach(k=>disco(c,k[0],k[1]+2,k[2],p[0]));b.forEach(k=>disco(c,k[0]-1,k[1]-1,k[2]*.86,p[1]));b.forEach(k=>disco(c,k[0]-k[2]*.28,k[1]-k[2]*.32,k[2]*.45,p[2]));
+ c.fillStyle=p[3];for(let i=0;i<t*.9;i++){const k=b[i%9],a=R()*6.3,q=R()*k[2]*.8;c.fillRect(Math.round(k[0]+Math.cos(a)*q),Math.round(k[1]+Math.sin(a)*q),2,1)}}
+function torre(c,x,y,h){const n=7,a=h*.86/n;let w=h*.30;
+ for(let i=0;i<n;i++){const by=Math.round(y-i*a),ty=Math.round(y-(i+1)*a),q=Math.round(w*(1-i*.085)),rh=Math.max(3,Math.round(a*.46)),bw=Math.round(q*.68);
+  c.fillStyle='#7d2f27';c.fillRect(x-bw/2|0,ty+rh,bw,by-ty-rh);c.fillStyle='#b14a34';c.fillRect(x-bw/2|0,ty+rh,bw*.55|0,by-ty-rh);
+  const jw=Math.max(2,bw/9|0);c.fillStyle='#ffe08a';for(let k=0;k<4;k++)c.fillRect(Math.round(x-bw/2+bw*(k+.5)/4-jw/2),ty+rh+2,jw,Math.max(2,by-ty-rh-4));
+  for(let j=0;j<rh;j++){const f=j/rh,l=Math.round(q*(.62+.5*f*f));c.fillStyle=j===rh-1?'#e9b44a':j<1?'#5fa7a0':'#23565c';c.fillRect(x-(l/2|0),ty+j,l,1);if(j<rh-1){c.fillStyle='#357b7c';c.fillRect(x-(l/2|0),ty+j,l*.45|0,1)}}
+  c.fillStyle='#e9b44a';c.fillRect(x-Math.round(q*.56)-1,ty+rh-3,2,2);c.fillRect(x+Math.round(q*.56)-1,ty+rh-3,2,2)}
+ const t=Math.round(y-n*a),m=Math.round(h*.14);c.fillStyle='#f6c445';c.fillRect(x-1,t-m,2,m);for(let k=1;k<4;k++)c.fillRect(x-4+k,t-(m*k/4|0),8-k*2,1)}
+const AVE=['......................11......','.....................1221.....','....................12221.....','11.................122221.....','1221..............1222231.....','.122211..........12222331.....','..1222221.......122223331.....','...122222211...1222233311.....','....1322222221122222333111....','.....1332222222222222222221...','......113332222222222222224411','........1113333222222222221144','...........11133332222221.....','..............1333333211......','.............133331111........','...........1133311............','..........133311..............','...........111................'];
+function cena(){const el=$('cena'),r=el.getBoundingClientRect(),s=r.width<640?2.5:r.width<1100?3:4,W=Math.ceil(r.width/s),H=Math.ceil(r.height/s);el.width=W;el.height=H;const c=el.getContext('2d'),R=rnd(77),hz=Math.round(H*.63);
+ const ceu=['#14566a','#1c6a7c','#2b8490','#4f9f9c','#86b99c','#c4cb8f','#f3cf7e','#ffbd66'];
+ for(let y=0;y<hz;y++){const v=(y/hz)**.9*(ceu.length-1),i=Math.floor(v),f=v-i;c.fillStyle=ceu[i];c.fillRect(0,y,W,1);c.fillStyle=ceu[Math.min(i+1,7)];for(let x=0;x<W;x++)if(f*16>[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5][(y%4)*4+x%4])c.fillRect(x,y,1,1)}
+ const sx=Math.round(W*(W<200?.36:.46)),sr=Math.round(Math.min(H*.17,W*.17));disco(c,sx,hz-sr*.35,sr+3,'#ffd27a');disco(c,sx,hz-sr*.35,sr,'#fff0b0');
+ [[.1,.40,46],[.85,.37,60],[.62,.45,44]].forEach(([x,y,w])=>{const X=W*x,Y=H*y;disco(c,X,Y,w*.5,'#ffe3a8',2);disco(c,X+w*.2,Y-2,w*.28,'#fff3cf',2);disco(c,X-w*.25,Y+2,w*.3,'#f2b784',1)});
+ c.fillStyle='#5b8f91';for(let x=0;x<W;x++){const h=10+7*Math.sin(x/19)+5*Math.sin(x/7+2)+3*Math.sin(x/3.1);if(x<sx-sr*1.1||x>sx+sr*1.15)c.fillRect(x,Math.round(hz-Math.max(2,h)),1,Math.ceil(Math.max(2,h)))}
+ for(let y=hz;y<H;y++){const f=(y-hz)/(H-hz);c.fillStyle=f<.08?'#e9b877':f<.2?'#6fae9f':f<.45?'#2f8590':'#1b6878';c.fillRect(0,y,W,1)}
+ for(let i=0;i<W*1.3;i++){const y=hz+1+Math.floor(R()**1.6*(H-hz)*.6),p=Math.abs((i%W)-sx)<sr*(1+(y-hz)/30);c.fillStyle=p?'#ffe6a0':'#5fb3ae';c.fillRect(i%W,y,2+R()*6|0,1)}
+ const rx=Math.round(W*(W<200?.2:.3)),ry=hz+Math.round((H-hz)*.33);[[26,7,'#bfe8dc'],[23,6,'#2a7c88'],[18,4.6,'#bfe8dc'],[15,3.6,'#1f6b79'],[9,2.2,'#bfe8dc'],[6,1.3,'#0f4a58']].forEach(a=>disco(c,rx,ry,a[0],a[2],a[1]));
+ const cor={1:'#355864',2:'#f4f8f6',3:'#a9c3cb',4:'#4b6fa8'},k=W<200?1:Math.max(1,Math.round(W/190)),ax=sx-15*k,ay=Math.round(hz-sr*.95-9*k);AVE.forEach((l,j)=>[...l].forEach((q,i)=>{if(cor[q]){c.fillStyle=cor[q];c.fillRect(ax+i*k,ay+j*k,k,k)}}));
+ const g=x=>Math.round(H*.80-(x/W-.45)**2*H*.12*(x>W*.45?2.6:.6));for(let x=0;x<W;x++){const y=g(x);c.fillStyle='#8dbb4e';c.fillRect(x,y,1,H-y);c.fillStyle='#c9d766';c.fillRect(x,y,1,2);c.fillStyle='#4f8f45';c.fillRect(x,y+Math.round(H*.07),1,H)}
+ const tx=Math.round(W*(W<200?.76:.79)),th=Math.min(H*.6,W*(W<200?.72:.5));const V=['#8c2320','#cf4029','#f27a3a','#ffb553'],O=['#a34a1c','#e2802b','#f8b13f','#ffe07a'];
+ bordo(c,Math.round(tx-th*.34),g(tx-th*.34)+4,th*.26,R,O);torre(c,tx,g(tx)+5,th);
+ bordo(c,Math.round(tx+th*.30),g(tx+th*.3)+7,th*.36,R,V);bordo(c,Math.round(tx-th*.23),g(tx-th*.23)+10,th*.2,R,V);
+ bordo(c,Math.round(W*.02),g(0)+9,Math.min(H*.25,W*.22),R,V);if(W>230)bordo(c,Math.round(W*.12),g(W*.12)+12,H*.15,R,O);
+ for(let y=Math.round(H*.875);y<H+6;y+=7)for(let x=-(y%2)*4;x<W;x+=8){c.fillStyle='#2c6b3c';c.fillRect(x,y,8,7);c.fillStyle='#58a54a';c.fillRect(x+1,y-3,2,6);c.fillRect(x+4,y-4,2,7);c.fillStyle='#9ccf5a';c.fillRect(x+1,y-3,1,3);c.fillRect(x+4,y-4,1,3)}
+ for(let i=0;i<W*.16;i++){c.fillStyle=V[1+(i%3)];const x=R()*W|0,y=H*(.3+R()*.6)|0;c.fillRect(x,y,2,1);c.fillRect(x+1,y+1,1,1)}}
+function mapa(){const el=$('mapa'),r=el.getBoundingClientRect(),W=Math.ceil(r.width/3),H=Math.ceil(r.height/3);el.width=W;el.height=H;const c=el.getContext('2d'),R=rnd(5);
+ c.fillStyle='#8fd18a';c.fillRect(0,0,W,H);for(let i=0;i<W*H/60;i++){c.fillStyle=i%2?'#7cc27b':'#a8e09a';c.fillRect(R()*W|0,R()*H|0,2,1)}
+ c.fillStyle='#d8b878';c.fillRect(0,H*.46|0,W,30);c.fillStyle='#efd79c';c.fillRect(0,(H*.46|0)+3,W,24);
+ for(let x=0;x<W;x+=22)bordo(c,x+6,(H*.42|0)-(x%4),26,R,x%44?['#8c2320','#cf4029','#f27a3a','#ffb553']:['#a34a1c','#e2802b','#f8b13f','#ffe07a']);
+ const mx=W*.5|0,my=(H*.46|0)+1,P=[['....RRRR....','...RRRRRR...','..RRWWWWRR..','..KKKKKKKK..','..KSKSSKSK..','...SSSSSS...','..BBBYYBBB..','.SBBBYYBBBS.','.SBBBYYBBBS.','...DDDDDD...','...DD..DD...','...RR..RR...'],['....HHHH....','...HHHHHH...','..HHHHHHHH..','..HSKSSKSH..','..HSSSSSSH..','..HHGGGGHH..','...GGGGGG...','..SGGGGGGS..','...GGGGGG...','...WWWWWW...','....S..S....','....K..K....']],K={R:'#d8452e',W:'#fff',K:'#33333d',S:'#ffd2a8',B:'#2f6fb0',Y:'#f6c445',D:'#3c4664',H:'#8a5a34',G:'#4aa36a'};
+ P.forEach((q,n)=>{const x=mx-16+n*20;disco(c,x+6,my+13,6,'#b8955c',2);q.forEach((l,j)=>[...l].forEach((v,i)=>{if(K[v]){c.fillStyle=K[v];c.fillRect(x+i,my+j,1,1)}}))});
+ for(let y=(H*.46|0)+34;y<H+6;y+=8)for(let x=0;x<W;x+=9){c.fillStyle='#3f9a57';c.fillRect(x+1,y,7,5);c.fillStyle='#2c7a45';c.fillRect(x+3,y+2,3,4);c.fillStyle='#74c66b';c.fillRect(x+2,y-2,1,4);c.fillRect(x+6,y-2,1,4)}}
+let ant='';const ro=new ResizeObserver(()=>{const k=$('cena').clientWidth+'/'+$('mapa').clientWidth+'/'+$('cena').clientHeight;if(k!==ant){ant=k;cena();mapa()}});ro.observe($('cena'));ro.observe($('mapa'));
+}
+</script></body></html>

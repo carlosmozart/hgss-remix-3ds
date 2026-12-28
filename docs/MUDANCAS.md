@@ -222,29 +222,74 @@ As listas vêm das páginas do PokéHarbor
 ([Yellow 1.8.0](https://www.pokeharbor.com/2022/09/pokemon-recharged-yellow/),
 [Emerald 2.2.5](https://www.pokeharbor.com/2024/08/pokemon-recharged-emerald/)), lidas em
 27/12/2026, e não da documentação do autor. Só as ideias interessam: nada do código deles
-entra aqui. O esforço é uma estimativa.
+entra aqui. O esforço é uma estimativa. Decisões do autor em 28/12/2026; as aprovadas entram
+como **opção, desligada no início**.
 
 | Função | O que faria | Esforço | Efeito no PKHeX | Decisão |
 |---|---|---|---|---|
-| Modos Fácil e Desafio | O jogador escolhe a dificuldade; no Desafio, líderes, Elite Four e chefes têm equipes melhores | médio; as equipes mais fortes já existem na opção `Harder bosses` ([CHEFES.md](CHEFES.md)) | nenhum | a decidir |
-| Limite de nível | Até a próxima insígnia, ninguém passa do nível do líder | médio | nenhum | a decidir |
-| EXP extra | Mais experiência, que cresce com as insígnias. Reduz o treino repetitivo | pequeno | nenhum | a decidir |
-| Fugir com um botão | Sai na hora da batalha selvagem | pequeno | nenhum | a decidir |
-| Troca às cegas | Pergunta se quer trocar, sem dizer qual Pokémon vem | pequeno | nenhum | a decidir |
-| Revanche diária dos líderes | Sem depender do dia e da hora de cada um | médio | nenhum | a decidir |
-| Perder menos dinheiro | Ao perder uma batalha | pequeno | nenhum | a decidir |
-| Tipo do Hidden Power | Mostrado no resumo | pequeno | nenhum | a decidir |
-| Ícones de shiny | O ícone na equipe e no PC mostra a cor shiny | médio | nenhum | a decidir |
-| Day-Care direto para o PC | Com a equipe cheia, o Pokémon vai para uma caixa | médio | nenhum | a decidir |
-| Itens segurados na Pokédex | Mostra o que a espécie pode trazer | médio | nenhum | a decidir |
-| Árvores cortadas | Não voltam a crescer | médio | nenhum | a decidir |
-| Lures | Item que atrai os Pokémon raros da área | médio | nenhum, se usar os encontros da própria área | a decidir |
-| Cor própria | Pequena variação de cor por Pokémon, como em Pokémon Stadium | grande | nenhum, é só visual | a decidir |
+| Modos Fácil e Desafio | O jogador escolhe a dificuldade; no Desafio, líderes, Elite Four e chefes têm equipes melhores | médio; as equipes mais fortes já existem na opção `Harder bosses` ([CHEFES.md](CHEFES.md)) | nenhum | Fora |
+| Limite de nível | Até a próxima insígnia, ninguém passa do nível do líder | médio | nenhum | Opção |
+| EXP extra | Mais experiência, que cresce com as insígnias. Reduz o treino repetitivo | pequeno | nenhum | Opção: até o dobro |
+| Fugir com um botão | Sai na hora da batalha selvagem | pequeno | nenhum | Fora |
+| Troca às cegas | Pergunta se quer trocar, sem dizer qual Pokémon vem | pequeno | nenhum | Fora |
+| Revanche diária dos líderes | Sem depender do dia e da hora de cada um | médio | nenhum | Opção |
+| Perder menos dinheiro | Ao perder uma batalha | pequeno | nenhum | Fora |
+| Tipo do Hidden Power | Mostrado no resumo | pequeno | nenhum | Opção |
+| Ícones de shiny | Uma estrela no ícone, na equipe e no PC | médio | nenhum | Opção |
+| Day-Care direto para o PC | Com a equipe cheia, o Pokémon vai para uma caixa | médio | nenhum | Opção |
+| Itens segurados na Pokédex | Mostra o que a espécie pode trazer | médio | nenhum | Opção |
+| Árvores cortadas | Não voltam a crescer | médio | nenhum | Fora |
+| Lures | Item que atrai os Pokémon raros da área | médio | nenhum, se usar os encontros da própria área | Fora |
+| Cor própria | Pequena variação de cor por Pokémon, como em Pokémon Stadium | grande | nenhum, é só visual | Fora |
 
 **Já temos ou já aprovamos:** aviso de Repelente, MO sem ensinar, esquecer MOs, DexNav,
 Everstone, brinde das 10 Poké Bolas, Exp. Share, trocar itens, quatro itens registrados,
 aviso de Pickup, desligar ligações, texto rápido, tipo e categoria do golpe na batalha.
 **Já recusados:** Nuzlocke, conquistas, Mints e treino extremo.
+
+## Funções novas programadas (28/12/2026)
+
+Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
+[`9566`](../port/ajustes/9566_remix_avisos.py). Todas ficam na aba REMIX do menu (L + R + Y).
+
+| Função | Chave no `config.txt` | No início | Como usar |
+|---|---|---|---|
+| EXP extra | `exp_mult` | Desligado | 1,25X, 1,5X ou 2X |
+| Compart. Exp. | `exp_share6` | Desligado | Geração 6 ou Equilibrado, só com o item. Um aviso diz que o resto da equipe ganhou EXP |
+| Limite de nível | `level_cap` | Desligado | Até a próxima insígnia |
+| EXP por captura | `catch_exp` | Desligado | Automático |
+| Sem veneno no mapa | `no_field_poison` | Desligado | Automático |
+| Aviso da Habilidade Pegar | `pickup_note` | Desligado | Aviso depois da batalha |
+| Guardar item ao soltar | `release_item` | Desligado | Ao soltar no PC |
+| Tipo do Poder Oculto | `hp_type` | Desligado | No resumo e na batalha |
+| Sem ligações de conversa | `no_idle_calls` | Desligado | As da história continuam |
+| Relembrar golpes | `relearn` | Desligado | RELEMBRAR no menu do Pokémon; “+ evoluções” soma os golpes das formas anteriores |
+| Apelido no menu | `party_rename` | Desligado | APELIDO no menu do Pokémon |
+| Trocar itens entre a equipe | `swap_items` | Desligado | TROCAR no menu do item |
+| Curar a equipe | `party_heal` | Ligado | Y duas vezes na tela da equipe |
+| Usar vários de uma vez | `use_many` | Ligado | Escolhe a quantidade ao usar Doce Raro ou vitamina |
+| Última Bola | `last_ball` | Ligado | L no menu da batalha mostra a Bola; L de novo joga |
+| Atributos, clima e turnos | `battle_field` | Desligado | Página CAMPO do painel Y da batalha |
+| Organizar a Bolsa | `bag_sort` | Desligado | Por tipo ou por nome, ao abrir. A nova ordem fica no save |
+| Mais itens registrados | `more_reg` | Desligado | R + Y e L + Y. O save só guarda dois: estes ficam no `config.txt` |
+| Da Creche para o PC | `daycare_pc` | Desligado | Com seis na equipe |
+| Tempo das Frutas | `berry_time` | Desligado | Aviso no aparelho dos vasos |
+| Revanche diária | `daily_leaders` | Desligado | Ligar para o líder, com as 16 insígnias; uma vez por dia cada |
+| Itens na Pokédex | `dex_items` | Desligado | Aviso ao abrir DETALHES de uma espécie capturada |
+| Bônus da Pokédex | `dex_bonus` | Desligado | Com a Nacional completa: Ovos como no Oval Charm e o triplo da chance de shiny |
+| Estrela nos shiny | `shiny_icon` | Desligado | Equipe, PC e batalha |
+| Trocar na captura | `catch_swap` | Desligado | Com seis na equipe, escolhe quem sai logo depois da batalha |
+| Nome de quem fala | `speaker_name` | Desligado | Etiqueta só nas falas que já traziam “Nome: ” no texto |
+
+Cuidados tomados:
+
+- **Trocar na captura** não deixa sair o único que sabe um golpe de MO, para ninguém ficar preso.
+- Pokémon que vai para o PC com Carta devolve a Carta em branco à Bolsa, porque as Caixas não guardam Cartas.
+- **Bônus da Pokédex** sorteia outro PID inteiro, com a natureza da Everstone respeitada: os shiny continuam legais.
+- Ficam de fora os Pokémon de evento, que esperam a escolha das espécies.
+
+Vistas no emulador em 28/12/2026, menos três: bônus da Pokédex, sem ligações de conversa e aviso da
+Habilidade Pegar. Nenhuma foi testada ainda no New 3DS.
 
 ## Encontros selvagens otimizados
 
@@ -265,7 +310,7 @@ Pedido em 27/12/2026:
   logotipo.
   Em 28/12/2026 o New 3DS travou com o pacote versão 8, que tinha este Lugia, e a imagem não apareceu. Causa não
   confirmada; um banner do Lugia maior já tinha travado o menu HOME do autor do port. O pacote versão 9 usa o banner
-  parado (`BANNER=flat` no Makefile) até o teste no console.
+  parado até o teste no console; o `compilar.sh` já o escolhe (`BANNER=flat`).
 
 ## Medida do MAGIKARP em centímetros
 

@@ -3,6 +3,7 @@
 Projeto independente de Pokémon HeartGold e SoulSilver para New 3DS: tradução para o português do Brasil, correção de
 defeitos do original e funções novas, quase todas opcionais. Em desenvolvimento, começando por SoulSilver (US).
 
+- **Conhecer e montar:** a página de divulgação está em [docs/divulgacao](docs/divulgacao/index.html), com as funções e o passo a passo.
 - **Traduzir:** [docs/TRADUZIR.md](docs/TRADUZIR.md) mostra como continuar em qualquer PC.
 - **Compilar:** [tools/fase1/compilar.sh](tools/fase1/compilar.sh), no Ubuntu (WSL2). Ele baixa o port num commit fixo e aplica `port/ajustes/`.
 - **Planos e mudanças:** [ROADMAP](docs/ROADMAP.md), [mudanças](docs/MUDANCAS.md), [testes](docs/TESTES.md), [bugs](docs/BUGS.md), [chefes](docs/CHEFES.md) e [encontros](docs/ENCONTROS.md).

@@ -87,7 +87,26 @@ Vêm desligadas; ligue só para testar.
 - [ ] Fronteira de Batalha: roleta do Arcade e etiquetas CATEG. do Palco. (visto no emulador em 28/12/2026)
 - [ ] Registro de Batalhas: menus e Registro da Fronteira vazio vistos no emulador; falta com vídeos e estatísticas.
 
-## 9. Conexão
+## 9. Funções novas (aba REMIX do menu L + R + Y)
+
+- [ ] EXP extra e EXP por captura: a mensagem mostra o valor certo e a subida de nível não trava.
+- [ ] Compart. Exp. novo, com e sem o item.
+- [ ] Limite de nível: para no nível do próximo líder.
+- [ ] RELEMBRAR, APELIDO e TROCAR na tela da equipe.
+- [ ] Y duas vezes na tela da equipe: cura e gasta os remédios da Bolsa.
+- [ ] Usar 5 Doces Raros de uma vez, com golpe novo e evolução no meio.
+- [ ] L duas vezes na batalha: joga a última Bola.
+- [ ] Painel Y da batalha, página CAMPO, com clima e atributos alterados.
+- [ ] Bolsa por tipo e por nome; R + Y e L + Y com itens registrados.
+- [ ] Creche com seis na equipe: o Ovo vai para o PC.
+- [ ] Vasos de Frutas: tempo que falta.
+- [ ] Ligar para um líder depois das 16 insígnias.
+- [ ] Pokédex: itens dos selvagens.
+- [ ] Estrela nos shiny: equipe, PC e batalha.
+- [ ] Captura com seis na equipe: trocar um e depois recusar com B.
+- [ ] Nome de quem fala: Professor Elm, Mamãe e um líder.
+
+## 10. Conexão
 
 Sozinho:
 

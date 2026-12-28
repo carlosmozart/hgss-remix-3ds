@@ -5,8 +5,40 @@
 LINHAS: aba -> (linha do port, nome, explicacao). O nome da linha e o do codigo do port (numero ou k...Item).
 VALORES: o que aparece no lugar de cada valor. O config.txt e o log continuam com as chaves originais."""
 
-ABAS = ['VISUAL', 'BATALHA', 'JOGO', 'SISTEMA', 'TESTES']
+ABAS = ['VISUAL', 'BATALHA', 'JOGO', 'REMIX', 'SISTEMA', 'TESTES']
+ABAS_JOGADOR = 5  # as demais so aparecem com SELECT
 PAINEL = ' Precisa do Menu inferior.'
+
+# opcoes novas: (linha, nome no log, chave do config.txt, valores, nome, explicacao); viram a aba REMIX, nesta ordem
+SN = ['OFF', 'ON']
+NOVAS = [
+    ('kRxExpMult', 'EXP BONUS', 'exp_mult', ['OFF', '1.25X', '1.5X', '2X'], 'EXP extra', 'Mais experiência nas batalhas, até o dobro. O limite de nível continua valendo.'),
+    ('kRxExpShare', 'EXP SHARE', 'exp_share6', ['OFF', 'GEN 6', 'BALANCED'], 'Compart. Exp. novo', 'Com o item na Bolsa ou na equipe. “Geração 6”: quem luta ganha tudo, e os outros, metade. “Equilibrado”: os grupos dividem essa EXP.'),
+    ('kRxCatchExp', 'CATCH EXP', 'catch_exp', SN, 'EXP por captura', 'Capturar um Pokémon também dá experiência.'),
+    ('kRxLevelCap', 'LEVEL CAP', 'level_cap', SN, 'Limite de nível', 'Ninguém passa do nível do próximo líder. Vale para a EXP das batalhas e o Doce Raro.'),
+    ('kRxHpType', 'HIDDEN POWER', 'hp_type', SN, 'Tipo do Poder Oculto', 'Mostra o tipo e o poder verdadeiros do Poder Oculto no resumo e na batalha.'),
+    ('kRxPickup', 'PICKUP NOTE', 'pickup_note', SN, 'Aviso da Hab. Pegar', 'Depois da batalha, avisa quem pegou um item com Pegar ou Coleta de Mel.'),
+    ('kRxPoison', 'NO FIELD POISON', 'no_field_poison', SN, 'Sem veneno no mapa', 'Pokémon envenenados não perdem PS enquanto você anda.'),
+    ('kRxCalls', 'NO IDLE CALLS', 'no_idle_calls', SN, 'Sem ligações de conversa', 'Ninguém liga só para conversar. As ligações da história continuam, e você ainda pode ligar para os outros.'),
+    ('kRxRelease', 'KEEP ITEM', 'release_item', SN, 'Guardar item ao soltar', 'Ao soltar um Pokémon no PC, o item que ele segura volta para a Bolsa.'),
+    ('kRxRelearn', 'RELEARN MOVES', 'relearn', ['OFF', 'ON', '+ EARLIER FORMS'], 'Relembrar golpes', 'RELEMBRAR no menu do Pokémon, sem Escama de Coração. “+ evoluções” inclui os golpes das formas anteriores.'),
+    ('kRxRename', 'RENAME', 'party_rename', SN, 'Apelido no menu', 'APELIDO no menu do Pokémon, como no Avaliador de Nomes. Só vale para os que você capturou.'),
+    ('kRxSwap', 'SWAP ITEMS', 'swap_items', SN, 'Trocar itens', 'TROCAR no menu do item passa o item de um Pokémon para outro da equipe.'),
+    ('kRxHeal', 'HEAL PARTY', 'party_heal', SN, 'Curar a equipe', 'Na tela da equipe, Y duas vezes cura todos com os remédios da Bolsa, do mais fraco ao mais forte.'),
+    ('kRxMany', 'USE MANY', 'use_many', SN, 'Usar vários', 'Escolha quantos Doces Raros ou vitaminas usar de uma vez.'),
+    ('kRxBall', 'LAST BALL', 'last_ball', SN, 'Última Bola', 'Contra um Pokémon selvagem, L mostra a última Poké Bola usada, e L de novo joga.'),
+    ('kRxField', 'FIELD PAGE', 'battle_field', SN, 'Campo no painel Y', 'Y na batalha mostra os atributos alterados, o clima, as barreiras e quantos turnos faltam.'),
+    ('kRxSort', 'BAG SORT', 'bag_sort', ['OFF', 'BY TYPE', 'BY NAME'], 'Organizar a Bolsa', 'Ao abrir a Bolsa, põe os itens em ordem. A nova ordem fica no save.'),
+    ('kRxReg', 'MORE SHORTCUTS', 'more_reg', SN, 'Mais itens registrados', 'Registre mais dois itens na Bolsa: use com R + Y e L + Y. Registre de novo para tirar.'),
+    ('kRxDaycare', 'DAY CARE TO PC', 'daycare_pc', SN, 'Da Creche para o PC', 'Com seis na equipe, o Ovo ou o Pokémon que sai da Creche vai para uma Caixa.'),
+    ('kRxBerry', 'BERRY TIMER', 'berry_time', SN, 'Tempo das Frutas', 'Nos vasos de Frutas, mostra o que está plantado e quanto falta para colher.'),
+    ('kRxLeaders', 'DAILY LEADERS', 'daily_leaders', SN, 'Revanche diária', 'Com as 16 insígnias, os líderes aceitam a revanche em qualquer dia e hora, uma vez por dia. Ligue para eles.'),
+    ('kRxDexItems', 'DEX ITEMS', 'dex_items', SN, 'Itens na Pokédex', 'A página de uma espécie capturada diz que itens os selvagens trazem.'),
+    ('kRxDexBonus', 'DEX BONUS', 'dex_bonus', SN, 'Bônus da Pokédex', 'Com a Pokédex Nacional completa: mais Ovos na Creche e o triplo da chance de shiny.'),
+    ('kRxStar', 'SHINY STAR', 'shiny_icon', SN, 'Estrela nos shiny', 'O ícone de um shiny ganha uma estrela na equipe, no PC e na batalha.'),
+    ('kRxCatch', 'CATCH SWAP', 'catch_swap', SN, 'Trocar na captura', 'Com seis na equipe, a captura vai para o PC e o jogo pergunta quem você quer trocar por ela.'),
+    ('kRxSpeaker', 'SPEAKER NAME', 'speaker_name', SN, 'Nome de quem fala', 'O nome sai da fala e aparece numa etiqueta sobre a caixa de texto.'),
+]
 
 LINHAS = [
     [('2', 'Tela larga', 'Só na tela de cima. “Campo” mostra mais cenário; “Tudo” inclui batalhas e menus.'),
@@ -64,6 +96,7 @@ LINHAS = [
      ('132', 'Tocar para voar', 'Toque num lugar do mapa de Johto para voar até lá.' + PAINEL),
      ('130', 'Música constante', 'A música não abaixa mais perto de água, árvores e cachoeiras.'),
      ('131', 'Volume parelho', 'Iguala o volume da música entre as áreas.')],
+    [(it, nome, dica) for it, _, _, _, nome, dica in NOVAS],
     [('76', 'Menu inferior', 'Painel de Johto na tela de baixo. “Não” deixa a tela de toque original.'),
      ('kHandlesItem', 'Alças do painel', 'Faixa fina ao lado do mapa: o meio recolhe os botões, e o alto esconde as abas. Toque de novo para trazê-los de volta.'),
      ('kMobilePcItem', 'PC em qualquer lugar', 'O botão CAIXAS na tela da equipe abre as Caixas do PC de qualquer lugar, desde que você tenha um Pokémon.'),
@@ -82,9 +115,10 @@ VALORES = {
     'LEGAL ONLY': 'Só legais', 'ON + TOWNS': 'Sim + cidades', 'CAMERA': 'Câmera', 'LIVE': 'Ao vivo',
     'CLOSE': 'Perto', 'WIDE': 'Larga', 'HIGH': 'Alta', 'NATIVE': 'Largo', 'INSTANT': 'Na hora',
     'PARTNER': 'Parceiro', 'FESTIVALS': 'Festivais', 'A: EXPORT': 'A: exportar', 'EXPORT ON CLOSE': 'Ao fechar',
+    'GEN 6': 'Geração 6', 'BALANCED': 'Equilibrado', '1.25X': '1,25X', '1.5X': '1,5X', '+ EARLIER FORMS': '+ evoluções', 'BY TYPE': 'Por tipo', 'BY NAME': 'Por nome',
 }
 # valores que ficam como estao
-IGUAIS = {'1:1', '-2', '-1', '0', '+1', '+2', '1X', '1.5X', '2X', '4X', '1', '2', '3', '4', '5', '6',
+IGUAIS = {'1:1', '-2', '-1', '0', '+1', '+2', '1X', '2X', '4X', '1', '2', '3', '4', '5', '6',
           '1/8192', '1/4096', '1/2048', '1/1024', 'DS'}
 
 

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Funções novas do remix</title>
+<meta name="claude:search" content="Página para celular com 14 ideias de funções para um remix de HeartGold e SoulSilver, inspiradas nas hackroms Recharged. Cada ideia mostra como o jogo é hoje, como ficaria, o esforço e uma recomendação. Dá para aprovar, recusar ou pedir mudança, escolher o que programar primeiro e copiar as respostas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141d2e);--ink:light-dark(#1c2a42,#e9eef6);--soft:light-dark(#54637b,#a9b7cc);--line:light-dark(#d5dde8,#33425c);--pane:light-dark(#eef3f9,#1d2940);--sky:light-dark(#a9cbe6,#22355a);--roof:#c8452f;--ok:light-dark(#22724e,#79d3a7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Nunito Sans",sans-serif;line-height:1.1;margin:0}p{margin:0}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:32px}h3{font-size:21px}
+.in{max-width:1000px;margin:auto;padding-inline:16px}
+header{background:var(--sky);padding-block:24px 22px}
+header p{max-width:62ch;margin:6px 0 14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--roof);outline-offset:2px}
+#mapa{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+#mapa button{min-height:48px;padding:6px 12px;border:0;border-radius:10px;background:var(--bg);font-weight:600;font-size:15px;line-height:1.2;text-align:start}
+#mapa [data-e=sim]{background:var(--ok);color:var(--bg)}#mapa [data-e=mudar]{background:var(--roof);color:#fff}#mapa [data-e=nao]{background:none;box-shadow:inset 0 0 0 1.5px var(--ink);text-decoration:line-through}
+main{padding-block:28px 36px}
+section{margin-bottom:40px}section>p{max-width:65ch;margin:6px 0 16px}
+.lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+article{background:var(--pane);border-radius:12px;padding:16px;scroll-margin-top:12px;display:flex;flex-direction:column}
+article h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+article h3 small{flex:none;font:600 14px "Nunito Sans",sans-serif;color:var(--soft)}
+dl{margin:8px 0 10px}dt{font-size:14px;font-weight:700;color:var(--soft);margin-top:6px}dd{margin:0}
+.rec{border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.linha{display:flex;flex-wrap:wrap;gap:8px}
+article .linha{margin-top:auto;padding-top:12px}
+.bt{flex:none;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg)}
+.bt[aria-pressed=true]{background:var(--ok);color:var(--bg);border-color:var(--ok)}
+.bt.m[aria-pressed=true]{background:var(--roof);color:#fff;border-color:var(--roof)}
+.bt.r[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+textarea{width:100%;min-height:72px;margin-top:10px;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:inherit}
+#fila{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 24px}
+#fila button{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;width:100%;min-height:60px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:start}
+#fila i{display:grid;place-items:center;width:34px;height:34px;border:2px solid var(--line);border-radius:50%;font:700 17px "Baloo 2",sans-serif}
+#fila [aria-pressed=true] i{background:var(--roof);border-color:var(--roof);color:#fff}
+#fila b{display:block;line-height:1.25}#fila small{font-size:14px;color:var(--soft)}
+footer{background:var(--sky);padding-block:26px 34px}footer p{margin:6px 0 14px}
+.cop{min-height:48px;padding:8px 20px;border:0;border-radius:24px;background:var(--roof);color:#fff;font-weight:700}
+#saida{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+</style></head><body>
+<header><div class="in"><h1>Funções novas do remix</h1><p>São 14 ideias das hackroms Recharged. O que você aprovar entra como opção, desligada no início. Nenhuma torna seus Pokémon ilegais no PKHeX. Toque numa ideia para ir até ela.</p><div id="mapa"></div></div></header>
+<main class="in"><div id="corpo"></div>
+<section><h2>O que programar primeiro?</h2><p>Estas 21 você já aprovou, mas ainda não estão no jogo. Toque nas que quer antes, na ordem; toque de novo para tirar. Se não escolher, começo pelas de esforço pequeno.</p><div id="fila"></div></section></main>
+<footer><div class="in"><h2>Suas respostas</h2><p id="conta"></p><div class="linha"><button class="bt" id="todos">Seguir as sugestões no resto</button><button class="bt" id="desfaz" hidden>Desfazer</button><button class="cop" id="copia">Copiar respostas</button></div><p style="margin-top:12px">Depois é só colar no chat. Nada é programado antes disso.</p><div id="saida" aria-live="polite"></div></div></footer>
+<script>{
+// cada ideia: id, nome, esforço, hoje, como ficaria, sugestão (sim, mudar ou nao), motivo, texto da mudança sugerida
+const G=[
+['Dificuldade','Para quem acha o jogo fácil, ou difícil demais.',[
+['modos','Modos Fácil e Desafio','médio','Não há escolha de dificuldade. A opção Chefes mais difíceis já existe no remix.','Uma escolha só, no menu, que liga um conjunto de opções de uma vez.','mudar','Faria só o Desafio, juntando Chefes mais difíceis, Limite de nível e Troca às cegas. O Fácil pediria equipes novas para todos os chefes.','Só o modo Desafio, juntando as opções que já existem.'],
+['limite','Limite de nível','médio','Dá para treinar à vontade e passar muito do líder.','Quem chega ao nível do próximo líder para de ganhar EXP até a insígnia. Com Chefes mais difíceis ligada, vale o nível novo deles.','sim','Combina com as equipes que você aprovou: a luta não se resolve só com nível.'],
+['cegas','Troca às cegas','pequeno','O jogo diz qual Pokémon vem antes de perguntar se você quer trocar.','Ele pergunta, mas não diz qual vem.','sim','É simples e deixa a luta mais justa sem mudar a equipe de ninguém.'],
+['exp','EXP extra','pequeno','A EXP é a do jogo original.','Você ganha mais EXP conforme as insígnias.','nao','Você já aprovou o Compart. Exp. da Geração 6, que resolve o treino repetitivo. As duas juntas deixariam o jogo fácil.'],
+['dinheiro','Perder menos dinheiro','pequeno','A perda cresce com o nível e as insígnias: até 6.000 com um Pokémon nível 50 e 8 insígnias.','A perda cai pela metade.','nao','A perda já é pequena perto do que os Treinadores pagam no fim do jogo.']]],
+['Menos espera','Coisas que tomam tempo sem acrescentar nada.',[
+['fugir','Fugir com um botão','pequeno','Você espera a entrada da batalha e toca em FUGIR.','Um botão tenta fugir assim que o menu aparece. A chance de escapar é a do original.','sim','Ajuda em cavernas, e as Habilidades que prendem você continuam valendo.'],
+['revanche','Revanche diária dos líderes','médio','Cada líder só aceita pelo telefone num dia da semana e horário próprios. A luta é no Dojo de Saffron.','Ligue em qualquer dia e hora, uma vez por dia para cada líder. A luta continua no Dojo.','sim','É o melhor conteúdo do pós-jogo e quase ninguém vê, por causa dos horários.'],
+['creche','Da Creche direto para o PC','médio','Com seis na equipe, não dá para retirar o Pokémon nem receber o Ovo.','O Pokémon ou o Ovo vai para uma Caixa, com um aviso.','sim','Poupa idas e voltas de quem choca ovos.'],
+['arvores','Árvores cortadas','médio','A árvore volta quando você sai da área e retorna.','Uma vez cortada, não volta mais.','nao','Precisa guardar cada árvore no save. Campo sem MO já tira a parte chata.']]],
+['Mais informação','O que hoje pede consulta fora do jogo.',[
+['poder','Tipo do Poder Oculto','pequeno','O resumo mostra Normal, mas o tipo real vem dos IVs.','O resumo mostra o tipo real do golpe.','sim','É barato e útil. Combina com os IVs no resumo, que já existem.'],
+['itens','Itens dos selvagens na Pokédex','médio','A Pokédex não diz que itens a espécie pode trazer.','Uma linha com o item comum e o raro, depois de capturar a espécie.','sim','Evita procurar na internet quem traz cada item.'],
+['icones','Ícones de shiny','médio','O ícone na equipe e no PC é igual para todos.','O ícone de um shiny mostra a cor dele.','mudar','Os ícones do jogo dividem poucas paletas, e recolorir 493 dá muito trabalho. Uma estrela ao lado do ícone resolve.','Uma estrela no ícone, em vez de recolorir.']]],
+['Conteúdo novo','As que mais mudam o jogo.',[
+['iscas','Iscas','médio','Não existem. Mel Doce e Aroma Doce atraem os da própria área.','Um item que deixa os Pokémon raros da área mais comuns por um tempo.','nao','A Busca DexNav já faz isso. Um item que não existe no HGSS também atrapalha trocas e editores de save.'],
+['cor','Cor própria','grande','Pokémon da mesma espécie têm a mesma cor.','Cada um tem uma pequena variação de tom, como em Pokémon Stadium. É só visual.','nao','Dá muito trabalho e pode confundir quem procura shiny.']]]];
+const F=[
+['relembrar','Relembrar golpes','No menu do Pokémon, sem Escama de Coração. Inclui os das formas anteriores.','médio'],
+['expshare','Compart. Exp. da Geração 6','Depois de conseguir o item, toda a equipe ganha EXP.','médio'],
+['bola','Última Bola','Um botão lança de novo a última Poké Bola usada.','médio'],
+['curar','Curar a equipe','Um botão usa os remédios da Bolsa em todos.','médio'],
+['varios','Usar vários de uma vez','Escolher quantos Doces Raros ou vitaminas usar.','médio'],
+['charms','Bônus por completar a Pokédex','Mais ovos e mais chance de shiny.','médio'],
+['evento','Pokémon de evento','Uma pessoa entrega depois da Liga. Falta escolher quais.','grande'],
+['veneno','Sem veneno no mapa','Quem está envenenado não perde PS ao andar.','pequeno'],
+['ligacoes','Sem ligações de conversa','As ligações da história continuam.','pequeno'],
+['pickup','Aviso da Habilidade Pegar','Avisa quando o Pokémon achou um item após a batalha.','pequeno'],
+['soltar','Guardar item ao soltar','O item do Pokémon solto volta para a Bolsa.','pequeno'],
+['atributos','Mudanças de atributo','A batalha mostra o que subiu e desceu.','médio'],
+['clima','Clima e turnos','Quantos turnos faltam para o clima e as barreiras.','médio'],
+['expcap','EXP por captura','Capturar também dá experiência.','médio'],
+['organizar','Organizar a Bolsa','Um botão ordena por tipo e por nome.','médio'],
+['trocar','Trocar itens entre a equipe','Passa o item direto de um Pokémon para outro.','médio'],
+['apelido','Apelido no menu','Muda o apelido sem ir a Goldenrod.','médio'],
+['registrados','Mais itens registrados','Até quatro, em vez de dois.','médio'],
+['frutas','Lista de Frutas','As plantadas e o tempo que falta.','médio'],
+['trocacap','Troca na captura','Com a equipe cheia, pergunta quem sai.','grande'],
+['quem','Nome de quem fala','Etiqueta com o nome sobre a mensagem.','grande']];
+const $=i=>document.getElementById(i),T=G.flatMap(g=>g[2]),ROT={sim:'aprovar',mudar:'aprovar com ajuste',nao:'deixar de fora'};
+const vazio=()=>({v:{},n:{},f:[]});let R=vazio(),antes=null;
+try{R=Object.assign(R,JSON.parse(localStorage.getItem('funcoes-resp')||'{}'))}catch(e){}
+const salva=()=>{try{localStorage.setItem('funcoes-resp',JSON.stringify(R))}catch(e){}};
+$('mapa').innerHTML=T.map(t=>`<button data-ir="${t[0]}">${t[1]}</button>`).join('');
+$('corpo').innerHTML=G.map(g=>`<section><h2>${g[0]}</h2><p>${g[1]}</p><div class="lista">${g[2].map(t=>`<article id="${t[0]}"><h3>${t[1]}<small>esforço ${t[2]}</small></h3><dl><dt>Hoje</dt><dd>${t[3]}</dd><dt>Como ficaria</dt><dd>${t[4]}</dd></dl><p class="rec"><b>Sugiro ${ROT[t[5]]}.</b> ${t[6]}</p><div class="linha">${[['sim','','Aprovo'],['mudar','m','Com ajuste'],['nao','r','Não quero']].map(b=>`<button class="bt ${b[1]}" data-k="${t[0]}" data-v="${b[0]}">${b[2]}</button>`).join('')}</div><textarea id="nota-${t[0]}" data-n="${t[0]}" aria-label="O que ajustar em ${t[1]}" placeholder="O que ajustar?" hidden></textarea></article>`).join('')}</div></section>`).join('');
+$('fila').innerHTML=F.map(f=>`<button data-f="${f[0]}"><i></i><span><b>${f[1]}</b><small>${f[2]} Esforço ${f[3]}.</small></span></button>`).join('');
+const por=(t,v)=>{R.v[t[0]]=v;if(v==='mudar'&&!R.n[t[0]]&&t[7])R.n[t[0]]=t[7]};
+function marca(){
+ document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',R.v[b.dataset.k]===b.dataset.v));
+ document.querySelectorAll('[data-ir]').forEach(b=>b.dataset.e=R.v[b.dataset.ir]||'');
+ document.querySelectorAll('[data-n]').forEach(a=>{const k=a.dataset.n;a.hidden=R.v[k]!=='mudar';if(a!==document.activeElement)a.value=R.n[k]||''});
+ document.querySelectorAll('[data-f]').forEach(b=>{const i=R.f.indexOf(b.dataset.f);b.setAttribute('aria-pressed',i>=0);b.querySelector('i').textContent=i<0?'':i+1});
+ const q=v=>T.filter(t=>(R.v[t[0]]||'')===v).length;
+ $('conta').textContent=`Aprovadas: ${q('sim')}. Com ajuste: ${q('mudar')}. Recusadas: ${q('nao')}. Sem resposta: ${q('')}. Na frente da fila: ${R.f.length}.`;
+ $('todos').hidden=!q('');$('desfaz').hidden=!antes;$('saida').textContent='';
+}
+$('mapa').onclick=e=>{const b=e.target.closest('[data-ir]');if(b)$(b.dataset.ir).scrollIntoView({block:'start'})};
+$('corpo').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const t=T.find(t=>t[0]===b.dataset.k);por(t,R.v[t[0]]===b.dataset.v?'':b.dataset.v);antes=null;salva();marca()};
+$('corpo').oninput=e=>{const k=e.target.dataset.n;if(k){R.n[k]=e.target.value;salva()}};
+$('fila').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;const k=b.dataset.f,i=R.f.indexOf(k);i<0?R.f.push(k):R.f.splice(i,1);antes=null;salva();marca()};
+$('todos').onclick=()=>{antes=JSON.stringify(R);T.forEach(t=>{if(!R.v[t[0]])por(t,t[5])});salva();marca()};
+$('desfaz').onclick=()=>{R=JSON.parse(antes);antes=null;salva();marca()};
+$('copia').onclick=async()=>{const f=v=>T.filter(t=>(R.v[t[0]]||'')===v),j=v=>f(v).map(t=>t[1]).join(', '),l=['Funções novas do remix'];
+ if(f('sim').length)l.push('Aprovo: '+j('sim'));f('mudar').forEach(t=>l.push(`Com ajuste, ${t[1]}: ${(R.n[t[0]]||'').trim()||'(sem detalhe)'}`));
+ if(f('nao').length)l.push('Não quero: '+j('nao'));if(f('').length)l.push('Sem resposta: '+j(''));
+ if(R.f.length)l.push('Programar primeiro: '+R.f.map(k=>F.find(x=>x[0]===k)[1]).join(', '));
+ const t=l.join('\n');try{await navigator.clipboard.writeText(t);$('saida').textContent='Copiado:\n'+t}catch(e){$('saida').textContent='Selecione e copie:\n'+t}};
+marca();
+}</script></body></html>

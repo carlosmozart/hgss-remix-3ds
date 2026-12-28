@@ -92,6 +92,8 @@ compilar() {
   python3 "$AJUSTES/plataforma/aplicar.py" "$PORT"
   export PSPOKE_QOL_INSTANT_TEXT=0 PSPOKE_QOL_MOVE_BUFFS=0
   export PSPOKE_QOL_TRADE_EVOS=1 PSPOKE_QOL_REPEL_PROMPT=1 PSPOKE_QOL_FORGET_HMS=1
+  # Banner parado no .cia: o Lugia em 3D e o suspeito de travar o menu HOME (docs/MUDANCAS.md).
+  export BANNER=${BANNER:-flat}
   mkdir -p "$BASE/logs"
   local log="$BASE/logs/build-$(date +%Y%m%d-%H%M%S).log"
   echo "Compilando. Registro completo: $log"
