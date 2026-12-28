@@ -1,0 +1,125 @@
+# Clube Wi-Fi: convites, grupos e chat de voz.
+#! nomes dialogo
+[1] Conectando à Nintendo Wi-Fi Connection... Aguarde...
+[2] {V3, 0, 0} procura alguém para batalhar.
+[3] {V3, 0, 0} procura alguém para trocar.
+[4] {V3, 0, 0} procura alguém para cozinhar.
+[5] {V3, 0, 0} procura alguém para a Fronteira de Batalha.
+[6] {V3, 0, 0} procura gente://{STRVAR_3 0, 1, 0}.
+[7] ~139:{V3, 0, 0} está à espera.
+[8] ~142:O que você quer procurar?
+[9] ~142:Procurando participantes...
+[10] ~127:Cancelar o seu convite?
+[11] ~130:{V3, 0, 0} chamou você!
+[12] Quer se desconectar da Nintendo WFC?
+[14] {V3, 0, 0} chamou você para um chat de voz!
+[15] ~158:{V3, 0, 0} parece sem tempo...
+[16] Não dá para se conectar com {V3, 0, 0}.
+[17] ~114:Chamando {V3, 0, 0}...
+[18] ~142:{V3, 0, 0} não respondeu...
+[19] ~151:{V3, 0, 0} encerrou o chat.
+[20] Quer encerrar//este chat de voz?
+[21] ~134:Nintendo Wi-Fi Connection
+[27] ~58:EM BATALHA
+[28] ~30:TROCA
+[29] ~54:TROCANDO...
+[30] ~42:COZINHA
+[31] ~66:COZINHANDO...
+[32] ~81:FRONT. BATALHA
+[33] ~64:NO DESAFIO...
+[34] ~30:JOGOS
+[35] ~48:JOGANDO...
+[36] ~62:CHAT DE VOZ
+[39] ~30:PEDIR
+[41] ~36:VOLTAR
+[43] ~30:GRUPO
+[44] ~48:BATALHAS
+[45] ~39:V: {V53, 0, 0}
+[46] ~39:D: {V53, 0, 0}
+[47] ~36:TROCAS
+[49] ~82:POFFINS FEITOS
+[51] ~82:ÚLTIMA PARTIDA
+[52] ~30:TORRE
+[53] ~42:FÁBRICA
+[54] ~42:CASTELO
+[55] ~30:PALCO
+[56] ~36:ARCADE
+[57] ~23:ANT.
+[58] ~30:ATUAL
+[59] ~42:RECORDE
+[60] ~46:NÍVEL 50
+[61] ~64:NÍVEL LIVRE
+[62] ~78:ALUGUEL/TROCA
+[63] ~36:PONTOS
+[65,68] ~81:VITÓRIAS: {V53, 0, 0}
+[67] ~45:{V53, 0, 0} pt.
+[69] ~81:VENCIDOS: {V53, 0, 0}
+[70] ~80:JOGOS DA PRAÇA
+[73] ~36:FECHAR
+[74] ~44:{V51, 2, 0} {STRVAR_34 16, 1, 0} {V53, 0, 0}
+[76] ~130:{V3, 0, 0} quer entrar!
+[77] Quer batalhar de novo com {V3, 0, 0}?
+[78] Quer trocar de novo com {V3, 0, 0}?
+[79] ~52:À espera...
+[81] ~151:{V3, 0, 0} está batalhando.
+[82] ~141:{V3, 0, 0} está trocando.
+[83] ~150:{V3, 0, 0} está cozinhando.
+[84] {V3, 0, 0} está em um desafio da Fronteira de Batalha.
+[85] ~184:{V3, 0, 0} está jogando na Praça.
+[86] ~171:{V3, 0, 0} está no chat de voz.
+[88] ~147:Reconectar à Nintendo WFC?
+[89] Para trocar, você precisa ter pelo menos dois Pokémon!
+[90] O chat de voz foi LIGADO.|
+[91] O chat de voz foi DESLIGADO.|
+[93] ~87:BAT. INDIVIDUAL
+[94] ~76:BATALHA DUPLA
+[95] ~69:LIVRE INDIV.
+[96] ~72:NV. 50 INDIV.
+[97] ~78:NV. 100 INDIV.
+[98] ~64:LIVRE DUPLA
+[99] ~67:NV. 50 DUPLA
+[100] ~73:NV. 100 DUPLA
+[101] A outra pessoa encerrou a batalha.
+[102] ~136:Em comunicação. Aguarde...
+[103] Com um só Pokémon, não dá para fazer uma Batalha Dupla...
+[104] ~154:Você não tem nenhuma Fruta...
+[105] ~158:A Caixa de Poffins está cheia.
+[106] Não dá para cozinhar Frutas sem uma Caixa de Poffins.
+[107] Quando o grupo estiver pronto://Botão A: Continuar   Botão B: Voltar
+[108] Alguém quer entrar. Aceitar esta pessoa no grupo?
+[111] ~126:Este grupo está certo?
+[114] ~126:Aguardando {V3, 0, 0}...
+[115] {V3, 0, 0} aceitou o seu pedido para entrar no grupo.
+[116] {V3, 0, 0} recusou o seu pedido para entrar no grupo...|
+[118] Alguém teve que sair do grupo. Refaça o registro desde o começo.|
+[119] Não há gente suficiente.|
+[120] ~138:Parar de procurar gente?
+[121] Se quem lidera sair, o grupo vai se desfazer. Tudo bem?
+[122] ~172:Os convites vão ser cancelados.
+[123] ~109:Aguardando o grupo.
+[124] ~135:Quer ligar o chat de voz?
+[125] ~153:Quer desligar o chat de voz?
+[126] ~110:Vamos fazer Poffins!
+[127] ~40:Jogue {STRVAR_3 0, 0, 0}!
+[128] ~111:Chat de voz: Botão X
+[130] ~58:ID {V54, 0, 0}
+[131] {V3, 0, 0}//ID {V54, 1, 0}
+[132] Quem lidera parece ocupado. Peça de novo.|
+[134] O chat de voz vai ficar LIGADO enquanto vocês jogam.|Quer aceitar o convite?
+[135] O chat de voz vai ficar DESLIGADO enquanto vocês jogam.|Quer aceitar o convite?
+[138] Aguardando a decisão da outra pessoa...
+[144] ~54:PASSEANDO
+[145] ~75:BAT. MÚLTIPLA
+[146] ~54:2BITADPCM
+[147] ~54:3BITADPCM
+[148] ~54:4BITADPCM
+[42] ~56:{STRVAR_1 3, 0, 0}
+[48] ~24:{STRVAR_1 53, 0, 0}
+[50] ~24:{STRVAR_1 53, 0, 0}
+[64] ~60:{STRVAR_1 0, 0, 0}
+[66] ~24:{STRVAR_1 53, 0, 0}
+[71] ~1:{STRVAR_3 0, 0, 0}
+[72] ~24:{STRVAR_1 53, 0, 0}
+[92] ~18:???
+[129] ~56:{STRVAR_1 3, 0, 0}
+[150] ~56:{STRVAR_1 3, 0, 0}

@@ -1,0 +1,8 @@
+# Pokéwalker: ficha do Pokémon.
+#! nomes dialogo
+[0] ~60:{V0, 0, 0}
+[1] ~8:㊚
+[2] ~8:㊛
+[3] ~35:Nv.{V52, 0, 0}
+[4] ~24:Item
+[5] ~76:{V8, 0, 0}

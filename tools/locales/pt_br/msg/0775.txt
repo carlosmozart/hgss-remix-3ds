@@ -1,0 +1,482 @@
+# GTS: depositar e procurar Pokémon.
+#! nomes dialogo
+
+[2] 2305d7248d
+{STRVAR_1 1, 0, 0} não foi trocado.\r
+
+[3] c4a07fcb99
+Parece que {STRVAR_1 1, 0, 0} fugiu…\r
+
+[4] b627c091f2 largura=211
+Quer procurar ou oferecer um Pokémon?
+
+[5] cb9a041e58 largura=153
+O que fazer com {STRVAR_1 1, 0, 0}?
+
+[6] 7979dd9d04 largura=126
+Quer levar {STRVAR_1 1, 0, 0}?
+
+[7] 2adf70500b
+Quer se desconectar da Nintendo\nWi-Fi Connection?
+
+[8] 77eb0e58a8 largura=190
+Que Pokémon você está procurando?
+
+[9] 0866d9e6dc largura=179
+Escolha o Pokémon que você quer.
+
+[10] aec1d046bc largura=83
+Escolha o sexo.
+
+[11] 1e23d08340 largura=85
+Escolha o nível.
+
+[12] 8887122542 largura=180
+Escolha o Pokémon que você quer!
+
+[13] acff58b95e largura=200
+Procurando o Pokémon que você quer…
+
+[14] 42f00b9ba1 largura=94
+Nada encontrado!
+
+[15] 5d8693b912 largura=80
+Parar a busca?
+
+[16] 097b970b7d largura=132
+Trocar com esta pessoa?
+
+[17] 88c1948ab8 largura=182
+Escolha o Pokémon que vai trocar.
+
+[18] cb9a041e58 largura=153
+O que fazer com {STRVAR_1 1, 0, 0}?
+
+[21] d64b306452 largura=193
+Escolha o Pokémon que vai oferecer.
+
+[22] 7540607611 largura=117
+Oferecer {STRVAR_1 1, 0, 0}?
+
+[23] a07a92fac6 largura=131
+Estas condições servem?
+
+[24] 9b72849cf9 largura=94
+Conferindo o GTS…
+
+[25] f92f39648f
+A Cápsula da Bola vai ser tirada.\nTudo bem?
+
+[26] 500be00c18
+Esse Pokémon não pode ser oferecido!\r
+
+[27] bbcd255528
+Ovos não podem ser oferecidos!\r
+
+[28] e9495f7654
+A sua equipe está cheia. Não dá para\nreceber um Pokémon!\r
+
+[29] 799475dd5c
+As suas Caixas estão cheias. Não dá\npara receber um Pokémon!\r
+
+[30] 3d28222a7e largura=127
+Alguém aceitou a troca!
+
+[31] 31f349c631 largura=134
+Nintendo Wi-Fi Connection
+
+[32] 4285182d05 largura=183
+Toque em “ESCOLHER” para trocar.
+
+[33] 8eddfed442 largura=100
+Mude as condições.
+
+[34] f091060414 largura=91
+Espere um pouco.
+
+[35] 8f1f649787
+A sua equipe está cheia.\rNão dá para receber um Pokémon que\nsegura uma Carta.\r
+
+[36] 151a8ccee3 largura=132
+Não há espaço na equipe.
+
+[37] e51b00b612
+Ele tem uma Fita especial e não pode\nser oferecido.\r
+
+[38] ded96a2790 largura=70
+O GTS falhou.
+
+[39] 66f41ac613 largura=110
+{ALN_CENTER}GLOBAL TRADE SYSTEM
+
+[40] 3d51f2fa04 largura=36
+{ALN_CENTER}RESUMO
+
+[41] df2313992d largura=48
+{ALN_CENTER}OFERECER
+
+[42] b3e117c8f2 largura=48
+{ALN_CENTER}PROCURAR
+
+[43] f45c3b7aa5 largura=24
+{ALN_CENTER}SAIR
+
+[49] 5f7ca9a97e largura=52
+OFERTA DE
+
+[55] a026f73d54 largura=42
+RETIRAR
+
+[56] f54eead249 largura=36
+DEIXAR
+
+[59] a9d371451b largura=24
+NOME
+
+[61] 79892c9525 largura=42
+POKéMON
+
+[63] 49427ff57f largura=24
+SEXO
+
+[65] f481cc60f1 largura=30
+NÍVEL
+
+[67] a62a7a3d23 largura=36
+BUSCAR
+
+[68] 90e6901bcc largura=36
+{ALN_CENTER}VOLTAR
+
+[69] a4942c26d0 largura=48
+ESCOLHER
+
+[73] e849c5f964 largura=24
+ITEM
+
+[77] a5eefe7ca3 largura=24
+QUER
+
+[81] 1581ae00d4 largura=62
+LUGAR DO TO
+
+[82] dde46e0bd0 largura=1
+{STRVAR_1 36, 8, 0}
+
+[83] 3c24319ddb largura=1
+{STRVAR_1 37, 9, 0}
+
+[87] 1450844d24 largura=36
+RESUMO
+
+[88] 91e044d0ff largura=36
+TROCAR
+
+[89] 1507c40f04 largura=36
+VOLTAR
+
+[92] 3f516fce1c largura=36
+EQUIPE
+
+[98] 1450844d24 largura=36
+RESUMO
+
+[99] 3e42f1185b largura=36
+OFERTA
+
+[100] 1507c40f04 largura=36
+VOLTAR
+
+[101] a5eefe7ca3 largura=24
+QUER
+
+[104] ad3bca8f3a largura=48
+OFERECER
+
+[106] 99f42451a1 largura=17
+Nv.
+
+[107] dc745815bb largura=18
+{STRVAR_1 52, 3, 0}
+
+[108] 304cf274bc largura=39
+Nv. {STRVAR_1 52, 3, 0}
+
+[109] 1507c40f04 largura=36
+VOLTAR
+
+[110] 3c01bdbb26 largura=18
+ABC
+
+[111] 6dae29c06c largura=18
+DEF
+
+[112] 6a1445cd6f largura=18
+GHI
+
+[113] ba84012ed2 largura=18
+JKL
+
+[114] 6cbc40b016 largura=18
+MNO
+
+[115] 24080245ac largura=18
+PQR
+
+[116] 29755d667f largura=18
+STU
+
+[117] b6c8b00486 largura=18
+VWX
+
+[118] b38b1b4250 largura=12
+YZ
+
+[124] 570408eacd largura=52
+TANTO FAZ
+
+[125] f13f621d14 largura=6
+♂
+
+[126] d5d53907dd largura=6
+♀
+
+[128] 113a97cdab largura=30
+TODOS
+
+[129] 8c2a7152c5 largura=59
+Até o Nv. 9
+
+[130] 72bd8723b3 largura=74
+Nv. 10 ou mais
+
+[131] 22de19fc24 largura=74
+Nv. 20 ou mais
+
+[132] 5637ee1a41 largura=74
+Nv. 30 ou mais
+
+[133] 447ea92be6 largura=74
+Nv. 40 ou mais
+
+[134] 02701c0796 largura=74
+Nv. 50 ou mais
+
+[135] e159af2acd largura=74
+Nv. 60 ou mais
+
+[136] 47e1f83500 largura=74
+Nv. 70 ou mais
+
+[137] 55dfafa2fc largura=74
+Nv. 80 ou mais
+
+[138] 83709014bf largura=74
+Nv. 90 ou mais
+
+[139] 05968ee7ce largura=39
+Nv. 100
+
+[147] 2dd699f629
+Que pena, ele foi trocado com\noutra pessoa.\r
+
+[148] 1611a9220e
+Salvando…\nNão desligue o console.
+
+[150] fc6a18577c
+O GTS está em manutenção.\rTente de novo mais tarde.\r
+
+[151] d4c207ce8e
+O GTS está com muitos acessos. Tente\nde novo mais tarde.\r
+
+[152] 5a36023e69 largura=83
+A busca falhou…
+
+[153] ae6502af87 largura=113
+Erro de comunicação…
+
+[154] 26b3faac3f
+Erro de comunicação…\r
+
+[155] 41e0daf0a0
+Não foi possível se conectar ao GTS.\nVoltando ao balcão.\r
+
+[156] 2aa4b980b0
+A conexão com o GTS caiu.\nVoltando ao balcão.\r
+
+[158] 350fb111d5 largura=105
+Voltando ao balcão.
+
+[159] 113a97cdab largura=30
+TODOS
+
+[160] 011667113e largura=53
+Nv. 1 a 10
+
+[161] d370012b00 largura=59
+Nv. 11 a 20
+
+[162] 6000233390 largura=59
+Nv. 21 a 30
+
+[163] 377509d041 largura=59
+Nv. 31 a 40
+
+[164] f2bb1082e7 largura=59
+Nv. 41 a 50
+
+[165] c34582a580 largura=59
+Nv. 51 a 60
+
+[166] de254b9a53 largura=59
+Nv. 61 a 70
+
+[167] f5fb4c7eb8 largura=59
+Nv. 71 a 80
+
+[168] 982d36ca5f largura=59
+Nv. 81 a 90
+
+[169] ab22641b8d largura=65
+Nv. 91 a 100
+
+[171] 40c3322b3b largura=30
+LUGAR
+
+[173] 113a97cdab largura=30
+TODOS
+
+[174] 47063efbbc largura=30
+TODOS
+
+[176] cb3877f80c largura=149
+Escolha o lugar do Pokémon.
+
+[177] 946c31787e
+Este Pokémon não pode ser trocado\nnesta Forma!\r
+
+[178] f12b3fb0c4
+PICHU de Orelha Espetada não pode ser\noferecido em trocas.\r
+
+[179] 74cb64d30a
+Este Pokémon não pode ser trocado\nenquanto segura esse item!\r
+
+[180] 0931818aaa largura=12
+TO
+
+[181] c891d3dd7a
+Ocorreu um erro ao enviar a mensagem\nde autenticação do Wii.\r
+
+[182] 811c99e8a8
+Ocorreu um erro de comunicação.\r
+
+[183] 960a19fb17
+Os dados estão corrompidos. Não foi\npossível enviá-los.\r
+
+[184] 09449e5747
+O servidor está em manutenção.\nConecte-se de novo mais tarde.\r
+
+[185] 4fe720ac37
+Ocorreu um erro na autenticação por\nmensagem do Wii.\r
+
+[186] 5e794c4b5e
+Desconectando da Nintendo\nWi-Fi Connection…
+
+[187] 5b4390ac82
+Você se desconectou da Nintendo\nWi-Fi Connection.
+
+[188] 6dcd4ce23d largura=6
+A
+
+[189] ae4f281df5 largura=6
+B
+
+[190] 32096c2e0e largura=6
+C
+
+[191] 50c9e8d5fc largura=6
+D
+
+[192] e0184adedf largura=6
+E
+
+[193] e69f20e9f6 largura=6
+F
+
+[194] a36a6718f5 largura=6
+G
+
+[195] 7cf184f4c6 largura=6
+H
+
+[196] ca73ab6556 largura=6
+I
+
+[197] 58668e7669 largura=6
+J
+
+[198] a7ee38bb7b largura=6
+K
+
+[199] d160e0986a largura=6
+L
+
+[200] c63ae6dd4f largura=6
+M
+
+[201] b51a60734d largura=6
+N
+
+[202] 08a914cde0 largura=6
+O
+
+[203] 511993d3c9 largura=6
+P
+
+[204] c3156e00d3 largura=6
+Q
+
+[205] 06576556d1 largura=6
+R
+
+[206] 02aa629c8b largura=6
+S
+
+[207] c2c53d6694 largura=6
+T
+
+[208] b2c7c0caa1 largura=6
+U
+
+[209] c9ee5681d3 largura=6
+V
+
+[210] e2415cb7f6 largura=6
+W
+
+[211] c032adc1ff largura=6
+X
+
+[212] 23eb4d3f41 largura=6
+Y
+
+[213] 909f99a779 largura=6
+Z
+
+[233] 535f9bbd4d largura=18
+GTS
+
+[234] 53e1aef1c5
+GTS/TROCAR
+
+[235] f8ec5407b9
+GTS/RESUMO
+
+[236] 0069e18ed9
+GTS/OFERECER
+
+[237] 7d713b0dcb
+GTS/PROCURAR
+
+[238] 1507c40f04 largura=36
+VOLTAR

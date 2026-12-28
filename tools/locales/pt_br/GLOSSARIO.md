@@ -391,6 +391,16 @@ Escolhas do projeto; não achei nome oficial para as Copas.
   (Own Tempo), ESPÍR. VITAL (Vital Spirit) e CORPO GELO (Ice Body).
 - Howling é MICROFONIA; Gommage, ESFOLIAÇÃO; Money Rate, JUROS; Ace Card, TRUNFO.
 
+### Funções de conexão
+
+- Pokéwalker: Stroll é Passeio; Route, Rota; os nomes das Rotas (`0274.txt`) são escolhas do projeto.
+- Pal Pad é Bloco de Amigos; Wonder Card, Cartão Maravilha; leader, quem lidera; Offer, Oferecer.
+- Praça Wi-Fi: Tap Toy é Brinquedo; Plaza Games, Jogos da Praça; Gula do SWALOT, Bola do MIME JR. e
+  Estouro WOBBUFFET; Visitor Profiles, Perfis dos Visitantes; Footprint Stamp, Carimbo de Pegadas;
+  Plaza Survey, Pesquisa da Praça; Float, Carro do Desfile.
+- Nintendo Wi-Fi Connection, Nintendo WFC, GTS e Geonet não se traduzem.
+- Wi-Fi Battle Room é Sala de Batalha; Rank, Categoria, como no Palco.
+
 ### Selos, Acessórios e Cenários
 
 - Escolhas do projeto, sem nome oficial encontrado. Selo + tipo + letra: Selo Coração A; os das letras, Selo A.

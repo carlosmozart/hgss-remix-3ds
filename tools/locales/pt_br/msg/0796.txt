@@ -1,0 +1,77 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 12ca09c15e largura=70
+Angermanland
+
+[2] 9c4d30d7a7 largura=43
+Blekinge
+
+[3] 70a6eaee14 largura=46
+Bohuslan
+
+[4] 7c2a186e90 largura=40
+Dalarna
+
+[5] 5743068505 largura=44
+Dalsland
+
+[6] 4cfbf544df largura=61
+Gastrikland
+
+[7] fad63f68ba largura=40
+Gotland
+
+[8] d9484df6e5 largura=38
+Halland
+
+[9] e8c53e7b6f largura=59
+Halsingland
+
+[10] 73b0ca4ad8 largura=46
+Jamtland
+
+[11] a7462b92db largura=74
+North Lapland
+
+[12] 5400c024ea largura=74
+South Lapland
+
+[13] bfc2aa8355 largura=46
+Medelpad
+
+[14] 322e0f6d0c largura=30
+Narke
+
+[15] 6d044442d0 largura=60
+Norrbotten
+
+[16] 7d7c86a448 largura=28
+Oland
+
+[17] d3c6e0f8ff largura=160
+Ostergotland / Vastergotland
+
+[18] 1d841c82a2 largura=30
+Skane
+
+[19] cac4d4b067 largura=40
+Smaland
+
+[20] 78bb1a30e8 largura=70
+Sodermanland
+
+[21] 8f9d48bcb0 largura=40
+Uppland
+
+[22] 926ca5d266 largura=46
+Varmland
+
+[23] ed6e06b3e2 largura=72
+Vasterbotten
+
+[24] 1c2f947f16 largura=64
+Vastmanland

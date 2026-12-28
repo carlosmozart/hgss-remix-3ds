@@ -1,0 +1,90 @@
+# Pokéwalker: diário do Passeio.
+#! nomes dialogo
+[0] Grande aventura com {V1, 3, 0}, de {V3, 2, 0}!
+[1] {V1, 1, 0} mandou muito bem! Está cheio de orgulho!
+[2] {V1, 1, 0} está animado! Foi logo na frente!
+[3] {V1, 1, 0} está animado! Está correndo em círculos...
+[4] {V1, 3, 0} nos salvou de um aperto! Ficamos mais unidos!
+[5] Batalha divertida com {V1, 3, 0}, de {V3, 2, 0}.
+[6] {V1, 1, 0} é muito rápido!//{V1, 3, 0} escapou!
+[7] Que luta agarrada!//{V1, 1, 0} ganhou por pouco!
+[8] Que luta agarrada!//O último golpe foi decisivo...!
+[9] {V1, 1, 0} é bem ágil! Ou parecia, até levar um tombo!
+[10] Corrida com {V1, 3, 0}, de {V3, 2, 0}.
+[11] {V1, 1, 0} foi muito rápido! Deixou {V1, 3, 0} para trás!
+[12] {V1, 1, 0} recuperou o fôlego! Está mostrando a força que guardou!
+[13] {V1, 1, 0} ficou exausto na segunda metade.
+[14] {V1, 3, 0} é rápido demais! Ninguém consegue alcançar!
+[15] Passeio com {V1, 3, 0}, de {V3, 2, 0}.
+[16] {V1, 1, 0} foi puxando {V1, 3, 0}.
+[17] ~172:{V1, 1, 0} foi na frente, feliz!
+[18] ~194:Caminharam juntos como bons amigos.
+[19] ~153:{V1, 1, 0} tropeçou e caiu!
+[20] Brincadeira com {V1, 3, 0}, de {V3, 2, 0}.
+[21] {V1, 1, 0} está atrapalhando {V1, 3, 0}.
+[22] {V1, 1, 0} riu e provocou {V1, 3, 0}!
+[23] ~144:{V1, 1, 0} está com sono?
+[24] ~109:{V1, 1, 0} dormiu...!
+[25] ~194:{V1, 3, 0}, de {V3, 2, 0}, veio de muito longe e apareceu aqui. Era um Pokémon raro... mas não lembro qual era!
+[26] O Achador de Itens encontrou: {V8, 4, 0}!
+[27] Hoje {V1, 1, 0} está atento a tudo e muito confiante!
+[28] {V1, 1, 0} parece estar com os sentidos afiados!
+[29] {V1, 1, 0} está de ótimo humor e parece que vai começar a dançar!
+[30] {V1, 1, 0} parece muito feliz e quer brincar com isto: {V8, 4, 0}
+[31] {V1, 1, 0} olha para cá, de olho em: {V8, 4, 0}
+[32] ~184:{V1, 1, 0} está cheio de orgulho.
+[33] ~200:...O quê? Alguém deixou cair: {V8, 4, 0}!//{V1, 1, 0} ficou muito animado por achar um item tão raro!
+[34] ~200:...O quê? Alguém deixou cair: {V8, 4, 0}! Que coincidência estranha!
+[35] O Poké Radar achou {V0, 5, 0}! A captura foi de mestre!
+[36] Hoje parece um ótimo dia! {V1, 1, 0} está cheio de confiança!
+[37] {V1, 1, 0} está cheio de energia! Andou tanto e nem cansou!
+[38] {V1, 1, 0} se move com esperteza e muita graça!
+[39] {V1, 1, 0} tem passos tão bonitos! Será que prevê os golpes do oponente?
+[40] {V1, 1, 0} não hesita nem um pouco quando se move!
+[41] {V1, 1, 0} mantém a calma e continua dando o melhor de si!
+[42] ~197:{V0, 5, 0} apareceu! {V1, 1, 0} levou um susto e só fica olhando para {V0, 5, 0}.
+[43] ~174:{V0, 5, 0} apareceu!//{V0, 5, 0} está encarando {V3, 0, 0}.
+[44] O Poké Radar achou {V0, 5, 0}! Que pena, ele fugiu.
+[45] ~194:O Poké Radar achou {V0, 5, 0}! Que oponente difícil! Infelizmente, {V1, 1, 0} perdeu...
+[46] {V1, 1, 0} achou://{V8, 4, 0}!
+[47] Parece que queria dar um presente para {V3, 0, 0}...
+[48] {V1, 1, 0} parece querer que {V3, 0, 0} use o item.
+[49] {V1, 1, 0} entregou o item com orgulho.
+[50] Jogou o item em você com força! ...Será que é um presente?
+[51] ~178:{V1, 1, 0} está tão feliz! Está até saltitando! Parece adorar a companhia de {V3, 0, 0}!
+[52] ~188:{V1, 1, 0} está tão feliz! Está até saltitando! Faz de tudo para chamar a atenção de {V3, 0, 0}!
+[54] ~209:{V1, 1, 0} está muito feliz! Não para de correr em volta de {V3, 0, 0}! Será que não cansa?
+[55] ~187:{V1, 1, 0} está tão feliz! Correu bem na frente de {V3, 0, 0}, notou que estava longe e voltou correndo, confuso!
+[56] ~200:{V1, 1, 0} está muito feliz! Corre em círculos, no mundo da lua! Parece que nem ouve você...
+[57] ~197:{V1, 1, 0} anda em silêncio ao lado de {V3, 0, 0}. No que será que está pensando?
+[58] ~208:{V1, 1, 0} olhou para cá. Anda olhando para todos os lados. Será que achou alguma coisa?
+[59] ~168:{V1, 1, 0} olhou para cá. Ou parecia, mas os olhos dele foram para outro lado...!
+[60] ~193:{V1, 1, 0} parece meio entediado. Parece esperar alguma coisa. Está olhando fixo para cá...
+[61] ~205:{V1, 1, 0} parece meio entediado. Está olhando fixo para você. Dá para ver que quer brincar.
+[62] {V1, 1, 0} parece meio entediado... Será que está bravo...?
+[63,64,65] ~192:{V1, 1, 0} parece querer ir para casa... Talvez tenha brincado tanto que quer descansar...
+[66] ~196:Quando você viu, {V1, 1, 0} já estava junto! Parece querer passear com você.
+[67] {V1, 1, 0} já foi para casa. Está cansado demais...
+[68,86] ~30:{V51, 9, 0}/{V51, 10, 0}
+[69] {V1, 1, 0} saiu para um Passeio.//Rota: {STRVAR_34 19, 8, 0}.
+[70] ~54:Partida: {STRVAR_34 19, 8, 0}!
+[71] ~103:Volta às {V33, 6, 0} da manhã.
+[72] {V1, 1, 0} está tão contente! Este dia vai ficar na memória para sempre!
+[73] {V1, 1, 0} brincou bastante e está muito contente!
+[74] {V1, 1, 0} está muito feliz! Está na cara dele!
+[75] {V1, 1, 0} parece ter adorado brincar com você!
+[76] {V1, 1, 0} está muito feliz. Pegou gosto pelos Passeios.
+[77] {V1, 1, 0} está puxando a sua roupa. Parece querer brincar mais.
+[78] {V1, 1, 0} está emburrado por algum motivo...
+[79] ~192:{V54, 7, 0} passos! {V1, 1, 0} está muito feliz por andar tanto com {V3, 0, 0}! Dá para ver na cara dele.
+[80] ~204:{V54, 7, 0} passos! {V1, 1, 0} está tão feliz que não para de pular! Parece que vai subir nas suas costas.
+[81] ~206:{V54, 7, 0} passos. {V1, 1, 0} está animado e cheio de energia! Não sai de perto.
+[82] ~175:{V54, 7, 0} passos. {V1, 1, 0} passeia sem pressa atrás de você.
+[83] ~132:{V1, 1, 0} dorme fundo.
+[84] {V1, 1, 0} parece curtir um cochilo da tarde.
+[85] {V1, 1, 0} está cochilando. Deve estar meio cansado.
+[87] ~16:{V33, 6, 0} AM
+[88] ~16:{V33, 6, 0} PM
+[89] ~21:Sair
+[90] ~103:Volta às {V33, 6, 0} da tarde.
+[91] ~125:{V0, 11, 0}:{V0, 12, 0}

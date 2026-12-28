@@ -1,0 +1,44 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 1dc61b1a06 largura=40
+Alberta
+
+[2] fc5ee4758f largura=83
+British Columbia
+
+[3] c1a3864793 largura=45
+Manitoba
+
+[4] 33db135d23 largura=73
+New Brunswick
+
+[5] e80159dbab largura=143
+Newfoundland and Labrador
+
+[6] 030782bbdd largura=118
+Northwest Territories
+
+[7] 59a057ae5e largura=61
+Nova Scotia
+
+[8] 1ecc65841c largura=42
+Nunavut
+
+[9] f9f742e1f6 largura=39
+Ontario
+
+[10] c5d072a967 largura=111
+Prince Edward Island
+
+[11] 51603eda87 largura=36
+Quebec
+
+[12] 59faf25196 largura=72
+Saskatchewan
+
+[13] 03647de1cb largura=85
+Yukon Territory

@@ -1,0 +1,154 @@
+# GTS: depositar e procurar Pokémon.
+#! nomes dialogo
+[2] {V1, 0, 0} não foi trocado.|
+[3] Parece que {V1, 0, 0} fugiu...|
+[4] ~211:Quer procurar ou oferecer um Pokémon?
+[5,18] ~153:O que fazer com {V1, 0, 0}?
+[6] ~126:Quer levar {V1, 0, 0}?
+[7] Quer se desconectar da Nintendo Wi-Fi Connection?
+[8] ~190:Que Pokémon você está procurando?
+[9] ~179:Escolha o Pokémon que você quer.
+[10] ~83:Escolha o sexo.
+[11] ~85:Escolha o nível.
+[12] ~180:Escolha o Pokémon que você quer!
+[13] ~200:Procurando o Pokémon que você quer...
+[14] ~94:Nada encontrado!
+[15] ~80:Parar a busca?
+[16] ~132:Trocar com esta pessoa?
+[17] ~182:Escolha o Pokémon que vai trocar.
+[21] ~193:Escolha o Pokémon que vai oferecer.
+[22] ~117:Oferecer {V1, 0, 0}?
+[23] ~131:Estas condições servem?
+[24] ~94:Conferindo o GTS...
+[25] A Cápsula da Bola vai ser tirada. Tudo bem?
+[26] Esse Pokémon não pode ser oferecido!|
+[27] Ovos não podem ser oferecidos!|
+[28] A sua equipe está cheia. Não dá para receber um Pokémon!|
+[29] As suas Caixas estão cheias. Não dá para receber um Pokémon!|
+[30] ~127:Alguém aceitou a troca!
+[31] ~134:Nintendo Wi-Fi Connection
+[32] ~183:Toque em “ESCOLHER” para trocar.
+[33] ~100:Mude as condições.
+[34] ~91:Espere um pouco.
+[35] A sua equipe está cheia.|Não dá para receber um Pokémon que segura uma Carta.|
+[36] ~132:Não há espaço na equipe.
+[37] Ele tem uma Fita especial e não pode ser oferecido.|
+[38] ~70:O GTS falhou.
+[39] ~110:{ALN_CENTER}GLOBAL TRADE SYSTEM
+[40] ~36:{ALN_CENTER}RESUMO
+[41] ~48:{ALN_CENTER}OFERECER
+[42] ~48:{ALN_CENTER}PROCURAR
+[43] ~24:{ALN_CENTER}SAIR
+[49] ~52:OFERTA DE
+[55] ~42:RETIRAR
+[56] ~36:DEIXAR
+[59] ~24:NOME
+[61] ~42:POKéMON
+[63] ~24:SEXO
+[65] ~30:NÍVEL
+[67] ~36:BUSCAR
+[68] ~36:{ALN_CENTER}VOLTAR
+[69] ~48:ESCOLHER
+[73] ~24:ITEM
+[77,101] ~24:QUER
+[81] ~62:LUGAR DO TO
+[82] ~1:{V36, 8, 0}
+[83] ~1:{V37, 9, 0}
+[87,98] ~36:RESUMO
+[88] ~36:TROCAR
+[89,100,109,238] ~36:VOLTAR
+[92] ~36:EQUIPE
+[99] ~36:OFERTA
+[104] ~48:OFERECER
+[106] ~17:Nv.
+[108] ~39:Nv. {V52, 3, 0}
+[110] ~18:ABC
+[111] ~18:DEF
+[112] ~18:GHI
+[113] ~18:JKL
+[114] ~18:MNO
+[115] ~18:PQR
+[116] ~18:STU
+[117] ~18:VWX
+[118] ~12:YZ
+[124] ~52:TANTO FAZ
+[128,159,173] ~30:TODOS
+[129] ~59:Até o Nv. 9
+[130] ~74:Nv. 10 ou mais
+[131] ~74:Nv. 20 ou mais
+[132] ~74:Nv. 30 ou mais
+[133] ~74:Nv. 40 ou mais
+[134] ~74:Nv. 50 ou mais
+[135] ~74:Nv. 60 ou mais
+[136] ~74:Nv. 70 ou mais
+[137] ~74:Nv. 80 ou mais
+[138] ~74:Nv. 90 ou mais
+[139] ~39:Nv. 100
+[147] Que pena, ele foi trocado com outra pessoa.|
+[148] Salvando...//Não desligue o console.
+[150] O GTS está em manutenção.|Tente de novo mais tarde.|
+[151] O GTS está com muitos acessos. Tente de novo mais tarde.|
+[152] ~83:A busca falhou...
+[153] ~113:Erro de comunicação...
+[154] Erro de comunicação...|
+[155] Não foi possível se conectar ao GTS.//Voltando ao balcão.|
+[156] A conexão com o GTS caiu.//Voltando ao balcão.|
+[158] ~105:Voltando ao balcão.
+[160] ~53:Nv. 1 a 10
+[161] ~59:Nv. 11 a 20
+[162] ~59:Nv. 21 a 30
+[163] ~59:Nv. 31 a 40
+[164] ~59:Nv. 41 a 50
+[165] ~59:Nv. 51 a 60
+[166] ~59:Nv. 61 a 70
+[167] ~59:Nv. 71 a 80
+[168] ~59:Nv. 81 a 90
+[169] ~65:Nv. 91 a 100
+[171] ~30:LUGAR
+[174] ~30:TODOS
+[176] ~149:Escolha o lugar do Pokémon.
+[177] Este Pokémon não pode ser trocado nesta Forma!|
+[178] PICHU de Orelha Espetada não pode ser oferecido em trocas.|
+[179] Este Pokémon não pode ser trocado enquanto segura esse item!|
+[180] ~12:TO
+[181] Ocorreu um erro ao enviar a mensagem de autenticação do Wii.|
+[182] Ocorreu um erro de comunicação.|
+[183] Os dados estão corrompidos. Não foi possível enviá-los.|
+[184] O servidor está em manutenção. Conecte-se de novo mais tarde.|
+[185] Ocorreu um erro na autenticação por mensagem do Wii.|
+[186] Desconectando da Nintendo Wi-Fi Connection...
+[187] Você se desconectou da Nintendo Wi-Fi Connection.
+[233] ~18:GTS
+[234] GTS/TROCAR
+[235] GTS/RESUMO
+[236] GTS/OFERECER
+[237] GTS/PROCURAR
+[107] ~18:{STRVAR_1 52, 3, 0}
+[125] ~6:♂
+[126] ~6:♀
+[188] ~6:A
+[189] ~6:B
+[190] ~6:C
+[191] ~6:D
+[192] ~6:E
+[193] ~6:F
+[194] ~6:G
+[195] ~6:H
+[196] ~6:I
+[197] ~6:J
+[198] ~6:K
+[199] ~6:L
+[200] ~6:M
+[201] ~6:N
+[202] ~6:O
+[203] ~6:P
+[204] ~6:Q
+[205] ~6:R
+[206] ~6:S
+[207] ~6:T
+[208] ~6:U
+[209] ~6:V
+[210] ~6:W
+[211] ~6:X
+[212] ~6:Y
+[213] ~6:Z

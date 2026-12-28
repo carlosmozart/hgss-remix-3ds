@@ -1,0 +1,5 @@
+# Teste do microfone.
+#! nomes dialogo
+[0] ~50:Microfone
+[1] Diga alguma coisa//bem no microfone.
+[2] ~34:{ALN_CENTER}Voltar

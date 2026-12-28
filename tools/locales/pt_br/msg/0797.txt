@@ -1,0 +1,158 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] d1f92d7475 largura=40
+Alabama
+
+[2] 7288f7f860 largura=34
+Alasca
+
+[3] 104fd3fd53 largura=39
+Arizona
+
+[4] 2f717ffad4 largura=48
+Arkansas
+
+[5] cf386e5831 largura=51
+Califórnia
+
+[6] d28817938a largura=46
+Colorado
+
+[7] ec4da38bde largura=63
+Connecticut
+
+[8] 5861e4e27c largura=46
+Delaware
+
+[9] 30c2d0593c largura=37
+Flórida
+
+[10] 9113c6c0c1 largura=39
+Geórgia
+
+[11] a1be950918 largura=28
+Havaí
+
+[12] 18334cc787 largura=30
+Idaho
+
+[13] 31b9d2eef0 largura=38
+Illinois
+
+[14] 5d00be2150 largura=39
+Indiana
+
+[15] 08a48bb7c8 largura=24
+Iowa
+
+[16] 48303ff2b3 largura=36
+Kansas
+
+[17] e3b665d0ff largura=48
+Kentucky
+
+[18] b158e01ef5 largura=48
+Louisiana
+
+[19] 8dc02447c9 largura=27
+Maine
+
+[20] 1ac1075bc7 largura=46
+Maryland
+
+[21] d429907f8f largura=78
+Massachusetts
+
+[22] 5110b352c6 largura=42
+Michigan
+
+[23] 60590f7c8d largura=51
+Minnesota
+
+[24] cba267312d largura=54
+Mississippi
+
+[25] d961c47cc1 largura=42
+Missouri
+
+[26] 8d274fd5e6 largura=42
+Montana
+
+[27] e9c60bb36a largura=48
+Nebraska
+
+[28] b93191caeb largura=36
+Nevada
+
+[29] 4faca668b3 largura=73
+New Hampshire
+
+[30] 4b173294f2 largura=58
+New Jersey
+
+[31] 596d311791 largura=61
+Novo México
+
+[32] 3dddf7feb1 largura=52
+Nova York
+
+[33] 8ddbb9fd49 largura=93
+Carolina do Norte
+
+[34] 3de75cf0d2 largura=86
+Dakota do Norte
+
+[35] d318c17a6d largura=21
+Ohio
+
+[36] 86daa48a31 largura=46
+Oklahoma
+
+[37] 07719acb37 largura=36
+Oregon
+
+[38] dff756efe8 largura=58
+Pensilvânia
+
+[39] 26da45ed0a largura=68
+Rhode Island
+
+[40] ac6a60017b largura=79
+Carolina do Sul
+
+[41] d9a46c5b8d largura=72
+Dakota do Sul
+
+[42] 1f4d4cf915 largura=54
+Tennessee
+
+[43] 98125dc771 largura=30
+Texas
+
+[44] 2ff606f5bb largura=24
+Utah
+
+[45] 835aef515d largura=42
+Vermont
+
+[46] 027fb4bdb2 largura=40
+Virgínia
+
+[47] a27a664465 largura=57
+Washington
+
+[48] 59139b4e77 largura=78
+Washington, DC
+
+[49] f59b0517b9 largura=93
+Virgínia Ocidental
+
+[50] 52b2489ffd largura=48
+Wisconsin
+
+[51] ed190c702e largura=39
+Wyoming

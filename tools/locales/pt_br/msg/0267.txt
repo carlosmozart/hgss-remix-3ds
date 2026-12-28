@@ -1,0 +1,92 @@
+# Clube Wi-Fi e Praça Wi-Fi: recepção.
+#! nomes dialogo
+
+[0] e7f9b37135
+Oh, olá! Por aqui, por favor!\r
+
+[1] d3c14e64e6
+Olá. É um prazer conhecer você.\rEu me chamo Teala e sou a guia do Clube\nWi-Fi Pokémon.\rPrimeiro, preciso lhe dar isto.\r
+
+[2] 3425c14508
+Este é o seu Bloco de Amigos. Nele você\npode registrar os seus amigos.\rDepois, você pode se conectar com eles\npela Nintendo Wi-Fi Connection para\ftrocar Pokémon, batalhar e muito mais.\rQuer saber mais?{YESNO 0}
+
+[3] 58ce3bc8d6
+No segundo andar de um Centro\nPokémon, você encontra pessoas para\ftrocas e batalhas no Coliseu.\rVocê pode registrar essas pessoas\ncomo amigos no seu Bloco de Amigos.\rTambém dá para registrar os amigos\ndigitando os Códigos de Amigo deles\fno Bloco.\rQuer que eu repita?{YESNO 0}
+
+[4] c65cbe4a19
+Espero que você goste de usar a\nNintendo WFC!
+
+[5] 42209481f5
+Boas-vindas ao Clube Wi-Fi do\nCentro Pokémon!\rPosso ajudar em alguma coisa?{YESNO 0}
+
+[6] c8dfc7aac2
+Vou explicar como funciona o Clube\nWi-Fi Pokémon.\rNo balcão do meio, você pode usar a\nNintendo Wi-Fi Connection.\rPela Nintendo WFC, você pode\ntrocar e batalhar com os amigos\fregistrados no seu Bloco de Amigos.{YESNO 0}
+
+[7] 4bac140faa
+Boas-vindas ao Clube Wi-Fi Pokémon!\rQuer usar a Nintendo\nWi-Fi Connection?{YESNO 0}
+
+[8] 268879b411 largura=73
+Volte sempre.
+
+[9] 228c42394e
+Quer iniciar a Nintendo WFC?{YESNO 0}
+
+[10] 939e21dc27
+Por aqui, por favor.\r
+
+[11] 93f4bb264d
+…Oh?\rSinto muito, mas não há nenhum amigo no\nseu Bloco de Amigos.\rSem amigos no Bloco, não dá para usar o\nClube Wi-Fi.\rQuer pelo menos receber o seu\nCódigo de Amigo?{YESNO 0}
+
+[12] b7d607e129
+…Oh?\rSinto muito, mas não há nenhum amigo no\nseu Bloco de Amigos.\rSem amigos no Bloco, não dá para usar o\nClube Wi-Fi.\rRegistre amigos no seu Bloco de Amigos\ne volte.
+
+[13] f0b58284a9
+Em qualquer Clube Wi-Fi, você pode\njogar pela Nintendo Wi-Fi Connection.\rCom ela, você troca e batalha com\nos amigos registrados no seu Bloco\fde Amigos.\rHá dois tipos de batalha: Individual\nou Dupla.\rEm cada uma, você escolhe um de três\nlimites de nível: Livre, Nível 50 ou\fNível 100.\rNo Nível 50 e no Nível 100, todos os\nPokémon ficam nesse nível durante\fa batalha.\rConectar à Nintendo WFC?{YESNO 0}
+
+[14] 6c90e23fcd largura=64
+CLUBE WI-FI
+
+[15] 9c9cf99982 largura=24
+INFO
+
+[16] bb1b38004d largura=24
+SAIR
+
+[17] 5b5c2f9362
+Pedimos desculpas pelo incômodo… Volte\nquando tiver saído da Equipe Rocket…
+
+[18] f9cb009f78
+Olá! Por aqui você entra na Praça Wi-Fi\ndo Centro Pokémon.\rQuer usar a Nintendo\nWi-Fi Connection?{YESNO 0}
+
+[19] 911ca1928c
+Conectar à Nintendo WFC?{YESNO 0}
+
+[20] 8647ce0b60
+Entre por aqui, por favor.\r
+
+[21] 63568a3951 largura=168
+Esperamos a sua próxima visita.
+
+[22] 2567bd6291
+A Praça Wi-Fi é um lugar onde você\nencontra Treinadores do mundo inteiro.\rVocê pode conversar no chat e jogar os\nJogos da Praça.\rTambém pode brincar com os Brinquedos\nque só existem na Praça Wi-Fi.\rA conexão com a Praça Wi-Fi tem limite\nde tempo.\rDepois de um certo tempo, você vai\nser desconectado.\rAproveite cada visita à Praça Wi-Fi!\rConectar à Nintendo WFC?{YESNO 0}
+
+[23] 4c0bc9e57b largura=64
+PRAÇA WI-FI
+
+[24] 9c9cf99982 largura=24
+INFO
+
+[25] bb1b38004d largura=24
+SAIR
+
+[26] cb31107a0c
+Desculpe, estamos arrumando tudo.\nVolte mais tarde.
+
+[27] 87dc8cafb9
+Pedimos desculpas pelo incômodo… mas\npessoas com roupas pretas, pessoas\fque cometem crimes e membros da Equipe\fRocket não podem participar.
+
+[28] 6fdd2fd509
+Pedimos desculpas pelo incômodo.\rO Professor Elm, da Cidade de New Bark,\nnos avisou que o PICHU\rde orelha espetada não pode entrar.\rDeixe-o na sua Caixa do PC e venha\nde novo.
+
+[29] 1043a657d1
+Pedimos desculpas pelo incômodo.\rO Pokémon de Orelha Espetada que\nestá com você… Essa forma não\faparece no banco de dados do Centro\fPokémon, então, infelizmente, ele não\fpode passar.\rDeixe-o em uma Caixa do PC e volte.

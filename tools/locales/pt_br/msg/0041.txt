@@ -1,0 +1,29 @@
+# Erros de comunicação, em tela cheia.
+#! nomes dialogo
+
+[1] a68bfff7f1 dialogo=0 largura=214
+Ocorreu um erro de comunicação.\nSe você estava na Sala União, o Botão A\ninicia a comunicação sem fio do DS e leva\nvocê de volta à sala. O Botão B leva\nà tela de título. Nos outros casos,\no Botão A leva ao último lugar em que\nvocê salvou.
+
+[2] 8eedc9c94b dialogo=0 largura=214
+Ocorreu um erro ao tentar se\ncomunicar. ({STRVAR_1 54, 0, 0})\nDesligue o console, ligue de novo e\ntente outra vez.\n\nSe esta mensagem continuar\naparecendo, procure o atendimento\nda Nintendo.
+
+[3] abf8aa72ed dialogo=0 largura=214
+Ocorreu um erro de comunicação.\n\nVocê vai voltar à tela de título.\nAperte o Botão A.
+
+[4] 4a3655ba80 dialogo=0 largura=214
+O GTS está com muitos acessos ou\nfora do ar. Espere um pouco e tente\nde novo.\n\nA conexão com a Nintendo Wi-Fi\nConnection foi encerrada.\nAperte o Botão A.
+
+[5] 6798ab5a79 dialogo=0 largura=214
+Ocorreu um erro ao tentar se\ncomunicar. Desligue o console, ligue de\nnovo e tente outra vez.\n\nSe esta mensagem continuar\naparecendo, procure o atendimento\nda Nintendo.
+
+[6] 4cab4f4c57 dialogo=0 largura=214
+Ocorreu um erro de comunicação.\n\nA conexão com a Nintendo Wi-Fi\nConnection foi encerrada. Você vai\nvoltar ao último lugar em que salvou.\nAperte o Botão A.
+
+[7] 5d3c4cf128 dialogo=0 largura=214
+Ocorreu um erro de comunicação.\n\nA conexão com a Nintendo Wi-Fi\nConnection foi encerrada. Você vai\nvoltar à tela de título.\nAperte o Botão A.
+
+[8] 599d0c2d82 dialogo=0 largura=214
+Ocorreu um erro de comunicação.\n({STRVAR_1 54, 0, 0})\n\nA conexão com a Nintendo Wi-Fi\nConnection foi encerrada. Você vai\nvoltar ao último lugar em que salvou.\nAperte o Botão A.
+
+[9] e661a26c95 dialogo=0 largura=214
+Ocorreu um erro de comunicação.\n({STRVAR_1 54, 0, 0})\n\nA conexão com a Nintendo Wi-Fi\nConnection foi encerrada. Você vai\nvoltar à tela de título.\nAperte o Botão A.

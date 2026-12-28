@@ -1,0 +1,23 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 0f537fab01 largura=60
+Ilhas Aland
+
+[2] d719c0afe4 largura=39
+Lapônia
+
+[3] d8395020ae largura=93
+Finlândia Oriental
+
+[4] 88e342d988 largura=82
+Finlândia do Sul
+
+[5] eda5ba6622 largura=28
+Oulun
+
+[6] 06acb105e9 largura=99
+Finlândia Ocidental

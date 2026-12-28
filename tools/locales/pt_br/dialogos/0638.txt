@@ -1,0 +1,10 @@
+# Salvar o Vídeo de Batalha.
+#! nomes dialogo
+[0] Aperte o Botão A para salvar um Vídeo desta batalha.
+[1] Quer salvar a última batalha como o seu Vídeo de Batalha?
+[2] Apagar o Vídeo de Batalha que você já tem e salvar a última batalha?
+[5] ~103:Espere um momento.
+[6] ~153:O Vídeo de Batalha foi salvo.
+[7] Ocorreu um erro. O Vídeo de Batalha não foi salvo.
+[8] Salvando...//Não desligue o console.
+[9] Aguardando a decisão da outra pessoa.

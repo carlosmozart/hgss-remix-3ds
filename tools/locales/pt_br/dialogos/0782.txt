@@ -1,0 +1,30 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~24:Acre
+[2] ~45:Rondônia
+[3] ~40:Alagoas
+[4] ~30:Amapá
+[5] ~48:Amazonas
+[6] ~27:Bahia
+[7] ~30:Ceará
+[8] ~86:Distrito Federal
+[9] ~77:Espírito Santo
+[10] ~27:Goiás
+[11] ~48:Maranhão
+[12] ~64:Mato Grosso
+[13] ~100:Mato Grosso do Sul
+[14] ~64:Minas Gerais
+[15] ~24:Pará
+[16] ~40:Paraíba
+[17] ~36:Paraná
+[18] ~60:Pernambuco
+[19] ~25:Piauí
+[20] ~74:Rio de Janeiro
+[21] ~91:Rio Grande do Sul
+[22] ~105:Rio Grande do Norte
+[23] ~39:Roraima
+[24] ~79:Santa Catarina
+[25] ~50:São Paulo
+[26] ~39:Sergipe
+[27] ~51:Tocantins

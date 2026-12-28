@@ -1,0 +1,27 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~67:Buenos Aires
+[2] ~172:Ciudad Autonoma de Buenos Aires
+[3] ~54:Catamarca
+[4] ~30:Chaco
+[5] ~36:Chubut
+[6] ~42:Cordoba
+[7] ~57:Corrientes
+[8] ~55:Entre Rios
+[9] ~42:Formosa
+[10] ~29:Jujuy
+[11] ~46:La Pampa
+[12] ~42:La Rioja
+[13] ~42:Mendoza
+[14] ~42:Misiones
+[15] ~42:Neuquen
+[16] ~49:Rio Negro
+[17] ~28:Salta
+[18] ~46:San Juan
+[19] ~43:San Luis
+[20] ~58:Santa Cruz
+[21] ~46:Santa Fe
+[22] ~105:Santiago del Estero
+[23] ~87:Tierra del Fuego
+[24] ~42:Tucuman

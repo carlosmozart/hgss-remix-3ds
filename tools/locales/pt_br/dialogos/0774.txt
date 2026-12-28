@@ -1,0 +1,24 @@
+# Torre de Batalha Wi-Fi: dados e desafios.
+#! nomes dialogo
+[0] Número da Sala de Batalha (01-{V51, 0, 0})//Botão B: Cancelar
+[1] Recebendo os dados: Categoria {V51, 1, 0}, Sala {V52, 0, 0}...
+[2] Você não pode desafiar essa Sala de Batalha até a próxima atualização.|
+[3] Os dados foram recebidos.|
+[4] ~104:Cancelar o desafio?
+[5] Digite a Categoria da Sala (01-10) para ver os seus recordes.
+[6] Digite o número da Sala de Batalha. (01-{V51, 0, 0})
+[7] ~147:Enviando os seus recordes...
+[8] Os seus dados foram enviados.|
+[9] Quer cancelar o recebimento dos dados?
+[10,11] Digite o número da Sala de Batalha. (001-{V52, 0, 0})
+[12] ~134:Nintendo Wi-Fi Connection
+[13] A Torre de Batalha Wi-Fi está em manutenção. Tente de novo mais tarde.|
+[14] A Torre de Batalha Wi-Fi está cheia. Tente de novo mais tarde.|
+[15] Não foi possível se conectar à Torre de Batalha Wi-Fi.|Voltando ao balcão.|
+[16] A conexão com a Torre de Batalha Wi-Fi caiu.|Voltando ao balcão.|
+[17] Esse número não serve para a Torre de Batalha Wi-Fi.|
+[18] Desconectando da Nintendo Wi-Fi Connection...
+[19] Você se desconectou da Nintendo Wi-Fi Connection.
+[20] ~34:{ALN_CENTER}Voltar
+[21] ~36:{ALN_CENTER}Pronto
+[22] ~21:{ALN_CENTER}Sair

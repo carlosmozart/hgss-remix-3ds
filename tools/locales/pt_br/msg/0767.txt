@@ -1,0 +1,11 @@
+# Cumprimentos: manhã, tarde e noite. Os outros idiomas ficam como estão.
+#! nomes dialogo
+
+[0] 5c3e9f7ad0 largura=42
+Bom dia.
+
+[1] 9b56d519cc largura=21
+Olá.
+
+[2] 462267e23c largura=54
+Boa noite.

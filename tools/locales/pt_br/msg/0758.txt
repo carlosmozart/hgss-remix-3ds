@@ -1,0 +1,152 @@
+# Pesquisa da Praça: primeira resposta. As perguntas estão no 0761.
+#! nomes dialogo
+
+[0] 13a3471c27 largura=71
+Bem tranquila
+
+[1] 71158795a4 largura=61
+Celebridade
+
+[2] 9a3a4e2bfc largura=49
+Tipo Fogo
+
+[3] f5552713f8 largura=46
+Batalhar
+
+[4] 5397e0583f largura=15
+Sim
+
+[5] f9faef7997 largura=82
+Centro Pokémon
+
+[6] 41def7a0fe largura=51
+Aparência
+
+[7] b7efb76a74 largura=68
+Fora de casa
+
+[8] 6c62b02ec5 largura=27
+Comi…
+
+[9] 9794c2eef6 largura=46
+Paralisia
+
+[10] 939f868537 largura=52
+Congelado
+
+[11] 5f4632af95 largura=30
+Poção
+
+[12] 52bba152a4 largura=40
+Na água
+
+[13] f05f51562f largura=46
+De manhã
+
+[14] 280cfd1a5b largura=21
+Pais
+
+[15] fc8403676d largura=54
+Despertar
+
+[16] 8e39b265e8 largura=36
+SWALOT
+
+[17] 7548ab52c3 largura=30
+Poder
+
+[18] 5397e0583f largura=15
+Sim
+
+[19] bb4859964c largura=68
+Refrigerante
+
+[20] b2889da789 largura=71
+Faixa Escolha
+
+[21] 67934bec59 largura=34
+Uma MT
+
+[22] 34b3c92e65 largura=68
+De uma troca
+
+[23] 582fc47238 largura=70
+Forte e legal
+
+[24] 2394299d6f largura=27
+Amigo
+
+[25] e7426b50b2 largura=96
+Viver em liberdade
+
+[26] 65912b4146 largura=91
+Pokémon que foge
+
+[27] 734f088ebe largura=56
+De batalha
+
+[28] a598e3d926 largura=68
+Usar na hora
+
+[29] 7177a9152d largura=76
+Bem arrumadas
+
+[30] 3964d77f08 largura=64
+Quase iguais
+
+[31] 963aaa321a largura=52
+Mais itens
+
+[32] 383946f6c0 largura=64
+Todos sabem
+
+[33] 4e83ab72f5 largura=46
+Bicicleta
+
+[34] 5de33870d2 largura=70
+Ataque físico
+
+[35] 1ce449ad0c largura=27
+Grito
+
+[36] aee7dfa197 largura=70
+Os Fantasmas
+
+[37] 6c7ee3835f largura=92
+Gasto em compras
+
+[38] af4efaf801 largura=58
+Um Pokémon
+
+[39] d94ad7bf82 largura=36
+Ataque
+
+[40] 5397e0583f largura=15
+Sim
+
+[41] 1038ee9678 largura=74
+Nome de gente
+
+[42] 96d39df0a1 largura=70
+Esmaga Pedra
+
+[43] 1b0f825b11 largura=77
+Curar com item
+
+[44] 5397e0583f largura=15
+Sim
+
+[45] 38d13bda5c largura=36
+Cortar
+
+[46] 5397e0583f largura=15
+Sim
+
+[47] d219c68101 largura=30
+Lugar
+
+[48] 0bc23cafc4 largura=60
+O favorito!
+
+[49] bf567dc787 largura=43
+Amigável

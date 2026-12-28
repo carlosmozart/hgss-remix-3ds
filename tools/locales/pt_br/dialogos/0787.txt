@@ -1,0 +1,9 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~60:Ilhas Aland
+[2] ~39:Lapônia
+[3] ~93:Finlândia Oriental
+[4] ~82:Finlândia do Sul
+[5] ~28:Oulun
+[6] ~99:Finlândia Ocidental

@@ -1,0 +1,65 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 4c71bb1cba largura=42
+Abruzzo
+
+[2] 3ea395fb6f largura=52
+Basilicata
+
+[3] 663de59563 largura=43
+Calabria
+
+[4] 5acc6a21e4 largura=45
+Campania
+
+[5] e1c9045726 largura=76
+Emilia-Romagna
+
+[6] 35e06712a6 largura=105
+Friuli-Venezia Giulia
+
+[7] 2e255ae0b2 largura=27
+Lazio
+
+[8] 5b11e366d7 largura=36
+Liguria
+
+[9] 8776ebbe64 largura=51
+Lombardia
+
+[10] 113fca40e5 largura=36
+Marche
+
+[11] 7c6aa18c46 largura=31
+Molise
+
+[12] ca0bf1c7cc largura=45
+Piemonte
+
+[13] ab4c48cfd4 largura=31
+Puglia
+
+[14] 634c39880b largura=48
+Sardegna
+
+[15] 2382cb0e0c largura=31
+Sicilia
+
+[16] 3f16871e13 largura=42
+Toscana
+
+[17] 134693bf39 largura=104
+Trentino-Alto Adige
+
+[18] d4a7a8e577 largura=33
+Umbria
+
+[19] 0881139450 largura=71
+Valle d’Aosta
+
+[20] 8626003a71 largura=36
+Veneto

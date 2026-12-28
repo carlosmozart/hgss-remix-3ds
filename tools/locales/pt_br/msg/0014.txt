@@ -1,0 +1,74 @@
+# Coliseu e Sala União: antes da batalha, com os Cartões de Treinador.
+#! nomes dialogo
+
+[0] f1c83e49cb
+Vá para o seu lugar e comece a batalha.
+
+[1] 8defe964f8
+Espere um momento…\nBotão B: Cancelar.
+
+[2] 1664870a82
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Normal!
+
+[3] 9f949a4e91
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Cobalto!
+
+[4] f182a8463b
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Oliva!
+
+[5] 94a3347753
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Violeta!
+
+[6] b97f57d508
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Cinza!
+
+[7] 37a1dea848
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Preto!
+
+[9] 08994a66d8
+A comunicação vai ser encerrada.\nTudo bem?{YESNO 0}
+
+[12] f63b158196
+Encerrando a comunicação.\nAguarde.
+
+[13] 2b295974c8
+Escolha o Pokémon que vai participar.\r
+
+[14] adb705c118 largura=195
+Aguardando a escolha de {STRVAR_1 3, 0, 0}.
+
+[15] 8a17ebfcce largura=129
+A batalha foi cancelada.
+
+[17] 9e62e544b5
+Escolha um dos Pokémon do oponente.
+
+[18] ac6d8e2fd5 largura=144
+Quer escolher {STRVAR_1 0, 1, 0}?
+
+[19] 38684f3dfe
+Escolha os três Pokémon que\nvão participar.\r
+
+[20] d48bc62f60
+Na Batalha Mista, primeiro cada um\nescolhe um Pokémon do outro.\rDepois, vocês trocam os Pokémon\nescolhidos e batalham.\r
+
+[21] 1507c40f04 largura=36
+VOLTAR
+
+[22] 1450844d24 largura=36
+RESUMO
+
+[23] 9ce3bd4224 largura=12
+OK
+
+[24] 1507c40f04 largura=36
+VOLTAR
+
+[25] a09b06365c
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Diamante!
+
+[26] 5c5c0ce41b
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Pérola!
+
+[27] 184f0bb066
+Vamos ver o Cartão de Treinador\nde {STRVAR_1 3, 0, 0}…\r…É um Cartão Platina!

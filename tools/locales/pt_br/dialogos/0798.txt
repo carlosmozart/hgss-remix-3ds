@@ -1,0 +1,236 @@
+# Países, na Geonet e nos perfis.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~62:Afeganistão
+[2] ~37:Albânia
+[3] ~37:Argélia
+[4] ~85:Samoa Americana
+[5] ~42:Andorra
+[6] ~34:Angola
+[7] ~41:Anguilla
+[8] ~96:Antígua e Barbuda
+[9] ~51:Argentina
+[10] ~39:Armênia
+[11] ~30:Aruba
+[12] ~49:Austrália
+[13] ~39:Áustria
+[14] ~56:Azerbaijão
+[15] ~42:Bahamas
+[16] ~39:Bahrein
+[17] ~58:Bangladesh
+[18] ~48:Barbados
+[19] ~40:Belarus
+[20] ~37:Bélgica
+[21] ~31:Belize
+[22] ~27:Benin
+[23] ~48:Bermudas
+[24] ~30:Butão
+[25] ~35:Bolívia
+[26] ~110:Bósnia e Herzegovina
+[27] ~48:Botsuana
+[28] ~31:Brasil
+[29] ~129:Ilhas Virgens Britânicas
+[30] ~33:Brunei
+[31] ~43:Bulgária
+[32] ~67:Burkina Faso
+[33] ~39:Burundi
+[34] ~41:Camboja
+[35] ~48:Camarões
+[36] ~36:Canadá
+[37] ~58:Cabo Verde
+[38] ~68:Ilhas Cayman
+[39] ~139:República Centro-Africana
+[40] ~30:Chade
+[41] ~76:Ilhas do Canal
+[42] ~25:Chile
+[43] ~27:China
+[44] ~77:Ilha Christmas
+[45] ~43:Colômbia
+[46] ~42:Comores
+[47] ~166:República Democrática do Congo
+[48] ~30:Congo
+[49] ~56:Ilhas Cook
+[50] ~55:Costa Rica
+[51] ~82:Costa do Marfim
+[52] ~39:Croácia
+[53] ~24:Cuba
+[54] ~33:Chipre
+[55] ~89:República Tcheca
+[56] ~51:Dinamarca
+[57] ~35:Djibuti
+[58] ~42:Dominica
+[59] ~107:República Dominicana
+[60] ~42:Equador
+[61] ~27:Egito
+[62] ~60:El Salvador
+[63] ~86:Guiné Equatorial
+[64] ~42:Eritreia
+[65] ~39:Estônia
+[66] ~36:Etiópia
+[67] ~62:Ilhas Faroé
+[68] ~75:Ilhas Malvinas
+[69] ~17:Fiji
+[70] ~46:Finlândia
+[71] ~36:França
+[72] ~85:Guiana Francesa
+[73] ~98:Polinésia Francesa
+[74] ~30:Gabão
+[75] ~33:Gâmbia
+[76] ~39:Geórgia
+[77] ~46:Alemanha
+[78] ~24:Gana
+[79] ~49:Gibraltar
+[80] ~33:Grécia
+[81] ~61:Groenlândia
+[82] ~42:Granada
+[83] ~52:Guadalupe
+[84] ~24:Guam
+[85] ~52:Guatemala
+[86] ~27:Guiné
+[87] ~66:Guiné-Bissau
+[88] ~33:Guiana
+[89] ~24:Haiti
+[90] ~48:Honduras
+[91] ~52:Hong Kong
+[92] ~39:Hungria
+[93] ~43:Islândia
+[94] ~27:Índia
+[95] ~51:Indonésia
+[96] ~18:Irã
+[97] ~36:Iraque
+[98] ~40:Irlanda
+[99] ~60:Ilha de Man
+[100] ~34:Israel
+[101] ~31:Itália
+[102] ~39:Jamaica
+[103] ~30:Japão
+[104] ~45:Jordânia
+[105] ~45:Caxemira
+[106] ~63:Cazaquistão
+[107] ~33:Quênia
+[108] ~39:Kiribati
+[109] ~83:Coreia do Norte
+[110] ~69:Coreia do Sul
+[111] ~33:Kuwait
+[112] ~60:Quirguistão
+[113] ~24:Laos
+[114] ~39:Letônia
+[115] ~34:Líbano
+[116] ~36:Lesoto
+[117] ~36:Libéria
+[118] ~25:Líbia
+[119] ~72:Liechtenstein
+[120] ~42:Lituânia
+[121] ~60:Luxemburgo
+[122] ~30:Macau
+[123] ~51:Macedônia
+[124] ~60:Madagascar
+[125] ~31:Malaui
+[126] ~37:Malásia
+[127] ~43:Maldivas
+[128] ~19:Mali
+[129] ~28:Malta
+[130] ~76:Ilhas Marshall
+[131] ~48:Martinica
+[132] ~54:Mauritânia
+[133] ~43:Maurício
+[134] ~42:Mayotte
+[135] ~33:México
+[136] ~54:Micronésia
+[137] ~43:Moldávia
+[138] ~36:Mônaco
+[139] ~43:Mongólia
+[140] ~48:Marrocos
+[141] ~57:Moçambique
+[142] ~39:Mianmar
+[143] ~37:Namíbia
+[144] ~30:Nauru
+[145] ~28:Nepal
+[146] ~71:Países Baixos
+[147] ~105:Antilhas Holandesas
+[148] ~77:Nova Caledônia
+[149] ~71:Nova Zelândia
+[150] ~51:Nicarágua
+[151] ~28:Níger
+[152] ~36:Nigéria
+[153] ~21:Niue
+[154] ~65:Ilha Norfolk
+[155] ~127:Ilhas Marianas do Norte
+[156] ~42:Noruega
+[157] ~18:Omã
+[158] ~51:Paquistão
+[159] ~28:Palau
+[160] ~36:Panamá
+[161] ~91:Papua-Nova Guiné
+[162] ~45:Paraguai
+[163] ~24:Peru
+[164] ~43:Filipinas
+[165] ~74:Ilhas Pitcairn
+[166] ~37:Polônia
+[167] ~46:Portugal
+[168] ~55:Porto Rico
+[169] ~30:Catar
+[170] ~39:Reunião
+[171] ~39:Romênia
+[172] ~33:Rússia
+[173] ~36:Ruanda
+[174] ~68:Santa Helena
+[175] ~114:São Cristóvão e Névis
+[176] ~61:Santa Lúcia
+[177] ~109:São Pedro e Miquelão
+[178] ~132:São Vicente e Granadinas
+[179] ~30:Samoa
+[180] ~55:San Marino
+[181] ~103:São Tomé e Príncipe
+[182] ~76:Arábia Saudita
+[183] ~40:Senegal
+[184] ~107:Sérvia e Montenegro
+[185] ~49:Seicheles
+[186] ~58:Serra Leoa
+[187] ~51:Singapura
+[188] ~55:Eslováquia
+[189] ~49:Eslovênia
+[190] ~72:Ilhas Salomão
+[191] ~37:Somália
+[192] ~68:África do Sul
+[193] ~42:Espanha
+[194] ~49:Sri Lanka
+[195] ~30:Sudão
+[196] ~45:Suriname
+[197] ~78:Ilha Jan Mayen
+[198] ~58:Suazilândia
+[199] ~33:Suécia
+[200] ~28:Suíça
+[201] ~25:Síria
+[202] ~33:Taiwan
+[203] ~65:Tadjiquistão
+[204] ~45:Tanzânia
+[205] ~46:Tailândia
+[206] ~63:Timor-Leste
+[207] ~24:Togo
+[208] ~40:Tokelau
+[209] ~30:Tonga
+[210] ~92:Trinidad e Tobago
+[211] ~37:Tunísia
+[212] ~39:Turquia
+[213] ~75:Turcomenistão
+[214] ~109:Ilhas Turks e Caicos
+[215] ~34:Tuvalu
+[216] ~36:Uganda
+[217] ~39:Ucrânia
+[218] ~122:Emirados Árabes Unidos
+[219] ~58:Reino Unido
+[220] ~79:Estados Unidos
+[221] ~132:Ilhas Virgens Americanas
+[222] ~39:Uruguai
+[223] ~63:Uzbequistão
+[224] ~42:Vanuatu
+[225] ~45:Vaticano
+[226] ~52:Venezuela
+[227] ~33:Vietnã
+[228] ~79:Wallis e Futuna
+[229] ~49:Palestina
+[230] ~83:Saara Ocidental
+[231] ~30:Iêmen
+[232] ~33:Zâmbia
+[233] ~45:Zimbábue

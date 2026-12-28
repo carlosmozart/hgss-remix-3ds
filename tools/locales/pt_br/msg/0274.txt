@@ -1,0 +1,425 @@
+# Pokéwalker: conexão, Rotas e registros.
+#! nomes dialogo
+
+[0] 7a17e71ebf
+Boas-vindas!\rAqui você escolhe um Pokémon da Caixa\ndo PC e envia para o Pokéwalker, para\flevá-lo em um Passeio.\r
+
+[1] 0e56737606
+Escolha o Pokémon que você quer levar.
+
+[2] df2c48726d
+Receber Pokémon\ne presentes.
+
+[3] 066b74965c
+Atenção!\rTodos os dados salvos no Pokéwalker\nvão ser apagados.\rAntes de apagar, confira bem\nas informações.\rO Pokémon que está no Pokéwalker\nvai voltar, mas os outros dados vão\fser apagados.\rApagar os dados do Pokéwalker?
+
+[4] 8e55d10616
+Todos os registros do Pokéwalker vão\nser apagados.
+
+[5] c8804bd0eb
+Aponte para o cartão DS\ne escolha “CONNECT”.
+
+[6] 626f90248f largura=194
+Conectando ao Pokéwalker. Aguarde.
+
+[7] d56d2e6749
+Em um lugar onde o Pokéwalker possa\nfazer barulho, aponte-o para o\fcartão DS, aperte o botão e espere\fcinco segundos.
+
+[8] 3ec9b2dacf
+O seu Pokémon já pode dar um Passeio\nno Pokéwalker.
+
+[9] 53308610e5 largura=176
+Manter os passos do Pokéwalker?
+
+[11] fd1204cc84
+Escolha um Pokémon da sua Caixa do PC.\r
+
+[12] cf0b763cb7
+Escolha a Rota onde você quer passear.\r
+
+[13] 1611a9220e
+Salvando…\nNão desligue o console.
+
+[15] 7f7692f471
+Para usar o Pokéwalker, você precisa\nde pelo menos cinco espaços livres em\fuma Caixa do PC.\rVolte quando tiver liberado pelo menos\ncinco espaços.\r
+
+[16] 6ec82efe91
+O Nintendo DS vai se conectar\nao Pokéwalker.{PAUSE 90}
+
+[18] 17bead39e8
+Atenção!\rVocê pode chamar de volta o Pokémon\nque está no Passeio, mas não vai mais\fpoder receber os outros Pokémon\fdo Pokéwalker.\rChamar o Pokémon de volta mesmo assim?
+
+[19] a2e0f7875f
+O Pokémon que está no Passeio\nvai voltar.
+
+[20] 6e5420fa05
+Os Pokémon recebidos foram soltos\nna natureza.{PAUSE 120}
+
+[21] eefd433612
+Passear na Rota\n{STRVAR_34 19, 0, 0}?
+
+[22] ab6300c396
+Boas-vindas!\rAqui você escolhe um Pokémon da Caixa\ndo PC e envia para o Pokéwalker, para\flevá-lo em um Passeio.\rVolte quando tiver pelo menos um\nPokémon em uma Caixa do PC.\r
+
+[24] 061bbefe12 largura=184
+{STRVAR_1 1, 1, 0} foi para o Pokéwalker!{PAUSE 120}
+
+[25] 69a80d0958
+O Pokéwalker foi registrado neste\ncartão DS. Quando for trazer o seu\fPokémon de volta, use este mesmo\fcartão DS.\rBom Passeio com o seu Pokémon!\r
+
+[26] 48a4dc2880 largura=103
+Volte, {STRVAR_1 1, 1, 0}!
+
+[27] 65b6de9b06 largura=106
+{STRVAR_1 1, 1, 0} chegou!{PAUSE 120}
+
+[29] 1145e3c3ce largura=100
+Ganhou presentes!{PAUSE 120}
+
+[31] 883622bf3f
+Os registros do Pokéwalker\nforam apagados.{PAUSE 120}
+
+[32] 1fef06b41a largura=96
+O Pokémon voltou!{PAUSE 120}
+
+[33] 6b0cadd39d
+A conexão com o Pokéwalker\nfoi cancelada.{PAUSE 120}
+
+[34] 74dd72ad14
+Este Pokéwalker já foi registrado.{PAUSE 120}
+
+[35] b44169177d largura=91
+Erro de conexão.{PAUSE 120}
+
+[36] cc1ada8383
+Este Pokéwalker ainda não\nfoi registrado.{PAUSE 120}
+
+[37] 50ffcf71ef
+Já há um Pokémon neste Pokéwalker.{PAUSE 120}
+
+[38] a70cee3c41
+Este não é o Pokéwalker registrado.{PAUSE 120}
+
+[39] a70cee3c41
+Este não é o Pokéwalker registrado.{PAUSE 120}
+
+[41] 4c64863401
+A conexão com o Pokéwalker\nfoi interrompida.{PAUSE 120}
+
+[42] db1c6d3fc3
+A conexão caiu. Tente se conectar\nde novo.{PAUSE 120}
+
+[43] 3c5fbb751f
+Não há nenhum Pokémon\nneste Pokéwalker.{PAUSE 120}
+
+[44] e2270477b4
+{STRVAR_1 1, 1, 0} voltou do Passeio.\nRota: {STRVAR_34 19, 2, 0}!\r
+
+[45] 85bcdc1f29
+Você juntou {STRVAR_1 54, 3, 0} W no Passeio!\r
+
+[46] f0d0a9062c
+Venha passear de novo outra hora!\r
+
+[47] 2f747f921f
+Passeie um pouco com o Pokémon que\nvocê enviou para o Pokéwalker!\r
+
+[48] 7513ce3d7c
+…\nO quê?\rOs Watts que você juntou abriram\nalguma coisa no Pokéwalker!\rUma Rota nova apareceu no Pokéwalker!\r
+
+[49] aa88665974
+Os Pokémon que você capturou no\nPasseio foram enviados para a Caixa\fdo PC!\r
+
+[50] 32258f8046
+Os itens que você achou no Passeio\nforam guardados na Bolsa!\r
+
+[51] 69ed9ff349 largura=132
+{STRVAR_1 1, 1, 0} deu {STRVAR_1 56, 3, 0} passos!
+
+[52] 7db1ff08f2
+{STRVAR_1 1, 1, 0} subiu um nível com\no Passeio!\r
+
+[53] 972026a5f1
+Parabéns!\rO Pokéwalker chegou a 9.999.999\npassos!\r
+
+[54] fad9612b54
+Você ganhou uma Fruta Starf\ncomo prêmio!\rO prêmio foi guardado na Bolsa!\r
+
+[55] b953ecec14
+Rota nova: {STRVAR_34 19, 4, 0}!\r
+
+[56] 61662c9151 largura=5
+{STRVAR_34 19, 2, 0}:
+
+[57] bd86de6583 largura=45
+{STRVAR_1 56, 5, 0} passos.
+
+[58] 18f3d65cfb largura=108
+{STRVAR_1 54, 3, 0} W juntados.
+
+[59] e0007cf6a1 largura=90
+Passos até hoje:
+
+[60] d44b2ddc36 largura=1
+{STRVAR_1 56, 6, 0}
+
+[61] 73b43ca545 largura=135
+Watts juntados até hoje:
+
+[62] 51ea83aa1b largura=10
+{STRVAR_1 56, 7, 0} W
+
+[63] 1064e8b217 largura=116
+Resultado do Passeio:
+
+[64] 460b2b1352 largura=59
+Presentes:
+
+[65] 5255b0d9c1 largura=134
+Registros do Pokéwalker:
+
+[66] 46f726cd5b largura=79
+O seu Pokémon:
+
+[67] 72c99ded76 largura=60
+{STRVAR_1 0, 8, 0}
+
+[68] 009a087c41 largura=60
+{STRVAR_1 0, 9, 0}
+
+[69] bbaf2fc131 largura=60
+{STRVAR_1 0, 10, 0}
+
+[70] 50cd18ff77 largura=60
+{STRVAR_1 0, 11, 0}
+
+[71] bacc4b359c largura=78
+Itens obtidos:
+
+[72] 6f85eafb83 largura=76
+{STRVAR_1 8, 9, 0}
+
+[73] 284cc51afa largura=82
+Dar um Passeio.
+
+[74] 71393ab660 largura=93
+Pegar presentes.
+
+[75] e285d89243 largura=98
+Voltar do Passeio.
+
+[76] a0d3b42b03 largura=112
+Apagar os registros.
+
+[77] 108393e404 largura=130
+Salvar e dar um Passeio.
+
+[78] dc8b6a08a5 largura=97
+Trazer o Pokémon.
+
+[79] f0bc69b127 largura=21
+{ALN_CENTER}Sair
+
+[81] 2fd6a3c28b largura=42
+{STRVAR_1 50, 10, 0}/{STRVAR_1 50, 11, 0}
+
+[82] e349717333 largura=59
+Total de W:
+
+[83] 51ea83aa1b largura=10
+{STRVAR_1 56, 7, 0} W
+
+[84] d44b2ddc36 largura=1
+{STRVAR_1 56, 6, 0}
+
+[85] 0a4cd494ad largura=41
+Passos:
+
+[86] 6065583417
+Watts que faltam para a próxima Rota:\n{STRVAR_1 56, 12, 0} W
+
+[87] fa55c7a67d
+Parece que logo vai aparecer\noutra Rota.
+
+[88] 4567cacf9d
+Você pode escolher entre muitas Rotas\npara dar um Passeio.
+
+[89] 4c502042f0
+{STRVAR_1 1, 13, 0} está\npasseando.
+
+[91] fd941a50b9 largura=70
+Campo Fresco
+
+[92] 8eadae3c46 largura=86
+Mata Barulhenta
+
+[93] 697bad3d44 largura=77
+Trilha Rochosa
+
+[94] ea74ccfec1 largura=53
+Bela Praia
+
+[95] 30c14cb772 largura=84
+Bairro Afastado
+
+[96] 2ce41e717b largura=70
+Gruta Escura
+
+[97] a5323edc00 largura=50
+Lago Azul
+
+[98] 3ae61beaae largura=68
+Fim da Cidade
+
+[99] 5f31b06db8 largura=80
+Campo de Hoenn
+
+[100] 3054ce24cb largura=67
+Praia Quente
+
+[101] f21308b72d largura=85
+Trilha do Vulcão
+
+[102] b6beb3dbe1 largura=80
+Casa na Árvore
+
+[103] ccbe8a3e45 largura=74
+Gruta do Medo
+
+[104] e285f7d483 largura=83
+Campo de Sinnoh
+
+[105] d2e178d90b largura=68
+Serra Gelada
+
+[106] c4bf761d9f largura=64
+Mata Grande
+
+[107] 7173e6976e largura=64
+Lago Branco
+
+[108] 7ac03ceca5 largura=70
+Praia Agitada
+
+[109] 1968f2afca largura=36
+Resort
+
+[110] b165b16506 largura=67
+Gruta Quieta
+
+[111] 1252e15e87 largura=60
+Além do Mar
+
+[112] 3553caae14 largura=62
+Fim da Noite
+
+[113] b2b3f3f26b largura=68
+Mata Amarela
+
+[114] 9cb518b637 largura=19
+Rali
+
+[115] b0f96c68f4 largura=39
+Turismo
+
+[116] 06f0911e80 largura=71
+Trilha Campeã
+
+[117] 2abff6fef2 largura=73
+Campo Amizade
+
+[118] 59c52c1ffd largura=48
+--------
+
+[119] 4d3fa6930e dialogo=0 largura=168
+Um campo muito agradável para\num Passeio. Aqui você encontra\nPokémon de vários tipos.
+
+[120] 11f2053871 dialogo=0 largura=172
+Uma grande mata natural que\ncresceu à vontade. Muitos\nPokémon vivem no fundo dela.
+
+[121] 75922c7017 dialogo=0 largura=169
+Uma trilha de montanha cheia\nde subidas. A vista lá do alto é\nmuito bonita.
+
+[122] dc33cfeaa4 dialogo=0 largura=172
+Este belo mar é um lugar\npopular para um Passeio.\nHá muitos Pokémon do tipo Água.
+
+[123] aa42ba1cc6 dialogo=0 largura=159
+Um bairro de casas em algum\nlugar. Mesmo passeando aqui,\nvocê encontra Pokémon.
+
+[124] db899df016 dialogo=0 largura=171
+Uma gruta escura, boa para\ntestar a coragem. Olhe bem e\nvai achar muitos Pokémon.
+
+[125] a7ba4ee0b6 dialogo=0 largura=176
+Um lago azul e fundo. Dizem\nque há Pokémon raros vivendo\nlá embaixo.
+
+[126] 4a5653ec81 dialogo=0 largura=165
+Os arredores de uma cidade.\nAs pessoas foram embora e os\nPokémon se mudaram para cá.
+
+[127] f71fcec114 dialogo=0 largura=172
+Uma Rota no interior de Hoenn.\nHá muitos Pokémon que não vivem\nem Johto nem em Kanto.
+
+[128] bf0a00207f dialogo=0 largura=166
+Uma praia bem quente de Hoenn.\nHá muitos Pokémon que não\nvivem em Johto nem em Kanto.
+
+[129] 9f92af9211 dialogo=0 largura=162
+Uma trilha em um vulcão ativo.\nAqui vivem Pokémon raros e\nmuito ardentes.
+
+[130] c5f8c23c36 dialogo=0 largura=157
+Uma trilha entre as árvores\nda mata. Os Pokémon daqui\nestão sempre mudando.
+
+[131] 413cf2dfd6 dialogo=0 largura=161
+Uma gruta escura que parece\nassombrada. Dizem que há\nmuitos Pokémon no fundo.
+
+[132] 8ba5281793 dialogo=0 largura=165
+Uma Rota de Sinnoh, longe de\nJohto e de Kanto. Pokémon\nraros vivem aqui.
+
+[133] 0c5690e715 dialogo=0 largura=169
+Um caminho nevado onde um\npasso em falso é queda. Testa\na sua confiança nos Pokémon.
+
+[134] 3308600596 dialogo=0 largura=173
+Uma mata cercada de árvores\nmuito antigas. Muitos Pokémon\nvivem aqui.
+
+[135] cf74c48d7e dialogo=0 largura=168
+Um lago escondido na névoa\nbranca, que dá um ar de\nmistério ao lugar.
+
+[136] 1142d0a28e dialogo=0 largura=159
+Ondas fortes batem nesta\npraia. Como ninguém vem,\nPokémon raros vivem aqui.
+
+[137] f4dacecf7c dialogo=0 largura=161
+Um resort de luxo que todos\nquerem visitar, famoso pelos\nPokémon fofos que vivem aqui.
+
+[138] f48306c668 dialogo=0 largura=176
+Uma gruta quieta, funda e vazia.\nProcure bem e vai achar alguns\nPokémon raros.
+
+[139] 39a1dec098 dialogo=0 largura=172
+Uma ilhota lá no horizonte.\nOlhe para o mar e veja os\nPokémon nadando.
+
+[140] 0698379ccf dialogo=0 largura=170
+Uma trilha escura na montanha.\nParece até que você voltou\nno tempo.
+
+[141] 176155da96 dialogo=0 largura=174
+Muitos PIKACHU vivem em paz\nnesta mata. Passeie bastante e\ntente achar um!
+
+[142] eb26333ca7 dialogo=0 largura=159
+Uma Rota para se divertir\ncom o Pokéwalker. Passeie e\nvisite muitos lugares!
+
+[143] 59fa4f23d8 dialogo=0 largura=172
+Há muitos Pokémon nesta Rota.\nCaminhe bastante e veja se\nacha todos!
+
+[144] d0095ccf6f dialogo=0 largura=170
+Quem quer ser Campeão precisa\nandar nesta Rota! Os Pokémon\ndaqui são fortes!
+
+[145] 3378dcb2db dialogo=0 largura=170
+Aqui há Pokémon fofos que\nevoluem com amizade e itens que\nfazem Pokémon evoluir!
+
+[148] 9a96d586f6 largura=15
+{ALN_CENTER}Sim
+
+[149] 22a82ce973 largura=18
+{ALN_CENTER}Não
+
+[150] bbe39a20f6 largura=36
+{ALN_CENTER}Manter
+
+[151] e180968d36 largura=36
+{ALN_CENTER}Apagar

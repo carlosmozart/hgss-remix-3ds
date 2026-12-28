@@ -1,0 +1,86 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 30e624d497 largura=24
+Acre
+
+[2] 35c75be86a largura=45
+Rondônia
+
+[3] f11f991a14 largura=40
+Alagoas
+
+[4] 465deb1929 largura=30
+Amapá
+
+[5] 760b771227 largura=48
+Amazonas
+
+[6] 2db8e67bf5 largura=27
+Bahia
+
+[7] 0609968b0b largura=30
+Ceará
+
+[8] eaa40e2587 largura=86
+Distrito Federal
+
+[9] e67dd128d1 largura=77
+Espírito Santo
+
+[10] 1605ab8859 largura=27
+Goiás
+
+[11] 9cd528ae09 largura=48
+Maranhão
+
+[12] 2f5f2da824 largura=64
+Mato Grosso
+
+[13] 7dd292f9a4 largura=100
+Mato Grosso do Sul
+
+[14] 862e4be872 largura=64
+Minas Gerais
+
+[15] 9dd38294a0 largura=24
+Pará
+
+[16] 626fdfb364 largura=40
+Paraíba
+
+[17] 760e68af0a largura=36
+Paraná
+
+[18] e152611066 largura=60
+Pernambuco
+
+[19] bb164fcd15 largura=25
+Piauí
+
+[20] 03808d90fc largura=74
+Rio de Janeiro
+
+[21] e593b17868 largura=91
+Rio Grande do Sul
+
+[22] 8cf47617a6 largura=105
+Rio Grande do Norte
+
+[23] 950cb1fc45 largura=39
+Roraima
+
+[24] 6c796ddf92 largura=79
+Santa Catarina
+
+[25] 56ee1a445f largura=50
+São Paulo
+
+[26] 806798341b largura=39
+Sergipe
+
+[27] 64365c5619 largura=51
+Tocantins

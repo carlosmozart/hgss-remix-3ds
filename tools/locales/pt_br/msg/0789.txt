@@ -1,0 +1,41 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 71b6e0e951 largura=108
+Leste da Inglaterra
+
+[2] 609d6605db largura=71
+East Midlands
+
+[3] 6a6f1dd93f largura=82
+Grande Londres
+
+[4] bf77fcc815 largura=126
+Nordeste da Inglaterra
+
+[5] 62c84293ee largura=126
+Noroeste da Inglaterra
+
+[6] 57e2570de8 largura=90
+Irlanda do Norte
+
+[7] e2ff49d520 largura=39
+Escócia
+
+[8] cc90a8bb6a largura=120
+Sudeste da Inglaterra
+
+[9] 03be25cfff largura=126
+Sudoeste da Inglaterra
+
+[10] ff95dc990b largura=70
+País de Gales
+
+[11] 0b9f2d497b largura=71
+West Midlands
+
+[12] 76385b0eee largura=101
+Yorkshire e Humber

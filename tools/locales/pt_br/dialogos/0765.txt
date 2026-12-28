@@ -1,0 +1,12 @@
+# Pesquisa especial da Praça: perguntas.
+#! nomes dialogo
+[0] ~170:Você já viu um filme de Pokémon?
+[1] ~187:Você tem algum Pokémon de pelúcia?
+[2] Do que você mais gosta no seu Pokémon favorito?
+[3] Você já ganhou um Pokémon de presente em um evento?
+[4] Quantos jogos de Pokémon você já tinha jogado?
+[5] ~205:Quando você começou a jogar Pokémon?
+[6] Se fosse um Pokémon, de qual destes tipos você queria ser?
+[7] ~191:Qual é a sua estratégia em batalha?
+[8] Quem você chamaria para começar a jogar Pokémon?
+[9] ~191:Você já foi a um evento de Pokémon?

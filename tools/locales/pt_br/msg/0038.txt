@@ -1,0 +1,23 @@
+# Teclado numérico: Código de Amigo, senhas e Wii.
+#! nomes dialogo
+
+[0] 5beeacc913 largura=129
+Digite o Código de Amigo.
+
+[1] f573fe63e6 largura=129
+Digite o número do dado.
+
+[2] 587eac1112 largura=36
+VOLTAR
+
+[3] 9ce3bd4224 largura=12
+OK
+
+[4] e4a6b6f4ea largura=139
+Digite o seu número do Wii.
+
+[5] 9e3436bf44 largura=147
+Digite o Código de Registro.
+
+[6] 529a222c27 largura=146
+Digite a senha de 4 dígitos.

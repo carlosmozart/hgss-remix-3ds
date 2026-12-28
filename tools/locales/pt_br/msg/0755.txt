@@ -1,0 +1,35 @@
+# Praça Wi-Fi: nomes dos jogos e das atrações.
+#! nomes dialogo
+
+[0] 0eab212698 largura=78
+Gula do SWALOT
+
+[1] c15393244f largura=87
+Bola do MIME JR.
+
+[2] b22327f447 largura=100
+Estouro WOBBUFFET
+
+[3] 6af46c366d largura=94
+Pegadas (Branco)
+
+[4] 62c94b624a largura=88
+Pegadas (Preto)
+
+[5] e0d7b0be41 largura=112
+Perfis dos Visitantes
+
+[6] ad50d43019 largura=93
+Notícias da Praça
+
+[7] 2ced57f125 largura=24
+Chat
+
+[8] ffeea408e3 largura=57
+Brinquedos
+
+[9] c46f9d797f largura=107
+Troca de Brinquedos
+
+[10] 3b93fd2d04 largura=24
+????

@@ -1,0 +1,140 @@
+# Pokéwalker: conexão, Rotas e registros.
+#! nomes dialogo
+[0] Boas-vindas!|Aqui você escolhe um Pokémon da Caixa do PC e envia para o Pokéwalker, para levá-lo em um Passeio.|
+[1] Escolha o Pokémon que você quer levar.
+[2] Receber Pokémon//e presentes.
+[3] Atenção!|Todos os dados salvos no Pokéwalker vão ser apagados.|Antes de apagar, confira bem as informações.|O Pokémon que está no Pokéwalker vai voltar, mas os outros dados vão ser apagados.|Apagar os dados do Pokéwalker?
+[4] Todos os registros do Pokéwalker vão ser apagados.
+[5] Aponte para o cartão DS//e escolha “CONNECT”.
+[6] ~194:Conectando ao Pokéwalker. Aguarde.
+[7] Em um lugar onde o Pokéwalker possa fazer barulho, aponte-o para o cartão DS, aperte o botão e espere cinco segundos.
+[8] O seu Pokémon já pode dar um Passeio no Pokéwalker.
+[9] ~176:Manter os passos do Pokéwalker?
+[11] Escolha um Pokémon da sua Caixa do PC.|
+[12] Escolha a Rota onde você quer passear.|
+[13] Salvando...//Não desligue o console.
+[15] Para usar o Pokéwalker, você precisa de pelo menos cinco espaços livres em uma Caixa do PC.|Volte quando tiver liberado pelo menos cinco espaços.|
+[16] O Nintendo DS vai se conectar ao Pokéwalker.{PAUSE 90}
+[18] Atenção!|Você pode chamar de volta o Pokémon que está no Passeio, mas não vai mais poder receber os outros Pokémon do Pokéwalker.|Chamar o Pokémon de volta mesmo assim?
+[19] O Pokémon que está no Passeio vai voltar.
+[20] Os Pokémon recebidos foram soltos na natureza.{PAUSE 120}
+[21] Passear na Rota//{STRVAR_34 19, 0, 0}?
+[22] Boas-vindas!|Aqui você escolhe um Pokémon da Caixa do PC e envia para o Pokéwalker, para levá-lo em um Passeio.|Volte quando tiver pelo menos um Pokémon em uma Caixa do PC.|
+[24] ~184:{V1, 1, 0} foi para o Pokéwalker!{PAUSE 120}
+[25] O Pokéwalker foi registrado neste cartão DS. Quando for trazer o seu Pokémon de volta, use este mesmo cartão DS.|Bom Passeio com o seu Pokémon!|
+[26] ~103:Volte, {V1, 1, 0}!
+[27] ~106:{V1, 1, 0} chegou!{PAUSE 120}
+[29] ~100:Ganhou presentes!{PAUSE 120}
+[31] Os registros do Pokéwalker foram apagados.{PAUSE 120}
+[32] ~96:O Pokémon voltou!{PAUSE 120}
+[33] A conexão com o Pokéwalker foi cancelada.{PAUSE 120}
+[34] Este Pokéwalker já foi registrado.{PAUSE 120}
+[35] ~91:Erro de conexão.{PAUSE 120}
+[36] Este Pokéwalker ainda não foi registrado.{PAUSE 120}
+[37] Já há um Pokémon neste Pokéwalker.{PAUSE 120}
+[38,39] Este não é o Pokéwalker registrado.{PAUSE 120}
+[41] A conexão com o Pokéwalker foi interrompida.{PAUSE 120}
+[42] A conexão caiu. Tente se conectar de novo.{PAUSE 120}
+[43] Não há nenhum Pokémon neste Pokéwalker.{PAUSE 120}
+[44] {V1, 1, 0} voltou do Passeio.//Rota: {STRVAR_34 19, 2, 0}!|
+[45] Você juntou {V54, 3, 0} W no Passeio!|
+[46] Venha passear de novo outra hora!|
+[47] Passeie um pouco com o Pokémon que você enviou para o Pokéwalker!|
+[48] ...//O quê?|Os Watts que você juntou abriram alguma coisa no Pokéwalker!|Uma Rota nova apareceu no Pokéwalker!|
+[49] Os Pokémon que você capturou no Passeio foram enviados para a Caixa do PC!|
+[50] Os itens que você achou no Passeio foram guardados na Bolsa!|
+[51] ~132:{V1, 1, 0} deu {V56, 3, 0} passos!
+[52] {V1, 1, 0} subiu um nível com o Passeio!|
+[53] Parabéns!|O Pokéwalker chegou a 9.999.999 passos!|
+[54] Você ganhou uma Fruta Starf como prêmio!|O prêmio foi guardado na Bolsa!|
+[55] Rota nova: {STRVAR_34 19, 4, 0}!|
+[56] ~5:{STRVAR_34 19, 2, 0}:
+[57] ~45:{V56, 5, 0} passos.
+[58] ~108:{V54, 3, 0} W juntados.
+[59] ~90:Passos até hoje:
+[60,84] ~1:{V56, 6, 0}
+[61] ~135:Watts juntados até hoje:
+[62,83] ~10:{V56, 7, 0} W
+[63] ~116:Resultado do Passeio:
+[64] ~59:Presentes:
+[65] ~134:Registros do Pokéwalker:
+[66] ~79:O seu Pokémon:
+[67] ~60:{V0, 8, 0}
+[68] ~60:{V0, 9, 0}
+[69] ~60:{V0, 10, 0}
+[70] ~60:{V0, 11, 0}
+[71] ~78:Itens obtidos:
+[72] ~76:{V8, 9, 0}
+[73] ~82:Dar um Passeio.
+[74] ~93:Pegar presentes.
+[75] ~98:Voltar do Passeio.
+[76] ~112:Apagar os registros.
+[77] ~130:Salvar e dar um Passeio.
+[78] ~97:Trazer o Pokémon.
+[79] ~21:{ALN_CENTER}Sair
+[81] ~42:{V50, 10, 0}/{V50, 11, 0}
+[82] ~59:Total de W:
+[85] ~41:Passos:
+[86] Watts que faltam para a próxima Rota: {V56, 12, 0} W
+[87] Parece que logo vai aparecer outra Rota.
+[88] Você pode escolher entre muitas Rotas para dar um Passeio.
+[89] {V1, 13, 0} está//passeando.
+[91] ~70:Campo Fresco
+[92] ~86:Mata Barulhenta
+[93] ~77:Trilha Rochosa
+[94] ~53:Bela Praia
+[95] ~84:Bairro Afastado
+[96] ~70:Gruta Escura
+[97] ~50:Lago Azul
+[98] ~68:Fim da Cidade
+[99] ~80:Campo de Hoenn
+[100] ~67:Praia Quente
+[101] ~85:Trilha do Vulcão
+[102] ~80:Casa na Árvore
+[103] ~74:Gruta do Medo
+[104] ~83:Campo de Sinnoh
+[105] ~68:Serra Gelada
+[106] ~64:Mata Grande
+[107] ~64:Lago Branco
+[108] ~70:Praia Agitada
+[109] ~36:Resort
+[110] ~67:Gruta Quieta
+[111] ~60:Além do Mar
+[112] ~62:Fim da Noite
+[113] ~68:Mata Amarela
+[114] ~19:Rali
+[115] ~39:Turismo
+[116] ~71:Trilha Campeã
+[117] ~73:Campo Amizade
+[118] ~48:--------
+[119] ~168:Um campo muito agradável para um Passeio. Aqui você encontra Pokémon de vários tipos.
+[120] ~172:Uma grande mata natural que cresceu à vontade. Muitos Pokémon vivem no fundo dela.
+[121] ~169:Uma trilha de montanha cheia de subidas. A vista lá do alto é muito bonita.
+[122] ~172:Este belo mar é um lugar popular para um Passeio. Há muitos Pokémon do tipo Água.
+[123] ~159:Um bairro de casas em algum lugar. Mesmo passeando aqui, você encontra Pokémon.
+[124] ~171:Uma gruta escura, boa para testar a coragem. Olhe bem e vai achar muitos Pokémon.
+[125] ~176:Um lago azul e fundo. Dizem que há Pokémon raros vivendo lá embaixo.
+[126] ~165:Os arredores de uma cidade. As pessoas foram embora e os Pokémon se mudaram para cá.
+[127] ~172:Uma Rota no interior de Hoenn. Há muitos Pokémon que não vivem em Johto nem em Kanto.
+[128] ~166:Uma praia bem quente de Hoenn. Há muitos Pokémon que não vivem em Johto nem em Kanto.
+[129] ~162:Uma trilha em um vulcão ativo. Aqui vivem Pokémon raros e muito ardentes.
+[130] ~157:Uma trilha entre as árvores da mata. Os Pokémon daqui estão sempre mudando.
+[131] ~161:Uma gruta escura que parece assombrada. Dizem que há muitos Pokémon no fundo.
+[132] ~165:Uma Rota de Sinnoh, longe de Johto e de Kanto. Pokémon raros vivem aqui.
+[133] ~169:Um caminho nevado onde um passo em falso é queda. Testa a sua confiança nos Pokémon.
+[134] ~173:Uma mata cercada de árvores muito antigas. Muitos Pokémon vivem aqui.
+[135] ~168:Um lago escondido na névoa branca, que dá um ar de mistério ao lugar.
+[136] ~159:Ondas fortes batem nesta praia. Como ninguém vem, Pokémon raros vivem aqui.
+[137] ~161:Um resort de luxo que todos querem visitar, famoso pelos Pokémon fofos que vivem aqui.
+[138] ~176:Uma gruta quieta, funda e vazia. Procure bem e vai achar alguns Pokémon raros.
+[139] ~172:Uma ilhota lá no horizonte. Olhe para o mar e veja os Pokémon nadando.
+[140] ~170:Uma trilha escura na montanha. Parece até que você voltou no tempo.
+[141] ~174:Muitos PIKACHU vivem em paz nesta mata. Passeie bastante e tente achar um!
+[142] ~159:Uma Rota para se divertir com o Pokéwalker. Passeie e visite muitos lugares!
+[143] ~172:Há muitos Pokémon nesta Rota. Caminhe bastante e veja se acha todos!
+[144] ~170:Quem quer ser Campeão precisa andar nesta Rota! Os Pokémon daqui são fortes!
+[145] ~170:Aqui há Pokémon fofos que evoluem com amizade e itens que fazem Pokémon evoluir!
+[148] ~15:{ALN_CENTER}Sim
+[149] ~18:{ALN_CENTER}Não
+[150] ~36:{ALN_CENTER}Manter
+[151] ~36:{ALN_CENTER}Apagar

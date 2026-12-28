@@ -1,0 +1,26 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] cc9fc5f253 largura=86
+Distrito Central
+
+[2] f770dad1fa largura=147
+Distrito do Extremo Oriente
+
+[3] 1da6f0d5ae largura=110
+Distrito do Noroeste
+
+[4] 70155fd0e6 largura=90
+Distrito do Volga
+
+[5] c2068dfe3d largura=98
+Distrito da Sibéria
+
+[6] 25e0b1a42d largura=78
+Distrito do Sul
+
+[7] cb0098ffdc largura=95
+Distrito dos Urais

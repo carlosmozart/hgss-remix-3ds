@@ -1,0 +1,56 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] d19f05c35a largura=49
+Andalucia
+
+[2] 36bf66ff09 largura=36
+Aragon
+
+[3] e8a96e35e1 largura=45
+Asturias
+
+[4] 2b754023b6 largura=78
+Islas Baleares
+
+[5] dc698645e5 largura=55
+Pais Vasco
+
+[6] 0b5084b35a largura=77
+Islas Canarias
+
+[7] c90a8d97ff largura=51
+Cantabria
+
+[8] 6da451d55d largura=99
+Castilla-La Mancha
+
+[9] cde97490d4 largura=69
+Castilla Leon
+
+[10] 9657ecdd57 largura=46
+Cataluna
+
+[11] 18ebf31596 largura=66
+Extremadura
+
+[12] 2a227e3587 largura=34
+Galicia
+
+[13] 7a2191964a largura=33
+Madrid
+
+[14] fed56ba237 largura=33
+Murcia
+
+[15] 0feb949a2f largura=42
+Navarra
+
+[16] c93b145f42 largura=42
+La Rioja
+
+[17] 1b51be965f largura=110
+Comunidad Valenciana

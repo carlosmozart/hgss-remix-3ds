@@ -1,0 +1,16 @@
+# Desenho em grupo da Sala União e assinatura do Cartão.
+#! nomes dialogo
+[0] ~105:{V1, 0, 0} entrou.
+[1] ~132:Quer parar de desenhar?
+[2] ~90:{V1, 0, 0} saiu.
+[3] {V1, 0, 0}, que liderava, saiu. O grupo vai se desfazer.
+[4] Se quem lidera sair, o grupo vai se desfazer. Tudo bem?
+[5] Não há ninguém no grupo. O grupo vai se desfazer.
+[6] ~147:O desenho em grupo acabou.
+[7] ~24:SAIR
+[8] ~60:{V1, 0, 0}
+[9] ~122:Deixe o seu autógrafo!
+[10] ~52:Está bom?
+[11] Quer apagar//o seu autógrafo?
+[12] ~36:PRONTO
+[13] ~132:Você entrou no desenho!

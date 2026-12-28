@@ -1,0 +1,374 @@
+# Clube Wi-Fi: convites, grupos e chat de voz.
+#! nomes dialogo
+
+[1] df1ae2068a
+Conectando à Nintendo Wi-Fi\nConnection… Aguarde…
+
+[2] 9b5f68e652
+{STRVAR_1 3, 0, 0} procura alguém\npara batalhar.
+
+[3] ab2f852534
+{STRVAR_1 3, 0, 0} procura alguém para trocar.
+
+[4] 85346f1ad3
+{STRVAR_1 3, 0, 0} procura alguém\npara cozinhar.
+
+[5] c18945562c
+{STRVAR_1 3, 0, 0} procura alguém para a\nFronteira de Batalha.
+
+[6] 7c9c740016
+{STRVAR_1 3, 0, 0} procura gente:\n{STRVAR_3 0, 1, 0}.
+
+[7] a10251ab0d largura=139
+{STRVAR_1 3, 0, 0} está à espera.
+
+[8] febdff965d largura=142
+O que você quer procurar?
+
+[9] a1927ca96c largura=142
+Procurando participantes…
+
+[10] fe09bd5b47 largura=127
+Cancelar o seu convite?
+
+[11] 01c16b0fe0 largura=130
+{STRVAR_1 3, 0, 0} chamou você!
+
+[12] b57938762e
+Quer se desconectar da Nintendo WFC?
+
+[14] a9e862594f
+{STRVAR_1 3, 0, 0} chamou você para um chat\nde voz!
+
+[15] d9360760e2 largura=158
+{STRVAR_1 3, 0, 0} parece sem tempo…
+
+[16] 2ae5259734
+Não dá para se conectar\ncom {STRVAR_1 3, 0, 0}.
+
+[17] 8e05c26602 largura=114
+Chamando {STRVAR_1 3, 0, 0}…
+
+[18] bd20ebb716 largura=142
+{STRVAR_1 3, 0, 0} não respondeu…
+
+[19] 24ba0591e2 largura=151
+{STRVAR_1 3, 0, 0} encerrou o chat.
+
+[20] 18fe4147e2
+Quer encerrar\neste chat de voz?
+
+[21] 31f349c631 largura=134
+Nintendo Wi-Fi Connection
+
+[27] e359daf40b largura=58
+EM BATALHA
+
+[28] 91e044d0ff largura=30
+TROCA
+
+[29] 338e0f54b7 largura=54
+TROCANDO…
+
+[30] 10fd0b8f17 largura=42
+COZINHA
+
+[31] 2a84a6db17 largura=66
+COZINHANDO…
+
+[32] 50cfeb960e largura=81
+FRONT. BATALHA
+
+[33] 6adf06d5d6 largura=64
+NO DESAFIO…
+
+[34] 51bc32f5ef largura=30
+JOGOS
+
+[35] 7884a41fdd largura=48
+JOGANDO…
+
+[36] b79286866b largura=62
+CHAT DE VOZ
+
+[39] 4433ca1788 largura=30
+PEDIR
+
+[41] 1507c40f04 largura=36
+VOLTAR
+
+[42] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[43] ea5a383494 largura=30
+GRUPO
+
+[44] 500e2071a1 largura=48
+BATALHAS
+
+[45] 07c7a55015 largura=39
+V: {STRVAR_1 53, 0, 0}
+
+[46] e2cba22dcd largura=39
+D: {STRVAR_1 53, 0, 0}
+
+[47] 1e484846cd largura=36
+TROCAS
+
+[48] e351043edb largura=24
+{STRVAR_1 53, 0, 0}
+
+[49] 0016024269 largura=82
+POFFINS FEITOS
+
+[50] e351043edb largura=24
+{STRVAR_1 53, 0, 0}
+
+[51] d259824580 largura=82
+ÚLTIMA PARTIDA
+
+[52] fbd1b89e76 largura=30
+TORRE
+
+[53] 396c12a193 largura=42
+FÁBRICA
+
+[54] ce26fb1c41 largura=42
+CASTELO
+
+[55] ad606d483e largura=30
+PALCO
+
+[56] d93a9f85d2 largura=36
+ARCADE
+
+[57] b231db580e largura=23
+ANT.
+
+[58] e6303ccf1c largura=30
+ATUAL
+
+[59] 31355a2868 largura=42
+RECORDE
+
+[60] dd37a17fcf largura=46
+NÍVEL 50
+
+[61] 32c7557ca3 largura=64
+NÍVEL LIVRE
+
+[62] 32b0ec0208 largura=78
+ALUGUEL/TROCA
+
+[63] dee6052b79 largura=36
+PONTOS
+
+[64] 594cf1f8b1 largura=60
+{STRVAR_1 0, 0, 0}
+
+[65] 3db50e79ff largura=81
+VITÓRIAS: {STRVAR_1 53, 0, 0}
+
+[66] e351043edb largura=24
+{STRVAR_1 53, 0, 0}
+
+[67] 8f3ea33e44 largura=45
+{STRVAR_1 53, 0, 0} pt.
+
+[68] 3db50e79ff largura=81
+VITÓRIAS: {STRVAR_1 53, 0, 0}
+
+[69] 6dfbfe2ae4 largura=81
+VENCIDOS: {STRVAR_1 53, 0, 0}
+
+[70] 431aac3540 largura=80
+JOGOS DA PRAÇA
+
+[71] 648f00e08c largura=1
+{STRVAR_3 0, 0, 0}
+
+[72] e351043edb largura=24
+{STRVAR_1 53, 0, 0}
+
+[73] dbc8742034 largura=36
+FECHAR
+
+[74] fa450591ea largura=44
+{STRVAR_1 51, 2, 0} {STRVAR_34 16, 1, 0} {STRVAR_1 53, 0, 0}
+
+[76] 6f5ed6d53d largura=130
+{STRVAR_1 3, 0, 0} quer entrar!
+
+[77] afe980dba1
+Quer batalhar de novo com {STRVAR_1 3, 0, 0}?
+
+[78] 8b5546b462
+Quer trocar de novo com {STRVAR_1 3, 0, 0}?
+
+[79] 2b0657a964 largura=52
+À espera…
+
+[81] bbebc40784 largura=151
+{STRVAR_1 3, 0, 0} está batalhando.
+
+[82] 499e8832ae largura=141
+{STRVAR_1 3, 0, 0} está trocando.
+
+[83] c49c09d9b2 largura=150
+{STRVAR_1 3, 0, 0} está cozinhando.
+
+[84] 7b5c67feab
+{STRVAR_1 3, 0, 0} está em um desafio da\nFronteira de Batalha.
+
+[85] 3130f5bb9d largura=184
+{STRVAR_1 3, 0, 0} está jogando na Praça.
+
+[86] 27c1b5d4a8 largura=171
+{STRVAR_1 3, 0, 0} está no chat de voz.
+
+[88] 7e976274ae largura=147
+Reconectar à Nintendo WFC?
+
+[89] 627821bd28
+Para trocar, você precisa ter pelo\nmenos dois Pokémon!
+
+[90] 8603bcadd7
+O chat de voz foi LIGADO.\r
+
+[91] 0e6ddd7bec
+O chat de voz foi DESLIGADO.\r
+
+[92] 2d86c2a659 largura=18
+???
+
+[93] a851771634 largura=87
+BAT. INDIVIDUAL
+
+[94] 6e4774eec6 largura=76
+BATALHA DUPLA
+
+[95] 4fc6fabb35 largura=69
+LIVRE INDIV.
+
+[96] 93acea0a12 largura=72
+NV. 50 INDIV.
+
+[97] 3c2e559d9d largura=78
+NV. 100 INDIV.
+
+[98] 712a465ba1 largura=64
+LIVRE DUPLA
+
+[99] e99b04d074 largura=67
+NV. 50 DUPLA
+
+[100] a475043b6e largura=73
+NV. 100 DUPLA
+
+[101] b166079997
+A outra pessoa encerrou a batalha.
+
+[102] 8c54252fe3 largura=136
+Em comunicação. Aguarde…
+
+[103] 3de010c201
+Com um só Pokémon, não dá para fazer\numa Batalha Dupla…
+
+[104] 7072ad9486 largura=154
+Você não tem nenhuma Fruta…
+
+[105] f032c38dcb largura=158
+A Caixa de Poffins está cheia.
+
+[106] 2b35c8d798
+Não dá para cozinhar Frutas sem uma\nCaixa de Poffins.
+
+[107] 0c5ef2b747
+Quando o grupo estiver pronto:\nBotão A: Continuar Botão B: Voltar
+
+[108] 5eab23442d
+Alguém quer entrar. Aceitar esta\npessoa no grupo?
+
+[111] c26ff91a89 largura=126
+Este grupo está certo?
+
+[114] 913fd57ba2 largura=126
+Aguardando {STRVAR_1 3, 0, 0}…
+
+[115] 5136a4503d
+{STRVAR_1 3, 0, 0} aceitou o seu pedido para\nentrar no grupo.
+
+[116] 08c89fb2a6
+{STRVAR_1 3, 0, 0} recusou o seu pedido para\nentrar no grupo…\r
+
+[118] 3330168f98
+Alguém teve que sair do grupo. Refaça o\nregistro desde o começo.\r
+
+[119] f344cd2f04
+Não há gente suficiente.\r
+
+[120] 03ba54e090 largura=138
+Parar de procurar gente?
+
+[121] f74ac00a6f
+Se quem lidera sair, o grupo vai se\ndesfazer. Tudo bem?
+
+[122] cd86498625 largura=172
+Os convites vão ser cancelados.
+
+[123] e869a98824 largura=109
+Aguardando o grupo.
+
+[124] fd2cc0786e largura=135
+Quer ligar o chat de voz?
+
+[125] 41e71a369d largura=153
+Quer desligar o chat de voz?
+
+[126] 2aaf38123e largura=110
+Vamos fazer Poffins!
+
+[127] e8361dbe6d largura=40
+Jogue {STRVAR_3 0, 0, 0}!
+
+[128] 06b665a7a5 largura=111
+Chat de voz: Botão X
+
+[129] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[130] 622363ef31 largura=58
+ID {STRVAR_1 54, 0, 0}
+
+[131] 178222a35b
+{STRVAR_1 3, 0, 0}\nID {STRVAR_1 54, 1, 0}
+
+[132] b747e150c9
+Quem lidera parece ocupado.\nPeça de novo.\r
+
+[134] fc31ae1a84
+O chat de voz vai ficar LIGADO enquanto\nvocês jogam.\rQuer aceitar o convite?
+
+[135] e189e4e184
+O chat de voz vai ficar DESLIGADO\nenquanto vocês jogam.\rQuer aceitar o convite?
+
+[138] d1461bc2cc
+Aguardando a decisão da outra pessoa…
+
+[144] f12becd4fb largura=54
+PASSEANDO
+
+[145] acbae79ba5 largura=75
+BAT. MÚLTIPLA
+
+[146] fc21a26c90 largura=54
+2BITADPCM
+
+[147] c054637810 largura=54
+3BITADPCM
+
+[148] 6fb230e86e largura=54
+4BITADPCM
+
+[150] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}

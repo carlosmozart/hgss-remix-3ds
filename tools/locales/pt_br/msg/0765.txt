@@ -1,0 +1,32 @@
+# Pesquisa especial da Praça: perguntas.
+#! nomes dialogo
+
+[0] 0bcbe62c96 largura=170
+Você já viu um filme de Pokémon?
+
+[1] b2aa92b54b largura=187
+Você tem algum Pokémon de pelúcia?
+
+[2] 73837d8e48
+Do que você mais gosta no seu\nPokémon favorito?
+
+[3] 05e3d07a0b
+Você já ganhou um Pokémon de presente\nem um evento?
+
+[4] d5b3634b22
+Quantos jogos de Pokémon você já\ntinha jogado?
+
+[5] acf79fa594 largura=205
+Quando você começou a jogar Pokémon?
+
+[6] d2fc8faa47
+Se fosse um Pokémon, de qual destes\ntipos você queria ser?
+
+[7] 12b7360be9 largura=191
+Qual é a sua estratégia em batalha?
+
+[8] e7b46d3225
+Quem você chamaria para começar a\njogar Pokémon?
+
+[9] 029687cb88 largura=191
+Você já foi a um evento de Pokémon?

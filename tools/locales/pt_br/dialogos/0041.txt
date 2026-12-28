@@ -1,0 +1,11 @@
+# Erros de comunicação, em tela cheia.
+#! nomes dialogo
+[1] ~214:Ocorreu um erro de comunicação. Se você estava na Sala União, o Botão A inicia a comunicação sem fio do DS e leva você de volta à sala. O Botão B leva à tela de título. Nos outros casos, o Botão A leva ao último lugar em que você salvou.
+[2] ~214:Ocorreu um erro ao tentar se comunicar. ({V54, 0, 0})//Desligue o console, ligue de novo e tente outra vez.////Se esta mensagem continuar aparecendo, procure o atendimento da Nintendo.
+[3] ~214:Ocorreu um erro de comunicação.////Você vai voltar à tela de título.//Aperte o Botão A.
+[4] ~214:O GTS está com muitos acessos ou fora do ar. Espere um pouco e tente de novo.////A conexão com a Nintendo Wi-Fi Connection foi encerrada.//Aperte o Botão A.
+[5] ~214:Ocorreu um erro ao tentar se comunicar. Desligue o console, ligue de novo e tente outra vez.////Se esta mensagem continuar aparecendo, procure o atendimento da Nintendo.
+[6] ~214:Ocorreu um erro de comunicação.////A conexão com a Nintendo Wi-Fi Connection foi encerrada. Você vai voltar ao último lugar em que salvou.//Aperte o Botão A.
+[7] ~214:Ocorreu um erro de comunicação.////A conexão com a Nintendo Wi-Fi Connection foi encerrada. Você vai voltar à tela de título.//Aperte o Botão A.
+[8] ~214:Ocorreu um erro de comunicação.//({V54, 0, 0})////A conexão com a Nintendo Wi-Fi Connection foi encerrada. Você vai voltar ao último lugar em que salvou.//Aperte o Botão A.
+[9] ~214:Ocorreu um erro de comunicação.//({V54, 0, 0})////A conexão com a Nintendo Wi-Fi Connection foi encerrada. Você vai voltar à tela de título.//Aperte o Botão A.

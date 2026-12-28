@@ -1,0 +1,10 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~92:Nova Gales do Sul
+[2] ~30:Norte
+[3] ~58:Queensland
+[4] ~105:Austrália Meridional
+[5] ~45:Tasmânia
+[6] ~42:Victoria
+[7] ~102:Austrália Ocidental

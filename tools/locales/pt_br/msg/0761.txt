@@ -1,0 +1,152 @@
+# Pesquisa da Praça: perguntas.
+#! nomes dialogo
+
+[0] 1aa1bfc146 largura=195
+De que tipo de aventura você gosta?
+
+[1] be33933bfc
+Que tipo de Treinador você queria ser?
+
+[2] 577c62e411
+Com que tipo de Pokémon você começou a\nsua aventura?
+
+[3] 5c6c0f0555
+Quando joga com alguém, o que\nvocê faz?
+
+[4] fc89d6042b
+Você já trocou Pokémon pela Nintendo\nWi-Fi Connection?
+
+[5] e850c85f3f largura=108
+Aonde você vai mais?
+
+[6] 9878f5a7d0
+O que mais importa para você nos\nseus Pokémon?
+
+[7] 26d7d75834 largura=183
+Onde você costuma jogar Pokémon?
+
+[8] 6bcaa7c588 largura=143
+O que você já fez jogando?
+
+[9] d01d2f7891
+Que condição você detesta ver nos\nseus Pokémon?
+
+[10] e73e774b04
+Que condição você causa para capturar\num Pokémon com poucos PS?
+
+[11] fc21b62b27
+O que você mais usa na sua aventura?
+
+[12] 87a70436be largura=175
+Onde você mais captura Pokémon?
+
+[13] 8d458b38b8 largura=143
+Quando você joga Pokémon?
+
+[14] 79131a3e59 largura=130
+Quem são os seus rivais?
+
+[15] 8e0a9907d6
+Que item você queria usar em você?
+
+[16] 299f453dfe largura=184
+De qual Jogo da Praça você gosta?
+
+[17] 61eb1239f0 largura=148
+O que você olha nos golpes?
+
+[18] e0440df4e8
+Você deixa o seu Pokémon\nfavorito evoluir?
+
+[19] 9fdda2fb99 largura=172
+Que bebida parece mais gostosa?
+
+[20] e74093d45c
+Que item você mais queria vestir?
+
+[21] 0b32d60f63 largura=179
+De que presente você mais gosta?
+
+[22] 8bb3c0fc30
+Que tipo de Pokémon você mais gosta\nde receber?
+
+[23] 17b88c5f4d
+De que tipo de Líder de Ginásio você\nmais gosta?
+
+[24] 8023ae9886
+O que o seu Pokémon favorito é\npara você?
+
+[25] 8d8cf31ad1
+O que você faria se fosse um Pokémon?
+
+[26] 1e71254e96 largura=121
+O que mais irrita você?
+
+[27] 7852fdd843
+De que músicas de Pokémon você\nmais gosta?
+
+[28] 59cbcfbc50 largura=143
+O que você faz com as MTs?
+
+[29] 5d6ecbb9c6 largura=165
+Como são as suas Caixas do PC?
+
+[30] 421ea98f60
+Como são os níveis dos seis Pokémon da\nsua equipe?
+
+[31] 8c53040c84 largura=170
+O que os seus Pokémon seguram?
+
+[32] 6f07819ab8
+As pessoas sabem que você gosta\nde Pokémon?
+
+[33] 102acae698 largura=174
+Como você gosta de se deslocar?
+
+[34] f43231705e largura=205
+O que você gosta de fazer na batalha?
+
+[35] 985a39a9a3
+Do que você mais gosta nos\nseus Pokémon?
+
+[36] dcb7ab9ef8
+O que dá mais medo em Pokémon?
+
+[37] 42651d1095 largura=148
+Você guarda o seu dinheiro?
+
+[38] f6fbe68e13
+O que você gostaria de ser, entre\nestas opções?
+
+[39] 901a4c6da7
+O que é mais importante em um Pokémon?
+
+[40] 9691cdffc7
+Algum Treinador tinha o mesmo nome\nque você?
+
+[41] 90a6534b33
+Que apelidos você dá aos seus Pokémon?
+
+[42] 39344bcee9 largura=174
+Que golpe você mais queria usar?
+
+[43] 705462837b
+O que você faz se um Pokémon\né envenenado?
+
+[44] b7005ad4e8
+Você conhece alguém parecido com um\nLíder de Ginásio?
+
+[45] 39344bcee9 largura=174
+Que golpe você mais queria usar?
+
+[46] e37e4a5eac
+Você já desenhou algum Pokémon?
+
+[47] 7ab9984cef
+O que desperta a sua curiosidade nos\nvisitantes da Praça?
+
+[48] 531ea7275e largura=214
+No que você se concentra nas batalhas?
+
+[49] e44133d42e largura=214
+De que tipo de Pokémon você mais gosta?

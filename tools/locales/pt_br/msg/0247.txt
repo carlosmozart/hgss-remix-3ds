@@ -1,0 +1,218 @@
+# Presente Misterioso.
+#! nomes dialogo
+
+[0] a7fc42e208 largura=112
+Presente Misterioso!
+
+[1] 891523b619
+Escolha como você quer receber\no presente.
+
+[2] 7ce4382f16
+A comunicação sem fio do DS vai\nser iniciada.
+
+[3] 43bb084d0f
+Procurando um presente.\nAguarde…
+
+[4] 2ee2831fa9 largura=128
+Receber este presente?
+
+[5] a569083d43 largura=140
+Procurar outro presente?
+
+[6] 87fc43c449
+O seu pedido foi enviado.\nEspere um momento…
+
+[7] 0d57043b9a
+Recebendo o presente.\nNão desligue o console.
+
+[8] b3286635f7
+O presente foi recebido!\rBusque-o com o entregador em qualquer\nPoké Mart.
+
+[9] c05bea9c95
+Este presente está sendo\ncompartilhado por outra pessoa.\rVocê pode aceitá-lo, mas não vai poder\ndistribuí-lo para os seus amigos.\rAceitar este presente?
+
+[11] f0ab4a887d
+Pokémon Ranger\nOvo de MANAPHY
+
+[12] 8d443c7bc4 largura=42
+RECEBER
+
+[13] af147cdf18 largura=58
+VER CARTÃO
+
+[14] bb1b38004d largura=24
+SAIR
+
+[15] 57b7fed4fe largura=68
+COM UM AMIGO
+
+[16] dbe01fd8be largura=98
+PELA NINTENDO WFC
+
+[17] 1507c40f04 largura=36
+VOLTAR
+
+[18] 8fff039853 largura=18
+SIM
+
+[19] a0509b7780 largura=18
+NÃO
+
+[20] 2f588421c0 largura=108
+POR CONEXÃO SEM FIO
+
+[21] 9427e74b2b largura=137
+CARTÃO DA CÁPS. TRANCADA
+
+[22] 158d1b1c84
+O nosso entregador está com presentes\ndemais para você!\rFale com ele em qualquer Poké Mart e\npegue alguns deles.
+
+[23] 617228088b
+Você já recebeu este presente. Não dá\npara receber outro.
+
+[24] 89b83b4fe8 largura=175
+Nenhum presente foi encontrado.
+
+[25] 128fc75887 largura=140
+O seu pedido foi recusado.
+
+[26] 223752b9a3
+Não há mais espaço para\nCartões Maravilha.\rVocê não pode aceitar outro presente.
+
+[27] 085422bb52
+Houve um problema ao receber\no presente.\rAperte o Botão A para voltar à tela\nde título.
+
+[28] 2e3913ed06
+Um presente foi encontrado, mas não\npode ser recebido nesta versão.\rAperte o Botão A para voltar ao menu.
+
+[29] 3222856d33
+A pessoa que oferecia\nse desconectou…
+
+[31] 3efc90e8f0 largura=95
+Aperte o Botão A.
+
+[35] 1ca99e041b
+Toque na tela do jogo Pokémon Ranger.
+
+[37] e4c57ccddb largura=89
+Cartão Maravilha
+
+[38] 18af6a2b86
+Busque o presente com o entregador em\nqualquer Poké Mart.
+
+[39] b943a56b03
+Você já recebeu\neste presente antes.
+
+[40] 0dd05d111b
+Este cartão não tem\nnenhum presente.
+
+[41] 104f98ab81 largura=24
+Data
+
+[42] a9b402a7c2 largura=211
+Você ainda pode distribuir {STRVAR_1 52, 0, 0} vez(es).
+
+[43] 9c9cf99982 largura=24
+INFO
+
+[44] dd19b86ae4 largura=42
+DIVIDIR
+
+[45] 72048f9204 largura=36
+APAGAR
+
+[46] bb1b38004d largura=24
+SAIR
+
+[47] 3b60787098 largura=147
+Quer dividir este presente?
+
+[48] 8fff039853 largura=18
+SIM
+
+[49] a0509b7780 largura=18
+NÃO
+
+[50] fa450591ea largura=44
+{STRVAR_1 51, 2, 0} {STRVAR_34 16, 1, 0} {STRVAR_1 53, 0, 0}
+
+[52] 18fd864b9f
+Você pode dividir este presente com\nquantos amigos quiser.
+
+[53] 1d6bd1bb7f largura=140
+Registro para distribuição
+
+[54] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[55] 59a341758c largura=74
+Nº ID {STRVAR_1 54, 0, 0}
+
+[56] 604e9864a0
+Registros\natuais
+
+[57] 39d192c367 largura=30
+{COLOR 1}{STRVAR_1 50, 0, 0}{COLOR 0}/4
+
+[58] a2469c4782 largura=36
+ENVIAR
+
+[59] 1507c40f04 largura=36
+VOLTAR
+
+[60] 3c9fe99ac9
+Distribuindo o presente…\nNão desligue o console.
+
+[61] 73a5fa8d9f
+O presente foi\ndistribuído.
+
+[62] 617599134b largura=131
+Jogar fora este cartão?
+
+[63] 96457a8f71
+Você ainda não pegou o presente. Quer\njogar fora este cartão?
+
+[64] b240afc871
+Jogando fora…\nNão desligue o console.
+
+[65] 8fff039853 largura=18
+SIM
+
+[66] a0509b7780 largura=18
+NÃO
+
+[68] 375954a370 largura=134
+{COLOR 3}{STRVAR_1 3, 0, 0}{COLOR 2} {COLOR 0}Nº ID {STRVAR_1 54, 1, 0}
+
+[70] 89a4c4a16c largura=70
+Nº do pedido:
+
+[71] 2e0e980a49 largura=54
+{STRVAR_1 53, 0, 0}-{STRVAR_1 53, 1, 0}
+
+[72] c4f10dacf0
+Recebendo uma mensagem de\nrecrutamento de um Pokémon Ranger.
+
+[73] 0e513b3bb1
+Aguardando o envio do Pokémon Ranger.
+
+[74] c37a2f60a1
+Recebendo o Ovo de MANAPHY…\nNão desligue o console.
+
+[75] 0ab072866e
+A transferência terminou.\nBotão A: tela de título.
+
+[76] 0da1500f6e
+A conexão com o Pokémon Ranger caiu…\nAperte o Botão A.
+
+[79] a3ebd51d74
+A comunicação sem fio do DS vai\nser iniciada.
+
+[80] 7ec6b6a323 largura=202
+Conectar à Nintendo Wi-Fi Connection?
+
+[81] 14c6ca86fd
+A Cápsula Trancada está guardada com\ntoda a segurança.
+
+[82] 67b45c85cd largura=178
+A Cápsula Trancada foi entregue!

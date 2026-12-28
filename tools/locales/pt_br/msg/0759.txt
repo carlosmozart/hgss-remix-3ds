@@ -1,0 +1,152 @@
+# Pesquisa da Praça: segunda resposta. As perguntas estão no 0761.
+#! nomes dialogo
+
+[0] d1221bfe7d largura=46
+Batalhas
+
+[1] 0d32f6d295 largura=33
+Médium
+
+[2] 8a524a02c6 largura=55
+Tipo Grama
+
+[3] b0811e470d largura=36
+Trocar
+
+[4] 816c52fd2b largura=18
+Não
+
+[5] e23e505b34 largura=78
+Loja de Dptos.
+
+[6] 5200bdfc01 largura=12
+PS
+
+[7] c3d7effb25 largura=40
+Em casa
+
+[8] 8e54e613c5 largura=45
+Adormeci
+
+[9] 6de0b0c656 largura=36
+Veneno
+
+[10] 9794c2eef6 largura=46
+Paralisia
+
+[11] 742e618590 largura=46
+Antídoto
+
+[12] 038b0fbe0c largura=72
+Na grama alta
+
+[13] 31719e3a29 largura=31
+De dia
+
+[14] 6b7b1fae5f largura=40
+Colegas
+
+[15] 26ed353d0b largura=46
+Proteína
+
+[16] 007a6201b0 largura=45
+MIME JR.
+
+[17] 12a3a4f498 largura=45
+Precisão
+
+[18] 816c52fd2b largura=18
+Não
+
+[19] 9b8cc43197 largura=64
+Água Fresca
+
+[20] a5f55dcc90 largura=78
+Óculos Escolha
+
+[21] 7509f5c34f largura=33
+Pepita
+
+[22] dbc9e3944f largura=50
+De um Ovo
+
+[23] 7daf203b7e largura=68
+Fofo e gentil
+
+[24] 4efb6cb7c0 largura=35
+Família
+
+[25] 505426129a largura=76
+Ser capturado
+
+[26] 88fad80b6a largura=99
+Perder de um amigo
+
+[27] 20c3d89362 largura=49
+De cidade
+
+[28] 9a931d571e largura=74
+Usar às vezes
+
+[29] 7f6d773758 largura=42
+Lotadas
+
+[30] fc60c48ce9 largura=78
+Bem diferentes
+
+[31] e79d80cd1c largura=61
+Mais Frutas
+
+[32] 72ef27916a largura=68
+Alguns sabem
+
+[33] 73989d9c59 largura=48
+Correndo
+
+[34] 58e7e17c06 largura=83
+Ataque Especial
+
+[35] dbbf1f6d18 largura=36
+Pegada
+
+[36] 78fe22aa85 largura=58
+Os Insetos
+
+[37] 01d236615d largura=36
+Guardo
+
+[38] 99f5fa429b largura=37
+O herói
+
+[39] 28f28ed475 largura=35
+Defesa
+
+[40] 816c52fd2b largura=18
+Não
+
+[41] c654673a9b largura=71
+Nome de coisa
+
+[42] 873c7db571 largura=24
+Voar
+
+[43] f9faef7997 largura=82
+Centro Pokémon
+
+[44] 816c52fd2b largura=18
+Não
+
+[45] 3895894ce1 largura=35
+Surfar
+
+[46] 816c52fd2b largura=18
+Não
+
+[47] 3deb745651 largura=21
+Tipo
+
+[48] 22fc1e68b9 largura=75
+Golpes legais!
+
+[49] f8ac1be04c largura=52
+Nível alto

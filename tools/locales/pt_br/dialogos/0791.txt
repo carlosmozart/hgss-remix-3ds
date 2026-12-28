@@ -1,0 +1,23 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~42:Abruzzo
+[2] ~52:Basilicata
+[3] ~43:Calabria
+[4] ~45:Campania
+[5] ~76:Emilia-Romagna
+[6] ~105:Friuli-Venezia Giulia
+[7] ~27:Lazio
+[8] ~36:Liguria
+[9] ~51:Lombardia
+[10] ~36:Marche
+[11] ~31:Molise
+[12] ~45:Piemonte
+[13] ~31:Puglia
+[14] ~48:Sardegna
+[15] ~31:Sicilia
+[16] ~42:Toscana
+[17] ~104:Trentino-Alto Adige
+[18] ~33:Umbria
+[19] ~71:Valle d’Aosta
+[20] ~36:Veneto

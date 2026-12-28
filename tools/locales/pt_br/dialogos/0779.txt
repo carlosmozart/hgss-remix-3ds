@@ -1,0 +1,64 @@
+# Bloco de Amigos.
+#! nomes dialogo
+[0] ~36:AMIGOS
+[1] ~108:VER LISTA DE AMIGOS
+[2] ~115:REGISTRAR CÓD. AMIGO
+[3,50] ~112:CÓDIGO DE {V3, 0, 0}
+[4] ~24:SAIR
+[5] ~86:LISTA DE AMIGOS
+[7,51] ~36:{ALN_CENTER}VOLTAR
+[8] ~48:DETALHES
+[9] ~58:MUDAR NOME
+[10] ~36:APAGAR
+[11] ~36:VOLTAR
+[12] O que você quer fazer com os dados de {V3, 0, 0}?
+[13] ~112:JOGOS COM {V3, 0, 0}
+[14] ~134:{ALN_CENTER}A: Voltar à tela anterior
+[15] ~30:GRUPO
+[16] ~1:{STRVAR_34 3, 0, 0}
+[19] ~48:BATALHAS
+[20] ~23:VIT.
+[21] ~29:DERR.
+[23] ~36:TROCAS
+[27] ~82:ÚLTIMA PARTIDA
+[28] ~60:{V51, 2, 0}/{V51, 1, 0}/{V53, 0, 0}
+[29] ~30:TORRE
+[30] ~42:FÁBRICA
+[31] ~42:CASTELO
+[32] ~30:PALCO
+[33] ~36:ARCADE
+[34] ~23:ANT.
+[35] ~30:ATUAL
+[36] ~42:RECORDE
+[37,45] ~81:VITÓRIAS: {V53, 0, 0}
+[38] ~46:NÍVEL 50
+[39] ~64:NÍVEL LIVRE
+[40] ~78:ALUGUEL/TROCA
+[41] ~36:{ALN_RIGHT}PONTOS
+[42] ~110:DADOS DE {V0, 0, 0}
+[44] ~45:{ALN_RIGHT}{V53, 0, 0} pt.
+[46] ~81:VENCIDOS: {V53, 0, 0}
+[47] ~80:JOGOS DA PRAÇA
+[52] ~80:{ALN_CENTER}{V53, 1, 0} {V53, 2, 0} {V53, 3, 0}
+[53] ~195:Trocando Códigos de Amigo com outros jogadores, você pode trocar e batalhar com eles pela Nintendo Wi-Fi Connection.
+[54] Para receber o seu Código de Amigo, conecte-se à Nintendo WFC.
+[55] {V53, 1, 0} {V53, 2, 0} {V53, 3, 0}//{V3, 0, 0} vai ser registrado.
+[56] O Código de Amigo está errado.//{V53, 1, 0} {V53, 2, 0} {V53, 3, 0}
+[57] {V3, 0, 0} vai ser apagado. Tem certeza?
+[58] ~175:A sua lista de amigos está cheia!
+[59] Esse Código de Amigo já foi registrado antes.
+[60] Código de Amigo de {V3, 0, 0}://{V53, 1, 0} {V53, 2, 0} {V53, 3, 0}
+[61] ~79:VER CÓD. AMIGO
+[62] Registrar {V3, 0, 0} no seu Bloco de Amigos?
+[63] A sua lista de amigos está cheia. Quer apagar alguém?
+[64] Desistir de registrar//{V3, 0, 0}?
+[65] Apagar os dados de {V3, 0, 0} da sua lista de amigos?
+[66] Conecte-se com {V3, 0, 0} mais uma vez.
+[6] ~56:{STRVAR_1 3, 0, 0}
+[17] ~56:{ALN_CENTER}{STRVAR_1 3, 0, 0}
+[18] ~30:{ALN_CENTER}{STRVAR_1 51, 0, 0}/{STRVAR_1 51, 1, 0}
+[22] ~24:{ALN_RIGHT}{STRVAR_1 53, 0, 0}
+[24] ~24:{ALN_RIGHT}{STRVAR_1 53, 0, 0}
+[43] ~24:{ALN_RIGHT}{STRVAR_1 53, 0, 0}
+[48] ~1:{STRVAR_3 0, 0, 0}
+[49] ~24:{STRVAR_1 53, 0, 0}

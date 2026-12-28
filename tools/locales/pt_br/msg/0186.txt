@@ -1,0 +1,53 @@
+# Geonet, o globo do Terminal Global.
+#! nomes dialogo
+
+[0] 4952b73e53
+Boas-vindas à Geonet, o globo de\nalta tecnologia!\r
+
+[1] 7b52603bb2 largura=123
+O que você quer fazer?
+
+[2] 2a5011f01e
+Aqui você pode registrar o lugar\nonde mora.\rEssa informação pode ser passada\na amigos e desconhecidos pela\fcomunicação sem fio do DS ou pela\fNintendo WFC.\rQuer registrar a região onde\nvocê mora?
+
+[3] 03a57affe8
+Escolha o país onde você mora.
+
+[4] 6d7580e152
+Escolha a região onde você mora.
+
+[5] 8db1b2b110
+Depois de registrar, não dá para mudar\no lugar.\rRegistrar este lugar como o de onde\nvocê mora?
+
+[6] afd1dc1f5e largura=1
+{STRVAR_1 36, 0, 0}
+
+[7] dbd92b4f95 largura=1
+{STRVAR_1 37, 0, 0}
+
+[8] 8fff039853 largura=18
+SIM
+
+[9] a0509b7780 largura=18
+NÃO
+
+[10] 5008bc15bc largura=52
+VER LISTA
+
+[11] 0391d22030 largura=54
+REGISTRAR
+
+[12] bb1b38004d largura=24
+SAIR
+
+[13] 194d2ae8c5 largura=18
+{ALN_CENTER}VER
+
+[14] b9c1bec066 dialogo=0 largura=150
+O lugar que você registrou:\n{STRVAR_1 36, 0, 0}\n{STRVAR_1 37, 1, 0}
+
+[15] c7c4fa7ffd
+Para ver um lugar registrado, ponha o\ncursor nele e aperte o Botão X.
+
+[16] 24caf32aff largura=24
+{ALN_CENTER}SAIR

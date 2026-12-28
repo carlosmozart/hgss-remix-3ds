@@ -1,0 +1,5 @@
+# Praça Wi-Fi: Estouro WOBBUFFET.
+#! nomes dialogo
+
+[3] 9a02d82410
+Aperte a bomba do WOBBUFFET e estoure\nbalões em equipe!

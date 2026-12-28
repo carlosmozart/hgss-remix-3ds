@@ -1,0 +1,50 @@
+# Pesquisa da Praça: terceira resposta. As perguntas estão no 0761.
+#! nomes dialogo
+[0] ~92:Encher a Pokédex
+[1] ~45:Detetive
+[2] ~49:Tipo Água
+[3] ~40:De tudo
+[4] ~70:Quero trocar
+[5] ~78:Salão de Jogos
+[6] ~21:Tipo
+[7] ~76:No transporte
+[8] ~30:Gritei
+[9,10] ~24:Sono
+[11] ~50:Poké Bola
+[12] ~64:Em cavernas
+[13] ~37:À noite
+[14] ~36:Irmãos
+[15] ~52:Doce Raro
+[16] ~54:WOBBUFFET
+[17] ~12:PP
+[18] ~74:Fico em dúvida
+[19] ~45:Limonada
+[20] ~74:Lenço Escolha
+[21] ~64:Ovo Pokémon
+[22] ~69:Do professor
+[23] ~70:Bem divertido
+[24] ~45:Parceiro
+[25] ~101:Brincar com outros
+[26] ~83:Ficar sem Poção
+[27] ~58:De estrada
+[28] ~48:Guardar!
+[29] ~67:Quase vazias
+[30] ~49:Mais Ovos
+[31] ~58:Quase nada
+[32,46] ~58:É segredo!
+[33] ~66:Golpe oculto
+[34] ~55:Usar itens
+[35] ~37:Apelido
+[36] ~73:Tempo de jogo
+[37] ~70:Vou gastando
+[38] ~41:Um vilão
+[39] ~55:Velocidade
+[40] ~45:Parecido
+[41] ~59:Sem apelido
+[42] ~51:Cachoeira
+[43] ~88:Seguir em frente
+[44] ~95:Sim, mais ou menos
+[45] ~30:Força
+[47] ~57:Brinquedos
+[48] ~42:Vencer!
+[49] ~55:Acha itens

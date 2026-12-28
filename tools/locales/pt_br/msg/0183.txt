@@ -1,0 +1,137 @@
+# Tela de troca de Pokémon entre dois jogadores.
+#! nomes dialogo
+
+[1] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[2] 16ef34d885 largura=56
+{STRVAR_1 3, 1, 0}
+
+[3] 66cdb25b77 largura=60
+{STRVAR_1 1, 2, 0}
+
+[4] ae601c04ed largura=60
+{STRVAR_1 1, 3, 0}
+
+[5] 8bcc838b84 largura=60
+{STRVAR_1 1, 4, 0}
+
+[6] f9718a65c6 largura=60
+{STRVAR_1 1, 5, 0}
+
+[7] fc870014ef largura=60
+{STRVAR_1 1, 6, 0}
+
+[8] 00623bfcd4 largura=60
+{STRVAR_1 1, 7, 0}
+
+[9] 6a8402fc03 largura=60
+{STRVAR_1 1, 8, 0}
+
+[10] 7cc137a808 largura=60
+{STRVAR_1 1, 9, 0}
+
+[11] 3354f9d0de largura=60
+{STRVAR_1 1, 10, 0}
+
+[12] cbfe668677 largura=60
+{STRVAR_1 1, 11, 0}
+
+[13] 620e73c723 largura=60
+{STRVAR_1 1, 12, 0}
+
+[14] 4942a10163 largura=60
+{STRVAR_1 1, 13, 0}
+
+[15] b02f592763 largura=107
+Escolha um Pokémon.
+
+[16] 0ffe289162 largura=143
+Você escolheu {STRVAR_1 1, 0, 0}.
+
+[17] 1450844d24 largura=36
+RESUMO
+
+[18] 91e044d0ff largura=36
+TROCAR
+
+[19] 1507c40f04 largura=36
+VOLTAR
+
+[20] 8c54252fe3 largura=136
+Em comunicação. Aguarde…
+
+[21] c646a8dfd1
+Trocar {STRVAR_1 1, 0, 0} por {STRVAR_1 1, 1, 0}?
+
+[24] 7bb2492a61
+A troca foi\ncancelada.
+
+[25] f5f0d355bd largura=96
+Cancelar a troca?
+
+[28] c2f5227bcd largura=199
+Aguardando a outra pessoa terminar…
+
+[29] 7303dae64d
+Parece que alguém quer trocar um\nPokémon com você.
+
+[30] 9fa66c5f32
+{STRVAR_1 1, 0, 0} vai ser enviado\npara {STRVAR_1 3, 1, 0}.
+
+[31] a1d72ec31a largura=118
+Se cuida, {STRVAR_1 1, 0, 0}!
+
+[32] 2bb26b3197
+{STRVAR_1 3, 1, 0} enviou\n{STRVAR_1 1, 0, 0}!
+
+[33] 8d3e7831ab largura=135
+Cuide bem de {STRVAR_1 1, 0, 0}!
+
+[34] 5341ca8d7b
+Se você trocar esse Pokémon, a sua\naventura não vai poder continuar!
+
+[36] 6b93944c1b
+A Cápsula da Bola vai ser tirada.\nTudo bem?
+
+[37] 63ceabdc93
+Há um Pokémon na sua equipe que não\npode ser trocado.
+
+[38] 05b265ba3d
+Há um Pokémon na outra equipe que não\npode ser trocado.
+
+[39] f13f621d14 largura=6
+♂
+
+[40] d5d53907dd largura=6
+♀
+
+[41] 99f42451a1 largura=17
+Nv.
+
+[42] e849c5f964 largura=24
+ITEM
+
+[43] b14a41eeb9 largura=60
+{STRVAR_1 1, 0, 0}
+
+[44] 1b8cae55f7 largura=18
+{STRVAR_1 52, 1, 0}
+
+[45] 0962a4de71 largura=76
+{STRVAR_1 8, 2, 0}
+
+[46] ae601c04ed largura=60
+{STRVAR_1 1, 3, 0}
+
+[47] b1bee56da8 largura=18
+{STRVAR_1 52, 4, 0}
+
+[48] ebfb959a60 largura=76
+{STRVAR_1 8, 5, 0}
+
+[49] 6eef664840 largura=24
+Nada
+
+[50] 1a2285d888 largura=21
+Sair

@@ -1,0 +1,48 @@
+# Pesquisa da Praça: segunda resposta. As perguntas estão no 0761.
+#! nomes dialogo
+[0] ~46:Batalhas
+[1] ~33:Médium
+[2] ~55:Tipo Grama
+[3] ~36:Trocar
+[4,18,40,44,46] ~18:Não
+[5] ~78:Loja de Dptos.
+[6] ~12:PS
+[7] ~40:Em casa
+[8] ~45:Adormeci
+[9] ~36:Veneno
+[10] ~46:Paralisia
+[11] ~46:Antídoto
+[12] ~72:Na grama alta
+[13] ~31:De dia
+[14] ~40:Colegas
+[15] ~46:Proteína
+[16] ~45:MIME JR.
+[17] ~45:Precisão
+[19] ~64:Água Fresca
+[20] ~78:Óculos Escolha
+[21] ~33:Pepita
+[22] ~50:De um Ovo
+[23] ~68:Fofo e gentil
+[24] ~35:Família
+[25] ~76:Ser capturado
+[26] ~99:Perder de um amigo
+[27] ~49:De cidade
+[28] ~74:Usar às vezes
+[29] ~42:Lotadas
+[30] ~78:Bem diferentes
+[31] ~61:Mais Frutas
+[32] ~68:Alguns sabem
+[33] ~48:Correndo
+[34] ~83:Ataque Especial
+[35] ~36:Pegada
+[36] ~58:Os Insetos
+[37] ~36:Guardo
+[38] ~37:O herói
+[39] ~35:Defesa
+[41] ~71:Nome de coisa
+[42] ~24:Voar
+[43] ~82:Centro Pokémon
+[45] ~35:Surfar
+[47] ~21:Tipo
+[48] ~75:Golpes legais!
+[49] ~52:Nível alto

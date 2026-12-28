@@ -1,0 +1,54 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~40:Alabama
+[2] ~34:Alasca
+[3] ~39:Arizona
+[4] ~48:Arkansas
+[5] ~51:Califórnia
+[6] ~46:Colorado
+[7] ~63:Connecticut
+[8] ~46:Delaware
+[9] ~37:Flórida
+[10] ~39:Geórgia
+[11] ~28:Havaí
+[12] ~30:Idaho
+[13] ~38:Illinois
+[14] ~39:Indiana
+[15] ~24:Iowa
+[16] ~36:Kansas
+[17] ~48:Kentucky
+[18] ~48:Louisiana
+[19] ~27:Maine
+[20] ~46:Maryland
+[21] ~78:Massachusetts
+[22] ~42:Michigan
+[23] ~51:Minnesota
+[24] ~54:Mississippi
+[25] ~42:Missouri
+[26] ~42:Montana
+[27] ~48:Nebraska
+[28] ~36:Nevada
+[29] ~73:New Hampshire
+[30] ~58:New Jersey
+[31] ~61:Novo México
+[32] ~52:Nova York
+[33] ~93:Carolina do Norte
+[34] ~86:Dakota do Norte
+[35] ~21:Ohio
+[36] ~46:Oklahoma
+[37] ~36:Oregon
+[38] ~58:Pensilvânia
+[39] ~68:Rhode Island
+[40] ~79:Carolina do Sul
+[41] ~72:Dakota do Sul
+[42] ~54:Tennessee
+[43] ~30:Texas
+[44] ~24:Utah
+[45] ~42:Vermont
+[46] ~40:Virgínia
+[47] ~57:Washington
+[48] ~78:Washington, DC
+[49] ~93:Virgínia Ocidental
+[50] ~48:Wisconsin
+[51] ~39:Wyoming

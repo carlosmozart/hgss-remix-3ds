@@ -1,0 +1,38 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~151:Andaman and Nicobar Islands
+[2] ~82:Andhra Pradesh
+[3] ~98:Arunachal Pradesh
+[4] ~30:Assam
+[5] ~27:Bihar
+[6] ~57:Chandigarh
+[7] ~69:Chhattisgarh
+[8] ~121:Dadra and Nagar Haveli
+[9] ~71:Daman and Diu
+[10] ~25:Delhi
+[11] ~18:Goa
+[12] ~41:Gujarat
+[13] ~42:Haryana
+[14] ~89:Himachal Pradesh
+[15] ~95:Jammu and Kashmir
+[16] ~54:Jharkhand
+[17] ~54:Karnataka
+[18] ~34:Kerala
+[19] ~66:Lakshadweep
+[20] ~82:Madhya Pradesh
+[21] ~66:Maharashtra
+[22] ~52:Meghalaya
+[23] ~39:Mizoram
+[24] ~39:Manipur
+[25] ~46:Nagaland
+[26] ~33:Orissa
+[27] ~60:Puducherry
+[28] ~35:Punjab
+[29] ~53:Rajasthan
+[30] ~30:Sikkim
+[31] ~53:Tamil Nadu
+[32] ~39:Tripura
+[33] ~76:Uttar Pradesh
+[34] ~64:Uttaranchal
+[35] ~62:West Bengal

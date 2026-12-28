@@ -1,0 +1,275 @@
+# Pokéwalker: diário do Passeio.
+#! nomes dialogo
+
+[0] 46d5398fdf
+Grande aventura com {STRVAR_1 1, 3, 0},\nde {STRVAR_1 3, 2, 0}!
+
+[1] cb12321c4b
+{STRVAR_1 1, 1, 0} mandou muito bem!\nEstá cheio de orgulho!
+
+[2] be758b4ef9
+{STRVAR_1 1, 1, 0} está animado!\nFoi logo na frente!
+
+[3] 1f0a8e105e
+{STRVAR_1 1, 1, 0} está animado!\nEstá correndo em círculos…
+
+[4] 5b38fd9091
+{STRVAR_1 1, 3, 0} nos salvou de um aperto!\nFicamos mais unidos!
+
+[5] b92e900108
+Batalha divertida com {STRVAR_1 1, 3, 0},\nde {STRVAR_1 3, 2, 0}.
+
+[6] b47769fde1
+{STRVAR_1 1, 1, 0} é muito rápido!\n{STRVAR_1 1, 3, 0} escapou!
+
+[7] a5ab64fe89
+Que luta agarrada!\n{STRVAR_1 1, 1, 0} ganhou por pouco!
+
+[8] 0179b98565
+Que luta agarrada!\nO último golpe foi decisivo…!
+
+[9] c4a83a3c23
+{STRVAR_1 1, 1, 0} é bem ágil! Ou parecia, até\nlevar um tombo!
+
+[10] 02b6ab3847
+Corrida com {STRVAR_1 1, 3, 0}, de {STRVAR_1 3, 2, 0}.
+
+[11] ad9d6553d3
+{STRVAR_1 1, 1, 0} foi muito rápido!\nDeixou {STRVAR_1 1, 3, 0} para trás!
+
+[12] f74291eac7
+{STRVAR_1 1, 1, 0} recuperou o fôlego! Está\nmostrando a força que guardou!
+
+[13] 806e9377f9
+{STRVAR_1 1, 1, 0} ficou exausto na\nsegunda metade.
+
+[14] 9c304f5157
+{STRVAR_1 1, 3, 0} é rápido demais! Ninguém\nconsegue alcançar!
+
+[15] 1feb4dc83b
+Passeio com {STRVAR_1 1, 3, 0}, de {STRVAR_1 3, 2, 0}.
+
+[16] a34d45b780
+{STRVAR_1 1, 1, 0} foi puxando {STRVAR_1 1, 3, 0}.
+
+[17] 9c65be9b3d largura=172
+{STRVAR_1 1, 1, 0} foi na frente, feliz!
+
+[18] 5c5721d17e largura=194
+Caminharam juntos como bons amigos.
+
+[19] 0fc7c2ef1c largura=153
+{STRVAR_1 1, 1, 0} tropeçou e caiu!
+
+[20] abd788713e
+Brincadeira com {STRVAR_1 1, 3, 0},\nde {STRVAR_1 3, 2, 0}.
+
+[21] 0471ffe21b
+{STRVAR_1 1, 1, 0} está atrapalhando\n{STRVAR_1 1, 3, 0}.
+
+[22] e38fc4fc61
+{STRVAR_1 1, 1, 0} riu e provocou {STRVAR_1 1, 3, 0}!
+
+[23] cb1245091b largura=144
+{STRVAR_1 1, 1, 0} está com sono?
+
+[24] 7bec037dde largura=109
+{STRVAR_1 1, 1, 0} dormiu…!
+
+[25] 935cfc4840 dialogo=0 largura=194
+{STRVAR_1 1, 3, 0}, de {STRVAR_1 3, 2, 0}, veio de\nmuito longe e apareceu aqui. Era\num Pokémon raro… mas não lembro\nqual era!
+
+[26] ddcd720b1b
+O Achador de Itens encontrou:\n{STRVAR_1 8, 4, 0}!
+
+[27] 953056b203
+Hoje {STRVAR_1 1, 1, 0} está atento a tudo e\nmuito confiante!
+
+[28] ef2c63c4e7
+{STRVAR_1 1, 1, 0} parece estar com os\nsentidos afiados!
+
+[29] 0887a032d3
+{STRVAR_1 1, 1, 0} está de ótimo humor e\nparece que vai começar a dançar!
+
+[30] 0dd2fba32b
+{STRVAR_1 1, 1, 0} parece muito feliz e quer\nbrincar com isto: {STRVAR_1 8, 4, 0}
+
+[31] ab385a25f4
+{STRVAR_1 1, 1, 0} olha para cá, de olho\nem: {STRVAR_1 8, 4, 0}
+
+[32] ab44f33653 largura=184
+{STRVAR_1 1, 1, 0} está cheio de orgulho.
+
+[33] 131bc30ba7 dialogo=0 largura=200
+…O quê?\nAlguém deixou cair: {STRVAR_1 8, 4, 0}!\n{STRVAR_1 1, 1, 0} ficou muito animado por\nachar um item tão raro!
+
+[34] ebbda265b6 dialogo=0 largura=200
+…O quê?\nAlguém deixou cair: {STRVAR_1 8, 4, 0}!\nQue coincidência estranha!
+
+[35] d3addef105
+O Poké Radar achou {STRVAR_1 0, 5, 0}!\nA captura foi de mestre!
+
+[36] 30ac5442f2
+Hoje parece um ótimo dia! {STRVAR_1 1, 1, 0}\nestá cheio de confiança!
+
+[37] d09c98b8e5
+{STRVAR_1 1, 1, 0} está cheio de energia!\nAndou tanto e nem cansou!
+
+[38] f2ee4fc807
+{STRVAR_1 1, 1, 0} se move com esperteza e\nmuita graça!
+
+[39] 3979370e98
+{STRVAR_1 1, 1, 0} tem passos tão bonitos!\nSerá que prevê os golpes do oponente?
+
+[40] 2c35792822
+{STRVAR_1 1, 1, 0} não hesita nem um pouco\nquando se move!
+
+[41] 72460c4d3c
+{STRVAR_1 1, 1, 0} mantém a calma e continua\ndando o melhor de si!
+
+[42] fccea96b8c dialogo=0 largura=197
+{STRVAR_1 0, 5, 0} apareceu! {STRVAR_1 1, 1, 0}\nlevou um susto e só fica olhando\npara {STRVAR_1 0, 5, 0}.
+
+[43] 2f7b06ad01 dialogo=0 largura=174
+{STRVAR_1 0, 5, 0} apareceu!\n{STRVAR_1 0, 5, 0} está encarando\n{STRVAR_1 3, 0, 0}.
+
+[44] 556d7df7ec
+O Poké Radar achou {STRVAR_1 0, 5, 0}!\nQue pena, ele fugiu.
+
+[45] f8f8bdc651 dialogo=0 largura=194
+O Poké Radar achou {STRVAR_1 0, 5, 0}!\nQue oponente difícil! Infelizmente,\n{STRVAR_1 1, 1, 0} perdeu…
+
+[46] f11e99c263
+{STRVAR_1 1, 1, 0} achou:\n{STRVAR_1 8, 4, 0}!
+
+[47] 9466a8b9e8
+Parece que queria dar um presente\npara {STRVAR_1 3, 0, 0}…
+
+[48] 535b458321
+{STRVAR_1 1, 1, 0} parece querer que\n{STRVAR_1 3, 0, 0} use o item.
+
+[49] 94c2afac88
+{STRVAR_1 1, 1, 0} entregou o item\ncom orgulho.
+
+[50] 40c161d38e
+Jogou o item em você com força! …Será\nque é um presente?
+
+[51] d8e030480a dialogo=0 largura=178
+{STRVAR_1 1, 1, 0} está tão feliz! Está\naté saltitando! Parece adorar a\ncompanhia de {STRVAR_1 3, 0, 0}!
+
+[52] fcb4b7a7e0 dialogo=0 largura=188
+{STRVAR_1 1, 1, 0} está tão feliz! Está\naté saltitando! Faz de tudo para\nchamar a atenção de {STRVAR_1 3, 0, 0}!
+
+[54] b1ee7db0d7 dialogo=0 largura=209
+{STRVAR_1 1, 1, 0} está muito feliz! Não para\nde correr em volta de {STRVAR_1 3, 0, 0}!\nSerá que não cansa?
+
+[55] 8cfdb6473f dialogo=0 largura=187
+{STRVAR_1 1, 1, 0} está tão feliz! Correu\nbem na frente de {STRVAR_1 3, 0, 0},\nnotou que estava longe e voltou\ncorrendo, confuso!
+
+[56] 57730873b4 dialogo=0 largura=200
+{STRVAR_1 1, 1, 0} está muito feliz! Corre\nem círculos, no mundo da lua! Parece\nque nem ouve você…
+
+[57] 67e6dd8ed6 dialogo=0 largura=197
+{STRVAR_1 1, 1, 0} anda em silêncio ao lado\nde {STRVAR_1 3, 0, 0}. No que será que\nestá pensando?
+
+[58] 1d6d106360 dialogo=0 largura=208
+{STRVAR_1 1, 1, 0} olhou para cá.\nAnda olhando para todos os lados.\nSerá que achou alguma coisa?
+
+[59] a387306d75 dialogo=0 largura=168
+{STRVAR_1 1, 1, 0} olhou para cá.\nOu parecia, mas os olhos dele\nforam para outro lado…!
+
+[60] 4730bd851f dialogo=0 largura=193
+{STRVAR_1 1, 1, 0} parece meio entediado.\nParece esperar alguma coisa. Está\nolhando fixo para cá…
+
+[61] 1c866da216 dialogo=0 largura=205
+{STRVAR_1 1, 1, 0} parece meio entediado.\nEstá olhando fixo para você. Dá para\nver que quer brincar.
+
+[62] 818194600c
+{STRVAR_1 1, 1, 0} parece meio entediado… Será\nque está bravo…?
+
+[63] d94f6f0114 dialogo=0 largura=192
+{STRVAR_1 1, 1, 0} parece querer ir para\ncasa… Talvez tenha brincado tanto\nque quer descansar…
+
+[64] d94f6f0114 dialogo=0 largura=192
+{STRVAR_1 1, 1, 0} parece querer ir para\ncasa… Talvez tenha brincado tanto\nque quer descansar…
+
+[65] d94f6f0114 dialogo=0 largura=192
+{STRVAR_1 1, 1, 0} parece querer ir para\ncasa… Talvez tenha brincado tanto\nque quer descansar…
+
+[66] e89613ab4c dialogo=0 largura=196
+Quando você viu, {STRVAR_1 1, 1, 0} já\nestava junto! Parece querer\npassear com você.
+
+[67] 973f117e65
+{STRVAR_1 1, 1, 0} já foi para casa.\nEstá cansado demais…
+
+[68] a94969e7d1 largura=30
+{STRVAR_1 51, 9, 0}/{STRVAR_1 51, 10, 0}
+
+[69] 78e5d58550
+{STRVAR_1 1, 1, 0} saiu para um Passeio.\nRota: {STRVAR_34 19, 8, 0}.
+
+[70] 874f9c8172 largura=54
+Partida: {STRVAR_34 19, 8, 0}!
+
+[71] a1a27d3ecc largura=103
+Volta às {STRVAR_1 33, 6, 0} da manhã.
+
+[72] d15913672e
+{STRVAR_1 1, 1, 0} está tão contente! Este\ndia vai ficar na memória para sempre!
+
+[73] 67dca684cd
+{STRVAR_1 1, 1, 0} brincou bastante e está\nmuito contente!
+
+[74] b303c05fbf
+{STRVAR_1 1, 1, 0} está muito feliz! Está na\ncara dele!
+
+[75] 9653f5e206
+{STRVAR_1 1, 1, 0} parece ter adorado brincar\ncom você!
+
+[76] 9bff4c49e7
+{STRVAR_1 1, 1, 0} está muito feliz.\nPegou gosto pelos Passeios.
+
+[77] bb6a24f9c3
+{STRVAR_1 1, 1, 0} está puxando a sua roupa.\nParece querer brincar mais.
+
+[78] 95d3732683
+{STRVAR_1 1, 1, 0} está emburrado por\nalgum motivo…
+
+[79] ff82e3a149 dialogo=0 largura=192
+{STRVAR_1 54, 7, 0} passos!\n{STRVAR_1 1, 1, 0} está muito feliz por\nandar tanto com {STRVAR_1 3, 0, 0}!\nDá para ver na cara dele.
+
+[80] b40c9ea065 dialogo=0 largura=204
+{STRVAR_1 54, 7, 0} passos! {STRVAR_1 1, 1, 0} está tão\nfeliz que não para de pular! Parece\nque vai subir nas suas costas.
+
+[81] 9353758e6f dialogo=0 largura=206
+{STRVAR_1 54, 7, 0} passos. {STRVAR_1 1, 1, 0} está\nanimado e cheio de energia! Não sai\nde perto.
+
+[82] 02b3d000be dialogo=0 largura=175
+{STRVAR_1 54, 7, 0} passos.\n{STRVAR_1 1, 1, 0} passeia sem pressa\natrás de você.
+
+[83] 2453b27c4f largura=132
+{STRVAR_1 1, 1, 0} dorme fundo.
+
+[84] 382f941bae
+{STRVAR_1 1, 1, 0} parece curtir um cochilo\nda tarde.
+
+[85] e7bce736de
+{STRVAR_1 1, 1, 0} está cochilando. Deve estar\nmeio cansado.
+
+[86] a94969e7d1 largura=30
+{STRVAR_1 51, 9, 0}/{STRVAR_1 51, 10, 0}
+
+[87] 5cd71873c8 largura=16
+{STRVAR_1 33, 6, 0} AM
+
+[88] d50f4fd571 largura=16
+{STRVAR_1 33, 6, 0} PM
+
+[89] 1a2285d888 largura=21
+Sair
+
+[90] 49c9558ae2 largura=103
+Volta às {STRVAR_1 33, 6, 0} da tarde.
+
+[91] 1f7529c39d largura=125
+{STRVAR_1 0, 11, 0}:{STRVAR_1 0, 12, 0}

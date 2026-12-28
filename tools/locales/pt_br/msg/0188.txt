@@ -1,0 +1,116 @@
+# Registro do número do Wii.
+#! nomes dialogo
+
+[0] 8ede267643 largura=100
+Ver o número do Wii
+
+[1] 61126405ef largura=83
+Registrar um Wii
+
+[2] c5bd6e995b largura=132
+Receber mensagens no Wii
+
+[3] d4204c0df0 largura=118
+Apagar os dados do Wii
+
+[4] f83b6fe3ae largura=21
+Sair
+
+[9] cac20fc57b
+Você está em um lugar onde dá para\nusar a Nintendo Wi-Fi Connection?
+
+[10] f3515479da
+Registre quando puder se conectar à\nNintendo Wi-Fi Connection.\r
+
+[11] d00e9ec829
+O número do seu Wii e os Dados de\nUsuário deste console na Nintendo WFC\fvão ser salvos.\rConectar-se à Nintendo\nWi-Fi Connection?
+
+[12] 1384b85e56
+Não foi possível se conectar à Nintendo\nWi-Fi Connection.\rConfira as configurações de conexão.
+
+[13] f06546a7af
+O Código de Registro foi enviado para o\nseu Wii.\rDigite o Código de Registro.
+
+[14] 0ec59c7150
+Desconectar da Nintendo WFC e cancelar\no registro do Wii?
+
+[15] 5b3bd1dcb1
+Desconectando da Nintendo\nWi-Fi Connection.
+
+[16] 72d4286af1
+Você se desconectou da Nintendo\nWi-Fi Connection.
+
+[17] 2acd07d805
+Digite os quatro últimos dígitos\ndo Código de Registro que está na\fmensagem do Wii.\r
+
+[18] ea0050d94e
+Conferindo o Código de Registro.\nAguarde…
+
+[19] fbbf58635e
+Código de Registro errado.\r
+
+[20] dad35e7a9a
+O número do Wii foi registrado.\r
+
+[21] 04da80f9b1
+É preciso uma senha para confirmar o\nnúmero do seu Wii.\rDigite um número de 4 dígitos e anote.\nEle vai ser a senha do seu Wii.\r
+
+[24] a722271742
+A senha do Wii foi registrada.\r
+
+[25] 61c0949985
+Você pode receber uma mensagem no Wii\nquando uma troca der certo no GTS.\rQuer receber o aviso por uma mensagem\nno Wii?
+
+[26] 15eadc83cf
+Você escolheu receber mensagens\nno Wii.\rNa próxima vez em que usar o GTS, as\ntrocas vão ser avisadas por mensagens\fno Wii.\r
+
+[27] a31ad7b873
+Você escolheu não receber mensagens\nno Wii.\rNa próxima vez em que usar o GTS,\nas trocas não vão ser avisadas por\fmensagens no Wii.\r
+
+[28] 442dd54ead
+As configurações de mensagens do Wii e\na senha vão ser apagadas. Tudo bem?
+
+[29] 02b9a8ff76
+As configurações do Wii foram apagadas.\r
+
+[32] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[33] 6e1ac63cd7 largura=136
+{STRVAR_1 3, 0, 0} salvou o jogo.
+
+[34] d66c6e3f1c largura=83
+Erro ao salvar.
+
+[38] 455d83c63a
+Para confirmar, digite de novo o número\ndo seu Wii.\r
+
+[39] 823b92b188
+O número do Wii não confere.\nDigite de novo.\r
+
+[40] 88bf1572cb
+A senha está errada. Digite de novo.\r
+
+[41] 26e0920afd
+O número do seu Wii é:\n{STRVAR_1 53, 0, 0} {STRVAR_1 53, 1, 0} {STRVAR_1 53, 2, 0} {STRVAR_1 53, 3, 0}\r
+
+[42] 8252c5e763 largura=73
+Não registrar
+
+[43] d672995a14 largura=51
+Registrar
+
+[44] 69e9aca22e dialogo=0 largura=200
+{COLOR 1}Registro do número do Wii{COLOR 0}\n\nSe você registrar o número do seu\nWii, vai receber uma mensagem nele\nquando uma troca der certo no GTS.\n\nPara saber mais, consulte o Manual\nde Instruções.\n\nQuer registrar o número do seu Wii?
+
+[54] 8cb91f9484
+A Nintendo Wi-Fi Connection está\nem manutenção.\rTente de novo mais tarde.\r
+
+[55] 358f757d0c
+A Nintendo WFC está com muitos acessos\nou fora do ar.\rTente de novo mais tarde.\r
+
+[56] 09b92bcee9
+Não foi possível se conectar à Nintendo\nWi-Fi Connection.\r
+
+[57] e69fc589ef
+Erro de comunicação. A conexão com a\nNintendo WFC foi encerrada.\r

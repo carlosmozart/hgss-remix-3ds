@@ -1,0 +1,107 @@
+# Migração de Pokémon do Game Boy Advance para o Pal Park.
+#! nomes dialogo
+
+[0] 185c826ee1
+Migrar Pokémon do cartucho Ruby\nde {STRVAR_1 3, 1, 0}?
+
+[1] 9179153454
+Migrar Pokémon do cartucho Sapphire\nde {STRVAR_1 3, 1, 0}?
+
+[2] 6efb432399
+Migrar Pokémon do cartucho Emerald\nde {STRVAR_1 3, 1, 0}?
+
+[3] 6271c65b42
+Migrar Pokémon do cartucho FireRed\nde {STRVAR_1 3, 1, 0}?
+
+[4] 2bf46c89a2
+Migrar Pokémon do cartucho LeafGreen\nde {STRVAR_1 3, 1, 0}?
+
+[5] bec2235f63
+Não há seis Pokémon\nnas Caixas do PC.
+
+[6] d743d89ca5
+Escolha os seis Pokémon que vão migrar.
+
+[7] 6241f6d446
+Este jogo já recebeu seis Pokémon\nda migração.\rParticipe de um Show de Captura no\nPal Park.
+
+[8] ad88104856 largura=123
+Ovos não podem migrar!
+
+[9] 7048db7d7a
+Este Pokémon sabe um golpe oculto. Ele\nnão pode migrar.
+
+[10] c3f042bb9b largura=206
+Os seis Pokémon escolhidos vão migrar.
+
+[11] 5a2dd5fd7e
+Os Pokémon NÃO PODEM voltar para o\nGame Boy Advance. Tudo bem?
+
+[18] 4bfa44940a
+Salvando os dados de Pokémon Ruby e\nPokémon HeartGold…
+
+[19] 5afe0e198e
+Salvando os dados de Pokémon Ruby e\nPokémon SoulSilver…
+
+[20] a6ff35717a
+Salvando os dados de Pokémon Sapphire\ne Pokémon HeartGold…
+
+[21] d084999605
+Salvando os dados de Pokémon Sapphire\ne Pokémon SoulSilver…
+
+[22] ec65cbf015
+Salvando os dados de Pokémon Emerald e\nPokémon HeartGold…
+
+[23] b6c9240e67
+Salvando os dados de Pokémon Emerald e\nPokémon SoulSilver…
+
+[24] 978ad7bd06
+Salvando os dados de Pokémon FireRed e\nPokémon HeartGold…
+
+[25] 21054aa82e
+Salvando os dados de Pokémon FireRed e\nPokémon SoulSilver…
+
+[26] 0aa1212813
+Salvando os dados de Pokémon\nLeafGreen e Pokémon HeartGold…
+
+[27] 19e95dde3b
+Salvando os dados de Pokémon\nLeafGreen e Pokémon SoulSilver…
+
+[29] 499de41928
+Os seis Pokémon migraram para o\nPokémon HeartGold em segurança.
+
+[30] 76a8d4590a
+Os seis Pokémon migraram para o\nPokémon SoulSilver em segurança.
+
+[31] b49df8e56a
+Os Pokémon só podem migrar de um\ncartucho do Game Boy Advance uma vez\fpor dia.\rAinda não passou um dia inteiro desde a\núltima migração deste cartucho.
+
+[32] 4a9c2bb71f
+Você está usando outro Nintendo DS, ou\no relógio dele foi mudado.\rSe mudar a hora do jogo, você não\nvai poder migrar Pokémon por mais\f24 horas.\rQuer acertar a hora do jogo com a do\nNintendo DS?
+
+[33] 0efd20224f
+O relógio do jogo foi acertado.\rNão dá para migrar Pokémon por\n24 horas.
+
+[34] 298c43387e
+Os Pokémon NÃO PODEM voltar para o\ncartucho do Game Boy Advance.\rMigrar os Pokémon para o\nPokémon HeartGold?
+
+[35] 01f3a0a7cc
+Os Pokémon NÃO PODEM voltar para o\ncartucho do Game Boy Advance.\rMigrar os Pokémon para o\nPokémon SoulSilver?
+
+[36] 7f0d1b5cbf largura=84
+Erro ao salvar…
+
+[37] be78c14b2b
+Erro ao ler o jogo salvo do cartucho do\nGame Boy Advance.\rTalvez não haja nenhum jogo salvo, ou\nele esteja corrompido.
+
+[38] 10a856a7bf
+Este Pokémon não pode migrar.
+
+[40] b5ea031224
+Fazendo ajustes…\nNão desligue o console.
+
+[43] 99f42451a1 largura=17
+Nv.
+
+[44] ecdda59aea largura=24
+Item

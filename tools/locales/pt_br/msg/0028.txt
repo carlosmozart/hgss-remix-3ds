@@ -1,0 +1,74 @@
+# Resultados das Salas de Batalha Wi-Fi.
+#! nomes dialogo
+
+[2] 6d3efdfd31 largura=140
+Resultados das Salas Wi-Fi
+
+[5] efbebd4e77 largura=56
+{COLOR 1}Categoria{COLOR 3} {COLOR 0}\n{COLOR 1}Atual{COLOR 0}
+
+[8] a60c8c026e largura=42
+{COLOR 1}Recorde{COLOR 0}\n{COLOR 1}Wi-Fi{COLOR 0}
+
+[9] 8387bcc075 largura=23
+{COLOR 1}ANT.{COLOR 0}
+
+[10] 438d86f80a largura=30
+{COLOR 1}ATUAL{COLOR 0}
+
+[11] f90864b865 largura=42
+{COLOR 1}RECORDE{COLOR 0}
+
+[12] e67139ec8a largura=23
+{COLOR 1}CAT.{COLOR 0}
+
+[14] dfb90ea39a largura=12
+{STRVAR_1 51, 0, 0}
+
+[15] b1744b8245 largura=75
+Vitórias: {STRVAR_1 53, 0, 0}
+
+[17] c870abd679 largura=39
+Cat. {STRVAR_1 51, 0, 0}
+
+[18] 7ed371e7d7 largura=44
+Sala {STRVAR_1 52, 1, 0}
+
+[19] a27172ba39 largura=92
+LISTA DE LÍDERES
+
+[20] bc208da73a largura=18
+{STRVAR_1 50, 0, 0}
+
+[21] 42099b4af0 largura=6
+/
+
+[22] 6c1f10fe26 largura=106
+Dados de {COLOR 3}{STRVAR_1 3, 0, 0}{COLOR 0}
+
+[23] 7164bb84ac largura=106
+Dados de {COLOR 1}{STRVAR_1 3, 0, 0}{COLOR 0}
+
+[24] 1507c40f04 largura=36
+VOLTAR
+
+[28] 0e6def04a0 largura=75
+País de origem
+
+[29] afd1dc1f5e largura=1
+{STRVAR_1 36, 0, 0}
+
+[30] dbd92b4f95 largura=1
+{STRVAR_1 37, 0, 0}
+
+[31] eca5e2a8ae largura=67
+Sem registro
+
+[32] 63ef05fcd3 largura=162
+Como é estar em primeiro lugar
+
+[33] 2a37335eeb largura=42
+Coração
+
+[34] 0cae74dd2e largura=22
+Alma

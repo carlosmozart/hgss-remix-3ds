@@ -1,0 +1,5 @@
+# Cumprimentos: manhã, tarde e noite. Os outros idiomas ficam como estão.
+#! nomes dialogo
+[0] ~42:Bom dia.
+[1] ~21:Olá.
+[2] ~54:Boa noite.

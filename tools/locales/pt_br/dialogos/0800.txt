@@ -1,0 +1,31 @@
+# Mensagens da Nintendo Wi-Fi Connection.
+#! nomes dialogo
+[0] ~200:Não foi possível se conectar à Nintendo Wi-Fi Connection.////Para ajuda, veja o Manual de Instruções ou visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[1] ~200:A Nintendo Wi-Fi Connection está com muitos acessos ou fora do ar. Tente de novo mais tarde.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[2] ~200:Este ID da Nintendo Wi-Fi Connection foi removido por ficar muito tempo sem uso.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[3] ~200:O serviço da Nintendo Wi-Fi Connection para este jogo foi encerrado.////Visite support.nintendo.com para ver a lista de jogos compatíveis.//Código de erro: {V54, 0, 0}
+[4] ~200:O ponto de acesso está ocupado. Não foi possível se conectar. Tente mais tarde.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[5] ~200:Nenhum ponto de acesso por perto. Tente de novo perto de um ponto de acesso.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[6] ~200:Nenhum ponto de acesso compatível por perto. Confira as configurações de conexão e tente de novo.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[7] ~200:Não foi possível se conectar ao Nintendo Wi-Fi USB Connector. Confira as configurações da Nintendo Wi-Fi Connection.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[8] ~200:Não foi possível se conectar à Nintendo Wi-Fi Connection. Confira as configurações de conexão.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[9] ~200:Não houve resposta. A outra pessoa se desconectou ou tirou você da lista de amigos dela.//Código de erro: {V54, 0, 0}
+[10] ~200:Erro de comunicação. A conexão com a Nintendo Wi-Fi Connection caiu.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[11] ~200:Erro de comunicação.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[12] ~200:Erro ao baixar.////Para ajuda, visite support.nintendo.com.//Código de erro: {V54, 0, 0}
+[13] ~200:Erro de comunicação. A conexão com a Nintendo Wi-Fi Connection caiu. Tente de novo.////Para ajuda, visite support.nintendo.com.
+[14] ~113:Erro de comunicação...
+[16] ~200:Os seus Dados de Usuário da Nintendo Wi-Fi Connection podem ter sido apagados. Confira as configurações da Nintendo Wi-Fi Connection.
+[17] ~202:Conectar à Nintendo Wi-Fi Connection?
+[18] ~200:A Nintendo Wi-Fi Connection trata o cartão do jogo e o console como um conjunto. Salvar neste cartão os Dados de Usuário deste console e se conectar à Nintendo Wi-Fi Connection?
+[19] ~200:Os Dados de Usuário deste console foram salvos no cartão do jogo. De agora em diante, use este console para se conectar à Nintendo Wi-Fi Connection.
+[20] ~200:Não foi possível se conectar à Nintendo Wi-Fi Connection porque os Dados de Usuário do console e do cartão do jogo são diferentes.
+[21] ~200:Atualizar os Dados de Usuário da Nintendo Wi-Fi Connection salvos no cartão do jogo?//Se atualizar, você vai perder todos os dados que usava para se conectar à Nintendo Wi-Fi Connection.
+[22] ~200:Conectar-se à Nintendo Wi-Fi Connection para atualizar os Dados de Usuário?////Atenção://Todos os amigos registrados no Bloco de Amigos vão ser apagados.
+[23] Conectando à Nintendo Wi-Fi Connection... Aguarde...
+[24] ~175:Não dá para usar a Nintendo Wi-Fi Connection com este nome.//Mude o nome de usuário.
+[25] Quer se desconectar da Nintendo Wi-Fi Connection?
+[26] Desconectando da Nintendo Wi-Fi Connection.
+[27] Você se desconectou da Nintendo Wi-Fi Connection.
+[30] Salvando...//Não desligue o console.
+[32] ~172:Erro de comunicação na Praça Wi-Fi.//Código de erro: {V54, 0, 0}

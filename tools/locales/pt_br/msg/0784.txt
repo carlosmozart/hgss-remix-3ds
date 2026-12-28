@@ -1,0 +1,98 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 29e8c2dee4 largura=27
+Anhui
+
+[2] 7141d15171 largura=35
+Beijing
+
+[3] 755413fefb largura=51
+Chongqing
+
+[4] 48d159c1c5 largura=32
+Fujian
+
+[5] e99ed377ed largura=30
+Gansu
+
+[6] 52e7056926 largura=54
+Guangdong
+
+[7] d24d3a5460 largura=33
+Guanxi
+
+[8] f801220b22 largura=39
+Guizhou
+
+[9] bbb1890fcc largura=33
+Hainan
+
+[10] 2b268fa8ae largura=27
+Hebei
+
+[11] 7d6d93f837 largura=63
+Heilongjiang
+
+[12] 936871f43e largura=30
+Henan
+
+[13] 41e94b172b largura=27
+Hubei
+
+[14] 2517ff1ee5 largura=30
+Hunan
+
+[15] 776a12456a largura=39
+Jiangsu
+
+[16] 91ae095064 largura=36
+Jiangxi
+
+[17] 76c7e6a903 largura=22
+Jilin
+
+[18] 2207166869 largura=42
+Liaoning
+
+[19] 82d7d54bf1 largura=51
+Neimenggu
+
+[20] 2f3fdc9d31 largura=36
+Ningxia
+
+[21] 1e306c59aa largura=36
+Qinghai
+
+[22] 6a1b5ed589 largura=39
+Shaanxi
+
+[23] 0bed99e8fa largura=48
+Shandong
+
+[24] b99463d58a largura=45
+Shanghai
+
+[25] e137c25dd8 largura=33
+Shanxi
+
+[26] f218c3d162 largura=39
+Sichuan
+
+[27] dca4fa0b4d largura=35
+Tianjin
+
+[28] 7cc9a11c76 largura=41
+Xinjiang
+
+[29] c3fdb510b7 largura=33
+Xizang
+
+[30] 6f4509bb81 largura=36
+Yunnan
+
+[31] 288d992343 largura=44
+Zhejiang

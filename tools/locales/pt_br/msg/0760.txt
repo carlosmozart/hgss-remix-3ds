@@ -1,0 +1,152 @@
+# Pesquisa da Praça: terceira resposta. As perguntas estão no 0761.
+#! nomes dialogo
+
+[0] 4eae20358d largura=92
+Encher a Pokédex
+
+[1] fa7ff6fb00 largura=45
+Detetive
+
+[2] e97ad72e22 largura=49
+Tipo Água
+
+[3] 09efb6c2ce largura=40
+De tudo
+
+[4] 683866d2ac largura=70
+Quero trocar
+
+[5] 75e073200c largura=78
+Salão de Jogos
+
+[6] 3deb745651 largura=21
+Tipo
+
+[7] 9de812ef2c largura=76
+No transporte
+
+[8] 3a8f5bdcf6 largura=30
+Gritei
+
+[9] 3cac34e674 largura=24
+Sono
+
+[10] 3cac34e674 largura=24
+Sono
+
+[11] 62915d8367 largura=50
+Poké Bola
+
+[12] ab148fb13b largura=64
+Em cavernas
+
+[13] 08bf7c4d66 largura=37
+À noite
+
+[14] e19dd582c8 largura=36
+Irmãos
+
+[15] 785f610f6f largura=52
+Doce Raro
+
+[16] c10db1a326 largura=54
+WOBBUFFET
+
+[17] 9d3d4a7199 largura=12
+PP
+
+[18] db427aa4e9 largura=74
+Fico em dúvida
+
+[19] a3b35c8422 largura=45
+Limonada
+
+[20] e4ff1b90ea largura=74
+Lenço Escolha
+
+[21] 2a6f942323 largura=64
+Ovo Pokémon
+
+[22] fd51f074b6 largura=69
+Do professor
+
+[23] 089447225f largura=70
+Bem divertido
+
+[24] 9357e0ad06 largura=45
+Parceiro
+
+[25] ceaeda172e largura=101
+Brincar com outros
+
+[26] d87f56d055 largura=83
+Ficar sem Poção
+
+[27] 040aeeac64 largura=58
+De estrada
+
+[28] 2121e9e124 largura=48
+Guardar!
+
+[29] 42ec918398 largura=67
+Quase vazias
+
+[30] cf8168b3ce largura=49
+Mais Ovos
+
+[31] 24795e74b2 largura=58
+Quase nada
+
+[32] 05f70479a3 largura=58
+É segredo!
+
+[33] 6d604ec0d5 largura=66
+Golpe oculto
+
+[34] d649843700 largura=55
+Usar itens
+
+[35] ce2bd99c47 largura=37
+Apelido
+
+[36] 92d6438809 largura=73
+Tempo de jogo
+
+[37] e9f11430f1 largura=70
+Vou gastando
+
+[38] a1faf4ef43 largura=41
+Um vilão
+
+[39] 2d0a55e552 largura=55
+Velocidade
+
+[40] 0e66fd6cf3 largura=45
+Parecido
+
+[41] a3e48fdf70 largura=59
+Sem apelido
+
+[42] f265571363 largura=51
+Cachoeira
+
+[43] 2f3036bfa9 largura=88
+Seguir em frente
+
+[44] b36780dd0f largura=95
+Sim, mais ou menos
+
+[45] 24d3e4fdd9 largura=30
+Força
+
+[46] 05f70479a3 largura=58
+É segredo!
+
+[47] ffeea408e3 largura=57
+Brinquedos
+
+[48] 51e6bdad84 largura=42
+Vencer!
+
+[49] 9614aa566b largura=55
+Acha itens

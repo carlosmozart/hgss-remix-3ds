@@ -1,0 +1,32 @@
+# Pesquisa especial da Praça: segunda resposta. As perguntas estão no 0765.
+#! nomes dialogo
+
+[0] 816c52fd2b largura=18
+Não
+
+[1] 816c52fd2b largura=18
+Não
+
+[2] 8bd7f6aa41 largura=41
+O estilo
+
+[3] 816c52fd2b largura=18
+Não
+
+[4] eecc8d7436 largura=65
+Dois ou três
+
+[5] 4ea0f8d06c largura=50
+Já adulto
+
+[6] 9a3a4e2bfc largura=49
+Tipo Fogo
+
+[7] facef96f5d largura=81
+Defender antes
+
+[8] c11d5e1d35 largura=33
+Amigos
+
+[9] 816c52fd2b largura=18
+Não

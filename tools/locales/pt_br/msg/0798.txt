@@ -1,0 +1,704 @@
+# Países, na Geonet e nos perfis.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] c691536877 largura=62
+Afeganistão
+
+[2] 79b9d273ac largura=37
+Albânia
+
+[3] bd6acc8626 largura=37
+Argélia
+
+[4] ca0b36fec7 largura=85
+Samoa Americana
+
+[5] 9d3bd1fb52 largura=42
+Andorra
+
+[6] a42522a0cd largura=34
+Angola
+
+[7] 5722849f2c largura=41
+Anguilla
+
+[8] 530670dca7 largura=96
+Antígua e Barbuda
+
+[9] 354bf98925 largura=51
+Argentina
+
+[10] 5f4599daa3 largura=39
+Armênia
+
+[11] f3a826101b largura=30
+Aruba
+
+[12] ceafb51e2b largura=49
+Austrália
+
+[13] 593905b319 largura=39
+Áustria
+
+[14] 213598a7e9 largura=56
+Azerbaijão
+
+[15] 1f797564f7 largura=42
+Bahamas
+
+[16] 3ae11c725c largura=39
+Bahrein
+
+[17] fa6c3752cd largura=58
+Bangladesh
+
+[18] 93409af2f2 largura=48
+Barbados
+
+[19] 027a12c2fc largura=40
+Belarus
+
+[20] 5cb4c9d828 largura=37
+Bélgica
+
+[21] 42ab0c94a1 largura=31
+Belize
+
+[22] 373616e39f largura=27
+Benin
+
+[23] 027ed37f00 largura=48
+Bermudas
+
+[24] bb2254a806 largura=30
+Butão
+
+[25] a001af75ee largura=35
+Bolívia
+
+[26] 62ac59b725 largura=110
+Bósnia e Herzegovina
+
+[27] 180c89bf50 largura=48
+Botsuana
+
+[28] 37497aa5a2 largura=31
+Brasil
+
+[29] 1fc1b5b29c largura=129
+Ilhas Virgens Britânicas
+
+[30] d1a7130e0a largura=33
+Brunei
+
+[31] 5c77726358 largura=43
+Bulgária
+
+[32] e71b56d923 largura=67
+Burkina Faso
+
+[33] 4617585b87 largura=39
+Burundi
+
+[34] 314ccd964e largura=41
+Camboja
+
+[35] 73a7ddd505 largura=48
+Camarões
+
+[36] cd6a7b8768 largura=36
+Canadá
+
+[37] 8e40809e47 largura=58
+Cabo Verde
+
+[38] e9e21c35ab largura=68
+Ilhas Cayman
+
+[39] dba86789b5 largura=139
+República Centro-Africana
+
+[40] 6c6b1b2b3e largura=30
+Chade
+
+[41] 33fad17e4f largura=76
+Ilhas do Canal
+
+[42] 349507e41d largura=25
+Chile
+
+[43] d2eaf2aa15 largura=27
+China
+
+[44] c6dfa97a61 largura=77
+Ilha Christmas
+
+[45] 2f73739960 largura=43
+Colômbia
+
+[46] e5bb59a273 largura=42
+Comores
+
+[47] f39d280218 largura=166
+República Democrática do Congo
+
+[48] 77f256b436 largura=30
+Congo
+
+[49] 4bacfe2535 largura=56
+Ilhas Cook
+
+[50] 1bf429f940 largura=55
+Costa Rica
+
+[51] 225e9d1637 largura=82
+Costa do Marfim
+
+[52] d7e0453bb4 largura=39
+Croácia
+
+[53] c484b137e2 largura=24
+Cuba
+
+[54] 852addab90 largura=33
+Chipre
+
+[55] 1fef429092 largura=89
+República Tcheca
+
+[56] 89da124e04 largura=51
+Dinamarca
+
+[57] 60a8b0c6de largura=35
+Djibuti
+
+[58] bc1cd4f07d largura=42
+Dominica
+
+[59] 8a4bf12e17 largura=107
+República Dominicana
+
+[60] 09f199d251 largura=42
+Equador
+
+[61] 1c39abf68e largura=27
+Egito
+
+[62] 259a6e935b largura=60
+El Salvador
+
+[63] 80eaf3087b largura=86
+Guiné Equatorial
+
+[64] 18740af5bc largura=42
+Eritreia
+
+[65] f0a96da3f8 largura=39
+Estônia
+
+[66] 3d91f7631b largura=36
+Etiópia
+
+[67] 1082f89115 largura=62
+Ilhas Faroé
+
+[68] 1149995951 largura=75
+Ilhas Malvinas
+
+[69] bbb7ef7f2e largura=17
+Fiji
+
+[70] c909b138eb largura=46
+Finlândia
+
+[71] e3772ac4b4 largura=36
+França
+
+[72] 07090aa7d6 largura=85
+Guiana Francesa
+
+[73] 40f39cdcd3 largura=98
+Polinésia Francesa
+
+[74] a06dcd7132 largura=30
+Gabão
+
+[75] 7c39974f44 largura=33
+Gâmbia
+
+[76] 9113c6c0c1 largura=39
+Geórgia
+
+[77] 17d53e0e6a largura=46
+Alemanha
+
+[78] 317dbac907 largura=24
+Gana
+
+[79] e51335897c largura=49
+Gibraltar
+
+[80] 4902a456ca largura=33
+Grécia
+
+[81] 1ba0cfa550 largura=61
+Groenlândia
+
+[82] dbf2a2da64 largura=42
+Granada
+
+[83] f0f524ff3b largura=52
+Guadalupe
+
+[84] f8aa3a934e largura=24
+Guam
+
+[85] 11760e1aac largura=52
+Guatemala
+
+[86] b47b54fd3a largura=27
+Guiné
+
+[87] b07cb9a2b2 largura=66
+Guiné-Bissau
+
+[88] bc88a24030 largura=33
+Guiana
+
+[89] a4842f0234 largura=24
+Haiti
+
+[90] 5aa588714a largura=48
+Honduras
+
+[91] 2f488ffc82 largura=52
+Hong Kong
+
+[92] f14e46ce7d largura=39
+Hungria
+
+[93] b3c92eecf0 largura=43
+Islândia
+
+[94] 967ce367d8 largura=27
+Índia
+
+[95] 35536a41b2 largura=51
+Indonésia
+
+[96] 889224e3fc largura=18
+Irã
+
+[97] 1aed9ecc6e largura=36
+Iraque
+
+[98] eb2131ece0 largura=40
+Irlanda
+
+[99] 347dbc7db2 largura=60
+Ilha de Man
+
+[100] 4c197dfd67 largura=34
+Israel
+
+[101] ad79ef0f07 largura=31
+Itália
+
+[102] 5eedd6a16a largura=39
+Jamaica
+
+[103] fcf29f6cad largura=30
+Japão
+
+[104] 674027e17b largura=45
+Jordânia
+
+[105] 7fb409c358 largura=45
+Caxemira
+
+[106] 2f36b6bb18 largura=63
+Cazaquistão
+
+[107] a84f56f2e6 largura=33
+Quênia
+
+[108] 3f57adf2c0 largura=39
+Kiribati
+
+[109] e423a96875 largura=83
+Coreia do Norte
+
+[110] 4430b222f1 largura=69
+Coreia do Sul
+
+[111] 93295b0c76 largura=33
+Kuwait
+
+[112] c78791a3f0 largura=60
+Quirguistão
+
+[113] 1c74101471 largura=24
+Laos
+
+[114] c5f5bb3b35 largura=39
+Letônia
+
+[115] 5caa7f811b largura=34
+Líbano
+
+[116] 93b12bf57f largura=36
+Lesoto
+
+[117] 1ed5dd9d83 largura=36
+Libéria
+
+[118] acbabf2060 largura=25
+Líbia
+
+[119] b0ddce0f54 largura=72
+Liechtenstein
+
+[120] 74a788cee2 largura=42
+Lituânia
+
+[121] 5076721c40 largura=60
+Luxemburgo
+
+[122] d887137dc2 largura=30
+Macau
+
+[123] a4404f2c78 largura=51
+Macedônia
+
+[124] f92bcb6a06 largura=60
+Madagascar
+
+[125] 0ce65b26dc largura=31
+Malaui
+
+[126] ff3ea3bec1 largura=37
+Malásia
+
+[127] 213cb20450 largura=43
+Maldivas
+
+[128] daa6a489db largura=19
+Mali
+
+[129] 1a591a3e91 largura=28
+Malta
+
+[130] bb130626b4 largura=76
+Ilhas Marshall
+
+[131] 66f1a98a95 largura=48
+Martinica
+
+[132] 85fa355bdb largura=54
+Mauritânia
+
+[133] 26160d23fb largura=43
+Maurício
+
+[134] dcc64425ee largura=42
+Mayotte
+
+[135] 41937b20fb largura=33
+México
+
+[136] 5a7d7bc916 largura=54
+Micronésia
+
+[137] d960fa2273 largura=43
+Moldávia
+
+[138] 35ab1c3de6 largura=36
+Mônaco
+
+[139] f54da380ba largura=43
+Mongólia
+
+[140] 32e087f099 largura=48
+Marrocos
+
+[141] a40a9be00a largura=57
+Moçambique
+
+[142] 928b7c48a6 largura=39
+Mianmar
+
+[143] bfe79debce largura=37
+Namíbia
+
+[144] f648c72a69 largura=30
+Nauru
+
+[145] 0e1d589f58 largura=28
+Nepal
+
+[146] fb61c8a8eb largura=71
+Países Baixos
+
+[147] 95f85f8792 largura=105
+Antilhas Holandesas
+
+[148] b9967e8898 largura=77
+Nova Caledônia
+
+[149] a2238e9190 largura=71
+Nova Zelândia
+
+[150] 4812648c8a largura=51
+Nicarágua
+
+[151] 6687e1896d largura=28
+Níger
+
+[152] 9742d008c4 largura=36
+Nigéria
+
+[153] c635e30148 largura=21
+Niue
+
+[154] fedb207361 largura=65
+Ilha Norfolk
+
+[155] 28a117f173 largura=127
+Ilhas Marianas do Norte
+
+[156] 988455e67d largura=42
+Noruega
+
+[157] c14c36dffc largura=18
+Omã
+
+[158] 82d220df17 largura=51
+Paquistão
+
+[159] e5e0b68adf largura=28
+Palau
+
+[160] 1e36b31e78 largura=36
+Panamá
+
+[161] fbaa3c3e9e largura=91
+Papua-Nova Guiné
+
+[162] 71a4529647 largura=45
+Paraguai
+
+[163] 36c5724315 largura=24
+Peru
+
+[164] 8067364d44 largura=43
+Filipinas
+
+[165] 0311d743a3 largura=74
+Ilhas Pitcairn
+
+[166] 5ff03b7273 largura=37
+Polônia
+
+[167] a495190bcc largura=46
+Portugal
+
+[168] fe23c52dc2 largura=55
+Porto Rico
+
+[169] 83ef3e6cee largura=30
+Catar
+
+[170] 9c734a6ebd largura=39
+Reunião
+
+[171] d6b897fd14 largura=39
+Romênia
+
+[172] c29b4dbacd largura=33
+Rússia
+
+[173] 7266a1da7e largura=36
+Ruanda
+
+[174] 03bdca149f largura=68
+Santa Helena
+
+[175] 3ad2dd8296 largura=114
+São Cristóvão e Névis
+
+[176] 673b1cf863 largura=61
+Santa Lúcia
+
+[177] 0215010ff6 largura=109
+São Pedro e Miquelão
+
+[178] 3fa9b2dd85 largura=132
+São Vicente e Granadinas
+
+[179] f5680604ea largura=30
+Samoa
+
+[180] 87fd3befcc largura=55
+San Marino
+
+[181] 6ddcb9e474 largura=103
+São Tomé e Príncipe
+
+[182] 6f49c31192 largura=76
+Arábia Saudita
+
+[183] d8973b8edf largura=40
+Senegal
+
+[184] 02b89fab6f largura=107
+Sérvia e Montenegro
+
+[185] 3d2d7b1c34 largura=49
+Seicheles
+
+[186] 50df2d6585 largura=58
+Serra Leoa
+
+[187] 20c0b7bdab largura=51
+Singapura
+
+[188] b6c149c3e0 largura=55
+Eslováquia
+
+[189] d1aa050361 largura=49
+Eslovênia
+
+[190] ecae78abec largura=72
+Ilhas Salomão
+
+[191] 4dfdf195ec largura=37
+Somália
+
+[192] 35fda17ff0 largura=68
+África do Sul
+
+[193] 20a8df9b76 largura=42
+Espanha
+
+[194] 197042c4de largura=49
+Sri Lanka
+
+[195] 1193ba31f1 largura=30
+Sudão
+
+[196] b17fc6f05c largura=45
+Suriname
+
+[197] e82d9027c9 largura=78
+Ilha Jan Mayen
+
+[198] c985df0809 largura=58
+Suazilândia
+
+[199] 72ddd2b619 largura=33
+Suécia
+
+[200] 63eeac3163 largura=28
+Suíça
+
+[201] 48a9fd5e9e largura=25
+Síria
+
+[202] 094d515b36 largura=33
+Taiwan
+
+[203] 279c771ae6 largura=65
+Tadjiquistão
+
+[204] ddb017c68a largura=45
+Tanzânia
+
+[205] a2b7c120c9 largura=46
+Tailândia
+
+[206] d7da6a4137 largura=63
+Timor-Leste
+
+[207] 30949d5f4a largura=24
+Togo
+
+[208] a08c1ca2fc largura=40
+Tokelau
+
+[209] e8a1234b84 largura=30
+Tonga
+
+[210] 4d206a8103 largura=92
+Trinidad e Tobago
+
+[211] edf404d0db largura=37
+Tunísia
+
+[212] d7153e6702 largura=39
+Turquia
+
+[213] 1f8dc1a607 largura=75
+Turcomenistão
+
+[214] 611bc125b7 largura=109
+Ilhas Turks e Caicos
+
+[215] 9a2248f7c4 largura=34
+Tuvalu
+
+[216] e92904bce8 largura=36
+Uganda
+
+[217] c951ec00f1 largura=39
+Ucrânia
+
+[218] d115b8d5ac largura=122
+Emirados Árabes Unidos
+
+[219] 9769121f10 largura=58
+Reino Unido
+
+[220] 166f6d3fb1 largura=79
+Estados Unidos
+
+[221] 65f5cb3322 largura=132
+Ilhas Virgens Americanas
+
+[222] 66b98924b3 largura=39
+Uruguai
+
+[223] db800e86e9 largura=63
+Uzbequistão
+
+[224] d16ad2dcc6 largura=42
+Vanuatu
+
+[225] 136f5db5de largura=45
+Vaticano
+
+[226] 9d4ac43d5e largura=52
+Venezuela
+
+[227] 681101d8f9 largura=33
+Vietnã
+
+[228] a187509aa2 largura=79
+Wallis e Futuna
+
+[229] 05a15c18a2 largura=49
+Palestina
+
+[230] fab1a52391 largura=83
+Saara Ocidental
+
+[231] ac33d641f4 largura=30
+Iêmen
+
+[232] dcf25ed56c largura=33
+Zâmbia
+
+[233] 5922f5ceef largura=45
+Zimbábue

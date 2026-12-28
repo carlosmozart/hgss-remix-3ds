@@ -1,0 +1,20 @@
+# Perfis dos Visitantes, o globo da Praça Wi-Fi.
+#! nomes dialogo
+
+[0] b660edf8cc
+Aperte o Botão X sobre um ponto para\nver o lugar do jogador.
+
+[1] bb1b38004d largura=24
+SAIR
+
+[2] d475c9bd75 largura=30
+LUGAR
+
+[3] afd1dc1f5e largura=1
+{STRVAR_1 36, 0, 0}
+
+[4] dbd92b4f95 largura=1
+{STRVAR_1 37, 0, 0}
+
+[5] e2ecdb8496 largura=85
+Sair dos Perfis?

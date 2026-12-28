@@ -1,0 +1,40 @@
+# Registro do número do Wii.
+#! nomes dialogo
+[0] ~100:Ver o número do Wii
+[1] ~83:Registrar um Wii
+[2] ~132:Receber mensagens no Wii
+[3] ~118:Apagar os dados do Wii
+[4] ~21:Sair
+[9] Você está em um lugar onde dá para usar a Nintendo Wi-Fi Connection?
+[10] Registre quando puder se conectar à Nintendo Wi-Fi Connection.|
+[11] O número do seu Wii e os Dados de Usuário deste console na Nintendo WFC vão ser salvos.|Conectar-se à Nintendo Wi-Fi Connection?
+[12] Não foi possível se conectar à Nintendo Wi-Fi Connection.|Confira as configurações de conexão.
+[13] O Código de Registro foi enviado para o seu Wii.|Digite o Código de Registro.
+[14] Desconectar da Nintendo WFC e cancelar o registro do Wii?
+[15] Desconectando da Nintendo Wi-Fi Connection.
+[16] Você se desconectou da Nintendo Wi-Fi Connection.
+[17] Digite os quatro últimos dígitos do Código de Registro que está na mensagem do Wii.|
+[18] Conferindo o Código de Registro. Aguarde...
+[19] Código de Registro errado.|
+[20] O número do Wii foi registrado.|
+[21] É preciso uma senha para confirmar o número do seu Wii.|Digite um número de 4 dígitos e anote. Ele vai ser a senha do seu Wii.|
+[24] A senha do Wii foi registrada.|
+[25] Você pode receber uma mensagem no Wii quando uma troca der certo no GTS.|Quer receber o aviso por uma mensagem no Wii?
+[26] Você escolheu receber mensagens no Wii.|Na próxima vez em que usar o GTS, as trocas vão ser avisadas por mensagens no Wii.|
+[27] Você escolheu não receber mensagens no Wii.|Na próxima vez em que usar o GTS, as trocas não vão ser avisadas por mensagens no Wii.|
+[28] As configurações de mensagens do Wii e a senha vão ser apagadas. Tudo bem?
+[29] As configurações do Wii foram apagadas.|
+[32] Salvando...//Não desligue o console.
+[33] ~136:{V3, 0, 0} salvou o jogo.
+[34] ~83:Erro ao salvar.
+[38] Para confirmar, digite de novo o número do seu Wii.|
+[39] O número do Wii não confere. Digite de novo.|
+[40] A senha está errada. Digite de novo.|
+[41] O número do seu Wii é://{V53, 0, 0} {V53, 1, 0} {V53, 2, 0} {V53, 3, 0}|
+[42] ~73:Não registrar
+[43] ~51:Registrar
+[44] ~200:{COLOR 1}Registro do número do Wii{COLOR 0}////Se você registrar o número do seu Wii, vai receber uma mensagem nele quando uma troca der certo no GTS.////Para saber mais, consulte o Manual de Instruções.////Quer registrar o número do seu Wii?
+[54] A Nintendo Wi-Fi Connection está em manutenção.|Tente de novo mais tarde.|
+[55] A Nintendo WFC está com muitos acessos ou fora do ar.|Tente de novo mais tarde.|
+[56] Não foi possível se conectar à Nintendo Wi-Fi Connection.|
+[57] Erro de comunicação. A conexão com a Nintendo WFC foi encerrada.|

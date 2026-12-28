@@ -1,0 +1,77 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 713a62692f largura=67
+Buenos Aires
+
+[2] 69893a13bb largura=172
+Ciudad Autonoma de Buenos Aires
+
+[3] 975cd65f44 largura=54
+Catamarca
+
+[4] fe872c9da3 largura=30
+Chaco
+
+[5] b91bfe6f32 largura=36
+Chubut
+
+[6] c65d18f8de largura=42
+Cordoba
+
+[7] 92a91029ca largura=57
+Corrientes
+
+[8] db9b305d54 largura=55
+Entre Rios
+
+[9] f2a7c3e622 largura=42
+Formosa
+
+[10] 019aac4590 largura=29
+Jujuy
+
+[11] 2b55d19b4e largura=46
+La Pampa
+
+[12] c93b145f42 largura=42
+La Rioja
+
+[13] 2147f484b8 largura=42
+Mendoza
+
+[14] 996d6c0434 largura=42
+Misiones
+
+[15] c37f6a5aec largura=42
+Neuquen
+
+[16] 94064212da largura=49
+Rio Negro
+
+[17] 42805b15cc largura=28
+Salta
+
+[18] 116e43c716 largura=46
+San Juan
+
+[19] 005736647e largura=43
+San Luis
+
+[20] f558b7b7b3 largura=58
+Santa Cruz
+
+[21] eb98246695 largura=46
+Santa Fe
+
+[22] e49b009633 largura=105
+Santiago del Estero
+
+[23] 837ac566fc largura=87
+Tierra del Fuego
+
+[24] 1231eb4e2f largura=42
+Tucuman

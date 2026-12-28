@@ -1,0 +1,110 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 2c81645c8e largura=151
+Andaman and Nicobar Islands
+
+[2] 082d90bfb7 largura=82
+Andhra Pradesh
+
+[3] a9b447efa1 largura=98
+Arunachal Pradesh
+
+[4] dbbb73e313 largura=30
+Assam
+
+[5] 491c233a65 largura=27
+Bihar
+
+[6] 5f9e701640 largura=57
+Chandigarh
+
+[7] 983e8931e8 largura=69
+Chhattisgarh
+
+[8] c299865d3e largura=121
+Dadra and Nagar Haveli
+
+[9] aa6871f417 largura=71
+Daman and Diu
+
+[10] c6bdaac949 largura=25
+Delhi
+
+[11] cd39578633 largura=18
+Goa
+
+[12] 4afa08181a largura=41
+Gujarat
+
+[13] 479e7715e2 largura=42
+Haryana
+
+[14] 20607e7fae largura=89
+Himachal Pradesh
+
+[15] 161e5e20a7 largura=95
+Jammu and Kashmir
+
+[16] ad33a512a0 largura=54
+Jharkhand
+
+[17] 7f4151ba64 largura=54
+Karnataka
+
+[18] 96a4908e6e largura=34
+Kerala
+
+[19] 6e2f756c0b largura=66
+Lakshadweep
+
+[20] 5a0c3c007b largura=82
+Madhya Pradesh
+
+[21] 997c4cba21 largura=66
+Maharashtra
+
+[22] 70e370cde7 largura=52
+Meghalaya
+
+[23] 0019d1aeac largura=39
+Mizoram
+
+[24] 7a48922960 largura=39
+Manipur
+
+[25] 62c533d31d largura=46
+Nagaland
+
+[26] 588f41b5a7 largura=33
+Orissa
+
+[27] dd9946a551 largura=60
+Puducherry
+
+[28] f54fc7f1a0 largura=35
+Punjab
+
+[29] ba4ce17f5a largura=53
+Rajasthan
+
+[30] 3de0fe5401 largura=30
+Sikkim
+
+[31] dd44c1376f largura=53
+Tamil Nadu
+
+[32] b23d1299b7 largura=39
+Tripura
+
+[33] 81b1a83cb8 largura=76
+Uttar Pradesh
+
+[34] 83ae79b78d largura=64
+Uttaranchal
+
+[35] e2e202fd0b largura=62
+West Bengal

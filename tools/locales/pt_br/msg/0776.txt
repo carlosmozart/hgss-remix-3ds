@@ -1,0 +1,98 @@
+# Praça Wi-Fi: inscrição nos jogos e regras.
+#! nomes dialogo
+
+[0] 4f68c12917
+Quer jogar\n{STRVAR_3 0, 0, 0}?
+
+[1] 9a3f6528f2 largura=36
+ENTRAR
+
+[2] 9077aa00ab largura=36
+REGRAS
+
+[3] 1507c40f04 largura=36
+VOLTAR
+
+[4] e34d599715
+Não deu para entrar no grupo:\n{STRVAR_3 0, 0, 0}.\r
+
+[5] d9cd5506f8
+O jogo já começou. Só dá para entrar\nquando acabar.\r
+
+[6] e393a9a7c0
+Inscrições encerradas:\n{STRVAR_3 0, 0, 0}.\r
+
+[7] 58db599126
+Preparando a inscrição. Aguarde.\r
+
+[8] 623960fbf8
+Alguém teve que sair.\rO jogo foi cancelado:\n{STRVAR_3 0, 0, 0}.\r
+
+[10] adbf5795a0
+Aguardando o grupo…\nBotão B: Cancelar
+
+[11] c25b7ded4d
+O jogo já vai começar!\nAguarde.
+
+[15] 1c06a243ba largura=102
+Faltam {STRVAR_1 51, 0, 0} segundos
+
+[16] fddcdf3c81
+Já há jogadores suficientes.\nQue comece o jogo!
+
+[17] 3330168f98
+Alguém teve que sair.\nRefaça a inscrição desde o começo.\r
+
+[18] 735c3ade58
+O tempo de espera acabou.\nQue comece o jogo!
+
+[19] cfd5080dd8
+Ninguém entrou durante as inscrições.\rRefaça a inscrição desde o começo.\r
+
+[20] 11a97b9aab
+Desculpe, este serviço está lotado.\nAgora não dá para participar.\r
+
+[21] 31fa983dee
+O tempo acabou. Vai fechar:\n{STRVAR_3 0, 0, 0}.\r
+
+[22] 5cc23a4a02
+Já fechou: {STRVAR_3 0, 0, 0}.\r
+
+[24] 8fff039853 largura=18
+SIM
+
+[25] a0509b7780 largura=18
+NÃO
+
+[26] 68cb02fbc8
+Você foi quem entrou primeiro.\rSe você sair, o grupo vai se desfazer.\nTudo bem?
+
+[27] 8fff039853 largura=18
+SIM
+
+[28] a0509b7780 largura=18
+NÃO
+
+[29] 7f7ed1df22
+Você escolheu sair.\r
+
+[30] 71911dc0aa
+O Desfile vai ser mais tarde. Espere só\nmais um pouco!\r
+
+[31] 7ef299b2fb
+Esperando o Desfile passar…\nBotão B: Cancelar
+
+[32] 9c55a52e8c
+Não há mais lugar nos Carros…\r
+
+[33] 64381cba06
+O Desfile acabou.\r
+
+[34] af516841a4
+{STRVAR_3 0, 0, 0}\rJogue Frutas na boca do SWALOT, que\nnão para de girar.\rAcerte várias Frutas seguidas para\nganhar pontos extras.\rNo Tempo de Febre, os pontos são\nainda maiores.\rMire com calma ou jogue à vontade.\nA escolha é sua!\r
+
+[35] 9d5faddb03
+{STRVAR_3 0, 0, 0}\rRole a bola com um MIME JR. equilibrado\nem cima.\rSe o MIME JR. não cair, as luzes piscam\ne os aplausos começam.\rSe todos continuarem, a cortina\nse abre.\rTente manter o seu MIME JR. equilibrado\nem cima da bola!\r
+
+[36] 3ce8597752
+{STRVAR_3 0, 0, 0}\rAperte a bomba bem de cima para\nencher o balão com o máximo de ar,\faté estourar.\rEstoure balões até o tempo acabar.\rSe apertar a bomba com força, ela fica\nvermelha e enche mais.\rOs WYNAUT que dão voltas\ntambém ajudam.\rAlinhe um WYNAUT com a bomba para\nmandar mais ar, mas cuidado:\rse o WYNAUT for magro, a bomba manda\nmenos ar.\r

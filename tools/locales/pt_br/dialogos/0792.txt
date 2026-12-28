@@ -1,0 +1,53 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~103:Hokkaido (Sapporo)
+[2] ~109:Hokkaido (Hakodate)
+[3] ~106:Hokkaido (Wakkanai)
+[4] ~100:Hokkaido (Kushiro)
+[5] ~33:Aomori
+[6] ~30:Iwate
+[7] ~30:Miyagi
+[8] ~27:Akita
+[9] ~48:Yamagata
+[10] ~51:Fukushima
+[11] ~39:Ibaraki
+[12] ~36:Tochigi
+[13] ~30:Gunma
+[14] ~39:Saitama
+[15] ~27:Chiba
+[16] ~30:Tokyo
+[17] ~48:Kanagawa
+[18] ~36:Niigata
+[19] ~36:Toyama
+[20] ~45:Ishikawa
+[21] ~27:Fukui
+[22] ~51:Yamanashi
+[23] ~36:Nagano
+[24] ~20:Gifu
+[25] ~45:Shizuoka
+[26] ~24:Aichi
+[27] ~15:Mie
+[28] ~27:Shiga
+[29] ~30:Kyoto
+[30] ~30:Osaka
+[31] ~30:Hyogo
+[32] ~24:Nara
+[33] ~48:Wakayama
+[34] ~39:Tottori
+[35] ~39:Shimane
+[36] ~42:Okayama
+[37] ~48:Hiroshima
+[38] ~51:Yamaguchi
+[39] ~51:Tokushima
+[40] ~36:Kagawa
+[41] ~27:Ehime
+[42] ~27:Kochi
+[43] ~42:Fukuoka
+[44] ~24:Saga
+[45] ~45:Nagasaki
+[46] ~48:Kumamoto
+[47] ~21:Oita
+[48] ~42:Miyazaki
+[49] ~51:Kagoshima
+[50] ~39:Okinawa

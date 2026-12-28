@@ -1,0 +1,20 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~49:Andalucia
+[2] ~36:Aragon
+[3] ~45:Asturias
+[4] ~78:Islas Baleares
+[5] ~55:Pais Vasco
+[6] ~77:Islas Canarias
+[7] ~51:Cantabria
+[8] ~99:Castilla-La Mancha
+[9] ~69:Castilla Leon
+[10] ~46:Cataluna
+[11] ~66:Extremadura
+[12] ~34:Galicia
+[13] ~33:Madrid
+[14] ~33:Murcia
+[15] ~42:Navarra
+[16] ~42:La Rioja
+[17] ~110:Comunidad Valenciana

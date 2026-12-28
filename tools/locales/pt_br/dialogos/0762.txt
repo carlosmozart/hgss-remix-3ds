@@ -1,0 +1,9 @@
+# Pesquisa especial da Praça: primeira resposta. As perguntas estão no 0765.
+#! nomes dialogo
+[0,1,3,9] ~15:Sim
+[2] ~44:A fofura
+[4] ~30:Todos
+[5] ~57:Na infância
+[6] ~55:Tipo Grama
+[7] ~70:Atacar antes
+[8] ~21:Pais

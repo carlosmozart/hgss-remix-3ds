@@ -1,0 +1,9 @@
+# Teclado numérico: Código de Amigo, senhas e Wii.
+#! nomes dialogo
+[0] ~129:Digite o Código de Amigo.
+[1] ~129:Digite o número do dado.
+[2] ~36:VOLTAR
+[3] ~12:OK
+[4] ~139:Digite o seu número do Wii.
+[5] ~147:Digite o Código de Registro.
+[6] ~146:Digite a senha de 4 dígitos.

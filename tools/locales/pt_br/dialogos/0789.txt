@@ -1,0 +1,15 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~108:Leste da Inglaterra
+[2] ~71:East Midlands
+[3] ~82:Grande Londres
+[4] ~126:Nordeste da Inglaterra
+[5] ~126:Noroeste da Inglaterra
+[6] ~90:Irlanda do Norte
+[7] ~39:Escócia
+[8] ~120:Sudeste da Inglaterra
+[9] ~126:Sudoeste da Inglaterra
+[10] ~70:País de Gales
+[11] ~71:West Midlands
+[12] ~101:Yorkshire e Humber

@@ -1,0 +1,68 @@
+# Presente Misterioso.
+#! nomes dialogo
+[0] ~112:Presente Misterioso!
+[1] Escolha como você quer receber o presente.
+[2] A comunicação sem fio do DS vai ser iniciada.
+[3] Procurando um presente.//Aguarde...
+[4] ~128:Receber este presente?
+[5] ~140:Procurar outro presente?
+[6] O seu pedido foi enviado.//Espere um momento...
+[7] Recebendo o presente.//Não desligue o console.
+[8] O presente foi recebido!|Busque-o com o entregador em qualquer Poké Mart.
+[9] Este presente está sendo compartilhado por outra pessoa.|Você pode aceitá-lo, mas não vai poder distribuí-lo para os seus amigos.|Aceitar este presente?
+[11] ~Pokémon Ranger//Ovo de MANAPHY
+[12] ~42:RECEBER
+[13] ~58:VER CARTÃO
+[14,46] ~24:SAIR
+[15] ~68:COM UM AMIGO
+[16] ~98:PELA NINTENDO WFC
+[17,59] ~36:VOLTAR
+[18,48,65] ~18:SIM
+[19,49,66] ~18:NÃO
+[20] ~108:POR CONEXÃO SEM FIO
+[21] ~137:CARTÃO DA CÁPS. TRANCADA
+[22] O nosso entregador está com presentes demais para você!|Fale com ele em qualquer Poké Mart e pegue alguns deles.
+[23] Você já recebeu este presente. Não dá para receber outro.
+[24] ~175:Nenhum presente foi encontrado.
+[25] ~140:O seu pedido foi recusado.
+[26] Não há mais espaço para Cartões Maravilha.|Você não pode aceitar outro presente.
+[27] Houve um problema ao receber o presente.|Aperte o Botão A para voltar à tela de título.
+[28] Um presente foi encontrado, mas não pode ser recebido nesta versão.|Aperte o Botão A para voltar ao menu.
+[29] A pessoa que oferecia//se desconectou...
+[31] ~95:Aperte o Botão A.
+[35] Toque na tela do jogo Pokémon Ranger.
+[37] ~89:Cartão Maravilha
+[38] Busque o presente com o entregador em qualquer Poké Mart.
+[39] Você já recebeu//este presente antes.
+[40] Este cartão não tem//nenhum presente.
+[41] ~24:Data
+[42] ~211:Você ainda pode distribuir {V52, 0, 0} vez(es).
+[43] ~24:INFO
+[44] ~42:DIVIDIR
+[45] ~36:APAGAR
+[47] ~147:Quer dividir este presente?
+[50] ~44:{V51, 2, 0} {STRVAR_34 16, 1, 0} {V53, 0, 0}
+[52] Você pode dividir este presente com quantos amigos quiser.
+[53] ~140:Registro para distribuição
+[54] ~56:{V3, 0, 0}
+[55] ~74:Nº ID {V54, 0, 0}
+[56] Registros//atuais
+[57] ~30:{COLOR 1}{V50, 0, 0}{COLOR 0}/4
+[58] ~36:ENVIAR
+[60] Distribuindo o presente...//Não desligue o console.
+[61] O presente foi//distribuído.
+[62] ~131:Jogar fora este cartão?
+[63] Você ainda não pegou o presente. Quer jogar fora este cartão?
+[64] Jogando fora...//Não desligue o console.
+[68] ~134:{COLOR 3}{V3, 0, 0}{COLOR 2} {COLOR 0}Nº ID {V54, 1, 0}
+[70] ~70:Nº do pedido:
+[71] ~54:{V53, 0, 0}-{V53, 1, 0}
+[72] Recebendo uma mensagem de recrutamento de um Pokémon Ranger.
+[73] Aguardando o envio do Pokémon Ranger.
+[74] Recebendo o Ovo de MANAPHY...//Não desligue o console.
+[75] A transferência terminou.//Botão A: tela de título.
+[76] A conexão com o Pokémon Ranger caiu... Aperte o Botão A.
+[79] A comunicação sem fio do DS vai ser iniciada.
+[80] ~202:Conectar à Nintendo Wi-Fi Connection?
+[81] A Cápsula Trancada está guardada com toda a segurança.
+[82] ~178:A Cápsula Trancada foi entregue!

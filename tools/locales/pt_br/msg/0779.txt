@@ -1,0 +1,197 @@
+# Bloco de Amigos.
+#! nomes dialogo
+
+[0] 8aafb9bb45 largura=36
+AMIGOS
+
+[1] dad43f1aa7 largura=108
+VER LISTA DE AMIGOS
+
+[2] fdfb02ef7f largura=115
+REGISTRAR CÓD. AMIGO
+
+[3] 5a77791f25 largura=112
+CÓDIGO DE {STRVAR_1 3, 0, 0}
+
+[4] bb1b38004d largura=24
+SAIR
+
+[5] a255df4f51 largura=86
+LISTA DE AMIGOS
+
+[6] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[7] a406715ca6 largura=36
+{ALN_CENTER}VOLTAR
+
+[8] 9120423983 largura=48
+DETALHES
+
+[9] ad1c88dd34 largura=58
+MUDAR NOME
+
+[10] d6f5636098 largura=36
+APAGAR
+
+[11] 1507c40f04 largura=36
+VOLTAR
+
+[12] 9c6a21c71b
+O que você quer fazer com os dados\nde {STRVAR_1 3, 0, 0}?
+
+[13] d5c1c21ff5 largura=112
+JOGOS COM {STRVAR_1 3, 0, 0}
+
+[14] 7422be70b2 largura=134
+{ALN_CENTER}A: Voltar à tela anterior
+
+[15] ea5a383494 largura=30
+GRUPO
+
+[16] a4b6d2dba4 largura=1
+{STRVAR_34 3, 0, 0}
+
+[17] 5b3b9c2f44 largura=56
+{ALN_CENTER}{STRVAR_1 3, 0, 0}
+
+[18] 645c87dc6d largura=30
+{ALN_CENTER}{STRVAR_1 51, 0, 0}/{STRVAR_1 51, 1, 0}
+
+[19] 500e2071a1 largura=48
+BATALHAS
+
+[20] 662fae5f62 largura=23
+VIT.
+
+[21] 8df6be46fc largura=29
+DERR.
+
+[22] ba4b14145b largura=24
+{ALN_RIGHT}{STRVAR_1 53, 0, 0}
+
+[23] 1e484846cd largura=36
+TROCAS
+
+[24] ba4b14145b largura=24
+{ALN_RIGHT}{STRVAR_1 53, 0, 0}
+
+[27] d259824580 largura=82
+ÚLTIMA PARTIDA
+
+[28] 43695a9c7c largura=60
+{STRVAR_1 51, 2, 0}/{STRVAR_1 51, 1, 0}/{STRVAR_1 53, 0, 0}
+
+[29] fbd1b89e76 largura=30
+TORRE
+
+[30] 396c12a193 largura=42
+FÁBRICA
+
+[31] ce26fb1c41 largura=42
+CASTELO
+
+[32] ad606d483e largura=30
+PALCO
+
+[33] d93a9f85d2 largura=36
+ARCADE
+
+[34] b231db580e largura=23
+ANT.
+
+[35] e6303ccf1c largura=30
+ATUAL
+
+[36] 31355a2868 largura=42
+RECORDE
+
+[37] 3db50e79ff largura=81
+VITÓRIAS: {STRVAR_1 53, 0, 0}
+
+[38] dd37a17fcf largura=46
+NÍVEL 50
+
+[39] 32c7557ca3 largura=64
+NÍVEL LIVRE
+
+[40] 32b0ec0208 largura=78
+ALUGUEL/TROCA
+
+[41] 6a660d1351 largura=36
+{ALN_RIGHT}PONTOS
+
+[42] 4e44c385f8 largura=110
+DADOS DE {STRVAR_1 0, 0, 0}
+
+[43] ba4b14145b largura=24
+{ALN_RIGHT}{STRVAR_1 53, 0, 0}
+
+[44] 928022627d largura=45
+{ALN_RIGHT}{STRVAR_1 53, 0, 0} pt.
+
+[45] 3db50e79ff largura=81
+VITÓRIAS: {STRVAR_1 53, 0, 0}
+
+[46] 6dfbfe2ae4 largura=81
+VENCIDOS: {STRVAR_1 53, 0, 0}
+
+[47] 431aac3540 largura=80
+JOGOS DA PRAÇA
+
+[48] 648f00e08c largura=1
+{STRVAR_3 0, 0, 0}
+
+[49] e351043edb largura=24
+{STRVAR_1 53, 0, 0}
+
+[50] 5a77791f25 largura=112
+CÓDIGO DE {STRVAR_1 3, 0, 0}
+
+[51] a406715ca6 largura=36
+{ALN_CENTER}VOLTAR
+
+[52] d8f61b24a1 largura=80
+{ALN_CENTER}{STRVAR_1 53, 1, 0} {STRVAR_1 53, 2, 0} {STRVAR_1 53, 3, 0}
+
+[53] 80bd36a7fd dialogo=0 largura=195
+Trocando Códigos de Amigo com\noutros jogadores, você pode trocar\ne batalhar com eles pela Nintendo\nWi-Fi Connection.
+
+[54] bde1ffc003
+Para receber o seu Código de Amigo,\nconecte-se à Nintendo WFC.
+
+[55] f2f4f35965
+{STRVAR_1 53, 1, 0} {STRVAR_1 53, 2, 0} {STRVAR_1 53, 3, 0}\n{STRVAR_1 3, 0, 0} vai ser registrado.
+
+[56] 1fc68e770e
+O Código de Amigo está errado.\n{STRVAR_1 53, 1, 0} {STRVAR_1 53, 2, 0} {STRVAR_1 53, 3, 0}
+
+[57] ed026bcfd7
+{STRVAR_1 3, 0, 0} vai ser apagado.\nTem certeza?
+
+[58] 3920496b57 largura=175
+A sua lista de amigos está cheia!
+
+[59] 7b056cac27
+Esse Código de Amigo já foi\nregistrado antes.
+
+[60] 15179e00f8
+Código de Amigo de {STRVAR_1 3, 0, 0}:\n{STRVAR_1 53, 1, 0} {STRVAR_1 53, 2, 0} {STRVAR_1 53, 3, 0}
+
+[61] d3d5108d52 largura=79
+VER CÓD. AMIGO
+
+[62] 0fed96c0e8
+Registrar {STRVAR_1 3, 0, 0} no seu Bloco\nde Amigos?
+
+[63] 40fc8cd51f
+A sua lista de amigos está cheia. Quer\napagar alguém?
+
+[64] 579ddb27b3
+Desistir de registrar\n{STRVAR_1 3, 0, 0}?
+
+[65] 9b448096ff
+Apagar os dados de {STRVAR_1 3, 0, 0} da sua\nlista de amigos?
+
+[66] 5c524b915d
+Conecte-se com {STRVAR_1 3, 0, 0} mais\numa vez.

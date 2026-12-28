@@ -1,0 +1,68 @@
+# Praça Wi-Fi: resultados dos jogos.
+#! nomes dialogo
+
+[0] 5ad3f393cc largura=149
+Estes são os participantes.
+
+[1] 61a22695c2 largura=107
+Veja os resultados!
+
+[2] b474516925
+O Brinquedo de {STRVAR_1 3, 0, 0} evoluiu\npara {STRVAR_3 2, 1, 0}!
+
+[3] 791d14eade
+Quer continuar jogando\n{STRVAR_3 0, 0, 0}?
+
+[6] ec0d6a487a
+Alguém teve que sair. O Jogo da Praça\nvai ser cancelado.
+
+[7] 2eea71f839
+Balões estourados em equipe: {STRVAR_1 51, 0, 0}!
+
+[8] 603fe54068
+Parabéns! O Brinquedo de cada\nparticipante evoluiu!
+
+[9] 8d904c7dda
+Que pena… O seu Brinquedo não evoluiu.
+
+[10] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[11] afd1dc1f5e largura=1
+{STRVAR_1 36, 0, 0}
+
+[12] dbd92b4f95 largura=1
+{STRVAR_1 37, 0, 0}
+
+[13] 0ed0fcfc3f largura=82
+{STRVAR_1 55, 0, 0} pontos
+
+[14] d704528944 largura=82
+{STRVAR_1 54, 0, 0} pontos
+
+[15] 77f526a77f largura=143
+Aguardando a comunicação…
+
+[16] 648f00e08c largura=1
+{STRVAR_3 0, 0, 0}
+
+[17] 7c8f24baf9
+Parabéns!\n{STRVAR_1 3, 0, 0} venceu!
+
+[18] b3bde3bcde largura=124
+{STRVAR_1 3, 0, 0} não venceu…
+
+[19] ffb2530b47
+O seu Brinquedo não pode evoluir mais.
+
+[20] 2b55009e78
+O Brinquedo de {COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} evoluiu\npara {STRVAR_3 2, 1, 0}!
+
+[21] 3aa5406df8 largura=56
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}
+
+[22] 6e08884360
+Parabéns!\n{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} venceu!
+
+[23] d74ab352c4 largura=124
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} não venceu…

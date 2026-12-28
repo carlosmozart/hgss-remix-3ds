@@ -1,0 +1,65 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 698ba5d47d largura=48
+Akershus
+
+[2] bf1e10c5ab largura=60
+Aust-Agder
+
+[3] b8a6105069 largura=48
+Buskerud
+
+[4] 1a65042af7 largura=45
+Finnmark
+
+[5] 89e6667078 largura=42
+Hedmark
+
+[6] d02a5bc436 largura=52
+Hordaland
+
+[7] 4b7890c8d5 largura=41
+Lofoten
+
+[8] 08928f8135 largura=84
+More og Romsdal
+
+[9] 2d55aafa4d largura=46
+Nordland
+
+[10] 693bd2e7c3 largura=82
+Nord-Trondelag
+
+[11] baf600d3a0 largura=40
+Oppland
+
+[12] bcc48172e0 largura=22
+Oslo
+
+[13] 83536391ee largura=46
+Rogaland
+
+[14] b18c44e151 largura=91
+Sogn og Fjordane
+
+[15] acd9c0f052 largura=76
+Sor-Trondelag
+
+[16] 49fb9b1c45 largura=46
+Svalbard
+
+[17] 01df0b44a8 largura=46
+Telemark
+
+[18] aeeb1948e2 largura=30
+Troms
+
+[19] 002db4dbee largura=60
+Vest-Agder
+
+[20] 6e3e141198 largura=39
+Ostfold

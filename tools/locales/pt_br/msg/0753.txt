@@ -1,0 +1,11 @@
+# Praça Wi-Fi: eventos por horário.
+#! nomes dialogo
+
+[0] 5c576772d8 largura=74
+Show de Luzes
+
+[1] 983ad60a56 largura=74
+Show de Fogos
+
+[2] 32fc8ccc67 largura=82
+Desfile Pokémon

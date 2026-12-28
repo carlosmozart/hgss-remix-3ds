@@ -1,0 +1,89 @@
+# Mensagens da Nintendo Wi-Fi Connection.
+#! nomes dialogo
+
+[0] eead4688bd dialogo=0 largura=200
+Não foi possível se conectar à\nNintendo Wi-Fi Connection.\n\nPara ajuda, veja o\nManual de Instruções ou\nvisite support.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[1] a949e8f65d dialogo=0 largura=200
+A Nintendo Wi-Fi Connection está com\nmuitos acessos ou fora do ar. Tente\nde novo mais tarde.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[2] afbd7f6048 dialogo=0 largura=200
+Este ID da Nintendo Wi-Fi Connection\nfoi removido por ficar muito tempo\nsem uso.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[3] 20b8e8ba06 dialogo=0 largura=200
+O serviço da Nintendo Wi-Fi\nConnection para este jogo\nfoi encerrado.\n\nVisite support.nintendo.com para ver\na lista de jogos compatíveis.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[4] 7b84ff3ac8 dialogo=0 largura=200
+O ponto de acesso está ocupado.\nNão foi possível se conectar. Tente\nmais tarde.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[5] 89dced865d dialogo=0 largura=200
+Nenhum ponto de acesso por perto.\nTente de novo perto de um ponto\nde acesso.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[6] 437da7421d dialogo=0 largura=200
+Nenhum ponto de acesso compatível\npor perto. Confira as configurações\nde conexão e tente de novo.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[7] b7d8483a8e dialogo=0 largura=200
+Não foi possível se conectar ao\nNintendo Wi-Fi USB Connector.\nConfira as configurações da Nintendo\nWi-Fi Connection.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[8] bbf77af833 dialogo=0 largura=200
+Não foi possível se conectar à\nNintendo Wi-Fi Connection. Confira as\nconfigurações de conexão.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[9] b425b4d214 dialogo=0 largura=200
+Não houve resposta. A outra pessoa\nse desconectou ou tirou você da\nlista de amigos dela.\nCódigo de erro: {STRVAR_1 54, 0, 0}\n\n
+
+[10] d9a2060cea dialogo=0 largura=200
+Erro de comunicação. A conexão com a\nNintendo Wi-Fi Connection caiu.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[11] c587eb5eeb dialogo=0 largura=200
+Erro de comunicação.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[12] 0fb2921fef dialogo=0 largura=200
+Erro ao baixar.\n\nPara ajuda, visite\nsupport.nintendo.com.\nCódigo de erro: {STRVAR_1 54, 0, 0}
+
+[13] 0ef01d7543 dialogo=0 largura=200
+Erro de comunicação. A conexão com a\nNintendo Wi-Fi Connection caiu. Tente\nde novo.\n\nPara ajuda, visite\nsupport.nintendo.com.
+
+[14] ae6502af87 largura=113
+Erro de comunicação…
+
+[16] 7d360616c9 dialogo=0 largura=200
+Os seus Dados de Usuário da Nintendo\nWi-Fi Connection podem ter sido\napagados. Confira as configurações\nda Nintendo Wi-Fi Connection.
+
+[17] 7ec6b6a323 largura=202
+Conectar à Nintendo Wi-Fi Connection?
+
+[18] 3071c82f8a dialogo=0 largura=200
+A Nintendo Wi-Fi Connection trata\no cartão do jogo e o console como\num conjunto.\nSalvar neste cartão os Dados de\nUsuário deste console e se conectar\nà Nintendo Wi-Fi Connection?
+
+[19] 107f7bb21e dialogo=0 largura=200
+Os Dados de Usuário deste console\nforam salvos no cartão do jogo.\nDe agora em diante, use este\nconsole para se conectar à Nintendo\nWi-Fi Connection.
+
+[20] 8e96bf0b4b dialogo=0 largura=200
+Não foi possível se conectar à\nNintendo Wi-Fi Connection porque os\nDados de Usuário do console e do\ncartão do jogo são diferentes.
+
+[21] beacdf3533 dialogo=0 largura=200
+Atualizar os Dados de Usuário da\nNintendo Wi-Fi Connection salvos no\ncartão do jogo?\nSe atualizar, você vai perder todos\nos dados que usava para se conectar\nà Nintendo Wi-Fi Connection.
+
+[22] a792502826 dialogo=0 largura=200
+Conectar-se à Nintendo Wi-Fi\nConnection para atualizar os Dados\nde Usuário?\n\nAtenção:\nTodos os amigos registrados no Bloco\nde Amigos vão ser apagados.
+
+[23] df1ae2068a
+Conectando à Nintendo Wi-Fi\nConnection… Aguarde…
+
+[24] 4692bb4f1f dialogo=0 largura=175
+Não dá para usar a Nintendo\nWi-Fi Connection com este nome.\nMude o nome de usuário.
+
+[25] 166ad69095
+Quer se desconectar da Nintendo\nWi-Fi Connection?
+
+[26] 5b3bd1dcb1
+Desconectando da Nintendo\nWi-Fi Connection.
+
+[27] d292165b83
+Você se desconectou da Nintendo\nWi-Fi Connection.
+
+[30] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[32] 5eeab4ee6a dialogo=0 largura=172
+Erro de comunicação na\nPraça Wi-Fi.\nCódigo de erro: {STRVAR_1 54, 0, 0}

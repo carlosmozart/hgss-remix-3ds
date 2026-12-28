@@ -1,0 +1,2729 @@
+# Praça Wi-Fi: conversas entre os visitantes. A partir do 549, o nome sai colorido.
+#! nomes dialogo
+
+[0] c968bbfbcd
+{STRVAR_3 3, 0, 0}\r
+
+[1] 2138b56f3e
+{STRVAR_3 3, 0, 0}\n{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}\r
+
+[2] 5bbec34daa
+{STRVAR_3 4, 0, 0}\n{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}\r
+
+[3] 1d94e3d715
+{STRVAR_3 3, 0, 0}\n{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}\r
+
+[4] 2bc1c26d8b
+{STRVAR_3 5, 0, 0}\n{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}\r
+
+[5] 8c23df81bf
+{STRVAR_3 3, 0, 0}\n{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}\r
+
+[6] 3ecf14bfc7
+{STRVAR_3 7, 0, 0}\n{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}\r
+
+[7] af396c6be8
+{STRVAR_3 3, 0, 0}\n{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}\r
+
+[8] 5aa8bf7f46
+{STRVAR_3 6, 0, 0}\n{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}\r
+
+[9] 144af13826
+{STRVAR_3 3, 0, 0}\n{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}\r
+
+[10] 93d51cd5a8
+{STRVAR_3 8, 0, 0}\n{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}\r
+
+[11] d4f0e4da43
+{STRVAR_3 4, 0, 0}\n{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}\r
+
+[12] 012969975e
+{STRVAR_3 5, 0, 0}\n{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}\r
+
+[13] 76bb1149c2
+{STRVAR_3 4, 0, 0}\n{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}\r
+
+[14] 147e632f69
+{STRVAR_3 7, 0, 0}\n{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}\r
+
+[15] 7950293cde
+{STRVAR_3 4, 0, 0}\n{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}\r
+
+[16] 4dbbed2f44
+{STRVAR_3 6, 0, 0}\n{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}\r
+
+[17] 2e921b57ca
+{STRVAR_3 4, 0, 0}\n{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}\r
+
+[18] 782f1f3d7a
+{STRVAR_3 8, 0, 0}\n{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}\r
+
+[19] 5cb3700d4c
+{STRVAR_3 5, 0, 0}\n{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}\r
+
+[20] e77b9d6f54
+{STRVAR_3 7, 0, 0}\n{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}\r
+
+[21] 4bc2c408af
+{STRVAR_3 5, 0, 0}\n{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}\r
+
+[22] 83af39aff0
+{STRVAR_3 6, 0, 0}\n{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}\r
+
+[23] 5594c5cdee
+{STRVAR_3 5, 0, 0}\n{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}\r
+
+[24] 749cddde56
+{STRVAR_3 8, 0, 0}\n{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}\r
+
+[25] 647c543d73
+{STRVAR_3 7, 0, 0}\n{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}\r
+
+[26] c4486b7354
+{STRVAR_3 6, 0, 0}\n{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}\r
+
+[27] 724ba24528
+{STRVAR_3 7, 0, 0}\n{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}\r
+
+[28] 59bd20eeb3
+{STRVAR_3 8, 0, 0}\n{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}\r
+
+[29] 23e1037a57
+{STRVAR_3 6, 0, 0}\n{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}\r
+
+[30] 47c7e4f72d
+{STRVAR_3 8, 0, 0}\n{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}\r
+
+[31] a62abd34dc
+Olá!\r
+
+[32] a4c73c9fd1
+{STRVAR_3 4, 0, 0}\r
+
+[33] 0bce9bd08c
+{STRVAR_3 5, 0, 0}\r
+
+[34] c0534dc26c
+{STRVAR_3 7, 0, 0}\r
+
+[35] 61e892ac76
+{STRVAR_3 6, 0, 0}\r
+
+[36] 57c9e656fa
+{STRVAR_3 8, 0, 0}\r
+
+[37] a35f6f4f9b
+…Uau, já é essa hora aí?\rVocê vai sair depois daqui?\r
+
+[38] ea6cc1d623
+…Uau, já é essa hora aí?\rJá está batendo um sono?\r
+
+[39] 5ea11e7124
+…Uau, já é essa hora aí?\rSerá que você ainda está com sono?\r
+
+[40] bd0887dd47
+{STRVAR_1 3, 0, 0}:\nOlá! Prazer em conhecer você.\r
+
+[41] ccbb000818
+{STRVAR_1 3, 0, 0}:\nOi, {STRVAR_1 3, 1, 0}! Que bom ver você\fde novo!\r
+
+[42] e3d6f4a60f
+…Essa pessoa parece sem tempo.\r
+
+[43] b2cbe2ccbd
+{STRVAR_1 3, 0, 0}:\nAté a próxima!\r
+
+[44] 19961b1c10
+{STRVAR_1 3, 0, 0}:\nOutra coisa…\r
+
+[45] e39db6270e
+Desculpa! Surgiu uma coisa! Agora não\nposso conversar!\r
+
+[46] 49d5f377d9
+{STRVAR_1 3, 0, 0}:\nSim? O que foi?\r
+
+[47] 811465330f
+{STRVAR_1 3, 0, 0}:\nOi, você tem um minutinho?\r
+
+[49] 7a849ecc99
+{STRVAR_1 3, 0, 0}:\nNão se preocupe. Se não quiser, não\fprecisa responder.\r
+
+[50] b33b9a1761
+{STRVAR_1 3, 0, 0}:\nEntendi…\r
+
+[51] ba8e7bfff1
+{STRVAR_1 3, 0, 0}:\nIgualzinho a mim! Que legal!\r
+
+[52] b647b94125
+{STRVAR_1 3, 0, 0}:\nValeu por responder!\r
+
+[53] 5e1b37c3df
+{STRVAR_1 3, 0, 0}:\nContinuando…\r
+
+[54] 21e66f000c
+{STRVAR_1 3, 0, 0}:\nQuer falar de mais alguma coisa?\r
+
+[55] 96d6d25773
+{STRVAR_1 3, 0, 0}:\nQual é a sua cor favorita?\r
+
+[56] 21dad44773
+{STRVAR_1 3, 0, 0}:\nDe que tipo de Pokémon você gosta?\r
+
+[57] 424dbd4737
+{STRVAR_1 3, 0, 0}:\nComo está o tempo hoje?\r
+
+[58] be54fff992
+{STRVAR_1 3, 0, 0}:\nO que você estava fazendo antes?\r
+
+[59] 8ad62088c9
+{STRVAR_1 3, 0, 0}:\nVocê tem planos para amanhã?\r
+
+[60] 5e095b114a
+{STRVAR_1 3, 0, 0}:\nAonde você queria ir nas férias?\r
+
+[61] 169a72a66a
+{STRVAR_1 3, 0, 0}:\nCom quem você se parece?\r
+
+[62] b6bbd49be1
+{STRVAR_1 3, 0, 0}:\nO que você mais quer agora?\r
+
+[63] 42e4818a24
+{STRVAR_1 3, 0, 0}:\nO que é difícil para você?\r
+
+[64] 2fdedc6b8d
+{STRVAR_1 3, 0, 0}:\nAonde você iria para se divertir?\r
+
+[65] 3f57776c65
+{STRVAR_1 3, 0, 0}:\nEm qual Jogo da Praça você manda bem?\r
+
+[66] cc709da966
+{STRVAR_1 3, 0, 0}:\nO que está na moda por aí?\r
+
+[67] a25a54ed21
+{STRVAR_1 3, 0, 0}:\nEm que você manda bem?\r
+
+[68] 2d5b1d5537
+{STRVAR_1 3, 0, 0}:\nO que você não larga por nada?\r
+
+[69] 1d0c4bed0c
+{STRVAR_1 3, 0, 0}:\nQual é a sua paixão secreta?\r
+
+[70] a138f9a7ea
+{STRVAR_1 3, 0, 0}:\nO que você vai fazer agora?\r
+
+[71] c275a36ed5
+{STRVAR_1 3, 0, 0}:\nO que há perto da sua casa?\r
+
+[72] 3ac9a89f71
+{STRVAR_1 3, 0, 0}:\nO que você faz com os amigos?\r
+
+[73] 916eca921e
+{STRVAR_1 3, 0, 0}:\nQuem é importante para você?\r
+
+[74] d7c8a3d038
+{STRVAR_1 3, 0, 0}:\nComo as pessoas descrevem você?\r
+
+[75] ed0b39b8fc
+{STRVAR_1 3, 0, 0}:\nQuando você se sente feliz de verdade?\r
+
+[76] 262041de0c
+{STRVAR_1 3, 0, 0}:\nO que preocupa você?\r
+
+[77] 792276c74b
+{STRVAR_1 3, 0, 0}:\nNo que você está se esforçando?\r
+
+[78] e1bc5ec735
+{STRVAR_1 3, 0, 0}:\nEm que esportes você manda bem?\r
+
+[79] a80122affc
+{STRVAR_1 3, 0, 0}:\nQual é o trabalho dos seus sonhos?\r
+
+[80] 677d3f2729
+{STRVAR_1 3, 0, 0}:\nO que há de especial onde você mora?\r
+
+[81] 7242696cc3
+{STRVAR_1 3, 0, 0}:\nEstá quente ou frio aí?\r
+
+[82] ae73e9a984
+{STRVAR_1 3, 0, 0}:\nQue sons você ouve por aí?\r
+
+[83] 7a47b37e44
+{STRVAR_1 3, 0, 0}:\nQue cheiro você sente por aí?\r
+
+[84] 2b250e7f6c
+{STRVAR_1 3, 0, 0}:\nO que mais interessa a você?\r
+
+[85] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[86] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[87] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[88] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[89] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[90] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[91] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[92] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[93] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[94] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[95] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[96] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[97] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[98] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[99] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[100] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[101] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[102] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[103] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[104] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[105] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[106] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[107] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[108] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[109] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[110] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[111] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[112] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[113] 37491f603a
+{STRVAR_1 3, 0, 0}:\nDeixa eu ver… Por aqui…\r
+
+[114] ccb94dc412
+{STRVAR_1 3, 0, 0}:\nBem, no meu caso…\r
+
+[115] cc9db3a795 largura=46
+Vermelho
+
+[116] 7d44bc449c largura=22
+Azul
+
+[117] 3526f607bc largura=40
+Amarelo
+
+[118] 933bf21afd largura=30
+Verde
+
+[119] 341773a3ce largura=52
+Os durões
+
+[120] 109f399393 largura=44
+Os fofos
+
+[121] d3c37bc8f6 largura=55
+Os bonitos
+
+[122] 63d581b347 largura=70
+Os esquisitos
+
+[123] 370793a4cf largura=16
+Sol
+
+[124] 44961bce9c largura=40
+Nublado
+
+[125] cb2afce13b largura=30
+Chuva
+
+[126] 13d1323ff5 largura=39
+Granizo
+
+[127] dd43b59ee1 largura=45
+Dormindo
+
+[128] dc3988287b largura=54
+Passeando
+
+[129] 3b4dfc9713 largura=64
+Trabalhando
+
+[130] e16f7e8a39 largura=42
+Comendo
+
+[131] 24a3663ee5 largura=56
+Sem planos
+
+[132] 592a9d1678 largura=46
+Dia cheio
+
+[133] a15e435c96 largura=39
+Feriado
+
+[134] f4e7a8740d largura=42
+Segredo
+
+[135] 3f8d18be04 largura=84
+Um lugar quente
+
+[136] 4e3ab5aa07 largura=68
+Um lugar frio
+
+[137] b87359df9c largura=75
+Um lugar cheio
+
+[138] ee4a08da00 largura=75
+Um lugar vazio
+
+[139] ace7921765 largura=87
+Irmão mais velho
+
+[140] d6a24b53b2 largura=81
+Irmã mais velha
+
+[141] 7f5be0eaea largura=15
+Tio
+
+[142] 37c4d2aadc largura=15
+Tia
+
+[143] 6c82e6dd86 largura=30
+Tempo
+
+[144] 1dc043bb8e largura=42
+Dinheiro
+
+[145] c11d5e1d35 largura=33
+Amigos
+
+[146] 8cf98a5465 largura=36
+Jantar
+
+[147] f2f3d66a79 largura=34
+Escola
+
+[148] 2fec45a4cb largura=48
+Esportes
+
+[149] e791f05616 largura=70
+Acordar cedo
+
+[150] a521799533 largura=71
+Limpar a casa
+
+[151] e44d8766fc largura=52
+Um parque
+
+[152] e2f3d7eafe largura=121
+Loja de Departamentos
+
+[153] f0e9567e90 largura=107
+Parque de diversões
+
+[154] 20dcf0218f largura=52
+Um teatro
+
+[155] 0eab212698 largura=78
+Gula do SWALOT
+
+[156] c15393244f largura=87
+Bola do MIME JR.
+
+[157] b22327f447 largura=100
+Estouro WOBBUFFET
+
+[158] 6e46a0f174 largura=66
+Nunca joguei
+
+[159] 3c734751ad largura=59
+TV e música
+
+[160] b3b35ac689 largura=104
+Jogos e computador
+
+[161] 53674d1968 largura=96
+Escola e esportes
+
+[162] caeecacbdb largura=74
+Moda e namoro
+
+[163] a661083bda largura=82
+Atividade física
+
+[164] ba70df87ed largura=74
+Usar a cabeça
+
+[165] 6a3998e06d largura=92
+Chamar a atenção
+
+[166] 7ed93468b8 largura=67
+Fazer amigos
+
+[167] d2afe03d6b largura=53
+Ler livros
+
+[168] 131260cbfb largura=33
+Música
+
+[169] 62d3cc0d94 largura=60
+Computador
+
+[170] 723356661d largura=67
+Dormir tarde
+
+[171] 4706640ad6 largura=24
+Moda
+
+[172] 5b4ecf296f largura=54
+Decoração
+
+[173] 5a57990351 largura=89
+Alta gastronomia
+
+[174] d438aa800a largura=31
+A vida
+
+[175] 9ad9e883e1 largura=90
+Um Jogo da Praça
+
+[176] b3fe014afc largura=101
+Carimbo de Pegadas
+
+[177] e0d7b0be41 largura=32
+Perfis
+
+[178] ad50d43019 largura=93
+Notícias da Praça
+
+[179] aa3273de13 largura=78
+Casa de alguém
+
+[180] f163588c1c largura=64
+Várias lojas
+
+[181] e3ea90795b largura=100
+Uma fábrica grande
+
+[182] 249a48ba9e largura=79
+Muita natureza
+
+[183] 2fec45a4cb largura=48
+Esportes
+
+[184] 398ed32981 largura=30
+Jogos
+
+[185] 2ced57f125 largura=24
+Chat
+
+[186] 96a0dc481b largura=42
+Compras
+
+[187] 4efb6cb7c0 largura=35
+Família
+
+[188] c11d5e1d35 largura=33
+Amigos
+
+[189] d3709d67e5 largura=12
+Eu
+
+[190] f4e7a8740d largura=42
+Segredo
+
+[191] e82fd8d149 largura=34
+Alegre
+
+[192] 24637e9971 largura=54
+Engraçado
+
+[193] e00ac23f2a largura=31
+Gentil
+
+[194] 89f329e471 largura=54
+Misterioso
+
+[195] 181afce620 largura=51
+Brincando
+
+[196] 56f0e87635 largura=75
+Me esforçando
+
+[197] 8c3452a88e largura=45
+Dormindo
+
+[198] 9f2d3296fc largura=42
+Comendo
+
+[199] 0fa0f7ae68 largura=36
+Mesada
+
+[200] f2f3d66a79 largura=34
+Escola
+
+[201] aae59f9dbb largura=64
+Forma física
+
+[202] c11d5e1d35 largura=33
+Amigos
+
+[203] f2f3d66a79 largura=34
+Escola
+
+[204] 451ba315f7 largura=27
+Dieta
+
+[205] c6c0500dcb largura=36
+Namoro
+
+[206] b6fe7f5e79 largura=33
+Treino
+
+[207] 6e348403c4 largura=101
+Esportes em equipe
+
+[208] 73989d9c59 largura=39
+Corrida
+
+[209] 1ea2992a2e largura=42
+Natação
+
+[210] af95616b7f largura=30
+Dança
+
+[211] a5ce856276 largura=34
+Atleta
+
+[212] f570d93720 largura=85
+Inventar coisas
+
+[213] 1cb4013146 largura=67
+Fazer música
+
+[214] 9e44b6cb1f largura=51
+Humorista
+
+[215] f4c666e2ff largura=70
+Muito prático
+
+[216] 249a48ba9e largura=79
+Muita natureza
+
+[217] 3abb7900ab largura=71
+Bem tranquilo
+
+[218] b36f9ae838 largura=123
+Coisas e eventos raros
+
+[219] 8c948d7947 largura=28
+Calor
+
+[220] 63e49827e4 largura=30
+Morno
+
+[221] 591f787e5e largura=21
+Frio
+
+[222] 13cf34e177 largura=36
+Fresco
+
+[223] 4027316029 largura=30
+Vozes
+
+[224] 131260cbfb largura=33
+Música
+
+[225] 56ab49a5c6 largura=12
+TV
+
+[226] 4481948392 largura=24
+Nada
+
+[227] 35b259290e largura=33
+Comida
+
+[228] b37554f695 largura=30
+Gente
+
+[229] 7defbd15ad largura=52
+A estação
+
+[230] 3eab968541 largura=74
+Um cheiro ruim
+
+[231] 0a743dad0f largura=91
+Brinquedos novos
+
+[232] 999cd52ee3 largura=80
+Roupas da moda
+
+[233] a8dc3583ec largura=96
+O tempo de amanhã
+
+[234] 57a0b05e3f largura=101
+Novos artistas pop
+
+[235] b6e692eaea largura=68
+Parar o chat
+
+[236] 6e78dadfbc
+{STRVAR_1 3, 0, 0}:\nEu diria vermelho.\r
+
+[237] e16d76c80b
+{STRVAR_1 3, 0, 0}:\nEu diria azul.\r
+
+[238] 674af1e7a6
+{STRVAR_1 3, 0, 0}:\nEu diria amarelo.\r
+
+[239] 209d42d305
+{STRVAR_1 3, 0, 0}:\nEu diria verde.\r
+
+[240] 38beb5ae1d
+{STRVAR_1 3, 0, 0}:\nGosto dos Pokémon durões.\r
+
+[241] 8f77cf7d45
+{STRVAR_1 3, 0, 0}:\nGosto dos Pokémon fofos.\r
+
+[242] 5127b67bdc
+{STRVAR_1 3, 0, 0}:\nGosto dos Pokémon bonitos.\r
+
+[243] a78fac6fff
+{STRVAR_1 3, 0, 0}:\nGosto dos Pokémon esquisitos.\r
+
+[244] b69fe3da83
+{STRVAR_1 3, 0, 0}:\nAqui está fazendo sol.\r
+
+[245] a3d3fa94e9
+{STRVAR_1 3, 0, 0}:\nAqui está nublado.\r
+
+[246] d5e295e5a9
+{STRVAR_1 3, 0, 0}:\nAqui está chovendo.\r
+
+[247] 18ecb4d35a
+{STRVAR_1 3, 0, 0}:\nAqui está caindo granizo.\r
+
+[248] 72a26f0ca2
+{STRVAR_1 3, 0, 0}:\nHã… Dormindo, eu acho.\r
+
+[249] dd0f06b875
+{STRVAR_1 3, 0, 0}:\nHã… Acho que eu saí.\r
+
+[250] c99191e128
+{STRVAR_1 3, 0, 0}:\nHã… Acho que eu estava trabalhando.\r
+
+[251] 6d3b5d94ff
+{STRVAR_1 3, 0, 0}:\nHã… Acho que eu estava comendo.\r
+
+[252] f4115a5c2c
+{STRVAR_1 3, 0, 0}:\nNão tenho planos para amanhã.\r
+
+[253] 31287750a5
+{STRVAR_1 3, 0, 0}:\nAmanhã o meu dia vai ser cheio.\r
+
+[254] 8a0a2b8f3f
+{STRVAR_1 3, 0, 0}:\nAmanhã é feriado.\r
+
+[255] 76a58800a9
+{STRVAR_1 3, 0, 0}:\nÉ segredo.\r
+
+[256] 1ad165d736
+{STRVAR_1 3, 0, 0}:\nEu queria ir a um lugar quente.\r
+
+[257] a27c51a065
+{STRVAR_1 3, 0, 0}:\nEu queria ir a um lugar frio.\r
+
+[258] 79e9b99504
+{STRVAR_1 3, 0, 0}:\nEu queria ir aonde há muita gente.\r
+
+[259] 7aa1e46dbc
+{STRVAR_1 3, 0, 0}:\nEu queria ir aonde não há ninguém.\r
+
+[260] adc45aaebb
+{STRVAR_1 3, 0, 0}:\nAcho que com o meu irmão mais velho.\r
+
+[261] 4f907228c2
+{STRVAR_1 3, 0, 0}:\nAcho que com a minha irmã mais velha.\r
+
+[262] a7b6215095
+{STRVAR_1 3, 0, 0}:\nAcho que com o meu tio.\r
+
+[263] c56d95019b
+{STRVAR_1 3, 0, 0}:\nAcho que com a minha tia.\r
+
+[264] b35aa83571
+{STRVAR_1 3, 0, 0}:\nEu diria que é tempo.\r
+
+[265] 209ff6019d
+{STRVAR_1 3, 0, 0}:\nEu diria que é dinheiro.\r
+
+[266] 4fd0910df4
+{STRVAR_1 3, 0, 0}:\nEu diria que são os amigos.\r
+
+[267] 4727faf46b
+{STRVAR_1 3, 0, 0}:\nEu diria que é o jantar.\r
+
+[268] 2429b3f85d
+{STRVAR_1 3, 0, 0}:\nBem… A escola, eu acho…\r
+
+[269] c4cc568408
+{STRVAR_1 3, 0, 0}:\nBem… Os esportes, eu acho…\r
+
+[270] badc31ef92
+{STRVAR_1 3, 0, 0}:\nBem… Acordar cedo, eu acho…\r
+
+[271] 7b1a5162ff
+{STRVAR_1 3, 0, 0}:\nBem… Limpar a casa, eu acho…\r
+
+[272] 08b5eb2a9b
+{STRVAR_1 3, 0, 0}:\nEu gostaria de ir a um parque.\r
+
+[273] 901887ee13
+{STRVAR_1 3, 0, 0}:\nEu gostaria de ir a uma loja\fde departamentos.\r
+
+[274] c97467c111
+{STRVAR_1 3, 0, 0}:\nEu gostaria de ir a um parque\fde diversões.\r
+
+[275] f72a9ccc90
+{STRVAR_1 3, 0, 0}:\nEu gostaria de ir a um teatro.\r
+
+[276] 30fe8fa68a
+{STRVAR_1 3, 0, 0}:\nEu diria Gula do SWALOT.\r
+
+[277] 4577e1d9b1
+{STRVAR_1 3, 0, 0}:\nEu diria Bola do MIME JR.\r
+
+[278] a517bd1b19
+{STRVAR_1 3, 0, 0}:\nEu diria Estouro WOBBUFFET.\r
+
+[279] 26d63e20bd
+{STRVAR_1 3, 0, 0}:\nNunca joguei nenhum.\r
+
+[280] 52f54907f7
+{STRVAR_1 3, 0, 0}:\nTV e música, eu acho.\r
+
+[281] f11214d00e
+{STRVAR_1 3, 0, 0}:\nJogos e computador, eu acho.\r
+
+[282] 41abf3f770
+{STRVAR_1 3, 0, 0}:\nEscola e esportes, eu acho.\r
+
+[283] 9ffafff4e9
+{STRVAR_1 3, 0, 0}:\nModa e namoro, eu acho.\r
+
+[284] b6c05a03c1
+{STRVAR_1 3, 0, 0}:\nAtividade física, eu diria.\r
+
+[285] 9961151774
+{STRVAR_1 3, 0, 0}:\nUsar a cabeça, eu diria.\r
+
+[286] 55ecbaa242
+{STRVAR_1 3, 0, 0}:\nMando muito bem em chamar a atenção.\r
+
+[287] d7618c9784
+{STRVAR_1 3, 0, 0}:\nFazer amigos, eu diria.\r
+
+[288] 76ca9b0189
+{STRVAR_1 3, 0, 0}:\nSeria ler livros.\r
+
+[289] a9d50340fa
+{STRVAR_1 3, 0, 0}:\nSeria a música.\r
+
+[290] 50dc0d0262
+{STRVAR_1 3, 0, 0}:\nSeria o computador.\r
+
+[291] a642707e20
+{STRVAR_1 3, 0, 0}:\nSeria dormir tarde.\r
+
+[292] 9031258447
+{STRVAR_1 3, 0, 0}:\nÉ a moda, claro!\r
+
+[293] 093d89001c
+{STRVAR_1 3, 0, 0}:\nÉ a decoração, claro!\r
+
+[294] 240c334faf
+{STRVAR_1 3, 0, 0}:\nÉ a alta gastronomia, claro!\r
+
+[295] a580c7b5e5
+{STRVAR_1 3, 0, 0}:\nÉ a vida, claro!\r
+
+[296] d8491ab881
+{STRVAR_1 3, 0, 0}:\nUm Jogo da Praça, eu acho.\r
+
+[297] bea5d77288
+{STRVAR_1 3, 0, 0}:\nCarimbo de Pegadas, eu acho.\r
+
+[298] dadb5d7ba8
+{STRVAR_1 3, 0, 0}:\nPerfis dos Visitantes, eu acho.\r
+
+[299] e38fbf3d56
+{STRVAR_1 3, 0, 0}:\nNotícias da Praça, eu acho.\r
+
+[300] fc28d7cc56
+{STRVAR_1 3, 0, 0}:\nDá para ver a casa de alguém.\r
+
+[301] 00ed65149f
+{STRVAR_1 3, 0, 0}:\nDá para ver várias lojas.\r
+
+[302] cebe34b839
+{STRVAR_1 3, 0, 0}:\nDá para ver uma fábrica grande.\r
+
+[303] 821c4c3548
+{STRVAR_1 3, 0, 0}:\nHá muita natureza por aqui.\r
+
+[304] 4245e147c7
+{STRVAR_1 3, 0, 0}:\nHum… Esportes, eu diria.\r
+
+[305] 2c0b41c08c
+{STRVAR_1 3, 0, 0}:\nHum… Jogos, eu diria.\r
+
+[306] 963510e440
+{STRVAR_1 3, 0, 0}:\nHum… Conversar, eu diria.\r
+
+[307] dbd314d30c
+{STRVAR_1 3, 0, 0}:\nHum… Compras, eu diria.\r
+
+[308] 006978fa5e
+{STRVAR_1 3, 0, 0}:\nEu diria que é a família.\r
+
+[309] 4fd0910df4
+{STRVAR_1 3, 0, 0}:\nEu diria que são os amigos.\r
+
+[310] 0df72092bc
+{STRVAR_1 3, 0, 0}:\nEu diria que sou eu, claro.\r
+
+[311] fe91dcc42a
+{STRVAR_1 3, 0, 0}:\nEu diria que é segredo.\r
+
+[312] 566773f9ae
+{STRVAR_1 3, 0, 0}:\nHum… Meu jeito é alegre, talvez?\r
+
+[313] 43a2ba287c
+{STRVAR_1 3, 0, 0}:\nHum… Meu jeito é engraçado, talvez?\r
+
+[314] 71f256a3e9
+{STRVAR_1 3, 0, 0}:\nHum… Meu jeito é gentil, talvez?\r
+
+[315] eee8bbdaea
+{STRVAR_1 3, 0, 0}:\nHum… Meu jeito é misterioso, talvez?\r
+
+[316] 3072e62156
+{STRVAR_1 3, 0, 0}:\nQuando estou brincando!\r
+
+[317] 01c53dd754
+{STRVAR_1 3, 0, 0}:\nQuando estou me esforçando!\r
+
+[318] 2608e7ba89
+{STRVAR_1 3, 0, 0}:\nQuando estou dormindo.\r
+
+[319] 68bf58f390
+{STRVAR_1 3, 0, 0}:\nQuando estou comendo!\r
+
+[320] 17ef90b08c
+{STRVAR_1 3, 0, 0}:\nEu diria que é a mesada.\r
+
+[321] f30e25f3d9
+{STRVAR_1 3, 0, 0}:\nEu diria que é a escola.\r
+
+[322] cea33630ba
+{STRVAR_1 3, 0, 0}:\nEu diria que é a forma física.\r
+
+[323] 16c4b75066
+{STRVAR_1 3, 0, 0}:\nEu diria que são os meus amigos.\r
+
+[324] 9324a00d58
+{STRVAR_1 3, 0, 0}:\nNa escola, eu acho.\r
+
+[325] 9ee77a0032
+{STRVAR_1 3, 0, 0}:\nNa dieta, eu acho.\r
+
+[326] d9f53ce8ac
+{STRVAR_1 3, 0, 0}:\nNo namoro, talvez?\r
+
+[327] 36529b33ef
+{STRVAR_1 3, 0, 0}:\nNo treino, eu acho.\r
+
+[328] 0a3b226766
+{STRVAR_1 3, 0, 0}:\nQualquer esporte em equipe!\r
+
+[329] 381c2dcfdb
+{STRVAR_1 3, 0, 0}:\nCorrida, com certeza!\r
+
+[330] 494e9b8b26
+{STRVAR_1 3, 0, 0}:\nNatação, com certeza!\r
+
+[331] c316f60d70
+{STRVAR_1 3, 0, 0}:\nDança, com certeza!\r
+
+[332] 3f27abf7df
+{STRVAR_1 3, 0, 0}:\nSeria atleta profissional.\r
+
+[333] d01880ae5b
+{STRVAR_1 3, 0, 0}:\nSeria inventar coisas.\r
+
+[334] 100b40f1ed
+{STRVAR_1 3, 0, 0}:\nSeria fazer música.\r
+
+[335] d250ab2b2f
+{STRVAR_1 3, 0, 0}:\nSeria humorista.\r
+
+[336] 037752aa41
+{STRVAR_1 3, 0, 0}:\nÉ um lugar muito prático.\r
+
+[337] 8a24fcd4fb
+{STRVAR_1 3, 0, 0}:\nHá muita natureza aqui.\r
+
+[338] 1f4c82aefa
+{STRVAR_1 3, 0, 0}:\nAqui é bem tranquilo.\r
+
+[339] 74d29e7a22
+{STRVAR_1 3, 0, 0}:\nAqui há coisas e eventos raros.\r
+
+[340] 1769ce8b2c
+{STRVAR_1 3, 0, 0}:\nAqui faz calor.\r
+
+[341] 53b025bca3
+{STRVAR_1 3, 0, 0}:\nAqui é morno.\r
+
+[342] 1da0e5b968
+{STRVAR_1 3, 0, 0}:\nAqui faz frio.\r
+
+[343] 1bfd4853ef
+{STRVAR_1 3, 0, 0}:\nAqui é fresco.\r
+
+[344] e40dd505bd
+{STRVAR_1 3, 0, 0}:\nDá para ouvir vozes.\r
+
+[345] 0e7be1d6ca
+{STRVAR_1 3, 0, 0}:\nDá para ouvir música.\r
+
+[346] 58baac918e
+{STRVAR_1 3, 0, 0}:\nDá para ouvir uma TV.\r
+
+[347] 1f4c82aefa
+{STRVAR_1 3, 0, 0}:\nAqui é bem tranquilo.\r
+
+[348] 66a4fbc9c6
+{STRVAR_1 3, 0, 0}:\nHum… Sinto cheiro de comida.\r
+
+[349] 8d979918b2
+{STRVAR_1 3, 0, 0}:\nHum… Sinto cheiro de gente.\r
+
+[350] ff126aebfe
+{STRVAR_1 3, 0, 0}:\nHum… O cheiro da estação.\r
+
+[351] 4fb4042e22
+{STRVAR_1 3, 0, 0}:\nEca… Há um cheiro ruim.\r
+
+[352] d73806e88b
+{STRVAR_1 3, 0, 0}:\nBrinquedos novos, eu diria.\r
+
+[353] 2d5e18f930
+{STRVAR_1 3, 0, 0}:\nRoupas da moda, eu diria.\r
+
+[354] 36ec7a4ea0
+{STRVAR_1 3, 0, 0}:\nO tempo de amanhã, eu diria.\r
+
+[355] 5baf49b22a
+{STRVAR_1 3, 0, 0}:\nNovos artistas pop, eu diria.\r
+
+[356] ba90c02898
+{STRVAR_1 3, 0, 0}:\nHum… É difícil dizer… Desculpa, não\fsei responder.\r
+
+[357] d251b312a0
+{STRVAR_1 3, 0, 0}:\nAh, a sua cor favorita é vermelho.\r
+
+[358] 058363ac49
+{STRVAR_1 3, 0, 0}:\nAh, a sua cor favorita é azul.\r
+
+[359] c70d491005
+{STRVAR_1 3, 0, 0}:\nAh, a sua cor favorita é amarelo.\r
+
+[360] b7a4b946fd
+{STRVAR_1 3, 0, 0}:\nAh, a sua cor favorita é verde.\r
+
+[361] d5cb60fe0e
+{STRVAR_1 3, 0, 0}:\nEntão você gosta dos Pokémon durões.\r
+
+[362] aa48342098
+{STRVAR_1 3, 0, 0}:\nEntão você gosta dos Pokémon fofos.\r
+
+[363] f4551e9375
+{STRVAR_1 3, 0, 0}:\nEntão você gosta dos Pokémon bonitos.\r
+
+[364] c586c8c57f
+{STRVAR_1 3, 0, 0}:\nEntão você gosta dos Pokémon\fesquisitos.\r
+
+[365] 73798ddce3
+{STRVAR_1 3, 0, 0}:\nAh, aí está fazendo sol.\r
+
+[366] 89cc6faaf7
+{STRVAR_1 3, 0, 0}:\nAh, aí está nublado.\r
+
+[367] 0f48487d1a
+{STRVAR_1 3, 0, 0}:\nAh, aí está chovendo.\r
+
+[368] 9ac8a4b397
+{STRVAR_1 3, 0, 0}:\nAh, aí está caindo granizo!\r
+
+[369] 9aa6121ff8
+{STRVAR_1 3, 0, 0}:\nAh, você estava dormindo.\r
+
+[370] 1da28132c4
+{STRVAR_1 3, 0, 0}:\nAh, você tinha saído.\r
+
+[371] a8327ce524
+{STRVAR_1 3, 0, 0}:\nAh, você estava trabalhando.\r
+
+[372] 015a49fc50
+{STRVAR_1 3, 0, 0}:\nAh, você estava comendo.\r
+
+[373] 939c573861
+{STRVAR_1 3, 0, 0}:\nAh, nada planejado.\r
+
+[374] 238de84bcb
+{STRVAR_1 3, 0, 0}:\nAh, o seu dia vai ser cheio.\r
+
+[375] 2e51198baa
+{STRVAR_1 3, 0, 0}:\nAh, amanhã é feriado para você.\r
+
+[376] 7a4e8ce5c2
+{STRVAR_1 3, 0, 0}:\nAh, é? Não pode me contar?\r
+
+[377] 3b7c7e32eb
+{STRVAR_1 3, 0, 0}:\nUm lugar quente…\r
+
+[378] 5e6aea1ebc
+{STRVAR_1 3, 0, 0}:\nUm lugar frio…\r
+
+[379] 7d16cc33c4
+{STRVAR_1 3, 0, 0}:\nUm lugar com muita gente…\r
+
+[380] 9884582b65
+{STRVAR_1 3, 0, 0}:\nUm lugar sem ninguém…\r
+
+[381] 94e9004bc5
+{STRVAR_1 3, 0, 0}:\nVocê se parece com o seu irmão\fmais velho?\r
+
+[382] a9ee075d39
+{STRVAR_1 3, 0, 0}:\nVocê se parece com a sua irmã\fmais velha?\r
+
+[383] e0e096528f
+{STRVAR_1 3, 0, 0}:\nVocê se parece com o seu tio?\r
+
+[384] 525846617b
+{STRVAR_1 3, 0, 0}:\nVocê se parece com a sua tia?\r
+
+[385] a9c3663edf
+{STRVAR_1 3, 0, 0}:\nTempo, é? Entendi…\r
+
+[386] 76dff23fe9
+{STRVAR_1 3, 0, 0}:\nDinheiro, é? Entendi…\r
+
+[387] 562d4fae05
+{STRVAR_1 3, 0, 0}:\nAmigos, é? Entendi…\r
+
+[388] b92fc52a17
+{STRVAR_1 3, 0, 0}:\nJantar, é? Entendi…\r
+
+[389] 906d569059
+{STRVAR_1 3, 0, 0}:\nEntão a escola é difícil para você…\r
+
+[390] 2fd8432f8b
+{STRVAR_1 3, 0, 0}:\nEntão os esportes são difíceis\fpara você…\r
+
+[391] 8d22d38b6c
+{STRVAR_1 3, 0, 0}:\nEntão acordar cedo é difícil para você…\r
+
+[392] 15e43d1abc
+{STRVAR_1 3, 0, 0}:\nEntão limpar a casa é difícil para você…\r
+
+[393] bf60817441
+{STRVAR_1 3, 0, 0}:\nAh, você gosta de se divertir\fno parque.\r
+
+[394] fa23e5e831
+{STRVAR_1 3, 0, 0}:\nUma loja de departamentos? Você deve\fgostar de compras.\r
+
+[395] c3045ecb5c
+{STRVAR_1 3, 0, 0}:\nUm parque de diversões! Claro!\r
+
+[396] cfb907983d
+{STRVAR_1 3, 0, 0}:\nUm teatro parece divertido!\r
+
+[397] a3564a0752
+{STRVAR_1 3, 0, 0}:\nAh, você manda bem na Gula do SWALOT!\r
+
+[398] 625186e9ec
+{STRVAR_1 3, 0, 0}:\nAh, você manda bem na Bola do MIME JR.!\r
+
+[399] a0226f35b4
+{STRVAR_1 3, 0, 0}:\nAh, você manda bem no Estouro\fWOBBUFFET!\r
+
+[400] 7d4b1e3314
+{STRVAR_1 3, 0, 0}:\nAh. Você nunca jogou nenhum.\r
+
+[401] 0ee684d339
+{STRVAR_1 3, 0, 0}:\nTV e música! Entendi.\r
+
+[402] 4cbb2617ea
+{STRVAR_1 3, 0, 0}:\nJogos e computador! Entendi.\r
+
+[403] 138627711e
+{STRVAR_1 3, 0, 0}:\nEscola e esportes! Entendi.\r
+
+[404] 4b8f3daff8
+{STRVAR_1 3, 0, 0}:\nModa e namoro! Entendi.\r
+
+[405] 346b7701d3
+{STRVAR_1 3, 0, 0}:\nAh, então você gosta de se exercitar.\fQue bom.\r
+
+[406] 4caaf8b634
+{STRVAR_1 3, 0, 0}:\nAh, então você pensa bem. Que legal.\r
+
+[407] e316b854bd
+{STRVAR_1 3, 0, 0}:\nVocê sabe chamar a atenção?\fTodo mundo deve notar você.\r
+
+[408] 9745216034
+{STRVAR_1 3, 0, 0}:\nVocê faz amigos com facilidade?\fIsso é bom.\r
+
+[409] 1c091f014e
+{STRVAR_1 3, 0, 0}:\nVocê não larga os livros!\r
+
+[410] 2601218823
+{STRVAR_1 3, 0, 0}:\nVocê não larga a música!\r
+
+[411] 82582e375f
+{STRVAR_1 3, 0, 0}:\nVocê não vive sem computador!\r
+
+[412] 6990c37f1a
+{STRVAR_1 3, 0, 0}:\nVocê não abre mão de dormir tarde!\r
+
+[413] df21e198c6
+{STRVAR_1 3, 0, 0}:\nAh, então a sua paixão é a moda.\r
+
+[414] b37233fa55
+{STRVAR_1 3, 0, 0}:\nAh, então a sua paixão é a decoração.\r
+
+[415] 8c31f66aed
+{STRVAR_1 3, 0, 0}:\nAh, então a sua paixão é a\falta gastronomia.\r
+
+[416] 98ba20b81f
+{STRVAR_1 3, 0, 0}:\nAh, então a sua paixão é a vida.\r
+
+[417] c74d0685a7
+{STRVAR_1 3, 0, 0}:\nVocê vai jogar um Jogo da\fPraça. Divirta-se!\r
+
+[418] 58dc0840db
+{STRVAR_1 3, 0, 0}:\nVocê vai brincar com o Carimbo de\fPegadas. Que legal.\r
+
+[419] eab09fbaf1
+{STRVAR_1 3, 0, 0}:\nPerfis dos Visitantes? Lá dá para ver\fde onde as pessoas são.\r
+
+[420] b50fee987f
+{STRVAR_1 3, 0, 0}:\nVocê vai ver as Notícias da Praça? Elas\fdizem muita coisa.\r
+
+[421] 466026404c
+{STRVAR_1 3, 0, 0}:\nAh, então dá para ver a casa de alguém.\r
+
+[422] 8e98eb911d
+{STRVAR_1 3, 0, 0}:\nAh, então há lojas perto de você.\r
+
+[423] b1a00248af
+{STRVAR_1 3, 0, 0}:\nVocê mora perto de uma fábrica\fgrande? Uau.\r
+
+[424] e4eda44a7a
+{STRVAR_1 3, 0, 0}:\nAh, então você está no meio\fda natureza.\r
+
+[425] d08d6097b6
+{STRVAR_1 3, 0, 0}:\nAh, então você pratica esportes com\fos amigos.\r
+
+[426] 5ddc988dda
+{STRVAR_1 3, 0, 0}:\nLegal. Você joga com os amigos.\r
+
+[427] 74a4f26b44
+{STRVAR_1 3, 0, 0}:\nAh, então você conversa com os amigos.\r
+
+[428] 3dd06823fe
+{STRVAR_1 3, 0, 0}:\nAh, então você se diverte fazendo\fcompras com os amigos.\r
+
+[429] a40c241ffc
+{STRVAR_1 3, 0, 0}:\nA sua família é importante para você…\r
+
+[430] 10d5d6a30d
+{STRVAR_1 3, 0, 0}:\nOs seus amigos são importantes\fpara você…\r
+
+[431] 1987899957
+{STRVAR_1 3, 0, 0}:\nVocê, é? É natural.\r
+
+[432] 87c9855ed6
+{STRVAR_1 3, 0, 0}:\nUm segredo? Que intrigante.\r
+
+[433] e1245cf778
+{STRVAR_1 3, 0, 0}:\nEntão as pessoas acham o seu\fjeito alegre.\r
+
+[434] 0d8f4ee17a
+{STRVAR_1 3, 0, 0}:\nEntão as pessoas acham o seu\fjeito engraçado.\r
+
+[435] 014479f2b9
+{STRVAR_1 3, 0, 0}:\nEntão as pessoas acham o seu\fjeito gentil.\r
+
+[436] 82cb334fdb
+{STRVAR_1 3, 0, 0}:\nEntão as pessoas acham o seu\fjeito misterioso.\r
+
+[437] 431911b14a
+{STRVAR_1 3, 0, 0}:\nVocê fica feliz quando está brincando.\fFaz sentido.\r
+
+[438] f703af39f7
+{STRVAR_1 3, 0, 0}:\nVocê fica feliz quando se esforça.\fQuanta garra!\r
+
+[439] 53b1d3a40c
+{STRVAR_1 3, 0, 0}:\nVocê fica feliz quando está dormindo.\fQue bom.\r
+
+[440] 0dffa19725
+{STRVAR_1 3, 0, 0}:\nVocê fica feliz quando está comendo.\fQue bom.\r
+
+[441] f033bab36a
+{STRVAR_1 3, 0, 0}:\nA mesada preocupa você? Puxa.\r
+
+[442] 2197c4e73f
+{STRVAR_1 3, 0, 0}:\nA escola preocupa você? Puxa.\r
+
+[443] b85954f32f
+{STRVAR_1 3, 0, 0}:\nA forma física preocupa você? Puxa.\r
+
+[444] d22f12b779
+{STRVAR_1 3, 0, 0}:\nOs seus amigos preocupam você? Puxa.\r
+
+[445] 1aa3e4322d
+{STRVAR_1 3, 0, 0}:\nVocê está estudando bastante?\fMuito bem!\r
+
+[446] fa91a8e028
+{STRVAR_1 3, 0, 0}:\nVocê está se esforçando na dieta?\fCuide-se bem.\r
+
+[447] ffbd5776e6
+{STRVAR_1 3, 0, 0}:\nOoh, você está se esforçando no\fnamoro? Deve ser bom!\r
+
+[448] 5e47007489
+{STRVAR_1 3, 0, 0}:\nVocê está se esforçando no treino?\fBoa sorte!\r
+
+[449] 7181783c78
+{STRVAR_1 3, 0, 0}:\nEntão você manda bem em todo esporte\fde equipe. Saquei.\r
+
+[450] 0470f4ae29
+{STRVAR_1 3, 0, 0}:\nVocê corre bem. Saquei.\r
+
+[451] 52d9661b27
+{STRVAR_1 3, 0, 0}:\nVocê nada bem. Saquei.\r
+
+[452] 942a896941
+{STRVAR_1 3, 0, 0}:\nVocê dança bem. Saquei.\r
+
+[453] 1751070346
+{STRVAR_1 3, 0, 0}:\nVocê quer ser atleta profissional.\r
+
+[454] f3c8a2b9f8
+{STRVAR_1 3, 0, 0}:\nVocê quer inventar coisas.\r
+
+[455] da9eaab03b
+{STRVAR_1 3, 0, 0}:\nVocê quer fazer música.\r
+
+[456] e55ea0d6c9
+{STRVAR_1 3, 0, 0}:\nVocê quer ser humorista.\r
+
+[457] 209cc6fd54
+{STRVAR_1 3, 0, 0}:\nUm lugar muito prático? Deve ser legal.\r
+
+[458] d9d9d02ca4
+{STRVAR_1 3, 0, 0}:\nUm lugar com muita natureza?\fDeve ser legal.\r
+
+[459] 33e834be95
+{STRVAR_1 3, 0, 0}:\nUm lugar bem tranquilo? Deve ser bom.\r
+
+[460] 33b2a48e78
+{STRVAR_1 3, 0, 0}:\nUm lugar com coisas e eventos raros?\fDeve ser legal.\r
+
+[461] d787ab319d
+{STRVAR_1 3, 0, 0}:\nEntendi. Aí faz calor.\r
+
+[462] a3fbc9e753
+{STRVAR_1 3, 0, 0}:\nEntendi. Aí é morno.\r
+
+[463] f0775cd258
+{STRVAR_1 3, 0, 0}:\nEntendi. Aí faz frio.\r
+
+[464] 275ab3db58
+{STRVAR_1 3, 0, 0}:\nEntendi. Aí é fresco.\r
+
+[465] dfd2772930
+{STRVAR_1 3, 0, 0}:\nAh, então há outras pessoas aí.\r
+
+[466] 488337de18
+{STRVAR_1 3, 0, 0}:\nAh, dá para ouvir música.\r
+
+[467] 9cb08e4960
+{STRVAR_1 3, 0, 0}:\nAh, então há uma TV por perto.\r
+
+[468] 145dfb8939
+{STRVAR_1 3, 0, 0}:\nAh, então não dá para ouvir\fmuita coisa.\r
+
+[469] d8216bb86f
+{STRVAR_1 3, 0, 0}:\nAh, cheiro de comida no fogo?\fQue delícia!\r
+
+[470] 0d8def91b5
+{STRVAR_1 3, 0, 0}:\nAh, cheiro de outras pessoas? Certo.\r
+
+[471] bc547a4c03
+{STRVAR_1 3, 0, 0}:\nAh, você sente o cheiro da estação?\fQue legal.\r
+
+[472] 84bc58939a
+{STRVAR_1 3, 0, 0}:\nTem coisa fedendo aí? Eca.\r
+
+[473] cff23c2f32
+{STRVAR_1 3, 0, 0}:\nBrinquedos novos são o que mais\finteressa a você? Interessante.\r
+
+[474] 74afe23b0f
+{STRVAR_1 3, 0, 0}:\nRoupas da moda são o que mais interessa\fa você? Interessante.\r
+
+[475] 26e1cd5eaf
+{STRVAR_1 3, 0, 0}:\nO que mais importa para você é o tempo\fde amanhã? Certo.\r
+
+[476] 1f4ae84322
+{STRVAR_1 3, 0, 0}:\nNovos artistas pop são o que mais\finteressa a você? Legal.\r
+
+[477] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[478] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[479] b9c8910146
+{STRVAR_1 3, 0, 0}:\nE do seu lado?\r
+
+[480] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[481] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[482] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[483] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[484] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[485] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[486] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[487] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[488] 3c6ce1e7f1
+{STRVAR_1 3, 0, 0}:\nE aí do seu lado?\r
+
+[489] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[490] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[491] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[492] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[493] 3c6ce1e7f1
+{STRVAR_1 3, 0, 0}:\nE aí do seu lado?\r
+
+[494] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[495] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[496] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[497] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[498] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[499] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[500] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[501] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[502] 5b51c7defb
+{STRVAR_1 3, 0, 0}:\nE por aí?\r
+
+[503] 5b51c7defb
+{STRVAR_1 3, 0, 0}:\nE por aí?\r
+
+[504] 5b51c7defb
+{STRVAR_1 3, 0, 0}:\nE por aí?\r
+
+[505] 5b51c7defb
+{STRVAR_1 3, 0, 0}:\nE por aí?\r
+
+[506] 140a2ddff5
+{STRVAR_1 3, 0, 0}:\nE você?\r
+
+[507] e3de8d6066
+{STRVAR_1 3, 0, 0}:\nOh! Você também tem isto:\f{STRVAR_3 0, 1, 0}!\rQue legal!\r
+
+[508] 5a9c27c923
+{STRVAR_1 3, 0, 0}:\nO seu Brinquedo é {STRVAR_3 2, 1, 0}?\rO meu é {STRVAR_3 2, 2, 0}.\nQuer que eu divida com você?\r
+
+[509] 9d40d40688
+{STRVAR_1 3, 0, 0}:\nAqui está! Divirta-se!\r
+
+[510] c2f786bb71
+Você recebeu {STRVAR_3 2, 1, 0} de {STRVAR_1 3, 0, 0}!\r
+
+[511] 5377d9ac7d
+{STRVAR_1 3, 0, 0}:\nVocê tem isto:\f{STRVAR_3 0, 1, 0}?\fDeve ser legal!\r
+
+[512] 8501410d04
+{STRVAR_1 3, 0, 0}:\n…Você divide comigo?\f{STRVAR_3 0, 1, 0}\r
+
+[513] 222201332d
+Você dividiu {STRVAR_3 2, 1, 0} com {STRVAR_1 3, 0, 0}.\r
+
+[514] e8bcdce4a4
+{STRVAR_1 3, 0, 0}:\nValeu! Vou cuidar bem dele!\r
+
+[515] 37898993cf largura=60
+BRINQUEDOS
+
+[516] 26bc51b8c2 largura=24
+CHAT
+
+[517] 1507c40f04 largura=36
+VOLTAR
+
+[518] f030bbbd32 largura=30
+PEDIR
+
+[519] 2d15632185 largura=72
+Cor favorita?
+
+[520] 1800495238 largura=137
+Tipo favorito de Pokémon?
+
+[521] acc541281e largura=83
+E o tempo hoje?
+
+[522] dea7cd2bb3 largura=119
+O que estava fazendo?
+
+[523] b611f36fa2 largura=108
+Planos para amanhã?
+
+[524] cc1800b3bf largura=107
+Aonde ir nas férias?
+
+[525] a6eaa9f640 largura=108
+Com quem se parece?
+
+[526] ab366b5ba1 largura=87
+O que mais quer?
+
+[527] 64267cf497 largura=79
+O que é difícil?
+
+[528] 11a0c7dbe3 largura=89
+Onde se diverte?
+
+[529] cafbdc98ac largura=118
+Melhor Jogo da Praça?
+
+[530] 1d5863ac35 largura=106
+O que está na moda?
+
+[531] 3b4aeea25e largura=96
+Em que manda bem?
+
+[532] f14b1436f3 largura=138
+O que não larga por nada?
+
+[533] 37b56a2466 largura=131
+Qual é a paixão secreta?
+
+[534] 7f02ff5c15 largura=120
+O que vai fazer agora?
+
+[535] 3e8bade05b largura=128
+O que há perto de casa?
+
+[536] 6acd6a166b largura=130
+O que faz com os amigos?
+
+[537] be94b8fa69 largura=101
+Quem é importante?
+
+[538] 73bd1ee2f8 largura=116
+Como descrevem você?
+
+[539] 58c235a1f0 largura=120
+Quando se sente feliz?
+
+[540] d52292b37e largura=114
+O que preocupa você?
+
+[541] c24bfdef29 largura=147
+No que está se esforçando?
+
+[542] e3c458967a largura=148
+Em que esportes manda bem?
+
+[543] 700e519510 largura=114
+Trabalho dos sonhos?
+
+[544] 5b66f4109a largura=127
+O que há de especial aí?
+
+[545] 06d9e3d427 largura=82
+Quente ou frio?
+
+[546] 15c4838608 largura=109
+O que dá para ouvir?
+
+[547] 4fa6f8b8c8 largura=95
+Que cheiro sente?
+
+[548] fe1c1678eb largura=114
+O que mais interessa?
+
+[549] 3440e8304c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOlá! Prazer em conhecer você.\r
+
+[550] 54c50ad1d4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOi, {STRVAR_1 3, 1, 0}! Que bom ver você\fde novo!\r
+
+[551] 62843c41c4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAté a próxima!\r
+
+[552] 26005af772
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOutra coisa…\r
+
+[553] e39db6270e
+Desculpa! Surgiu uma coisa! Agora não\nposso conversar!\r
+
+[554] 1e72f30ee1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSim? O que foi?\r
+
+[555] 30dda75176
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOi, você tem um minutinho?\r
+
+[556] a4dbebec39
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… É difícil dizer… Desculpa, não\fsei responder.\r
+
+[557] 864b41339a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNão se preocupe. Se não quiser, não\fprecisa responder.\r
+
+[558] f7e2576523
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntendi…\r
+
+[559] 669b31971d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nIgualzinho a mim! Que legal!\r
+
+[560] e98eb6e2b2
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nValeu por responder!\r
+
+[561] 2c97e430a3
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nContinuando…\r
+
+[562] 31f40f801b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQuer falar de mais alguma coisa?\r
+
+[563] 327e0346ef
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQual é a sua cor favorita?\r
+
+[564] 895aa3b233
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDe que tipo de Pokémon você gosta?\r
+
+[565] d17bc1b55e
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nComo está o tempo hoje?\r
+
+[566] dfd90f0b2f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que você estava fazendo antes?\r
+
+[567] 406b2359c7
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê tem planos para amanhã?\r
+
+[568] 309e926f3f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAonde você queria ir nas férias?\r
+
+[569] 220ca9f103
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nCom quem você se parece?\r
+
+[570] 8baafe19f5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que você mais quer agora?\r
+
+[571] c8ebea3729
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que é difícil para você?\r
+
+[572] c8d2869767
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAonde você iria para se divertir?\r
+
+[573] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[574] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[575] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[576] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[577] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[578] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[579] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[580] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[581] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[582] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[583] 6c12904ace
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria vermelho.\r
+
+[584] 1db1b89958
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria azul.\r
+
+[585] 6a2cbfcc9d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria amarelo.\r
+
+[586] 7b43efc71b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria verde.\r
+
+[587] 836f78400b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nGosto dos Pokémon durões.\r
+
+[588] 3e6c9228ba
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nGosto dos Pokémon fofos.\r
+
+[589] df5b320992
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nGosto dos Pokémon bonitos.\r
+
+[590] 6342a689ab
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nGosto dos Pokémon esquisitos.\r
+
+[591] 527cb98759
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui está fazendo sol.\r
+
+[592] ede0f6eaf6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui está nublado.\r
+
+[593] 6a4a19bcf0
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui está chovendo.\r
+
+[594] b658d35b8c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui está caindo granizo.\r
+
+[595] f17b1e6b13
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHã… Dormindo, eu acho.\r
+
+[596] 483099b228
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHã… Acho que eu saí.\r
+
+[597] 1872c554b0
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHã… Acho que eu estava trabalhando.\r
+
+[598] 05498a6cac
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHã… Acho que eu estava comendo.\r
+
+[599] b0640da7ae
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNão tenho planos para amanhã.\r
+
+[600] 55280e21c6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAmanhã o meu dia vai ser cheio.\r
+
+[601] 5ffca23c46
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAmanhã é feriado.\r
+
+[602] d569854680
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nÉ segredo.\r
+
+[603] 42b9111dfb
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu queria ir a um lugar quente.\r
+
+[604] 44fb7e0c1a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu queria ir a um lugar frio.\r
+
+[605] 8efaaab4a8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu queria ir aonde há muita gente.\r
+
+[606] 530f6ba931
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu queria ir aonde não há ninguém.\r
+
+[607] 2505604064
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAcho que com o meu irmão mais velho.\r
+
+[608] c62f5d551a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAcho que com a minha irmã mais velha.\r
+
+[609] 0c0930dd35
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAcho que com o meu tio.\r
+
+[610] 4c29bcc038
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAcho que com a minha tia.\r
+
+[611] 249d511895
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é tempo.\r
+
+[612] 522913a516
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é dinheiro.\r
+
+[613] 68ccdac2a5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que são os amigos.\r
+
+[614] 2a98b10551
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é o jantar.\r
+
+[615] 41863b3e4d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem… A escola, eu acho…\r
+
+[616] 51bde7053d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem… Os esportes, eu acho…\r
+
+[617] a087822848
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem… Acordar cedo, eu acho…\r
+
+[618] b46c7dba66
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem… Limpar a casa, eu acho…\r
+
+[619] f7fdd15e0f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu gostaria de ir a um parque.\r
+
+[620] 3f624fe799
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu gostaria de ir a uma loja\fde departamentos.\r
+
+[621] 1b725ddf43
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu gostaria de ir a um parque\fde diversões.\r
+
+[622] a9700e03c5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu gostaria de ir a um teatro.\r
+
+[623] 0e04127e87
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… É difícil dizer… Desculpa, não\fsei responder.\r
+
+[624] 9f8565b35f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, a sua cor favorita é vermelho.\r
+
+[625] 74ea6565c8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, a sua cor favorita é azul.\r
+
+[626] 477e05d068
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, a sua cor favorita é amarelo.\r
+
+[627] f7df0e3a95
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, a sua cor favorita é verde.\r
+
+[628] 0ae6e5ba2f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão você gosta dos Pokémon durões.\r
+
+[629] e1eba46588
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão você gosta dos Pokémon fofos.\r
+
+[630] 57a14f79f8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão você gosta dos Pokémon bonitos.\r
+
+[631] 526e41e6a3
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão você gosta dos Pokémon\fesquisitos.\r
+
+[632] 2d54906948
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, aí está fazendo sol.\r
+
+[633] 13af826336
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, aí está nublado.\r
+
+[634] ed98b97354
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, aí está chovendo.\r
+
+[635] cd49854454
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, aí está caindo granizo!\r
+
+[636] 56b80a904f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você estava dormindo.\r
+
+[637] 5b21a4e002
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você tinha saído.\r
+
+[638] ec3d3f4c55
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você estava trabalhando.\r
+
+[639] 03a9edd44a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você estava comendo.\r
+
+[640] c0ec411b0c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, nada planejado.\r
+
+[641] f53e2998a5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, o seu dia vai ser cheio.\r
+
+[642] fe1a440ee4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, amanhã é feriado para você.\r
+
+[643] b93e49d90d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, é? Não pode me contar?\r
+
+[644] 2be8028824
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar quente…\r
+
+[645] 9d83956dad
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar frio…\r
+
+[646] 3b69500e96
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar com muita gente…\r
+
+[647] 12aa1906c2
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar sem ninguém…\r
+
+[648] 5c348111eb
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê se parece com o seu irmão\fmais velho?\r
+
+[649] 4a2fc5e67b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê se parece com a sua irmã\fmais velha?\r
+
+[650] 3d182e3c1c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê se parece com o seu tio?\r
+
+[651] f46592ecc1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê se parece com a sua tia?\r
+
+[652] c28ef9a7d5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nTempo, é? Entendi…\r
+
+[653] 5841ce5200
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDinheiro, é? Entendi…\r
+
+[654] 606f4f4def
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAmigos, é? Entendi…\r
+
+[655] 7b4a1f2a08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nJantar, é? Entendi…\r
+
+[656] 979db61152
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão a escola é difícil para você…\r
+
+[657] a97085bc9e
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão os esportes são difíceis\fpara você…\r
+
+[658] 3b63d4804b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão acordar cedo é difícil para você…\r
+
+[659] 877e1eb80d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão limpar a casa é difícil para você…\r
+
+[660] 1b7082ae75
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você gosta de se divertir\fno parque.\r
+
+[661] b1dffaf942
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUma loja de departamentos? Você deve\fgostar de compras.\r
+
+[662] 4c823a9b9c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm parque de diversões! Claro!\r
+
+[663] 310bd29f6f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm teatro parece divertido!\r
+
+[664] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[665] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[666] 5b144bbf93
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE do seu lado?\r
+
+[667] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[668] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[669] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[670] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[671] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[672] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[673] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[674] c6831a0e73
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOh! Você também tem isto:\f{STRVAR_3 0, 1, 0}!\rQue legal!\r
+
+[675] 9230e95e8c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO seu Brinquedo é {STRVAR_3 2, 1, 0}?\rO meu é {STRVAR_3 2, 2, 0}.\nQuer que eu divida com você?\r
+
+[676] 3705baa1d8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui está! Divirta-se!\r
+
+[677] 583b32c3f4
+Você recebeu {STRVAR_3 2, 1, 0} de {COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}!\r
+
+[678] abeb22169b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê tem isto:\f{STRVAR_3 0, 1, 0}?\fDeve ser legal!\r
+
+[679] ef0572906b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\n…Você divide comigo?\f{STRVAR_3 0, 1, 0}\r
+
+[680] 8ac8ad0ef5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nValeu! Vou cuidar bem dele!\r
+
+[681] ee1f33ff1f
+{STRVAR_1 3, 0, 0}:\nOi, {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0}! Que bom ver você\fde novo!\r
+
+[682] 18c196c8c5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOi, {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0}! Que bom ver você\fde novo!\r
+
+[683] 52fd40e674
+{STRVAR_1 3, 0, 0}:\nO que foi? Está tudo bem?
+
+[684] 61e68bd61e
+{STRVAR_1 3, 0, 0}:\nHã… Espere só um segundo…
+
+[685] 8d995854db
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que foi? Está tudo bem?
+
+[686] 18ffe693ec
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHã… Espere só um segundo…
+
+[687] 8349b7899c
+{STRVAR_1 3, 0, 0}:\nVamos conversar!\r
+
+[688] c526f4ad65
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVamos conversar!\r
+
+[689] b6745074ff
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEm qual Jogo da Praça você manda bem?\r
+
+[690] 2f68e6c86f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que está na moda por aí?\r
+
+[691] 56aeef42f3
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEm que você manda bem?\r
+
+[692] 220cd95cbd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que você não larga por nada?\r
+
+[693] d84941e552
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQual é a sua paixão secreta?\r
+
+[694] 3b090e064c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que você vai fazer agora?\r
+
+[695] c9b8ffebd3
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que há perto da sua casa?\r
+
+[696] ad5d028724
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que você faz com os amigos?\r
+
+[697] a2d06c2e8f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQuem é importante para você?\r
+
+[698] 3c838a9154
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nComo as pessoas descrevem você?\r
+
+[699] 7516c31c6d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQuando você se sente feliz de verdade?\r
+
+[700] 8f8b1dc7e8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que preocupa você?\r
+
+[701] 73788756b1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNo que você está se esforçando?\r
+
+[702] 37f587d15a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEm que esportes você manda bem?\r
+
+[703] fc92d6caaf
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQual é o trabalho dos seus sonhos?\r
+
+[704] 7db2070438
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que há de especial onde você mora?\r
+
+[705] 79beb927dd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEstá quente ou frio aí?\r
+
+[706] 6c466b37ac
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQue sons você ouve por aí?\r
+
+[707] c78b8b2e29
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQue cheiro você sente por aí?\r
+
+[708] c1d3daefad
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que mais interessa a você?\r
+
+[709] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[710] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[711] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[712] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[713] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[714] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[715] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[716] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[717] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[718] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[719] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[720] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[721] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[722] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[723] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[724] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[725] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[726] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[727] 8523dffb33
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDeixa eu ver… Por aqui…\r
+
+[728] d988056116
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBem, no meu caso…\r
+
+[729] 25480ae15f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria Gula do SWALOT.\r
+
+[730] bf94682d81
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria Bola do MIME JR.\r
+
+[731] a4a19074fb
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria Estouro WOBBUFFET.\r
+
+[732] 548d088e97
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNunca joguei nenhum.\r
+
+[733] 2ccc028edc
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nTV e música, eu acho.\r
+
+[734] e9cf1c8de0
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nJogos e computador, eu acho.\r
+
+[735] 47f54e08fa
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEscola e esportes, eu acho.\r
+
+[736] 1bad628572
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nModa e namoro, eu acho.\r
+
+[737] 8a9d957ba7
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAtividade física, eu diria.\r
+
+[738] d03c23bd40
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUsar a cabeça, eu diria.\r
+
+[739] 190752749c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nMando muito bem em chamar a atenção.\r
+
+[740] fc99d50435
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nFazer amigos, eu diria.\r
+
+[741] 4d2772bb1b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria ler livros.\r
+
+[742] 61da1ecda6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria a música.\r
+
+[743] 33b0c819e8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria o computador.\r
+
+[744] 0e401713b9
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria dormir tarde.\r
+
+[745] 0aa24114d2
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nÉ a moda, claro!\r
+
+[746] ce7c0f4f00
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nÉ a decoração, claro!\r
+
+[747] 5856857856
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nÉ a alta gastronomia, claro!\r
+
+[748] 1515027fa7
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nÉ a vida, claro!\r
+
+[749] a4f6a83027
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm Jogo da Praça, eu acho.\r
+
+[750] 71e48b65dc
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nCarimbo de Pegadas, eu acho.\r
+
+[751] a95575f225
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nPerfis dos Visitantes, eu acho.\r
+
+[752] af232e049d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNotícias da Praça, eu acho.\r
+
+[753] db0408e930
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDá para ver a casa de alguém.\r
+
+[754] 4e9f6b479d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDá para ver várias lojas.\r
+
+[755] 549a5f420f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDá para ver uma fábrica grande.\r
+
+[756] 4a64f26e1c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHá muita natureza por aqui.\r
+
+[757] 8e87ddd3c5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Esportes, eu diria.\r
+
+[758] f1b834d417
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Jogos, eu diria.\r
+
+[759] 0a8267124a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Conversar, eu diria.\r
+
+[760] f82e91868c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Compras, eu diria.\r
+
+[761] ff8c8c3c9c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é a família.\r
+
+[762] 68ccdac2a5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que são os amigos.\r
+
+[763] b8d992eb22
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que sou eu, claro.\r
+
+[764] 33a3c0f95e
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é segredo.\r
+
+[765] 0bd3f9f552
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Meu jeito é alegre, talvez?\r
+
+[766] 52f04e8e70
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Meu jeito é engraçado, talvez?\r
+
+[767] e7530743a2
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Meu jeito é gentil, talvez?\r
+
+[768] ba6380a301
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Meu jeito é misterioso, talvez?\r
+
+[769] 3099a0917a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQuando estou brincando!\r
+
+[770] 0398540f74
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQuando estou me esforçando!\r
+
+[771] 1287c142ae
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQuando estou dormindo.\r
+
+[772] bad5af02b5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQuando estou comendo!\r
+
+[773] e2fb792feb
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é a mesada.\r
+
+[774] 28db77c9b4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é a escola.\r
+
+[775] 541668849b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que é a forma física.\r
+
+[776] 19f1bb64a1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEu diria que são os meus amigos.\r
+
+[777] e37420b8e3
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNa escola, eu acho.\r
+
+[778] 1fd0a95f53
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNa dieta, eu acho.\r
+
+[779] 4fb7379287
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNo namoro, talvez?\r
+
+[780] d9e8e847cd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNo treino, eu acho.\r
+
+[781] 70bb09f570
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nQualquer esporte em equipe!\r
+
+[782] 39fcef515e
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nCorrida, com certeza!\r
+
+[783] 12d9ad4b44
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNatação, com certeza!\r
+
+[784] b9e7f2f12a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDança, com certeza!\r
+
+[785] 38c55570f1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria atleta profissional.\r
+
+[786] e681930e67
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria inventar coisas.\r
+
+[787] 7fd032f48e
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria fazer música.\r
+
+[788] daf2f673d8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nSeria humorista.\r
+
+[789] 542a0bb9c2
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nÉ um lugar muito prático.\r
+
+[790] e8cd696bef
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHá muita natureza aqui.\r
+
+[791] 1826060518
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui é bem tranquilo.\r
+
+[792] 4283fbd9f5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui há coisas e eventos raros.\r
+
+[793] a49ab3c184
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui faz calor.\r
+
+[794] 69610084a1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui é morno.\r
+
+[795] 3a87db4c8b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui faz frio.\r
+
+[796] 1e0cb9e475
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui é fresco.\r
+
+[797] 43730af480
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDá para ouvir vozes.\r
+
+[798] b429de18fe
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDá para ouvir música.\r
+
+[799] 735833230c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nDá para ouvir uma TV.\r
+
+[800] 1826060518
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAqui é bem tranquilo.\r
+
+[801] 3a934565df
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Sinto cheiro de comida.\r
+
+[802] 58366e22d4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… Sinto cheiro de gente.\r
+
+[803] 5280a8969c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nHum… O cheiro da estação.\r
+
+[804] db9f9228ee
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEca… Há um cheiro ruim.\r
+
+[805] 1186be53e6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBrinquedos novos, eu diria.\r
+
+[806] 8f327655ca
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nRoupas da moda, eu diria.\r
+
+[807] 89ced275f4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO tempo de amanhã, eu diria.\r
+
+[808] 3f7739b489
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNovos artistas pop, eu diria.\r
+
+[809] 12a8e9c739
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você manda bem na Gula do SWALOT!\r
+
+[810] ccedd37232
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você manda bem na Bola do MIME JR.!\r
+
+[811] a0613d1322
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você manda bem no Estouro\fWOBBUFFET!\r
+
+[812] b061e69ca9
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh. Você nunca jogou nenhum.\r
+
+[813] c6b00fd0c1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nTV e música! Entendi.\r
+
+[814] 7606384880
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nJogos e computador! Entendi.\r
+
+[815] ebd4f23b1f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEscola e esportes! Entendi.\r
+
+[816] fc28bca1c5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nModa e namoro! Entendi.\r
+
+[817] 3fe5b3abf5
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então você gosta de se exercitar.\fQue bom.\r
+
+[818] 312f08d042
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então você pensa bem. Que legal.\r
+
+[819] 84eaa20b2c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê sabe chamar a atenção?\fTodo mundo deve notar você.\r
+
+[820] abe95e1e31
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê faz amigos com facilidade?\fIsso é bom.\r
+
+[821] 2e0c5b919a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê não larga os livros!\r
+
+[822] f01c7bacf1
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê não larga a música!\r
+
+[823] 244ca3d57a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê não vive sem computador!\r
+
+[824] e74d17fc1d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê não abre mão de dormir tarde!\r
+
+[825] c5964bdc9a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então a sua paixão é a moda.\r
+
+[826] 34b9bf1be7
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então a sua paixão é a decoração.\r
+
+[827] 9126082295
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então a sua paixão é a\falta gastronomia.\r
+
+[828] f74b40afe4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então a sua paixão é a vida.\r
+
+[829] 2dca434297
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê vai jogar um Jogo da\fPraça. Divirta-se!\r
+
+[830] 79c1ef8622
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê vai brincar com o Carimbo de\fPegadas. Que legal.\r
+
+[831] 81a2c30565
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nPerfis dos Visitantes? Lá dá para ver\fde onde as pessoas são.\r
+
+[832] e67e94b191
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê vai ver as Notícias da Praça? Elas\fdizem muita coisa.\r
+
+[833] 74e959a2c2
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então dá para ver a casa de alguém.\r
+
+[834] 219f6273e6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então há lojas perto de você.\r
+
+[835] d141fa99ab
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê mora perto de uma fábrica\fgrande? Uau.\r
+
+[836] f09ec13ef4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então você está no meio\fda natureza.\r
+
+[837] 2df08af6a9
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então você pratica esportes com\fos amigos.\r
+
+[838] 0c057e91b6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nLegal. Você joga com os amigos.\r
+
+[839] 9da14a97f4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então você conversa com os amigos.\r
+
+[840] b6a8d96dff
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então você se diverte fazendo\fcompras com os amigos.\r
+
+[841] 32293e35dc
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nA sua família é importante para você…\r
+
+[842] 176f0d915a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOs seus amigos são importantes\fpara você…\r
+
+[843] 17f2d85f8d
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê, é? É natural.\r
+
+[844] 3ff9a0ff3c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm segredo? Que intrigante.\r
+
+[845] 87bd3a803a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão as pessoas acham o seu\fjeito alegre.\r
+
+[846] aa4a9db98a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão as pessoas acham o seu\fjeito engraçado.\r
+
+[847] cad9e8cb38
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão as pessoas acham o seu\fjeito gentil.\r
+
+[848] 20a4d3c946
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão as pessoas acham o seu\fjeito misterioso.\r
+
+[849] 5f4976f6fd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê fica feliz quando está brincando.\fFaz sentido.\r
+
+[850] f32c043916
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê fica feliz quando se esforça.\fQuanta garra!\r
+
+[851] bc7d141251
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê fica feliz quando está dormindo.\fQue bom.\r
+
+[852] 3aa9c5c8e3
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê fica feliz quando está comendo.\fQue bom.\r
+
+[853] b1c6c787e7
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nA mesada preocupa você? Puxa.\r
+
+[854] 981bde440b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nA escola preocupa você? Puxa.\r
+
+[855] 6e9dd77868
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nA forma física preocupa você? Puxa.\r
+
+[856] ee37a23cbf
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOs seus amigos preocupam você? Puxa.\r
+
+[857] f228ae6c48
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê está estudando bastante?\fMuito bem!\r
+
+[858] db3aad5b6a
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê está se esforçando na dieta?\fCuide-se bem.\r
+
+[859] f35b2eae05
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nOoh, você está se esforçando no\fnamoro? Deve ser bom!\r
+
+[860] 7e2b112221
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê está se esforçando no treino?\fBoa sorte!\r
+
+[861] c3927d4ec6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntão você manda bem em todo esporte\fde equipe. Saquei.\r
+
+[862] 17dc35a2b0
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê corre bem. Saquei.\r
+
+[863] 1c1a686834
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê nada bem. Saquei.\r
+
+[864] 3d0139eef2
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê dança bem. Saquei.\r
+
+[865] 7d5a44fd7b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê quer ser atleta profissional.\r
+
+[866] a5fdbf8c7e
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê quer inventar coisas.\r
+
+[867] d35c58aa11
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê quer fazer música.\r
+
+[868] cee41fa548
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nVocê quer ser humorista.\r
+
+[869] a3be5b3594
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar muito prático? Deve ser legal.\r
+
+[870] fe85ac0d97
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar com muita natureza?\fDeve ser legal.\r
+
+[871] 7df435e6af
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar bem tranquilo? Deve ser bom.\r
+
+[872] af1ca5aaa8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nUm lugar com coisas e eventos raros?\fDeve ser legal.\r
+
+[873] da4848a142
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntendi. Aí faz calor.\r
+
+[874] 4dae68e301
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntendi. Aí é morno.\r
+
+[875] 120fde285b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntendi. Aí faz frio.\r
+
+[876] 3274966ff9
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nEntendi. Aí é fresco.\r
+
+[877] 52d8bf5af9
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então há outras pessoas aí.\r
+
+[878] 5f2e96590f
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, dá para ouvir música.\r
+
+[879] e946288f6c
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então há uma TV por perto.\r
+
+[880] e9a0287e6b
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, então não dá para ouvir\fmuita coisa.\r
+
+[881] 3d4626a2e3
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, cheiro de comida no fogo?\fQue delícia!\r
+
+[882] 29754b1cb6
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, cheiro de outras pessoas? Certo.\r
+
+[883] 643ee07565
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nAh, você sente o cheiro da estação?\fQue legal.\r
+
+[884] 1d66070cd4
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nTem coisa fedendo aí? Eca.\r
+
+[885] 40d8847bd8
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nBrinquedos novos são o que mais\finteressa a você? Interessante.\r
+
+[886] e0590ccd20
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nRoupas da moda são o que mais interessa\fa você? Interessante.\r
+
+[887] e0d0753666
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nO que mais importa para você é o tempo\fde amanhã? Certo.\r
+
+[888] eceac4ef47
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nNovos artistas pop são o que mais\finteressa a você? Legal.\r
+
+[889] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[890] f2e4b9dad7
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE aí do seu lado?\r
+
+[891] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[892] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[893] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[894] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[895] f2e4b9dad7
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE aí do seu lado?\r
+
+[896] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[897] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[898] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[899] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[900] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[901] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[902] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[903] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[904] 4ddc33dabd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE por aí?\r
+
+[905] 4ddc33dabd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE por aí?\r
+
+[906] 4ddc33dabd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE por aí?\r
+
+[907] 4ddc33dabd
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE por aí?\r
+
+[908] bc23961d08
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}:\nE você?\r
+
+[909] cdc8296f20
+Você dividiu {STRVAR_3 2, 1, 0} com {COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}.\r

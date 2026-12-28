@@ -1,0 +1,19 @@
+# Geonet, o globo do Terminal Global.
+#! nomes dialogo
+[0] Boas-vindas à Geonet, o globo de alta tecnologia!|
+[1] ~123:O que você quer fazer?
+[2] Aqui você pode registrar o lugar onde mora.|Essa informação pode ser passada a amigos e desconhecidos pela comunicação sem fio do DS ou pela Nintendo WFC.|Quer registrar a região onde você mora?
+[3] Escolha o país onde você mora.
+[4] Escolha a região onde você mora.
+[5] Depois de registrar, não dá para mudar o lugar.|Registrar este lugar como o de onde você mora?
+[6] ~1:{V36, 0, 0}
+[7] ~1:{V37, 0, 0}
+[8] ~18:SIM
+[9] ~18:NÃO
+[10] ~52:VER LISTA
+[11] ~54:REGISTRAR
+[12] ~24:SAIR
+[13] ~18:{ALN_CENTER}VER
+[14] ~150:O lugar que você registrou://{V36, 0, 0}//{V37, 1, 0}
+[15] Para ver um lugar registrado, ponha o cursor nele e aperte o Botão X.
+[16] ~24:{ALN_CENTER}SAIR

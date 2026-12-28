@@ -1,0 +1,8 @@
+# Animação da troca de Pokémon.
+#! nomes dialogo
+[0] {V0, 0, 0} vai ser enviado para {V3, 2, 0}.
+[1] ~105:Tchau, {V0, 0, 0}!
+[2] {V3, 2, 0} enviou//{V0, 1, 0}.
+[3] ~135:Cuide bem de {V0, 1, 0}!
+[4] ~160:{V0, 0, 0} vai ser oferecido.
+[5] ~132:{V0, 1, 0} foi retirado.

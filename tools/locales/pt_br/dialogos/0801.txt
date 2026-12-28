@@ -1,0 +1,8 @@
+# Perfis dos Visitantes, o globo da Praça Wi-Fi.
+#! nomes dialogo
+[0] Aperte o Botão X sobre um ponto para ver o lugar do jogador.
+[1] ~24:SAIR
+[2] ~30:LUGAR
+[3] ~1:{V36, 0, 0}
+[4] ~1:{V37, 0, 0}
+[5] ~85:Sair dos Perfis?

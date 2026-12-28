@@ -1,0 +1,53 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] dc11f214cb largura=102
+Baden-Wurttemberg
+
+[2] 6de66759a5 largura=36
+Bayern
+
+[3] 062b06ba8e largura=31
+Berlin
+
+[4] a1d94ce0a4 largura=66
+Brandenburg
+
+[5] 20b942da0b largura=36
+Bremen
+
+[6] 15527766ef largura=42
+Hamburg
+
+[7] 21a117b31a largura=36
+Hessen
+
+[8] d975e68147 largura=130
+Mecklenburg-Vorpommern
+
+[9] d7608f5a2c largura=75
+Niedersachsen
+
+[10] e8f6d13210 largura=108
+Nordrhein-Westfalen
+
+[11] 4ed90bc5ac largura=82
+Rheinland-Pfalz
+
+[12] af09d59208 largura=46
+Saarland
+
+[13] 8c9f73565f largura=42
+Sachsen
+
+[14] e81bfba601 largura=82
+Sachsen-Anhalt
+
+[15] 76916e3bbb largura=98
+Schleswig-Holstein
+
+[16] a4bef621a5 largura=106
+Freistaat Thuringen

@@ -1,0 +1,155 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] d2c148014b largura=103
+Hokkaido (Sapporo)
+
+[2] b7ff135648 largura=109
+Hokkaido (Hakodate)
+
+[3] 37c1667aed largura=106
+Hokkaido (Wakkanai)
+
+[4] 28a996f426 largura=100
+Hokkaido (Kushiro)
+
+[5] ceeafcb90d largura=33
+Aomori
+
+[6] b5b1fa43ea largura=30
+Iwate
+
+[7] 9a34cbedfd largura=30
+Miyagi
+
+[8] 695a66298d largura=27
+Akita
+
+[9] e8edc721ee largura=48
+Yamagata
+
+[10] 82ace24e4c largura=51
+Fukushima
+
+[11] 875138ff75 largura=39
+Ibaraki
+
+[12] df14fdf8a1 largura=36
+Tochigi
+
+[13] a82fa13bc1 largura=30
+Gunma
+
+[14] 2a728ab75f largura=39
+Saitama
+
+[15] 18fad5ca7e largura=27
+Chiba
+
+[16] 963dd210cc largura=30
+Tokyo
+
+[17] f92fbd9c6c largura=48
+Kanagawa
+
+[18] 6454b6d53f largura=36
+Niigata
+
+[19] f038ae7d81 largura=36
+Toyama
+
+[20] f19d25ce23 largura=45
+Ishikawa
+
+[21] 530e4d5384 largura=27
+Fukui
+
+[22] 30435ca2bb largura=51
+Yamanashi
+
+[23] 818d659a4e largura=36
+Nagano
+
+[24] 50bd6d6759 largura=20
+Gifu
+
+[25] 6c4d381971 largura=45
+Shizuoka
+
+[26] 9d6b6047a3 largura=24
+Aichi
+
+[27] 8e6252efb6 largura=15
+Mie
+
+[28] fd270f464d largura=27
+Shiga
+
+[29] c06f6a7b35 largura=30
+Kyoto
+
+[30] bd88cc6c2b largura=30
+Osaka
+
+[31] c077732a39 largura=30
+Hyogo
+
+[32] 67d413f731 largura=24
+Nara
+
+[33] 39d70ffc21 largura=48
+Wakayama
+
+[34] f3ccafa5fe largura=39
+Tottori
+
+[35] 6d48a73d86 largura=39
+Shimane
+
+[36] b93b30bbab largura=42
+Okayama
+
+[37] 0596825c41 largura=48
+Hiroshima
+
+[38] a30253c203 largura=51
+Yamaguchi
+
+[39] b833af2ec3 largura=51
+Tokushima
+
+[40] 5d4c1ca50f largura=36
+Kagawa
+
+[41] 2f102b3830 largura=27
+Ehime
+
+[42] 8b4607c720 largura=27
+Kochi
+
+[43] 9c4fea060c largura=42
+Fukuoka
+
+[44] 77ccf702dd largura=24
+Saga
+
+[45] 485b2f424f largura=45
+Nagasaki
+
+[46] 77bbe06de0 largura=48
+Kumamoto
+
+[47] 2c34672df8 largura=21
+Oita
+
+[48] bde99f0050 largura=42
+Miyazaki
+
+[49] 48c78ff780 largura=51
+Kagoshima
+
+[50] 84809df0e2 largura=39
+Okinawa

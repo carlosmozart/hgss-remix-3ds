@@ -1,0 +1,19 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~102:Baden-Wurttemberg
+[2] ~36:Bayern
+[3] ~31:Berlin
+[4] ~66:Brandenburg
+[5] ~36:Bremen
+[6] ~42:Hamburg
+[7] ~36:Hessen
+[8] ~130:Mecklenburg-Vorpommern
+[9] ~75:Niedersachsen
+[10] ~108:Nordrhein-Westfalen
+[11] ~82:Rheinland-Pfalz
+[12] ~46:Saarland
+[13] ~42:Sachsen
+[14] ~82:Sachsen-Anhalt
+[15] ~98:Schleswig-Holstein
+[16] ~106:Freistaat Thuringen

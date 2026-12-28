@@ -1,0 +1,46 @@
+# Tela de troca de Pokémon entre dois jogadores.
+#! nomes dialogo
+[1] ~56:{V3, 0, 0}
+[2] ~56:{V3, 1, 0}
+[3] ~60:{V1, 2, 0}
+[4,46] ~60:{V1, 3, 0}
+[5] ~60:{V1, 4, 0}
+[6] ~60:{V1, 5, 0}
+[7] ~60:{V1, 6, 0}
+[8] ~60:{V1, 7, 0}
+[9] ~60:{V1, 8, 0}
+[10] ~60:{V1, 9, 0}
+[11] ~60:{V1, 10, 0}
+[12] ~60:{V1, 11, 0}
+[13] ~60:{V1, 12, 0}
+[14] ~60:{V1, 13, 0}
+[15] ~107:Escolha um Pokémon.
+[16] ~143:Você escolheu {V1, 0, 0}.
+[17] ~36:RESUMO
+[18] ~36:TROCAR
+[19] ~36:VOLTAR
+[20] ~136:Em comunicação. Aguarde...
+[21] Trocar {V1, 0, 0} por {V1, 1, 0}?
+[24] A troca foi//cancelada.
+[25] ~96:Cancelar a troca?
+[28] ~199:Aguardando a outra pessoa terminar...
+[29] Parece que alguém quer trocar um Pokémon com você.
+[30] {V1, 0, 0} vai ser enviado para {V3, 1, 0}.
+[31] ~118:Se cuida, {V1, 0, 0}!
+[32] {V3, 1, 0} enviou//{V1, 0, 0}!
+[33] ~135:Cuide bem de {V1, 0, 0}!
+[34] Se você trocar esse Pokémon, a sua aventura não vai poder continuar!
+[36] A Cápsula da Bola vai ser tirada. Tudo bem?
+[37] Há um Pokémon na sua equipe que não pode ser trocado.
+[38] Há um Pokémon na outra equipe que não pode ser trocado.
+[39] ~6:♂
+[40] ~6:♀
+[41] ~17:Nv.
+[42] ~24:ITEM
+[43] ~60:{V1, 0, 0}
+[44] ~18:{V52, 1, 0}
+[45] ~76:{V8, 2, 0}
+[47] ~18:{V52, 4, 0}
+[48] ~76:{V8, 5, 0}
+[49] ~24:Nada
+[50] ~21:Sair

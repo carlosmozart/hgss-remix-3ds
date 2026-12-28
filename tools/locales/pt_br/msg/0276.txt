@@ -1,0 +1,20 @@
+# Pokéwalker: ficha do Pokémon.
+#! nomes dialogo
+
+[0] 594cf1f8b1 largura=60
+{STRVAR_1 0, 0, 0}
+
+[1] db0501e78f largura=8
+㊚
+
+[2] 5960af7cf5 largura=8
+㊛
+
+[3] dc71c72fff largura=35
+Nv.{STRVAR_1 52, 0, 0}
+
+[4] ecdda59aea largura=24
+Item
+
+[5] 121273a80a largura=76
+{STRVAR_1 8, 0, 0}

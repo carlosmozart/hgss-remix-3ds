@@ -1,0 +1,37 @@
+# Migração de Pokémon do Game Boy Advance para o Pal Park.
+#! nomes dialogo
+[0] Migrar Pokémon do cartucho Ruby de {V3, 1, 0}?
+[1] Migrar Pokémon do cartucho Sapphire de {V3, 1, 0}?
+[2] Migrar Pokémon do cartucho Emerald de {V3, 1, 0}?
+[3] Migrar Pokémon do cartucho FireRed de {V3, 1, 0}?
+[4] Migrar Pokémon do cartucho LeafGreen de {V3, 1, 0}?
+[5] Não há seis Pokémon//nas Caixas do PC.
+[6] Escolha os seis Pokémon que vão migrar.
+[7] Este jogo já recebeu seis Pokémon da migração.|Participe de um Show de Captura no Pal Park.
+[8] ~123:Ovos não podem migrar!
+[9] Este Pokémon sabe um golpe oculto. Ele não pode migrar.
+[10] ~206:Os seis Pokémon escolhidos vão migrar.
+[11] Os Pokémon NÃO PODEM voltar para o Game Boy Advance. Tudo bem?
+[18] Salvando os dados de Pokémon Ruby e Pokémon HeartGold...
+[19] Salvando os dados de Pokémon Ruby e Pokémon SoulSilver...
+[20] Salvando os dados de Pokémon Sapphire e Pokémon HeartGold...
+[21] Salvando os dados de Pokémon Sapphire e Pokémon SoulSilver...
+[22] Salvando os dados de Pokémon Emerald e Pokémon HeartGold...
+[23] Salvando os dados de Pokémon Emerald e Pokémon SoulSilver...
+[24] Salvando os dados de Pokémon FireRed e Pokémon HeartGold...
+[25] Salvando os dados de Pokémon FireRed e Pokémon SoulSilver...
+[26] Salvando os dados de Pokémon LeafGreen e Pokémon HeartGold...
+[27] Salvando os dados de Pokémon LeafGreen e Pokémon SoulSilver...
+[29] Os seis Pokémon migraram para o Pokémon HeartGold em segurança.
+[30] Os seis Pokémon migraram para o Pokémon SoulSilver em segurança.
+[31] Os Pokémon só podem migrar de um cartucho do Game Boy Advance uma vez por dia.|Ainda não passou um dia inteiro desde a última migração deste cartucho.
+[32] Você está usando outro Nintendo DS, ou o relógio dele foi mudado.|Se mudar a hora do jogo, você não vai poder migrar Pokémon por mais 24 horas.|Quer acertar a hora do jogo com a do Nintendo DS?
+[33] O relógio do jogo foi acertado.|Não dá para migrar Pokémon por 24 horas.
+[34] Os Pokémon NÃO PODEM voltar para o cartucho do Game Boy Advance.|Migrar os Pokémon para o Pokémon HeartGold?
+[35] Os Pokémon NÃO PODEM voltar para o cartucho do Game Boy Advance.|Migrar os Pokémon para o Pokémon SoulSilver?
+[36] ~84:Erro ao salvar...
+[37] Erro ao ler o jogo salvo do cartucho do Game Boy Advance.|Talvez não haja nenhum jogo salvo, ou ele esteja corrompido.
+[38] Este Pokémon não pode migrar.
+[40] Fazendo ajustes...//Não desligue o console.
+[43] ~17:Nv.
+[44] ~24:Item

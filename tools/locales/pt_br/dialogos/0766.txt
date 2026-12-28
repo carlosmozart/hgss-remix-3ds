@@ -1,0 +1,911 @@
+# Praça Wi-Fi: conversas entre os visitantes. A partir do 549, o nome sai colorido.
+#! nomes dialogo
+[0] {STRVAR_3 3, 0, 0}|
+[1] {STRVAR_3 3, 0, 0}//{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}|
+[2] {STRVAR_3 4, 0, 0}//{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}|
+[3] {STRVAR_3 3, 0, 0}//{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}|
+[4] {STRVAR_3 5, 0, 0}//{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}|
+[5] {STRVAR_3 3, 0, 0}//{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}|
+[6] {STRVAR_3 7, 0, 0}//{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}|
+[7] {STRVAR_3 3, 0, 0}//{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}|
+[8] {STRVAR_3 6, 0, 0}//{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}|
+[9] {STRVAR_3 3, 0, 0}//{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}|
+[10] {STRVAR_3 8, 0, 0}//{COLOR 2}{STRVAR_3 3, 1, 0}{COLOR 0}|
+[11] {STRVAR_3 4, 0, 0}//{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}|
+[12] {STRVAR_3 5, 0, 0}//{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}|
+[13] {STRVAR_3 4, 0, 0}//{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}|
+[14] {STRVAR_3 7, 0, 0}//{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}|
+[15] {STRVAR_3 4, 0, 0}//{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}|
+[16] {STRVAR_3 6, 0, 0}//{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}|
+[17] {STRVAR_3 4, 0, 0}//{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}|
+[18] {STRVAR_3 8, 0, 0}//{COLOR 2}{STRVAR_3 4, 1, 0}{COLOR 0}|
+[19] {STRVAR_3 5, 0, 0}//{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}|
+[20] {STRVAR_3 7, 0, 0}//{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}|
+[21] {STRVAR_3 5, 0, 0}//{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}|
+[22] {STRVAR_3 6, 0, 0}//{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}|
+[23] {STRVAR_3 5, 0, 0}//{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}|
+[24] {STRVAR_3 8, 0, 0}//{COLOR 2}{STRVAR_3 5, 1, 0}{COLOR 0}|
+[25] {STRVAR_3 7, 0, 0}//{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}|
+[26] {STRVAR_3 6, 0, 0}//{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}|
+[27] {STRVAR_3 7, 0, 0}//{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}|
+[28] {STRVAR_3 8, 0, 0}//{COLOR 2}{STRVAR_3 7, 1, 0}{COLOR 0}|
+[29] {STRVAR_3 6, 0, 0}//{COLOR 2}{STRVAR_3 8, 1, 0}{COLOR 0}|
+[30] {STRVAR_3 8, 0, 0}//{COLOR 2}{STRVAR_3 6, 1, 0}{COLOR 0}|
+[31] Olá!|
+[32] {STRVAR_3 4, 0, 0}|
+[33] {STRVAR_3 5, 0, 0}|
+[34] {STRVAR_3 7, 0, 0}|
+[35] {STRVAR_3 6, 0, 0}|
+[36] {STRVAR_3 8, 0, 0}|
+[37] ...Uau, já é essa hora aí?|Você vai sair depois daqui?|
+[38] ...Uau, já é essa hora aí?|Já está batendo um sono?|
+[39] ...Uau, já é essa hora aí?|Será que você ainda está com sono?|
+[40] {V3, 0, 0}://Olá! Prazer em conhecer você.|
+[41] {V3, 0, 0}://Oi, {V3, 1, 0}! Que bom ver você de novo!|
+[42] ...Essa pessoa parece sem tempo.|
+[43] {V3, 0, 0}://Até a próxima!|
+[44] {V3, 0, 0}://Outra coisa...|
+[45] Desculpa! Surgiu uma coisa! Agora não posso conversar!|
+[46] {V3, 0, 0}://Sim? O que foi?|
+[47] {V3, 0, 0}://Oi, você tem um minutinho?|
+[49] {V3, 0, 0}://Não se preocupe. Se não quiser, não precisa responder.|
+[50] {V3, 0, 0}://Entendi...|
+[51] {V3, 0, 0}://Igualzinho a mim! Que legal!|
+[52] {V3, 0, 0}://Valeu por responder!|
+[53] {V3, 0, 0}://Continuando...|
+[54] {V3, 0, 0}://Quer falar de mais alguma coisa?|
+[55] {V3, 0, 0}://Qual é a sua cor favorita?|
+[56] {V3, 0, 0}://De que tipo de Pokémon você gosta?|
+[57] {V3, 0, 0}://Como está o tempo hoje?|
+[58] {V3, 0, 0}://O que você estava fazendo antes?|
+[59] {V3, 0, 0}://Você tem planos para amanhã?|
+[60] {V3, 0, 0}://Aonde você queria ir nas férias?|
+[61] {V3, 0, 0}://Com quem você se parece?|
+[62] {V3, 0, 0}://O que você mais quer agora?|
+[63] {V3, 0, 0}://O que é difícil para você?|
+[64] {V3, 0, 0}://Aonde você iria para se divertir?|
+[65] {V3, 0, 0}://Em qual Jogo da Praça você manda bem?|
+[66] {V3, 0, 0}://O que está na moda por aí?|
+[67] {V3, 0, 0}://Em que você manda bem?|
+[68] {V3, 0, 0}://O que você não larga por nada?|
+[69] {V3, 0, 0}://Qual é a sua paixão secreta?|
+[70] {V3, 0, 0}://O que você vai fazer agora?|
+[71] {V3, 0, 0}://O que há perto da sua casa?|
+[72] {V3, 0, 0}://O que você faz com os amigos?|
+[73] {V3, 0, 0}://Quem é importante para você?|
+[74] {V3, 0, 0}://Como as pessoas descrevem você?|
+[75] {V3, 0, 0}://Quando você se sente feliz de verdade?|
+[76] {V3, 0, 0}://O que preocupa você?|
+[77] {V3, 0, 0}://No que você está se esforçando?|
+[78] {V3, 0, 0}://Em que esportes você manda bem?|
+[79] {V3, 0, 0}://Qual é o trabalho dos seus sonhos?|
+[80] {V3, 0, 0}://O que há de especial onde você mora?|
+[81] {V3, 0, 0}://Está quente ou frio aí?|
+[82] {V3, 0, 0}://Que sons você ouve por aí?|
+[83] {V3, 0, 0}://Que cheiro você sente por aí?|
+[84] {V3, 0, 0}://O que mais interessa a você?|
+[85] {V3, 0, 0}://Bem, no meu caso...|
+[86] {V3, 0, 0}://Bem, no meu caso...|
+[87] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[88] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[89] {V3, 0, 0}://Bem, no meu caso...|
+[90] {V3, 0, 0}://Bem, no meu caso...|
+[91] {V3, 0, 0}://Bem, no meu caso...|
+[92] {V3, 0, 0}://Bem, no meu caso...|
+[93] {V3, 0, 0}://Bem, no meu caso...|
+[94] {V3, 0, 0}://Bem, no meu caso...|
+[95] {V3, 0, 0}://Bem, no meu caso...|
+[96] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[97] {V3, 0, 0}://Bem, no meu caso...|
+[98] {V3, 0, 0}://Bem, no meu caso...|
+[99] {V3, 0, 0}://Bem, no meu caso...|
+[100] {V3, 0, 0}://Bem, no meu caso...|
+[101] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[102] {V3, 0, 0}://Bem, no meu caso...|
+[103] {V3, 0, 0}://Bem, no meu caso...|
+[104] {V3, 0, 0}://Bem, no meu caso...|
+[105] {V3, 0, 0}://Bem, no meu caso...|
+[106] {V3, 0, 0}://Bem, no meu caso...|
+[107] {V3, 0, 0}://Bem, no meu caso...|
+[108] {V3, 0, 0}://Bem, no meu caso...|
+[109] {V3, 0, 0}://Bem, no meu caso...|
+[110] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[111] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[112] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[113] {V3, 0, 0}://Deixa eu ver... Por aqui...|
+[114] {V3, 0, 0}://Bem, no meu caso...|
+[115] ~46:Vermelho
+[116] ~22:Azul
+[117] ~40:Amarelo
+[118] ~30:Verde
+[119] ~52:Os durões
+[120] ~44:Os fofos
+[121] ~55:Os bonitos
+[122] ~70:Os esquisitos
+[123] ~16:Sol
+[124] ~40:Nublado
+[125] ~30:Chuva
+[126] ~39:Granizo
+[127] ~45:Dormindo
+[128] ~54:Passeando
+[129] ~64:Trabalhando
+[130] ~42:Comendo
+[131] ~56:Sem planos
+[132] ~46:Dia cheio
+[133] ~39:Feriado
+[134] ~42:Segredo
+[135] ~84:Um lugar quente
+[136] ~68:Um lugar frio
+[137] ~75:Um lugar cheio
+[138] ~75:Um lugar vazio
+[139] ~87:Irmão mais velho
+[140] ~81:Irmã mais velha
+[141] ~15:Tio
+[142] ~15:Tia
+[143] ~30:Tempo
+[144] ~42:Dinheiro
+[145] ~33:Amigos
+[146] ~36:Jantar
+[147] ~34:Escola
+[148] ~48:Esportes
+[149] ~70:Acordar cedo
+[150] ~71:Limpar a casa
+[151] ~52:Um parque
+[152] ~121:Loja de Departamentos
+[153] ~107:Parque de diversões
+[154] ~52:Um teatro
+[155] ~78:Gula do SWALOT
+[156] ~87:Bola do MIME JR.
+[157] ~100:Estouro WOBBUFFET
+[158] ~66:Nunca joguei
+[159] ~59:TV e música
+[160] ~104:Jogos e computador
+[161] ~96:Escola e esportes
+[162] ~74:Moda e namoro
+[163] ~82:Atividade física
+[164] ~74:Usar a cabeça
+[165] ~92:Chamar a atenção
+[166] ~67:Fazer amigos
+[167] ~53:Ler livros
+[168] ~33:Música
+[169] ~60:Computador
+[170] ~67:Dormir tarde
+[171] ~24:Moda
+[172] ~54:Decoração
+[173] ~89:Alta gastronomia
+[174] ~31:A vida
+[175] ~90:Um Jogo da Praça
+[176] ~101:Carimbo de Pegadas
+[177] ~32:Perfis
+[178] ~93:Notícias da Praça
+[179] ~78:Casa de alguém
+[180] ~64:Várias lojas
+[181] ~100:Uma fábrica grande
+[182] ~79:Muita natureza
+[183] ~48:Esportes
+[184] ~30:Jogos
+[185] ~24:Chat
+[186] ~42:Compras
+[187] ~35:Família
+[188] ~33:Amigos
+[189] ~12:Eu
+[190] ~42:Segredo
+[191] ~34:Alegre
+[192] ~54:Engraçado
+[193] ~31:Gentil
+[194] ~54:Misterioso
+[195] ~51:Brincando
+[196] ~75:Me esforçando
+[197] ~45:Dormindo
+[198] ~42:Comendo
+[199] ~36:Mesada
+[200] ~34:Escola
+[201] ~64:Forma física
+[202] ~33:Amigos
+[203] ~34:Escola
+[204] ~27:Dieta
+[205] ~36:Namoro
+[206] ~33:Treino
+[207] ~101:Esportes em equipe
+[208] ~39:Corrida
+[209] ~42:Natação
+[210] ~30:Dança
+[211] ~34:Atleta
+[212] ~85:Inventar coisas
+[213] ~67:Fazer música
+[214] ~51:Humorista
+[215] ~70:Muito prático
+[216] ~79:Muita natureza
+[217] ~71:Bem tranquilo
+[218] ~123:Coisas e eventos raros
+[219] ~28:Calor
+[220] ~30:Morno
+[221] ~21:Frio
+[222] ~36:Fresco
+[223] ~30:Vozes
+[224] ~33:Música
+[225] ~12:TV
+[226] ~24:Nada
+[227] ~33:Comida
+[228] ~30:Gente
+[229] ~52:A estação
+[230] ~74:Um cheiro ruim
+[231] ~91:Brinquedos novos
+[232] ~80:Roupas da moda
+[233] ~96:O tempo de amanhã
+[234] ~101:Novos artistas pop
+[235] ~68:Parar o chat
+[236] {V3, 0, 0}://Eu diria vermelho.|
+[237] {V3, 0, 0}://Eu diria azul.|
+[238] {V3, 0, 0}://Eu diria amarelo.|
+[239] {V3, 0, 0}://Eu diria verde.|
+[240] {V3, 0, 0}://Gosto dos Pokémon durões.|
+[241] {V3, 0, 0}://Gosto dos Pokémon fofos.|
+[242] {V3, 0, 0}://Gosto dos Pokémon bonitos.|
+[243] {V3, 0, 0}://Gosto dos Pokémon esquisitos.|
+[244] {V3, 0, 0}://Aqui está fazendo sol.|
+[245] {V3, 0, 0}://Aqui está nublado.|
+[246] {V3, 0, 0}://Aqui está chovendo.|
+[247] {V3, 0, 0}://Aqui está caindo granizo.|
+[248] {V3, 0, 0}://Hã... Dormindo, eu acho.|
+[249] {V3, 0, 0}://Hã... Acho que eu saí.|
+[250] {V3, 0, 0}://Hã... Acho que eu estava trabalhando.|
+[251] {V3, 0, 0}://Hã... Acho que eu estava comendo.|
+[252] {V3, 0, 0}://Não tenho planos para amanhã.|
+[253] {V3, 0, 0}://Amanhã o meu dia vai ser cheio.|
+[254] {V3, 0, 0}://Amanhã é feriado.|
+[255] {V3, 0, 0}://É segredo.|
+[256] {V3, 0, 0}://Eu queria ir a um lugar quente.|
+[257] {V3, 0, 0}://Eu queria ir a um lugar frio.|
+[258] {V3, 0, 0}://Eu queria ir aonde há muita gente.|
+[259] {V3, 0, 0}://Eu queria ir aonde não há ninguém.|
+[260] {V3, 0, 0}://Acho que com o meu irmão mais velho.|
+[261] {V3, 0, 0}://Acho que com a minha irmã mais velha.|
+[262] {V3, 0, 0}://Acho que com o meu tio.|
+[263] {V3, 0, 0}://Acho que com a minha tia.|
+[264] {V3, 0, 0}://Eu diria que é tempo.|
+[265] {V3, 0, 0}://Eu diria que é dinheiro.|
+[266] {V3, 0, 0}://Eu diria que são os amigos.|
+[267] {V3, 0, 0}://Eu diria que é o jantar.|
+[268] {V3, 0, 0}://Bem... A escola, eu acho...|
+[269] {V3, 0, 0}://Bem... Os esportes, eu acho...|
+[270] {V3, 0, 0}://Bem... Acordar cedo, eu acho...|
+[271] {V3, 0, 0}://Bem... Limpar a casa, eu acho...|
+[272] {V3, 0, 0}://Eu gostaria de ir a um parque.|
+[273] {V3, 0, 0}://Eu gostaria de ir a uma loja de departamentos.|
+[274] {V3, 0, 0}://Eu gostaria de ir a um parque de diversões.|
+[275] {V3, 0, 0}://Eu gostaria de ir a um teatro.|
+[276] {V3, 0, 0}://Eu diria Gula do SWALOT.|
+[277] {V3, 0, 0}://Eu diria Bola do MIME JR.|
+[278] {V3, 0, 0}://Eu diria Estouro WOBBUFFET.|
+[279] {V3, 0, 0}://Nunca joguei nenhum.|
+[280] {V3, 0, 0}://TV e música, eu acho.|
+[281] {V3, 0, 0}://Jogos e computador, eu acho.|
+[282] {V3, 0, 0}://Escola e esportes, eu acho.|
+[283] {V3, 0, 0}://Moda e namoro, eu acho.|
+[284] {V3, 0, 0}://Atividade física, eu diria.|
+[285] {V3, 0, 0}://Usar a cabeça, eu diria.|
+[286] {V3, 0, 0}://Mando muito bem em chamar a atenção.|
+[287] {V3, 0, 0}://Fazer amigos, eu diria.|
+[288] {V3, 0, 0}://Seria ler livros.|
+[289] {V3, 0, 0}://Seria a música.|
+[290] {V3, 0, 0}://Seria o computador.|
+[291] {V3, 0, 0}://Seria dormir tarde.|
+[292] {V3, 0, 0}://É a moda, claro!|
+[293] {V3, 0, 0}://É a decoração, claro!|
+[294] {V3, 0, 0}://É a alta gastronomia, claro!|
+[295] {V3, 0, 0}://É a vida, claro!|
+[296] {V3, 0, 0}://Um Jogo da Praça, eu acho.|
+[297] {V3, 0, 0}://Carimbo de Pegadas, eu acho.|
+[298] {V3, 0, 0}://Perfis dos Visitantes, eu acho.|
+[299] {V3, 0, 0}://Notícias da Praça, eu acho.|
+[300] {V3, 0, 0}://Dá para ver a casa de alguém.|
+[301] {V3, 0, 0}://Dá para ver várias lojas.|
+[302] {V3, 0, 0}://Dá para ver uma fábrica grande.|
+[303] {V3, 0, 0}://Há muita natureza por aqui.|
+[304] {V3, 0, 0}://Hum... Esportes, eu diria.|
+[305] {V3, 0, 0}://Hum... Jogos, eu diria.|
+[306] {V3, 0, 0}://Hum... Conversar, eu diria.|
+[307] {V3, 0, 0}://Hum... Compras, eu diria.|
+[308] {V3, 0, 0}://Eu diria que é a família.|
+[309] {V3, 0, 0}://Eu diria que são os amigos.|
+[310] {V3, 0, 0}://Eu diria que sou eu, claro.|
+[311] {V3, 0, 0}://Eu diria que é segredo.|
+[312] {V3, 0, 0}://Hum... Meu jeito é alegre, talvez?|
+[313] {V3, 0, 0}://Hum... Meu jeito é engraçado, talvez?|
+[314] {V3, 0, 0}://Hum... Meu jeito é gentil, talvez?|
+[315] {V3, 0, 0}://Hum... Meu jeito é misterioso, talvez?|
+[316] {V3, 0, 0}://Quando estou brincando!|
+[317] {V3, 0, 0}://Quando estou me esforçando!|
+[318] {V3, 0, 0}://Quando estou dormindo.|
+[319] {V3, 0, 0}://Quando estou comendo!|
+[320] {V3, 0, 0}://Eu diria que é a mesada.|
+[321] {V3, 0, 0}://Eu diria que é a escola.|
+[322] {V3, 0, 0}://Eu diria que é a forma física.|
+[323] {V3, 0, 0}://Eu diria que são os meus amigos.|
+[324] {V3, 0, 0}://Na escola, eu acho.|
+[325] {V3, 0, 0}://Na dieta, eu acho.|
+[326] {V3, 0, 0}://No namoro, talvez?|
+[327] {V3, 0, 0}://No treino, eu acho.|
+[328] {V3, 0, 0}://Qualquer esporte em equipe!|
+[329] {V3, 0, 0}://Corrida, com certeza!|
+[330] {V3, 0, 0}://Natação, com certeza!|
+[331] {V3, 0, 0}://Dança, com certeza!|
+[332] {V3, 0, 0}://Seria atleta profissional.|
+[333] {V3, 0, 0}://Seria inventar coisas.|
+[334] {V3, 0, 0}://Seria fazer música.|
+[335] {V3, 0, 0}://Seria humorista.|
+[336] {V3, 0, 0}://É um lugar muito prático.|
+[337] {V3, 0, 0}://Há muita natureza aqui.|
+[338] {V3, 0, 0}://Aqui é bem tranquilo.|
+[339] {V3, 0, 0}://Aqui há coisas e eventos raros.|
+[340] {V3, 0, 0}://Aqui faz calor.|
+[341] {V3, 0, 0}://Aqui é morno.|
+[342] {V3, 0, 0}://Aqui faz frio.|
+[343] {V3, 0, 0}://Aqui é fresco.|
+[344] {V3, 0, 0}://Dá para ouvir vozes.|
+[345] {V3, 0, 0}://Dá para ouvir música.|
+[346] {V3, 0, 0}://Dá para ouvir uma TV.|
+[347] {V3, 0, 0}://Aqui é bem tranquilo.|
+[348] {V3, 0, 0}://Hum... Sinto cheiro de comida.|
+[349] {V3, 0, 0}://Hum... Sinto cheiro de gente.|
+[350] {V3, 0, 0}://Hum... O cheiro da estação.|
+[351] {V3, 0, 0}://Eca... Há um cheiro ruim.|
+[352] {V3, 0, 0}://Brinquedos novos, eu diria.|
+[353] {V3, 0, 0}://Roupas da moda, eu diria.|
+[354] {V3, 0, 0}://O tempo de amanhã, eu diria.|
+[355] {V3, 0, 0}://Novos artistas pop, eu diria.|
+[356] {V3, 0, 0}://Hum... É difícil dizer... Desculpa, não sei responder.|
+[357] {V3, 0, 0}://Ah, a sua cor favorita é vermelho.|
+[358] {V3, 0, 0}://Ah, a sua cor favorita é azul.|
+[359] {V3, 0, 0}://Ah, a sua cor favorita é amarelo.|
+[360] {V3, 0, 0}://Ah, a sua cor favorita é verde.|
+[361] {V3, 0, 0}://Então você gosta dos Pokémon durões.|
+[362] {V3, 0, 0}://Então você gosta dos Pokémon fofos.|
+[363] {V3, 0, 0}://Então você gosta dos Pokémon bonitos.|
+[364] {V3, 0, 0}://Então você gosta dos Pokémon esquisitos.|
+[365] {V3, 0, 0}://Ah, aí está fazendo sol.|
+[366] {V3, 0, 0}://Ah, aí está nublado.|
+[367] {V3, 0, 0}://Ah, aí está chovendo.|
+[368] {V3, 0, 0}://Ah, aí está caindo granizo!|
+[369] {V3, 0, 0}://Ah, você estava dormindo.|
+[370] {V3, 0, 0}://Ah, você tinha saído.|
+[371] {V3, 0, 0}://Ah, você estava trabalhando.|
+[372] {V3, 0, 0}://Ah, você estava comendo.|
+[373] {V3, 0, 0}://Ah, nada planejado.|
+[374] {V3, 0, 0}://Ah, o seu dia vai ser cheio.|
+[375] {V3, 0, 0}://Ah, amanhã é feriado para você.|
+[376] {V3, 0, 0}://Ah, é? Não pode me contar?|
+[377] {V3, 0, 0}://Um lugar quente...|
+[378] {V3, 0, 0}://Um lugar frio...|
+[379] {V3, 0, 0}://Um lugar com muita gente...|
+[380] {V3, 0, 0}://Um lugar sem ninguém...|
+[381] {V3, 0, 0}://Você se parece com o seu irmão mais velho?|
+[382] {V3, 0, 0}://Você se parece com a sua irmã mais velha?|
+[383] {V3, 0, 0}://Você se parece com o seu tio?|
+[384] {V3, 0, 0}://Você se parece com a sua tia?|
+[385] {V3, 0, 0}://Tempo, é? Entendi...|
+[386] {V3, 0, 0}://Dinheiro, é? Entendi...|
+[387] {V3, 0, 0}://Amigos, é? Entendi...|
+[388] {V3, 0, 0}://Jantar, é? Entendi...|
+[389] {V3, 0, 0}://Então a escola é difícil para você...|
+[390] {V3, 0, 0}://Então os esportes são difíceis para você...|
+[391] {V3, 0, 0}://Então acordar cedo é difícil para você...|
+[392] {V3, 0, 0}://Então limpar a casa é difícil para você...|
+[393] {V3, 0, 0}://Ah, você gosta de se divertir no parque.|
+[394] {V3, 0, 0}://Uma loja de departamentos? Você deve gostar de compras.|
+[395] {V3, 0, 0}://Um parque de diversões! Claro!|
+[396] {V3, 0, 0}://Um teatro parece divertido!|
+[397] {V3, 0, 0}://Ah, você manda bem na Gula do SWALOT!|
+[398] {V3, 0, 0}://Ah, você manda bem na Bola do MIME JR.!|
+[399] {V3, 0, 0}://Ah, você manda bem no Estouro WOBBUFFET!|
+[400] {V3, 0, 0}://Ah. Você nunca jogou nenhum.|
+[401] {V3, 0, 0}://TV e música! Entendi.|
+[402] {V3, 0, 0}://Jogos e computador! Entendi.|
+[403] {V3, 0, 0}://Escola e esportes! Entendi.|
+[404] {V3, 0, 0}://Moda e namoro! Entendi.|
+[405] {V3, 0, 0}://Ah, então você gosta de se exercitar. Que bom.|
+[406] {V3, 0, 0}://Ah, então você pensa bem. Que legal.|
+[407] {V3, 0, 0}://Você sabe chamar a atenção? Todo mundo deve notar você.|
+[408] {V3, 0, 0}://Você faz amigos com facilidade? Isso é bom.|
+[409] {V3, 0, 0}://Você não larga os livros!|
+[410] {V3, 0, 0}://Você não larga a música!|
+[411] {V3, 0, 0}://Você não vive sem computador!|
+[412] {V3, 0, 0}://Você não abre mão de dormir tarde!|
+[413] {V3, 0, 0}://Ah, então a sua paixão é a moda.|
+[414] {V3, 0, 0}://Ah, então a sua paixão é a decoração.|
+[415] {V3, 0, 0}://Ah, então a sua paixão é a alta gastronomia.|
+[416] {V3, 0, 0}://Ah, então a sua paixão é a vida.|
+[417] {V3, 0, 0}://Você vai jogar um Jogo da Praça. Divirta-se!|
+[418] {V3, 0, 0}://Você vai brincar com o Carimbo de Pegadas. Que legal.|
+[419] {V3, 0, 0}://Perfis dos Visitantes? Lá dá para ver de onde as pessoas são.|
+[420] {V3, 0, 0}://Você vai ver as Notícias da Praça? Elas dizem muita coisa.|
+[421] {V3, 0, 0}://Ah, então dá para ver a casa de alguém.|
+[422] {V3, 0, 0}://Ah, então há lojas perto de você.|
+[423] {V3, 0, 0}://Você mora perto de uma fábrica grande? Uau.|
+[424] {V3, 0, 0}://Ah, então você está no meio da natureza.|
+[425] {V3, 0, 0}://Ah, então você pratica esportes com os amigos.|
+[426] {V3, 0, 0}://Legal. Você joga com os amigos.|
+[427] {V3, 0, 0}://Ah, então você conversa com os amigos.|
+[428] {V3, 0, 0}://Ah, então você se diverte fazendo compras com os amigos.|
+[429] {V3, 0, 0}://A sua família é importante para você...|
+[430] {V3, 0, 0}://Os seus amigos são importantes para você...|
+[431] {V3, 0, 0}://Você, é? É natural.|
+[432] {V3, 0, 0}://Um segredo? Que intrigante.|
+[433] {V3, 0, 0}://Então as pessoas acham o seu jeito alegre.|
+[434] {V3, 0, 0}://Então as pessoas acham o seu jeito engraçado.|
+[435] {V3, 0, 0}://Então as pessoas acham o seu jeito gentil.|
+[436] {V3, 0, 0}://Então as pessoas acham o seu jeito misterioso.|
+[437] {V3, 0, 0}://Você fica feliz quando está brincando. Faz sentido.|
+[438] {V3, 0, 0}://Você fica feliz quando se esforça. Quanta garra!|
+[439] {V3, 0, 0}://Você fica feliz quando está dormindo. Que bom.|
+[440] {V3, 0, 0}://Você fica feliz quando está comendo. Que bom.|
+[441] {V3, 0, 0}://A mesada preocupa você? Puxa.|
+[442] {V3, 0, 0}://A escola preocupa você? Puxa.|
+[443] {V3, 0, 0}://A forma física preocupa você? Puxa.|
+[444] {V3, 0, 0}://Os seus amigos preocupam você? Puxa.|
+[445] {V3, 0, 0}://Você está estudando bastante? Muito bem!|
+[446] {V3, 0, 0}://Você está se esforçando na dieta? Cuide-se bem.|
+[447] {V3, 0, 0}://Ooh, você está se esforçando no namoro? Deve ser bom!|
+[448] {V3, 0, 0}://Você está se esforçando no treino? Boa sorte!|
+[449] {V3, 0, 0}://Então você manda bem em todo esporte de equipe. Saquei.|
+[450] {V3, 0, 0}://Você corre bem. Saquei.|
+[451] {V3, 0, 0}://Você nada bem. Saquei.|
+[452] {V3, 0, 0}://Você dança bem. Saquei.|
+[453] {V3, 0, 0}://Você quer ser atleta profissional.|
+[454] {V3, 0, 0}://Você quer inventar coisas.|
+[455] {V3, 0, 0}://Você quer fazer música.|
+[456] {V3, 0, 0}://Você quer ser humorista.|
+[457] {V3, 0, 0}://Um lugar muito prático? Deve ser legal.|
+[458] {V3, 0, 0}://Um lugar com muita natureza? Deve ser legal.|
+[459] {V3, 0, 0}://Um lugar bem tranquilo? Deve ser bom.|
+[460] {V3, 0, 0}://Um lugar com coisas e eventos raros? Deve ser legal.|
+[461] {V3, 0, 0}://Entendi. Aí faz calor.|
+[462] {V3, 0, 0}://Entendi. Aí é morno.|
+[463] {V3, 0, 0}://Entendi. Aí faz frio.|
+[464] {V3, 0, 0}://Entendi. Aí é fresco.|
+[465] {V3, 0, 0}://Ah, então há outras pessoas aí.|
+[466] {V3, 0, 0}://Ah, dá para ouvir música.|
+[467] {V3, 0, 0}://Ah, então há uma TV por perto.|
+[468] {V3, 0, 0}://Ah, então não dá para ouvir muita coisa.|
+[469] {V3, 0, 0}://Ah, cheiro de comida no fogo? Que delícia!|
+[470] {V3, 0, 0}://Ah, cheiro de outras pessoas? Certo.|
+[471] {V3, 0, 0}://Ah, você sente o cheiro da estação? Que legal.|
+[472] {V3, 0, 0}://Tem coisa fedendo aí? Eca.|
+[473] {V3, 0, 0}://Brinquedos novos são o que mais interessa a você? Interessante.|
+[474] {V3, 0, 0}://Roupas da moda são o que mais interessa a você? Interessante.|
+[475] {V3, 0, 0}://O que mais importa para você é o tempo de amanhã? Certo.|
+[476] {V3, 0, 0}://Novos artistas pop são o que mais interessa a você? Legal.|
+[477] {V3, 0, 0}://E você?|
+[478] {V3, 0, 0}://E você?|
+[479] {V3, 0, 0}://E do seu lado?|
+[480] {V3, 0, 0}://E você?|
+[481] {V3, 0, 0}://E você?|
+[482] {V3, 0, 0}://E você?|
+[483] {V3, 0, 0}://E você?|
+[484] {V3, 0, 0}://E você?|
+[485] {V3, 0, 0}://E você?|
+[486] {V3, 0, 0}://E você?|
+[487] {V3, 0, 0}://E você?|
+[488] {V3, 0, 0}://E aí do seu lado?|
+[489] {V3, 0, 0}://E você?|
+[490] {V3, 0, 0}://E você?|
+[491] {V3, 0, 0}://E você?|
+[492] {V3, 0, 0}://E você?|
+[493] {V3, 0, 0}://E aí do seu lado?|
+[494] {V3, 0, 0}://E você?|
+[495] {V3, 0, 0}://E você?|
+[496] {V3, 0, 0}://E você?|
+[497] {V3, 0, 0}://E você?|
+[498] {V3, 0, 0}://E você?|
+[499] {V3, 0, 0}://E você?|
+[500] {V3, 0, 0}://E você?|
+[501] {V3, 0, 0}://E você?|
+[502] {V3, 0, 0}://E por aí?|
+[503] {V3, 0, 0}://E por aí?|
+[504] {V3, 0, 0}://E por aí?|
+[505] {V3, 0, 0}://E por aí?|
+[506] {V3, 0, 0}://E você?|
+[507] {V3, 0, 0}://Oh! Você também tem isto://{STRVAR_3 0, 1, 0}!|Que legal!|
+[508] {V3, 0, 0}://O seu Brinquedo é {STRVAR_3 2, 1, 0}?|O meu é {STRVAR_3 2, 2, 0}.//Quer que eu divida com você?|
+[509] {V3, 0, 0}://Aqui está! Divirta-se!|
+[510] Você recebeu {STRVAR_3 2, 1, 0} de {V3, 0, 0}!|
+[511] {V3, 0, 0}://Você tem isto://{STRVAR_3 0, 1, 0}?//Deve ser legal!|
+[512] {V3, 0, 0}://...Você divide comigo?//{STRVAR_3 0, 1, 0}|
+[513] Você dividiu {STRVAR_3 2, 1, 0} com {V3, 0, 0}.|
+[514] {V3, 0, 0}://Valeu! Vou cuidar bem dele!|
+[515] ~60:BRINQUEDOS
+[516] ~24:CHAT
+[517] ~36:VOLTAR
+[518] ~30:PEDIR
+[519] ~72:Cor favorita?
+[520] ~137:Tipo favorito de Pokémon?
+[521] ~83:E o tempo hoje?
+[522] ~119:O que estava fazendo?
+[523] ~108:Planos para amanhã?
+[524] ~107:Aonde ir nas férias?
+[525] ~108:Com quem se parece?
+[526] ~87:O que mais quer?
+[527] ~79:O que é difícil?
+[528] ~89:Onde se diverte?
+[529] ~118:Melhor Jogo da Praça?
+[530] ~106:O que está na moda?
+[531] ~96:Em que manda bem?
+[532] ~138:O que não larga por nada?
+[533] ~131:Qual é a paixão secreta?
+[534] ~120:O que vai fazer agora?
+[535] ~128:O que há perto de casa?
+[536] ~130:O que faz com os amigos?
+[537] ~101:Quem é importante?
+[538] ~116:Como descrevem você?
+[539] ~120:Quando se sente feliz?
+[540] ~114:O que preocupa você?
+[541] ~147:No que está se esforçando?
+[542] ~148:Em que esportes manda bem?
+[543] ~114:Trabalho dos sonhos?
+[544] ~127:O que há de especial aí?
+[545] ~82:Quente ou frio?
+[546] ~109:O que dá para ouvir?
+[547] ~95:Que cheiro sente?
+[548] ~114:O que mais interessa?
+[549] {COLOR 2}{V3, 0, 0}{COLOR 0}://Olá! Prazer em conhecer você.|
+[550] {COLOR 2}{V3, 0, 0}{COLOR 0}://Oi, {V3, 1, 0}! Que bom ver você de novo!|
+[551] {COLOR 2}{V3, 0, 0}{COLOR 0}://Até a próxima!|
+[552] {COLOR 2}{V3, 0, 0}{COLOR 0}://Outra coisa...|
+[553] Desculpa! Surgiu uma coisa! Agora não posso conversar!|
+[554] {COLOR 2}{V3, 0, 0}{COLOR 0}://Sim? O que foi?|
+[555] {COLOR 2}{V3, 0, 0}{COLOR 0}://Oi, você tem um minutinho?|
+[556] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... É difícil dizer... Desculpa, não sei responder.|
+[557] {COLOR 2}{V3, 0, 0}{COLOR 0}://Não se preocupe. Se não quiser, não precisa responder.|
+[558] {COLOR 2}{V3, 0, 0}{COLOR 0}://Entendi...|
+[559] {COLOR 2}{V3, 0, 0}{COLOR 0}://Igualzinho a mim! Que legal!|
+[560] {COLOR 2}{V3, 0, 0}{COLOR 0}://Valeu por responder!|
+[561] {COLOR 2}{V3, 0, 0}{COLOR 0}://Continuando...|
+[562] {COLOR 2}{V3, 0, 0}{COLOR 0}://Quer falar de mais alguma coisa?|
+[563] {COLOR 2}{V3, 0, 0}{COLOR 0}://Qual é a sua cor favorita?|
+[564] {COLOR 2}{V3, 0, 0}{COLOR 0}://De que tipo de Pokémon você gosta?|
+[565] {COLOR 2}{V3, 0, 0}{COLOR 0}://Como está o tempo hoje?|
+[566] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que você estava fazendo antes?|
+[567] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você tem planos para amanhã?|
+[568] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aonde você queria ir nas férias?|
+[569] {COLOR 2}{V3, 0, 0}{COLOR 0}://Com quem você se parece?|
+[570] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que você mais quer agora?|
+[571] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que é difícil para você?|
+[572] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aonde você iria para se divertir?|
+[573] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[574] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[575] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[576] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[577] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[578] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[579] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[580] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[581] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[582] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[583] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria vermelho.|
+[584] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria azul.|
+[585] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria amarelo.|
+[586] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria verde.|
+[587] {COLOR 2}{V3, 0, 0}{COLOR 0}://Gosto dos Pokémon durões.|
+[588] {COLOR 2}{V3, 0, 0}{COLOR 0}://Gosto dos Pokémon fofos.|
+[589] {COLOR 2}{V3, 0, 0}{COLOR 0}://Gosto dos Pokémon bonitos.|
+[590] {COLOR 2}{V3, 0, 0}{COLOR 0}://Gosto dos Pokémon esquisitos.|
+[591] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui está fazendo sol.|
+[592] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui está nublado.|
+[593] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui está chovendo.|
+[594] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui está caindo granizo.|
+[595] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hã... Dormindo, eu acho.|
+[596] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hã... Acho que eu saí.|
+[597] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hã... Acho que eu estava trabalhando.|
+[598] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hã... Acho que eu estava comendo.|
+[599] {COLOR 2}{V3, 0, 0}{COLOR 0}://Não tenho planos para amanhã.|
+[600] {COLOR 2}{V3, 0, 0}{COLOR 0}://Amanhã o meu dia vai ser cheio.|
+[601] {COLOR 2}{V3, 0, 0}{COLOR 0}://Amanhã é feriado.|
+[602] {COLOR 2}{V3, 0, 0}{COLOR 0}://É segredo.|
+[603] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu queria ir a um lugar quente.|
+[604] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu queria ir a um lugar frio.|
+[605] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu queria ir aonde há muita gente.|
+[606] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu queria ir aonde não há ninguém.|
+[607] {COLOR 2}{V3, 0, 0}{COLOR 0}://Acho que com o meu irmão mais velho.|
+[608] {COLOR 2}{V3, 0, 0}{COLOR 0}://Acho que com a minha irmã mais velha.|
+[609] {COLOR 2}{V3, 0, 0}{COLOR 0}://Acho que com o meu tio.|
+[610] {COLOR 2}{V3, 0, 0}{COLOR 0}://Acho que com a minha tia.|
+[611] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é tempo.|
+[612] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é dinheiro.|
+[613] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que são os amigos.|
+[614] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é o jantar.|
+[615] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem... A escola, eu acho...|
+[616] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem... Os esportes, eu acho...|
+[617] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem... Acordar cedo, eu acho...|
+[618] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem... Limpar a casa, eu acho...|
+[619] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu gostaria de ir a um parque.|
+[620] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu gostaria de ir a uma loja de departamentos.|
+[621] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu gostaria de ir a um parque de diversões.|
+[622] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu gostaria de ir a um teatro.|
+[623] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... É difícil dizer... Desculpa, não sei responder.|
+[624] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, a sua cor favorita é vermelho.|
+[625] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, a sua cor favorita é azul.|
+[626] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, a sua cor favorita é amarelo.|
+[627] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, a sua cor favorita é verde.|
+[628] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então você gosta dos Pokémon durões.|
+[629] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então você gosta dos Pokémon fofos.|
+[630] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então você gosta dos Pokémon bonitos.|
+[631] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então você gosta dos Pokémon esquisitos.|
+[632] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, aí está fazendo sol.|
+[633] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, aí está nublado.|
+[634] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, aí está chovendo.|
+[635] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, aí está caindo granizo!|
+[636] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você estava dormindo.|
+[637] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você tinha saído.|
+[638] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você estava trabalhando.|
+[639] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você estava comendo.|
+[640] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, nada planejado.|
+[641] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, o seu dia vai ser cheio.|
+[642] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, amanhã é feriado para você.|
+[643] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, é? Não pode me contar?|
+[644] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar quente...|
+[645] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar frio...|
+[646] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar com muita gente...|
+[647] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar sem ninguém...|
+[648] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você se parece com o seu irmão mais velho?|
+[649] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você se parece com a sua irmã mais velha?|
+[650] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você se parece com o seu tio?|
+[651] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você se parece com a sua tia?|
+[652] {COLOR 2}{V3, 0, 0}{COLOR 0}://Tempo, é? Entendi...|
+[653] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dinheiro, é? Entendi...|
+[654] {COLOR 2}{V3, 0, 0}{COLOR 0}://Amigos, é? Entendi...|
+[655] {COLOR 2}{V3, 0, 0}{COLOR 0}://Jantar, é? Entendi...|
+[656] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então a escola é difícil para você...|
+[657] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então os esportes são difíceis para você...|
+[658] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então acordar cedo é difícil para você...|
+[659] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então limpar a casa é difícil para você...|
+[660] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você gosta de se divertir no parque.|
+[661] {COLOR 2}{V3, 0, 0}{COLOR 0}://Uma loja de departamentos? Você deve gostar de compras.|
+[662] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um parque de diversões! Claro!|
+[663] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um teatro parece divertido!|
+[664] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[665] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[666] {COLOR 2}{V3, 0, 0}{COLOR 0}://E do seu lado?|
+[667] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[668] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[669] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[670] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[671] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[672] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[673] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[674] {COLOR 2}{V3, 0, 0}{COLOR 0}://Oh! Você também tem isto://{STRVAR_3 0, 1, 0}!|Que legal!|
+[675] {COLOR 2}{V3, 0, 0}{COLOR 0}://O seu Brinquedo é {STRVAR_3 2, 1, 0}?|O meu é {STRVAR_3 2, 2, 0}.//Quer que eu divida com você?|
+[676] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui está! Divirta-se!|
+[677] Você recebeu {STRVAR_3 2, 1, 0} de {COLOR 2}{V3, 0, 0}{COLOR 0}!|
+[678] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você tem isto://{STRVAR_3 0, 1, 0}?//Deve ser legal!|
+[679] {COLOR 2}{V3, 0, 0}{COLOR 0}://...Você divide comigo?//{STRVAR_3 0, 1, 0}|
+[680] {COLOR 2}{V3, 0, 0}{COLOR 0}://Valeu! Vou cuidar bem dele!|
+[681] {V3, 0, 0}://Oi, {COLOR 2}{V3, 1, 0}{COLOR 0}! Que bom ver você de novo!|
+[682] {COLOR 2}{V3, 0, 0}{COLOR 0}://Oi, {COLOR 2}{V3, 1, 0}{COLOR 0}! Que bom ver você de novo!|
+[683] {V3, 0, 0}://O que foi? Está tudo bem?
+[684] {V3, 0, 0}://Hã... Espere só um segundo...
+[685] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que foi? Está tudo bem?
+[686] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hã... Espere só um segundo...
+[687] {V3, 0, 0}://Vamos conversar!|
+[688] {COLOR 2}{V3, 0, 0}{COLOR 0}://Vamos conversar!|
+[689] {COLOR 2}{V3, 0, 0}{COLOR 0}://Em qual Jogo da Praça você manda bem?|
+[690] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que está na moda por aí?|
+[691] {COLOR 2}{V3, 0, 0}{COLOR 0}://Em que você manda bem?|
+[692] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que você não larga por nada?|
+[693] {COLOR 2}{V3, 0, 0}{COLOR 0}://Qual é a sua paixão secreta?|
+[694] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que você vai fazer agora?|
+[695] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que há perto da sua casa?|
+[696] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que você faz com os amigos?|
+[697] {COLOR 2}{V3, 0, 0}{COLOR 0}://Quem é importante para você?|
+[698] {COLOR 2}{V3, 0, 0}{COLOR 0}://Como as pessoas descrevem você?|
+[699] {COLOR 2}{V3, 0, 0}{COLOR 0}://Quando você se sente feliz de verdade?|
+[700] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que preocupa você?|
+[701] {COLOR 2}{V3, 0, 0}{COLOR 0}://No que você está se esforçando?|
+[702] {COLOR 2}{V3, 0, 0}{COLOR 0}://Em que esportes você manda bem?|
+[703] {COLOR 2}{V3, 0, 0}{COLOR 0}://Qual é o trabalho dos seus sonhos?|
+[704] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que há de especial onde você mora?|
+[705] {COLOR 2}{V3, 0, 0}{COLOR 0}://Está quente ou frio aí?|
+[706] {COLOR 2}{V3, 0, 0}{COLOR 0}://Que sons você ouve por aí?|
+[707] {COLOR 2}{V3, 0, 0}{COLOR 0}://Que cheiro você sente por aí?|
+[708] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que mais interessa a você?|
+[709] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[710] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[711] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[712] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[713] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[714] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[715] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[716] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[717] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[718] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[719] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[720] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[721] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[722] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[723] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[724] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[725] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[726] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[727] {COLOR 2}{V3, 0, 0}{COLOR 0}://Deixa eu ver... Por aqui...|
+[728] {COLOR 2}{V3, 0, 0}{COLOR 0}://Bem, no meu caso...|
+[729] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria Gula do SWALOT.|
+[730] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria Bola do MIME JR.|
+[731] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria Estouro WOBBUFFET.|
+[732] {COLOR 2}{V3, 0, 0}{COLOR 0}://Nunca joguei nenhum.|
+[733] {COLOR 2}{V3, 0, 0}{COLOR 0}://TV e música, eu acho.|
+[734] {COLOR 2}{V3, 0, 0}{COLOR 0}://Jogos e computador, eu acho.|
+[735] {COLOR 2}{V3, 0, 0}{COLOR 0}://Escola e esportes, eu acho.|
+[736] {COLOR 2}{V3, 0, 0}{COLOR 0}://Moda e namoro, eu acho.|
+[737] {COLOR 2}{V3, 0, 0}{COLOR 0}://Atividade física, eu diria.|
+[738] {COLOR 2}{V3, 0, 0}{COLOR 0}://Usar a cabeça, eu diria.|
+[739] {COLOR 2}{V3, 0, 0}{COLOR 0}://Mando muito bem em chamar a atenção.|
+[740] {COLOR 2}{V3, 0, 0}{COLOR 0}://Fazer amigos, eu diria.|
+[741] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria ler livros.|
+[742] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria a música.|
+[743] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria o computador.|
+[744] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria dormir tarde.|
+[745] {COLOR 2}{V3, 0, 0}{COLOR 0}://É a moda, claro!|
+[746] {COLOR 2}{V3, 0, 0}{COLOR 0}://É a decoração, claro!|
+[747] {COLOR 2}{V3, 0, 0}{COLOR 0}://É a alta gastronomia, claro!|
+[748] {COLOR 2}{V3, 0, 0}{COLOR 0}://É a vida, claro!|
+[749] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um Jogo da Praça, eu acho.|
+[750] {COLOR 2}{V3, 0, 0}{COLOR 0}://Carimbo de Pegadas, eu acho.|
+[751] {COLOR 2}{V3, 0, 0}{COLOR 0}://Perfis dos Visitantes, eu acho.|
+[752] {COLOR 2}{V3, 0, 0}{COLOR 0}://Notícias da Praça, eu acho.|
+[753] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dá para ver a casa de alguém.|
+[754] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dá para ver várias lojas.|
+[755] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dá para ver uma fábrica grande.|
+[756] {COLOR 2}{V3, 0, 0}{COLOR 0}://Há muita natureza por aqui.|
+[757] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Esportes, eu diria.|
+[758] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Jogos, eu diria.|
+[759] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Conversar, eu diria.|
+[760] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Compras, eu diria.|
+[761] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é a família.|
+[762] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que são os amigos.|
+[763] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que sou eu, claro.|
+[764] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é segredo.|
+[765] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Meu jeito é alegre, talvez?|
+[766] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Meu jeito é engraçado, talvez?|
+[767] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Meu jeito é gentil, talvez?|
+[768] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Meu jeito é misterioso, talvez?|
+[769] {COLOR 2}{V3, 0, 0}{COLOR 0}://Quando estou brincando!|
+[770] {COLOR 2}{V3, 0, 0}{COLOR 0}://Quando estou me esforçando!|
+[771] {COLOR 2}{V3, 0, 0}{COLOR 0}://Quando estou dormindo.|
+[772] {COLOR 2}{V3, 0, 0}{COLOR 0}://Quando estou comendo!|
+[773] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é a mesada.|
+[774] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é a escola.|
+[775] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que é a forma física.|
+[776] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eu diria que são os meus amigos.|
+[777] {COLOR 2}{V3, 0, 0}{COLOR 0}://Na escola, eu acho.|
+[778] {COLOR 2}{V3, 0, 0}{COLOR 0}://Na dieta, eu acho.|
+[779] {COLOR 2}{V3, 0, 0}{COLOR 0}://No namoro, talvez?|
+[780] {COLOR 2}{V3, 0, 0}{COLOR 0}://No treino, eu acho.|
+[781] {COLOR 2}{V3, 0, 0}{COLOR 0}://Qualquer esporte em equipe!|
+[782] {COLOR 2}{V3, 0, 0}{COLOR 0}://Corrida, com certeza!|
+[783] {COLOR 2}{V3, 0, 0}{COLOR 0}://Natação, com certeza!|
+[784] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dança, com certeza!|
+[785] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria atleta profissional.|
+[786] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria inventar coisas.|
+[787] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria fazer música.|
+[788] {COLOR 2}{V3, 0, 0}{COLOR 0}://Seria humorista.|
+[789] {COLOR 2}{V3, 0, 0}{COLOR 0}://É um lugar muito prático.|
+[790] {COLOR 2}{V3, 0, 0}{COLOR 0}://Há muita natureza aqui.|
+[791] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui é bem tranquilo.|
+[792] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui há coisas e eventos raros.|
+[793] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui faz calor.|
+[794] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui é morno.|
+[795] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui faz frio.|
+[796] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui é fresco.|
+[797] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dá para ouvir vozes.|
+[798] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dá para ouvir música.|
+[799] {COLOR 2}{V3, 0, 0}{COLOR 0}://Dá para ouvir uma TV.|
+[800] {COLOR 2}{V3, 0, 0}{COLOR 0}://Aqui é bem tranquilo.|
+[801] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Sinto cheiro de comida.|
+[802] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... Sinto cheiro de gente.|
+[803] {COLOR 2}{V3, 0, 0}{COLOR 0}://Hum... O cheiro da estação.|
+[804] {COLOR 2}{V3, 0, 0}{COLOR 0}://Eca... Há um cheiro ruim.|
+[805] {COLOR 2}{V3, 0, 0}{COLOR 0}://Brinquedos novos, eu diria.|
+[806] {COLOR 2}{V3, 0, 0}{COLOR 0}://Roupas da moda, eu diria.|
+[807] {COLOR 2}{V3, 0, 0}{COLOR 0}://O tempo de amanhã, eu diria.|
+[808] {COLOR 2}{V3, 0, 0}{COLOR 0}://Novos artistas pop, eu diria.|
+[809] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você manda bem na Gula do SWALOT!|
+[810] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você manda bem na Bola do MIME JR.!|
+[811] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você manda bem no Estouro WOBBUFFET!|
+[812] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah. Você nunca jogou nenhum.|
+[813] {COLOR 2}{V3, 0, 0}{COLOR 0}://TV e música! Entendi.|
+[814] {COLOR 2}{V3, 0, 0}{COLOR 0}://Jogos e computador! Entendi.|
+[815] {COLOR 2}{V3, 0, 0}{COLOR 0}://Escola e esportes! Entendi.|
+[816] {COLOR 2}{V3, 0, 0}{COLOR 0}://Moda e namoro! Entendi.|
+[817] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então você gosta de se exercitar. Que bom.|
+[818] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então você pensa bem. Que legal.|
+[819] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você sabe chamar a atenção? Todo mundo deve notar você.|
+[820] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você faz amigos com facilidade? Isso é bom.|
+[821] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você não larga os livros!|
+[822] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você não larga a música!|
+[823] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você não vive sem computador!|
+[824] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você não abre mão de dormir tarde!|
+[825] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então a sua paixão é a moda.|
+[826] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então a sua paixão é a decoração.|
+[827] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então a sua paixão é a alta gastronomia.|
+[828] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então a sua paixão é a vida.|
+[829] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você vai jogar um Jogo da Praça. Divirta-se!|
+[830] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você vai brincar com o Carimbo de Pegadas. Que legal.|
+[831] {COLOR 2}{V3, 0, 0}{COLOR 0}://Perfis dos Visitantes? Lá dá para ver de onde as pessoas são.|
+[832] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você vai ver as Notícias da Praça? Elas dizem muita coisa.|
+[833] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então dá para ver a casa de alguém.|
+[834] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então há lojas perto de você.|
+[835] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você mora perto de uma fábrica grande? Uau.|
+[836] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então você está no meio da natureza.|
+[837] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então você pratica esportes com os amigos.|
+[838] {COLOR 2}{V3, 0, 0}{COLOR 0}://Legal. Você joga com os amigos.|
+[839] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então você conversa com os amigos.|
+[840] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então você se diverte fazendo compras com os amigos.|
+[841] {COLOR 2}{V3, 0, 0}{COLOR 0}://A sua família é importante para você...|
+[842] {COLOR 2}{V3, 0, 0}{COLOR 0}://Os seus amigos são importantes para você...|
+[843] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você, é? É natural.|
+[844] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um segredo? Que intrigante.|
+[845] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então as pessoas acham o seu jeito alegre.|
+[846] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então as pessoas acham o seu jeito engraçado.|
+[847] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então as pessoas acham o seu jeito gentil.|
+[848] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então as pessoas acham o seu jeito misterioso.|
+[849] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você fica feliz quando está brincando. Faz sentido.|
+[850] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você fica feliz quando se esforça. Quanta garra!|
+[851] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você fica feliz quando está dormindo. Que bom.|
+[852] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você fica feliz quando está comendo. Que bom.|
+[853] {COLOR 2}{V3, 0, 0}{COLOR 0}://A mesada preocupa você? Puxa.|
+[854] {COLOR 2}{V3, 0, 0}{COLOR 0}://A escola preocupa você? Puxa.|
+[855] {COLOR 2}{V3, 0, 0}{COLOR 0}://A forma física preocupa você? Puxa.|
+[856] {COLOR 2}{V3, 0, 0}{COLOR 0}://Os seus amigos preocupam você? Puxa.|
+[857] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você está estudando bastante? Muito bem!|
+[858] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você está se esforçando na dieta? Cuide-se bem.|
+[859] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ooh, você está se esforçando no namoro? Deve ser bom!|
+[860] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você está se esforçando no treino? Boa sorte!|
+[861] {COLOR 2}{V3, 0, 0}{COLOR 0}://Então você manda bem em todo esporte de equipe. Saquei.|
+[862] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você corre bem. Saquei.|
+[863] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você nada bem. Saquei.|
+[864] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você dança bem. Saquei.|
+[865] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você quer ser atleta profissional.|
+[866] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você quer inventar coisas.|
+[867] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você quer fazer música.|
+[868] {COLOR 2}{V3, 0, 0}{COLOR 0}://Você quer ser humorista.|
+[869] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar muito prático? Deve ser legal.|
+[870] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar com muita natureza? Deve ser legal.|
+[871] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar bem tranquilo? Deve ser bom.|
+[872] {COLOR 2}{V3, 0, 0}{COLOR 0}://Um lugar com coisas e eventos raros? Deve ser legal.|
+[873] {COLOR 2}{V3, 0, 0}{COLOR 0}://Entendi. Aí faz calor.|
+[874] {COLOR 2}{V3, 0, 0}{COLOR 0}://Entendi. Aí é morno.|
+[875] {COLOR 2}{V3, 0, 0}{COLOR 0}://Entendi. Aí faz frio.|
+[876] {COLOR 2}{V3, 0, 0}{COLOR 0}://Entendi. Aí é fresco.|
+[877] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então há outras pessoas aí.|
+[878] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, dá para ouvir música.|
+[879] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então há uma TV por perto.|
+[880] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, então não dá para ouvir muita coisa.|
+[881] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, cheiro de comida no fogo? Que delícia!|
+[882] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, cheiro de outras pessoas? Certo.|
+[883] {COLOR 2}{V3, 0, 0}{COLOR 0}://Ah, você sente o cheiro da estação? Que legal.|
+[884] {COLOR 2}{V3, 0, 0}{COLOR 0}://Tem coisa fedendo aí? Eca.|
+[885] {COLOR 2}{V3, 0, 0}{COLOR 0}://Brinquedos novos são o que mais interessa a você? Interessante.|
+[886] {COLOR 2}{V3, 0, 0}{COLOR 0}://Roupas da moda são o que mais interessa a você? Interessante.|
+[887] {COLOR 2}{V3, 0, 0}{COLOR 0}://O que mais importa para você é o tempo de amanhã? Certo.|
+[888] {COLOR 2}{V3, 0, 0}{COLOR 0}://Novos artistas pop são o que mais interessa a você? Legal.|
+[889] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[890] {COLOR 2}{V3, 0, 0}{COLOR 0}://E aí do seu lado?|
+[891] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[892] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[893] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[894] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[895] {COLOR 2}{V3, 0, 0}{COLOR 0}://E aí do seu lado?|
+[896] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[897] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[898] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[899] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[900] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[901] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[902] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[903] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[904] {COLOR 2}{V3, 0, 0}{COLOR 0}://E por aí?|
+[905] {COLOR 2}{V3, 0, 0}{COLOR 0}://E por aí?|
+[906] {COLOR 2}{V3, 0, 0}{COLOR 0}://E por aí?|
+[907] {COLOR 2}{V3, 0, 0}{COLOR 0}://E por aí?|
+[908] {COLOR 2}{V3, 0, 0}{COLOR 0}://E você?|
+[909] Você dividiu {STRVAR_3 2, 1, 0} com {COLOR 2}{V3, 0, 0}{COLOR 0}.|

@@ -1,0 +1,25 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~48:Aquitaine
+[2] ~34:Alsace
+[3] ~72:Ile de France
+[4] ~48:Auvergne
+[5] ~63:Cote d’Azur
+[6] ~30:Corse
+[7] ~102:Champagne-Ardenne
+[8] ~103:Nord-Pas-de-Calais
+[9] ~51:Normandie
+[10] ~42:Picardie
+[11] ~78:Franche-Comte
+[12] ~54:Bourgogne
+[13] ~48:Bretagne
+[14] ~48:Provence
+[15] ~91:Pays-de-la-Loire
+[16] ~93:Poitou-Charentes
+[17] ~72:Midi-Pyrenees
+[18] ~113:Languedoc-Roussillon
+[19] ~42:Limousin
+[20] ~64:Rhone-Alpes
+[21] ~45:Lorraine
+[22] ~27:Loire

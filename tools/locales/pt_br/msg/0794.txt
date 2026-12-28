@@ -1,0 +1,53 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 263d2e735a largura=65
+Dolnoslaskie
+
+[2] d5c705411f largura=104
+Kujawsko-Pomorskie
+
+[3] 86f9e1e5be largura=49
+Lubelskie
+
+[4] 63e8697dc3 largura=45
+Lubuskie
+
+[5] fd2a863555 largura=39
+Lodzkie
+
+[6] a7cf6cddd0 largura=59
+Malopolskie
+
+[7] 153a0ecc46 largura=60
+Mazowieckie
+
+[8] 7328ca0140 largura=43
+Opolskie
+
+[9] 3bca5db707 largura=69
+Podkarpackie
+
+[10] e0a4635765 largura=49
+Podlaskie
+
+[11] e66134101a largura=51
+Pomorskie
+
+[12] c860f576ef largura=37
+Slaskie
+
+[13] b62f9336ec largura=78
+Swietokrzyskie
+
+[14] efc50a42d1 largura=108
+Warminsko-Mazurskie
+
+[15] 62ea17e194 largura=68
+Wielkopolskie
+
+[16] 8ebaf45694 largura=102
+Zachodniopomorskie

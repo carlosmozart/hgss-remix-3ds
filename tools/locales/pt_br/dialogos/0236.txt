@@ -1,0 +1,24 @@
+# Praça Wi-Fi: resultados dos jogos.
+#! nomes dialogo
+[0] ~149:Estes são os participantes.
+[1] ~107:Veja os resultados!
+[2] O Brinquedo de {V3, 0, 0} evoluiu para {STRVAR_3 2, 1, 0}!
+[3] Quer continuar jogando//{STRVAR_3 0, 0, 0}?
+[6] Alguém teve que sair. O Jogo da Praça vai ser cancelado.
+[7] Balões estourados em equipe: {V51, 0, 0}!
+[8] Parabéns! O Brinquedo de cada participante evoluiu!
+[9] Que pena... O seu Brinquedo não evoluiu.
+[10] ~56:{V3, 0, 0}
+[11] ~1:{V36, 0, 0}
+[12] ~1:{V37, 0, 0}
+[13] ~82:{V55, 0, 0} pontos
+[14] ~82:{V54, 0, 0} pontos
+[15] ~143:Aguardando a comunicação...
+[16] ~1:{STRVAR_3 0, 0, 0}
+[17] Parabéns!//{V3, 0, 0} venceu!
+[18] ~124:{V3, 0, 0} não venceu...
+[19] O seu Brinquedo não pode evoluir mais.
+[20] O Brinquedo de {COLOR 2}{V3, 0, 0}{COLOR 0} evoluiu para {STRVAR_3 2, 1, 0}!
+[21] ~56:{COLOR 2}{V3, 0, 0}{COLOR 0}
+[22] Parabéns!//{COLOR 2}{V3, 0, 0}{COLOR 0} venceu!
+[23] ~124:{COLOR 2}{V3, 0, 0}{COLOR 0} não venceu...

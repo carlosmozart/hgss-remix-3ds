@@ -1,0 +1,25 @@
+# Coliseu e Sala União: antes da batalha, com os Cartões de Treinador.
+#! nomes dialogo
+[0] Vá para o seu lugar e comece a batalha.
+[1] Espere um momento...//Botão B: Cancelar.
+[2] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Normal!
+[3] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Cobalto!
+[4] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Oliva!
+[5] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Violeta!
+[6] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Cinza!
+[7] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Preto!
+[9] A comunicação vai ser encerrada. Tudo bem?
+[12] Encerrando a comunicação.//Aguarde.
+[13] Escolha o Pokémon que vai participar.|
+[14] ~195:Aguardando a escolha de {V3, 0, 0}.
+[15] ~129:A batalha foi cancelada.
+[17] Escolha um dos Pokémon do oponente.
+[18] ~144:Quer escolher {V0, 1, 0}?
+[19] Escolha os três Pokémon que vão participar.|
+[20] Na Batalha Mista, primeiro cada um escolhe um Pokémon do outro.|Depois, vocês trocam os Pokémon escolhidos e batalham.|
+[21,24] ~36:VOLTAR
+[22] ~36:RESUMO
+[23] ~12:OK
+[25] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Diamante!
+[26] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Pérola!
+[27] Vamos ver o Cartão de Treinador de {V3, 0, 0}...|...É um Cartão Platina!

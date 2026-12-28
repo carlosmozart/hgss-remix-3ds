@@ -1,0 +1,16 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~40:Alberta
+[2] ~83:British Columbia
+[3] ~45:Manitoba
+[4] ~73:New Brunswick
+[5] ~143:Newfoundland and Labrador
+[6] ~118:Northwest Territories
+[7] ~61:Nova Scotia
+[8] ~42:Nunavut
+[9] ~39:Ontario
+[10] ~111:Prince Edward Island
+[11] ~36:Quebec
+[12] ~72:Saskatchewan
+[13] ~85:Yukon Territory

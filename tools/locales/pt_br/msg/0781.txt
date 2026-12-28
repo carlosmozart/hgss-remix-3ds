@@ -1,0 +1,26 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 3b79bb875b largura=92
+Nova Gales do Sul
+
+[2] f8e45b2be2 largura=30
+Norte
+
+[3] 95a7a732ed largura=58
+Queensland
+
+[4] daa0cbe0fe largura=105
+Austrália Meridional
+
+[5] ef1772413e largura=45
+Tasmânia
+
+[6] df8cd538ba largura=42
+Victoria
+
+[7] e8af225005 largura=102
+Austrália Ocidental

@@ -1,0 +1,3 @@
+# Praça Wi-Fi: Bola do MIME JR.
+#! nomes dialogo
+[0] Role a bola e mantenha o MIME JR. equilibrado em cima dela.

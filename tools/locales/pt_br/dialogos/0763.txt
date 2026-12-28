@@ -1,0 +1,9 @@
+# Pesquisa especial da Praça: segunda resposta. As perguntas estão no 0765.
+#! nomes dialogo
+[0,1,3,9] ~18:Não
+[2] ~41:O estilo
+[4] ~65:Dois ou três
+[5] ~50:Já adulto
+[6] ~49:Tipo Fogo
+[7] ~81:Defender antes
+[8] ~33:Amigos

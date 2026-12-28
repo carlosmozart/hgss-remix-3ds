@@ -1,0 +1,32 @@
+# Pesquisa especial da Praça: primeira resposta. As perguntas estão no 0765.
+#! nomes dialogo
+
+[0] 5397e0583f largura=15
+Sim
+
+[1] 5397e0583f largura=15
+Sim
+
+[2] 64856db200 largura=44
+A fofura
+
+[3] 5397e0583f largura=15
+Sim
+
+[4] 5ece027f2c largura=30
+Todos
+
+[5] 5b31fb7fb9 largura=57
+Na infância
+
+[6] 8a524a02c6 largura=55
+Tipo Grama
+
+[7] dc81e15feb largura=70
+Atacar antes
+
+[8] 280cfd1a5b largura=21
+Pais
+
+[9] 5397e0583f largura=15
+Sim

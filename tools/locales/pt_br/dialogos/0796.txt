@@ -1,0 +1,27 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+[0] ~36:Nenhum
+[1] ~70:Angermanland
+[2] ~43:Blekinge
+[3] ~46:Bohuslan
+[4] ~40:Dalarna
+[5] ~44:Dalsland
+[6] ~61:Gastrikland
+[7] ~40:Gotland
+[8] ~38:Halland
+[9] ~59:Halsingland
+[10] ~46:Jamtland
+[11] ~74:North Lapland
+[12] ~74:South Lapland
+[13] ~46:Medelpad
+[14] ~30:Narke
+[15] ~60:Norrbotten
+[16] ~28:Oland
+[17] ~160:Ostergotland / Vastergotland
+[18] ~30:Skane
+[19] ~40:Smaland
+[20] ~70:Sodermanland
+[21] ~40:Uppland
+[22] ~46:Varmland
+[23] ~72:Vasterbotten
+[24] ~64:Vastmanland

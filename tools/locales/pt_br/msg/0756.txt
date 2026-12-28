@@ -1,0 +1,83 @@
+# Praça Wi-Fi: sons dos Brinquedos e o nível de cada um.
+#! nomes dialogo
+
+[0] b76da5c8e6 largura=37
+Sino 01
+
+[1] fba236d271 largura=37
+Sino 02
+
+[2] 344b7f6fd7 largura=37
+Sino 03
+
+[3] a601b0b1ce largura=52
+Tambor 01
+
+[4] 3bbbe86ca5 largura=52
+Tambor 02
+
+[5] d96d31bdb5 largura=52
+Tambor 03
+
+[6] 386943c588 largura=46
+Prato 01
+
+[7] cbb4170b64 largura=46
+Prato 02
+
+[8] 91a84627d1 largura=46
+Prato 03
+
+[9] 979c38e3d0 largura=55
+Ondinha 01
+
+[10] e0e2205d2b largura=55
+Ondinha 02
+
+[11] ea6337a188 largura=55
+Ondinha 03
+
+[12] e411d20bd9 largura=41
+Sinal 01
+
+[13] 00de26084c largura=41
+Sinal 02
+
+[14] e7b84ccae3 largura=41
+Sinal 03
+
+[15] af1f4a1e62 largura=37
+Giro 01
+
+[16] 57801c17d9 largura=37
+Giro 02
+
+[17] bf8ddcb8ae largura=37
+Giro 03
+
+[18] 96ecf5bb56 largura=50
+Estalo 01
+
+[19] ce5aafcfda largura=50
+Estalo 02
+
+[20] ef459add17 largura=50
+Estalo 03
+
+[21] 9139c51919 largura=47
+Brilho 01
+
+[22] 004fff42e8 largura=47
+Brilho 02
+
+[23] 1ee5a74a68 largura=47
+Brilho 03
+
+[24] 571a3971b7 largura=44
+Balão 01
+
+[25] 23b260f087 largura=44
+Balão 02
+
+[26] 4fb81a8b4a largura=44
+Balão 03

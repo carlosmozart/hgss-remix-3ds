@@ -1,0 +1,5 @@
+# Praça Wi-Fi: eventos por horário.
+#! nomes dialogo
+[0] ~74:Show de Luzes
+[1] ~74:Show de Fogos
+[2] ~82:Desfile Pokémon

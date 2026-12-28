@@ -1,0 +1,20 @@
+# Animação da troca de Pokémon.
+#! nomes dialogo
+
+[0] de6fb073b3
+{STRVAR_1 0, 0, 0} vai ser enviado\npara {STRVAR_1 3, 2, 0}.
+
+[1] fa05ab90d6 largura=105
+Tchau, {STRVAR_1 0, 0, 0}!
+
+[2] f43a499290
+{STRVAR_1 3, 2, 0} enviou\n{STRVAR_1 0, 1, 0}.
+
+[3] 3a936b98c2 largura=135
+Cuide bem de {STRVAR_1 0, 1, 0}!
+
+[4] 620bcb5980 largura=160
+{STRVAR_1 0, 0, 0} vai ser oferecido.
+
+[5] 38b3d8f601 largura=132
+{STRVAR_1 0, 1, 0} foi retirado.

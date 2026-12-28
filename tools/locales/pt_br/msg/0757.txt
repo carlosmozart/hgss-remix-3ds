@@ -1,0 +1,86 @@
+# Praça Wi-Fi: painel de notícias.
+#! nomes dialogo
+
+[0] 39cfe5444f largura=48
+{COLOR 1}NOTÍCIAS{COLOR 0}
+
+[1] 64269f9bd2 largura=24
+HORA
+
+[2] 8c5f40d854
+PRAÇA\nGENTE
+
+[3] 9216f118e1 largura=94
+ÚLTIMAS NOTÍCIAS
+
+[5] e35908b924 largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0} procura gente para jogar… Vagas: {COLOR 1}{STRVAR_1 50, 2, 0}{COLOR 0}…
+
+[6] 96d01b24ce largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2} {STRVAR_1 3, 1, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0}, {COLOR 4}{STRVAR_1 3, 3, 0}{COLOR 0} e {COLOR 5}{STRVAR_1 3, 4, 0}{COLOR 0} estão jogando…
+
+[7] eb26a440df largura=900
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} e {COLOR 3}{STRVAR_1 3, 1, 0}{COLOR 0} estão conversando…
+
+[8] 577265580f largura=900
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} dividiu {COLOR 1}{STRVAR_3 2, 2, 0}{COLOR 0} com {COLOR 3}{STRVAR_1 3, 1, 0}{COLOR 0}…
+
+[9] f0d869dda7 largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0} entrou… Ainda há vagas: {COLOR 1}{STRVAR_1 50, 2, 0}{COLOR 0}…
+
+[10] f81c048910 largura=900
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 1, 0}{COLOR 0}, {COLOR 4}{STRVAR_1 3, 2, 0}{COLOR 0} e {COLOR 5}{STRVAR_1 3, 3, 0}{COLOR 0} estão vendo: {COLOR 1}{STRVAR_3 0, 4, 0}{COLOR 0}…
+
+[11] 4ce7f91795 largura=900
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 1, 0}{COLOR 0} e {COLOR 4}{STRVAR_1 3, 2, 0}{COLOR 0} estão vendo: {COLOR 1}{STRVAR_3 0, 3, 0}{COLOR 0}…
+
+[12] fb4d80e24c largura=900
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} e {COLOR 3}{STRVAR_1 3, 1, 0}{COLOR 0} estão vendo: {COLOR 1}{STRVAR_3 0, 2, 0}{COLOR 0}…
+
+[13] 6453a07938 largura=900
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} está vendo: {COLOR 1}{STRVAR_3 0, 1, 0}{COLOR 0}…
+
+[14] 6453a07938 largura=900
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} está vendo: {COLOR 1}{STRVAR_3 0, 1, 0}{COLOR 0}…
+
+[15] c628d9226d largura=900
+Está quase na hora do evento da Praça Wi-Fi: {COLOR 1}{STRVAR_3 1, 0, 0}{COLOR 0}…
+
+[16] c628d9226d largura=900
+Está quase na hora do evento da Praça Wi-Fi: {COLOR 1}{STRVAR_3 1, 0, 0}{COLOR 0}…
+
+[17] 11c1345d37 largura=900
+A Praça Wi-Fi vai fechar daqui a pouco. Esperamos a sua próxima visita.
+
+[18] 9e56e285ba largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0} e {COLOR 4}{STRVAR_1 3, 3, 0}{COLOR 0} estão jogando…
+
+[19] 99dcf9f21d largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0} e {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0} estão jogando…
+
+[20] c628d9226d largura=900
+Está quase na hora do evento da Praça Wi-Fi: {COLOR 1}{STRVAR_3 1, 0, 0}{COLOR 0}…
+
+[21] 281b868967 largura=900
+{COLOR 1}Uma visita muito especial{COLOR 0} parece ter chegado…
+
+[22] f04cd3db23 largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0} venceu…
+
+[23] 9ed538e4a8 largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0}, {COLOR 4}{STRVAR_1 3, 3, 0}{COLOR 0} e {COLOR 5}{STRVAR_1 3, 4, 0}{COLOR 0} estouraram dez balões ou mais…
+
+[24] 9c4dc5db50 largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0} e {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0} venceram…
+
+[25] 28bccf786b largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0} e {COLOR 4}{STRVAR_1 3, 3, 0}{COLOR 0} venceram…
+
+[26] 88c8bd1a8b largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0}, {COLOR 4}{STRVAR_1 3, 3, 0}{COLOR 0} e {COLOR 5}{STRVAR_1 3, 4, 0}{COLOR 0} venceram…
+
+[27] db9358c73e largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0} e {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0} estouraram dez balões ou mais…
+
+[28] 427a735bd7 largura=900
+{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{STRVAR_1 3, 1, 0}{COLOR 0}, {COLOR 3}{STRVAR_1 3, 2, 0}{COLOR 0} e {COLOR 4}{STRVAR_1 3, 3, 0}{COLOR 0} estouraram dez balões ou mais…

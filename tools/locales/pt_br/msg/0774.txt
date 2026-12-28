@@ -1,0 +1,71 @@
+# Torre de Batalha Wi-Fi: dados e desafios.
+#! nomes dialogo
+
+[0] 2abd93a7ea
+Número da Sala de Batalha (01-{STRVAR_1 51, 0, 0})\nBotão B: Cancelar{YESNO 0}
+
+[1] 4f6db39335
+Recebendo os dados: Categoria {STRVAR_1 51, 1, 0},\nSala {STRVAR_1 52, 0, 0}…
+
+[2] a426d06774
+Você não pode desafiar essa Sala de\nBatalha até a próxima atualização.\r
+
+[3] 847e5a93f2
+Os dados foram recebidos.\r
+
+[4] 4556fc75a8 largura=104
+Cancelar o desafio?
+
+[5] b3a4b93566
+Digite a Categoria da Sala (01-10)\npara ver os seus recordes.{YESNO 0}
+
+[6] 9a63cad6bb
+Digite o número da Sala de\nBatalha. (01-{STRVAR_1 51, 0, 0}){YESNO 0}
+
+[7] 28c3f4b235 largura=147
+Enviando os seus recordes…
+
+[8] bed0814263
+Os seus dados foram enviados.\r
+
+[9] 6a596c6f58
+Quer cancelar o recebimento dos dados?
+
+[10] 4ce6508073
+Digite o número da Sala de\nBatalha. (001-{STRVAR_1 52, 0, 0}){YESNO 0}
+
+[11] 4ce6508073
+Digite o número da Sala de\nBatalha. (001-{STRVAR_1 52, 0, 0}){YESNO 0}
+
+[12] 31f349c631 largura=134
+Nintendo Wi-Fi Connection
+
+[13] 02b1a42dc8
+A Torre de Batalha Wi-Fi está em\nmanutenção. Tente de novo mais tarde.\r
+
+[14] 1b39947a93
+A Torre de Batalha Wi-Fi está cheia.\nTente de novo mais tarde.\r
+
+[15] e8c447af0e
+Não foi possível se conectar à Torre de\nBatalha Wi-Fi.\rVoltando ao balcão.\r
+
+[16] 112132a49c
+A conexão com a Torre de Batalha\nWi-Fi caiu.\rVoltando ao balcão.\r
+
+[17] 1ff1d995dd
+Esse número não serve para a Torre de\nBatalha Wi-Fi.\r
+
+[18] 5e794c4b5e
+Desconectando da Nintendo\nWi-Fi Connection…
+
+[19] 72d4286af1
+Você se desconectou da Nintendo\nWi-Fi Connection.
+
+[20] b6829f46f4 largura=34
+{ALN_CENTER}Voltar
+
+[21] 295b444ac8 largura=36
+{ALN_CENTER}Pronto
+
+[22] e6d6f0a505 largura=21
+{ALN_CENTER}Sair

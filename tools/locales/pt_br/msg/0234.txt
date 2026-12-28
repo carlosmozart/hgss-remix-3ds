@@ -1,0 +1,11 @@
+# Teste do microfone.
+#! nomes dialogo
+
+[0] bc5f49ab81 largura=50
+Microfone
+
+[1] 14ca775591
+Diga alguma coisa\nbem no microfone.
+
+[2] b6829f46f4 largura=34
+{ALN_CENTER}Voltar

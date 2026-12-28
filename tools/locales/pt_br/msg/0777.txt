@@ -1,0 +1,302 @@
+# Praça Wi-Fi: atendentes, pesquisa e perfis.
+#! nomes dialogo
+
+[0] 8e0025e52c
+Boas-vindas à Praça Wi-Fi!\rCada visitante recebe um Brinquedo\nemprestado. Este é o seu!\r
+
+[1] 88b7819ec1 largura=112
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_3 2, 1, 0}!
+
+[2] ca02ca5c12
+Espero que você se divirta até o fim.\r
+
+[3] 8584fde98a
+A sua visita à Praça Wi-Fi está quase\nno fim.\rAgradecemos a sua visita.\nVolte sempre!\r
+
+[4] f489d5ff2e
+Aliás, qual é o seu tipo hoje?\rQuer se definir com dois tipos?\r
+
+[5] e40c568c88 largura=168
+Qual é o seu primeiro tipo hoje?
+
+[6] 6b82fb45ec largura=54
+{STRVAR_1 15, 0, 0}
+
+[7] ff74091bb2 largura=68
+Não escolher
+
+[8] af54482655 largura=173
+Quer escolher o tipo {STRVAR_1 15, 0, 0}?
+
+[10] b42b6dd529 largura=168
+Qual é o seu segundo tipo hoje?
+
+[11] 7f542599ce
+Entendi! Você escolheu os tipos\n{STRVAR_1 15, 0, 0} e {STRVAR_1 15, 1, 0}.\r
+
+[12] dc40fea6ce
+Entendi!\nVocê escolheu o tipo {STRVAR_1 15, 0, 0}.\r
+
+[15] 3cf745d640
+Boas-vindas à Praça Wi-Fi!\rEste é o balcão de informações.\r
+
+[16] 3e072127cf
+O que você quer saber?\r
+
+[18] 7f6cd9ae05
+Há um globo gigante perto da entrada\nda Praça Wi-Fi.\rO globo se chama Perfis dos Visitantes\ne mostra o lugar e a hora local de quem\festá na Praça Wi-Fi.\rPara ver os visitantes, aperte o Botão\nA e olhe o painel que aparece.\rOlhe também os balões que passam\nflutuando de vez em quando.\r
+
+[19] c8ec609d98
+As Notícias da Praça são um painel que\nmostra o que acontece na Praça Wi-Fi.\rSe não souber o que fazer, dê uma\nolhada nas Notícias da Praça.\r
+
+[20] dfb1d1e383
+O Carimbo de Pegadas é um painel onde\nvocê brinca com as pegadas dos Pokémon\fda sua equipe.\rHá dois painéis, um preto e um branco.\nBrinque com o que preferir.\r
+
+[22] fcdd5150f8
+Esperamos que você se divirta na Praça\nWi-Fi até o tempo acabar.\r
+
+[23] 4f672ef3d3
+Os Brinquedos só existem na\nPraça Wi-Fi.\rAlém de brincar só com o seu, você pode\ndividir Brinquedos com os amigos.\rOs Brinquedos também evoluem quando\nvocê joga os Jogos da Praça.\rEsperamos que você invente o seu\npróprio jeito de brincar!\r
+
+[24] 23c0b03ec2
+{STRVAR_3 0, 0, 0}\né um dos Jogos da Praça.\rAté quatro jogadores podem participar.\rA regra é simples: jogue Frutas na boca\ndo SWALOT, que não para de girar.\rQuem fizer mais pontos ganha uma\nevolução do Brinquedo.\r
+
+[25] 79e938db9d
+{STRVAR_3 0, 0, 0}\né um dos Jogos da Praça.\rAté quatro jogadores podem participar.\rA regra é simples: role a bola sem\ndeixar o MIME JR. cair.\rQuem mantiver o MIME JR.\nna bola por mais tempo ganha uma\fevolução do Brinquedo.\r
+
+[26] 64ee9e3491
+{STRVAR_3 0, 0, 0}\né um dos Jogos da Praça.\rAté quatro jogadores podem participar.\rA regra é simples: encha os balões\naté estourarem.\rSe estourarem pelo menos dez, cada\nparticipante ganha uma evolução\fdo Brinquedo.\r
+
+[27] 6a2033931f
+Quando resta menos da metade do tempo\nda visita, os holofotes da Praça Wi-Fi\fse acendem.\rEsperamos que você goste desse\nclima diferente.\r
+
+[28] a376deef7e
+Quando a visita está quase no fim, as\nluzes se apagam.\rEntão começa um show de fogos em toda\na Praça Wi-Fi.\rEsperamos que você aproveite os fogos\nno fim da sua visita.\r
+
+[29] b29848ae8f
+Quando o tempo da visita acaba, os\nCarros do Desfile aparecem no fundo da\fPraça Wi-Fi, à direita.\rSão veículos com o formato de Pokémon.\rVocê pode subir em um Carro e voltar\nao Centro Pokémon, ou se despedir\fdos amigos.\rAtenção: depois de subir em um Carro,\nvocê não pode descer até ele sair da\fPraça Wi-Fi. Então, a conexão com a\fNintendo WFC termina.\r
+
+[30] 4981afc2e4
+Você pode participar da Pesquisa da\nPraça na máquina ao lado do balcão\fde informações.\rPara saber mais, pergunte à atendente\nao lado do monitor.\r
+
+[31] 37898993cf largura=60
+BRINQUEDOS
+
+[32] 51bc32f5ef largura=80
+JOGOS DA PRAÇA
+
+[33] 1f86284320 largura=36
+PERFIS
+
+[34] 309472ca6a largura=48
+NOTÍCIAS
+
+[35] 2d4fa16c18 largura=42
+PEGADAS
+
+[36] 985acaad92 largura=42
+EVENTOS
+
+[37] bb1b38004d largura=24
+SAIR
+
+[38] 648f00e08c largura=1
+{STRVAR_3 0, 0, 0}
+
+[39] 603f6a841f largura=1
+{STRVAR_3 1, 0, 0}
+
+[40] 82f47afc47 largura=48
+PESQUISA
+
+[41] c659c0153b
+Role a bola e mantenha o MIME JR.\nequilibrado em cima dela.
+
+[42] c8ab29c4dc
+Jogue Frutas na boca do SWALOT, que\nnão para de girar.
+
+[43] 904dab1f26
+Aperte a bomba do WOBBUFFET e estoure\nbalões em equipe.
+
+[44] 564450063c largura=28
+Nº ID
+
+[45] a9d371451b largura=24
+NOME
+
+[46] 40c3322b3b largura=30
+LUGAR
+
+[48] 10dc42d2a3 largura=60
+ATIVIDADES
+
+[49] cc31510fba largura=42
+{STRVAR_1 55, 0, 0}
+
+[50] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[51] 5d43bea119
+{STRVAR_1 36, 0, 0}\n{STRVAR_1 37, 1, 0}
+
+[54] 648f00e08c largura=1
+{STRVAR_3 0, 0, 0}
+
+[55] 3b93fd2d04 largura=24
+????
+
+[56] ed239ea702 largura=100
+LEMA DE {STRVAR_1 3, 0, 0}
+
+[59] 023d4a1452 largura=90
+{STRVAR_1 28, 0, 0}
+
+[60] 503c5e6765 largura=90
+{STRVAR_1 28, 1, 0}
+
+[61] b81dd83295 largura=90
+{STRVAR_1 28, 2, 0}
+
+[62] 068b5a1136 largura=90
+{STRVAR_1 28, 3, 0}
+
+[63] 0127943b1d largura=129
+Botão X: Mudar de perfil
+
+[64] d6ec6ca787 largura=40
+Goldver
+
+[65] 01366a98a3
+Sair da Praça Wi-Fi e voltar ao\nCentro Pokémon?\r
+
+[66] a0509b7780 largura=18
+NÃO
+
+[67] 8fff039853 largura=18
+SIM
+
+[68] 33b0112f32
+GENTE: {STRVAR_1 50, 0, 0}\nVAGAS:{CURSOR_X 51}{STRVAR_1 50, 1, 0}
+
+[69] 076e33777c largura=48
+JOGANDO…
+
+[70] acc5c5f607
+O tempo acabou.\nA Praça Wi-Fi está fechando.
+
+[72] 2593f3e56e
+Esta atração está com muita gente:\n{STRVAR_3 0, 0, 0}.\rPedimos mil desculpas, mas espere um\npouco antes de voltar.\r
+
+[73] 526c8883d6
+Oi, boas-vindas à Praça Wi-Fi!\rQuer saber o que eu recomendo?\n{STRVAR_3 0, 0, 0}!\rSe você for bem em um Jogo da Praça, o\nseu Brinquedo pode evoluir.\rSe nunca jogou um Jogo da Praça, vá em\nfrente e aceite o desafio!\r
+
+[74] 4a046345a2
+Oi, boas-vindas à Praça Wi-Fi!\rQuer saber o que eu recomendo?\nO Carimbo de Pegadas!\rVeja o que acontece alguns segundos\ndepois de carimbar!\rSe nunca experimentou, vá em frente.\nHá dois painéis!\r
+
+[75] 290329c2c1
+Oi, boas-vindas à Praça Wi-Fi!\rQuer saber o que eu recomendo?\nConversar com os amigos!\rPode dar um friozinho na barriga, mas\nnão tenha medo!\rAlém de conversar, vocês também podem\ntrocar Brinquedos.\rDeixe a vergonha de lado!\nÉ muito divertido!\r
+
+[76] db46633e27
+Espero que você se divirta bastante\naté a Praça Wi-Fi fechar!\r
+
+[77] f13891ac9e
+Oi, boas-vindas à Praça Wi-Fi!\rQuer saber o que eu recomendo?\n{STRVAR_3 0, 0, 0}!\rVocê descobre os eventos da Praça\nWi-Fi e as novidades dos seus amigos.\rÉ muito prático!\r
+
+[78] 9bab011181
+O Desfile Pokémon está passando!\rOs lugares nos Carros são limitados!\rSe quiser andar em um Carro, suba logo!\r
+
+[79] fd85cf8cab
+Oi, boas-vindas à Praça Wi-Fi!\rQuer saber o que eu recomendo?\nA Pesquisa da Praça!\rÉ uma chance de saber mais sobre os\nvisitantes da Praça Wi-Fi.\rVocê pode dar a sua opinião na pesquisa\naté os holofotes se acenderem.\rNão deixe de dizer o que pensa para os\noutros Treinadores!\r
+
+[81] 1b2d8f56cc
+Olá, eu cuido das Pesquisas da Praça.\rAqui você pode participar de uma\nPesquisa da Praça.\rVocê vota no monitor ao meu lado.\rOu será que quer saber mais?\r
+
+[85] 0fdd00291c
+Participe de uma pesquisa e saiba mais\nsobre os visitantes da Praça Wi-Fi.\rVocê pode participar até os holofotes\nse acenderem.\rVocê pode ver dois resultados.\rPrimeiro, os da pesquisa atual, só\ndesta Praça Wi-Fi.\rDepois, os da pesquisa da semana\npassada, de todas as Praças Wi-Fi.\rParticipe da Pesquisa da Praça no\nmonitor ao meu lado.\r
+
+[87] 3989f21f31
+Agradecemos a sua participação na\nPesquisa da Praça.\rOs resultados saem quando os holofotes\nda Praça se acenderem.\rDepois disso, dá para vê-los até o fim\ndo Desfile Pokémon.\rNão deixe de voltar para ver\nos resultados!\r
+
+[88] 6c83b6be35
+Os resultados estão no monitor ao meu\nlado. São bem interessantes.\r
+
+[91] 9095897bb4
+O prazo acabou. A Pesquisa da Praça\nestá encerrada.\r
+
+[92] 030d770c83
+Pesquisa da Praça!\r
+
+[93] 5ebef5d0cd
+Pesquisa Especial!\r
+
+[94] 4aeef4261b largura=153
+Quer participar da Pesquisa?
+
+[95] d737c3ed79
+Quer participar da Pesquisa Especial\nda Praça?
+
+[96] 14f744ed9c largura=135
+Enviando a sua resposta…
+
+[97] 284aaa6207
+A sua resposta foi enviada.\r
+
+[98] 6f2077e4f1
+Os resultados saem quando os holofotes\nda Praça se acenderem.\rDepois disso, dá para vê-los até o fim\ndo Desfile Pokémon.\rNão deixe de voltar para ver\nos resultados!\r
+
+[99] 9c2d5f63fa
+Agradecemos a sua participação na\nPesquisa Especial da Praça.\rOs resultados saem quando os holofotes\nda Praça se acenderem.\rDepois disso, dá para vê-los até o fim\ndo Desfile Pokémon.\rNão deixe de voltar para ver\nos resultados!\r
+
+[103] 20540a05be
+Desta vez, a Pesquisa perguntou…\r
+
+[104] 17ad1bbf8a
+Vamos ver as respostas!\r
+
+[105] 221b7a8eac
+Desta vez, a Pesquisa Especial da\nPraça perguntou…\r
+
+[107] 2f1c108208
+Estes são os resultados da Pesquisa da\nPraça atual.\rSão só os desta Praça Wi-Fi.\r
+
+[108] ea52123e6e
+Estes são os resultados da Pesquisa\nEspecial da Praça atual.\rSão só os desta Praça Wi-Fi.\r
+
+[109] fcff72ee75 largura=104
+RESULTADOS DE HOJE
+
+[110] 8307985be1 largura=56
+{STRVAR_1 3, 0, 0}
+
+[111] 470d21ca29
+Quer ver os resultados da Pesquisa da\nPraça da semana passada?
+
+[112] a8d08d14bc
+Não houve Pesquisa semana passada.\r
+
+[113] 2efd5df380
+Semana passada, a Pesquisa foi…\r
+
+[114] 17ad1bbf8a
+Vamos ver as respostas!\r
+
+[115] e583abd141
+Semana passada, a Pesquisa Especial da\nPraça perguntou…\r
+
+[117] 9c9b24c53e
+Estes são os resultados da Pesquisa da\nPraça da semana passada.\rÉ a soma dos resultados de todas as\nPraças Wi-Fi.\r
+
+[118] f1ca3b9ea6
+Estes são os resultados da Pesquisa\nEspecial da semana passada.\rÉ a soma dos resultados de todas as\nPraças Wi-Fi.\r
+
+[119] ae1b431ad5 largura=82
+SEMANA PASSADA
+
+[120] b4ef3e2805
+Contamos com a sua participação na\npróxima Pesquisa da Praça!\r
+
+[122] 17132865f3
+A Pesquisa está encerrada.\r
+
+[124] a911b09fb9 largura=111
+{COLOR 2}{STRVAR_1 3, 0, 0}{COLOR 0} recebeu {STRVAR_3 2, 1, 0}.

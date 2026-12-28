@@ -355,7 +355,15 @@ Pokédex estão conferidas no console.
   - [x] Pessoa que cria e troca os grupos (`0204`) e janelas de espera e regras das batalhas e
         do Pokéathlon em conexão (`0182`), em 28/12/2026.
   - [ ] Ver em jogo: exige duas pessoas em conexão, menos a recepção e a atendente.
-- [ ] Pokéwalker, GTS e Mystery Gift.
+- [ ] Funções de conexão:
+  - [x] Textos, em 28/12/2026: Pokéwalker (`0274`, `0275`, `0276`, `0280`), Presente Misterioso
+        (`0247`), troca (`0179`, `0183`), migração para o Pal Park (`0301`), erros (`0041`, `0800`),
+        Clube Wi-Fi e Bloco de Amigos (`0267`, `0778`, `0779`), GTS (`0775`), Torre de Batalha Wi-Fi
+        (`0028`, `0774`), Geonet e países (`0186`, `0780` a `0798`), Wii (`0188`) e Praça Wi-Fi
+        (`0236`, `0753` a `0767`, `0776`, `0777`, `0801`).
+  - [ ] Ver em jogo. Várias dependem dos servidores da Nintendo ou de outro aparelho; dá para ver
+        sem eles o Bloco de Amigos, a Geonet, o começo do Pokéwalker e do Presente Misterioso.
+  - [ ] Países e regiões seguem a ordem alfabética do inglês.
 - [ ] **Gráficos com palavras:** inventário, depois ícones de tipo e condição,
       botões da tela de toque, títulos e logo. Só arte própria no repositório; o
       resto é redesenhado a partir da ROM do jogador.
@@ -633,5 +641,5 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir o que ainda aparece em inglês na campanha: as funções
-   de conexão, com as imagens delas.
+2. Traduzir o que ainda aparece em inglês na campanha: as imagens
+   das funções de conexão.

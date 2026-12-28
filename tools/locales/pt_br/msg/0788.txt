@@ -1,0 +1,71 @@
+# Regiões de um país, na Geonet e nos perfis. Os nomes sem forma em português ficam como estão.
+#! nomes dialogo
+
+[0] 6eef664840 largura=36
+Nenhum
+
+[1] 8dd0fa8e40 largura=48
+Aquitaine
+
+[2] 583510e940 largura=34
+Alsace
+
+[3] 2a84e03e65 largura=72
+Ile de France
+
+[4] 6c5411ecdc largura=48
+Auvergne
+
+[5] 3badc035b8 largura=63
+Cote d’Azur
+
+[6] d00db3e502 largura=30
+Corse
+
+[7] 99bbd4d4e8 largura=102
+Champagne-Ardenne
+
+[8] f3f4ae4f25 largura=103
+Nord-Pas-de-Calais
+
+[9] 2922190d93 largura=51
+Normandie
+
+[10] 6cfaa8f837 largura=42
+Picardie
+
+[11] 79b6597834 largura=78
+Franche-Comte
+
+[12] 059747fd3d largura=54
+Bourgogne
+
+[13] 6cb96445b0 largura=48
+Bretagne
+
+[14] 41723d2153 largura=48
+Provence
+
+[15] f07177b447 largura=91
+Pays-de-la-Loire
+
+[16] ddaa8d4a73 largura=93
+Poitou-Charentes
+
+[17] abb249f19e largura=72
+Midi-Pyrenees
+
+[18] 35e0b76ab2 largura=113
+Languedoc-Roussillon
+
+[19] 788ad44713 largura=42
+Limousin
+
+[20] e25186b02f largura=64
+Rhone-Alpes
+
+[21] 5d404cd1aa largura=45
+Lorraine
+
+[22] 9faa197393 largura=27
+Loire

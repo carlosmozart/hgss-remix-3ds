@@ -1,0 +1,3 @@
+# Praça Wi-Fi: Gula do SWALOT.
+#! nomes dialogo
+[0] ~188:Jogue Frutas na bocona do SWALOT!

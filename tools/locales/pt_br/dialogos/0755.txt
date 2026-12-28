@@ -1,0 +1,13 @@
+# Praça Wi-Fi: nomes dos jogos e das atrações.
+#! nomes dialogo
+[0] ~78:Gula do SWALOT
+[1] ~87:Bola do MIME JR.
+[2] ~100:Estouro WOBBUFFET
+[3] ~94:Pegadas (Branco)
+[4] ~88:Pegadas (Preto)
+[5] ~112:Perfis dos Visitantes
+[6] ~93:Notícias da Praça
+[7] ~24:Chat
+[8] ~57:Brinquedos
+[9] ~107:Troca de Brinquedos
+[10] ~24:????

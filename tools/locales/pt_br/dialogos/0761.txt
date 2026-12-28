@@ -1,0 +1,51 @@
+# Pesquisa da Praça: perguntas.
+#! nomes dialogo
+[0] ~195:De que tipo de aventura você gosta?
+[1] Que tipo de Treinador você queria ser?
+[2] Com que tipo de Pokémon você começou a sua aventura?
+[3] Quando joga com alguém, o que você faz?
+[4] Você já trocou Pokémon pela Nintendo Wi-Fi Connection?
+[5] ~108:Aonde você vai mais?
+[6] O que mais importa para você nos seus Pokémon?
+[7] ~183:Onde você costuma jogar Pokémon?
+[8] ~143:O que você já fez jogando?
+[9] Que condição você detesta ver nos seus Pokémon?
+[10] Que condição você causa para capturar um Pokémon com poucos PS?
+[11] O que você mais usa na sua aventura?
+[12] ~175:Onde você mais captura Pokémon?
+[13] ~143:Quando você joga Pokémon?
+[14] ~130:Quem são os seus rivais?
+[15] Que item você queria usar em você?
+[16] ~184:De qual Jogo da Praça você gosta?
+[17] ~148:O que você olha nos golpes?
+[18] Você deixa o seu Pokémon favorito evoluir?
+[19] ~172:Que bebida parece mais gostosa?
+[20] Que item você mais queria vestir?
+[21] ~179:De que presente você mais gosta?
+[22] Que tipo de Pokémon você mais gosta de receber?
+[23] De que tipo de Líder de Ginásio você mais gosta?
+[24] O que o seu Pokémon favorito é para você?
+[25] O que você faria se fosse um Pokémon?
+[26] ~121:O que mais irrita você?
+[27] De que músicas de Pokémon você mais gosta?
+[28] ~143:O que você faz com as MTs?
+[29] ~165:Como são as suas Caixas do PC?
+[30] Como são os níveis dos seis Pokémon da sua equipe?
+[31] ~170:O que os seus Pokémon seguram?
+[32] As pessoas sabem que você gosta de Pokémon?
+[33] ~174:Como você gosta de se deslocar?
+[34] ~205:O que você gosta de fazer na batalha?
+[35] Do que você mais gosta nos seus Pokémon?
+[36] O que dá mais medo em Pokémon?
+[37] ~148:Você guarda o seu dinheiro?
+[38] O que você gostaria de ser, entre estas opções?
+[39] O que é mais importante em um Pokémon?
+[40] Algum Treinador tinha o mesmo nome que você?
+[41] Que apelidos você dá aos seus Pokémon?
+[42,45] ~174:Que golpe você mais queria usar?
+[43] O que você faz se um Pokémon é envenenado?
+[44] Você conhece alguém parecido com um Líder de Ginásio?
+[46] Você já desenhou algum Pokémon?
+[47] O que desperta a sua curiosidade nos visitantes da Praça?
+[48] ~214:No que você se concentra nas batalhas?
+[49] ~214:De que tipo de Pokémon você mais gosta?

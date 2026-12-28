@@ -1,0 +1,44 @@
+# Desenho em grupo da Sala União e assinatura do Cartão.
+#! nomes dialogo
+
+[0] fad43b1d1c largura=105
+{STRVAR_1 1, 0, 0} entrou.
+
+[1] 2cfe1f1d5e largura=132
+Quer parar de desenhar?
+
+[2] 945bb14029 largura=90
+{STRVAR_1 1, 0, 0} saiu.
+
+[3] a9c7c0d44d
+{STRVAR_1 1, 0, 0}, que liderava, saiu. O grupo\nvai se desfazer.
+
+[4] 1d1c9ed1c5
+Se quem lidera sair, o grupo vai se\ndesfazer. Tudo bem?
+
+[5] 31d0b29fa6
+Não há ninguém no grupo. O grupo vai\nse desfazer.
+
+[6] a39daaee2f largura=147
+O desenho em grupo acabou.
+
+[7] 5860c84587 largura=24
+SAIR
+
+[8] b14a41eeb9 largura=60
+{STRVAR_1 1, 0, 0}
+
+[9] 0ed85cbe3e largura=122
+Deixe o seu autógrafo!
+
+[10] 9c7658b84b largura=52
+Está bom?
+
+[11] 1568a606ff
+Quer apagar\no seu autógrafo?
+
+[12] e782e7728e largura=36
+PRONTO
+
+[13] 530d8c1f6f largura=132
+Você entrou no desenho!

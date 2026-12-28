@@ -1,0 +1,233 @@
+# Lugares de encontro dos Pokémon de evento.
+#! nomes dialogo
+
+[0] e57390c15d largura=54
+Belo lugar
+
+[1] a30cc96994 largura=82
+Pokémon Ranger
+
+[2] 307f68e88e largura=79
+Lugar distante
+
+[3] 0d1710f45f largura=71
+Filme Pokémon
+
+[4] d84849e6c6 largura=87
+Filme Pokémon 06
+
+[5] 73618cf728 largura=87
+Filme Pokémon 07
+
+[6] f9329f67ee largura=87
+Filme Pokémon 08
+
+[7] 2c37a096c1 largura=87
+Filme Pokémon 09
+
+[8] ae12b3210a largura=87
+Filme Pokémon 10
+
+[9] 534ca18224 largura=87
+Filme Pokémon 11
+
+[10] aac355cb9f largura=87
+Filme Pokémon 12
+
+[11] 4052ff2e6b largura=87
+Filme Pokémon 13
+
+[12] 36a42449d3 largura=87
+Filme Pokémon 14
+
+[13] 1d1f5cb5e5 largura=87
+Filme Pokémon 15
+
+[14] 8cd4f007d3 largura=87
+Filme Pokémon 16
+
+[15] e7d76244bf largura=88
+Desenho Pokémon
+
+[16] d885ae33b4 largura=62
+Space World
+
+[17] 49b302e38b largura=78
+Space World 06
+
+[18] e755e6dc6d largura=78
+Space World 07
+
+[19] 70403a2add largura=78
+Space World 08
+
+[20] 1da677ae81 largura=78
+Space World 09
+
+[21] 4735d0d6c2 largura=78
+Space World 10
+
+[22] 67a35bc628 largura=78
+Space World 11
+
+[23] 90c34f67d7 largura=78
+Space World 12
+
+[24] 397db0526e largura=78
+Space World 13
+
+[25] 0199c83336 largura=78
+Space World 14
+
+[26] f2770e9686 largura=78
+Space World 15
+
+[27] 6c8081ff0e largura=78
+Space World 16
+
+[28] 5b6186646e largura=76
+Festa Pokémon
+
+[29] 69edc3d5da largura=92
+Festa Pokémon 06
+
+[30] c85e80598b largura=92
+Festa Pokémon 07
+
+[31] cf3da8a11a largura=92
+Festa Pokémon 08
+
+[32] b1f7877121 largura=92
+Festa Pokémon 09
+
+[33] 5753d63c1c largura=92
+Festa Pokémon 10
+
+[34] b171da6b98 largura=92
+Festa Pokémon 11
+
+[35] e7f85f4beb largura=92
+Festa Pokémon 12
+
+[36] 22d4f5ca8d largura=92
+Festa Pokémon 13
+
+[37] 1371e3fdb5 largura=92
+Festa Pokémon 14
+
+[38] f3d316c32a largura=92
+Festa Pokémon 15
+
+[39] a11de9c923 largura=92
+Festa Pokémon 16
+
+[40] f2f4cba921 largura=48
+POKéPARK
+
+[41] 658df1cbba largura=64
+POKéPARK 06
+
+[42] e7e471bce6 largura=64
+POKéPARK 07
+
+[43] c3628ce199 largura=64
+POKéPARK 08
+
+[44] 41c20544c6 largura=64
+POKéPARK 09
+
+[45] f78cda4a86 largura=64
+POKéPARK 10
+
+[46] 2174ff2f32 largura=64
+POKéPARK 11
+
+[47] cfb48b88bc largura=64
+POKéPARK 12
+
+[48] 097da7c505 largura=64
+POKéPARK 13
+
+[49] 83fd56a12b largura=64
+POKéPARK 14
+
+[50] ed223507a9 largura=64
+POKéPARK 15
+
+[51] e85363a9f6 largura=64
+POKéPARK 16
+
+[52] f9faef7997 largura=82
+Centro Pokémon
+
+[53] f12a4a9b8d largura=46
+CP Tokyo
+
+[54] 4f6d470ae2 largura=46
+CP Osaka
+
+[55] a1a8fd0231 largura=58
+CP Fukuoka
+
+[56] 482869b0d8 largura=52
+CP Nagoya
+
+[57] cf4ea4b4d6 largura=58
+CP Sapporo
+
+[58] 8bc6f69872 largura=64
+CP Yokohama
+
+[59] 9bab0e7b50 largura=77
+Nintendo World
+
+[60] bfce4f7ce1 largura=82
+Evento Pokémon
+
+[61] dd06d58b5e largura=98
+Evento Pokémon 06
+
+[62] 869d33932e largura=98
+Evento Pokémon 07
+
+[63] 25ea556345 largura=98
+Evento Pokémon 08
+
+[64] 7ac87b61a1 largura=98
+Evento Pokémon 09
+
+[65] a01dafcbf7 largura=98
+Evento Pokémon 10
+
+[66] c9d4dc415d largura=98
+Evento Pokémon 11
+
+[67] 67a80d6516 largura=98
+Evento Pokémon 12
+
+[68] 47d8cb9c6e largura=98
+Evento Pokémon 13
+
+[69] bcc48d7ecb largura=98
+Evento Pokémon 14
+
+[70] d1ba40c44b largura=98
+Evento Pokémon 15
+
+[71] e4c9d5be10 largura=98
+Evento Pokémon 16
+
+[72] 9081f42aaa largura=64
+Evento Wi-Fi
+
+[73] 9747610fb6 largura=61
+Brinde Wi-Fi
+
+[74] afee045c0d largura=92
+Fã-Clube Pokémon
+
+[75] 5762e57f08 largura=84
+Local do Evento
+
+[76] 094cc4fb1f largura=77
+Evento Musical

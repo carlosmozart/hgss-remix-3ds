@@ -1,0 +1,101 @@
+# Praça Wi-Fi: atendentes, pesquisa e perfis.
+#! nomes dialogo
+[0] Boas-vindas à Praça Wi-Fi!|Cada visitante recebe um Brinquedo emprestado. Este é o seu!|
+[1] ~112:{V3, 0, 0} recebeu {STRVAR_3 2, 1, 0}!
+[2] Espero que você se divirta até o fim.|
+[3] A sua visita à Praça Wi-Fi está quase no fim.|Agradecemos a sua visita. Volte sempre!|
+[4] Aliás, qual é o seu tipo hoje?|Quer se definir com dois tipos?|
+[5] ~168:Qual é o seu primeiro tipo hoje?
+[6] ~54:{V15, 0, 0}
+[7] ~68:Não escolher
+[8] ~173:Quer escolher o tipo {V15, 0, 0}?
+[10] ~168:Qual é o seu segundo tipo hoje?
+[11] Entendi! Você escolheu os tipos {V15, 0, 0} e {V15, 1, 0}.|
+[12] Entendi! Você escolheu o tipo {V15, 0, 0}.|
+[15] Boas-vindas à Praça Wi-Fi!|Este é o balcão de informações.|
+[16] O que você quer saber?|
+[18] Há um globo gigante perto da entrada da Praça Wi-Fi.|O globo se chama Perfis dos Visitantes e mostra o lugar e a hora local de quem está na Praça Wi-Fi.|Para ver os visitantes, aperte o Botão A e olhe o painel que aparece.|Olhe também os balões que passam flutuando de vez em quando.|
+[19] As Notícias da Praça são um painel que mostra o que acontece na Praça Wi-Fi.|Se não souber o que fazer, dê uma olhada nas Notícias da Praça.|
+[20] O Carimbo de Pegadas é um painel onde você brinca com as pegadas dos Pokémon da sua equipe.|Há dois painéis, um preto e um branco. Brinque com o que preferir.|
+[22] Esperamos que você se divirta na Praça Wi-Fi até o tempo acabar.|
+[23] Os Brinquedos só existem na Praça Wi-Fi.|Além de brincar só com o seu, você pode dividir Brinquedos com os amigos.|Os Brinquedos também evoluem quando você joga os Jogos da Praça.|Esperamos que você invente o seu próprio jeito de brincar!|
+[24] {STRVAR_3 0, 0, 0}//é um dos Jogos da Praça.|Até quatro jogadores podem participar.|A regra é simples: jogue Frutas na boca do SWALOT, que não para de girar.|Quem fizer mais pontos ganha uma evolução do Brinquedo.|
+[25] {STRVAR_3 0, 0, 0}//é um dos Jogos da Praça.|Até quatro jogadores podem participar.|A regra é simples: role a bola sem deixar o MIME JR. cair.|Quem mantiver o MIME JR. na bola por mais tempo ganha uma evolução do Brinquedo.|
+[26] {STRVAR_3 0, 0, 0}//é um dos Jogos da Praça.|Até quatro jogadores podem participar.|A regra é simples: encha os balões até estourarem.|Se estourarem pelo menos dez, cada participante ganha uma evolução do Brinquedo.|
+[27] Quando resta menos da metade do tempo da visita, os holofotes da Praça Wi-Fi se acendem.|Esperamos que você goste desse clima diferente.|
+[28] Quando a visita está quase no fim, as luzes se apagam.|Então começa um show de fogos em toda a Praça Wi-Fi.|Esperamos que você aproveite os fogos no fim da sua visita.|
+[29] Quando o tempo da visita acaba, os Carros do Desfile aparecem no fundo da Praça Wi-Fi, à direita.|São veículos com o formato de Pokémon.|Você pode subir em um Carro e voltar ao Centro Pokémon, ou se despedir dos amigos.|Atenção: depois de subir em um Carro, você não pode descer até ele sair da Praça Wi-Fi. Então, a conexão com a Nintendo WFC termina.|
+[30] Você pode participar da Pesquisa da Praça na máquina ao lado do balcão de informações.|Para saber mais, pergunte à atendente ao lado do monitor.|
+[31] ~60:BRINQUEDOS
+[32] ~80:JOGOS DA PRAÇA
+[33] ~36:PERFIS
+[34] ~48:NOTÍCIAS
+[35] ~42:PEGADAS
+[36] ~42:EVENTOS
+[37] ~24:SAIR
+[40] ~48:PESQUISA
+[41] Role a bola e mantenha o MIME JR. equilibrado em cima dela.
+[42] Jogue Frutas na boca do SWALOT, que não para de girar.
+[43] Aperte a bomba do WOBBUFFET e estoure balões em equipe.
+[44] ~28:Nº ID
+[45] ~24:NOME
+[46] ~30:LUGAR
+[48] ~60:ATIVIDADES
+[51] {V36, 0, 0}//{V37, 1, 0}
+[56] ~100:LEMA DE {V3, 0, 0}
+[63] ~129:Botão X: Mudar de perfil
+[64] ~40:Goldver
+[65] Sair da Praça Wi-Fi e voltar ao Centro Pokémon?|
+[66] ~18:NÃO
+[67] ~18:SIM
+[68] GENTE: {V50, 0, 0}//VAGAS:{CURSOR_X 51}{V50, 1, 0}
+[69] ~48:JOGANDO...
+[70] O tempo acabou. A Praça Wi-Fi está fechando.
+[72] Esta atração está com muita gente://{STRVAR_3 0, 0, 0}.|Pedimos mil desculpas, mas espere um pouco antes de voltar.|
+[73] Oi, boas-vindas à Praça Wi-Fi!|Quer saber o que eu recomendo?//{STRVAR_3 0, 0, 0}!|Se você for bem em um Jogo da Praça, o seu Brinquedo pode evoluir.|Se nunca jogou um Jogo da Praça, vá em frente e aceite o desafio!|
+[74] Oi, boas-vindas à Praça Wi-Fi!|Quer saber o que eu recomendo?//O Carimbo de Pegadas!|Veja o que acontece alguns segundos depois de carimbar!|Se nunca experimentou, vá em frente. Há dois painéis!|
+[75] Oi, boas-vindas à Praça Wi-Fi!|Quer saber o que eu recomendo?//Conversar com os amigos!|Pode dar um friozinho na barriga, mas não tenha medo!|Além de conversar, vocês também podem trocar Brinquedos.|Deixe a vergonha de lado! É muito divertido!|
+[76] Espero que você se divirta bastante até a Praça Wi-Fi fechar!|
+[77] Oi, boas-vindas à Praça Wi-Fi!|Quer saber o que eu recomendo?//{STRVAR_3 0, 0, 0}!|Você descobre os eventos da Praça Wi-Fi e as novidades dos seus amigos.|É muito prático!|
+[78] O Desfile Pokémon está passando!|Os lugares nos Carros são limitados!|Se quiser andar em um Carro, suba logo!|
+[79] Oi, boas-vindas à Praça Wi-Fi!|Quer saber o que eu recomendo?//A Pesquisa da Praça!|É uma chance de saber mais sobre os visitantes da Praça Wi-Fi.|Você pode dar a sua opinião na pesquisa até os holofotes se acenderem.|Não deixe de dizer o que pensa para os outros Treinadores!|
+[81] Olá, eu cuido das Pesquisas da Praça.|Aqui você pode participar de uma Pesquisa da Praça.|Você vota no monitor ao meu lado.|Ou será que quer saber mais?|
+[85] Participe de uma pesquisa e saiba mais sobre os visitantes da Praça Wi-Fi.|Você pode participar até os holofotes se acenderem.|Você pode ver dois resultados.|Primeiro, os da pesquisa atual, só desta Praça Wi-Fi.|Depois, os da pesquisa da semana passada, de todas as Praças Wi-Fi.|Participe da Pesquisa da Praça no monitor ao meu lado.|
+[87] Agradecemos a sua participação na Pesquisa da Praça.|Os resultados saem quando os holofotes da Praça se acenderem.|Depois disso, dá para vê-los até o fim do Desfile Pokémon.|Não deixe de voltar para ver os resultados!|
+[88] Os resultados estão no monitor ao meu lado. São bem interessantes.|
+[91] O prazo acabou. A Pesquisa da Praça está encerrada.|
+[92] Pesquisa da Praça!|
+[93] Pesquisa Especial!|
+[94] ~153:Quer participar da Pesquisa?
+[95] Quer participar da Pesquisa Especial da Praça?
+[96] ~135:Enviando a sua resposta...
+[97] A sua resposta foi enviada.|
+[98] Os resultados saem quando os holofotes da Praça se acenderem.|Depois disso, dá para vê-los até o fim do Desfile Pokémon.|Não deixe de voltar para ver os resultados!|
+[99] Agradecemos a sua participação na Pesquisa Especial da Praça.|Os resultados saem quando os holofotes da Praça se acenderem.|Depois disso, dá para vê-los até o fim do Desfile Pokémon.|Não deixe de voltar para ver os resultados!|
+[103] Desta vez, a Pesquisa perguntou...|
+[104,114] Vamos ver as respostas!|
+[105] Desta vez, a Pesquisa Especial da Praça perguntou...|
+[107] Estes são os resultados da Pesquisa da Praça atual.|São só os desta Praça Wi-Fi.|
+[108] Estes são os resultados da Pesquisa Especial da Praça atual.|São só os desta Praça Wi-Fi.|
+[109] ~104:RESULTADOS DE HOJE
+[111] Quer ver os resultados da Pesquisa da Praça da semana passada?
+[112] Não houve Pesquisa semana passada.|
+[113] Semana passada, a Pesquisa foi...|
+[115] Semana passada, a Pesquisa Especial da Praça perguntou...|
+[117] Estes são os resultados da Pesquisa da Praça da semana passada.|É a soma dos resultados de todas as Praças Wi-Fi.|
+[118] Estes são os resultados da Pesquisa Especial da semana passada.|É a soma dos resultados de todas as Praças Wi-Fi.|
+[119] ~82:SEMANA PASSADA
+[120] Contamos com a sua participação na próxima Pesquisa da Praça!|
+[122] A Pesquisa está encerrada.|
+[124] ~111:{COLOR 2}{V3, 0, 0}{COLOR 0} recebeu {STRVAR_3 2, 1, 0}.
+[38] ~1:{STRVAR_3 0, 0, 0}
+[39] ~1:{STRVAR_3 1, 0, 0}
+[49] ~42:{STRVAR_1 55, 0, 0}
+[50] ~56:{STRVAR_1 3, 0, 0}
+[54] ~1:{STRVAR_3 0, 0, 0}
+[55] ~24:????
+[59] ~90:{STRVAR_1 28, 0, 0}
+[60] ~90:{STRVAR_1 28, 1, 0}
+[61] ~90:{STRVAR_1 28, 2, 0}
+[62] ~90:{STRVAR_1 28, 3, 0}
+[110] ~56:{STRVAR_1 3, 0, 0}
