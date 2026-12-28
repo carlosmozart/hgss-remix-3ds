@@ -17,12 +17,12 @@ button,.bt{font:400 23px/1.1 "Jersey 15","Courier New",monospace;min-height:48px
 :is(button,a,input,summary):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
 /* capa */
-.capa{position:relative;height:min(92svh,780px);min-height:600px;overflow:hidden;background:#2a7f93;color:#fff}
+.capa{position:relative;height:min(100svh,880px);min-height:720px;overflow:hidden;background:#2a7f93;color:#fff}
 .capa canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
-.capa .in{position:relative;height:100%;display:flex;flex-direction:column;padding:clamp(24px,5vw,56px) max(5vw,16px) 24px;max-width:1300px}
-h1{font-size:clamp(68px,11vw,124px);text-shadow:0 4px 0 #0a4650}
-.capa .sub{font-size:clamp(18px,2.4vw,23px);font-weight:600;max-width:27ch;margin-top:12px;line-height:1.35;text-shadow:0 2px 0 #0a4650}
-.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.acoes .bt:first-child{background:var(--gold)}
+.capa .in{position:relative;height:100%;display:flex;flex-direction:column;padding:12px max(5vw,16px) 24px;max-width:1300px}
+h1{align-self:center;width:min(100%,64svh,620px);min-width:min(100%,430px)}h1 img{display:block;width:100%;height:auto;-webkit-mask:radial-gradient(closest-side,#000 80%,transparent);mask:radial-gradient(closest-side,#000 80%,transparent)}
+.capa .sub{font-size:clamp(18px,2.4vw,23px);font-weight:600;max-width:min(100%,64ch);text-wrap:balance;margin-top:4px;line-height:1.35;text-shadow:0 2px 0 #0a4650,0 0 12px #0a4650;align-self:center;text-align:center}
+.acoes{align-self:center;justify-content:center;display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.acoes .bt:first-child{background:var(--gold)}
 .fala{margin-top:auto;position:relative;width:min(100%,680px);align-self:center}
 .cx{background:#fdfdfb;color:#33454a;border:4px solid #17343a;border-radius:10px;box-shadow:inset 0 0 0 4px #e0a63a;padding:18px 22px;font:400 24px/1.35 "Jersey 15","Courier New",monospace}
 .tag{display:inline-block;background:#fdfdfb;color:#33454a;border:4px solid #17343a;border-bottom:0;border-radius:8px 8px 0 0;padding:5px 14px 3px;margin:0 0 -4px 14px;position:relative;font:400 23px/1.2 "Jersey 15","Courier New",monospace}
@@ -72,8 +72,8 @@ footer{background:#17272b;color:#d8e6e3;font-size:16px}footer .in{display:grid;g
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
-<header class="capa"><canvas id="cena" role="img" aria-label="Pôr do sol em pixel art: uma torre de sete andares entre bordos vermelhos, o mar com um redemoinho e um pássaro prateado diante do sol"></canvas>
-<div class="in"><h1>HGSS Remix</h1>
+<header class="capa"><canvas id="cena" role="img" aria-label="Pôr do sol em pixel art: uma torre de sete andares entre bordos vermelhos, o mar com um redemoinho"></canvas>
+<div class="in"><h1><img src="logo.webp" width="1180" height="740" alt="Pokémon SoulSilver Remix"></h1>
 <p class="sub">Pokémon SoulSilver no New 3DS, em português do Brasil e do seu jeito.</p>
 <div class="acoes"><a class="bt" href="#funcoes">Ver as funções</a><a class="bt" href="#montar">Montar o jogo</a></div>
 <div class="fala"><span class="tag">Projeto de fã</span><div class="cx">A aventura começa igual à do original. Quem escolhe o que muda é você!</div></div></div></header>
@@ -119,7 +119,7 @@ footer{background:#17272b;color:#d8e6e3;font-size:16px}footer .in{display:grid;g
 <footer class="band"><div class="in"><div><h3>Feito sobre o trabalho de muita gente</h3>
 <p>O HGSS Remix é um projeto independente de Carlos Mozart, baseado no <a href="https://github.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds">port nativo de unowncollectables</a>. Usa também o <a href="https://github.com/IbrahimIrfan/pspoke">pspoke</a>, de IbrahimIrfan, e a <a href="https://github.com/pret/pokeheartgold">decompilação do pret</a>.</p>
 <p><a href="https://github.com/carlosmozart/hgss-remix-3ds/blob/main/docs/CREDITOS.md">Todos os créditos</a> · <a href="https://github.com/carlosmozart/hgss-remix-3ds">Código no GitHub</a>, com licença GPL-3.0. Parte do código foi escrita com ajuda do Claude, da Anthropic.</p></div>
-<div><h3>Projeto de fã, sem fins lucrativos</h3><p>Pokémon pertence à Nintendo, Game Freak, Creatures e The Pokémon Company. O projeto não tem ligação com elas nem com o pret.</p><p>As ilustrações desta página são originais. Informações de 28 de dezembro de 2026.</p></div></div></footer>
+<div><h3>Projeto de fã, sem fins lucrativos</h3><p>Pokémon pertence à Nintendo, Game Freak, Creatures e The Pokémon Company. O projeto não tem ligação com elas nem com o pret.</p><p>Os cenários em pixel art foram feitos para esta página; o logo é provisório. Informações de 28 de dezembro de 2026.</p></div></div></footer>
 
 <script>
 {
@@ -280,17 +280,15 @@ function torre(c,x,y,h){const n=7,a=h*.86/n;let w=h*.30;
   for(let j=0;j<rh;j++){const f=j/rh,l=Math.round(q*(.62+.5*f*f));c.fillStyle=j===rh-1?'#e9b44a':j<1?'#5fa7a0':'#23565c';c.fillRect(x-(l/2|0),ty+j,l,1);if(j<rh-1){c.fillStyle='#357b7c';c.fillRect(x-(l/2|0),ty+j,l*.45|0,1)}}
   c.fillStyle='#e9b44a';c.fillRect(x-Math.round(q*.56)-1,ty+rh-3,2,2);c.fillRect(x+Math.round(q*.56)-1,ty+rh-3,2,2)}
  const t=Math.round(y-n*a),m=Math.round(h*.14);c.fillStyle='#f6c445';c.fillRect(x-1,t-m,2,m);for(let k=1;k<4;k++)c.fillRect(x-4+k,t-(m*k/4|0),8-k*2,1)}
-const AVE=['......................11......','.....................1221.....','....................12221.....','11.................122221.....','1221..............1222231.....','.122211..........12222331.....','..1222221.......122223331.....','...122222211...1222233311.....','....1322222221122222333111....','.....1332222222222222222221...','......113332222222222222224411','........1113333222222222221144','...........11133332222221.....','..............1333333211......','.............133331111........','...........1133311............','..........133311..............','...........111................'];
 function cena(){const el=$('cena'),r=el.getBoundingClientRect(),s=r.width<640?2.5:r.width<1100?3:4,W=Math.ceil(r.width/s),H=Math.ceil(r.height/s);el.width=W;el.height=H;const c=el.getContext('2d'),R=rnd(77),hz=Math.round(H*.63);
- const ceu=['#14566a','#1c6a7c','#2b8490','#4f9f9c','#86b99c','#c4cb8f','#f3cf7e','#ffbd66'];
+ const ceu=['#081827','#0a2233','#0d2f42','#13495c','#22707f','#4f9f9c','#a9c293','#ffbd66'];
  for(let y=0;y<hz;y++){const v=(y/hz)**.9*(ceu.length-1),i=Math.floor(v),f=v-i;c.fillStyle=ceu[i];c.fillRect(0,y,W,1);c.fillStyle=ceu[Math.min(i+1,7)];for(let x=0;x<W;x++)if(f*16>[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5][(y%4)*4+x%4])c.fillRect(x,y,1,1)}
- const sx=Math.round(W*(W<200?.36:.46)),sr=Math.round(Math.min(H*.17,W*.17));disco(c,sx,hz-sr*.35,sr+3,'#ffd27a');disco(c,sx,hz-sr*.35,sr,'#fff0b0');
- [[.1,.40,46],[.85,.37,60],[.62,.45,44]].forEach(([x,y,w])=>{const X=W*x,Y=H*y;disco(c,X,Y,w*.5,'#ffe3a8',2);disco(c,X+w*.2,Y-2,w*.28,'#fff3cf',2);disco(c,X-w*.25,Y+2,w*.3,'#f2b784',1)});
+ const sx=Math.round(W*(W<200?.36:.27)),sr=Math.round(Math.min(H*(W<200?.17:.12),W*.17));disco(c,sx,hz-sr*.35,sr+3,'#ffd27a');disco(c,sx,hz-sr*.35,sr,'#fff0b0');
+ [[.1,.40,46],[.85,.37,60],[.7,.5,44]].forEach(([x,y,w])=>{const X=W*x,Y=H*y;disco(c,X,Y,w*.5,'#ffe3a8',2);disco(c,X+w*.2,Y-2,w*.28,'#fff3cf',2);disco(c,X-w*.25,Y+2,w*.3,'#f2b784',1)});
  c.fillStyle='#5b8f91';for(let x=0;x<W;x++){const h=10+7*Math.sin(x/19)+5*Math.sin(x/7+2)+3*Math.sin(x/3.1);if(x<sx-sr*1.1||x>sx+sr*1.15)c.fillRect(x,Math.round(hz-Math.max(2,h)),1,Math.ceil(Math.max(2,h)))}
  for(let y=hz;y<H;y++){const f=(y-hz)/(H-hz);c.fillStyle=f<.08?'#e9b877':f<.2?'#6fae9f':f<.45?'#2f8590':'#1b6878';c.fillRect(0,y,W,1)}
  for(let i=0;i<W*1.3;i++){const y=hz+1+Math.floor(R()**1.6*(H-hz)*.6),p=Math.abs((i%W)-sx)<sr*(1+(y-hz)/30);c.fillStyle=p?'#ffe6a0':'#5fb3ae';c.fillRect(i%W,y,2+R()*6|0,1)}
  const rx=Math.round(W*(W<200?.2:.3)),ry=hz+Math.round((H-hz)*.33);[[26,7,'#bfe8dc'],[23,6,'#2a7c88'],[18,4.6,'#bfe8dc'],[15,3.6,'#1f6b79'],[9,2.2,'#bfe8dc'],[6,1.3,'#0f4a58']].forEach(a=>disco(c,rx,ry,a[0],a[2],a[1]));
- const cor={1:'#355864',2:'#f4f8f6',3:'#a9c3cb',4:'#4b6fa8'},k=W<200?1:Math.max(1,Math.round(W/190)),ax=sx-15*k,ay=Math.round(hz-sr*.95-9*k);AVE.forEach((l,j)=>[...l].forEach((q,i)=>{if(cor[q]){c.fillStyle=cor[q];c.fillRect(ax+i*k,ay+j*k,k,k)}}));
  const g=x=>Math.round(H*.80-(x/W-.45)**2*H*.12*(x>W*.45?2.6:.6));for(let x=0;x<W;x++){const y=g(x);c.fillStyle='#8dbb4e';c.fillRect(x,y,1,H-y);c.fillStyle='#c9d766';c.fillRect(x,y,1,2);c.fillStyle='#4f8f45';c.fillRect(x,y+Math.round(H*.07),1,H)}
  const tx=Math.round(W*(W<200?.76:.79)),th=Math.min(H*.6,W*(W<200?.72:.5));const V=['#8c2320','#cf4029','#f27a3a','#ffb553'],O=['#a34a1c','#e2802b','#f8b13f','#ffe07a'];
  bordo(c,Math.round(tx-th*.34),g(tx-th*.34)+4,th*.26,R,O);torre(c,tx,g(tx)+5,th);

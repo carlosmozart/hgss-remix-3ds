@@ -1,5 +1,7 @@
 # HGSS Remix
 
+![Logo do Pokémon SoulSilver Remix, com o Lugia](docs/divulgacao/logo.jpg)
+
 Projeto independente de Pokémon HeartGold e SoulSilver para New 3DS: tradução para o português do Brasil, correção de
 defeitos do original e funções novas, quase todas opcionais. Em desenvolvimento, começando por SoulSilver (US).
 
