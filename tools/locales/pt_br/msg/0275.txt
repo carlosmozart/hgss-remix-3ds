@@ -212,7 +212,7 @@ Quando você viu, {STRVAR_1 1, 1, 0} já\nestava junto! Parece querer\npassear c
 Partida: {STRVAR_34 19, 8, 0}!
 
 [71] a1a27d3ecc largura=103
-Volta às {STRVAR_1 33, 6, 0} da manhã.
+Volta às {STRVAR_1 33, 6, 0} AM.
 
 [72] d15913672e
 {STRVAR_1 1, 1, 0} está tão contente! Este\ndia vai ficar na memória para sempre!
@@ -269,7 +269,7 @@ Volta às {STRVAR_1 33, 6, 0} da manhã.
 Sair
 
 [90] 49c9558ae2 largura=103
-Volta às {STRVAR_1 33, 6, 0} da tarde.
+Volta às {STRVAR_1 33, 6, 0} PM.
 
 [91] 1f7529c39d largura=125
 {STRVAR_1 0, 11, 0}:{STRVAR_1 0, 12, 0}

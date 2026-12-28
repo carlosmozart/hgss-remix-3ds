@@ -2333,7 +2333,7 @@ Você perdeu. E agora, o que vai fazer?\r
 Toque outra vez.\r
 
 [777] 4f71c82574
-Vamos manter esta partida seca.
+Nada de drama nesta batalha.
 
 [778] fd8f16503b
 Admiro a sua técnica.\r

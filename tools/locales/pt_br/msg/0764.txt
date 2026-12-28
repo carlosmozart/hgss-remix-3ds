@@ -20,7 +20,7 @@ Não, mas me dá!
 No meio-termo
 
 [6] e97ad72e22 largura=49
-Tipo Água
+Água
 
 [7] 8fcde67b16 largura=86
 Usar Habilidades

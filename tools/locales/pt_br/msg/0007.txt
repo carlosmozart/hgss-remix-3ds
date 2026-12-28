@@ -8,4 +8,4 @@ Apagar todos os dados salvos?
 Depois de apagados, os dados\nnão podem ser recuperados.\rOs dados registrados do Pokéwalker\ntambém serão apagados.\rApagar os dados mesmo assim?
 
 [2] 92542f4d41
-Apagando todos os dados.\nNão desligue o aparelho.
+Apagando todos os dados.\nNão desligue o console.

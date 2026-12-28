@@ -64,8 +64,8 @@ TEXTOS = {
         ('JOHTO RADIO', 'RÁDIO DE JOHTO', 125), ('KANTO RADIO', 'RÁDIO DE KANTO', 125), ('KANTO + EXPN CARD', 'KANTO + CARTÃO EXPN', 125),
         ('NO SIGNAL HERE', 'SEM SINAL AQUI', 125), ('RUINS OF ALPH', 'RUÍNAS DE ALPH', 125), ('ROCKET TAKEOVER', 'INVASÃO ROCKET', 125),
         ('Radio info loads after', 'A programação aparece depois', 170), ('No Radio Card yet.', 'Ainda sem Cartão de Rádio.', 170),
-        ('The Pokegear radio unlocks', 'O rádio da Pokégear funciona', 170), ('when you get it.', 'quando você tiver um.', 170),
-        ('No radio signal here.', 'Sem sinal de rádio aqui.', 170), ('The Pokegear cannot pick up', 'A Pokégear não pega nenhuma', 170),
+        ('The Pokegear radio unlocks', 'O rádio do Pokégear funciona', 170), ('when you get it.', 'quando você tiver um.', 170),
+        ('No radio signal here.', 'Sem sinal de rádio aqui.', 170), ('The Pokegear cannot pick up', 'O Pokégear não pega nenhuma', 170),
         ('a station in this place.', 'estação neste lugar.', 170), ('Today: %s', 'Hoje: %s', 0), ('Changes at %02d:00', 'Muda às %02d:00', 153),
         ('On the air all day', 'No ar o dia todo', 153),
         ('ITEMS', 'ITENS', 115), ('MEDICINE', 'REMÉDIOS', 115), ('POKE BALLS', 'POKé BOLAS', 115), ('TMs & HMs', 'MTs e MOs', 115), ('BERRIES', 'FRUTAS', 115),
@@ -87,7 +87,7 @@ TEXTOS = {
         ('Masuda bonus | 5x shiny odds', 'Bônus Masuda | shiny 5x', 160), ('Masuda bonus inactive', 'Sem bônus Masuda', 160),
         ('PARTY EGGS  %d', 'OVOS NA EQUIPE  %d', 90), ('2x HATCH SPEED', 'CHOCA 2x', 65), ('No eggs in your party', 'Nenhum Ovo na equipe', 160),
         ('Slot %d', 'Lugar %d', 63), ('#%d  %d cycles', '#%d  %d ciclos', 63), ('~%d steps', '~%d passos', 63), ('Hatches soon', 'Quase!', 63),
-        ('Opening Pokegear...', 'Abrindo a Pokégear...', 170), ('Unknown caller', 'Desconhecido', 90), ('ANSWER', 'ATENDER', 50),
+        ('Opening Pokegear...', 'Abrindo o Pokégear...', 170), ('Unknown caller', 'Desconhecido', 90), ('ANSWER', 'ATENDER', 50),
     ],
     'ss3ds_minimap.h': [
         ('TOWN', 'CIDADE', 0), ('ROUTE', 'ROTA', 0), ('CAVE', 'CAVERNA', 0), ('INSIDE', 'INTERIOR', 0), ('UNDERGROUND', 'SUBTERRÂNEO', 0),
@@ -114,8 +114,8 @@ TEXTOS = {
         # caixa de salvar do port; a letra aqui e a inteira do jogo, entao o limite e 4/5 do espaco
         ('Would you like to save the game?', 'Quer salvar o jogo?', 160), ('Saving...', 'Salvando...', 140), ('Your progress has been saved!', 'O seu progresso foi salvo!', 160), ('Saved!', 'Salvo!', 140),
         ('Yes', 'Sim', 17), ('No', 'Não', 17), ('SAVE?', 'SALVAR?', 0), ('SAVING', 'SALVANDO', 0), ('SAVED!', 'SALVO!', 0), ('YES', 'SIM', 0), ('NO', 'NAO', 0),
-        # escolha do servidor da GTS
-        ('Wi-Fi Setup', 'Configurar Wi-Fi', 180), ('GTS Server', 'Servidor da GTS', 180), ('Set up your connection in', 'Configure a sua conexão nas', 185),
+        # escolha do servidor do GTS
+        ('Wi-Fi Setup', 'Configurar Wi-Fi', 180), ('GTS Server', 'Servidor do GTS', 180), ('Set up your connection in', 'Configure a sua conexão nas', 185),
         ('Nintendo 3DS System Settings.', 'Configurações do Nintendo 3DS.', 185), ('Online connects on its own.', 'O jogo se conecta sozinho.', 185), ('Active', 'Ativo', 40),
         ('%s  Lv. %u', '%s  Nv. %u', 0), ('Last seen: Seeking %s', 'Última vez: quer %s', 0), ('Last seen: Deposited', 'Última vez: depositado', 150),
         ('Last seen: Trade ready for pickup', 'Troca pronta para buscar', 180), ('Last seen: Pokemon deposited', 'Última vez: Pokémon depositado', 180), ('A: Select   B: Back', 'A: Escolher   B: Voltar', 185),
@@ -190,7 +190,7 @@ TEXTOS = {
         ('Very easy', 'Muito fácil', 80), ('Easy', 'Fácil', 80), ('Medium', 'Média', 80), ('Hard', 'Difícil', 80), ('Very hard', 'Muito difícil', 80),
         ('Lv%d  %s', 'Nv. %d  %s', 0), ('Lv%d', 'Nv. %d', 0), ('HP', 'PS', 18), ('WILD %s', '%s SELVAGEM', 0), ('Ability', 'Habilidade', 50),
         ('Pokerus %s', 'Pokérus: %s', 0), ('yes', 'sim', 0), ('cured', 'curado', 0), ('no', 'não', 0),
-        ('Individual values', 'Valores individuais', 120), ('Met %d times', 'Visto %d vezes', 100),
+        ('Individual values', 'Valores individuais', 120), ('Met %d times', 'Visto %dx', 100),
         ('Attack', 'Ataque', 54), ('Defense', 'Defesa', 54), ('Sp. Atk', 'Atq. Esp.', 54), ('Sp. Def', 'Def. Esp.', 54), ('Speed', 'Velocidade', 54),
         ('Chance per throw, this turn', 'Chance por arremesso neste turno', 232),
         ('Poke Ball', 'Poké Bola', 80), ('Great Ball', 'Grande Bola', 80), ('Ultra Ball', 'Ultra Bola', 80), ('Quick Ball', 'Bola Rápida', 80),
@@ -212,7 +212,7 @@ TEXTOS = {
 # coluna da direita: fonte propria do port, de 9 linhas; estas letras faltavam. A POKeGEAR nao cabe e usa a forma curta.
 COLUNA = ['POKéDEX', 'POKéMON', 'BOLSA', 'POKéGEAR', 'CARTÃO', 'SALVAR', 'OPÇÕES', 'MAPA', 'ITEM 1', 'CORRER', 'ITEM 2']
 CURTAS = ['DEX', 'PKMN', 'BOLSA', 'GEAR', 'CARTÃO', 'SALVAR', 'OPÇÕES', 'MAPA', '1', 'CORRER', '2']
-ABAS_CURTAS = ['MAP', 'TEL', 'FM', 'PKM', 'BAG', 'OVO']  # so quando a palavra inteira nao cabe ao lado do icone
+ABAS_CURTAS = ['MAP', 'TEL', 'FM', 'PKM', 'BOL', 'OVO']  # so quando a palavra inteira nao cabe ao lado do icone
 LETRAS = {
     'Q': '.##. #..# #..# #..# #..# #..# #.## #..# .###', 'Z': '#### ...# ...# ..#. ..#. .#.. #... #... ####',
     'Á': '..#. .#.. .##. #..# #..# #### #..# #..# #..#', 'Ã': '.#.# #.#. .##. #..# #..# #### #..# #..# #..#',
@@ -298,6 +298,8 @@ def aplicar(troca, carrega, textos, golpes, habilidades, naturezas):
     h = 'ss3ds_huntui.h'
     troca(h, '"%04d-%02d-%02d", d / 10000, d / 100 % 100, d % 100)', '"%02d/%02d/%04d", d % 100, d / 100 % 100, d / 10000)')
     troca(h, "o[k++] = ',';", "o[k++] = '.';")
+    for g, s in ((c, 'h'), (h, 'v')):  # porcentagem com virgula
+        troca(g, 'snprintf(l, sizeof l, "%.1f%%", ' + s + '.chance * 100.0)', '{ const int q = (int)(' + s + '.chance * 1000.0 + 0.5); snprintf(l, sizeof l, "%d,%d%%", q / 10, q % 10); }')
     ingles = '"Hardy","Lonely","Brave","Adamant","Naughty","Bold","Docile","Relaxed","Impish","Lax","Timid","Hasty","Serious","Jolly","Naive","Modest","Mild","Quiet","Bashful","Rash","Calm","Gentle","Sassy","Careful","Quirky"'
     if naturezas:
         troca(r, 'nat[25]={%s}' % ingles, 'nat[25]={%s}' % lista(naturezas[i] for i in range(25)))

@@ -209,7 +209,7 @@ Quer salvar o jogo?
 Já existe um jogo salvo. Quer salvar\npor cima dele?
 
 [69] b12eaa7094
-Salvando… Não desligue o aparelho.
+Salvando… Não desligue o console.
 
 [70] 6e1ac63cd7
 {STRVAR_1 3, 0, 0} salvou o jogo.
@@ -260,13 +260,13 @@ Desculpe, mas ainda não dá para\nusar isto.
 Volte sempre.
 
 [86] 43ee420b50
-A Comunicação Sem Fio do DS\nserá iniciada.{YESNO 0}
+A comunicação sem fio do DS vai\nser iniciada.{YESNO 0}
 
 [87] 501e48dee9
 Erro de comunicação.\rRefaça o registro desde o começo,\npor favor.
 
 [88] b12eaa7094
-Salvando… Não desligue o aparelho.
+Salvando… Não desligue o console.
 
 [89] 6e1ac63cd7
 {STRVAR_1 3, 0, 0} salvou o jogo.

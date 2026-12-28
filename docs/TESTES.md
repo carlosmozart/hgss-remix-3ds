@@ -1,6 +1,6 @@
 # Roteiro de testes
 
-Para a compilação com o commit `70bd5fc` ou mais novo. Marque o que funcionou e anote o que falhou.
+Para a compilação com o commit `775d6f3` ou mais novo. Marque o que funcionou e anote o que falhou.
 
 ## Antes de começar
 
@@ -91,7 +91,7 @@ Vêm desligadas; ligue só para testar.
 
 Sozinho:
 
-- [ ] Menu inicial, opções de conexão: “Servidor da GTS” e “Configurar Wi-Fi”. B volta.
+- [ ] Menu inicial, opções de conexão: “Servidor do GTS” e “Configurar Wi-Fi”. B volta.
 - [ ] Pal Pad, Geonet e o começo do Pokéwalker e do Presente Misterioso.
 - [ ] Recepção e atendente da Sala União.
 

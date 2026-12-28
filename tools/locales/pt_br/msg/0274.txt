@@ -311,7 +311,7 @@ Gruta Quieta
 Além do Mar
 
 [112] 3553caae14 largura=62
-Fim da Noite
+Fim do Céu
 
 [113] b2b3f3f26b largura=68
 Mata Amarela

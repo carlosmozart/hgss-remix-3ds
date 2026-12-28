@@ -20,7 +20,7 @@ Dois ou três
 Já adulto
 
 [6] 9a3a4e2bfc largura=49
-Tipo Fogo
+Fogo
 
 [7] facef96f5d largura=81
 Defender antes

@@ -72,7 +72,7 @@ LINHAS = [
      ('109', 'Exportar o save', 'Aperte A e feche este menu: copia o seu save para a pasta export do cartão SD.')],
     [('0', 'Contador de FPS', 'Mostra na tela quantos quadros por segundo o jogo faz.'),
      ('51', 'Cópias do save', 'Guarda 8 cópias do save em rodízio: ao abrir, depois de salvar e ao sair.'),
-     ('kGtsPickerItem', 'Servidor da GTS', 'Coloca as opções de conexão no menu inicial.')],
+     ('kGtsPickerItem', 'Servidor do GTS', 'Coloca as opções de conexão no menu inicial.')],
 ]
 
 VALORES = {

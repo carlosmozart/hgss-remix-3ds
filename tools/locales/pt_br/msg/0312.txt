@@ -77,7 +77,7 @@ Boas-vindas. Aqui é a recepção do Link\ndo Pokéathlon.\rVocê e os seus amig
 Decidam quem vai liderar o grupo.\rAs outras pessoas devem escolher\n“ENTRAR NO GRUPO”.{YESNO 0}
 
 [28] b8e460925e
-A Comunicação Sem Fio do DS\nserá iniciada.{YESNO 0}
+A comunicação sem fio do DS vai\nser iniciada.{YESNO 0}
 
 [29] 501e48dee9
 Erro de comunicação.\rRefaça o registro desde o começo,\npor favor.

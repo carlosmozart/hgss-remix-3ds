@@ -5,10 +5,10 @@
 Bem tranquila
 
 [1] 71158795a4 largura=61
-Celebridade
+Estrela
 
 [2] 9a3a4e2bfc largura=49
-Tipo Fogo
+Fogo
 
 [3] f5552713f8 largura=46
 Batalhar

@@ -17,7 +17,7 @@ Manitoba
 New Brunswick
 
 [5] e80159dbab largura=143
-Newfoundland and Labrador
+Terra Nova e Labrador
 
 [6] 030782bbdd largura=118
 Northwest Territories

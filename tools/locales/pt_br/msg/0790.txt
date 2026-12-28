@@ -5,7 +5,7 @@
 Nenhum
 
 [1] 2c81645c8e largura=151
-Andaman and Nicobar Islands
+Ilhas Andaman e Nicobar
 
 [2] 082d90bfb7 largura=82
 Andhra Pradesh
@@ -26,10 +26,10 @@ Chandigarh
 Chhattisgarh
 
 [8] c299865d3e largura=121
-Dadra and Nagar Haveli
+Dadra e Nagar Haveli
 
 [9] aa6871f417 largura=71
-Daman and Diu
+Damão e Diu
 
 [10] c6bdaac949 largura=25
 Delhi
@@ -47,7 +47,7 @@ Haryana
 Himachal Pradesh
 
 [15] 161e5e20a7 largura=95
-Jammu and Kashmir
+Jammu e Caxemira
 
 [16] ad33a512a0 largura=54
 Jharkhand

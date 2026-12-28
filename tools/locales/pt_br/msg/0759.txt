@@ -8,7 +8,7 @@ Batalhas
 Médium
 
 [2] 8a524a02c6 largura=55
-Tipo Grama
+Planta
 
 [3] b0811e470d largura=36
 Trocar

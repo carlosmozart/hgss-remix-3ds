@@ -8,7 +8,7 @@ Encher a Pokédex
 Detetive
 
 [2] e97ad72e22 largura=49
-Tipo Água
+Água
 
 [3] 09efb6c2ce largura=40
 De tudo

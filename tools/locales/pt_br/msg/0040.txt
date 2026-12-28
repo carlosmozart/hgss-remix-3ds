@@ -41,7 +41,7 @@ Quer salvar o jogo? {YESNO 0}
 Já existe um jogo salvo.\nPode substituir? {YESNO 0}
 
 [15] b12eaa7094
-Salvando…\nNão desligue o aparelho.
+Salvando…\nNão desligue o console.
 
 [16] 6e1ac63cd7
 {STRVAR_1 3, 0, 0} salvou o jogo.
@@ -53,7 +53,7 @@ Erro ao salvar.
 Já existe outro jogo salvo.\nNão é possível salvar.\rConsulte o Manual de Instruções\npara saber mais.\rPara apagar o jogo salvo atual,\naperte Cima + SELECT + Botão B\fna tela de título.
 
 [21] a39b36105b
-Salvando muitos dados…\nNão desligue o aparelho.
+Salvando muitos dados…\nNão desligue o console.
 
 [25] 36c193753f
 Conseguiu {STRVAR_1 8, 0, 0}!

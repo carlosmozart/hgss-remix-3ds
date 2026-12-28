@@ -262,7 +262,10 @@ Pedido em 27/12/2026:
   menu HOME; os triângulos que nunca aparecem deram lugar ao contorno (`port/ajustes/plataforma/remix_contorno.py`).
   Visto no New 3DS em 27/12/2026: rodou, mas o contorno falhava no dorso e na cabeça, e os olhos não apareciam. Agora ele
   cresce no plano da tela, com largura quase igual em volta; a pupila ficou maior; e a estrela que cobria o rosto saiu do
-  logotipo. Falta ver esta versão no console.
+  logotipo.
+  Em 28/12/2026 o New 3DS travou com o pacote versão 8, que tinha este Lugia, e a imagem não apareceu. Causa não
+  confirmada; um banner do Lugia maior já tinha travado o menu HOME do autor do port. O pacote versão 9 usa o banner
+  parado (`BANNER=flat` no Makefile) até o teste no console.
 
 ## Medida do MAGIKARP em centímetros
 

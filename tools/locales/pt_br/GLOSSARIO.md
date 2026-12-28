@@ -455,7 +455,8 @@ Escolhas do projeto. Das Copas, só a Little Cup tem nome oficial: Copinha.
 Os textos ficam em `port/ajustes/plataforma/painel_pt.py`, com a largura de cada um.
 
 - Coluna: POKéDEX, POKéMON, BOLSA, GEAR, CARTÃO, SALVAR, OPÇÕES, MAPA, CORRER.
-- Abas: MAPA, FONE, RÁDIO, EQUIPE, BOLSA, OVOS. BOXES é CAIXAS e WX é CLIMA.
+- POKéGEAR e GTS são masculinos: o Pokégear, o GTS.
+- Abas: MAPA, FONE, RÁDIO, EQUIPE, BOLSA, OVOS; curtas, MAP, TEL, FM, PKM, BOL, OVO. BOXES é CAIXAS e WX é CLIMA.
 - DexNav: Search é busca, Chain é sequência, Brilliant é brilhante e Egg move é golpe de Ovo.
   Shiny continua shiny, para não confundir com brilhante.
 - O nível é “Nv.” e HP é PS. O `log.txt` continua em inglês.

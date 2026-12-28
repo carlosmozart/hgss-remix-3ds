@@ -8,7 +8,7 @@
 HORA
 
 [2] 8c5f40d854
-PRAÇA\nGENTE
+NA\nPRAÇA
 
 [3] 9216f118e1 largura=94
 ÚLTIMAS NOTÍCIAS

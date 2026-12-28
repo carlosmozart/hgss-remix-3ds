@@ -20,7 +20,7 @@ Todos
 Na infância
 
 [6] 8a524a02c6 largura=55
-Tipo Grama
+Planta
 
 [7] dc81e15feb largura=70
 Atacar antes
