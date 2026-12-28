@@ -1,0 +1,38 @@
+# Fábrica de Batalha: durante o desafio.
+#! nomes dialogo tela=76
+[0] Primeiro, vamos guardar os seus Pokémon enquanto você aluga os nossos.|Posso sugerir que você pense bem antes de escolher?
+[1] Espere um momento, por favor.
+[2] Pode entrar.
+[3] Muito bem! Agora os Pokémon da sua equipe vão ser curados.
+[4] A seguir, a batalha de número {V53, 0, 0}! Tudo pronto?
+[5] Quer trocar algum Pokémon antes da batalha?
+[6] Quer salvar a última batalha como o seu Vídeo de Batalha?
+[7] A batalha de {P} foi salva como Vídeo de Batalha.
+[8] Houve um erro. Não foi possível salvar o Vídeo de Batalha.
+[9] Quer apagar o seu Vídeo de Batalha atual e salvar a última batalha?
+[10,19] ~Salvando...//Não desligue o console.
+[11] Quer salvar e fazer uma pausa no jogo?
+[12] Quer desistir deste desafio da Fábrica de Batalha?
+[13] {P} está escolhendo. Espere, por favor.
+[15] {P} preferiu desistir.
+[16] Você venceu a sétima batalha da Fábrica de Batalha! Parabéns!|Em reconhecimento ao seu profundo saber sobre Pokémon, oferecemos estes Pontos de Batalha!
+[17] {P} recebeu {V51, 1, 0} PB!
+[18] Vamos devolver os seus Pokémon e receber de volta os alugados.
+[21] Pesquisei um pouco sobre o seu próximo oponente.|Você deve encontrar {V0, 1, 0}, {V0, 3, 0} e {V0, 5, 0}.
+[22] Pesquisei um pouco sobre o seu próximo oponente.|Você deve encontrar {V0, 1, 0} e {V0, 3, 0}.
+[23] Pesquisei um pouco sobre o seu próximo oponente.|O primeiro Pokémon usa o golpe {V6, 0, 0} e é bem forte: {V0, 1, 0}!
+[24,30] Pesquisei um pouco sobre o seu próximo oponente.|O primeiro Pokémon usa {V6, 0, 0} em batalha.
+[25] Pesquisei um pouco sobre o seu próximo oponente.|Parece que esse Treinador é bom com o tipo {V15, 0, 0}.
+[26] Pesquisei um pouco sobre o seu próximo oponente.|Parece que esse Treinador não se importa com os tipos dos Pokémon.
+[27] Pesquisei um pouco sobre o seu próximo oponente.|Você deve encontrar {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0} e {V0, 4, 0}.
+[28] Pesquisei um pouco sobre o seu próximo oponente.|Você deve encontrar {V0, 1, 0} e {V0, 2, 0} primeiro.
+[29] Pesquisei um pouco sobre o seu próximo oponente.|Os primeiros Pokémon usam {V6, 0, 0} e {V6, 1, 0} em batalha.
+[31] ~CONTINUAR
+[32] ~GRAVAR
+[33] ~DESCANSAR
+[34] ~DESISTIR
+[35] Parabéns pelo seu desempenho!|Diante da sua sequência de vitórias extraordinária, o nosso Cérebro da Fronteira exige uma batalha com você.|Então, a sua próxima batalha é contra o Chefe da Fábrica, sem direito a recusa!|Tudo pronto?
+[36] Thorton: Bzzuiiip!|Desculpe, não ligue para mim.|Isto que estou usando é uma invenção minha. É a minha máquina de interpretar dados.|Ela está me dizendo o que você alugou para esta batalha.|Entendi! Você alugou {V0, 0, 0}, {V0, 1, 0} e {V0, 2, 0}.|Tenho que dizer, é uma boa formação. Assim, uns {V51, 3, 0} por cento? Ah, não se preocupe com esse número!|Muito bem, vamos nessa!
+[37] Thorton: Bzzuiiip!|Vamos ver o que descubro sobre você com a minha máquina de interpretar dados.|Então, o que você alugou para esta batalha...?|Entendi! Você alugou {V0, 0, 0}, {V0, 1, 0} e {V0, 2, 0}.|Tenho que admitir, é uma boa formação.|É uma combinação de amizade com cooperação por todos os lados.|Eu diria uns {V51, 3, 0} por cento? Ah, não se preocupe com esse número!|Muito bem, vamos nessa! Desta vez eu não perco!
+[38] Thorton: Hmm... Perdi esta.|Perder não me deixa nada feliz. Mas, mesmo sem ficar feliz, acho que recolhi uns dados úteis.|Por isso, foi bom batalhar com você.|E então, você se afeiçoou aos Pokémon que alugou?|Como Chefe da Fábrica, eu ficaria bem contente.|Da próxima vez, venha com outros Pokémon alugados.
+[39] Thorton: Hmm... Perdi mais uma.|Isso não me deixa nada feliz. Na verdade, estou fervendo por dentro.|Achei que tinha aprendido muito sobre Pokémon desde que perdi para você.|Mas tudo bem. Há coisas que se aprendem vencendo. E há coisas que se aprendem perdendo.|Espero que você continue alugando os nossos Pokémon e me dê a chance da revanche!

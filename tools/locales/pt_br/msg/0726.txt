@@ -1,0 +1,14 @@
+# Casa dos Treinadores (Viridian).
+#! nomes dialogo tela=76
+
+[0] 54bd18a7d2
+Vai batalhar?{YESNO 0}
+
+[1] 2b94a010fe
+Tudo bem, fica para a próxima!
+
+[2] c68dceca92
+Você ganhou 1 Ponto de Batalha!
+
+[3] 793245c6a8
+Cal

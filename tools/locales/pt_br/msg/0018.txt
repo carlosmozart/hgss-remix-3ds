@@ -1,0 +1,92 @@
+# Desafio em dupla com amigo: as cinco instalações da Fronteira.
+#! nomes dialogo tela=104
+
+[0] 9cb1275a63
+Qual instalação você quer desafiar?{YESNO 0}
+
+[1] 453b901849
+{STRVAR_1 3, 0, 0} saiu do grupo.\r
+
+[2] f325324cf3
+Escolha os Pokémon que vão participar.\r
+
+[3] e18da98d72
+Você escolheu uma instalação ou um\nnível diferente do escolhido pelo seu\famigo ou amiga. Escolha de novo.\r
+
+[4] 629d970e37
+Espere um momento.
+
+[5] ffef30ed95
+A sua sequência de vitórias não é igual\nà do seu amigo ou amiga.\rO desafio vai começar do zero.\r
+
+[6] 2b8fce7453
+Vocês dois escolheram {STRVAR_1 0, 0, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[7] b033536276
+Vocês dois escolheram {STRVAR_1 0, 0, 0}\ne {STRVAR_1 0, 1, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[9] 2b8fce7453
+Vocês dois escolheram {STRVAR_1 0, 0, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[10] b033536276
+Vocês dois escolheram {STRVAR_1 0, 0, 0}\ne {STRVAR_1 0, 1, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[11] 5c00bf8476
+Vocês dois precisam escolher a mesma\nespécie de Pokémon para batalhar.\r
+
+[14] 1c4b282776
+Qual desafio você prefere: limite de\nNível 50 ou Nível Livre?{YESNO 0}
+
+[15] a4b02c2398
+Já existe uma sequência de vitórias em\nandamento de {STRVAR_1 0, 0, 0}.\rQuer apagar esse registro\ne começar um novo desafio\fcom {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[16] 8fff039853
+SIM
+
+[17] a0509b7780
+NÃO
+
+[18] a015b894d2
+Faça a sua escolha de novo.\r
+
+[19] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[20] 8e30d6aac8
+Boa sorte!
+
+[21] 1da613e708
+Quer jogar de novo com {STRVAR_1 3, 0, 0}?{YESNO 0}
+
+[24] e8f5c566ee
+Esperando a escolha da outra pessoa.\nSó um momento.
+
+[25] 453b901849
+{STRVAR_1 3, 0, 0} saiu do grupo.\r
+
+[26] fbd1b89e76
+TORRE DE BATALHA
+
+[27] 396c12a193
+FÁBRICA DE BATALHA
+
+[28] ce26fb1c41
+CASTELO DE BATALHA
+
+[29] ad606d483e
+PALCO DE BATALHA
+
+[30] d93a9f85d2
+ARCADE DE BATALHA
+
+[31] 1507c40f04
+CANCELAR
+
+[32] dd37a17fcf
+NÍVEL 50
+
+[33] 32c7557ca3
+NÍVEL LIVRE
+
+[34] 14cf517caf
+Vocês dois escolheram desafios\ndiferentes.\rDesliguem o console, escolham outros\nPokémon e entrem de novo!

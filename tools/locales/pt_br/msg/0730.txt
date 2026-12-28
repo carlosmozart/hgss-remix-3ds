@@ -306,10 +306,10 @@ Dama do Palco
 Chefe Fábrica
 
 [101] 43b9383891
-Astro Arcade
+Deusa Roleta
 
 [102] 36361d2326
-Val. Castelo
+Mord. Castelo
 
 [103] e26c936bbe
 Líder

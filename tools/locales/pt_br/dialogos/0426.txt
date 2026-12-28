@@ -1,0 +1,74 @@
+# Arcade de Batalha: durante o desafio.
+#! nomes dialogo tela=76
+[0] Primeiro, preciso guardar os itens que os seus Pokémon estiverem segurando.
+[1] Espere um momento, por favor.
+[3] Muito bem! Vamos curar os seus Pokémon agora.
+[4] A seguir, o jogo de número {V53, 0, 0}! Tudo pronto?
+[5] Quer salvar a última batalha como o seu Vídeo de Batalha?
+[6] A batalha de {P} foi salva como Vídeo de Batalha.
+[7] Houve um erro. Não foi possível salvar o Vídeo de Batalha.
+[8] Quer apagar o seu Vídeo de Batalha atual e salvar a última batalha?
+[9,70] ~Salvando...//Não desligue o console.
+[10] Quer salvar e fazer uma pausa no jogo?
+[13] Quer desistir deste desafio?
+[16] {P} está escolhendo. Espere, por favor.
+[18] {P} preferiu desistir.
+[19] Boas-vindas ao Arcade de Batalha!
+[20] Jogo de número {V53, 0, 0}! Vamos lá!
+[21] Sem mais demora... Vamos ligar o painel!
+[22] Este é o evento da vez!
+[23] Os Pokémon de {P} vão começar a batalha sem os PS cheios!
+[24] Os Pokémon de {P} e {V3, 1, 0} vão começar a batalha sem os PS cheios!
+[25] Os Pokémon de {P} vão começar a batalha em um nível mais alto!
+[26] Os Pokémon de {P} e {V3, 1, 0} vão começar a batalha em um nível mais alto!
+[27] Os Pokémon de {P} vão começar a batalha com envenenamento!
+[28] Os Pokémon de {P} e {V3, 1, 0} vão começar a batalha com envenenamento!
+[29] Os Pokémon de {P} vão começar a batalha com paralisia!
+[30] Os Pokémon de {P} e {V3, 1, 0} vão começar a batalha com paralisia!
+[31] Os Pokémon de {P} vão começar a batalha com queimaduras!
+[32] Os Pokémon de {P} e {V3, 1, 0} vão começar a batalha com queimaduras!
+[33] Os Pokémon de {P} vão começar a batalha dormindo!
+[34] Os Pokémon de {P} e {V3, 1, 0} vão começar a batalha dormindo!
+[35] Os Pokémon de {P} vão começar a batalha congelados!
+[36] Os Pokémon de {P} e {V3, 1, 0} vão começar a batalha congelados!
+[37] Os Pokémon de {P} vão usar {V8, 2, 0} por empréstimo.
+[38] Os Pokémon de {P} e {V3, 1, 0} vão usar {V8, 2, 0} por empréstimo.
+[39] Aqui está!
+[40] Esta batalha vai acontecer sob sol forte.
+[41] Esta batalha vai acontecer debaixo de chuva constante.
+[42] Esta batalha vai acontecer no meio de uma tempestade de areia.
+[43] Esta batalha vai acontecer debaixo de uma chuva de granizo.
+[44] Esta batalha vai acontecer no meio de uma névoa densa.
+[45] Esta batalha vai acontecer em um piso onde o tempo e o espaço ficam distorcidos.
+[46] Nesta batalha, os seus Pokémon vão ser trocados com os do outro Treinador.
+[47] A partir do próximo jogo, o painel vai girar mais rápido.
+[48] A partir do próximo jogo, o painel vai girar mais devagar.
+[49] No próximo jogo, o painel vai se mover ao acaso.
+[50] {P} recebeu {V51, 2, 0} PB!
+[51] {P} e {V3, 1, 0} receberam {V51, 2, 0} PB!
+[52] Tudo pronto?
+[53] Oh! Que sorte! Você pode pular a batalha!
+[54] Que pena! Desta vez não há evento!
+[55] Certo! Que comece a batalha!
+[56] Os Pokémon de {P} vão começar a batalha com envenenamento...|Oh! Que sorte!|{P} não tem nenhum Pokémon que possa ser envenenado!
+[57] Os Pokémon de {P} e {V3, 1, 0} vão começar com envenenamento...|Oh! Que sorte!|Ninguém aqui tem um Pokémon que possa ser envenenado!
+[58] Os Pokémon de {P} vão começar a batalha com paralisia...|Oh! Que sorte!|{P} não tem nenhum Pokémon que possa ser paralisado!
+[59] Os Pokémon de {P} e {V3, 1, 0} vão começar com paralisia...|Oh! Que sorte!|Ninguém aqui tem um Pokémon que possa ser paralisado!
+[60] Os Pokémon de {P} vão começar a batalha com queimaduras...|Oh! Que sorte!|{P} não tem nenhum Pokémon que possa ser queimado!
+[61] Os Pokémon de {P} e {V3, 1, 0} vão começar com queimaduras...|Oh! Que sorte!|Ninguém aqui tem um Pokémon que possa ser queimado!
+[62] Os Pokémon de {P} vão começar a batalha dormindo...|Oh! Que sorte!|{P} não tem nenhum Pokémon que possa ser posto para dormir!
+[63] Os Pokémon de {P} e {V3, 1, 0} vão começar dormindo...|Oh! Que sorte!|Ninguém aqui tem um Pokémon que possa ser posto para dormir!
+[64] Os Pokémon de {P} vão começar a batalha congelados...|Oh! Que sorte!|{P} não tem nenhum Pokémon que possa ser congelado!
+[65] Os Pokémon de {P} e {V3, 1, 0} vão começar congelados...|Oh! Que sorte!|Ninguém aqui tem um Pokémon que possa ser congelado!
+[66] Você venceu a sétima batalha! Parabéns!|O seu prêmio são Pontos de Batalha!
+[67] {P} recebeu {V51, 1, 0} PB!
+[69] Vamos devolver os itens que guardamos para você.
+[72] ~CONTINUAR
+[73] ~GRAVAR
+[74] ~DESCANSAR
+[75] ~DESISTIR
+[76] Parabéns pelo seu desempenho!|Diante do seu talento extraordinário, o nosso Cérebro da Fronteira exige uma batalha com você.|Então, a sua próxima batalha é contra a Deusa da Roleta, sem “mas” nem meio “mas”!|Tudo pronto?
+[77] Dahlia: Não há por que se preocupar. ♫ Deixe o acaso agir.|Como as surpresas do painel, a vida dá muitas voltas.|Não há por que se preocupar. ♫ Será o que tiver de ser.|Mas chega disso. De uma coisa eu tenho certeza.|Você não chegou até aqui só por sorte.|Não vamos perder tempo. Quero pôr o seu talento à prova!
+[78] Dahlia: Não há por que se preocupar. ♫ Deixe o acaso agir.|Como as surpresas do painel, a vida dá muitas voltas.|Não há por que se preocupar. ♫ Será o que tiver de ser.|Mas chega disso. Você está se mostrando incrível.|Será que você é incrível por ter tanta sorte que nem sente o azar?|Ou o seu talento é tão incrível que nem a sorte nem o azar o abalam?|Quero ver com os meus próprios olhos o que trouxe você até mim hoje!
+[79] Dahlia: Que atuação fabulosa!|O seu amor pelos Pokémon brilhou, e os seus Pokémon acreditaram em você.|Foi por isso que você lidou tão bem com tudo o que surgiu no caminho.|Que vitória maravilhosa!
+[80] Dahlia: Vocês todos foram realmente fabulosos!|O azar, vocês deixaram de lado, e a sorte, vocês agarraram.|Isso é a prova da sua capacidade.|Ao derrotar a mim, Dahlia, você mostrou a sua maestria com brilho!|Fico sinceramente feliz por esta batalha com você!

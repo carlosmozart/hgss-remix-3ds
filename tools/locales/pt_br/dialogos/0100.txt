@@ -1,0 +1,40 @@
+# Fronteira de Batalha: lado de fora e Central de Trocas.
+#! nomes dialogo tela=76
+[0] A Torre de Batalha... É tão alta! Quantas vezes ela tem a minha altura?
+[1] Em todos os lugares da Fronteira de Batalha dá para formar dupla com alguém! Não é demais? Quem me dera ter com quem formar dupla...
+[2] Eu sou a superestrela de Johto!|Vim até a Fronteira de Batalha para divulgar a minha música nova!|Mas...|Aqui parece que todo mundo é PokéManíaco!
+[3] Depois que conheci a Fronteira de Batalha, a pesca não me acalma mais. Quando vou pescar, acabo parando cedo e vindo para cá.
+[4] Das cinco instalações daqui, a de que mais gosto é o Castelo de Batalha, porque lá a gente vê Lady Caitlin!
+[5] O que mais me alegra em ser Treinador?|É que os Pokémon sempre vão me trazer muitos amigos!
+[6] Assim como as pessoas aprendem com o que vivem, os Pokémon aprendem coisas diferentes nas batalhas.|Por trás de cada experiência há uma história. Não é mesmo, querido?
+[7] Toda experiência rende uma história. Não estou errado, estou, querida?
+[8] Vim à Fronteira de Batalha para arrumar um emprego!|Graças ao meu último trabalho, sei cozinhar, limpar e lavar roupa muito bem!
+[9] Ser forte é ser fraco. Ser fraco é ser forte.|Alguém me disse isso uma vez. Ainda não entendi direito, mas parece profundo.|Vou me dar um tempo para entender.
+[10] Ver estas pessoas que se importam tanto com os Pokémon me dá vergonha do meu egoísmo.|Vou tentar encarar os meus Pokémon de verdade!
+[11] Há quantos anos conheci o meu primeiro Pokémon? ...Quarenta e nove!|Ah, perdi a página em que eu anotava os anos, os dias e as horas...|Será que o meu Pokémon andou mordiscando?
+[12] Durante a batalha, os Treinadores cuidam dos seus Pokémon.|Em troca, os Pokémon retribuem a confiança usando os golpes o melhor que podem.|O que se vê em uma batalha é a confiança entre pessoas e Pokémon.|Pode parecer óbvio, mas, na verdade, é incrível demais!
+[13] Quem tem medo de perder batalhas não consegue tentar nada.|Mas!|Entrar em uma batalha sabendo que não há chance de vencer só faz o seu Pokémon sofrer.|Isso não é coragem! Os bons Treinadores conhecem o equilíbrio entre coragem e cautela.
+[14] Se você quer deixar de ser um Treinador mais ou menos, guarde o que eu digo!|O tipo do Pokémon!|Os golpes que ele aprende!|Os itens que ele segura!|Você não pode deixar passar um só detalhe.
+[15] Quando vencem uma batalha, algumas pessoas riem do oponente.|Outras se gabam da própria força.|Há até quem saia dançando e diga que é o número um do mundo.|Eu respeito quem vence e depois se importa com o oponente.
+[16] Já ouviu falar dos Cérebros da Fronteira de Batalha?|A Fronteira de Batalha tem cinco instalações.|Em cada uma, se vencer bastante, você enfrenta quem manda ali: o Cérebro da Fronteira. A força deles é de outro mundo!
+[17] Eles nos divertem nas batalhas, ajudam no trabalho, nos levam para longe ou são só bons amigos...|Os Pokémon são tão profundos. Quero ser como eles.
+[18] Na Fábrica de Batalha, você precisa continuar vencendo com Pokémon alugados.|Nas outras instalações eu talvez não tenha chance, mas aqui eu posso ir até o fim!
+[19] No Palco de Batalha, os Pokémon batalham um contra um até onde conseguirem.|Até o meu MAGIKARP pode ser o número um!|Uau!|Só de pensar, já me empolgo!
+[20] A vida é cheia de altos e baixos. Não largo a minha boia.|É a sabedoria que juntei nos meus últimos cinco anos de vida.
+[21] Boas-vindas à Central de Trocas!|Quer trocar os seus Pontos de Batalha por prêmios?
+[22] Volte quando quiser!
+[23] {V8, 0, 0} vai custar {V50, 1, 0} PB. Pode ser?
+[24] {V8, 0, 0} {V6, 1, 0} vai custar {V51, 2, 0} PB. Pode ser?
+[26] Você guardou {V8, 0, 0} no Bolso {V18, 1, 0}.
+[27] Sinto muito, mas faltam Pontos de Batalha.
+[29] Sinto muito, mas a sua Bolsa está cheia.
+[30] Escolha a MT que você quer.
+[31] Escolha o item que você quer.
+[34] ~Torre de Batalha//Não perca! Vença sempre!
+[35] ~Palco de Batalha//Cada Pokémon rumo ao nº 1
+[36] ~Castelo de Batalha//Use bem os Pontos do Castelo
+[37] ~Arcade de Batalha//Onde os eventos decidem
+[38] ~Fábrica de Batalha//Vença com Pokémon alugados
+[39] Um Treinador que acabou de capturar um Pokémon. É o que esta estátua representa.
+[40] “Orgulho da Captura”... Parece que o título é este.
+[41] Isto...! Uma maquete da Fronteira de Batalha.

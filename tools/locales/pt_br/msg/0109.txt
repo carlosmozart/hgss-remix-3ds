@@ -1,0 +1,161 @@
+# Castelo de Batalha: recepção e visitantes.
+#! nomes dialogo tela=88
+
+[0] 462df00f06
+Boas-vindas ao Castelo de Batalha!\rEu cuido dos desafios de Batalha\nIndividual e em Dupla.\rLembre-se de que estes desafios são\npara um só Treinador.\r
+
+[1] 727d3cb38c
+Qual desafio você quer encarar?{YESNO 0}
+
+[2] dfb1666b46
+No Castelo de Batalha, você encara\ndesafios de Batalha Individual ou\fem Dupla.\rAqui, você recebe Pontos do Castelo e\nprecisa administrá-los.\rEles servem para curar Pokémon, alugar\nitens ou Frutas e muito mais.\rVocê ganha mais pontos ao vencer.\nA quantidade depende de como foi\fa vitória.\rO objetivo é manter a sequência de\nvitórias enquanto administra os seus\fPontos do Castelo.\rSe vencer sete batalhas seguidas, você\nganha Pontos de Batalha (PB).\rSe quiser interromper o desafio, salve\no jogo.\rSe não salvar, o seu desafio\nserá desclassificado.\rPor favor, não se esqueça disso!\r
+
+[3] 163ce00052
+Boas-vindas ao Castelo de Batalha!\rEu cuido do desafio de Batalha Múltipla.\rLembre-se de que este desafio precisa\nde dois Treinadores.\r
+
+[4] 829daa65f6
+Quer encarar o desafio de Batalha\nMúltipla do Castelo de Batalha?{YESNO 0}
+
+[5] 49d379469f
+Você pode formar dupla com um amigo ou\namiga em uma Batalha Múltipla.\rOs dois recebem Pontos do Castelo e\nprecisam administrá-los.\rEles servem para curar Pokémon, alugar\nitens ou Frutas e muito mais.\rCada um pode usar os seus pontos\nnos próprios Pokémon e também nos da\foutra pessoa.\rOs dois ganham Pontos do Castelo\nao vencer.\rO objetivo é manter a sequência\nde vitórias enquanto administram\fos pontos.\rSe vencerem sete batalhas seguidas,\nvocês ganham Pontos de Batalha (PB).\rAtenção: o desafio de Batalha Múltipla\ndo Castelo não pode ser interrompido.\r
+
+[6] 98c2bb7c54
+Esperamos ver você de novo!
+
+[7] 71c8e8ea69
+Escolha os Pokémon que vão participar.\r
+
+[8] 70992914e0
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 1, 0}\nPokémon diferentes.\r
+
+[9] d3c9f97d61
+Além disso, Ovos não podem participar.\r
+
+[10] 2f4fb9223e
+Ovos e {STRVAR_1 0, 1, 0} não\npodem participar.\r
+
+[11] 5cf4698824
+Ovos, {STRVAR_1 0, 1, 0} e {STRVAR_1 0, 2, 0} não\npodem participar.\r
+
+[12] 93c57690f0
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0} e\n{STRVAR_1 0, 3, 0} não podem participar.\r
+
+[13] fb92863d5c
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0} e {STRVAR_1 0, 4, 0} não\fpodem participar.\r
+
+[14] 37f41e19e6
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0} e {STRVAR_1 0, 5, 0}\fnão podem participar.\r
+
+[15] 9c946b0fe8
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0} e\f{STRVAR_1 0, 6, 0} não podem participar.\r
+
+[16] 52c98708d6
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0} e {STRVAR_1 0, 7, 0} não\fpodem participar.\r
+
+[17] 7a51238669
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0} e {STRVAR_1 0, 8, 0}\fnão podem participar.\r
+
+[18] f385553fc0
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0} e\f{STRVAR_1 0, 9, 0} não podem participar.\r
+
+[19] ad970384cf
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0} e {STRVAR_1 0, 10, 0} não\fpodem participar.\r
+
+[20] d008b6a02b
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0} e {STRVAR_1 0, 11, 0}\fnão podem participar.\r
+
+[21] c7bf103557
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0} e\f{STRVAR_1 0, 12, 0} não podem participar.\r
+
+[22] aeae006d8e
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0} e {STRVAR_1 0, 13, 0} não\fpodem participar.\r
+
+[23] 9e22cb1337
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0} e {STRVAR_1 0, 14, 0}\fnão podem participar.\r
+
+[24] 029ce4b181
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0} e\f{STRVAR_1 0, 15, 0} não podem participar.\r
+
+[25] 8a97cd6a7c
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0} e {STRVAR_1 0, 16, 0} não\fpodem participar.\r
+
+[26] d42d542129
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0} e {STRVAR_1 0, 17, 0}\fnão podem participar.\r
+
+[27] 7148c6c71d
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0}, {STRVAR_1 0, 17, 0} e\f{STRVAR_1 0, 18, 0} não podem participar.\r
+
+[28] fcd5d68822
+Venha falar comigo quando tudo\nestiver pronto.\r
+
+[29] 973818f229
+Os dois Treinadores escolheram o\nPokémon {STRVAR_1 0, 0, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[30] f1fdc9dc1b
+Os dois Treinadores escolheram os\nPokémon {STRVAR_1 0, 0, 0} e {STRVAR_1 0, 1, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[31] 73fa35dd81
+Você precisa salvar o jogo antes de\nentrar. Pode ser?{YESNO 0}
+
+[32] 29aec7eb1f
+Por aqui, por favor!
+
+[33] b23117cc0e
+Sentimos a sua falta!\rVocê precisa salvar o jogo antes de\ncontinuar o desafio. Espere, por favor.
+
+[34] 856e5cce0d
+Com licença!\rDa última vez, você saiu do desafio\nsem salvar.\rPor causa disso, o seu desafio\nfoi desclassificado!\r
+
+[35] 9c66dd1c90
+Parabéns!\rEm homenagem à sua vitória, oferecemos\nesta estampa comemorativa!\r
+
+[36] b22da592fd
+A Estampa Dourada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[37] c17e9651fc
+A Estampa Prateada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[38] a851771634
+INDIVIDUAL
+
+[39] 6e4774eec6
+EM DUPLA
+
+[40] 4c050193ee
+DESAFIAR
+
+[41] 9c9cf99982
+SABER MAIS
+
+[42] 1507c40f04
+CANCELAR
+
+[43] c9f581a480
+Um dos Treinadores deve escolher\n“LIDERAR O GRUPO”.\rO outro deve escolher “ENTRAR\nNO GRUPO”.{YESNO 0}
+
+[44] a9151f1ca3
+Precisamos iniciar a comunicação sem\nfio do DS.{YESNO 0}
+
+[45] 66cd1d79f4
+Você precisa salvar o jogo antes de\nentrar. Espere, por favor.
+
+[46] 10654581aa
+Escute com atenção!\rSe os seus Pokémon vencerem sem\nsofrer dano, você ganha mais Pontos do\fCastelo. Quanto mais, melhor! Olhe para\fmim. Eu não tenho muitos…
+
+[47] 0ed41985b0
+Escute!\rVocê ganha mais Pontos do Castelo\nenfrentando oponentes de nível\fmais alto.\rÉ o que chamam de alto risco,\nalto retorno!
+
+[48] 255f0eab54
+Antes de cada batalha, confira a equipe\ndo oponente.\rNão economize nos Pontos do Castelo.\nÉ como aquele velho ditado sobre\fconhecer o inimigo.\r“Quem não entra na toca do inimigo não\nleva o prêmio.”\r…Não era esse o ditado!
+
+[49] f5a3b7a743
+Senhor Darach…\rEle guarda só para si tudo o que sente\npor Lady Caitlin…\rAh, como suspiro por ele…
+
+[50] ff0e1b62ed
+No começo, os Pontos do Castelo só\nservem para recuperar PS.\rMas você pode gastá-los para subir\nde Categoria.\fAí dá até para recuperar PP!
+
+[51] 6ee738a169
+Quem perde fica com zero Pontos do\nCastelo, sem sobrar nada!\rÉ a regra do Castelo de Batalha.
+
+[52] e3e6df1ccd
+O meu sonho é usar um vestido lindo e\nmorar em um castelo!\rNão era isso que eu queria dizer…\rO meu sonho é morar em um castelo com\nalguém que use um vestido lindo!

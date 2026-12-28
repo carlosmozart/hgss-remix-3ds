@@ -1,0 +1,92 @@
+# Fronteira de Batalha: portaria.
+#! nomes dialogo
+
+[0] e0b9019c12
+Boas-vindas à Fronteira de Batalha!\rÉ a sua primeira visita?\nPor aqui, por favor!\r
+
+[1] 952a32a786
+Oh! Você tem um Registro de Batalhas!\nQue ótimo!\rNa primeira visita, melhoramos o\nRegistro de Batalhas para o uso\fna Fronteira.\rVou pegar o seu emprestado\num momento.\rVejamos… Abro esta parte aqui, um\ntique-taque e clanque ali!\rPronto! Aqui está.\r
+
+[2] dd85a54ddc
+O Registro de Batalhas de {STRVAR_1 3, 0, 0}\nfoi melhorado.
+
+[3] 556d6476de
+O pessoal de cada instalação da\nFronteira de Batalha terá prazer em\fexplicar como ela funciona.\rEu posso falar dos temas gerais.\nTem alguma pergunta?{YESNO 0}
+
+[4] 2a10055c1f
+Que tema devo explicar?{YESNO 0}
+
+[5] 9e19e83e16
+A Fronteira de Batalha tem cinco\ninstalações dedicadas às batalhas.\rNa Torre de Batalha, o objetivo é\nvencer sete Treinadores seguidos.\rNo Palco de Batalha, você guarda\nrecordes de batalha de cada Pokémon.\rNa Fábrica de Batalha, você precisa\nvencer uma batalha atrás da outra com\fPokémon alugados.\rNo Castelo de Batalha, é preciso\nadministrar os Pontos do Castelo\fpara avançar.\rE, por fim, no Arcade de Batalha, a\nsorte decide os eventos.\rVocê pode experimentar qualquer\numa delas!\r
+
+[6] e0064ea4a6
+As batalhas das cinco instalações da\nFronteira seguem regras especiais.\rAntes de tudo, ninguém ganha Pontos\nde Experiência.\rPor isso, os Pokémon que batalham aqui\nnão sobem de nível.\rNa regra de Nível 50, os Pokémon de\nnível mais alto são reduzidos ao Nv. 50\fpor um tempo.\rOs que estão abaixo do Nv. 50 entram\ncom o nível que têm.\r
+
+[7] c7ba331fda
+Os Pontos de Batalha costumam ser\nchamados de PB.\rOs PB são pontos que só valem na\nFronteira de Batalha.\rVocê ganha PB ao atingir certas metas\nnas instalações da Fronteira.\rOs PB podem ser trocados por prêmios\nna Central de Trocas.\r
+
+[8] c32bb8933a
+A Central de Trocas fica nas duas\ntendas logo ali em frente.\rLá, você troca os seus PB por prêmios\nde todo tipo.\rNão deixe de visitar!\r
+
+[9] dfc550de03
+O Monitor de Desempenho mostra dados\ndos Treinadores, como o último recorde\fe o melhor até hoje.\rHá um perto da recepção de\ncada instalação.\r
+
+[10] 747ddb48f3
+Esperamos que aproveite a visita!
+
+[17] be4eec84ee
+Boas-vindas à Fronteira de Batalha!\rQuer que eu explique como funciona a\nTorre de Batalha?{YESNO 0}
+
+[18] 544741828a
+A Torre de Batalha é o prédio que fica\nno fundo da Fronteira de Batalha.\rAqui, você entra com uma equipe\nde Pokémon diferentes e batalha\faté perder.\r
+
+[19] 747ddb48f3
+Esperamos que aproveite a visita!
+
+[20] 9a24bec230
+Boas-vindas à Fronteira de Batalha!\rQuer que eu explique como funciona a\nFábrica de Batalha?{YESNO 0}
+
+[21] 4dd2b7ad73
+A Fábrica de Batalha fica no canto\nsuperior direito da Fronteira\fde Batalha.\rLá, você participa de um mata-mata com\nPokémon alugados.\rO objetivo é continuar vencendo pelo\nmaior tempo possível.\rA cada vitória, você pode trocar um dos\nseus Pokémon por um do oponente.\r
+
+[22] 747ddb48f3
+Esperamos que aproveite a visita!
+
+[23] d3ed1f374f
+Boas-vindas à Fronteira de Batalha!\rQuer que eu explique como funciona o\nPalco de Batalha?{YESNO 0}
+
+[24] bb4e8c62b5
+O Palco de Batalha fica no canto\nsuperior esquerdo da Fronteira\fde Batalha.\rAqui, você entra com um Pokémon à sua\nescolha em batalhas um contra um.\rO objetivo é manter a sequência de\nvitórias pelo maior tempo possível.\r
+
+[25] 747ddb48f3
+Esperamos que aproveite a visita!
+
+[26] 476a2662aa
+Boas-vindas à Fronteira de Batalha!\rQuer que eu explique como funciona o\nCastelo de Batalha?{YESNO 0}
+
+[27] 1a3f9de8b7
+O Castelo de Batalha fica no canto\ninferior esquerdo da Fronteira\fde Batalha.\rAqui, você recebe Pontos do Castelo e\nprecisa administrá-los.\rEles servem para curar Pokémon, alugar\nitens ou Frutas e muito mais.\rO objetivo é manter a sequência de\nvitórias enquanto administra os seus\fPontos do Castelo.\r
+
+[28] 747ddb48f3
+Esperamos que aproveite a visita!
+
+[29] c3bd82ac2a
+Boas-vindas à Fronteira de Batalha!\rQuer que eu explique como funciona o\nArcade de Batalha?{YESNO 0}
+
+[30] 1edef3de99
+O Arcade de Batalha fica no canto\ninferior direito da Fronteira\fde Batalha.\rAqui, um painel é acionado antes de\ncada batalha.\rConforme o que sair no painel, acontece\num evento.\rAlguns eventos ajudam quem desafia, e\noutros não.\rDá até para escapar de uma batalha.\rO objetivo é manter a sequência de\nvitórias pelo maior tempo possível.\r
+
+[31] 747ddb48f3
+Esperamos que aproveite a visita!
+
+[32] 14a5f911ed
+A Fronteira de Batalha é logo ali!\nJá explorei lugares do mundo inteiro,\fmas nada se compara à emoção que\fsinto agora!\rQue Treinadores vou encontrar?\nQue batalhas vou viver?\rÉ uma aventura novinha para mim!
+
+[33] e8e53e79ba
+As cinco instalações da Fronteira de\nBatalha são…\rTorre.\rPalco.\rCastelo.\rFábrica.\rE Arcade.\rComo se faz uma sigla com isso? TPCFA?\rE se eu mudar a ordem das letras?\nFACTP! PACTF!\r…Nada! Não dá certo! Ninguém pensou\nnisso antes?!
+
+[34] 66379a8732
+O Registro de Batalhas é uma beleza!\rVeja o Registro da Fronteira para\nsaber quantos PB você tem.
+
+[35] 2b96e90abc
+O meu sonho é batalhar com Palmer, da\nTorre de Batalha.\rQuero guardar essa batalha para\nsempre no meu Registro de Batalhas.\rMas esqueci o meu Registro em casa…\nQue tristeza!

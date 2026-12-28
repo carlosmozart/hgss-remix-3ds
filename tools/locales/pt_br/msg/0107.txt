@@ -1,0 +1,104 @@
+# Fábrica de Batalha: recepção e visitantes.
+#! nomes dialogo tela=88
+
+[0] e869f82de4
+Boas-vindas à Fábrica de Batalha!\rEu cuido dos desafios de Batalha\nIndividual e em Dupla.\rLembre-se de que estes desafios são\npara um só Treinador.\r
+
+[1] cb38ecfc48
+Qual desafio você quer encarar?{YESNO 0}
+
+[2] 51fa4f89d2
+Na Fábrica de Batalha, você encara\ndesafios de Batalha Individual ou em\fDupla com Pokémon alugados.\rDepois da entrada, o desafio dura até\nvocê perder.\rA cada vitória, você pode trocar um\nPokémon alugado por um do oponente.\rNo Nível 50, você começa com Pokémon\nque só conhecem golpes fracos.\rNo Nível Livre, você tem Pokémon de\nNv. 100 com golpes poderosos desde\fo começo.\rSe vencer sete batalhas seguidas, você\nganha Pontos de Batalha (PB).\rSe quiser interromper o desafio, salve\no jogo.\rSe não salvar, o seu desafio\nserá desclassificado.\rPor favor, não se esqueça disso!\r
+
+[3] 7ce2b4c39d
+Boas-vindas à Fábrica de Batalha!\rEu cuido do desafio de Batalha Múltipla.\rLembre-se de que este desafio precisa\nde dois Treinadores.\r
+
+[4] f0a81c9e0c
+Quer encarar o desafio de Batalha\nMúltipla da Fábrica de Batalha?{YESNO 0}
+
+[5] f2b2d3e91e
+Você pode formar dupla com um amigo\nou amiga em uma Batalha Múltipla com\fPokémon alugados.\rCada um recebe dois Pokémon alugados.\rDepois da entrada, vocês batalham\naté perder.\rA cada vitória, um de vocês pode trocar\num só Pokémon alugado.\rSe vencerem sete batalhas seguidas,\nvocês ganham Pontos de Batalha (PB).\rNo Nível 50, vocês começam com\nPokémon alugados que só conhecem\fgolpes fracos.\rNo Nível Livre, vocês alugam Pokémon\nde Nv. 100 com golpes poderosos desde\fo começo.\rAtenção: o desafio de Batalha Múltipla\nda Fábrica não pode ser interrompido.\r
+
+[6] 98c2bb7c54
+Esperamos ver você de novo!
+
+[7] dbcaa8e17f
+Que nível de desafio você prefere?\nNível 50 ou Nível Livre?{YESNO 0}
+
+[8] 73fa35dd81
+Você precisa salvar o jogo antes de\nentrar. Pode ser?{YESNO 0}
+
+[9] 29aec7eb1f
+Por aqui, por favor!
+
+[10] f4cc2373fe
+Esperamos a sua próxima visita.\r
+
+[11] b23117cc0e
+Sentimos a sua falta!\rVocê precisa salvar o jogo antes de\ncontinuar o desafio. Espere, por favor.
+
+[12] 856e5cce0d
+Com licença!\rDa última vez, você saiu do desafio\nsem salvar.\rPor causa disso, o seu desafio\nfoi desclassificado!\r
+
+[13] 03799757ac
+Parabéns!\rEm homenagem à sua vitória, oferecemos\nesta estampa comemorativa!\r
+
+[14] b22da592fd
+A Estampa Dourada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[15] c17e9651fc
+A Estampa Prateada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[16] a851771634
+INDIVIDUAL
+
+[17] 6e4774eec6
+EM DUPLA
+
+[18] 4c050193ee
+DESAFIAR
+
+[19] 9c9cf99982
+SABER MAIS
+
+[20] 1507c40f04
+CANCELAR
+
+[21] dd37a17fcf
+NÍVEL 50
+
+[22] 32c7557ca3
+NÍVEL LIVRE
+
+[23] 1507c40f04
+CANCELAR
+
+[24] c9f581a480
+Um dos Treinadores deve escolher\n“LIDERAR O GRUPO”.\rO outro deve escolher “ENTRAR\nNO GRUPO”.{YESNO 0}
+
+[25] 29e553a54b
+Precisamos iniciar a comunicação sem\nfio do DS.{YESNO 0}\n
+
+[26] a6f9686baf
+Você precisa salvar o jogo antes de\nentrar. Espere, por favor.
+
+[27] 899d4ac072
+O pessoal daqui fala do próximo\nTreinador que você vai enfrentar.\rEles ajudam muito. Não acha?\n
+
+[28] d3186708d9
+Eles contam quem é o próximo Treinador?\nQue gentileza.\rDá para se preparar quando se sabe que\ntipo de Treinador vem aí!
+
+[29] 2d8fc1529b
+Lembrar quais Pokémon o outro\nTreinador tinha e que golpes eles\fusavam ajuda na hora de escolher.
+
+[30] 02defa0692
+Aqui se batalha com Pokémon\nalugados, certo?\rÉ uma boa chance de experimentar\nPokémon que você nunca treinou.\rVocê conhece Pokémon novos em\nbatalhas empolgantes!\rO que mais se pode querer?
+
+[31] 1a18b0075b
+Você tem muitos Pokémon?\rNão tenho orgulho disso, mas… eu tenho\nsó uns poucos!\rSó que não é preciso se preocupar.\nSabe por quê?\rAqui na Fábrica de Batalha, você usa\nPokémon alugados!
+
+[32] af59e148f0
+Então é preciso batalhar com Pokémon\nque você acabou de conhecer, e não com\fos seus queridos de sempre?\rAh, não sei se eu conseguiria…\nSerá que eles vão ser legais comigo…?\fQue preocupação.
+
+[33] 3457681315
+Todos os Treinadores que vêm à\nFronteira de Batalha são gente boa\fe agradável!\rEstou em patrulha, a serviço, senão\neu adoraria trocar de uniforme\fe participar!

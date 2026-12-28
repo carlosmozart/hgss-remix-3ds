@@ -6,6 +6,7 @@
 Parte sempre do arquivo do commit do port (git show HEAD:...), entao rodar de novo da o mesmo
 resultado. Para com erro se um trecho esperado nao aparecer exatamente uma vez."""
 import json
+import posixpath
 import re
 import subprocess
 import sys
@@ -15,11 +16,13 @@ port = Path(sys.argv[1])
 aqui = Path(__file__).resolve().parent
 rel = 'soulsilver3ds/platform/'
 textos = {}
+sys.path.insert(0, str(aqui))
+import menu_pt  # noqa: E402
 
 
 def troca(nome, velho, novo):
     if nome not in textos:
-        textos[nome] = subprocess.run(['git', '-C', str(port), 'show', 'HEAD:' + rel + nome], check=True, capture_output=True).stdout.decode()
+        textos[nome] = subprocess.run(['git', '-C', str(port), 'show', 'HEAD:' + posixpath.normpath(rel + nome)], check=True, capture_output=True).stdout.decode()
     if textos[nome].count(velho) != 1:
         sys.exit(f'base limpa: {nome}: esperava uma vez, achei {textos[nome].count(velho)}: {velho[:90]!r}')
     textos[nome] = textos[nome].replace(velho, novo)
@@ -32,6 +35,21 @@ troca(c, 'int P3DS_CfgDefault(const char *key, int def) { for (',
 troca(c, 'int P3DS_CfgInt(const char *key, int def) {\n', 'int P3DS_CfgInt(const char *key, int def) {\n    { int rv; if (RemixCfgFixed(key, &rv)) return rv; }\n')
 troca(c, 'int tbl = 0; if (!found) for (', 'int tbl = 0; if (!found && RemixCfgStart(key, &v)) tbl = 1; else if (!found) for (')
 troca(c, 'void P3DS_CfgWrite(const char *key, int val) {\n', 'void P3DS_CfgWrite(const char *key, int val) {\n    { int rv; if (RemixCfgFixed(key, &rv)) return; }\n')
+
+# --- Fronteira de Batalha: a biblioteca grafica corta o bloco de desenhos da camada BG2 (blockID % 8), o que o DS nao faz.
+#     As salas pedem o bloco 8 (0x20000), os desenhos iam para o 0 e cobriam a camada de texto: fundo embaralhado, sem moldura.
+troca(c, 'extern int GX_GetBankForBGExtPltt(void);\n', '''/* remix: BG2 character blocks 8-15 */
+extern unsigned char PSPNative_GfxRegisters[];
+extern void *__real_G2_GetBG2CharPtr(void);
+void *__wrap_G2_GetBG2CharPtr(void)
+{
+    unsigned char *p = __real_G2_GetBG2CharPtr();
+    const unsigned bloco = (*(volatile unsigned short *)(PSPNative_GfxRegisters + 0xC) >> 2) & 15;
+    return p && bloco >= 8 ? p + 0x20000 : p;
+}
+extern int GX_GetBankForBGExtPltt(void);
+''')
+troca('../full/Makefile', '-Wl,--wrap=GX_BeginLoadBGExtPltt,', '-Wl,--wrap=G2_GetBG2CharPtr,--wrap=GX_BeginLoadBGExtPltt,')
 
 # --- conquistas: nada e registrado, avisado nem gravado
 troca('achievements.c', 'static void save(void) {\n', 'static void save(void) { return; /* remix: sem conquistas */\n')
@@ -92,55 +110,7 @@ troca('ribbons.h', 'void P3DS_RibbonDraw(unsigned *img);\n', 'void P3DS_RibbonDr
 #     ficavam a ate 24 px, e as da direita saiam do lugar; dentro de uma frase, a distancia nao passa de uns 12
 troca('ss3ds_gametext.c', 'g2->y != prev->y || g2->x - prev->x > 24 || nameGap', 'g2->y != prev->y || g2->x - prev->x > 16 || nameGap')
 
-# --- abas do menu: so o que foi aprovado
-PAINEL = ' Needs the Bottom menu.'
-abas = [
-    ['2', 'kBottomSizeItem', '9', 'kAmbientWeatherItem', 'kTownShowerItem', 'kSeasonalTreesItem', 'kWeatherFxItem', '10', 'kStereoLookItem', '20'],
-    [('113', 'Fix original bugs', 'Fixes battle and AI mistakes of the original games, such as Heavy Ball and Fire Fang.'),
-     ('kWildMixItem', 'Harder bosses', 'Gym Leaders, the Elite Four and the Champion get stronger teams, above your level. Works from the next battle.'),
-     ('kB2Item', 'Early Johto Pokemon', 'Johto Pokemon that only show up late appear before the League, from the next area on. PKHeX flags most of them; LEGAL ONLY keeps the ones it accepts.'),
-     ('111', 'Move type hint', 'Shows on the move menu whether each move is effective on the foe.'),
-     ('122', 'Damage check', 'Y in battle: a page with the damage estimate of each of your moves.'),
-     ('57', 'Foe and catch info', 'Y in battle: details of the foe and the chance to catch it.'),
-     ('97', 'Visible wild Pokemon', 'Wild Pokemon walk around the map. Walk into one to battle it.'),
-     ('98', 'Visible at once', 'How many can be on the map at the same time.'),
-     ('128', 'Alive wild Pokemon', 'They are solid and follow their habits. ON + TOWNS also fills towns.'),
-     '100', 'kDexNavItem', '104',
-     ('103', 'Shiny alert', 'Sound and message when a shiny Pokemon shows up, with the hunt counters.'),
-     ('63', 'Encounter counter', 'Counts how many times you met each species.'),
-     '123',
-     ('110', 'Roamer + egg tracker', 'Shows the roaming Pokemon and the Day-Care egg odds on the JOHTO map.' + PAINEL),
-     ('kBattleAreaItem', 'Battle area', 'Experimental. Shows the place you are in behind the Pokemon. Works from the next battle.'),
-     'kBattleCameraItem', 'kUnionGuardItem',
-     'kFps60AreaItem', 'kBAlphaItem'],
-    ['23', '50',
-     ('69', 'Hold B skips text', 'Holding B prints text at once and moves on. It never picks a choice.'),
-     ('4', 'ZL run button', 'ZL turns running on and off, like the shoes button on the touch screen.'),
-     '79', '106',
-     ('28', 'Forget HM moves', 'HM moves can be replaced like any other move, without the Move Deleter.'),
-     ('27', 'Friendship any time', 'Budew, Riolu and Chingling evolve by friendship by day or by night.'),
-     ('29', 'Pokewalker shiny', 'Pokemon caught on the Pokewalker can be shiny, at the Shiny odds setting.'),
-     '25',
-     ('78', 'Fast Pokemon Center', 'The nurse greets you with a short question and skips the closing lines.'),
-     ('24', 'Premier Ball per 10', 'One free Premier Ball for every 10 Poke Balls bought at once.'),
-     ('70', 'Everstone always works', 'A parent holding an Everstone always passes its nature to the Egg.'),
-     ('118', 'Destiny Knot', 'A parent holding a Destiny Knot passes five IVs to the Egg instead of three.'),
-     ('114', 'Vitamins up to 252', 'Vitamins raise EVs up to 252 instead of 100. PKHeX may flag Pokemon with little experience.'),
-     ('26', 'IV/EV on summary', 'Shows the exact IVs and EVs on the summary screen.'),
-     '22',
-     ('kTownLifeItem', 'Town life', 'Your partner reacts to weather and places; festival days bring guests and fireworks. Needs Visible wild Pokemon and Alive wild Pokemon.'),
-     ('133', 'Contest helper', 'Bug-Catching Contest details on the bottom screen.' + PAINEL),
-     ('124', 'Pokedex finder', 'Tap a Pokemon on the JOHTO map to see where, when and how often it appears.' + PAINEL),
-     ('125', 'Egg tab', 'Day-Care Pokemon, egg odds and steps left to hatch, on the touch panel.' + PAINEL),
-     ('132', 'Tap to Fly', 'Tap a place on the JOHTO map to fly there.' + PAINEL),
-     ('130', 'Steady music', 'Music no longer gets quieter near water, trees and waterfalls.'),
-     ('131', 'Even loudness', 'Evens out the music volume between areas.')],
-    ['76', 'kHandlesItem', 'kMobilePcItem',
-     ('kSlot2Item', 'GBA SLOT', 'Continue menu: pick a GBA game from the SD card for Pal Park. It uses a copy of the save, never the original.'),
-     ('105', 'Low battery notice', 'Shows a message when the console battery is low.'),
-     '109'],
-    ['0', '51', 'kGtsPickerItem'],
-]
+# --- abas do menu: so o que foi aprovado, em portugues (menu_pt.py)
 ini = 'static const SAppTab kTabs[kTotalTabs]={\n'
 if textos[r].count(ini) != 1:
     sys.exit('base limpa: kTabs nao encontrado')
@@ -148,14 +118,32 @@ a = textos[r].index(ini) + len(ini)
 b = textos[r].index('\n};', a)
 port_linhas = {x[0]: x for x in re.findall(r'\{(\w+),"((?:[^"\\]|\\.)*)","((?:[^"\\]|\\.)*)"\}', textos[r][a:b])}
 fora = {'58', '129', 'kXmasItem', 'kTasksItem'}
-usadas = {x if isinstance(x, str) else x[0] for aba in abas for x in aba}
+usadas = {x[0] for aba in menu_pt.LINHAS for x in aba}
 if set(port_linhas) - usadas != fora:
     sys.exit(f'base limpa: linhas do menu sem decisao: {sorted((set(port_linhas) - usadas) ^ fora)}')
 saida = []
-for aba in abas:
-    ls = [port_linhas[x] if isinstance(x, str) else x for x in aba]
-    saida.append(' {%d,{%s}}' % (len(ls), ',\n     '.join('{%s,"%s","%s"}' % x for x in ls)))
+for aba in menu_pt.LINHAS:
+    saida.append(' {%d,{%s}}' % (len(aba), ',\n     '.join('{%s,"%s","%s"}' % (it, menu_pt.em_c(nome), menu_pt.em_c(dica)) for it, nome, dica in aba)))
 textos[r] = textos[r][:a] + ',\n'.join(saida) + textos[r][b:]
+troca(r, '{"LOOK","BATTLE","PLAY","SYSTEM","DEBUG"}', '{%s}' % ','.join('"%s"' % menu_pt.em_c(x) for x in menu_pt.ABAS))
+#     os valores: so o desenho muda; as chaves do config.txt e o log ficam como no port
+troca(r, 'static void runApp(const u32*top,int mode,bool gpu){\n',
+      'static const char*remixValor(const char*v){/* remix */\n static const char*const t[][2]={%s};\n for(auto&k:t)if(!strcmp(k[0],v))return k[1];return v;}\nstatic void runApp(const u32*top,int mode,bool gpu){\n'
+      % ','.join('{"%s","%s"}' % (x, menu_pt.em_c(y)) for x, y in menu_pt.VALORES.items()))
+troca(r, 'prettyLab(labs[i],mItems[it].lab[val[it]],sizeof labs[i]);', 'snprintf(labs[i],sizeof labs[i],"%s",remixValor(mItems[it].lab[val[it]]));')
+u = 'ss3ds_settings_ui.h'
+troca(u, '!strcmp(v, "Off")', '!strcmp(v, "N\\343o")')
+troca(u, '!strcmp(v, "On")', '!strcmp(v, "Sim")')
+troca(u, 'n == 1 ? "1 setting" : "%d settings"', 'n == 1 ? "1 op\\347\\343o" : "%d op\\347\\365es"')
+troca(u, '{ "L R", "tab" }, { "A", "change" }, { "B", "close" }', '{ "L R", "aba" }, { "A", "mudar" }, { "B", "fechar" }')
+troca(u, '"SETTINGS"', '"CONFIGURA\\307\\325ES"')
+troca(u, 'suiSWidth(T, "GAME PAUSED"), Y0 + 3, "GAME PAUSED"', 'suiSWidth(T, "JOGO PAUSADO"), Y0 + 3, "JOGO PAUSADO"')
+troca(u, '"Pok\\xe9mon SoulSilver for New 3DS"', '"Pok\\351mon SoulSilver no New 3DS"')
+troca(u, '"Build %d", run); snprintf(c2, sizeof c2, "%s %d, %s", mon, day, yr);',
+      '"Vers\\343o %d", run); { const char *const mm = "JanFebMarAprMayJunJulAugSepOctNovDec", *q = mon[0] ? strstr(mm, mon) : 0; snprintf(c2, sizeof c2, "%02d/%02d/%s", day, q ? (int)(q - mm) / 3 + 1 : 0, yr); }')
+troca(u, '"Changes are saved when you close."', '"As mudan\\347as s\\343o salvas ao fechar."')
+#     letras com acento: Latin-1 e a fonte do jogo estao na mesma ordem a partir do A com crase
+troca('p3ds_gamefont.c', "/* Latin-1 e acute: Pok\\xe9mon */ }\n  return 0; }", "/* Latin-1 e acute: Pok\\xe9mon */ }\n  if (c == 0x93 || c == 0x94) return 0x1b4 + c - 0x93;\n  if (c >= 0xC0 && c != 0xD7 && c != 0xF7) return 0x15F + c - 0xC0; /* remix */\n  return 0; }")
 
 # --- leitura antecipada da batalha: o port so aprendia o que era lido ANTES do inicio dela, mas os arquivos da
 #     propria batalha (180 ms de leitura no cartao) vem logo depois; aprende tambem os 4 s seguintes

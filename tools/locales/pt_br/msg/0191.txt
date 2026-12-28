@@ -501,3 +501,366 @@ POKéMON\nQUE SURGEM
 
 [468] 0cdbd7f5bf
 OBJETOS\nRETIRADOS
+
+[6] a851771634
+INDIVIDUAL
+
+[7] 6e4774eec6
+EM DUPLA
+
+[8] 94554fb98e
+MISTA
+
+[9] acbae79ba5
+MÚLTIPLA
+
+[141] 9623247c88
+GIRAR
+
+[142] 620218ee3e
+RECORDES
+
+[143] e9166b5b8a
+DESAFIAR
+
+[144] 9c9cf99982
+INFORMAÇÕES
+
+[153] fc22d2b52f
+VER LÍDERES
+
+[154] edf7791f6c
+DESAFIAR\nSALA ANTERIOR
+
+[155] fc22d2b52f
+VER LÍDERES
+
+[156] f5c182bd61 largura=104
+REGISTRAR AMIGO?
+
+[157] 087026fcf3
+ENTENDI!
+
+[158] 8de1793ff6
+REPETIR
+
+[166] cd63f7cc53
+PARA DOIS
+
+[167] 26c3a05500 largura=92
+PARA QUATRO
+
+[168] d3ea9c849f
+CUMPRIMENTAR
+
+[169] 69c5635636
+CONVERSAR
+
+[170] 26bc51b8c2
+PAPEAR
+
+[220] add7e4389c
+{STRVAR_1 53, 0, 0} PB
+
+[347] e1b09f6d95
+ITENS DE\nTREINO 1
+
+[348] 7412bb493d
+ITENS DE\nTREINO 2
+
+[349] c30c5006d9
+ITENS DE\nBATALHA 1
+
+[350] f7e271955e
+ITENS DE\nBATALHA 2
+
+[351] 686ed6ae2f largura=94
+GOLPES FÍSICOS
+
+[352] cc101b7222
+GOLPES ESPEC.
+
+[353] dd3cb388b7 largura=94
+GOLPES DE STATUS
+
+[354] c316910cdc
+Proteína\n1 PB
+
+[355] 30823ac9a9
+Cálcio\n1 PB
+
+[356] a64ff3c8b5
+Ferro\n1 PB
+
+[357] c4736c299c
+Zinco\n1 PB
+
+[358] b95f0f4c23
+Carbono\n1 PB
+
+[359] 04cb87dce6
+PS Up\n1 PB
+
+[360] e079dac825
+Braçad. Poder\n16 PB
+
+[361] da2fd6917e
+Cinto Poder\n16 PB
+
+[362] 2f5935a338
+Lente Poder\n16 PB
+
+[363] 9e04a797b6
+Fita de Poder\n16 PB
+
+[364] 6e43e419ef
+Tornoz. Poder\n16 PB
+
+[365] 8f1ac26714
+Peso de Poder\n16 PB
+
+[366] ffd864d1be
+Orbe Tóxico\n16 PB
+
+[367] ea1b1a45c8
+Orbe Chama\n16 PB
+
+[368] 25716b0e52
+Erva Branca\n32 PB
+
+[369] 38c9ffca05
+Erva de Força\n32 PB
+
+[370] 5ac2286fbb
+Pó Brilhante\n48 PB
+
+[371] d4afb2810d
+Faixa Escolha\n48 PB
+
+[372] 3e0c5545a9
+Faixa Focal.\n48 PB
+
+[373] f83a36fe58
+Lente Alcance\n48 PB
+
+[374] 7fbea9a986
+Faixa Muscul.\n48 PB
+
+[375] 6fb7809547
+Cinta de Foco\n48 PB
+
+[376] 794f454922
+Lenço Escolha\n48 PB
+
+[377] 4de46dc466
+Garra Navalha\n48 PB
+
+[378] 09131a3126
+Presa Afiada\n48 PB
+
+[379] ef39e42704
+Doce Raro\n48 PB
+
+[380] 7e5b62462d
+Ás dos Ares\n40 PB
+
+[381] ea3b9dba1e
+Quebra-telha\n40 PB
+
+[382] 5e4aff5ef0
+Giro em U\n40 PB
+
+[383] 7db74a1176
+Tesoura X\n64 PB
+
+[384] e932542d21
+Gume Pedra\n80 PB
+
+[385] 308943a079
+Terremoto\n80 PB
+
+[386] 3b5744ad4b
+Bola Sombria\n64 PB
+
+[387] ad18d0cc87
+Bola Energia\n64 PB
+
+[388] 53451dea6f
+Bomba Lodo\n80 PB
+
+[389] 189cdb341c
+Pulso Dragão\n80 PB
+
+[390] 2d3fdf95a5
+Tóxico\n32 PB
+
+[391] bad50f4eac
+Onda Trovão\n32 PB
+
+[392] f6d0722153
+Fogo Fátuo\n32 PB
+
+[393] 3b93b05816
+Atração\n32 PB
+
+[394] 6af166e979
+Força Bruta\n48 PB
+
+[395] 6ba316c053
+Mente Calma\n48 PB
+
+[396] 797cad3a6b largura=214
+Aumenta o Ataque de base de\num Pokémon.
+
+[397] 74bd34e74a largura=214
+Aumenta o Ataque Especial de base de\num Pokémon.
+
+[398] 106fe08304 largura=214
+Aumenta a Defesa de base de\num Pokémon.
+
+[399] fb607bdb61 largura=214
+Aumenta a Defesa Especial de base de\num Pokémon.
+
+[400] d2047a55c6 largura=214
+Aumenta a Velocidade de base de\num Pokémon.
+
+[401] 9102792adf largura=214
+Aumenta os PS de base de um Pokémon.
+
+[402] 8376afc81e largura=214
+Aumenta em um o nível de um Pokémon.
+
+[403] 240f8814b3 largura=214
+Dá mais Ataque ao subir de nível, mas\nreduz a Velocidade.
+
+[404] 7f123727c3 largura=214
+Dá mais Defesa ao subir de nível, mas\nreduz a Velocidade.
+
+[405] 03b202ffdc largura=214
+Dá mais Ataque Especial ao subir de\nnível, mas reduz a Velocidade.
+
+[406] 170f885d0e largura=214
+Dá mais Defesa Especial ao subir de\nnível, mas reduz a Velocidade.
+
+[407] 3f71fd078c largura=214
+Dá mais Velocidade ao subir de nível,\nmas reduz a Velocidade.
+
+[408] d3d8d3d7d8 largura=214
+Dá mais PS ao subir de nível, mas reduz\na Velocidade.
+
+[409] 0e786de64b largura=214
+Orbe estranho que envenena\ngravemente quem o segura na batalha.
+
+[410] 2950e593d5 largura=214
+Orbe estranho que causa queimadura em\nquem o segura na batalha.
+
+[411] ef395fa068 largura=214
+Restaura atributos reduzidos na\nbatalha. Só pode ser usada uma vez.
+
+[412] 403b1c8507 largura=214
+Permite usar na hora um golpe que se\ncarrega no primeiro turno.
+
+[413] 706476a979 largura=214
+O brilho engana o inimigo e reduz a\nprecisão dele.
+
+[414] 02a40e5fde largura=214
+Aumenta o Ataque, mas só deixa usar um\ntipo de golpe.
+
+[415] f2626898a5 largura=214
+Quem a segura pode resistir a um golpe\nfatal e ficar com 1 PS.
+
+[416] f224f1ce8e largura=214
+Lente que aumenta a chance de acertos\ncríticos de quem a segura.
+
+[417] 8441021dad largura=214
+Faixa que aumenta um pouco o poder dos\ngolpes físicos.
+
+[418] 5aff42a326 largura=214
+Com os PS cheios, resiste a um golpe\nfatal e fica com 1 PS.
+
+[419] 0ee942b738 largura=214
+Aumenta a Velocidade, mas só deixa\nusar um tipo de golpe.
+
+[420] 391256e19f largura=214
+Aumenta a chance de acertos críticos\nde quem a segura.
+
+[421] 602d0c5e69 largura=214
+Ao causar dano, quem a segura pode\nfazer o inimigo recuar.
+
+[422] f7181df0f2 largura=214
+Os ataques são tão rápidos que\nacertam sempre.
+
+[423] 662c94161f largura=214
+Quebra qualquer barreira, como Tela de\nLuz e Refletir.
+
+[424] d649726902 largura=214
+Depois de atacar, volta correndo e\ntroca de lugar com alguém da equipe.
+
+[425] 8059f25805 largura=214
+Corta o inimigo cruzando as garras\ncomo se fossem uma tesoura.
+
+[426] d9fb0d5e49 largura=214
+Crava uma pedra afiada no inimigo.\nA chance de acerto crítico é alta.
+
+[427] a46de103ea largura=214
+Provoca um terremoto que atinge todos\nos outros Pokémon na batalha.
+
+[428] 599eb0287c largura=214
+Reúne as sombras e ataca. Pode reduzir\na Defesa Especial do inimigo.
+
+[429] a9c3317d7e largura=214
+Reúne energia e ataca. Pode reduzir a\nDefesa Especial do inimigo.
+
+[430] 439ae4e029 largura=214
+Atinge o inimigo com lodo venenoso.\nTambém pode envenenar.
+
+[431] 7cef10a9be largura=214
+Ataca com uma onda de choque que sai\nda boca bem aberta.
+
+[432] 2aaac3bfff largura=214
+Atinge o inimigo com um veneno potente,\nque o envenena gravemente.
+
+[433] 222cce9f0f largura=214
+Lança uma fraca carga elétrica.\nSe acertar, causa paralisia.
+
+[434] acbc2e2b1a largura=214
+Dispara uma chama azulada sinistra que\ncausa queimadura.
+
+[435] 492ad0a2bf largura=214
+Se for do gênero oposto, o inimigo se\napaixona e ataca menos.
+
+[436] 43831ceb0e largura=214
+Contrai os músculos e aumenta o Ataque\ne a Defesa.
+
+[437] f3edc292ee largura=214
+Concentra a mente e aumenta o Ataque\nEspecial e a Defesa Especial.
+
+[438] 1c363c33d2 largura=214
+Volta para a tela de escolha.
+
+[451] 1ea1dfbf95
+FRONTEIRA\nDE BATALHA
+
+[452] dd66af15b2
+REGRAS BÁSICAS
+
+[453] f31009b8bc
+PONTOS (PB)
+
+[454] c51728e50d
+CENTRAL\nDE TROCAS
+
+[455] a9232a753c
+MONITOR DE\nDESEMPENHO
+
+[456] e782e7728e
+PRONTO
+
+[474] 88b9e16172
+Não comprar.
+
+[475] a851771634
+INDIVIDUAL
+
+[476] 6e4774eec6
+EM DUPLA

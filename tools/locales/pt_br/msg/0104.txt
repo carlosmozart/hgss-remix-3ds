@@ -1,0 +1,32 @@
+# Acesso da Fronteira.
+#! nomes dialogo tela=76
+
+[0] 6ae5b8ce95
+Espere por miiiim!!\r
+
+[1] 3a6e352720
+Ai, não! Peguei no sono e perdi a chance\nde chegar em primeiro lugar…\rQue bobeira, que bobeira a minha…\nSnif… snif…
+
+[2] 1c2ae0655b
+Que bobeira, que bobeira a minha…\nSnif… snif…
+
+[3] c45f9727ad
+Clique, clique, clique… Oh! É você!\rJá superei essa coisa de chegar sempre\nem primeiro.\rAgora eu conto quantas pessoas vêm à\nFronteira de Batalha. Claro que ninguém\fme pediu. É só um passatempo.
+
+[4] 43b738f65a
+Não consigo parar de tremer!\rQuando saí de casa, disse à minha\nfamília que ia conquistar a Fronteira\fde Batalha…\rMas agora estou aqui e, não sei por\nquê, não paro de tremer!\rO que vou fazer se me derem uma surra?\r
+
+[5] bffaa65cae
+…Você parece bem jovem.\r… …\rVou me recompor e desafiar a Fronteira\nde Batalha… Talvez!\r
+
+[6] 9cc3724511
+Vou me recompor e desafiar a Fronteira\nde Batalha!\r…Ou talvez não!\r
+
+[7] 9c90c99fab
+Finalmente! Cheguei à Fronteira\nde Batalha!\rQuando as batalhas de estrada já não\nsatisfazem, é para a Fronteira de\fBatalha que se deve vir!\rVocê não concorda?
+
+[8] b808c1f7a0
+Normalmente, uma batalha Pokémon se\nresume a escolher quais Pokémon usar.\rMas, quando algumas regras e limites\nmudam, de repente ela fica ainda\fmais divertida.\rE o lugar onde dá para se divertir\nassim… se chama Fronteira de Batalha!
+
+[9] ca887a2d5e
+Esta é a Fronteira de Batalha\rVenham, Treinadores de valor, rumo\nao topo!

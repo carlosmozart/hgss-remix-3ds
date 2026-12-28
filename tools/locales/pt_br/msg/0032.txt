@@ -1,0 +1,155 @@
+# Castelo de Batalha: durante o desafio. CP = Pontos do Castelo.
+#! nomes dialogo tela=76
+
+[0] 51f4feac6e
+Boas-vindas ao Castelo de Batalha. Meu\nnome é Darach.\rVou receber você em nome de Lady\nCaitlin, a dona do castelo.\rPrimeiro, preciso pedir todos\nos itens que os seus Pokémon\festiverem segurando.\rEles serão devolvidos na sua saída.\rAlém disso, tenho aqui 10 Pontos do\nCastelo, que só podem ser usados\fneste lugar.\rSão para você. Por favor, aceite.\r
+
+[1] c7d1b2af0b
+Boas-vindas.\r{STRVAR_1 3, 0, 0}, conforme as regras,\npreciso pedir os itens dos\fseus Pokémon.\rEles serão devolvidos na sua saída.\rTambém tenho para você 10 Pontos do\nCastelo, que só podem ser usados aqui.\r
+
+[2] 629d970e37
+Espere um momento, por favor.
+
+[3] 9f879ff1f3
+Muito bem. Pode prosseguir.
+
+[4] d659d04731
+Os seus Pokémon que desmaiaram\nserão reanimados.\r
+
+[5] e3e986a4c2
+Agora vem a batalha de número {STRVAR_1 53, 0, 0}.\nCreio que esteja tudo pronto?
+
+[6] 1946f48b48
+Gostaria de salvar a última batalha\ncomo o seu Vídeo de Batalha?
+
+[7] eaf2310190
+A batalha de {STRVAR_1 3, 0, 0} foi salva como\nVídeo de Batalha.\r
+
+[8] 9549d52769
+Houve um erro. Não foi possível salvar\no Vídeo de Batalha.\r
+
+[9] dbdce1e67c
+Gostaria de apagar o seu Vídeo\nde Batalha atual e salvar a\fúltima batalha?
+
+[10] df4decf3b1
+Salvando…\nNão desligue o console.
+
+[11] 952ad955ab
+Gostaria de salvar e fazer uma pausa\nno jogo?
+
+[14] 26eb00abc8
+Deseja desistir deste desafio do\nCastelo de Batalha?
+
+[17] cce35371c5
+{STRVAR_1 3, 0, 0} está escolhendo. Espere,\npor favor.
+
+[19] 364bb75d09
+{STRVAR_1 3, 0, 0} preferiu desistir.
+
+[20] c8933437b7
+Escolha o que deseja fazer.\r
+
+[21] 0964cd0503
+Você pode curar um Pokémon ou alugar\num item para ele.
+
+[22] 02f1c990a5
+Você pode conhecer os Pokémon do\nseu oponente.
+
+[23] bf21652c9f
+Batalhe contra um Treinador.
+
+[24] ec7e851dd2
+Você pode passar a vez e não batalhar\ncontra um Treinador.
+
+[25] 151fb04b4f
+Isso vai custar {STRVAR_1 52, 0, 0} Pontos do\nCastelo. Aceita?
+
+[28] ad9f83f5af
+Sinto muitíssimo. Faltam Pontos\ndo Castelo.\r
+
+[29] 05fafff508
+De agora em diante, você pode escolher\n“Passar” e evitar a batalha contra\fum Treinador.\rSe não quiser enfrentar alguém,\nescolha “Passar”.\r
+
+[30] c8d86672b7
+Caitlin: …Darach! Os Pontos do Castelo\ndeste Treinador, já!
+
+[31] 0cd3634346
+Darach: {STRVAR_1 3, 1, 0}, bravo! Uma vitória\nfantástica, sem dúvida.
+
+[32] 5790ab0076
+Darach: {STRVAR_1 3, 1, 0}, muito bem. Foi uma\nvitória notável.
+
+[33] 53a874a123
+Darach: {STRVAR_1 3, 1, 0}, bela atuação. Uma\nvitória suada, não?
+
+[34] 37f2b9009c
+Darach: {STRVAR_1 3, 1, 0}, valeu o esforço…
+
+[35] a7d7fd199f
+Darach: {STRVAR_1 3, 1, 0}, bravo! Uma vitória\nfantástica, sem dúvida.\r
+
+[36] 73ecfafde1
+Darach: {STRVAR_1 3, 1, 0}, muito bem. Foi uma\nvitória notável.\r
+
+[37] 2f042cf418
+Darach: {STRVAR_1 3, 1, 0}, bela atuação. Uma\nvitória suada, não?\r
+
+[38] 1a3d431a26
+Darach: {STRVAR_1 3, 1, 0}, valeu o esforço…\r
+
+[39] 74b8064a65
+Lady Caitlin mandou que eu lhe\nentregasse {STRVAR_1 51, 0, 0} Pontos do Castelo.
+
+[40] 28da6aa2b8
+Darach: Parabéns pelas sete batalhas\nvencidas em sequência.\rPelo seu esforço valente, {STRVAR_1 3, 0, 0},\naceite estes Pontos de Batalha.\r
+
+[41] 2bf67c0825
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} PB!\r
+
+[42] 845c6c24a0
+Vamos devolver os itens que guardamos\npara você.\r
+
+[43] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[44] 12c12d6b2d
+Caitlin: …Passar? …Que falta de modos!
+
+[45] ff3dbb4248
+CONTINUAR
+
+[46] 31355a2868
+GRAVAR
+
+[47] cbaaa18133
+DESCANSAR
+
+[48] 0e25d55e0a
+DESISTIR
+
+[49] bc85c59568
+VOCÊ
+
+[50] 9749741ff0
+OPONENTE
+
+[51] ce9e1aaf32
+BATALHAR
+
+[52] bd564db5d5
+PASSAR
+
+[53] 3f3ea10903
+Darach: {STRVAR_1 3, 0, 0}, parabéns!\rMerece elogios a maestria com que você\nmanteve a sua sequência.\rA nossa dona reconhece o seu valor\ne exige que você enfrente o Mordomo\fdo Castelo.\rVocê já se preparou, sim?\r
+
+[54] 39c020f9eb
+Darach: Boas-vindas.\rEu sou Darach, como você sabe, e sou o\nMordomo do Castelo.\rLady Caitlin, a quem sirvo, não é de\naceitar derrotas de bom grado.\rPorém, por um motivo que não posso\nrevelar, ela não pode batalhar.\rAssim, vou batalhar no lugar dela.\r…E garanto que você não sairá perdendo\npor me enfrentar.\rEn garde!\r
+
+[55] 86d727ab60
+Darach: A sua maestria com os Pokémon\ncontinua de tirar o fôlego.\r{STRVAR_1 3, 0, 0}, você merece mesmo todos\nos elogios.\r…Porém, se me permite dizer, notei algo\nno seu jeito de batalhar.\rAfinal, tive a chance de observar você\nbem de perto.\rEntão, o que foi que eu notei?\rTambém sou Treinador, e a etiqueta\nmanda mostrar isso em uma batalha.\rVamos começar! En garde!\r
+
+[56] ee70b31c73
+Darach: {STRVAR_1 3, 0, 0}, você tem mesmo um\ntalento sem igual!\rRecorri a toda a experiência e etiqueta\nque herdamos da nossa gloriosa\ftradição de servir.\rMesmo assim, não consegui conter o seu\ndesafio, tão inspirado e inspirador.\rVou cuidar de acalmar Lady Caitlin,\ncontrariada com a minha derrota.\r{STRVAR_1 3, 0, 0}, por favor, volte ao nosso\nCastelo de Batalha.\rSerá uma alegria e uma honra receber\nvocê de novo!\r
+
+[57] d79b84bf58
+Darach: Que lição de humildade…\rO que eu tinha visto como fraqueza era\nsó ilusão…\rOu talvez você a tenha corrigido no\ndecorrer da nossa batalha.\rDe todo modo, a sua atuação foi mais\numa vez deslumbrante.\rEmbora não possa dizer isso, Lady\nCaitlin parece bem encantada com o\fseu estilo.\rAo menos por ela, por favor, volte ao\nnosso Castelo de Batalha!\r

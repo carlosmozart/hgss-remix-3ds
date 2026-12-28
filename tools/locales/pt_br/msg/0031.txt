@@ -1,0 +1,263 @@
+# Castelo de Batalha: tela VOCÊ (curar e alugar). CP = Pontos do Castelo (pt.).
+#! nomes dialogo tela=212
+
+[0] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[1] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[2] 8f3ea33e44
+{STRVAR_1 53, 0, 0} pt.
+
+[3] 8f3ea33e44
+{STRVAR_1 53, 0, 0} pt.
+
+[4] 8f3ea33e44
+{STRVAR_1 53, 0, 0} pt.
+
+[5] 6d3e15811f
+Escolha o seu Pokémon.
+
+[6] f45c3b7aa5
+{ALN_CENTER}SAIR
+
+[8] 21853f7f15
+{STRVAR_1 3, 0, 0} escolheu sair.
+
+[9] 65bde9acd5
+CURAR
+
+[10] 11a17a4910
+ALUGAR
+
+[13] 1507c40f04
+SAIR
+
+[14] 35e5f95de4
+Recupere os PS e os PP.
+
+[15] 871bae9685
+Você pode alugar uma\nFruta ou um item.
+
+[18] 33800cfac5
+Volte à tela de\nescolha do Pokémon.
+
+[19] ae631a112d
+CURAR PS
+
+[20] b61d9c1c64
+CURAR PP
+
+[21] 03e2f051c6
+CURAR TUDO
+
+[22] 40c80efdfa
+SUBIR
+
+[23] 1507c40f04
+SAIR
+
+[24] ed7ab2f8ac
+O que você quer usar?
+
+[25] f7b10a1a15
+Subindo de categoria, você poderá\nrecuperar os PP.
+
+[26] 6f1fe84260
+Subindo de categoria, você poderá\nrecuperar os PS e os PP.
+
+[27] 60fc63d100
+A sua categoria já é a mais alta.
+
+[28] 9a1ad477f4
+Volte às opções anteriores.
+
+[32] 9a8a3579b8
+Faltam Pontos do Castelo.
+
+[33] d20c9597c2
+A sua categoria de cura é baixa\ndemais para usar esta opção.
+
+[34] 04f64c17f6
+Os PS de {STRVAR_1 0, 0, 0}\nserão recuperados.
+
+[35] 3b808ad951
+Os PP de {STRVAR_1 0, 0, 0}\nserão recuperados.
+
+[36] d6d3f2790a
+Os PS e os PP de {STRVAR_1 0, 0, 0}\nserão recuperados.
+
+[37] 4f8cd9ab36
+Não adianta usar esta opção agora.
+
+[38] b90abdaecb
+Quer subir de categoria\npor {STRVAR_1 52, 0, 0} pt.?
+
+[41] 9a8a3579b8
+Faltam Pontos do Castelo.
+
+[42] 19776a1ae4
+{STRVAR_1 3, 5, 0} já pode\nrecuperar os PP!
+
+[43] 83616ac416
+{STRVAR_1 3, 5, 0} já pode\nrecuperar os PS e os PP!
+
+[44] fba348a585
+FRUTAS
+
+[45] a5ef8f60cf
+ITENS
+
+[46] 40c80efdfa
+SUBIR
+
+[47] 1507c40f04
+SAIR
+
+[48] efa8282363
+Alugue uma Fruta para este Pokémon.
+
+[49] 5b89f5b9a7
+Alugue um item para este Pokémon.
+
+[50] f37ead5fe3
+Subindo de categoria, você poderá\nalugar um item para o Pokémon.
+
+[51] 4e86589a70
+Subindo de categoria, você terá mais\nopções de itens e Frutas.
+
+[52] 60fc63d100
+A sua categoria já é a mais alta.
+
+[53] 9a1ad477f4
+Volte às opções anteriores.
+
+[54] 69fbbec6bb
+A sua categoria de aluguel é baixa\ndemais para usar os pontos.
+
+[55] bbb7a3f4ba
+Isso vai custar {STRVAR_1 51, 0, 0} pt.\nAceita?
+
+[59] 6d9d8beeb8
+{STRVAR_1 0, 0, 0} agora segura:\n{STRVAR_1 8, 1, 0}
+
+[60] 90b93249b9
+{STRVAR_1 0, 0, 0} já está segurando:\n{STRVAR_1 8, 1, 0}
+
+[61] 87c34ec795
+Quer trocar um item\npelo outro?
+
+[68] 2dcfdd7512
+{STRVAR_1 3, 5, 0} já pode\nalugar itens!
+
+[69] 2f4391a828
+{STRVAR_1 3, 5, 0} tem mais opções\nde Frutas e itens para alugar!
+
+[70] ecdda59aea
+Item
+
+[71] 121273a80a
+{STRVAR_1 8, 0, 0}
+
+[72] bddc7adb12
+Natur.
+
+[73] da178231e8
+{STRVAR_1 7, 0, 0}
+
+[74] 4680d6e66c
+Habil.
+
+[75] 415f4dcd74
+{STRVAR_1 5, 0, 0}
+
+[76] 1b81f28b5a
+Ataque
+
+[77] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[78] 3c284a10d0
+Defesa
+
+[79] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[80] 78b334d14e
+At. Esp.
+
+[81] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[82] 3deef1bb74
+D. Esp.
+
+[83] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[84] 2d2cb022bc
+Veloc.
+
+[85] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[86] f13f621d14
+♂
+
+[87] d5d53907dd
+♀
+
+[88] 99f42451a1
+Nv.
+
+[89] 5200bdfc01
+PS
+
+[90] 42099b4af0
+/
+
+[91] b14a41eeb9
+{STRVAR_1 1, 0, 0}
+
+[94] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[95] d51d09f29e
+{STRVAR_1 52, 0, 0}/{STRVAR_1 52, 1, 0}
+
+[96] 4ca31effe7
+{STRVAR_1 6, 0, 0}
+
+[97] 1048700240
+{STRVAR_1 6, 1, 0}
+
+[98] 2757dffb84
+{STRVAR_1 6, 2, 0}
+
+[99] 4d0457e1fe
+{STRVAR_1 6, 3, 0}
+
+[100] 80cb6281be
+{COLOR 2}{STRVAR_1 51, 4, 0}{COLOR 0}/{COLOR 2}{STRVAR_1 51, 5, 0}{COLOR 0}
+
+[101] dfb90ea39a
+{STRVAR_1 51, 0, 0}
+
+[102] e6a9fc0432
+--
+
+[103] c94a4db921
+{STRVAR_1 50, 0, 0}/{STRVAR_1 50, 1, 0}
+
+[104] 1dd7f8187a
+{STRVAR_1 51, 0, 0}pt.
+
+[105] dad39ba788
+VOLTAR
+
+[106] 9e6c817af7
+Alugar/Fruta
+
+[107] 371ea8c4b6
+Alugar/Item

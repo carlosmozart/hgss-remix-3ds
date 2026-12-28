@@ -1,0 +1,53 @@
+# Torre de Batalha: Sala de Batalha Múltipla.
+#! nomes dialogo tela=76
+
+[0] c2295d99b6
+Agradecemos muito a sua participação!\rEspere enquanto salvo o jogo.\nNão desligue o console.
+
+[1] 98c2bb7c54
+Esperamos ver você de novo!
+
+[2] c587e7be58
+Os seus Pokémon vão recuperar todas\nas forças.
+
+[3] 54bb037c3c
+Agora vem a dupla de número {STRVAR_1 50, 0, 0}.\nTudo pronto?
+
+[4] d690c44557
+Quer salvar e sair do jogo?
+
+[5] ac0a53e89b
+Quer cancelar o desafio da Sala\nde Batalha?
+
+[6] 007a6ac6af
+Quer salvar a última batalha como o seu\nVídeo de Batalha?
+
+[7] eaf2310190
+A batalha de {STRVAR_1 3, 0, 0} foi salva como\nVídeo de Batalha.\r
+
+[8] 9549d52769
+Houve um erro. Não foi possível salvar\no Vídeo de Batalha.\r
+
+[9] 5e5f1e1a8e
+Quer apagar o seu Vídeo de Batalha\natual e salvar a última batalha?
+
+[10] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[11] ffb0d09cda
+Você preferiu desistir deste desafio da\nSala de Batalha.
+
+[12] 314af5a0c1
+Esperando a resposta da outra pessoa…
+
+[13] 645cae2f48
+Vocês venceram a sétima batalha!\nParabéns!\rEm homenagem ao seu talento,\noferecemos estes Pontos de Batalha!\r
+
+[14] 2bf67c0825
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} PB!\r
+
+[15] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[16] a426338492
+Espere, por favor.

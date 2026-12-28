@@ -1,0 +1,36 @@
+# Fábrica de Batalha: recepção e visitantes.
+#! nomes dialogo tela=88
+[0] Boas-vindas à Fábrica de Batalha!|Eu cuido dos desafios de Batalha Individual e em Dupla.|Lembre-se de que estes desafios são para um só Treinador.
+[1] Qual desafio você quer encarar?
+[2] Na Fábrica de Batalha, você encara desafios de Batalha Individual ou em Dupla com Pokémon alugados.|Depois da entrada, o desafio dura até você perder.|A cada vitória, você pode trocar um Pokémon alugado por um do oponente.|No Nível 50, você começa com Pokémon que só conhecem golpes fracos.|No Nível Livre, você tem Pokémon de Nv. 100 com golpes poderosos desde o começo.|Se vencer sete batalhas seguidas, você ganha Pontos de Batalha (PB).|Se quiser interromper o desafio, salve o jogo.|Se não salvar, o seu desafio será desclassificado.|Por favor, não se esqueça disso!
+[3] Boas-vindas à Fábrica de Batalha!|Eu cuido do desafio de Batalha Múltipla.|Lembre-se de que este desafio precisa de dois Treinadores.
+[4] Quer encarar o desafio de Batalha Múltipla da Fábrica de Batalha?
+[5] Você pode formar dupla com um amigo ou amiga em uma Batalha Múltipla com Pokémon alugados.|Cada um recebe dois Pokémon alugados.|Depois da entrada, vocês batalham até perder.|A cada vitória, um de vocês pode trocar um só Pokémon alugado.|Se vencerem sete batalhas seguidas, vocês ganham Pontos de Batalha (PB).|No Nível 50, vocês começam com Pokémon alugados que só conhecem golpes fracos.|No Nível Livre, vocês alugam Pokémon de Nv. 100 com golpes poderosos desde o começo.|Atenção: o desafio de Batalha Múltipla da Fábrica não pode ser interrompido.
+[6] Esperamos ver você de novo!
+[7] Que nível de desafio você prefere? Nível 50 ou Nível Livre?
+[8] Você precisa salvar o jogo antes de entrar. Pode ser?
+[9] Por aqui, por favor!
+[10] Esperamos a sua próxima visita.
+[11] Sentimos a sua falta!|Você precisa salvar o jogo antes de continuar o desafio. Espere, por favor.
+[12] Com licença!|Da última vez, você saiu do desafio sem salvar.|Por causa disso, o seu desafio foi desclassificado!
+[13] Parabéns!|Em homenagem à sua vitória, oferecemos esta estampa comemorativa!
+[14] A Estampa Dourada entrou no Registro de Batalhas de {P}!
+[15] A Estampa Prateada entrou no Registro de Batalhas de {P}!
+[16] ~INDIVIDUAL
+[17] ~EM DUPLA
+[18] ~DESAFIAR
+[19] ~SABER MAIS
+[20] ~CANCELAR
+[21] ~NÍVEL 50
+[22] ~NÍVEL LIVRE
+[23] ~CANCELAR
+[24] Um dos Treinadores deve escolher “LIDERAR O GRUPO”.|O outro deve escolher “ENTRAR NO GRUPO”.
+[25] Precisamos iniciar a comunicação sem fio do DS.
+[26] Você precisa salvar o jogo antes de entrar. Espere, por favor.
+[27] O pessoal daqui fala do próximo Treinador que você vai enfrentar.|Eles ajudam muito. Não acha?
+[28] Eles contam quem é o próximo Treinador? Que gentileza.|Dá para se preparar quando se sabe que tipo de Treinador vem aí!
+[29] Lembrar quais Pokémon o outro Treinador tinha e que golpes eles usavam ajuda na hora de escolher.
+[30] Aqui se batalha com Pokémon alugados, certo?|É uma boa chance de experimentar Pokémon que você nunca treinou.|Você conhece Pokémon novos em batalhas empolgantes!|O que mais se pode querer?
+[31] Você tem muitos Pokémon?|Não tenho orgulho disso, mas... eu tenho só uns poucos!|Só que não é preciso se preocupar. Sabe por quê?|Aqui na Fábrica de Batalha, você usa Pokémon alugados!
+[32] Então é preciso batalhar com Pokémon que você acabou de conhecer, e não com os seus queridos de sempre?|Ah, não sei se eu conseguiria... Será que eles vão ser legais comigo...? Que preocupação.
+[33] Todos os Treinadores que vêm à Fronteira de Batalha são gente boa e agradável!|Estou em patrulha, a serviço, senão eu adoraria trocar de uniforme e participar!

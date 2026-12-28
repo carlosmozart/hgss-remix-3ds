@@ -1,0 +1,102 @@
+# Palco de Batalha: recepção e visitantes.
+#! nomes dialogo tela=88
+[0] Boas-vindas ao Palco de Batalha!|Eu cuido dos desafios de Batalha Individual e em Dupla.|Lembre-se de que estes desafios são para um só Treinador.
+[1] Qual desafio você quer encarar?
+[2] No Palco de Batalha, você encara desafios de Batalha Individual ou em Dupla por conta própria.|Na Batalha Individual, você entra com um Pokémon de Nv. 30 ou mais.|Na Batalha em Dupla, você entra com dois Pokémon da mesma espécie, cada um de Nv. 30 ou mais.|Os recordes de vitórias seguidas são guardados para cada espécie de Pokémon.|Assim, qualquer espécie de Pokémon pode sonhar em ser a número um.|Ao entrar no Palco, você escolhe o tipo e a Categoria do Pokémon que quer enfrentar.|Se vencer dez batalhas seguidas, você ganha Pontos de Batalha (PB).|Se quiser interromper o desafio, salve o jogo.|Se não salvar, o seu desafio será desclassificado.|Por favor, não se esqueça disso!
+[3] Boas-vindas ao Palco de Batalha!|Eu cuido do desafio de Batalha Múltipla.|Lembre-se de que este desafio precisa de dois Treinadores.
+[4] Quer encarar o desafio de Batalha Múltipla do Palco de Batalha?
+[5] Você pode formar dupla com um amigo ou amiga em uma Batalha Múltipla com Pokémon da mesma espécie, cada um de Nv. 30 ou mais.|Ao entrar no Palco, vocês escolhem o tipo e a Categoria do Pokémon que querem enfrentar.|Se vencerem dez batalhas seguidas, vocês ganham Pontos de Batalha (PB).|Atenção: o desafio de Batalha Múltipla do Palco não pode ser interrompido.
+[6] Esperamos ver você de novo!
+[7] Que nível de desafio você prefere? Nível 50 ou Nível Livre?
+[8] Você precisa salvar o jogo antes de entrar. Pode ser?
+[9] Por aqui, por favor!
+[10] Esperamos a sua próxima visita.
+[11] Sentimos a sua falta!|Você precisa salvar o jogo antes de continuar o desafio. Espere, por favor.
+[12] Com licença!|Da última vez, você saiu do desafio sem salvar.|Por causa disso, o seu desafio foi desclassificado!
+[13] Parabéns!|Em homenagem à sua vitória, oferecemos esta estampa comemorativa!
+[14] A Estampa Dourada entrou no Registro de Batalhas de {P}!
+[15] A Estampa Prateada entrou no Registro de Batalhas de {P}!
+[16] ~INDIVIDUAL
+[17] ~EM DUPLA
+[18] ~DESAFIAR
+[19] ~SABER MAIS
+[20] ~CANCELAR
+[21] ~NÍVEL 50
+[22] ~NÍVEL LIVRE
+[23] ~CANCELAR
+[24] Quer criar Pokémon fortes, mas não faz ideia de quais escolher...?|Para os Treinadores que se sentem assim, a Fábrica de Batalha é um lugar que vale mesmo a visita!
+[25] Você tem toda a razão.|Dizem que a vida é uma série sem fim de chances de aprender.|Este é o melhor lugar para aprender sobre batalhas Pokémon e sobre outros Treinadores...
+[26] Eeeee... pou! Eeeeeeee... pou!|Ainda não tenho Pokémon, então estou treinando o arremesso de Poké Bolas!
+[27] Vovó, ô, vovó! Vim trocar Acessórios! Tenho uma coisa só para a minha vovozinha!
+[28] Oh, obrigada, meu bem...|Você é uma graça, tão forte e gentil... Que sorte a minha ter uma neta como você.
+[29] Aquela menininha ali com a avó...|Fiquei sabendo que ela é incrivelmente forte...|Às vezes, as aparências enganam.
+[30] Um dos Treinadores deve escolher “LIDERAR O GRUPO”.|O outro deve escolher “ENTRAR NO GRUPO”.
+[31] Precisamos iniciar a comunicação sem fio do DS.
+[32] Você precisa salvar o jogo antes de entrar. Espere, por favor.
+[33] Escolha os Pokémon que vão participar.
+[34] Existe uma sequência de vitórias em andamento de {V0, 0, 0}.|Quer apagar esse recorde e começar um novo desafio com {V0, 1, 0}?
+[35] Com licença!|Você não tem nenhum Pokémon de Nv. 30 ou mais que possa participar!
+[36] Com licença!|Para a Batalha em Dupla, você precisa de dois Pokémon da mesma espécie, cada um de Nv. 30 ou mais.
+[37] Além disso, Ovos não podem participar.
+[38] Ovos e {V0, 1, 0} não podem participar.
+[56] Venha falar comigo quando tudo estiver pronto.
+[57] No desafio de Batalha Múltipla do Palco, os dois precisam entrar com a mesma espécie de Pokémon.|Combinem entre si e escolham a mesma espécie.
+[58] ~DESAFIAR
+[59] Você come o seu prato preferido primeiro ou deixa para depois?|No Palco de Batalha, é melhor começar pelos tipos de que o seu Pokémon não gosta. Por quê?|Porque o nível dos oponentes sobe conforme você avança!
+[60] Que palco suntuoso!|As sequências de vitórias são guardadas por espécie. Todo Pokémon pode subir lá.|Não é maravilhoso poder chegar ao topo com qualquer Pokémon?
+[61] Slow...|O meu SLOWBRO é uma gracinha, mas já enfrentou até o Cérebro daqui.|O Cérebro enfrenta o seu Pokémon no mesmo nível, para ser justo.
+[62] SLOWBRO: ...Slow?
+[63] Olha a dica!|Experimente o Palco de Batalha não só com o seu Pokémon preferido,|mas com várias espécies, se quiser aumentar também o seu recorde geral.
+[64] No Palco de Batalha, se for a mesma espécie, você pode entrar com outro Pokémon e o recorde continua.|Vale a pena ter mais de um, cada qual com golpes de tipos diferentes.
+[65] Sabe que HOPPIP tem dois tipos, Planta e Voador?|Então ele pode aparecer como tipo Planta e como tipo Voador.|Eu?|Pode me considerar... do tipo “Alegre” e do tipo “Beleza”, eu acho.
+[66] Um conselho...|No Palco de Batalha, o nível dos Pokémon oponentes é igual ao do seu.|Assim, você pode escolher qualquer Pokémon sem se preocupar com o nível.
+[67] O Palco de Batalha guarda os recordes de vitórias seguidas. Legal, né?|...Espere aí!|Eu e a minha amizade podemos começar nas mesmas condições e ver quem vai mais longe. Fica ainda mais divertido!
+[68] Eu acompanho a soma das suas maiores sequências de vitórias em Batalhas Individuais no Palco de Batalha.|Explicando melhor: eu somo só a maior sequência de cada espécie de Pokémon.
+[69] Quando a soma das suas sequências de vitórias chega a certos números, você ganha PB como recompensa.|{P}, a soma atual das suas sequências é de {V55, 1, 0}.
+[70] A soma das suas sequências de vitórias chegou a {V55, 2, 0}. Aqui está a sua recompensa em PB.
+[71] Quando a soma das suas sequências de vitórias chegar a {V55, 3, 0}, você vai ganhar PB.
+[72] {P} recebeu {V53, 4, 0} PB!
+[73] {P}, a soma das suas sequências de vitórias é de {V55, 1, 0}.
+[74] {P}, a soma das suas sequências de vitórias é de {V55, 1, 0}.|...Minha nossa! É um recorde fantástico!
+[75] Winston: O Palco de Batalha anda meio sem graça.|Não aparece ninguém deslumbrante, capaz de eletrizar a plateia.|Alguém que derrote o Cérebro... Será que não tem ninguém assim por aí?
+[76] Winston: Deixa eu adivinhar. Você está pegando gosto pelo Palco de Batalha? É viciante, né?|Quanto mais você vence, mais espécies de Pokémon aparecem.
+[77] Winston: ... ...Ah, foi mal, fiquei encarando!|Vi você no palco da última vez. Você tem jeito de estrela.|Acho que vou ficar de olho em você. Tem carisma de verdade aí.
+[78] Winston: Eu assisto toda vez que você sobe ao palco.|É divertido ver você, sério mesmo.|Agora vivo esperando para ver você e o seu Pokémon juntos no palco.
+[79] Winston: E aí! O que você vai fazer desta vez?|Com qual Pokémon você vai tentar o próximo recorde?|Quando penso nisso, fico tão agitado que não durmo à noite.|É por isso que ando acordando tarde!
+[80] Winston: Demais! Demais mesmo! Você vai muito além de demais!|Mostrar tanto amor por tantos Pokémon... Não é nada fácil, vou te contar!
+[81] Winston: Nunca vi Pokémon batalharem com tanto gosto quanto os seus.|Nunca conheci um Treinador assim.|Sabe, eu falo bem de você para todo mundo que quiser ouvir.|Eu já dizia que você ia ser uma estrela antes do seu primeiro recorde!
+[82] Winston: Vai, {P}, vai! Vai, {P}, vai!|Estou inventando uns passos de dança e uns gritos de torcida para apoiar você.|Se quiser ver, continue batendo recordes!
+[83] Winston: Você é um fenômeno. Todas as batalhas que você travou no palco... Todos aqueles momentos de glória...|A sua estrela brilha tão forte! Mal consigo abrir os olhos perto de você!
+[84] Winston: O amor pelos Pokémon que você mostrou no Palco de Batalha é infinitamente grande e profundo...|Pode contar comigo, Winston, como fã para a vida toda.|Assim como você ama os Pokémon, eu amo você, superestrela Pokémon!
+[85] Serena: É sobre o Palco de Batalha... Ele não tem me empolgado.|Não aparece ninguém magnífico, capaz de me deslumbrar.|Alguém que me conquiste como fã... Será que não tem ninguém assim por aí?
+[86] Serena: Hã... Com licença?|Se não se importar com a pergunta, você está pegando gosto pelo Palco de Batalha?|É divertido e envolvente, não é? Você sabia?|Quanto mais você vence, mais espécies de Pokémon aparecem.
+[87] Serena: Hã... Com licença?|Eu vi você no palco. Senti um arrepio pelo corpo todo.|Hã... Você se importa se eu torcer por você de agora em diante? Por favor, posso?
+[88] Serena: Hã... Com licença?|Eu torço por você o melhor que posso.|Não posso subir ao palco com você, mas quero apoiar você e o seu Pokémon por se esforçarem tanto.
+[89] Serena: Hã... Com licença?|Pode me contar com qual Pokémon você vai tentar o próximo recorde?|Quando começo a pensar nisso, fico com um nó na garganta.|E, quando fico assim, não consigo dormir direito.
+[90] Serena: Hã... Com licença?|Fantástico! Fantástico! Ver você é fabulosamente fantástico!|Mostrar tanto amor por tantos Pokémon... Deve exigir um esforço extraordinário.
+[91] Serena: Nunca vi Pokémon batalharem com tanto gosto quanto os seus.|Nenhum outro Treinador fez isso até hoje.|Eu... Eu falo bem de você para todas as minhas amigas. Espero que não se importe.|Digo que queria treinar Pokémon tão bem quanto você!
+[92] Serena: Viva, viva, {P}! Vai, Pokémon, vai!|...Ah! Hã... Com licença.|Eu estava ensaiando gritos de torcida e uma dança para você.|M-mas desculpe por ser tão boba e avoada e...
+[93] Serena: Você me inspira tanto.|Toda a glória que você conquistou batalhando tantas vezes naquele palco brilhante...|Só de ver você, fico feliz por dentro. ♫
+[94] Serena: O amor pelos Pokémon que você mostrou no Palco de Batalha é infinitamente grande e profundo...|É incrível, mas você ama todas as espécies de Pokémon que existem.|Eu amo você por essa dedicação tão incrível!
+[95] Lyra: Oi, {P}. Adoro ver você batalhar aqui.|É que... você se diverte vencendo ou perdendo!
+[96] Ethan: O Palco de Batalha é ótimo para fãs de Pokémon como eu!|Dá para ver tantos Pokémon que eu nunca tinha visto.|É muito legal!
+[97] Mamãe: {P}!|Não resisti e vim ver como você está!|Todo mundo se esforça muito, mas tenho que dizer que você é quem parece mais feliz aqui!|Ah, {P}, é mesmo!|Na volta para casa, vou passar na Loja de Departamentos de Goldenrod e comprar umas coisas úteis para você!
+[98] Professor Oak: Você não para de me surpreender.|Que grande Treinador você se tornou!|Não bastasse ter capturado Pokémon em um número inacreditável.|Só isso já seria fantástico. Mas você também criou laços e batalhou com eles.|Tenho muito orgulho de conhecer você!
+[99] Whitney: Eu adoro eventos vistosos como o Palco de Batalha.|Não estou dizendo que quero chamar a atenção...|É que eu amo ver Pokémon fofos recebendo muita atenção!
+[39] Ovos, {V0, 1, 0} e {V0, 2, 0} não podem participar.
+[40] Ovos, {V0, 1, 0}, {V0, 2, 0} e {V0, 3, 0} não podem participar.
+[41] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0} e {V0, 4, 0} não podem participar.
+[42] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0} e {V0, 5, 0} não podem participar.
+[43] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0} e {V0, 6, 0} não podem participar.
+[44] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0} e {V0, 7, 0} não podem participar.
+[45] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0} e {V0, 8, 0} não podem participar.
+[46] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0} e {V0, 9, 0} não podem participar.
+[47] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0} e {V0, 10, 0} não podem participar.
+[48] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0} e {V0, 11, 0} não podem participar.
+[49] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0} e {V0, 12, 0} não podem participar.
+[50] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0} e {V0, 13, 0} não podem participar.
+[51] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0} e {V0, 14, 0} não podem participar.
+[52] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0} e {V0, 15, 0} não podem participar.
+[53] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0} e {V0, 16, 0} não podem participar.
+[54] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0}, {V0, 16, 0} e {V0, 17, 0} não podem participar.
+[55] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0}, {V0, 16, 0}, {V0, 17, 0} e {V0, 18, 0} não podem participar.

@@ -1,0 +1,221 @@
+# Arcade de Batalha: durante o desafio.
+#! nomes dialogo tela=76
+
+[0] aa406745a0
+Primeiro, preciso guardar os itens que\nos seus Pokémon estiverem segurando.\r
+
+[1] 629d970e37
+Espere um momento, por favor.
+
+[3] e52b5deca0
+Muito bem! Vamos curar os seus\nPokémon agora.
+
+[4] fe57fda1ad
+A seguir, o jogo de número {STRVAR_1 53, 0, 0}!\nTudo pronto?
+
+[5] 007a6ac6af
+Quer salvar a última batalha como o seu\nVídeo de Batalha?
+
+[6] eaf2310190
+A batalha de {STRVAR_1 3, 0, 0} foi salva como\nVídeo de Batalha.\r
+
+[7] 9549d52769
+Houve um erro. Não foi possível salvar\no Vídeo de Batalha.\r
+
+[8] 5e5f1e1a8e
+Quer apagar o seu Vídeo de Batalha\natual e salvar a última batalha?
+
+[9] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[10] 952ad955ab
+Quer salvar e fazer uma pausa no jogo?
+
+[13] c8441a956e
+Quer desistir deste desafio?
+
+[16] cce35371c5
+{STRVAR_1 3, 0, 0} está escolhendo. Espere,\npor favor.
+
+[18] 364bb75d09
+{STRVAR_1 3, 0, 0} preferiu desistir.
+
+[19] 340cc9e089
+Boas-vindas ao Arcade de Batalha!\r
+
+[20] 04b587bfc0
+Jogo de número {STRVAR_1 53, 0, 0}! Vamos lá!
+
+[21] 0c36175385
+Sem mais demora… Vamos ligar o painel!
+
+[22] 8d88581217
+Este é o evento da vez!
+
+[23] 01e39e2028
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha sem os PS cheios!
+
+[24] 49c48a4924
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar a batalha sem os\fPS cheios!
+
+[25] f32f284962
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha em um nível mais alto!
+
+[26] 773ee2b248
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar a batalha em um nível\fmais alto!
+
+[27] d47ab396ff
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha com envenenamento!
+
+[28] 6b7fa0ae28
+Os Pokémon de {STRVAR_1 3, 0, 0} e\n{STRVAR_1 3, 1, 0} vão começar a batalha\fcom envenenamento!
+
+[29] daaa803ee6
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha com paralisia!
+
+[30] 00280e7600
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar a batalha com paralisia!
+
+[31] 9400b909cf
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha com queimaduras!
+
+[32] 584e17af7c
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar a batalha com queimaduras!
+
+[33] 17217c5006
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha dormindo!
+
+[34] 856dc9c42d
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar a batalha dormindo!
+
+[35] 5c09cc87d3
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha congelados!
+
+[36] 893021d249
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar a batalha congelados!
+
+[37] b3ffecc947
+Os Pokémon de {STRVAR_1 3, 0, 0} vão usar\n{STRVAR_1 8, 2, 0} por empréstimo.
+
+[38] c6ddae79b2
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão usar {STRVAR_1 8, 2, 0} por empréstimo.
+
+[39] 995b9a116c
+Aqui está!\r
+
+[40] 87965ca776
+Esta batalha vai acontecer sob\nsol forte.
+
+[41] a6854563ae
+Esta batalha vai acontecer debaixo de\nchuva constante.
+
+[42] 5aaff031a4
+Esta batalha vai acontecer no meio de\numa tempestade de areia.
+
+[43] a34d111d75
+Esta batalha vai acontecer debaixo de\numa chuva de granizo.
+
+[44] 1604ec2599
+Esta batalha vai acontecer no meio de\numa névoa densa.
+
+[45] 60aebd40e6
+Esta batalha vai acontecer em\num piso onde o tempo e o espaço\fficam distorcidos.
+
+[46] 8478d44331
+Nesta batalha, os seus Pokémon vão ser\ntrocados com os do outro Treinador.
+
+[47] e2c4912615
+A partir do próximo jogo, o painel vai\ngirar mais rápido.
+
+[48] 768674e160
+A partir do próximo jogo, o painel vai\ngirar mais devagar.
+
+[49] eeefd8c297
+No próximo jogo, o painel vai se mover\nao acaso.
+
+[50] 08ca659ee4
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 2, 0} PB!
+
+[51] 642e952758
+{STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0} receberam\n{STRVAR_1 51, 2, 0} PB!
+
+[52] b68a42add4
+Tudo pronto?
+
+[53] f78f2b0282
+Oh! Que sorte! Você pode pular\na batalha!
+
+[54] ba63e92aa9
+Que pena! Desta vez não há evento!
+
+[55] 8dad5c9c2f
+Certo! Que comece a batalha!
+
+[56] 85b522745e
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha com envenenamento…\rOh! Que sorte!\r{STRVAR_1 3, 0, 0} não tem nenhum Pokémon que\npossa ser envenenado!
+
+[57] 712fddd5ae
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar com envenenamento…\rOh! Que sorte!\rNinguém aqui tem um Pokémon que possa\nser envenenado!
+
+[58] a51422e98f
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha com paralisia…\rOh! Que sorte!\r{STRVAR_1 3, 0, 0} não tem nenhum Pokémon que\npossa ser paralisado!
+
+[59] 43eaf533c5
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar com paralisia…\rOh! Que sorte!\rNinguém aqui tem um Pokémon que possa\nser paralisado!
+
+[60] 2755c9e42a
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha com queimaduras…\rOh! Que sorte!\r{STRVAR_1 3, 0, 0} não tem nenhum Pokémon que\npossa ser queimado!
+
+[61] 44deeee632
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar com queimaduras…\rOh! Que sorte!\rNinguém aqui tem um Pokémon que possa\nser queimado!
+
+[62] 3e55830730
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha dormindo…\rOh! Que sorte!\r{STRVAR_1 3, 0, 0} não tem nenhum Pokémon que\npossa ser posto para dormir!
+
+[63] 0e1486e105
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar dormindo…\rOh! Que sorte!\rNinguém aqui tem um Pokémon que possa\nser posto para dormir!
+
+[64] 0016f206e5
+Os Pokémon de {STRVAR_1 3, 0, 0} vão começar a\nbatalha congelados…\rOh! Que sorte!\r{STRVAR_1 3, 0, 0} não tem nenhum Pokémon que\npossa ser congelado!
+
+[65] 95ce6069ee
+Os Pokémon de {STRVAR_1 3, 0, 0} e {STRVAR_1 3, 1, 0}\nvão começar congelados…\rOh! Que sorte!\rNinguém aqui tem um Pokémon que possa\nser congelado!
+
+[66] 6509361f5b
+Você venceu a sétima batalha!\nParabéns!\rO seu prêmio são Pontos de Batalha!\r
+
+[67] 2bf67c0825
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} PB!\r
+
+[69] 561daecb99
+Vamos devolver os itens que guardamos\npara você.\r
+
+[70] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[72] ff3dbb4248
+CONTINUAR
+
+[73] 31355a2868
+GRAVAR
+
+[74] cbaaa18133
+DESCANSAR
+
+[75] 0e25d55e0a
+DESISTIR
+
+[76] e8e7a6886e
+Parabéns pelo seu desempenho!\rDiante do seu talento extraordinário,\no nosso Cérebro da Fronteira exige uma\fbatalha com você.\rEntão, a sua próxima batalha é contra\na Deusa da Roleta, sem “mas” nem\fmeio “mas”!\rTudo pronto?\r
+
+[77] ae5990337c
+Dahlia: Não há por que se preocupar. ♫\nDeixe o acaso agir.\rComo as surpresas do painel, a vida dá\nmuitas voltas.\rNão há por que se preocupar. ♫ Será o\nque tiver de ser.\rMas chega disso. De uma coisa eu\ntenho certeza.\rVocê não chegou até aqui só por sorte.\rNão vamos perder tempo. Quero pôr o\nseu talento à prova!\r
+
+[78] b48b085f0b
+Dahlia: Não há por que se preocupar. ♫\nDeixe o acaso agir.\rComo as surpresas do painel, a vida dá\nmuitas voltas.\rNão há por que se preocupar. ♫ Será o\nque tiver de ser.\rMas chega disso.\nVocê está se mostrando incrível.\rSerá que você é incrível por ter tanta\nsorte que nem sente o azar?\rOu o seu talento é tão incrível que nem\na sorte nem o azar o abalam?\rQuero ver com os meus próprios olhos o\nque trouxe você até mim hoje!\r
+
+[79] c5d8e527dd
+Dahlia: Que atuação fabulosa!\rO seu amor pelos Pokémon brilhou, e os\nseus Pokémon acreditaram em você.\rFoi por isso que você lidou tão bem com\ntudo o que surgiu no caminho.\rQue vitória maravilhosa!\r
+
+[80] 35ee3cfc25
+Dahlia: Vocês todos foram\nrealmente fabulosos!\rO azar, vocês deixaram de lado, e a\nsorte, vocês agarraram.\rIsso é a prova da sua capacidade.\rAo derrotar a mim, Dahlia, você mostrou\na sua maestria com brilho!\rFico sinceramente feliz por esta\nbatalha com você!\r

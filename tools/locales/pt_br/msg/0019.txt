@@ -1,0 +1,173 @@
+# Recordes da Fronteira de Batalha.
+#! nomes tela=100
+
+[0] e27c1fda81
+Qual recorde você quer ver?{YESNO 0}
+
+[1] 36fb236688
+INDIV.
+
+[2] 097274c5c7
+DUPLA
+
+[3] 73cadb41b4
+MÚLT.
+
+[4] 1507c40f04
+SAIR
+
+[19] 594cf1f8b1
+{STRVAR_1 0, 0, 0}
+
+[21] 072fca18cf
+Torre de Batalha
+
+[22] 935031b2bd
+Fábrica de Batalha
+
+[23] f4d17ff94a
+Castelo de Batalha
+
+[24] 053dff3055
+Palco de Batalha
+
+[25] 83d5fee64e
+Arcade de Batalha
+
+[26] 79eb88ffa4
+Rec. Individual
+
+[27] 44575cdd2f
+Rec. em Dupla
+
+[28] 283272c3c8
+Rec. Múltiplo
+
+[29] b231db580e
+ANT.
+
+[30] e6303ccf1c
+ATUAL
+
+[39] dad39ba788
+VOLTAR
+
+[41] 42099b4af0
+/
+
+[42] 929dd4ce3b
+Ver recordes\nEscolha um Pokémon.{YESNO 0}
+
+[43] 31355a2868
+RECORDE
+
+[44] 3df7654116
+Com Treinador
+
+[45] 056ec612c8
+Com amigos
+
+[46] c2b057df67
+Nível 50
+
+[47] 30203d5b93
+Nível Livre
+
+[48] 4d58d65482
+Aluguel/Troca
+
+[49] aac969d24c
+Pts. do Castelo
+
+[50] b1744b8245
+Vitórias: {STRVAR_1 53, 0, 0}
+
+[51] 13f33e0c37
+Rec. de {STRVAR_1 0, 0, 0}
+
+[53] 8f3ea33e44
+{STRVAR_1 53, 0, 0} pt.
+
+[54] b1744b8245
+Vitórias: {STRVAR_1 53, 0, 0}
+
+[55] df53c3daa5
+Jogos vencidos: {STRVAR_1 53, 0, 0}
+
+[56] 6dcd4ce23d
+A
+
+[57] ae4f281df5
+B
+
+[58] 32096c2e0e
+C
+
+[59] 50c9e8d5fc
+D
+
+[60] e0184adedf
+E
+
+[61] e69f20e9f6
+F
+
+[62] a36a6718f5
+G
+
+[63] 7cf184f4c6
+H
+
+[64] ca73ab6556
+I
+
+[65] 58668e7669
+J
+
+[66] a7ee38bb7b
+K
+
+[67] d160e0986a
+L
+
+[68] c63ae6dd4f
+M
+
+[69] b51a60734d
+N
+
+[70] 08a914cde0
+O
+
+[71] 511993d3c9
+P
+
+[72] c3156e00d3
+Q
+
+[73] 06576556d1
+R
+
+[74] 02aa629c8b
+S
+
+[75] c2c53d6694
+T
+
+[76] b2c7c0caa1
+U
+
+[77] c9ee5681d3
+V
+
+[78] e2415cb7f6
+W
+
+[79] c032adc1ff
+X
+
+[80] 23eb4d3f41
+Y
+
+[81] 909f99a779
+Z

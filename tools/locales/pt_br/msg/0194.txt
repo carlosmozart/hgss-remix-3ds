@@ -1,0 +1,71 @@
+# Fábrica de Batalha: tela de aluguel e de troca.
+#! nomes dialogo tela=156
+
+[0] fb4d267f3d
+Escolha o Pokémon\nnúmero {STRVAR_1 50, 0, 0}.
+
+[1] c0e3c0d589
+Confirma os {STRVAR_1 50, 0, 0}\nPokémon escolhidos?
+
+[2] 629d970e37
+Espere um momento.
+
+[5] 1450844d24
+RESUMO
+
+[6] 5d0389d350
+ALUGAR
+
+[7] 1507c40f04
+VOLTAR
+
+[8] f966288b8e
+TIRAR
+
+[9] 1d8d3fd8a3
+Escolha o Pokémon\nque vai dar.
+
+[10] 7a0b33df4f
+Cancelar a troca de\nPokémon?
+
+[13] 5c780d57d2
+Escolha o Pokémon\nque quer receber.
+
+[14] 8e95e94691
+Aceita este Pokémon?
+
+[15] 629d970e37
+Espere um momento.
+
+[16] 4d0c7ab19b
+{STRVAR_1 3, 0, 0} deu {STRVAR_1 0, 1, 0} e\nrecebeu {STRVAR_1 0, 2, 0}.\r
+
+[19] 1507c40f04
+VOLTAR
+
+[20] 1450844d24
+RESUMO
+
+[21] b43fae1582
+TROCAR
+
+[22] dbc8742034
+FECHAR
+
+[23] 587eac1112
+SAIR
+
+[24] 1507c40f04
+VOLTAR
+
+[25] a0efd10a50
+ACEITAR
+
+[26] f13f621d14
+♂
+
+[27] d5d53907dd
+♀
+
+[28] 594cf1f8b1
+{STRVAR_1 0, 0, 0}

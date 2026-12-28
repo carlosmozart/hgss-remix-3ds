@@ -1,0 +1,116 @@
+# Fábrica de Batalha: durante o desafio.
+#! nomes dialogo tela=76
+
+[0] 97fd17fe46
+Primeiro, vamos guardar os seus\nPokémon enquanto você aluga\fos nossos.\rPosso sugerir que você pense bem antes\nde escolher?\r
+
+[1] 629d970e37
+Espere um momento, por favor.
+
+[2] 40dfbccf0a
+Pode entrar.
+
+[3] 76c3174718
+Muito bem! Agora os Pokémon da sua\nequipe vão ser curados.
+
+[4] 5731631ffa
+A seguir, a batalha de número {STRVAR_1 53, 0, 0}!\nTudo pronto?
+
+[5] 67e53e8c1a
+Quer trocar algum Pokémon antes\nda batalha?
+
+[6] 007a6ac6af
+Quer salvar a última batalha como o seu\nVídeo de Batalha?
+
+[7] eaf2310190
+A batalha de {STRVAR_1 3, 0, 0} foi salva como\nVídeo de Batalha.\r
+
+[8] 9549d52769
+Houve um erro. Não foi possível salvar\no Vídeo de Batalha.\r
+
+[9] 5e5f1e1a8e
+Quer apagar o seu Vídeo de Batalha\natual e salvar a última batalha?
+
+[10] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[11] 952ad955ab
+Quer salvar e fazer uma pausa no jogo?
+
+[12] ac723dc312
+Quer desistir deste desafio da Fábrica\nde Batalha?
+
+[13] cce35371c5
+{STRVAR_1 3, 0, 0} está escolhendo. Espere,\npor favor.
+
+[15] 364bb75d09
+{STRVAR_1 3, 0, 0} preferiu desistir.
+
+[16] a49ec14a0f
+Você venceu a sétima batalha da Fábrica\nde Batalha! Parabéns!\rEm reconhecimento ao seu profundo\nsaber sobre Pokémon, oferecemos estes\fPontos de Batalha!\r
+
+[17] 2bf67c0825
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} PB!\r
+
+[18] df774a616a
+Vamos devolver os seus Pokémon e\nreceber de volta os alugados.\r
+
+[19] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[21] 1c80f8ccdc
+Pesquisei um pouco sobre o seu\npróximo oponente.\rVocê deve encontrar {STRVAR_1 0, 1, 0},\n{STRVAR_1 0, 3, 0} e {STRVAR_1 0, 5, 0}.\r
+
+[22] d429ff46f8
+Pesquisei um pouco sobre o seu\npróximo oponente.\rVocê deve encontrar {STRVAR_1 0, 1, 0}\ne {STRVAR_1 0, 3, 0}.\r
+
+[23] ee2504014c
+Pesquisei um pouco sobre o seu\npróximo oponente.\rO primeiro Pokémon usa o\ngolpe {STRVAR_1 6, 0, 0} e é bem\fforte: {STRVAR_1 0, 1, 0}!\r
+
+[24] e10257103c
+Pesquisei um pouco sobre o seu\npróximo oponente.\rO primeiro Pokémon usa {STRVAR_1 6, 0, 0}\nem batalha.\r
+
+[25] 0779a88f7d
+Pesquisei um pouco sobre o seu\npróximo oponente.\rParece que esse Treinador é bom com o\ntipo {STRVAR_1 15, 0, 0}.\r
+
+[26] 8f0f7233f7
+Pesquisei um pouco sobre o seu\npróximo oponente.\rParece que esse Treinador não se\nimporta com os tipos dos Pokémon.\r
+
+[27] d4bcdf3213
+Pesquisei um pouco sobre o seu\npróximo oponente.\rVocê deve encontrar {STRVAR_1 0, 1, 0},\n{STRVAR_1 0, 2, 0}, {STRVAR_1 0, 3, 0} e {STRVAR_1 0, 4, 0}.\r
+
+[28] eb35dfa081
+Pesquisei um pouco sobre o seu\npróximo oponente.\rVocê deve encontrar {STRVAR_1 0, 1, 0} e\n{STRVAR_1 0, 2, 0} primeiro.\r
+
+[29] 696c4925a0
+Pesquisei um pouco sobre o seu\npróximo oponente.\rOs primeiros Pokémon usam {STRVAR_1 6, 0, 0}\ne {STRVAR_1 6, 1, 0} em batalha.\r
+
+[30] e10257103c
+Pesquisei um pouco sobre o seu\npróximo oponente.\rO primeiro Pokémon usa {STRVAR_1 6, 0, 0}\nem batalha.\r
+
+[31] ff3dbb4248
+CONTINUAR
+
+[32] 31355a2868
+GRAVAR
+
+[33] cbaaa18133
+DESCANSAR
+
+[34] 0e25d55e0a
+DESISTIR
+
+[35] 9fbe78f5cd
+Parabéns pelo seu desempenho!\rDiante da sua sequência de vitórias\nextraordinária, o nosso Cérebro da\fFronteira exige uma batalha com você.\rEntão, a sua próxima batalha é contra o\nChefe da Fábrica, sem direito a recusa!\rTudo pronto?\r
+
+[36] 52d24f2dee
+Thorton: Bzzuiiip!\rDesculpe, não ligue para mim.\rIsto que estou usando é uma\ninvenção minha. É a minha máquina de\finterpretar dados.\rEla está me dizendo o que você alugou\npara esta batalha.\rEntendi! Você alugou {STRVAR_1 0, 0, 0},\n{STRVAR_1 0, 1, 0} e {STRVAR_1 0, 2, 0}.\rTenho que dizer, é uma boa formação.\nAssim, uns {STRVAR_1 51, 3, 0} por cento? Ah, não se\fpreocupe com esse número!\rMuito bem, vamos nessa!\r
+
+[37] deaccd1043
+Thorton: Bzzuiiip!\rVamos ver o que descubro sobre\nvocê com a minha máquina de\finterpretar dados.\rEntão, o que você alugou para\nesta batalha…?\rEntendi! Você alugou {STRVAR_1 0, 0, 0},\n{STRVAR_1 0, 1, 0} e {STRVAR_1 0, 2, 0}.\rTenho que admitir, é uma boa formação.\rÉ uma combinação de amizade com\ncooperação por todos os lados.\rEu diria uns {STRVAR_1 51, 3, 0} por cento? Ah, não se\npreocupe com esse número!\rMuito bem, vamos nessa! Desta vez eu\nnão perco!\r
+
+[38] 8b6438cbc9
+Thorton: Hmm… Perdi esta.\rPerder não me deixa nada feliz. Mas,\nmesmo sem ficar feliz, acho que recolhi\funs dados úteis.\rPor isso, foi bom batalhar com você.\rE então, você se afeiçoou aos Pokémon\nque alugou?\rComo Chefe da Fábrica, eu ficaria\nbem contente.\rDa próxima vez, venha com outros\nPokémon alugados.\r
+
+[39] fe19f5ce15
+Thorton: Hmm… Perdi mais uma.\rIsso não me deixa nada feliz. Na\nverdade, estou fervendo por dentro.\rAchei que tinha aprendido muito sobre\nPokémon desde que perdi para você.\rMas tudo bem. Há coisas que se\naprendem vencendo. E há coisas que se\faprendem perdendo.\rEspero que você continue alugando\nos nossos Pokémon e me dê a chance\fda revanche!\r

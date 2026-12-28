@@ -1,0 +1,75 @@
+# Castelo de Batalha: tela VOCÊ (curar e alugar). CP = Pontos do Castelo (pt.).
+#! nomes dialogo tela=212
+[0,1] ~{V3, 0, 0}
+[2,3,4] ~{V53, 0, 0} pt.
+[5] ~Escolha o seu Pokémon.
+[6] ~SAIR
+[8] ~{V3, 0, 0} escolheu sair.
+[9] ~CURAR
+[10] ~ALUGAR
+[13,23,47] ~SAIR
+[14] ~Recupere os PS e os PP.
+[15] ~Você pode alugar uma//Fruta ou um item.
+[18] ~Volte à tela de//escolha do Pokémon.
+[19] ~CURAR PS
+[20] ~CURAR PP
+[21] ~CURAR TUDO
+[22,46] ~SUBIR
+[24] ~O que você quer usar?
+[25] ~Subindo de categoria, você poderá//recuperar os PP.
+[26] ~Subindo de categoria, você poderá//recuperar os PS e os PP.
+[27,52] ~A sua categoria já é a mais alta.
+[28,53] ~Volte às opções anteriores.
+[32,41] ~Faltam Pontos do Castelo.
+[33] ~A sua categoria de cura é baixa//demais para usar esta opção.
+[34] ~Os PS de {V0, 0, 0}//serão recuperados.
+[35] ~Os PP de {V0, 0, 0}//serão recuperados.
+[36] ~Os PS e os PP de {V0, 0, 0}//serão recuperados.
+[37] ~Não adianta usar esta opção agora.
+[38] ~Quer subir de categoria//por {V52, 0, 0} pt.?
+[42] ~{V3, 5, 0} já pode//recuperar os PP!
+[43] ~{V3, 5, 0} já pode//recuperar os PS e os PP!
+[44] ~FRUTAS
+[45] ~ITENS
+[48] ~Alugue uma Fruta para este Pokémon.
+[49] ~Alugue um item para este Pokémon.
+[50] ~Subindo de categoria, você poderá//alugar um item para o Pokémon.
+[51] ~Subindo de categoria, você terá mais//opções de itens e Frutas.
+[54] ~A sua categoria de aluguel é baixa//demais para usar os pontos.
+[55] ~Isso vai custar {V51, 0, 0} pt.//Aceita?
+[59] ~{V0, 0, 0} agora segura://{V8, 1, 0}
+[60] ~{V0, 0, 0} já está segurando://{V8, 1, 0}
+[61] ~Quer trocar um item//pelo outro?
+[68] ~{V3, 5, 0} já pode//alugar itens!
+[69] ~{V3, 5, 0} tem mais opções//de Frutas e itens para alugar!
+[70] ~Item
+[71] ~{V8, 0, 0}
+[72] ~Natur.
+[73] ~{V7, 0, 0}
+[74] ~Habil.
+[75] ~{V5, 0, 0}
+[76] ~Ataque
+[77,79,81,83,85,94] ~{V52, 0, 0}
+[78] ~Defesa
+[80] ~At. Esp.
+[82] ~D. Esp.
+[84] ~Veloc.
+[86] ~♂
+[87] ~♀
+[88] ~Nv.
+[89] ~PS
+[90] ~/
+[91] ~{V1, 0, 0}
+[95] ~{V52, 0, 0}/{V52, 1, 0}
+[96] ~{V6, 0, 0}
+[97] ~{V6, 1, 0}
+[98] ~{V6, 2, 0}
+[99] ~{V6, 3, 0}
+[100] ~{COLOR 2}{V51, 4, 0}{COLOR 0}/{COLOR 2}{V51, 5, 0}{COLOR 0}
+[101] ~{V51, 0, 0}
+[102] ~--
+[103] ~{V50, 0, 0}/{V50, 1, 0}
+[104] ~{V51, 0, 0}pt.
+[105] ~VOLTAR
+[106] ~Alugar/Fruta
+[107] ~Alugar/Item

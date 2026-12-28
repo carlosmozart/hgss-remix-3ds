@@ -1,0 +1,86 @@
+# Palco de Batalha: durante o desafio.
+#! nomes dialogo tela=76
+
+[0] 629d970e37
+Espere um momento, por favor.
+
+[2] fb0b6776f6
+{STRVAR_1 0, 0, 0} vai recuperar todas\nas forças.
+
+[3] d15a4a107f
+A batalha de número {STRVAR_1 53, 0, 0} é a próxima!\nTudo pronto?
+
+[4] 007a6ac6af
+Quer salvar a última batalha como o seu\nVídeo de Batalha?
+
+[5] eaf2310190
+A batalha de {STRVAR_1 3, 0, 0} foi salva como\nVídeo de Batalha.\r
+
+[6] 47482ee476
+Houve um erro. Não foi possível salvar\no Vídeo de Batalha.
+
+[7] 5e5f1e1a8e
+Quer apagar o seu Vídeo de Batalha\natual e salvar a última batalha?
+
+[8] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[9] 952ad955ab
+Quer salvar e fazer uma pausa no jogo?
+
+[10] 735cea31bf
+Quer desistir deste desafio do Palco\nde Batalha?
+
+[11] cce35371c5
+{STRVAR_1 3, 0, 0} está escolhendo. Espere,\npor favor.
+
+[13] 364bb75d09
+{STRVAR_1 3, 0, 0} preferiu desistir.
+
+[14] 65da053a00
+Você venceu a décima batalha do Palco\nde Batalha! Parabéns!\rPela sua incrível sequência de vitórias,\nvocê e {STRVAR_1 0, 0, 0} ganham Pontos\fde Batalha!\r
+
+[15] 2bf67c0825
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} PB!\r
+
+[17] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[19] ff3dbb4248
+CONTINUAR
+
+[20] 31355a2868
+GRAVAR
+
+[21] cbaaa18133
+DESCANSAR
+
+[22] 0e25d55e0a
+DESISTIR
+
+[23] 3c954f827e
+Escolha o tipo do Pokémon que você\nvai enfrentar.\r
+
+[24] ad580a2e2a
+Vai enfrentar o Pokémon do tipo\n{STRVAR_1 15, 0, 0}, de Categoria {STRVAR_1 51, 1, 0}?
+
+[31] 0147213614
+Vai enfrentar a Dama do Palco?
+
+[32] c25b089ab3
+Com licença! Só um momento, por favor.\rDiante da sua notável sequência de\nvitórias, o nosso Cérebro da Fronteira\fexige uma batalha com você.\rNa verdade, não há escolha.\nVocê precisa enfrentar a nossa Dama\fdo Palco!\r
+
+[33] ba98e53890
+Argenta: O meu Palco de Batalha recebe\nTreinadores que desafiam com o seu\fúnico Pokémon preferido.\rImagino que tenha havido momentos\ntensos até aqui com o seu escolhido.\rMas entenda que ninguém brilha mais do\nque quem supera um desafio.\rEu sou Argenta, o seu último e mais\nassustador desafio.\rDuvido que você o supere.\r
+
+[34] e1e7a90e8c
+Argenta: Ora!\nMinha nossa, o seu Pokémon… Ele tem um\fbrilho de estrela inacreditável.\rMesmo dentro da Poké Bola, dá para\nsentir todo o carisma dele.\rMas eu sou a Dama do Palco. Quem julga\nisso sou eu.\rPreciso enfrentá-lo e ver se esse\nbrilho é verdadeiro.\rÉ por isso que temos que\nbatalhar agora.\r
+
+[35] da7b1a844a
+Argenta: Quem treina bem não impõe o\nseu Pokémon preferido a ninguém.\rFica com o seu favorito, sem drama\nnem alarde.\rAo menos, é assim que eu vejo.\rE, pelo que vejo, você treina\nmuitíssimo bem!\rNão deixe de voltar ao Palco de Batalha\ncom um Pokémon favorito.\rAté lá, tchauzinho!\r
+
+[36] 6da5c357d7
+Argenta: Nunca se esqueça de\nque existe um lugar onde todos\fpodem brilhar.\rIsso vale para todo e qualquer\nPokémon também.\rEspalhe essa mensagem com as suas\npalavras. Todo mundo deveria ouvi-la.\rE agora, depois de perder, esta dama\nnão tem mais nada a dizer, a não ser…\rTchauzinho!\r
+
+[37] 4863631c05
+Escolha que tipo de Pokémon você\nquer enfrentar.

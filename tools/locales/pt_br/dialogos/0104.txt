@@ -1,0 +1,12 @@
+# Acesso da Fronteira.
+#! nomes dialogo tela=76
+[0] Espere por miiiim!!
+[1] Ai, não! Peguei no sono e perdi a chance de chegar em primeiro lugar...|Que bobeira, que bobeira a minha... Snif... snif...
+[2] Que bobeira, que bobeira a minha... Snif... snif...
+[3] Clique, clique, clique... Oh! É você!|Já superei essa coisa de chegar sempre em primeiro.|Agora eu conto quantas pessoas vêm à Fronteira de Batalha. Claro que ninguém me pediu. É só um passatempo.
+[4] Não consigo parar de tremer!|Quando saí de casa, disse à minha família que ia conquistar a Fronteira de Batalha...|Mas agora estou aqui e, não sei por quê, não paro de tremer!|O que vou fazer se me derem uma surra?
+[5] ...Você parece bem jovem.|... ...|Vou me recompor e desafiar a Fronteira de Batalha... Talvez!
+[6] Vou me recompor e desafiar a Fronteira de Batalha!|...Ou talvez não!
+[7] Finalmente! Cheguei à Fronteira de Batalha!|Quando as batalhas de estrada já não satisfazem, é para a Fronteira de Batalha que se deve vir!|Você não concorda?
+[8] Normalmente, uma batalha Pokémon se resume a escolher quais Pokémon usar.|Mas, quando algumas regras e limites mudam, de repente ela fica ainda mais divertida.|E o lugar onde dá para se divertir assim... se chama Fronteira de Batalha!
+[9] Esta é a Fronteira de Batalha|Venham, Treinadores de valor, rumo ao topo!

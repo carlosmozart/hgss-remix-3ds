@@ -1,0 +1,20 @@
+# Torre de Batalha: Salão de Batalha (parceiros).
+#! nomes dialogo
+[0] Escolha a sua parceria entre os Treinadores reunidos aqui.
+[1] {P}, você ainda não formou uma dupla.|Quer parar de procurar e voltar para a recepção?
+[2] Agradecemos a sua escolha.|Agora vou levar vocês à Sala de Batalha Múltipla.
+[3] Riley: Os parceiros que tenho agora?|Bem, com {V6, 1, 0} em ação, {V0, 0, 0} é terrível.|E tenho {V0, 2, 0}, que nunca falha com {V6, 3, 0}, pode confiar.|Quer formar dupla comigo?
+[4] Riley: ...Ah, é mesmo? Que pena.
+[5] Riley: Ahaha, obrigado. Vou esperar por você.
+[6] Cheryl: Tenho {V0, 0, 0}, que é ótimo com {V6, 1, 0},|e {V0, 2, 0}, que gosta de exibir {V6, 3, 0} por aí.|Quer formar dupla comigo?
+[7] Cheryl: Ah... Que pena...
+[8] Cheryl: Então eu vou na frente.
+[9] Buck: E aí, quer formar dupla? Deixa eu contar o que eu tenho.|{V0, 0, 0} é de primeira com {V6, 1, 0}, pode crer.|E {V0, 2, 0} é o melhor que existe para usar {V6, 3, 0}, sem dúvida!|Você quer ir comigo, não quer?
+[10] Buck: Hein? Como é? Que frieza a sua!
+[11] Buck: Hehehe! Boa escolha! Comigo por perto, não tem problema!
+[12] Marley: ...{V0, 0, 0} usa {V6, 1, 0} bem...|E {V0, 2, 0} gosta de usar {V6, 3, 0}...|...O que você quer? É para eu ir com você?
+[13] Marley: ...Tanto faz...
+[14] Marley: ...Vou na frente...
+[15] Mira: Oi, oi! Estou com {V0, 0, 0}! É muito bom com {V6, 1, 0}!|O outro é {V0, 2, 0}. O golpe {V6, 3, 0} dele é incrível!|Quer ir comigo?
+[16] Mira: Ah, tudo bem. Fica para a próxima!
+[17] Mira: Oba! Vou esperar por você! {P}, não demore!

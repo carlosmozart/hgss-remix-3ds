@@ -1,0 +1,35 @@
+# Acesso da Fronteira: casa dos tutores de golpes.
+#! nomes dialogo tela=76
+[0] ~{V6, 0, 0}{CURSOR_X 120}{V51, 1, 0} PB
+[1] ~{V6, 0, 0}            {V51, 1, 0} PB
+[2] ~PRÓXIMO
+[3] ~SAIR
+[4] Se você pegou gosto pelas batalhas, eu sou o cara certo para ensinar golpes de todo tipo aos seus Pokémon.|Posso ensinar golpes em troca de Pontos de Batalha?
+[5] Ah, que azar! Não tenho nenhum golpe para ensinar a este Pokémon!
+[6] Ah, que tristeza! Faltam Pontos de Batalha!
+[7] Vai desistir de ensinar um golpe a {V0, 0, 0}? É isso que você quer, certo?
+[8,20,32] {V0, 0, 0} quer aprender o golpe {V6, 1, 0}...|Mas {V0, 0, 0} já conhece quatro golpes!|Quer esquecer um golpe para aprender {V6, 1, 0} agora?
+[9] {V6, 2, 0} vai ser esquecido. Tudo bem, certo?
+[10] Então você quer desistir de {V6, 1, 0}, acertei?
+[11,23,35] {V0, 0, 0} desistiu de aprender {V6, 1, 0}!
+[12,24,36] 1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}... {PAUSE 20}... Puf!
+[13,25,37] {V0, 0, 0} esqueceu como usar {V6, 1, 0}!|E...
+[14] {V0, 0, 0} aprendeu a usar {V6, 1, 0}! Uau!
+[15] Muito bem! Até a próxima!
+[16] Se você dedicou a vida às batalhas Pokémon, eu sou o cara certo para ensinar golpes de todo tipo aos seus Pokémon.|Posso ensinar golpes em troca de Pontos de Batalha?
+[17] Ah, não! Não tenho nenhum golpe para ensinar a este Pokémon!
+[18] Ah, não! Faltam Pontos de Batalha!
+[19] Vai parar de ensinar golpes novos a {V0, 0, 0}?
+[21] Esquecer {V6, 2, 0}, acertei?
+[22] Então você quer desistir de {V6, 1, 0}, acertei?
+[26] {V0, 0, 0} aprendeu a usar {V6, 1, 0}! Ótimo!
+[27] Muito bem! A gente se vê!
+[28] Se você pôs o coração e a alma nas batalhas Pokémon, eu sou o cara certo para ensinar golpes de todo tipo aos seus Pokémon.|Posso ensinar golpes em troca de Pontos de Batalha?
+[29] Ah... Não tenho nenhum golpe para ensinar a este Pokémon!
+[30] Que triste... Faltam Pontos de Batalha!
+[31] Vai desistir de ensinar um golpe a {V0, 0, 0}, certo?
+[33] {V6, 2, 0} vai ser esquecido. É isso mesmo?
+[34] Então você quer desistir de {V6, 1, 0}, certo?
+[38] {V0, 0, 0} aprendeu a usar {V6, 1, 0}!
+[39] Até a próxima! Volte quando tiver Pontos de Batalha para gastar!
+[40] Como é que se ensina um Ovo...

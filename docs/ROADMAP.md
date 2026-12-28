@@ -322,7 +322,10 @@ Pokédex estão conferidas no console.
 - [x] Imagens da Pokédex: `tools/graficos_portugues.py` redesenha botões e títulos a
       partir da ROM do jogador e gera `zukan_pt.narc`, que vai para o cartão junto do
       `textos_pt.narc`. Serve de modelo para os outros gráficos com palavras.
-- [ ] Pokéathlon, Frontier, Voltorb Flip, Concurso de Insetos, Safári.
+- [x] Pokéathlon, Safári e Fronteira de Batalha.
+- [x] Menu de configurações do port (L + R + Y): `port/ajustes/plataforma/menu_pt.py`.
+- [ ] Botões do painel inferior do port (BOXES, SEARCH, WX) e páginas Y da batalha.
+- [ ] Voltorb Flip, Concurso de Insetos e Registro de Batalhas.
 - [ ] Condições, tipos e atributos com as abreviações do glossário.
 - [ ] Fala Fácil, com a ordem alfabética refeita.
 - [ ] Pokéwalker, GTS, Mystery Gift e Union Room.
@@ -357,12 +360,15 @@ dos arquivos (`msg_NNNN_T20…`); cada bloco inclui as casas e os interiores.
 - [x] **6. Kanto:** S.S. Aqua (P01), T01 a T09, T11, R01 a R25, R28, D01, D02,
       D10, D11, D46, rotas de água W19 a W21 e Mt. Silver (T31, D41).
       Com os treinadores e os menus de elevador, Cacos, bebidas e Fósseis.
-- [ ] **7. Atividades:** Safári (D47) e Pokéathlon (D49) traduzidos em 27/12/2026,
-      com a Caixa Bolotas, o suco e os botões. Falta a Battle Frontier (D31, D32).
+- [x] **7. Atividades:** Safári (D47), Pokéathlon (D49) e Fronteira de Batalha (D31,
+      D32) traduzidos em 27/12/2026.
 - [ ] **8. Eventos:** Sinjoh Ruins (D51), Embedded Tower (D52) e os demais.
-- [ ] **Textos comuns:** Centro Pokémon (`msg_0040`), placas, objetos.
-- [ ] **Treinadores:** `msg_0728` (1.717 textos, 15 mil palavras).
-- [ ] **Treinadores do Frontier:** `msg_0723` e `msg_0724`.
+- [ ] **Textos comuns:** Centro Pokémon (`msg_0040`), placas e objetos traduzidos.
+      Faltam a Creche (`msg_0439`) e os irmãos da semana (`msg_0752`).
+- [x] **Treinadores:** `msg_0728` (1.685 de 1.717 textos).
+- [x] **Treinadores da Fronteira:** `msg_0724`, traduzido em 27/12/2026.
+- [ ] **Treinadores da Fronteira em conexão:** `msg_0723` (904 textos). Só aparece na
+      Torre por conexão com um Diamond ou Pearl; fica para a etapa de conexão.
 - [x] **Telefone:** Ethan e Lyra (`msg_0662`, `0663`) e os outros contatos.
 - [x] **Rádio:** `msg_0412` a `0419`.
 - [ ] **Pokémon que segue o jogador:** `msg_0265` e relacionados.
@@ -465,6 +471,11 @@ no console e uma linha no changelog.
       textos.
 - [ ] Telas que o autor ainda não abriu num 3DS: Battle Frontier e a edição do
       Safári.
+- [x] Salas da Fábrica e a arena do Castelo (`frontier_map.c`): o fundo saía embaralhado.
+      A biblioteca gráfica do port cortava o bloco de desenhos da camada BG2
+      (`blockID % 8` em `G2_GetBG2CharPtr`), o que o DS não faz: o bloco 8 ia para o 0 e
+      cobria a camada de texto. Corrigido em `port/ajustes/plataforma/aplicar.py`; Castelo,
+      Fábrica, Arcade, Palco e Torre conferidos no Azahar.
 - [ ] Defeitos anotados na Fase 1: corrigir ou relatar ao autor.
 - [ ] Desempenho: transições, batalhas pesadas e primeira visita a cada mapa.
 - [ ] 3D estereoscópico e tela larga em todas as telas comuns.
@@ -591,4 +602,6 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir a Fronteira de Batalha e o menu de configurações do port (L + R + Y).
+2. Traduzir o que ainda aparece em inglês na campanha: Creche (`msg_0439`), Pokémon
+   que segue o jogador (`msg_0265`), Concurso de Insetos (`msg_0246`), Voltorb Flip
+   (`msg_0039`), irmãos da semana (`msg_0752`), Sinjoh (D51) e créditos (`msg_0440`).

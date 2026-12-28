@@ -1,0 +1,8 @@
+# Acesso da Fronteira: Poké Mart.
+#! nomes dialogo
+
+[0] c3125f74f6
+Alguns Treinadores contam só com o\npotencial do Pokémon. Mas você pode\fusar itens e remédios para melhorar as\fcapacidades dele.
+
+[1] 0cf0195559
+Escalar montanhas e criar Pokémon são\ncoisas parecidas.\rNos dois, tudo se resume ao potencial!\rEu não dependo de itens nem de\nremédios, e sim de potencial e treino\fpara batalhar!

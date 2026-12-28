@@ -1,0 +1,128 @@
+"""Remix: menu de configuracoes (L + R + Y) em portugues. Usado por aplicar.py.
+
+    python3 menu_pt.py      # confere as larguras (precisa de tools/localize_portuguese.py)
+
+LINHAS: aba -> (linha do port, nome, explicacao). O nome da linha e o do codigo do port (numero ou k...Item).
+VALORES: o que aparece no lugar de cada valor. O config.txt e o log continuam com as chaves originais."""
+
+ABAS = ['VISUAL', 'BATALHA', 'JOGO', 'SISTEMA', 'TESTES']
+PAINEL = ' Precisa do Menu inferior.'
+
+LINHAS = [
+    [('2', 'Tela larga', 'Só na tela de cima. “Campo” mostra mais cenário; “Tudo” inclui batalhas e menus.'),
+     ('kBottomSizeItem', 'Tela de baixo', '“Cheia” ocupa a tela de toque inteira. “1:1” deixa os pixels originais do DS no centro.'),
+     ('9', 'Zoom da câmera', 'Distância da câmera fora das batalhas. 0 é a original; menos aproxima e mais afasta.'),
+     ('kAmbientWeatherItem', 'Clima por estação', 'Cada semana traz pancadas de chuva, neve ou neblina. Toque em WX no mapa de Johto para ver a previsão.'),
+     ('kTownShowerItem', 'Chuva nas cidades', 'Com o Clima por estação desligado, “Longa” dá 2 a 3 minutos de chuva e pausas maiores. “Curta” é o normal.'),
+     ('kSeasonalTreesItem', 'Árvores da estação', 'Muda a cor das árvores comuns. Vale quando a área carrega de novo.'),
+     ('kWeatherFxItem', 'Efeitos do clima', '“Novo”: arco-íris depois da chuva de dia, e pétalas, folhas ou flocos que giram ao cair. “Clássico”: como era antes.'),
+     ('10', 'Força do 3D', 'Profundidade do 3D: 1X é o normal e 2X é mais forte.'),
+     ('kStereoLookItem', 'Estilo do 3D', 'Fora das batalhas. “Fundo”: tudo para dentro da tela. “Salto”: o chão da frente sai da tela. “Clássico”: como era antes.'),
+     ('20', '3D nas batalhas', 'Distância do fundo da batalha com o 3D ligado. “Inimigo longe”: o inimigo fica mais atrás e o seu Pokémon, mais perto.')],
+    [('113', 'Corrigir bugs originais', 'Corrige erros de batalha e da inteligência dos jogos originais, como os da Bola Pesada e das Presas de Fogo.'),
+     ('kWildMixItem', 'Chefes mais difíceis', 'Líderes de Ginásio, Elite dos Quatro e Campeão com equipes mais fortes, acima do seu nível. Vale a partir da próxima batalha.'),
+     ('kB2Item', 'Johto mais cedo', 'Pokémon de Johto que só apareciam no fim surgem antes da Liga, a partir da próxima área. O PKHeX acusa a maioria; “Só legais” mantém os que ele aceita.'),
+     ('111', 'Aviso de efetividade', 'Mostra no menu de golpes se cada um é efetivo contra o inimigo.'),
+     ('122', 'Estimativa de dano', 'Y na batalha: uma página com o dano estimado de cada golpe seu.'),
+     ('57', 'Dados do inimigo', 'Y na batalha: detalhes do inimigo e a chance de captura.'),
+     ('97', 'Selvagens visíveis', 'Os Pokémon selvagens andam pelo mapa. Encoste em um para batalhar.'),
+     ('98', 'Quantos por vez', 'Quantos selvagens podem aparecer no mapa ao mesmo tempo.'),
+     ('128', 'Selvagens com vida', 'Eles ocupam espaço e seguem os próprios hábitos. “Sim + cidades” também povoa as cidades.'),
+     ('100', 'Só batalhas visíveis', 'Com os Selvagens visíveis ligados, acaba o encontro surpresa: só batalha quem encostar em um.'),
+     ('kDexNavItem', 'Busca DexNav', 'No Localizador da Pokédex, toque em SEARCH e o Pokémon aparece onde vive. Chegue devagar, sem correr. Batalhar ou capturar em sequência melhora a chance de shiny, os IVs e os golpes.'),
+     ('104', 'Chance de shiny', 'Chance de um selvagem ser shiny: 1/8192 é a do jogo original; números menores são mais fáceis.'),
+     ('103', 'Aviso de shiny', 'Som e mensagem quando aparece um shiny, com os contadores da busca.'),
+     ('63', 'Contador de encontros', 'Conta quantas vezes você encontrou cada espécie.'),
+     ('123', 'Dados da busca (ZR)', 'ZR fora das batalhas abre uma página com totais por espécie, linha do tempo e recordes. Precisa do Aviso de shiny ou do Contador de encontros.'),
+     ('110', 'Errantes e Ovos', 'Mostra no mapa de Johto os Pokémon errantes e a chance de Ovo na Creche.' + PAINEL),
+     ('kBattleAreaItem', 'Cenário na batalha', 'Experimental. Mostra atrás dos Pokémon o lugar em que você está. Vale a partir da próxima batalha.'),
+     ('kBattleCameraItem', 'Câmera na batalha', 'Como “Câmera” mostra o lugar. “Perto”: baixa e próxima. “Larga”: pelos olhos de quem treina. “Alta”: de cima, com mais chão.'),
+     ('kUnionGuardItem', 'Formato da batalha', 'Experimental; precisa da Tela larga em “Tudo”. “Largo” leva as barras de PS às bordas e a mensagem para o pé da tela. Vale a partir da próxima batalha.'),
+     ('kFps60AreaItem', 'Batalhas a 60 fps', 'Mais imagens 3D por segundo nas batalhas. A velocidade do jogo não muda.'),
+     ('kBAlphaItem', 'Menu pela GPU', 'A GPU desenha o menu de batalha da tela de toque, com as mesmas cores e menos trabalho. “Não” usa a CPU.')],
+    [('23', 'MTs reutilizáveis', 'As MTs não acabam quando você ensina um golpe.'),
+     ('50', 'Campo sem MO', 'Golpes de campo, como Cortar e Surfar, funcionam sem um Pokémon que os conheça.'),
+     ('69', 'Segurar B passa o texto', 'Segurar B mostra o texto na hora e segue em frente. Nunca escolhe uma opção por você.'),
+     ('4', 'Correr com ZL', 'ZL liga e desliga a corrida, como o botão dos tênis na tela de toque.'),
+     ('79', 'Pular a abertura', 'Depois de reiniciar pelos botões, vai direto para o menu, sem logotipos nem título.'),
+     ('106', 'Lista de Fitas (X)', 'X na tela de resumo mostra as Fitas que o Pokémon tem e as que faltam.'),
+     ('28', 'Esquecer MOs', 'Golpes de MO podem ser trocados como qualquer outro, sem o Apagador de Golpes.'),
+     ('27', 'Amizade a toda hora', 'Budew, Riolu e Chingling evoluem por amizade de dia ou de noite.'),
+     ('29', 'Shiny no Pokéwalker', 'Pokémon capturados no Pokéwalker podem ser shiny, com a Chance de shiny escolhida.'),
+     ('25', 'Aviso do Repelente', 'Quando um Repelente acaba, pergunta se você quer usar outro.'),
+     ('78', 'Centro Pokémon rápido', 'A enfermeira faz uma pergunta curta e pula as falas do final.'),
+     ('24', 'Presenteada a cada 10', 'Uma Bola Presenteada grátis para cada 10 Poké Bolas compradas de uma vez.'),
+     ('70', 'Pedra da Eternidade', 'O pai ou a mãe que segura uma Pedra da Eternidade sempre passa a Natureza para o Ovo.'),
+     ('118', 'Laço Destino', 'O pai ou a mãe que segura um Laço Destino passa cinco IVs para o Ovo, em vez de três.'),
+     ('114', 'Vitaminas até 252', 'As vitaminas aumentam os EVs até 252, em vez de 100. O PKHeX pode acusar Pokémon com pouca experiência.'),
+     ('26', 'IVs e EVs no resumo', 'Mostra os IVs e EVs exatos na tela de resumo.'),
+     ('22', 'Texto rápido', 'Acelera as caixas de texto: 2X, 4X ou na hora. Nunca pula uma pergunta.'),
+     ('kTownLifeItem', 'Vida nas cidades', 'Seu parceiro reage ao clima e aos lugares; dias de festival trazem visitas e fogos. Precisa dos Selvagens visíveis e dos Selvagens com vida.'),
+     ('133', 'Ajuda no Concurso', 'Detalhes do Concurso de Captura de Insetos na tela de baixo.' + PAINEL),
+     ('124', 'Localizador da Pokédex', 'Toque num Pokémon no mapa de Johto para ver onde, quando e com que frequência ele aparece.' + PAINEL),
+     ('125', 'Aba de Ovos', 'Pokémon na Creche, chance de Ovo e passos que faltam para chocar, no painel de toque.' + PAINEL),
+     ('132', 'Tocar para voar', 'Toque num lugar do mapa de Johto para voar até lá.' + PAINEL),
+     ('130', 'Música constante', 'A música não abaixa mais perto de água, árvores e cachoeiras.'),
+     ('131', 'Volume parelho', 'Iguala o volume da música entre as áreas.')],
+    [('76', 'Menu inferior', 'Painel de Johto na tela de baixo. “Não” deixa a tela de toque original.'),
+     ('kHandlesItem', 'Alças do painel', 'Faixa fina ao lado do mapa: o meio recolhe os botões, e o alto esconde as abas. Toque de novo para trazê-los de volta.'),
+     ('kMobilePcItem', 'PC em qualquer lugar', 'O botão BOXES na tela da equipe abre as Caixas do PC de qualquer lugar, desde que você tenha um Pokémon.'),
+     ('kSlot2Item', 'Cartucho de GBA', 'No menu inicial, escolha um jogo de GBA do cartão SD para o Pal Park. Usa uma cópia do save, nunca o original.'),
+     ('105', 'Aviso de bateria', 'Mostra uma mensagem quando a bateria do console está baixa.'),
+     ('109', 'Exportar o save', 'Aperte A e feche este menu: copia o seu save para a pasta export do cartão SD.')],
+    [('0', 'Contador de FPS', 'Mostra na tela quantos quadros por segundo o jogo faz.'),
+     ('51', 'Cópias do save', 'Guarda 8 cópias do save em rodízio: ao abrir, depois de salvar e ao sair.'),
+     ('kGtsPickerItem', 'Servidor da GTS', 'Coloca as opções de conexão no menu inicial.')],
+]
+
+VALORES = {
+    'OFF': 'Não', 'ON': 'Sim', 'ALL': 'Tudo', 'FIELD': 'Campo', 'FULL': 'Cheia', 'SHORT': 'Curta', 'LONG': 'Longa',
+    'CLASSIC': 'Clássico', 'NEW': 'Novo', 'DEEP': 'Fundo', 'POP': 'Salto',
+    'FLAT': 'Plano', 'STRONG': 'Forte', 'GENTLE': 'Suave', 'GENTLE+LOCK': 'Suave fixo', 'FOE DEEPER': 'Inimigo longe',
+    'LEGAL ONLY': 'Só legais', 'ON + TOWNS': 'Sim + cidades', 'CAMERA': 'Câmera', 'LIVE': 'Ao vivo',
+    'CLOSE': 'Perto', 'WIDE': 'Larga', 'HIGH': 'Alta', 'NATIVE': 'Largo', 'INSTANT': 'Na hora',
+    'PARTNER': 'Parceiro', 'FESTIVALS': 'Festivais', 'A: EXPORT': 'A: exportar', 'EXPORT ON CLOSE': 'Ao fechar',
+}
+# valores que ficam como estao
+IGUAIS = {'1:1', '-2', '-1', '0', '+1', '+2', '1X', '1.5X', '2X', '4X', '1', '2', '3', '4', '5', '6',
+          '1/8192', '1/4096', '1/2048', '1/1024', 'DS'}
+
+
+def em_c(t):
+    """Texto Latin-1 para C; as aspas do jogo vao como 0x93 e 0x94 (aplicar.py ensina a fonte do menu)."""
+    t = t.replace('“', '\x93').replace('”', '\x94')
+    return ''.join('\\' + c if c in '"\\' else c if ord(c) < 128 else '\\%03o' % ord(c) for c in t)
+
+
+def conferir():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools'))
+    import localize_portuguese as L
+    larg = lambda t: L.largura(t.replace('%', '0').replace('+', '-').replace(';', ':'))
+
+    def linhas(t, limite, fator):
+        n, atual = 1, ''
+        for p in t.split():
+            novo = (atual + ' ' + p).strip()
+            if atual and larg(novo) * fator > limite:
+                n, atual = n + 1, p
+            else:
+                atual = novo
+            if len(atual) > 92:
+                return 99
+        return n
+    erros = []
+    for aba in LINHAS:
+        for _, nome, dica in aba:
+            if larg(nome) * .8 > 125:
+                erros.append(f'nome largo ({larg(nome) * .8:.0f} px): {nome}')
+            if linhas(dica, 216, 1) > 3 and linhas(dica, 216, .75) > 5:
+                erros.append(f'explicacao longa: {nome}')
+    erros += [f'valor largo: {v}' for v in VALORES.values() if larg(v) * .8 > 62 or len(v) > 22]
+    print('\n'.join(erros) or 'menu: tudo cabe', f'({sum(map(len, LINHAS))} linhas)')
+    return not erros
+
+
+if __name__ == '__main__':
+    raise SystemExit(not conferir())

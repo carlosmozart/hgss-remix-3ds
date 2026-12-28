@@ -1,0 +1,19 @@
+# Torre de Batalha: Sala de Batalha e Palmer.
+#! nomes dialogo tela=76
+[0] Os seus Pokémon vão recuperar todas as forças.
+[1,6] Agora vem o oponente de número {V50, 0, 0}. Tudo pronto?
+[2,7] Quer salvar e sair do jogo?
+[3,8] Quer cancelar o desafio da Sala de Batalha?
+[4,13,22] ~Salvando...//Não desligue o console.
+[9] Quer salvar a última batalha como o seu Vídeo de Batalha?
+[10] A batalha de {P} foi salva como Vídeo de Batalha.
+[11] Houve um erro. Não foi possível salvar o Vídeo de Batalha.
+[12] Quer apagar o seu Vídeo de Batalha atual e salvar a última batalha?
+[14] Parabéns pela sua sequência de vitórias!|O Cérebro da Fronteira mandou dizer que você o impressionou.|Ele reconhece o seu talento e gostaria de desafiar você para uma batalha!|Tudo pronto para enfrentar o Magnata da Torre?
+[15] Oi! Meu nome é Palmer.|Ouvi falar muito de você. É {P}, da Cidade de New Bark, certo?|Você é bem mais jovem do que eu pensava. Então, quero que me mostre.|Mostre o laço que você criou com os seus Pokémon.|Mostre o que você aprendeu nas batalhas com outros Treinadores!
+[16] Palmer: Então você chegou até aqui!|Como Magnata da Torre, vou ter que dar o melhor de mim.|É assim que os melhores Treinadores mostram respeito um pelo outro.|Batalhando com tudo, como quem se dedica a aprender com os Pokémon!
+[17] Bravo!|Imagino que muitos grandes Treinadores ainda virão me desafiar, como você acaba de fazer.|É algo que espero com muita vontade.|Você vai ficar ainda melhor. Continue batalhando com Treinadores do mundo inteiro e crescendo sempre!
+[18] Bravo! Senti o meu coração se encher de inspiração!|O mundo e o seu futuro guardam promessas infinitas.|Os espíritos das pessoas e dos Pokémon se chamam e ressoam juntos.|O laço que nasce daí é infinitamente forte! Vá, você pode ser tudo o que quiser!|Não há limite para onde você pode chegar!
+[19] Você venceu a sua sétima batalha! Parabéns!|Em homenagem ao seu talento, oferecemos estes Pontos de Batalha!
+[20] Parabéns!|A sua vitória sobre o Magnata da Torre foi uma inspiração!|Em homenagem ao seu talento, oferecemos estes Pontos de Batalha!
+[21] {P} recebeu {V51, 1, 0} PB!

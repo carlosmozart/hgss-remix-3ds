@@ -1,0 +1,99 @@
+# Torre de Batalha: recepção, Juiz e térreo.
+#! nomes dialogo tela=76
+[0] Boas-vindas à Torre de Batalha!|Eu cuido das Salas de Batalha Individual e em Dupla.
+[1] Quer encarar o desafio da Sala de Batalha?
+[2,15,39] Esperamos ver você de novo!
+[3] Na Torre de Batalha, você encara desafios de Batalha Individual ou em Dupla.|Depois da entrada, o desafio dura até você perder.|Na Batalha Individual, você entra com três Pokémon.|Na Batalha em Dupla, você entra com quatro Pokémon.|As batalhas acontecem nas Salas de Batalha, e há muitas delas na torre.|Em cada Sala de Batalha, sete Treinadores esperam por você.|Se vencer todos os sete, você ganha Pontos de Batalha (PB).|Se quiser interromper o desafio, salve o jogo.|Se não salvar, o seu desafio será desclassificado.|Por favor, não se esqueça disso!
+[4] Qual Sala de Batalha você prefere? Individual ou em Dupla?
+[8] Escolha os Pokémon que vão participar.
+[9] Os seus Pokémon precisam ser todos diferentes.
+[10] Os itens que eles seguram precisam ser todos diferentes.
+[11] Agora vou levar você à Sala de Batalha.
+[12,54] Parabéns! Você venceu todos os sete Treinadores!
+[13] Parabéns! Você venceu o Magnata da Torre!|Oferecemos estes Pontos de Batalha em reconhecimento ao seu talento!|{P} recebeu {V50, 1, 0} PB!
+[14,56] ~Salvando...//Não desligue o console.
+[16] Estávamos à sua espera!|Antes de entrar na Sala de Batalha, o seu progresso será salvo. Espere, por favor.
+[19] Com licença!|Da última vez, você saiu do desafio sem salvar.|Por causa disso, o seu desafio foi desclassificado!
+[20] Boas-vindas à Torre de Batalha!|Eu cuido das Salas de Batalha Múltipla.
+[21] Quer encarar o desafio da Sala de Batalha Múltipla?
+[23] As Salas de Batalha Múltipla da Torre são para batalhas com parceria.|Para entrar, junte-se a outro Treinador e batalhe com dois Pokémon de cada um.|Dentro da torre, há um lugar chamado Salão de Batalha, onde você encontra outros Treinadores.|Lá, você pode achar alguém para ser a sua parceria nas Batalhas Múltiplas.|Você também pode formar dupla com um amigo ou amiga pela comunicação sem fio.|Com a dupla formada, você será levado à Sala de Batalha Múltipla.|Na Sala de Batalha Múltipla, sete duplas esperam por você.|Se vencer todas as sete, você ganha Pontos de Batalha.|Se quiser interromper o desafio, salve o jogo.|Se não salvar, o seu desafio será desclassificado.|Além disso, em dupla com um amigo ou amiga, não dá para interromper o desafio.
+[26] Quer se comunicar com um amigo ou amiga e formar uma dupla?
+[27] Um dos Treinadores deve escolher “LIDERAR O GRUPO”.|O outro deve escolher “ENTRAR NO GRUPO”.
+[32] Agora vou levar você à Sala de Batalha Múltipla.
+[33] Os dois Treinadores escolheram o Pokémon {V0, 0, 0}.|Combinem entre si e escolham Pokémon diferentes.
+[34,90] Os dois Treinadores escolheram os Pokémon {V0, 0, 0} e {V0, 1, 0}.|Combinem entre si e escolham Pokémon diferentes.
+[35] Agora vou levar você ao Salão de Batalha.
+[36] Boas-vindas à Torre de Batalha!|Eu cuido das Salas de Batalha Wi-Fi.
+[37] Quer encarar o desafio da Sala de Batalha Wi-Fi?
+[38] Nas Salas de Batalha Wi-Fi da Torre, as batalhas usam a Conexão Wi-Fi da Nintendo.|Assim, você enfrenta Treinadores do mundo inteiro.|Dentro da Torre de Batalha, há muitas Salas de Batalha.|Em cada uma, sete Treinadores esperam por você.|Se vencer todos os sete, você ganha Pontos de Batalha.|Dependendo do seu desempenho, você pode até liderar a sala!|Além disso, as Salas de Batalha Wi-Fi usam um sistema de Categorias.|Quem continua vencendo Batalhas Wi-Fi sobe de Categoria.|Quem perde muitas vezes, por outro lado, pode cair.|Para subir de Categoria, continue vencendo, ainda mais contra os Treinadores mais fortes.|Se quiser interromper o desafio, salve o jogo.|Se não salvar, o seu desafio será desclassificado.
+[47] Certo. Agora vou levar você à Sala de Batalha.|Tudo pronto?
+[48] Quer salvar e interromper o desafio?
+[52] Baixei o histórico de líderes da Sala de Batalha {V52, 1, 0}, de Categoria {V51, 0, 0}.|Confira no Monitor de Desempenho aqui ao lado.
+[53] Agradecemos a sua participação!
+[55] {P}, você também subiu para a Categoria {V51, 1, 0}!
+[57] Quer enviar estes resultados pela Conexão Wi-Fi da Nintendo?
+[58] Pela sua sequência de 7 vitórias, aqui estão os Pontos de Batalha que você ganhou!|{P} recebeu {V50, 1, 0} PB.
+[60] Os seus resultados foram enviados pela Conexão Wi-Fi da Nintendo!
+[61] Que bom ver você de volta!|Os seus resultados anteriores não foram enviados pela Conexão Wi-Fi da Nintendo.|Quer enviar agora?
+[65] Infelizmente, você caiu para a Categoria {V51, 0, 0}...
+[69] O seu recorde vai ser salvo. Espere, por favor.
+[70] Parabéns por chegar à Categoria {V51, 0, 0}! Os Pokémon da sua equipe ganharam Fitas especiais por esse feito!
+[73] Parabéns pela sua sequência de 50 vitórias! Os Pokémon da sua equipe ganharam Fitas especiais por esse feito!
+[74] Como você pode ver, a Fronteira de Batalha é um lugar incrível.|Sabe de uma coisa?|Parece que também existem lugares assim fora de Johto.
+[75] Agradecemos a sua participação!|Os seus Pokémon vão ser curados... Ai, ai!|Hoje eu não estou de serviço. Só vim me divertir.
+[76] Eu?|Acabei de estrear como Ídolo! Ainda não apareceu muito trabalho.|Então, sempre que tenho um tempo, venho aqui batalhar.
+[77] Treinei o meu pequenino até a gente não aguentar mais.|Ele vai conseguir 50 vitórias seguidas, com certeza...|Não é, PIKACHU?
+[78] PIKACHU: ...
+[79] Desde criança eu adoro este tipo de elevador transparente.|Ou não!|Quando eu era criança, nem se ouvia falar deste tipo de elevador!
+[80] Hi, hi! Todos os Treinadores à nossa volta parecem tão patéticos!|...Na verdade, é pensando assim que se perde em um golpe só!|Não baixe a guarda, PIKACHU!
+[81] PIKACHU: Pichuu! Pichuu!
+[82] Parabéns pela sequência de 50 vitórias!|Os Pokémon da sua equipe vão receber Fitas comemorativas.
+[83] Parabéns por subir para a Categoria {V50, 0, 0}!|Os Pokémon da sua equipe vão receber Fitas comemorativas.
+[84] Parabéns por derrotar o Magnata da Torre! Os Pokémon da sua equipe vão receber Fitas comemorativas.
+[85] Parabéns!|Em homenagem à sua vitória, oferecemos esta estampa comemorativa!
+[86] A Estampa Dourada entrou no Registro de Batalhas de {P}!
+[87] A Estampa Prateada entrou no Registro de Batalhas de {P}!
+[88] Parabéns pela sua sequência de {V52, 0, 0} vitórias!|Aceite este troféu pelo seu feito fantástico! Vamos mandá-lo para a sua casa.
+[89] ...Oh, oh... Não há mais espaço para os seus itens de decoração.|Abra espaço e volte para buscar o seu prêmio.
+[110] Agradecemos muito a sua participação! Volte sempre!
+[111] Parece que ainda não há dados...
+[112] A comunicação sem fio do DS vai ser iniciada.
+[113] Esperamos a sua próxima visita.
+[114] Pode me chamar de Juiz.|Heheh... Não é o meu nome de verdade, mas é assim que todos me chamam.|É por causa de um poder estranho que eu tenho. É um dom, na verdade.|Consigo perceber, ou julgar, se preferir, o potencial geral de cada Pokémon.|Se quiser, posso julgar o potencial intrigante do seu Pokémon.
+[115] Se quiser, posso julgar o potencial intrigante do seu Pokémon.
+[116] ...Oh. Você não precisa do meu julgamento. Entendi.
+[117] Julgar um Ovo?! Isso é pedir demais até para mim.
+[118] Entendo, entendo...|O potencial deste Pokémon é razoável em tudo.|É o meu veredito, e está decidido.
+[119] Entendo, entendo...|O potencial deste Pokémon está acima da média no geral.|É o meu veredito, e está decidido.
+[120] Entendo, entendo...|Este Pokémon tem um potencial geral relativamente superior.|É o meu veredito, e está decidido.
+[121] Entendo, entendo...|Este Pokémon tem um potencial geral extraordinário.|É o meu veredito, e está decidido.
+[122] Aliás, eu diria que o maior potencial dele está nos PS.
+[123] Aliás, eu diria que o maior potencial dele está no Ataque.
+[124] Aliás, eu diria que o maior potencial dele está na Defesa.
+[125] Aliás, eu diria que o maior potencial dele está no Ataque Especial.
+[126] Aliás, eu diria que o maior potencial dele está na Defesa Especial.
+[127] Aliás, eu diria que o maior potencial dele está na Velocidade.
+[128] Nisso ele é razoável. Foi assim que julguei.
+[129] Nisso ele é muito bom. Foi assim que julguei.
+[130] Nisso ele é fantástico. Foi assim que julguei.
+[131] Nisso ele não poderia ser melhor. Foi assim que julguei.
+[132] Os Pokémon que participaram vão receber uma Fita!
+[91] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[92] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos e {V0, 1, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[93] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0} e {V0, 2, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[94] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0} e {V0, 3, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[95] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0} e {V0, 4, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[96] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0} e {V0, 5, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[97] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0} e {V0, 6, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[98] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0} e {V0, 7, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[99] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0} e {V0, 8, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[100] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0} e {V0, 9, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[101] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0} e {V0, 10, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[102] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0} e {V0, 11, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[103] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0} e {V0, 12, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[104] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0} e {V0, 13, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[105] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0} e {V0, 14, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[106] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0} e {V0, 15, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[107] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0} e {V0, 16, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[108] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0}, {V0, 16, 0} e {V0, 17, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.
+[109] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 0, 0} Pokémon diferentes.|Eles também precisam segurar itens diferentes.|Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0}, {V0, 16, 0}, {V0, 17, 0} e {V0, 18, 0} não podem participar.|Venha falar comigo quando tudo estiver pronto.

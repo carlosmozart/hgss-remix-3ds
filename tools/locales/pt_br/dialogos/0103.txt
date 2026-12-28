@@ -1,0 +1,27 @@
+# Fronteira de Batalha: portaria.
+#! nomes dialogo
+[0] Boas-vindas à Fronteira de Batalha!|É a sua primeira visita? Por aqui, por favor!
+[1] Oh! Você tem um Registro de Batalhas! Que ótimo!|Na primeira visita, melhoramos o Registro de Batalhas para o uso na Fronteira.|Vou pegar o seu emprestado um momento.|Vejamos... Abro esta parte aqui, um tique-taque e clanque ali!|Pronto! Aqui está.
+[2] O Registro de Batalhas de {P} foi melhorado.
+[3] O pessoal de cada instalação da Fronteira de Batalha terá prazer em explicar como ela funciona.|Eu posso falar dos temas gerais. Tem alguma pergunta?
+[4] Que tema devo explicar?
+[5] A Fronteira de Batalha tem cinco instalações dedicadas às batalhas.|Na Torre de Batalha, o objetivo é vencer sete Treinadores seguidos.|No Palco de Batalha, você guarda recordes de batalha de cada Pokémon.|Na Fábrica de Batalha, você precisa vencer uma batalha atrás da outra com Pokémon alugados.|No Castelo de Batalha, é preciso administrar os Pontos do Castelo para avançar.|E, por fim, no Arcade de Batalha, a sorte decide os eventos.|Você pode experimentar qualquer uma delas!
+[6] As batalhas das cinco instalações da Fronteira seguem regras especiais.|Antes de tudo, ninguém ganha Pontos de Experiência.|Por isso, os Pokémon que batalham aqui não sobem de nível.|Na regra de Nível 50, os Pokémon de nível mais alto são reduzidos ao Nv. 50 por um tempo.|Os que estão abaixo do Nv. 50 entram com o nível que têm.
+[7] Os Pontos de Batalha costumam ser chamados de PB.|Os PB são pontos que só valem na Fronteira de Batalha.|Você ganha PB ao atingir certas metas nas instalações da Fronteira.|Os PB podem ser trocados por prêmios na Central de Trocas.
+[8] A Central de Trocas fica nas duas tendas logo ali em frente.|Lá, você troca os seus PB por prêmios de todo tipo.|Não deixe de visitar!
+[9] O Monitor de Desempenho mostra dados dos Treinadores, como o último recorde e o melhor até hoje.|Há um perto da recepção de cada instalação.
+[10,19,22,25,28,31] Esperamos que aproveite a visita!
+[17] Boas-vindas à Fronteira de Batalha!|Quer que eu explique como funciona a Torre de Batalha?
+[18] A Torre de Batalha é o prédio que fica no fundo da Fronteira de Batalha.|Aqui, você entra com uma equipe de Pokémon diferentes e batalha até perder.
+[20] Boas-vindas à Fronteira de Batalha!|Quer que eu explique como funciona a Fábrica de Batalha?
+[21] A Fábrica de Batalha fica no canto superior direito da Fronteira de Batalha.|Lá, você participa de um mata-mata com Pokémon alugados.|O objetivo é continuar vencendo pelo maior tempo possível.|A cada vitória, você pode trocar um dos seus Pokémon por um do oponente.
+[23] Boas-vindas à Fronteira de Batalha!|Quer que eu explique como funciona o Palco de Batalha?
+[24] O Palco de Batalha fica no canto superior esquerdo da Fronteira de Batalha.|Aqui, você entra com um Pokémon à sua escolha em batalhas um contra um.|O objetivo é manter a sequência de vitórias pelo maior tempo possível.
+[26] Boas-vindas à Fronteira de Batalha!|Quer que eu explique como funciona o Castelo de Batalha?
+[27] O Castelo de Batalha fica no canto inferior esquerdo da Fronteira de Batalha.|Aqui, você recebe Pontos do Castelo e precisa administrá-los.|Eles servem para curar Pokémon, alugar itens ou Frutas e muito mais.|O objetivo é manter a sequência de vitórias enquanto administra os seus Pontos do Castelo.
+[29] Boas-vindas à Fronteira de Batalha!|Quer que eu explique como funciona o Arcade de Batalha?
+[30] O Arcade de Batalha fica no canto inferior direito da Fronteira de Batalha.|Aqui, um painel é acionado antes de cada batalha.|Conforme o que sair no painel, acontece um evento.|Alguns eventos ajudam quem desafia, e outros não.|Dá até para escapar de uma batalha.|O objetivo é manter a sequência de vitórias pelo maior tempo possível.
+[32] A Fronteira de Batalha é logo ali! Já explorei lugares do mundo inteiro, mas nada se compara à emoção que sinto agora!|Que Treinadores vou encontrar? Que batalhas vou viver?|É uma aventura novinha para mim!
+[33] As cinco instalações da Fronteira de Batalha são...|Torre.|Palco.|Castelo.|Fábrica.|E Arcade.|Como se faz uma sigla com isso? TPCFA?|E se eu mudar a ordem das letras? FACTP! PACTF!|...Nada! Não dá certo! Ninguém pensou nisso antes?!
+[34] O Registro de Batalhas é uma beleza!|Veja o Registro da Fronteira para saber quantos PB você tem.
+[35] O meu sonho é batalhar com Palmer, da Torre de Batalha.|Quero guardar essa batalha para sempre no meu Registro de Batalhas.|Mas esqueci o meu Registro em casa... Que tristeza!

@@ -1,0 +1,68 @@
+# Torre de Batalha: Sala de Batalha e Palmer.
+#! nomes dialogo tela=76
+
+[0] c587e7be58
+Os seus Pokémon vão recuperar todas\nas forças.
+
+[1] 9c7dd3c8c7
+Agora vem o oponente de número {STRVAR_1 50, 0, 0}.\nTudo pronto?
+
+[2] d690c44557
+Quer salvar e sair do jogo?
+
+[3] ac0a53e89b
+Quer cancelar o desafio da Sala\nde Batalha?
+
+[4] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[6] 9c7dd3c8c7
+Agora vem o oponente de número {STRVAR_1 50, 0, 0}.\nTudo pronto?
+
+[7] d690c44557
+Quer salvar e sair do jogo?
+
+[8] ac0a53e89b
+Quer cancelar o desafio da Sala\nde Batalha?
+
+[9] 007a6ac6af
+Quer salvar a última batalha como o seu\nVídeo de Batalha?
+
+[10] eaf2310190
+A batalha de {STRVAR_1 3, 0, 0} foi salva como\nVídeo de Batalha.\r
+
+[11] 9549d52769
+Houve um erro. Não foi possível salvar\no Vídeo de Batalha.\r
+
+[12] 5e5f1e1a8e
+Quer apagar o seu Vídeo de Batalha\natual e salvar a última batalha?
+
+[13] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[14] a32eb64382
+Parabéns pela sua sequência\nde vitórias!\rO Cérebro da Fronteira mandou dizer\nque você o impressionou.\rEle reconhece o seu talento e gostaria\nde desafiar você para uma batalha!\rTudo pronto para enfrentar o Magnata\nda Torre?
+
+[15] 52d8387986
+Oi! Meu nome é Palmer.\rOuvi falar muito de você. É {STRVAR_1 3, 0, 0},\nda Cidade de New Bark, certo?\rVocê é bem mais jovem do que eu\npensava. Então, quero que me mostre.\rMostre o laço que você criou com os\nseus Pokémon.\rMostre o que você aprendeu nas\nbatalhas com outros Treinadores!\r
+
+[16] 88c8b2448e
+Palmer: Então você chegou até aqui!\rComo Magnata da Torre, vou ter que dar\no melhor de mim.\rÉ assim que os melhores Treinadores\nmostram respeito um pelo outro.\rBatalhando com tudo, como quem se\ndedica a aprender com os Pokémon!\r
+
+[17] b5804a21c9
+Bravo!\rImagino que muitos grandes Treinadores\nainda virão me desafiar, como você\facaba de fazer.\rÉ algo que espero com muita vontade.\rVocê vai ficar ainda melhor. Continue\nbatalhando com Treinadores do mundo\finteiro e crescendo sempre!\r
+
+[18] a187480da8
+Bravo! Senti o meu coração se encher\nde inspiração!\rO mundo e o seu futuro guardam\npromessas infinitas.\rOs espíritos das pessoas e dos Pokémon\nse chamam e ressoam juntos.\rO laço que nasce daí é infinitamente\nforte! Vá, você pode ser tudo o\fque quiser!\rNão há limite para onde você\npode chegar!\r
+
+[19] e0e470a6e2
+Você venceu a sua sétima batalha!\nParabéns!\rEm homenagem ao seu talento,\noferecemos estes Pontos de Batalha!\r
+
+[20] 62165f1284
+Parabéns!\rA sua vitória sobre o Magnata da Torre\nfoi uma inspiração!\rEm homenagem ao seu talento,\noferecemos estes Pontos de Batalha!\r
+
+[21] 2bf67c0825
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 51, 1, 0} PB!\r
+
+[22] b12eaa7094
+Salvando…\nNão desligue o console.

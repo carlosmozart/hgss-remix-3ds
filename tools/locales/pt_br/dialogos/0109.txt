@@ -1,0 +1,55 @@
+# Castelo de Batalha: recepção e visitantes.
+#! nomes dialogo tela=88
+[0] Boas-vindas ao Castelo de Batalha!|Eu cuido dos desafios de Batalha Individual e em Dupla.|Lembre-se de que estes desafios são para um só Treinador.
+[1] Qual desafio você quer encarar?
+[2] No Castelo de Batalha, você encara desafios de Batalha Individual ou em Dupla.|Aqui, você recebe Pontos do Castelo e precisa administrá-los.|Eles servem para curar Pokémon, alugar itens ou Frutas e muito mais.|Você ganha mais pontos ao vencer. A quantidade depende de como foi a vitória.|O objetivo é manter a sequência de vitórias enquanto administra os seus Pontos do Castelo.|Se vencer sete batalhas seguidas, você ganha Pontos de Batalha (PB).|Se quiser interromper o desafio, salve o jogo.|Se não salvar, o seu desafio será desclassificado.|Por favor, não se esqueça disso!
+[3] Boas-vindas ao Castelo de Batalha!|Eu cuido do desafio de Batalha Múltipla.|Lembre-se de que este desafio precisa de dois Treinadores.
+[4] Quer encarar o desafio de Batalha Múltipla do Castelo de Batalha?
+[5] Você pode formar dupla com um amigo ou amiga em uma Batalha Múltipla.|Os dois recebem Pontos do Castelo e precisam administrá-los.|Eles servem para curar Pokémon, alugar itens ou Frutas e muito mais.|Cada um pode usar os seus pontos nos próprios Pokémon e também nos da outra pessoa.|Os dois ganham Pontos do Castelo ao vencer.|O objetivo é manter a sequência de vitórias enquanto administram os pontos.|Se vencerem sete batalhas seguidas, vocês ganham Pontos de Batalha (PB).|Atenção: o desafio de Batalha Múltipla do Castelo não pode ser interrompido.
+[6] Esperamos ver você de novo!
+[7] Escolha os Pokémon que vão participar.
+[8] Com licença!|Você não tem {V50, 0, 0} Pokémon que possam participar.|Para entrar, você precisa de {V50, 1, 0} Pokémon diferentes.
+[9] Além disso, Ovos não podem participar.
+[10] Ovos e {V0, 1, 0} não podem participar.
+[28] Venha falar comigo quando tudo estiver pronto.
+[29] Os dois Treinadores escolheram o Pokémon {V0, 0, 0}.|Combinem entre si e escolham Pokémon diferentes.
+[30] Os dois Treinadores escolheram os Pokémon {V0, 0, 0} e {V0, 1, 0}.|Combinem entre si e escolham Pokémon diferentes.
+[31] Você precisa salvar o jogo antes de entrar. Pode ser?
+[32] Por aqui, por favor!
+[33] Sentimos a sua falta!|Você precisa salvar o jogo antes de continuar o desafio. Espere, por favor.
+[34] Com licença!|Da última vez, você saiu do desafio sem salvar.|Por causa disso, o seu desafio foi desclassificado!
+[35] Parabéns!|Em homenagem à sua vitória, oferecemos esta estampa comemorativa!
+[36] A Estampa Dourada entrou no Registro de Batalhas de {P}!
+[37] A Estampa Prateada entrou no Registro de Batalhas de {P}!
+[38] ~INDIVIDUAL
+[39] ~EM DUPLA
+[40] ~DESAFIAR
+[41] ~SABER MAIS
+[42] ~CANCELAR
+[43] Um dos Treinadores deve escolher “LIDERAR O GRUPO”.|O outro deve escolher “ENTRAR NO GRUPO”.
+[44] Precisamos iniciar a comunicação sem fio do DS.
+[45] Você precisa salvar o jogo antes de entrar. Espere, por favor.
+[46] Escute com atenção!|Se os seus Pokémon vencerem sem sofrer dano, você ganha mais Pontos do Castelo. Quanto mais, melhor! Olhe para mim. Eu não tenho muitos...
+[47] Escute!|Você ganha mais Pontos do Castelo enfrentando oponentes de nível mais alto.|É o que chamam de alto risco, alto retorno!
+[48] Antes de cada batalha, confira a equipe do oponente.|Não economize nos Pontos do Castelo. É como aquele velho ditado sobre conhecer o inimigo.|“Quem não entra na toca do inimigo não leva o prêmio.”|...Não era esse o ditado!
+[49] Senhor Darach...|Ele guarda só para si tudo o que sente por Lady Caitlin...|Ah, como suspiro por ele...
+[50] No começo, os Pontos do Castelo só servem para recuperar PS.|Mas você pode gastá-los para subir de Categoria. Aí dá até para recuperar PP!
+[51] Quem perde fica com zero Pontos do Castelo, sem sobrar nada!|É a regra do Castelo de Batalha.
+[52] O meu sonho é usar um vestido lindo e morar em um castelo!|Não era isso que eu queria dizer...|O meu sonho é morar em um castelo com alguém que use um vestido lindo!
+[11] Ovos, {V0, 1, 0} e {V0, 2, 0} não podem participar.
+[12] Ovos, {V0, 1, 0}, {V0, 2, 0} e {V0, 3, 0} não podem participar.
+[13] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0} e {V0, 4, 0} não podem participar.
+[14] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0} e {V0, 5, 0} não podem participar.
+[15] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0} e {V0, 6, 0} não podem participar.
+[16] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0} e {V0, 7, 0} não podem participar.
+[17] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0} e {V0, 8, 0} não podem participar.
+[18] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0} e {V0, 9, 0} não podem participar.
+[19] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0} e {V0, 10, 0} não podem participar.
+[20] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0} e {V0, 11, 0} não podem participar.
+[21] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0} e {V0, 12, 0} não podem participar.
+[22] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0} e {V0, 13, 0} não podem participar.
+[23] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0} e {V0, 14, 0} não podem participar.
+[24] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0} e {V0, 15, 0} não podem participar.
+[25] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0} e {V0, 16, 0} não podem participar.
+[26] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0}, {V0, 16, 0} e {V0, 17, 0} não podem participar.
+[27] Ovos, {V0, 1, 0}, {V0, 2, 0}, {V0, 3, 0}, {V0, 4, 0}, {V0, 5, 0}, {V0, 6, 0}, {V0, 7, 0}, {V0, 8, 0}, {V0, 9, 0}, {V0, 10, 0}, {V0, 11, 0}, {V0, 12, 0}, {V0, 13, 0}, {V0, 14, 0}, {V0, 15, 0}, {V0, 16, 0}, {V0, 17, 0} e {V0, 18, 0} não podem participar.

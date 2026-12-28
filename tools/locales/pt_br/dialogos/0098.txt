@@ -1,0 +1,18 @@
+# Torre de Batalha: Sala de Batalha Múltipla.
+#! nomes dialogo tela=76
+[0] Agradecemos muito a sua participação!|Espere enquanto salvo o jogo. Não desligue o console.
+[1] Esperamos ver você de novo!
+[2] Os seus Pokémon vão recuperar todas as forças.
+[3] Agora vem a dupla de número {V50, 0, 0}. Tudo pronto?
+[4] Quer salvar e sair do jogo?
+[5] Quer cancelar o desafio da Sala de Batalha?
+[6] Quer salvar a última batalha como o seu Vídeo de Batalha?
+[7] A batalha de {P} foi salva como Vídeo de Batalha.
+[8] Houve um erro. Não foi possível salvar o Vídeo de Batalha.
+[9] Quer apagar o seu Vídeo de Batalha atual e salvar a última batalha?
+[10,15] ~Salvando...//Não desligue o console.
+[11] Você preferiu desistir deste desafio da Sala de Batalha.
+[12] Esperando a resposta da outra pessoa...
+[13] Vocês venceram a sétima batalha! Parabéns!|Em homenagem ao seu talento, oferecemos estes Pontos de Batalha!
+[14] {P} recebeu {V51, 1, 0} PB!
+[16] Espere, por favor.

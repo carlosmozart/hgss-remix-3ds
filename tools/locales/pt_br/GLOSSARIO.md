@@ -333,3 +333,21 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
 - Bolotas: Caixa Bolotas, Liquidificador de Bolotas, Suco de Bolota (Sem Sabor, de
   Força, de Vigor, de Técnica, de Salto, de Velocidade).
 - Os nomes dos competidores (`msg_0310`) ficam como no original.
+
+### Fronteira de Batalha
+
+- Fronteira de Batalha: Torre, Fábrica, Castelo, Palco (Battle Hall) e Arcade de Batalha.
+- Cérebros da Fronteira: Magnata da Torre (Palmer), Chefe da Fábrica (Thorton), Mordomo
+  do Castelo (Darach, com Lady Caitlin), Dama do Palco (Argenta) e Deusa da Roleta
+  (Dahlia). Na classe de treinador, a forma curta (`msg/0730.txt`).
+- Pontos de Batalha (PB); Pontos do Castelo (“pt.” nas telas); Central de Trocas.
+- Sala e Salão de Batalha (Room e Salon); Categoria (Rank); Nível 50 e Nível Livre.
+- Estampa Dourada e Prateada; Monitor de Desempenho; sequência de vitórias; Vídeo de
+  Batalha; Registro de Batalhas.
+- As falas dos oponentes servem a treinadores de um só gênero: siga o da classe (treinador = linha ÷ 3). Quem
+  joga continua neutro.
+
+### Menu do port (L + R + Y)
+
+- Abas: VISUAL, BATALHA, JOGO, SISTEMA e TESTES. Nomes e explicações em
+  `port/ajustes/plataforma/menu_pt.py`; as chaves do `config.txt` não mudam.

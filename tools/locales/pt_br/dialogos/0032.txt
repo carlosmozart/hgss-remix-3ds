@@ -1,0 +1,49 @@
+# Castelo de Batalha: durante o desafio. CP = Pontos do Castelo.
+#! nomes dialogo tela=76
+[0] Boas-vindas ao Castelo de Batalha. Meu nome é Darach.|Vou receber você em nome de Lady Caitlin, a dona do castelo.|Primeiro, preciso pedir todos os itens que os seus Pokémon estiverem segurando.|Eles serão devolvidos na sua saída.|Além disso, tenho aqui 10 Pontos do Castelo, que só podem ser usados neste lugar.|São para você. Por favor, aceite.
+[1] Boas-vindas.|{P}, conforme as regras, preciso pedir os itens dos seus Pokémon.|Eles serão devolvidos na sua saída.|Também tenho para você 10 Pontos do Castelo, que só podem ser usados aqui.
+[2] Espere um momento, por favor.
+[3] Muito bem. Pode prosseguir.
+[4] Os seus Pokémon que desmaiaram serão reanimados.
+[5] Agora vem a batalha de número {V53, 0, 0}. Creio que esteja tudo pronto?
+[6] Gostaria de salvar a última batalha como o seu Vídeo de Batalha?
+[7] A batalha de {P} foi salva como Vídeo de Batalha.
+[8] Houve um erro. Não foi possível salvar o Vídeo de Batalha.
+[9] Gostaria de apagar o seu Vídeo de Batalha atual e salvar a última batalha?
+[10] ~Salvando...//Não desligue o console.
+[11] Gostaria de salvar e fazer uma pausa no jogo?
+[14] Deseja desistir deste desafio do Castelo de Batalha?
+[17] {P} está escolhendo. Espere, por favor.
+[19] {P} preferiu desistir.
+[20] Escolha o que deseja fazer.
+[21] Você pode curar um Pokémon ou alugar um item para ele.
+[22] Você pode conhecer os Pokémon do seu oponente.
+[23] Batalhe contra um Treinador.
+[24] Você pode passar a vez e não batalhar contra um Treinador.
+[25] Isso vai custar {V52, 0, 0} Pontos do Castelo. Aceita?
+[28] Sinto muitíssimo. Faltam Pontos do Castelo.
+[29] De agora em diante, você pode escolher “Passar” e evitar a batalha contra um Treinador.|Se não quiser enfrentar alguém, escolha “Passar”.
+[30] Caitlin: ...Darach! Os Pontos do Castelo deste Treinador, já!
+[31,35] Darach: {V3, 1, 0}, bravo! Uma vitória fantástica, sem dúvida.
+[32,36] Darach: {V3, 1, 0}, muito bem. Foi uma vitória notável.
+[33,37] Darach: {V3, 1, 0}, bela atuação. Uma vitória suada, não?
+[34,38] Darach: {V3, 1, 0}, valeu o esforço...
+[39] Lady Caitlin mandou que eu lhe entregasse {V51, 0, 0} Pontos do Castelo.
+[40] Darach: Parabéns pelas sete batalhas vencidas em sequência.|Pelo seu esforço valente, {P}, aceite estes Pontos de Batalha.
+[41] {P} recebeu {V51, 1, 0} PB!
+[42] Vamos devolver os itens que guardamos para você.
+[43] ~Salvando...//Não desligue o console.
+[44] Caitlin: ...Passar? ...Que falta de modos!
+[45] ~CONTINUAR
+[46] ~GRAVAR
+[47] ~DESCANSAR
+[48] ~DESISTIR
+[49] ~VOCÊ
+[50] ~OPONENTE
+[51] ~BATALHAR
+[52] ~PASSAR
+[53] Darach: {P}, parabéns!|Merece elogios a maestria com que você manteve a sua sequência.|A nossa dona reconhece o seu valor e exige que você enfrente o Mordomo do Castelo.|Você já se preparou, sim?
+[54] Darach: Boas-vindas.|Eu sou Darach, como você sabe, e sou o Mordomo do Castelo.|Lady Caitlin, a quem sirvo, não é de aceitar derrotas de bom grado.|Porém, por um motivo que não posso revelar, ela não pode batalhar.|Assim, vou batalhar no lugar dela.|...E garanto que você não sairá perdendo por me enfrentar.|En garde!
+[55] Darach: A sua maestria com os Pokémon continua de tirar o fôlego.|{P}, você merece mesmo todos os elogios.|...Porém, se me permite dizer, notei algo no seu jeito de batalhar.|Afinal, tive a chance de observar você bem de perto.|Então, o que foi que eu notei?|Também sou Treinador, e a etiqueta manda mostrar isso em uma batalha.|Vamos começar! En garde!
+[56] Darach: {P}, você tem mesmo um talento sem igual!|Recorri a toda a experiência e etiqueta que herdamos da nossa gloriosa tradição de servir.|Mesmo assim, não consegui conter o seu desafio, tão inspirado e inspirador.|Vou cuidar de acalmar Lady Caitlin, contrariada com a minha derrota.|{P}, por favor, volte ao nosso Castelo de Batalha.|Será uma alegria e uma honra receber você de novo!
+[57] Darach: Que lição de humildade...|O que eu tinha visto como fraqueza era só ilusão...|Ou talvez você a tenha corrigido no decorrer da nossa batalha.|De todo modo, a sua atuação foi mais uma vez deslumbrante.|Embora não possa dizer isso, Lady Caitlin parece bem encantada com o seu estilo.|Ao menos por ela, por favor, volte ao nosso Castelo de Batalha!

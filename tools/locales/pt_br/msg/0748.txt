@@ -1,0 +1,125 @@
+# Acesso da Fronteira: casa dos tutores de golpes.
+#! nomes dialogo tela=76
+
+[0] 2d030ca214
+{STRVAR_1 6, 0, 0}{CURSOR_X 120}{STRVAR_1 51, 1, 0} PB
+
+[1] 3526492e58
+{STRVAR_1 6, 0, 0}            {STRVAR_1 51, 1, 0} PB
+
+[2] 1992d5e8d5
+PRÓXIMO
+
+[3] 5860c84587
+SAIR
+
+[4] 4973b61751
+Se você pegou gosto pelas batalhas, eu\nsou o cara certo para ensinar golpes\fde todo tipo aos seus Pokémon.\rPosso ensinar golpes em troca de\nPontos de Batalha?{YESNO 0}
+
+[5] de40b5027a
+Ah, que azar! Não tenho nenhum golpe\npara ensinar a este Pokémon!\r
+
+[6] 4868816a97
+Ah, que tristeza! Faltam Pontos\nde Batalha!\r
+
+[7] 7bca36ff57
+Vai desistir de ensinar um golpe\na {STRVAR_1 0, 0, 0}? É isso que você\fquer, certo?{YESNO 0}
+
+[8] 18304976ab
+{STRVAR_1 0, 0, 0} quer aprender o\ngolpe {STRVAR_1 6, 1, 0}…\rMas {STRVAR_1 0, 0, 0} já conhece\nquatro golpes!\rQuer esquecer um golpe para\naprender {STRVAR_1 6, 1, 0} agora?{YESNO 0}
+
+[9] 14a1e63b5e
+{STRVAR_1 6, 2, 0} vai ser esquecido.\nTudo bem, certo?{YESNO 0}
+
+[10] 616857baa9
+Então você quer desistir de\n{STRVAR_1 6, 1, 0}, acertei?{YESNO 0}
+
+[11] 40b8525150
+{STRVAR_1 0, 0, 0} desistiu de aprender\n{STRVAR_1 6, 1, 0}!\r
+
+[12] 335a3807d6
+1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}… {PAUSE 20}… Puf!
+
+[13] 8aab203c02
+{STRVAR_1 0, 0, 0} esqueceu como\nusar {STRVAR_1 6, 1, 0}!\rE…\r
+
+[14] 57c1e0f81a
+{STRVAR_1 0, 0, 0} aprendeu a usar\n{STRVAR_1 6, 1, 0}! Uau!\r
+
+[15] 68b5e9f465
+Muito bem! Até a próxima!
+
+[16] 0a0130736d
+Se você dedicou a vida às batalhas\nPokémon, eu sou o cara certo para\fensinar golpes de todo tipo aos\fseus Pokémon.\rPosso ensinar golpes em troca de\nPontos de Batalha?{YESNO 0}
+
+[17] 7e0af10e0e
+Ah, não! Não tenho nenhum golpe para\nensinar a este Pokémon!\r
+
+[18] 6c083da246
+Ah, não! Faltam Pontos de Batalha!\r
+
+[19] 92d2e09cad
+Vai parar de ensinar golpes novos\na {STRVAR_1 0, 0, 0}?{YESNO 0}
+
+[20] fa402bfa10
+{STRVAR_1 0, 0, 0} quer aprender o\ngolpe {STRVAR_1 6, 1, 0}…\rMas {STRVAR_1 0, 0, 0} já conhece\nquatro golpes!\rQuer esquecer um golpe para\naprender {STRVAR_1 6, 1, 0} agora?{YESNO 0}
+
+[21] 042ba6d216
+Esquecer {STRVAR_1 6, 2, 0}, acertei?{YESNO 0}
+
+[22] 616857baa9
+Então você quer desistir de\n{STRVAR_1 6, 1, 0}, acertei?{YESNO 0}
+
+[23] 40b8525150
+{STRVAR_1 0, 0, 0} desistiu de aprender\n{STRVAR_1 6, 1, 0}!\r
+
+[24] 335a3807d6
+1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}… {PAUSE 20}… Puf!
+
+[25] 8aab203c02
+{STRVAR_1 0, 0, 0} esqueceu como\nusar {STRVAR_1 6, 1, 0}!\rE…\r
+
+[26] fb20a2b3db
+{STRVAR_1 0, 0, 0} aprendeu a usar\n{STRVAR_1 6, 1, 0}! Ótimo!\r
+
+[27] ce4391252a
+Muito bem! A gente se vê!
+
+[28] 648a389306
+Se você pôs o coração e a alma nas\nbatalhas Pokémon, eu sou o cara certo\fpara ensinar golpes de todo tipo aos\fseus Pokémon.\rPosso ensinar golpes em troca de\nPontos de Batalha?{YESNO 0}
+
+[29] 9d61468f62
+Ah… Não tenho nenhum golpe para\nensinar a este Pokémon!\r
+
+[30] b3008806e0
+Que triste… Faltam Pontos de Batalha!\r
+
+[31] 260d5bcd39
+Vai desistir de ensinar um golpe a\n{STRVAR_1 0, 0, 0}, certo?{YESNO 0}
+
+[32] d246b79f48
+{STRVAR_1 0, 0, 0} quer aprender o\ngolpe {STRVAR_1 6, 1, 0}…\rMas {STRVAR_1 0, 0, 0} já conhece\nquatro golpes!\rQuer esquecer um golpe para\naprender {STRVAR_1 6, 1, 0} agora?{YESNO 0}
+
+[33] 30e5d3ab39
+{STRVAR_1 6, 2, 0} vai ser esquecido.\nÉ isso mesmo?{YESNO 0}
+
+[34] c4bb5e1c5f
+Então você quer desistir de\n{STRVAR_1 6, 1, 0}, certo?{YESNO 0}
+
+[35] 40b8525150
+{STRVAR_1 0, 0, 0} desistiu de aprender\n{STRVAR_1 6, 1, 0}!\r
+
+[36] 335a3807d6
+1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}… {PAUSE 20}… Puf!
+
+[37] 8aab203c02
+{STRVAR_1 0, 0, 0} esqueceu como\nusar {STRVAR_1 6, 1, 0}!\rE…\r
+
+[38] 1aa1be5053
+{STRVAR_1 0, 0, 0} aprendeu a\nusar {STRVAR_1 6, 1, 0}!\r
+
+[39] d840e46a45
+Até a próxima! Volte quando tiver\nPontos de Batalha para gastar!
+
+[40] 84e59622e8
+Como é que se ensina um Ovo…

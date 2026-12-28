@@ -1,0 +1,308 @@
+# Torre de Batalha: recepção, Juiz e térreo.
+#! nomes dialogo tela=76
+
+[0] eee528b732
+Boas-vindas à Torre de Batalha!\rEu cuido das Salas de Batalha Individual\ne em Dupla.\r
+
+[1] 47ba32d9bc
+Quer encarar o desafio da Sala\nde Batalha?{YESNO 0}
+
+[2] 98c2bb7c54
+Esperamos ver você de novo!
+
+[3] 6b292d388b
+Na Torre de Batalha, você encara\ndesafios de Batalha Individual ou\fem Dupla.\rDepois da entrada, o desafio dura até\nvocê perder.\rNa Batalha Individual, você entra com\ntrês Pokémon.\rNa Batalha em Dupla, você entra com\nquatro Pokémon.\rAs batalhas acontecem nas Salas de\nBatalha, e há muitas delas na torre.\rEm cada Sala de Batalha, sete\nTreinadores esperam por você.\rSe vencer todos os sete, você ganha\nPontos de Batalha (PB).\rSe quiser interromper o desafio, salve\no jogo.\rSe não salvar, o seu desafio\nserá desclassificado.\rPor favor, não se esqueça disso!\r
+
+[4] 257d91fb8b
+Qual Sala de Batalha você prefere?\nIndividual ou em Dupla?{YESNO 0}
+
+[8] 71c8e8ea69
+Escolha os Pokémon que vão participar.\r
+
+[9] 4967a34e00
+Os seus Pokémon precisam ser\ntodos diferentes.\r
+
+[10] a7d970d4d0
+Os itens que eles seguram precisam ser\ntodos diferentes.\r
+
+[11] f4c96436e8
+Agora vou levar você à Sala de Batalha.
+
+[12] 9b48e72e0a
+Parabéns! Você venceu todos os\nsete Treinadores!\r
+
+[13] 2980eeae04
+Parabéns! Você venceu o Magnata\nda Torre!\rOferecemos estes Pontos de Batalha em\nreconhecimento ao seu talento!\r{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 50, 1, 0} PB!\r
+
+[14] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[15] 07d644b5db
+Esperamos ver você de novo!
+
+[16] df46ec6fd3
+Estávamos à sua espera!\rAntes de entrar na Sala de Batalha,\no seu progresso será salvo. Espere,\fpor favor.
+
+[19] 856e5cce0d
+Com licença!\rDa última vez, você saiu do desafio\nsem salvar.\rPor causa disso, o seu desafio\nfoi desclassificado!\r
+
+[20] bd609081cf
+Boas-vindas à Torre de Batalha!\rEu cuido das Salas de Batalha Múltipla.\r
+
+[21] d0cf9e23c6
+Quer encarar o desafio da Sala de\nBatalha Múltipla?{YESNO 0}
+
+[23] 616ab672b8
+As Salas de Batalha Múltipla da Torre\nsão para batalhas com parceria.\rPara entrar, junte-se a outro\nTreinador e batalhe com dois Pokémon de\fcada um.\rDentro da torre, há um lugar chamado\nSalão de Batalha, onde você encontra\foutros Treinadores.\rLá, você pode achar alguém para ser a\nsua parceria nas Batalhas Múltiplas.\rVocê também pode formar dupla com um\namigo ou amiga pela comunicação sem fio.\rCom a dupla formada, você será levado à\nSala de Batalha Múltipla.\rNa Sala de Batalha Múltipla, sete duplas\nesperam por você.\rSe vencer todas as sete, você ganha\nPontos de Batalha.\rSe quiser interromper o desafio, salve\no jogo.\rSe não salvar, o seu desafio\nserá desclassificado.\rAlém disso, em dupla com um amigo\nou amiga, não dá para interromper\fo desafio.\r
+
+[26] 660fc744ef
+Quer se comunicar com um amigo ou\namiga e formar uma dupla?{YESNO 0}
+
+[27] c9f581a480
+Um dos Treinadores deve escolher\n“LIDERAR O GRUPO”.\rO outro deve escolher “ENTRAR\nNO GRUPO”.{YESNO 0}
+
+[32] 433a037dad
+Agora vou levar você à Sala de\nBatalha Múltipla.
+
+[33] 973818f229
+Os dois Treinadores escolheram o\nPokémon {STRVAR_1 0, 0, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[34] f1fdc9dc1b
+Os dois Treinadores escolheram os\nPokémon {STRVAR_1 0, 0, 0} e {STRVAR_1 0, 1, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[35] ba3e5ef2fd
+Agora vou levar você ao Salão\nde Batalha.\r
+
+[36] 301a69c4b1
+Boas-vindas à Torre de Batalha!\rEu cuido das Salas de Batalha Wi-Fi.\r
+
+[37] 5306c3401d
+Quer encarar o desafio da Sala de\nBatalha Wi-Fi?{YESNO 0}
+
+[38] 174934442c
+Nas Salas de Batalha Wi-Fi da Torre,\nas batalhas usam a Conexão Wi-Fi\fda Nintendo.\rAssim, você enfrenta Treinadores do\nmundo inteiro.\rDentro da Torre de Batalha, há muitas\nSalas de Batalha.\rEm cada uma, sete Treinadores esperam\npor você.\rSe vencer todos os sete, você ganha\nPontos de Batalha.\rDependendo do seu desempenho, você\npode até liderar a sala!\rAlém disso, as Salas de Batalha Wi-Fi\nusam um sistema de Categorias.\rQuem continua vencendo Batalhas Wi-Fi\nsobe de Categoria.\rQuem perde muitas vezes, por outro\nlado, pode cair.\rPara subir de Categoria, continue\nvencendo, ainda mais contra os\fTreinadores mais fortes.\rSe quiser interromper o desafio, salve\no jogo.\rSe não salvar, o seu desafio\nserá desclassificado.\r
+
+[39] 98c2bb7c54
+Esperamos ver você de novo!
+
+[47] 124a95cfdd
+Certo. Agora vou levar você à Sala\nde Batalha.\rTudo pronto?{YESNO 0}
+
+[48] 1419df1d3b
+Quer salvar e interromper\no desafio?{YESNO 0}
+
+[52] 328f118a34
+Baixei o histórico de líderes da Sala de\nBatalha {STRVAR_1 52, 1, 0}, de Categoria {STRVAR_1 51, 0, 0}.\rConfira no Monitor de Desempenho aqui\nao lado.
+
+[53] 20bb6bb121
+Agradecemos a sua participação!\r
+
+[54] 9b48e72e0a
+Parabéns! Você venceu todos os\nsete Treinadores!\r
+
+[55] 887cde2f96
+{STRVAR_1 3, 0, 0}, você também subiu para a\nCategoria {STRVAR_1 51, 1, 0}!\r
+
+[56] b12eaa7094
+Salvando…\nNão desligue o console.
+
+[57] 687d4daa4a
+Quer enviar estes resultados pela\nConexão Wi-Fi da Nintendo?{YESNO 0}
+
+[58] 787ac6fffb
+Pela sua sequência de 7 vitórias,\naqui estão os Pontos de Batalha que\fvocê ganhou!\r{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 50, 1, 0} PB.\r
+
+[60] 8ccd0047bb
+Os seus resultados foram enviados pela\nConexão Wi-Fi da Nintendo!\r
+
+[61] 9fe3d149cb
+Que bom ver você de volta!\rOs seus resultados anteriores não\nforam enviados pela Conexão Wi-Fi\fda Nintendo.\rQuer enviar agora?{YESNO 0}
+
+[65] 7988fc2276
+Infelizmente, você caiu para a\nCategoria {STRVAR_1 51, 0, 0}…\r
+
+[69] d074a8f9a0
+O seu recorde vai ser salvo. Espere,\npor favor.
+
+[70] 0edf15a7d3
+Parabéns por chegar à Categoria {STRVAR_1 51, 0, 0}! Os\nPokémon da sua equipe ganharam Fitas\fespeciais por esse feito!
+
+[73] e692157e97
+Parabéns pela sua sequência de\n50 vitórias! Os Pokémon da sua\fequipe ganharam Fitas especiais por\fesse feito!
+
+[74] 8348832b9e
+Como você pode ver, a Fronteira de\nBatalha é um lugar incrível.\rSabe de uma coisa?\rParece que também existem lugares\nassim fora de Johto.
+
+[75] fc145fd2cc
+Agradecemos a sua participação!\rOs seus Pokémon vão ser curados…\nAi, ai!\rHoje eu não estou de serviço. Só vim\nme divertir.
+
+[76] 6e4f047fa1
+Eu?\rAcabei de estrear como Ídolo! Ainda não\napareceu muito trabalho.\rEntão, sempre que tenho um tempo,\nvenho aqui batalhar.
+
+[77] 6b4014d0e4
+Treinei o meu pequenino até a gente não\naguentar mais.\rEle vai conseguir 50 vitórias seguidas,\ncom certeza…\rNão é, PIKACHU?
+
+[78] ddf5e57dca
+PIKACHU: …
+
+[79] ce9f0de4d5
+Desde criança eu adoro este tipo de\nelevador transparente.\rOu não!\rQuando eu era criança, nem se ouvia\nfalar deste tipo de elevador!
+
+[80] 05a6ff5a7e
+Hi, hi! Todos os Treinadores à nossa\nvolta parecem tão patéticos!\r…Na verdade, é pensando assim que se\nperde em um golpe só!\rNão baixe a guarda, PIKACHU!
+
+[81] 03e8bfc11a
+PIKACHU: Pichuu! Pichuu!
+
+[82] c09d4ec714
+Parabéns pela sequência de 50 vitórias!\rOs Pokémon da sua equipe vão receber\nFitas comemorativas.
+
+[83] f3f186f21f
+Parabéns por subir para a\nCategoria {STRVAR_1 50, 0, 0}!\rOs Pokémon da sua equipe vão receber\nFitas comemorativas.
+
+[84] abe24b929f
+Parabéns por derrotar o Magnata da\nTorre! Os Pokémon da sua equipe vão\freceber Fitas comemorativas.
+
+[85] bc65d6093b
+Parabéns!\rEm homenagem à sua vitória, oferecemos\nesta estampa comemorativa!\r
+
+[86] b22da592fd
+A Estampa Dourada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[87] c17e9651fc
+A Estampa Prateada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[88] d74814ab7f
+Parabéns pela sua sequência de\n{STRVAR_1 52, 0, 0} vitórias!\rAceite este troféu pelo seu feito\nfantástico! Vamos mandá-lo para a\fsua casa.\r
+
+[89] b360f65a6d
+…Oh, oh… Não há mais espaço para os\nseus itens de decoração.\rAbra espaço e volte para buscar o\nseu prêmio.
+
+[90] fa2b38ddbe
+Os dois Treinadores escolheram os\nPokémon {STRVAR_1 0, 0, 0} e {STRVAR_1 0, 1, 0}.\rCombinem entre si e escolham\nPokémon diferentes.
+
+[91] 85feb00019
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos não podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[92] 1c35141c84
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos e {STRVAR_1 0, 1, 0} não\npodem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[93] 4db1ba8755
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0} e {STRVAR_1 0, 2, 0} não\npodem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[94] 3cbe632021
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0} e\n{STRVAR_1 0, 3, 0} não podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[95] 696dd1218d
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0} e {STRVAR_1 0, 4, 0} não\fpodem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[96] 255efc8dcb
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0} e {STRVAR_1 0, 5, 0}\fnão podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[97] 3a3c03f36c
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0} e\f{STRVAR_1 0, 6, 0} não podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[98] 4beada437c
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0} e {STRVAR_1 0, 7, 0} não\fpodem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[99] 52423b97c3
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0} e {STRVAR_1 0, 8, 0}\fnão podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[100] 06aeab3fde
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0} e\f{STRVAR_1 0, 9, 0} não podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[101] b2b7c4b34e
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0} e {STRVAR_1 0, 10, 0} não\fpodem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[102] e78fb3d96b
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0} e {STRVAR_1 0, 11, 0}\fnão podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[103] 6b9062e1fb
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0} e\f{STRVAR_1 0, 12, 0} não podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[104] a226b431e4
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0} e {STRVAR_1 0, 13, 0} não\fpodem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[105] 9d056473db
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0} e {STRVAR_1 0, 14, 0}\fnão podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[106] c914b5d23c
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0} e\f{STRVAR_1 0, 15, 0} não podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[107] bd27b53e42
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0} e {STRVAR_1 0, 16, 0} não\fpodem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[108] e4623dc870
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0} e {STRVAR_1 0, 17, 0}\fnão podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[109] 4b4ce0ae21
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 0, 0}\nPokémon diferentes.\rEles também precisam segurar\nitens diferentes.\rOvos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0}, {STRVAR_1 0, 17, 0} e\f{STRVAR_1 0, 18, 0} não podem participar.\rVenha falar comigo quando tudo\nestiver pronto.
+
+[110] b9f8a89137
+Agradecemos muito a sua participação!\nVolte sempre!
+
+[111] 0ca6100a64
+Parece que ainda não há dados…
+
+[112] b8e460925e
+A comunicação sem fio do DS vai\nser iniciada.{YESNO 0}
+
+[113] f4cc2373fe
+Esperamos a sua próxima visita.\r
+
+[114] 7c2447f6d3
+Pode me chamar de Juiz.\rHeheh… Não é o meu nome de verdade,\nmas é assim que todos me chamam.\rÉ por causa de um poder estranho que\neu tenho. É um dom, na verdade.\rConsigo perceber, ou julgar, se\npreferir, o potencial geral de\fcada Pokémon.\rSe quiser, posso julgar o potencial\nintrigante do seu Pokémon.\r
+
+[115] b220ecea17
+Se quiser, posso julgar o potencial\nintrigante do seu Pokémon.\r
+
+[116] 291a47b8c9
+…Oh. Você não precisa do meu\njulgamento. Entendi.
+
+[117] 422266c45e
+Julgar um Ovo?! Isso é pedir demais até\npara mim.\r
+
+[118] 4abb480cec
+Entendo, entendo…\rO potencial deste Pokémon é razoável\nem tudo.\rÉ o meu veredito, e está decidido.\r
+
+[119] 879e84d3a9
+Entendo, entendo…\rO potencial deste Pokémon está acima da\nmédia no geral.\rÉ o meu veredito, e está decidido.\r
+
+[120] 82b6309cbb
+Entendo, entendo…\rEste Pokémon tem um potencial geral\nrelativamente superior.\rÉ o meu veredito, e está decidido.\r
+
+[121] e3276b1cb5
+Entendo, entendo…\rEste Pokémon tem um potencial\ngeral extraordinário.\rÉ o meu veredito, e está decidido.\r
+
+[122] 873f4f2d80
+Aliás, eu diria que o maior potencial\ndele está nos PS.\r
+
+[123] 5dfe29befd
+Aliás, eu diria que o maior potencial\ndele está no Ataque.\r
+
+[124] 7470c3d163
+Aliás, eu diria que o maior potencial\ndele está na Defesa.\r
+
+[125] d4580a7d3d
+Aliás, eu diria que o maior potencial\ndele está no Ataque Especial.\r
+
+[126] 197474f248
+Aliás, eu diria que o maior potencial\ndele está na Defesa Especial.\r
+
+[127] 2d42dbe658
+Aliás, eu diria que o maior potencial\ndele está na Velocidade.\r
+
+[128] f701aa0c05
+Nisso ele é razoável.\nFoi assim que julguei.
+
+[129] 04e4cf4904
+Nisso ele é muito bom.\nFoi assim que julguei.
+
+[130] 814abf22ec
+Nisso ele é fantástico.\nFoi assim que julguei.
+
+[131] 92f6c11ce1
+Nisso ele não poderia ser melhor.\nFoi assim que julguei.
+
+[132] 3a479e72e9
+Os Pokémon que participaram vão\nreceber uma Fita!

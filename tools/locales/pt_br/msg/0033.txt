@@ -1,0 +1,245 @@
+# Castelo de Batalha: tela OPONENTE (informações). CP = Pontos do Castelo (pt.).
+#! nomes dialogo tela=212
+
+[0] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[1] 8307985be1
+{STRVAR_1 3, 0, 0}
+
+[2] 8f3ea33e44
+{STRVAR_1 53, 0, 0} pt.
+
+[3] 8f3ea33e44
+{STRVAR_1 53, 0, 0} pt.
+
+[4] 4f6ec14502
+Qual Pokémon você quer\nconferir?
+
+[5] f45c3b7aa5
+{ALN_CENTER}SAIR
+
+[7] 21853f7f15
+{STRVAR_1 3, 0, 0} escolheu sair.
+
+[8] d37267cb29
+VER
+
+[9] f481cc60f1
+NÍVEL
+
+[10] 1450844d24
+RESUMO
+
+[11] 1507c40f04
+SAIR
+
+[12] 464ef77ca1
+Descubra qual é o Pokémon.
+
+[13] 3efcfdc29f
+Mude o nível de um Pokémon.
+
+[14] 3fc38f66bb
+Veja os atributos de um Pokémon.
+
+[15] 9a1ad477f4
+Volte às opções anteriores.
+
+[16] 53c9036624
+Quer saber qual é este Pokémon?\nIsso vai custar {STRVAR_1 51, 0, 0} pt.
+
+[20] 7d81ebf709
+Este Pokémon é:\n{STRVAR_1 0, 0, 0}
+
+[21] 62d7172133
+Você pode mudar o nível deste Pokémon.\nO que quer fazer?
+
+[22] d1ae15f9b1
+NÍVEL +5
+
+[23] 76d6c61fa1
+NÍVEL -5
+
+[24] 1507c40f04
+SAIR
+
+[25] bbb7a3f4ba
+Isso vai custar {STRVAR_1 51, 0, 0} pt.\nAceita?
+
+[28] 4ddfe8648f
+Faltam Pontos do Castelo…
+
+[29] 4041a4e39a
+O nível deste Pokémon não pode\nsubir mais.
+
+[30] 33ed03a9f2
+O nível deste Pokémon não pode\nbaixar mais.
+
+[31] 570784dde2
+O nível do Pokémon\nsubiu em cinco.
+
+[32] 482179ab39
+O nível do Pokémon\nbaixou em cinco.
+
+[33] 1450844d24
+RESUMO
+
+[34] 0790bd2602
+GOLPES
+
+[35] 40c80efdfa
+SUBIR
+
+[36] 1507c40f04
+SAIR
+
+[37] b6c931fd51
+Veja os atributos do Pokémon.
+
+[38] 64878e16aa
+Veja a lista de golpes do Pokémon.
+
+[39] 1aeeb7d638
+Subindo de categoria, você poderá usar\npontos para ver os golpes.
+
+[40] 60fc63d100
+A sua categoria já é a mais alta.
+
+[41] 9a1ad477f4
+Volte às opções anteriores.
+
+[42] ca629741da
+A sua categoria de informação é baixa\ndemais para ver a lista de golpes.
+
+[43] 1560caedc0
+Você pode ver os atributos do Pokémon.\nIsso vai custar {STRVAR_1 51, 0, 0} pt. Aceita?
+
+[46] 4ddfe8648f
+Faltam Pontos do Castelo…
+
+[47] 100dd249c5
+Você comprou o resumo\ndos atributos do Pokémon.
+
+[48] ecdda59aea
+Item
+
+[49] 121273a80a
+{STRVAR_1 8, 0, 0}
+
+[50] bddc7adb12
+Natur.
+
+[51] da178231e8
+{STRVAR_1 7, 0, 0}
+
+[52] 4680d6e66c
+Habil.
+
+[53] 415f4dcd74
+{STRVAR_1 5, 0, 0}
+
+[54] 1b81f28b5a
+Ataque
+
+[55] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[56] 3c284a10d0
+Defesa
+
+[57] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[58] 78b334d14e
+At. Esp.
+
+[59] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[60] 3deef1bb74
+D. Esp.
+
+[61] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[62] 2d2cb022bc
+Veloc.
+
+[63] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[64] f13f621d14
+♂
+
+[65] d5d53907dd
+♀
+
+[66] 99f42451a1
+Nv.
+
+[67] 5200bdfc01
+PS
+
+[68] 42099b4af0
+/
+
+[69] b14a41eeb9
+{STRVAR_1 1, 0, 0}
+
+[72] 90e932a1b1
+{STRVAR_1 52, 0, 0}
+
+[73] 5bab61eb53
+?
+
+[74] 16c8f8ac7b
+??
+
+[75] 8b71973e83
+?????
+
+[76] f105713c54 dialogo=0
+Suba a categoria de\ninformação para usar\npontos e ver os golpes\ndo oponente.
+
+[77] 7d29c034bc
+??/??
+
+[78] d51d09f29e
+{STRVAR_1 52, 0, 0}/{STRVAR_1 52, 1, 0}
+
+[79] b9eb23dbd1
+Você pode ver os golpes do Pokémon.\nIsso vai custar {STRVAR_1 51, 0, 0} pt. Aceita?
+
+[82] 4ddfe8648f
+Faltam Pontos do Castelo…
+
+[83] a53c760ed1
+Você comprou a lista de golpes\ndo Pokémon.
+
+[84] 4ca31effe7
+{STRVAR_1 6, 0, 0}
+
+[85] 1048700240
+{STRVAR_1 6, 1, 0}
+
+[86] 2757dffb84
+{STRVAR_1 6, 2, 0}
+
+[87] 4d0457e1fe
+{STRVAR_1 6, 3, 0}
+
+[88] 80cb6281be
+{COLOR 2}{STRVAR_1 51, 4, 0}{COLOR 0}/{COLOR 2}{STRVAR_1 51, 5, 0}{COLOR 0}
+
+[89] dfb90ea39a
+{STRVAR_1 51, 0, 0}
+
+[90] e6a9fc0432
+--
+
+[91] 66f6fadb5d
+Quer subir de categoria\npor {STRVAR_1 52, 0, 0} pt.?
+
+[95] 3b64d79d1d
+{STRVAR_1 3, 5, 0} já pode comprar\na lista de golpes do oponente.

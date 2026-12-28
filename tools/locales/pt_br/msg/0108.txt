@@ -1,0 +1,302 @@
+# Palco de Batalha: recepção e visitantes.
+#! nomes dialogo tela=88
+
+[0] aacb68a9d5
+Boas-vindas ao Palco de Batalha!\rEu cuido dos desafios de Batalha\nIndividual e em Dupla.\rLembre-se de que estes desafios são\npara um só Treinador.\r
+
+[1] e823c7ceab
+Qual desafio você quer encarar?{YESNO 0}
+
+[2] db23dbf379
+No Palco de Batalha, você encara\ndesafios de Batalha Individual ou em\fDupla por conta própria.\rNa Batalha Individual, você entra com\num Pokémon de Nv. 30 ou mais.\rNa Batalha em Dupla, você entra com\ndois Pokémon da mesma espécie, cada um\fde Nv. 30 ou mais.\rOs recordes de vitórias seguidas\nsão guardados para cada espécie\fde Pokémon.\rAssim, qualquer espécie de Pokémon\npode sonhar em ser a número um.\rAo entrar no Palco, você escolhe o\ntipo e a Categoria do Pokémon que\fquer enfrentar.\rSe vencer dez batalhas seguidas, você\nganha Pontos de Batalha (PB).\rSe quiser interromper o desafio, salve\no jogo.\rSe não salvar, o seu desafio\nserá desclassificado.\rPor favor, não se esqueça disso!\r
+
+[3] c8da1d0225
+Boas-vindas ao Palco de Batalha!\rEu cuido do desafio de Batalha Múltipla.\rLembre-se de que este desafio precisa\nde dois Treinadores.\r
+
+[4] 151cb0db3f
+Quer encarar o desafio de Batalha\nMúltipla do Palco de Batalha?{YESNO 0}
+
+[5] ace3b7c647
+Você pode formar dupla com um amigo\nou amiga em uma Batalha Múltipla com\fPokémon da mesma espécie, cada um de\fNv. 30 ou mais.\rAo entrar no Palco, vocês escolhem\no tipo e a Categoria do Pokémon que\fquerem enfrentar.\rSe vencerem dez batalhas seguidas,\nvocês ganham Pontos de Batalha (PB).\rAtenção: o desafio de Batalha Múltipla\ndo Palco não pode ser interrompido.\r
+
+[6] 98c2bb7c54
+Esperamos ver você de novo!
+
+[7] a2ed6985d8
+Que nível de desafio você prefere?\nNível 50 ou Nível Livre?
+
+[8] c59ee830c5
+Você precisa salvar o jogo antes de\nentrar. Pode ser?{YESNO 0}
+
+[9] 29aec7eb1f
+Por aqui, por favor!
+
+[10] f4cc2373fe
+Esperamos a sua próxima visita.\r
+
+[11] b23117cc0e
+Sentimos a sua falta!\rVocê precisa salvar o jogo antes de\ncontinuar o desafio. Espere, por favor.
+
+[12] 856e5cce0d
+Com licença!\rDa última vez, você saiu do desafio\nsem salvar.\rPor causa disso, o seu desafio\nfoi desclassificado!\r
+
+[13] 727f21c44d
+Parabéns!\rEm homenagem à sua vitória, oferecemos\nesta estampa comemorativa!\r
+
+[14] b22da592fd
+A Estampa Dourada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[15] c17e9651fc
+A Estampa Prateada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[16] a851771634
+INDIVIDUAL
+
+[17] 6e4774eec6
+EM DUPLA
+
+[18] 4c050193ee
+DESAFIAR
+
+[19] 9c9cf99982
+SABER MAIS
+
+[20] 1507c40f04
+CANCELAR
+
+[21] dd37a17fcf
+NÍVEL 50
+
+[22] 32c7557ca3
+NÍVEL LIVRE
+
+[23] 1507c40f04
+CANCELAR
+
+[24] 10e1961e22
+Quer criar Pokémon fortes, mas não faz\nideia de quais escolher…?\rPara os Treinadores que se sentem\nassim, a Fábrica de Batalha é um lugar\fque vale mesmo a visita!
+
+[25] f6b569c753
+Você tem toda a razão.\rDizem que a vida é uma série sem fim de\nchances de aprender.\rEste é o melhor lugar para aprender\nsobre batalhas Pokémon e sobre\foutros Treinadores…
+
+[26] 9bed4d5431
+Eeeee… pou! Eeeeeeee… pou!\rAinda não tenho Pokémon, então estou\ntreinando o arremesso de Poké Bolas!
+
+[27] e5d08d2bf8
+Vovó, ô, vovó!\nVim trocar Acessórios! Tenho uma coisa\fsó para a minha vovozinha!
+
+[28] 27521c445d
+Oh, obrigada, meu bem…\rVocê é uma graça, tão forte e gentil…\nQue sorte a minha ter uma neta\fcomo você.
+
+[29] 10abe88ac9
+Aquela menininha ali com a avó…\rFiquei sabendo que ela é incrivelmente\nforte…\rÀs vezes, as aparências enganam.\n
+
+[30] 13461197bf
+Um dos Treinadores deve escolher\n“LIDERAR O GRUPO”.\rO outro deve escolher “ENTRAR\nNO GRUPO”.{YESNO 0}
+
+[31] 96e969f8d8
+Precisamos iniciar a comunicação sem\nfio do DS.{YESNO 0}
+
+[32] a6f9686baf
+Você precisa salvar o jogo antes de\nentrar. Espere, por favor.
+
+[33] bc800df22e
+Escolha os Pokémon que vão participar.\r
+
+[34] 4d762db5c5
+Existe uma sequência de vitórias em\nandamento de {STRVAR_1 0, 0, 0}.\rQuer apagar esse recorde e começar\num novo desafio com {STRVAR_1 0, 1, 0}?{YESNO 0}
+
+[35] 96da522438
+Com licença!\rVocê não tem nenhum Pokémon de Nv. 30\nou mais que possa participar!\r
+
+[36] 2c4d2a397f
+Com licença!\rPara a Batalha em Dupla, você precisa\nde dois Pokémon da mesma espécie, cada\fum de Nv. 30 ou mais.\r
+
+[37] d3c9f97d61
+Além disso, Ovos não podem participar.\r
+
+[38] 2f4fb9223e
+Ovos e {STRVAR_1 0, 1, 0} não\npodem participar.\r
+
+[39] 5cf4698824
+Ovos, {STRVAR_1 0, 1, 0} e {STRVAR_1 0, 2, 0} não\npodem participar.\r
+
+[40] 93c57690f0
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0} e\n{STRVAR_1 0, 3, 0} não podem participar.\r
+
+[41] fb92863d5c
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0} e {STRVAR_1 0, 4, 0} não\fpodem participar.\r
+
+[42] 37f41e19e6
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0} e {STRVAR_1 0, 5, 0}\fnão podem participar.\r
+
+[43] 9c946b0fe8
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0} e\f{STRVAR_1 0, 6, 0} não podem participar.\r
+
+[44] 52c98708d6
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0} e {STRVAR_1 0, 7, 0} não\fpodem participar.\r
+
+[45] 7a51238669
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0} e {STRVAR_1 0, 8, 0}\fnão podem participar.\r
+
+[46] f385553fc0
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0} e\f{STRVAR_1 0, 9, 0} não podem participar.\r
+
+[47] ad970384cf
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0} e {STRVAR_1 0, 10, 0} não\fpodem participar.\r
+
+[48] d008b6a02b
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0} e {STRVAR_1 0, 11, 0}\fnão podem participar.\r
+
+[49] c7bf103557
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0} e\f{STRVAR_1 0, 12, 0} não podem participar.\r
+
+[50] aeae006d8e
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0} e {STRVAR_1 0, 13, 0} não\fpodem participar.\r
+
+[51] 9e22cb1337
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0} e {STRVAR_1 0, 14, 0}\fnão podem participar.\r
+
+[52] 029ce4b181
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0} e\f{STRVAR_1 0, 15, 0} não podem participar.\r
+
+[53] 8a97cd6a7c
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0} e {STRVAR_1 0, 16, 0} não\fpodem participar.\r
+
+[54] d42d542129
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0} e {STRVAR_1 0, 17, 0}\fnão podem participar.\r
+
+[55] 7148c6c71d
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0}, {STRVAR_1 0, 17, 0} e\f{STRVAR_1 0, 18, 0} não podem participar.\r
+
+[56] fcd5d68822
+Venha falar comigo quando tudo\nestiver pronto.\r
+
+[57] 214397fab1
+No desafio de Batalha Múltipla do Palco,\nos dois precisam entrar com a mesma\fespécie de Pokémon.\rCombinem entre si e escolham a\nmesma espécie.\r
+
+[58] e9166b5b8a
+DESAFIAR
+
+[59] 28f27a4634
+Você come o seu prato preferido\nprimeiro ou deixa para depois?\rNo Palco de Batalha, é melhor começar\npelos tipos de que o seu Pokémon não\fgosta. Por quê?\rPorque o nível dos oponentes sobe\nconforme você avança!
+
+[60] 8fe459a5b1
+Que palco suntuoso!\rAs sequências de vitórias são\nguardadas por espécie. Todo Pokémon\fpode subir lá.\rNão é maravilhoso poder chegar ao topo\ncom qualquer Pokémon?
+
+[61] b3f344e2a3
+Slow…\rO meu SLOWBRO é uma gracinha, mas já\nenfrentou até o Cérebro daqui.\rO Cérebro enfrenta o seu Pokémon no\nmesmo nível, para ser justo.
+
+[62] e11305e043
+SLOWBRO: …Slow?
+
+[63] d710712448
+Olha a dica!\rExperimente o Palco de Batalha não só\ncom o seu Pokémon preferido,\rmas com várias espécies, se quiser\naumentar também o seu recorde geral.
+
+[64] 9daed8f78b
+No Palco de Batalha, se for a mesma\nespécie, você pode entrar com outro\fPokémon e o recorde continua.\rVale a pena ter mais de um, cada qual\ncom golpes de tipos diferentes.
+
+[65] 931c057519
+Sabe que HOPPIP tem dois tipos, Planta\ne Voador?\rEntão ele pode aparecer como tipo\nPlanta e como tipo Voador.\rEu?\rPode me considerar… do tipo “Alegre” e\ndo tipo “Beleza”, eu acho.
+
+[66] 5193073492
+Um conselho…\rNo Palco de Batalha, o nível dos\nPokémon oponentes é igual ao do seu.\rAssim, você pode escolher qualquer\nPokémon sem se preocupar com o nível.
+
+[67] a22b305b9a
+O Palco de Batalha guarda os recordes\nde vitórias seguidas. Legal, né?\r…Espere aí!\rEu e a minha amizade podemos começar\nnas mesmas condições e ver quem vai\fmais longe. Fica ainda mais divertido!
+
+[68] 915238fedb
+Eu acompanho a soma das suas maiores\nsequências de vitórias em Batalhas\fIndividuais no Palco de Batalha.\rExplicando melhor: eu somo só a maior\nsequência de cada espécie de Pokémon.
+
+[69] c6884836df
+Quando a soma das suas sequências de\nvitórias chega a certos números, você\fganha PB como recompensa.\r{STRVAR_1 3, 0, 0}, a soma atual das suas\nsequências é de {STRVAR_1 55, 1, 0}.\r
+
+[70] 879fef7d0d
+A soma das suas sequências de vitórias\nchegou a {STRVAR_1 55, 2, 0}. Aqui está a sua\frecompensa em PB.\r
+
+[71] 399ea10b70
+Quando a soma das suas sequências de\nvitórias chegar a {STRVAR_1 55, 3, 0}, você vai\fganhar PB.
+
+[72] d6b9c662e2
+{STRVAR_1 3, 0, 0} recebeu {STRVAR_1 53, 4, 0} PB!
+
+[73] 6b98f5d7eb
+{STRVAR_1 3, 0, 0}, a soma das suas sequências\nde vitórias é de {STRVAR_1 55, 1, 0}.\r
+
+[74] cc9e8a8683
+{STRVAR_1 3, 0, 0}, a soma das suas sequências\nde vitórias é de {STRVAR_1 55, 1, 0}.\r…Minha nossa! É um recorde fantástico!
+
+[75] 7f673938d8
+Winston: O Palco de Batalha anda meio\nsem graça.\rNão aparece ninguém deslumbrante,\ncapaz de eletrizar a plateia.\rAlguém que derrote o Cérebro… Será que\nnão tem ninguém assim por aí?
+
+[76] 099f13a70c
+Winston: Deixa eu adivinhar. Você está\npegando gosto pelo Palco de Batalha? É\fviciante, né?\rQuanto mais você vence, mais espécies\nde Pokémon aparecem.
+
+[77] 09ce2f0579
+Winston: …\n…Ah, foi mal, fiquei encarando!\rVi você no palco da última vez. Você tem\njeito de estrela.\rAcho que vou ficar de olho em você. Tem\ncarisma de verdade aí.
+
+[78] 501230f0ef
+Winston: Eu assisto toda vez que você\nsobe ao palco.\rÉ divertido ver você, sério mesmo.\rAgora vivo esperando para ver você e o\nseu Pokémon juntos no palco.
+
+[79] 6be0ac50ed
+Winston: E aí! O que você vai fazer\ndesta vez?\rCom qual Pokémon você vai tentar o\npróximo recorde?\rQuando penso nisso, fico tão agitado\nque não durmo à noite.\rÉ por isso que ando acordando tarde!
+
+[80] 70ab73aa46
+Winston: Demais! Demais mesmo! Você vai\nmuito além de demais!\rMostrar tanto amor por tantos\nPokémon… Não é nada fácil, vou\fte contar!
+
+[81] 009e6cc685
+Winston: Nunca vi Pokémon batalharem\ncom tanto gosto quanto os seus.\rNunca conheci um Treinador assim.\rSabe, eu falo bem de você para todo\nmundo que quiser ouvir.\rEu já dizia que você ia ser uma estrela\nantes do seu primeiro recorde!
+
+[82] 55faa520d0
+Winston: Vai, {STRVAR_1 3, 0, 0}, vai!\nVai, {STRVAR_1 3, 0, 0}, vai!\rEstou inventando uns passos de dança e\nuns gritos de torcida para apoiar você.\rSe quiser ver, continue batendo\nrecordes!
+
+[83] 6f30b4cb27
+Winston: Você é um fenômeno. Todas as\nbatalhas que você travou no palco…\fTodos aqueles momentos de glória…\rA sua estrela brilha tão forte! Mal\nconsigo abrir os olhos perto de você!
+
+[84] 27589bbf49
+Winston: O amor pelos Pokémon que\nvocê mostrou no Palco de Batalha é\finfinitamente grande e profundo…\rPode contar comigo, Winston, como fã\npara a vida toda.\rAssim como você ama os Pokémon, eu amo\nvocê, superestrela Pokémon!
+
+[85] 187482d6f4
+Serena: É sobre o Palco de Batalha… Ele\nnão tem me empolgado.\rNão aparece ninguém magnífico, capaz de\nme deslumbrar.\rAlguém que me conquiste como fã… Será\nque não tem ninguém assim por aí?
+
+[86] 6cfd9ece21
+Serena: Hã… Com licença?\rSe não se importar com a pergunta,\nvocê está pegando gosto pelo Palco\fde Batalha?\rÉ divertido e envolvente, não é?\nVocê sabia?\rQuanto mais você vence, mais espécies\nde Pokémon aparecem.
+
+[87] 71e4ac7db3
+Serena: Hã… Com licença?\rEu vi você no palco. Senti um arrepio\npelo corpo todo.\rHã… Você se importa se eu torcer por\nvocê de agora em diante?\fPor favor, posso?
+
+[88] 60886e22ae
+Serena: Hã… Com licença?\rEu torço por você o melhor que posso.\rNão posso subir ao palco com você, mas\nquero apoiar você e o seu Pokémon por\fse esforçarem tanto.
+
+[89] 98c4761ffb
+Serena: Hã… Com licença?\rPode me contar com qual Pokémon você\nvai tentar o próximo recorde?\rQuando começo a pensar nisso, fico com\num nó na garganta.\rE, quando fico assim, não consigo\ndormir direito.
+
+[90] bd8136b812
+Serena: Hã… Com licença?\rFantástico! Fantástico! Ver você é\nfabulosamente fantástico!\rMostrar tanto amor por tantos\nPokémon…\fDeve exigir um esforço extraordinário.
+
+[91] e6242ed359
+Serena: Nunca vi Pokémon batalharem\ncom tanto gosto quanto os seus.\rNenhum outro Treinador fez isso\naté hoje.\rEu… Eu falo bem de você para todas\nas minhas amigas. Espero que não\fse importe.\rDigo que queria treinar Pokémon tão bem\nquanto você!
+
+[92] 42cefa08ca
+Serena: Viva, viva, {STRVAR_1 3, 0, 0}!\nVai, Pokémon, vai!\r…Ah! Hã… Com licença.\rEu estava ensaiando gritos de torcida e\numa dança para você.\rM-mas desculpe por ser tão boba e\navoada e…
+
+[93] 45d4076e31
+Serena: Você me inspira tanto.\rToda a glória que você conquistou\nbatalhando tantas vezes naquele\fpalco brilhante…\rSó de ver você, fico feliz por dentro. ♫
+
+[94] 4f1de06848
+Serena: O amor pelos Pokémon que\nvocê mostrou no Palco de Batalha é\finfinitamente grande e profundo…\rÉ incrível, mas você ama todas as\nespécies de Pokémon que existem.\rEu amo você por essa dedicação\ntão incrível!
+
+[95] 26af838f33
+Lyra: Oi, {STRVAR_1 3, 0, 0}. Adoro ver você\nbatalhar aqui.\rÉ que… você se diverte vencendo\nou perdendo!
+
+[96] f6182c1848
+Ethan: O Palco de Batalha é ótimo para\nfãs de Pokémon como eu!\rDá para ver tantos Pokémon que eu\nnunca tinha visto.\rÉ muito legal!
+
+[97] 17125e415e
+Mamãe: {STRVAR_1 3, 0, 0}!\rNão resisti e vim ver como você está!\rTodo mundo se esforça muito, mas tenho\nque dizer que você é quem parece mais\ffeliz aqui!\rAh, {STRVAR_1 3, 0, 0}, é mesmo!\rNa volta para casa, vou passar na\nLoja de Departamentos de Goldenrod e\fcomprar umas coisas úteis para você!
+
+[98] 5cae3c31d6
+Professor Oak: Você não para de\nme surpreender.\rQue grande Treinador você se tornou!\rNão bastasse ter capturado Pokémon em\num número inacreditável.\rSó isso já seria fantástico. Mas você\ntambém criou laços e batalhou com eles.\rTenho muito orgulho de conhecer você!
+
+[99] 6943e92657
+Whitney: Eu adoro eventos vistosos\ncomo o Palco de Batalha.\rNão estou dizendo que quero chamar\na atenção…\rÉ que eu amo ver Pokémon fofos\nrecebendo muita atenção!

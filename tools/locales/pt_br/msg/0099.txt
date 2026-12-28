@@ -1,0 +1,56 @@
+# Torre de Batalha: Salão de Batalha (parceiros).
+#! nomes dialogo
+
+[0] 02bba4e0d4
+Escolha a sua parceria entre os\nTreinadores reunidos aqui.\r
+
+[1] 4111062429
+{STRVAR_1 3, 0, 0}, você ainda não formou\numa dupla.\rQuer parar de procurar e voltar\npara a recepção?{YESNO 0}
+
+[2] 13bcb14c1b
+Agradecemos a sua escolha.\rAgora vou levar vocês à Sala de\nBatalha Múltipla.\r
+
+[3] ab0f19cb48
+Riley: Os parceiros que tenho agora?\rBem, com {STRVAR_1 6, 1, 0} em ação,\n{STRVAR_1 0, 0, 0} é terrível.\rE tenho {STRVAR_1 0, 2, 0}, que nunca falha\ncom {STRVAR_1 6, 3, 0}, pode confiar.\rQuer formar dupla comigo?{YESNO 0}
+
+[4] e0c449ab10
+Riley: …Ah, é mesmo? Que pena.
+
+[5] b758acea64
+Riley: Ahaha, obrigado. Vou esperar\npor você.\r
+
+[6] 3e71ece562
+Cheryl: Tenho {STRVAR_1 0, 0, 0}, que é ótimo\ncom {STRVAR_1 6, 1, 0},\re {STRVAR_1 0, 2, 0}, que gosta de exibir\n{STRVAR_1 6, 3, 0} por aí.\rQuer formar dupla comigo?{YESNO 0}
+
+[7] aed4c20644
+Cheryl: Ah… Que pena…
+
+[8] 82bb352103
+Cheryl: Então eu vou na frente.\r
+
+[9] accf3f990b
+Buck: E aí, quer formar dupla? Deixa eu\ncontar o que eu tenho.\r{STRVAR_1 0, 0, 0} é de primeira com\n{STRVAR_1 6, 1, 0}, pode crer.\rE {STRVAR_1 0, 2, 0} é o melhor que existe\npara usar {STRVAR_1 6, 3, 0}, sem dúvida!\rVocê quer ir comigo, não quer?{YESNO 0}
+
+[10] c79472bc34
+Buck: Hein? Como é? Que frieza a sua!
+
+[11] 725548d56d
+Buck: Hehehe! Boa escolha! Comigo por\nperto, não tem problema!\r
+
+[12] 49ef9d7dea
+Marley: …{STRVAR_1 0, 0, 0} usa {STRVAR_1 6, 1, 0}\nbem…\rE {STRVAR_1 0, 2, 0} gosta de\nusar {STRVAR_1 6, 3, 0}…\r…O que você quer? É para eu ir\ncom você?{YESNO 0}
+
+[13] d468f865eb
+Marley: …Tanto faz…
+
+[14] 8a8e1e054c
+Marley: …Vou na frente…\r
+
+[15] 005c7f9e6e
+Mira: Oi, oi! Estou com {STRVAR_1 0, 0, 0}!\nÉ muito bom com {STRVAR_1 6, 1, 0}!\rO outro é {STRVAR_1 0, 2, 0}.\nO golpe {STRVAR_1 6, 3, 0} dele é incrível!\rQuer ir comigo?{YESNO 0}
+
+[16] 6f0b8bf4db
+Mira: Ah, tudo bem. Fica para a próxima!
+
+[17] a8da1d4a0f
+Mira: Oba! Vou esperar por você!\n{STRVAR_1 3, 0, 0}, não demore!\r

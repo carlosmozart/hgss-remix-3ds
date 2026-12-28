@@ -1,0 +1,29 @@
+# Palco de Batalha: durante o desafio.
+#! nomes dialogo tela=76
+[0] Espere um momento, por favor.
+[2] {V0, 0, 0} vai recuperar todas as forças.
+[3] A batalha de número {V53, 0, 0} é a próxima! Tudo pronto?
+[4] Quer salvar a última batalha como o seu Vídeo de Batalha?
+[5] A batalha de {P} foi salva como Vídeo de Batalha.
+[6] Houve um erro. Não foi possível salvar o Vídeo de Batalha.
+[7] Quer apagar o seu Vídeo de Batalha atual e salvar a última batalha?
+[8,17] ~Salvando...//Não desligue o console.
+[9] Quer salvar e fazer uma pausa no jogo?
+[10] Quer desistir deste desafio do Palco de Batalha?
+[11] {P} está escolhendo. Espere, por favor.
+[13] {P} preferiu desistir.
+[14] Você venceu a décima batalha do Palco de Batalha! Parabéns!|Pela sua incrível sequência de vitórias, você e {V0, 0, 0} ganham Pontos de Batalha!
+[15] {P} recebeu {V51, 1, 0} PB!
+[19] ~CONTINUAR
+[20] ~GRAVAR
+[21] ~DESCANSAR
+[22] ~DESISTIR
+[23] Escolha o tipo do Pokémon que você vai enfrentar.
+[24] Vai enfrentar o Pokémon do tipo {V15, 0, 0}, de Categoria {V51, 1, 0}?
+[31] Vai enfrentar a Dama do Palco?
+[32] Com licença! Só um momento, por favor.|Diante da sua notável sequência de vitórias, o nosso Cérebro da Fronteira exige uma batalha com você.|Na verdade, não há escolha. Você precisa enfrentar a nossa Dama do Palco!
+[33] Argenta: O meu Palco de Batalha recebe Treinadores que desafiam com o seu único Pokémon preferido.|Imagino que tenha havido momentos tensos até aqui com o seu escolhido.|Mas entenda que ninguém brilha mais do que quem supera um desafio.|Eu sou Argenta, o seu último e mais assustador desafio.|Duvido que você o supere.
+[34] Argenta: Ora! Minha nossa, o seu Pokémon... Ele tem um brilho de estrela inacreditável.|Mesmo dentro da Poké Bola, dá para sentir todo o carisma dele.|Mas eu sou a Dama do Palco. Quem julga isso sou eu.|Preciso enfrentá-lo e ver se esse brilho é verdadeiro.|É por isso que temos que batalhar agora.
+[35] Argenta: Quem treina bem não impõe o seu Pokémon preferido a ninguém.|Fica com o seu favorito, sem drama nem alarde.|Ao menos, é assim que eu vejo.|E, pelo que vejo, você treina muitíssimo bem!|Não deixe de voltar ao Palco de Batalha com um Pokémon favorito.|Até lá, tchauzinho!
+[36] Argenta: Nunca se esqueça de que existe um lugar onde todos podem brilhar.|Isso vale para todo e qualquer Pokémon também.|Espalhe essa mensagem com as suas palavras. Todo mundo deveria ouvi-la.|E agora, depois de perder, esta dama não tem mais nada a dizer, a não ser...|Tchauzinho!
+[37] Escolha que tipo de Pokémon você quer enfrentar.

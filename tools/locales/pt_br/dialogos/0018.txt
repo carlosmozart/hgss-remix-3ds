@@ -1,0 +1,29 @@
+# Desafio em dupla com amigo: as cinco instalações da Fronteira.
+#! nomes dialogo tela=104
+[0] Qual instalação você quer desafiar?
+[1,25] {P} saiu do grupo.
+[2] Escolha os Pokémon que vão participar.
+[3] Você escolheu uma instalação ou um nível diferente do escolhido pelo seu amigo ou amiga. Escolha de novo.
+[4] Espere um momento.
+[5] A sua sequência de vitórias não é igual à do seu amigo ou amiga.|O desafio vai começar do zero.
+[6,9] Vocês dois escolheram {V0, 0, 0}.|Combinem entre si e escolham Pokémon diferentes.
+[7,10] Vocês dois escolheram {V0, 0, 0} e {V0, 1, 0}.|Combinem entre si e escolham Pokémon diferentes.
+[11] Vocês dois precisam escolher a mesma espécie de Pokémon para batalhar.
+[14] Qual desafio você prefere: limite de Nível 50 ou Nível Livre?
+[15] Já existe uma sequência de vitórias em andamento de {V0, 0, 0}.|Quer apagar esse registro e começar um novo desafio com {V0, 1, 0}?
+[16] ~SIM
+[17] ~NÃO
+[18] Faça a sua escolha de novo.
+[19] ~Salvando...//Não desligue o console.
+[20] Boa sorte!
+[21] Quer jogar de novo com {P}?
+[24] Esperando a escolha da outra pessoa. Só um momento.
+[26] ~TORRE DE BATALHA
+[27] ~FÁBRICA DE BATALHA
+[28] ~CASTELO DE BATALHA
+[29] ~PALCO DE BATALHA
+[30] ~ARCADE DE BATALHA
+[31] ~CANCELAR
+[32] ~NÍVEL 50
+[33] ~NÍVEL LIVRE
+[34] Vocês dois escolheram desafios diferentes.|Desliguem o console, escolham outros Pokémon e entrem de novo!

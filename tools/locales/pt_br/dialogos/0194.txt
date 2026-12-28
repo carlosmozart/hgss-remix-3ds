@@ -1,0 +1,21 @@
+# Fábrica de Batalha: tela de aluguel e de troca.
+#! nomes dialogo tela=156
+[0] ~Escolha o Pokémon//número {V50, 0, 0}.
+[1] ~Confirma os {V50, 0, 0}//Pokémon escolhidos?
+[2,15] ~Espere um momento.
+[5,20] ~RESUMO
+[6] ~ALUGAR
+[7,19,24] ~VOLTAR
+[8] ~TIRAR
+[9] ~Escolha o Pokémon//que vai dar.
+[10] ~Cancelar a troca de//Pokémon?
+[13] ~Escolha o Pokémon//que quer receber.
+[14] ~Aceita este Pokémon?
+[21] ~TROCAR
+[22] ~FECHAR
+[23] ~SAIR
+[25] ~ACEITAR
+[26] ~♂
+[27] ~♀
+[28] ~{V0, 0, 0}
+[16] {V3, 0, 0} deu {V0, 1, 0} e recebeu {V0, 2, 0}.

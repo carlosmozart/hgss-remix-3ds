@@ -1,0 +1,58 @@
+# Recordes da Fronteira de Batalha.
+#! nomes tela=100
+[0] ~Qual recorde você quer ver?
+[1] ~INDIV.
+[2] ~DUPLA
+[3] ~MÚLT.
+[4] ~SAIR
+[19] {V0, 0, 0}
+[21] ~Torre de Batalha
+[22] ~Fábrica de Batalha
+[23] ~Castelo de Batalha
+[24] ~Palco de Batalha
+[25] ~Arcade de Batalha
+[26] ~Rec. Individual
+[27] ~Rec. em Dupla
+[28] ~Rec. Múltiplo
+[29] ~ANT.
+[30] ~ATUAL
+[39] ~VOLTAR
+[42] ~Ver recordes//Escolha um Pokémon.
+[43] ~RECORDE
+[44] ~Com Treinador
+[45] ~Com amigos
+[46] ~Nível 50
+[47] ~Nível Livre
+[48] ~Aluguel/Troca
+[49] ~Pts. do Castelo
+[50,54] ~Vitórias: {V53, 0, 0}
+[51] ~Rec. de {V0, 0, 0}
+[53] ~{V53, 0, 0} pt.
+[55] ~Jogos vencidos: {V53, 0, 0}
+[41] ~/
+[56] ~A
+[57] ~B
+[58] ~C
+[59] ~D
+[60] ~E
+[61] ~F
+[62] ~G
+[63] ~H
+[64] ~I
+[65] ~J
+[66] ~K
+[67] ~L
+[68] ~M
+[69] ~N
+[70] ~O
+[71] ~P
+[72] ~Q
+[73] ~R
+[74] ~S
+[75] ~T
+[76] ~U
+[77] ~V
+[78] ~W
+[79] ~X
+[80] ~Y
+[81] ~Z

@@ -1,0 +1,5 @@
+# Acesso da Fronteira: Centro Pokémon.
+#! nomes dialogo
+[0] O quimono de caratê é o uniforme dos lutadores!|Não há nada melhor para vestir na Fronteira de Batalha!
+[1] Há quem estranhe ver uma menina pequena como eu sozinha na Fronteira de Batalha.|Não sou eu mesma quem batalha, né?
+[2] O meu passatempo da vida toda é batalhar com Pokémon.|Uma batalha depois do café, outra depois do almoço, e, depois do jantar... tomo um banho e vou dormir.

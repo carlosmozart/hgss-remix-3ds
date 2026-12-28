@@ -1,0 +1,4 @@
+# Acesso da Fronteira: Poké Mart.
+#! nomes dialogo
+[0] Alguns Treinadores contam só com o potencial do Pokémon. Mas você pode usar itens e remédios para melhorar as capacidades dele.
+[1] Escalar montanhas e criar Pokémon são coisas parecidas.|Nos dois, tudo se resume ao potencial!|Eu não dependo de itens nem de remédios, e sim de potencial e treino para batalhar!

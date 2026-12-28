@@ -1,0 +1,116 @@
+# Fronteira de Batalha: lado de fora e Central de Trocas.
+#! nomes dialogo tela=76
+
+[0] b2d8518f7d
+A Torre de Batalha… É tão alta!\nQuantas vezes ela tem a minha altura?
+
+[1] 627e6bb9de
+Em todos os lugares da Fronteira\nde Batalha dá para formar dupla com\falguém! Não é demais? Quem me dera ter\fcom quem formar dupla…
+
+[2] 797eb6826a
+Eu sou a superestrela de Johto!\rVim até a Fronteira de Batalha para\ndivulgar a minha música nova!\rMas…\rAqui parece que todo mundo\né PokéManíaco!
+
+[3] 60dc86f35f
+Depois que conheci a Fronteira de\nBatalha, a pesca não me acalma mais.\fQuando vou pescar, acabo parando cedo\fe vindo para cá.
+
+[4] 4c64bf3b9e
+Das cinco instalações daqui, a de que\nmais gosto é o Castelo de Batalha,\fporque lá a gente vê Lady Caitlin!
+
+[5] 32d4f86a72
+O que mais me alegra em ser Treinador?\rÉ que os Pokémon sempre vão me trazer\nmuitos amigos!
+
+[6] f388022560
+Assim como as pessoas aprendem com o\nque vivem, os Pokémon aprendem coisas\fdiferentes nas batalhas.\rPor trás de cada experiência há uma\nhistória. Não é mesmo, querido?
+
+[7] c217511652
+Toda experiência rende uma história.\nNão estou errado, estou, querida?
+
+[8] e886c481f5
+Vim à Fronteira de Batalha para arrumar\num emprego!\rGraças ao meu último trabalho,\nsei cozinhar, limpar e lavar roupa\fmuito bem!
+
+[9] acc25939c5
+Ser forte é ser fraco. Ser fraco é\nser forte.\rAlguém me disse isso uma vez. Ainda não\nentendi direito, mas parece profundo.\rVou me dar um tempo para entender.
+
+[10] ef61f32587
+Ver estas pessoas que se importam\ntanto com os Pokémon me dá vergonha do\fmeu egoísmo.\rVou tentar encarar os meus Pokémon\nde verdade!
+
+[11] 193edf3f9c
+Há quantos anos conheci o meu primeiro\nPokémon? …Quarenta e nove!\rAh, perdi a página em que eu anotava os\nanos, os dias e as horas…\rSerá que o meu Pokémon\nandou mordiscando?
+
+[12] 26d68971c9
+Durante a batalha, os Treinadores\ncuidam dos seus Pokémon.\rEm troca, os Pokémon retribuem a\nconfiança usando os golpes o melhor\fque podem.\rO que se vê em uma batalha é a\nconfiança entre pessoas e Pokémon.\rPode parecer óbvio, mas, na verdade, é\nincrível demais!
+
+[13] 6291a1358b
+Quem tem medo de perder batalhas não\nconsegue tentar nada.\rMas!\rEntrar em uma batalha sabendo que\nnão há chance de vencer só faz o seu\fPokémon sofrer.\rIsso não é coragem!\nOs bons Treinadores conhecem o\fequilíbrio entre coragem e cautela.
+
+[14] d2ac176024
+Se você quer deixar de ser um Treinador\nmais ou menos, guarde o que eu digo!\rO tipo do Pokémon!\rOs golpes que ele aprende!\rOs itens que ele segura!\rVocê não pode deixar passar um\nsó detalhe.
+
+[15] eb5f6879bd
+Quando vencem uma batalha, algumas\npessoas riem do oponente.\rOutras se gabam da própria força.\rHá até quem saia dançando e diga que é\no número um do mundo.\rEu respeito quem vence e depois se\nimporta com o oponente.
+
+[16] 6c4c3b8e6c
+Já ouviu falar dos Cérebros da\nFronteira de Batalha?\rA Fronteira de Batalha tem\ncinco instalações.\rEm cada uma, se vencer bastante, você\nenfrenta quem manda ali: o Cérebro\fda Fronteira. A força deles é de\foutro mundo!
+
+[17] f5eca8c8b8
+Eles nos divertem nas batalhas, ajudam\nno trabalho, nos levam para longe ou\fsão só bons amigos…\rOs Pokémon são tão profundos. Quero\nser como eles.
+
+[18] 9d1f717403
+Na Fábrica de Batalha, você\nprecisa continuar vencendo com\fPokémon alugados.\rNas outras instalações eu talvez não\ntenha chance, mas aqui eu posso ir até\fo fim!
+
+[19] 1eadeaee8c
+No Palco de Batalha, os Pokémon\nbatalham um contra um até\fonde conseguirem.\rAté o meu MAGIKARP pode ser o\nnúmero um!\rUau!\rSó de pensar, já me empolgo!
+
+[20] 38a9bc5372
+A vida é cheia de altos e baixos.\nNão largo a minha boia.\rÉ a sabedoria que juntei nos meus\núltimos cinco anos de vida.
+
+[21] 40915e846c
+Boas-vindas à Central de Trocas!\rQuer trocar os seus Pontos de\nBatalha por prêmios?{YESNO 0}
+
+[22] 976b9e3885
+Volte quando quiser!\n
+
+[23] ca00a64eb9
+{STRVAR_1 8, 0, 0} vai custar {STRVAR_1 50, 1, 0} PB.\nPode ser?{YESNO 0}
+
+[24] f901350596
+{STRVAR_1 8, 0, 0} {STRVAR_1 6, 1, 0} vai\ncustar {STRVAR_1 51, 2, 0} PB. Pode ser?{YESNO 0}
+
+[26] 8fbb305682
+Você guardou {STRVAR_1 8, 0, 0} no Bolso {STRVAR_1 18, 1, 0}.\r
+
+[27] ae1285704e
+Sinto muito, mas faltam Pontos\nde Batalha.\r
+
+[29] b0785718b7
+Sinto muito, mas a sua Bolsa está cheia.\r
+
+[30] 9ecef59351
+Escolha a MT que você quer.{YESNO 0}
+
+[31] 22eae0a3e6
+Escolha o item que você quer.{YESNO 0}
+
+[34] 246fe63d97
+Torre de Batalha\nNão perca! Vença sempre!
+
+[35] 541612378e
+Palco de Batalha\nCada Pokémon rumo ao nº 1
+
+[36] be3053168e
+Castelo de Batalha\nUse bem os Pontos do Castelo
+
+[37] 031934fbd1
+Arcade de Batalha\nOnde os eventos decidem
+
+[38] f74256bccc
+Fábrica de Batalha\nVença com Pokémon alugados
+
+[39] f34d7b65b2
+Um Treinador que acabou de capturar\num Pokémon.\fÉ o que esta estátua representa.
+
+[40] d603dc0e09
+“Orgulho da Captura”… Parece que o\ntítulo é este.
+
+[41] 0b2c08e77e
+Isto…! Uma maquete da Fronteira\nde Batalha.

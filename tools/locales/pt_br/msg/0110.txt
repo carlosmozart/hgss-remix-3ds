@@ -1,0 +1,170 @@
+# Arcade de Batalha: recepção e visitantes.
+#! nomes dialogo tela=88
+
+[0] b6d6d4beb2
+Boas-vindas ao Arcade de Batalha!\rEu cuido dos desafios de Batalha\nIndividual e em Dupla.\rLembre-se de que estes desafios são\npara um só Treinador.\r
+
+[1] 4217927f7e
+Qual desafio você quer encarar?{YESNO 0}
+
+[2] 7e0e0ede24
+No Arcade de Batalha, você encara\ndesafios de Batalha Individual ou\fem Dupla.\rAqui, um painel é acionado antes de\ncada batalha.\rConforme o que sair no painel, acontece\num evento.\rAlguns eventos ajudam quem desafia, e\noutros não.\rO objetivo é manter a sequência de\nvitórias pelo maior tempo possível.\rDurante o desafio, os itens que os seus\nPokémon seguram ficam guardados.\rSe vencer sete batalhas seguidas, você\nganha Pontos de Batalha (PB).\rSe quiser interromper o desafio, salve\no jogo.\rSe não salvar, o seu desafio\nserá desclassificado.\rPor favor, não se esqueça disso!\r
+
+[3] b26519cccf
+Boas-vindas ao Arcade de Batalha!\rEu cuido do desafio de Batalha Múltipla.\rLembre-se de que este desafio precisa\nde dois Treinadores.\r
+
+[4] 1c3b7a859f
+Quer encarar o desafio de Batalha\nMúltipla do Arcade de Batalha?{YESNO 0}
+
+[5] d4b5a107d5
+Você pode formar dupla com um amigo ou\namiga em uma Batalha Múltipla.\rAqui, um painel é acionado antes de\ncada batalha.\rConforme o que sair no painel, acontece\num evento.\rOs eventos podem pesar muito no\nresultado, para o bem ou para o mal.\rO objetivo é manter a sequência de\nvitórias pelo maior tempo possível.\rDurante o desafio, os itens que os seus\nPokémon seguram ficam guardados.\rSe vencerem sete batalhas seguidas,\nvocês ganham Pontos de Batalha (PB).\rAtenção: o desafio de Batalha Múltipla\ndo Arcade não pode ser interrompido.\r
+
+[6] 98c2bb7c54
+Esperamos ver você de novo!
+
+[7] 71c8e8ea69
+Escolha os Pokémon que vão participar.\r
+
+[8] 70992914e0
+Com licença!\rVocê não tem {STRVAR_1 50, 0, 0} Pokémon que\npossam participar.\rPara entrar, você precisa de {STRVAR_1 50, 1, 0}\nPokémon diferentes.\r
+
+[9] d3c9f97d61
+Além disso, Ovos não podem participar.\r
+
+[10] 2f4fb9223e
+Ovos e {STRVAR_1 0, 1, 0} não\npodem participar.\r
+
+[11] 5cf4698824
+Ovos, {STRVAR_1 0, 1, 0} e {STRVAR_1 0, 2, 0} não\npodem participar.\r
+
+[12] 93c57690f0
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0} e\n{STRVAR_1 0, 3, 0} não podem participar.\r
+
+[13] fb92863d5c
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0} e {STRVAR_1 0, 4, 0} não\fpodem participar.\r
+
+[14] 37f41e19e6
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0} e {STRVAR_1 0, 5, 0}\fnão podem participar.\r
+
+[15] 9c946b0fe8
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0} e\f{STRVAR_1 0, 6, 0} não podem participar.\r
+
+[16] 52c98708d6
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0} e {STRVAR_1 0, 7, 0} não\fpodem participar.\r
+
+[17] 7a51238669
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0} e {STRVAR_1 0, 8, 0}\fnão podem participar.\r
+
+[18] f385553fc0
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0} e\f{STRVAR_1 0, 9, 0} não podem participar.\r
+
+[19] ad970384cf
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0} e {STRVAR_1 0, 10, 0} não\fpodem participar.\r
+
+[20] d008b6a02b
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0} e {STRVAR_1 0, 11, 0}\fnão podem participar.\r
+
+[21] c7bf103557
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0} e\f{STRVAR_1 0, 12, 0} não podem participar.\r
+
+[22] aeae006d8e
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0} e {STRVAR_1 0, 13, 0} não\fpodem participar.\r
+
+[23] 9e22cb1337
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0} e {STRVAR_1 0, 14, 0}\fnão podem participar.\r
+
+[24] 029ce4b181
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0} e\f{STRVAR_1 0, 15, 0} não podem participar.\r
+
+[25] 8a97cd6a7c
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0} e {STRVAR_1 0, 16, 0} não\fpodem participar.\r
+
+[26] d42d542129
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0} e {STRVAR_1 0, 17, 0}\fnão podem participar.\r
+
+[27] 7148c6c71d
+Ovos, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, {STRVAR_1 0, 5, 0},\f{STRVAR_1 0, 6, 0}, {STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\f{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, {STRVAR_1 0, 11, 0},\f{STRVAR_1 0, 12, 0}, {STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\f{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0}, {STRVAR_1 0, 17, 0} e\f{STRVAR_1 0, 18, 0} não podem participar.\r
+
+[28] fcd5d68822
+Venha falar comigo quando tudo\nestiver pronto.\r
+
+[29] 973818f229
+Os dois Treinadores escolheram o\nPokémon {STRVAR_1 0, 0, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[30] f1fdc9dc1b
+Os dois Treinadores escolheram os\nPokémon {STRVAR_1 0, 0, 0} e {STRVAR_1 0, 1, 0}.\rCombinem entre si e escolham\nPokémon diferentes.\r
+
+[31] c59ee830c5
+Você precisa salvar o jogo antes de\nentrar. Pode ser?{YESNO 0}
+
+[32] 29aec7eb1f
+Por aqui, por favor!
+
+[33] b23117cc0e
+Sentimos a sua falta!\rVocê precisa salvar o jogo antes de\ncontinuar o desafio. Espere, por favor.
+
+[34] 856e5cce0d
+Com licença!\rDa última vez, você saiu do desafio\nsem salvar.\rPor causa disso, o seu desafio\nfoi desclassificado!\r
+
+[35] 727f21c44d
+Parabéns!\rEm homenagem à sua vitória, oferecemos\nesta estampa comemorativa!\r
+
+[36] b22da592fd
+A Estampa Dourada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[37] c17e9651fc
+A Estampa Prateada entrou no Registro\nde Batalhas de {STRVAR_1 3, 0, 0}!\r
+
+[38] a851771634
+INDIVIDUAL
+
+[39] 6e4774eec6
+EM DUPLA
+
+[40] 4c050193ee
+DESAFIAR
+
+[41] 9c9cf99982
+SABER MAIS
+
+[42] 1507c40f04
+CANCELAR
+
+[43] 13461197bf
+Um dos Treinadores deve escolher\n“LIDERAR O GRUPO”.\rO outro deve escolher “ENTRAR\nNO GRUPO”.{YESNO 0}
+
+[44] 96e969f8d8
+Precisamos iniciar a comunicação sem\nfio do DS.{YESNO 0}
+
+[45] a6f9686baf
+Você precisa salvar o jogo antes de\nentrar. Espere, por favor.
+
+[46] 7b41fb0ab8
+O painel é como a sua vida.\rEle gira e gira enquanto a sua sorte\nsobe e desce… O que achou?\rQuase fez algum sentido, não fez?
+
+[47] 0abdd23373
+As batalhas Pokémon têm um lado\nde sorte…\rO Arcade de Batalha me lembra disso com\ntoda a clareza. Toda a clareza…
+
+[48] 0c46f39e9f
+Que qualidade é a mais necessária aqui?\nForça? Sabedoria? Sorte? Não.\fA resposta é… flexibilidade. É o que a\fminha intuição diz.
+
+[49] a322c20f24
+Sabe o que eu quero dizer com “parar\nno ponto”?\rÉ a habilidade de parar o painel na\nhora certa!\rMas lembre-se… Se você não parar em 30\nsegundos, ele para sozinho.
+
+[50] 963cdd0e1e
+Pensei que estava tudo pronto\ncom os meus queridos Pokémon, mas\ftive que trocá-los e usar os do\foponente! Preciso repensar todas as\fminhas estratégias.
+
+[51] 90f309ebb0
+Escolhi Pokémon bons de ataque. Mas o\nmeu oponente apostou na velocidade!\rDa próxima vez, vou tentar Pokémon\nmais rápidos.
+
+[52] 085c400a42
+Saber “parar no ponto” traz\nmuitas vantagens!\rMas também é muito divertido deixar a\nmão misteriosa da sorte decidir…
+
+[53] d6b2fa7afc
+Quanto mais você vence, melhores são\nas opções do painel…\rSerá que esse painel está vivo…?
+
+[54] 2e5448cf57
+Já descobriu esta?\rOs eventos de paralisia daqui não\nafetam Pokémon do tipo Terrestre.\rConte para todo mundo!
+
+[55] fd8b26ce01
+Vou contar uma coisa.\rOs eventos de envenenar ou congelar\npodem não ter efeito.\r…Se o tipo ou a Habilidade do Pokémon o\nproteger dessas condições.\rPode ser bom saber!

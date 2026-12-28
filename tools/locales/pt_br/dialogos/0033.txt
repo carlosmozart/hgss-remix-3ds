@@ -1,0 +1,70 @@
+# Castelo de Batalha: tela OPONENTE (informações). CP = Pontos do Castelo (pt.).
+#! nomes dialogo tela=212
+[0,1] ~{V3, 0, 0}
+[2,3] ~{V53, 0, 0} pt.
+[4] ~Qual Pokémon você quer//conferir?
+[5] ~SAIR
+[7] ~{V3, 0, 0} escolheu sair.
+[8] ~VER
+[9] ~NÍVEL
+[10,33] ~RESUMO
+[11,24,36] ~SAIR
+[12] ~Descubra qual é o Pokémon.
+[13] ~Mude o nível de um Pokémon.
+[14] ~Veja os atributos de um Pokémon.
+[15,41] ~Volte às opções anteriores.
+[16] ~Quer saber qual é este Pokémon?//Isso vai custar {V51, 0, 0} pt.
+[20] ~Este Pokémon é://{V0, 0, 0}
+[21] ~Você pode mudar o nível deste Pokémon.//O que quer fazer?
+[22] ~NÍVEL +5
+[23] ~NÍVEL -5
+[25] ~Isso vai custar {V51, 0, 0} pt.//Aceita?
+[28,46,82] ~Faltam Pontos do Castelo...
+[29] ~O nível deste Pokémon não pode//subir mais.
+[30] ~O nível deste Pokémon não pode//baixar mais.
+[31] ~O nível do Pokémon//subiu em cinco.
+[32] ~O nível do Pokémon//baixou em cinco.
+[34] ~GOLPES
+[35] ~SUBIR
+[37] ~Veja os atributos do Pokémon.
+[38] ~Veja a lista de golpes do Pokémon.
+[39] ~Subindo de categoria, você poderá usar//pontos para ver os golpes.
+[40] ~A sua categoria já é a mais alta.
+[42] ~A sua categoria de informação é baixa//demais para ver a lista de golpes.
+[43] ~Você pode ver os atributos do Pokémon.//Isso vai custar {V51, 0, 0} pt. Aceita?
+[47] ~Você comprou o resumo//dos atributos do Pokémon.
+[48] ~Item
+[49] ~{V8, 0, 0}
+[50] ~Natur.
+[51] ~{V7, 0, 0}
+[52] ~Habil.
+[53] ~{V5, 0, 0}
+[54] ~Ataque
+[55,57,59,61,63,72] ~{V52, 0, 0}
+[56] ~Defesa
+[58] ~At. Esp.
+[60] ~D. Esp.
+[62] ~Veloc.
+[64] ~♂
+[65] ~♀
+[66] ~Nv.
+[67] ~PS
+[68] ~/
+[69] ~{V1, 0, 0}
+[73] ~?
+[74] ~??
+[75] ~?????
+[76] ~Suba a categoria de//informação para usar//pontos e ver os golpes//do oponente.
+[77] ~??/??
+[78] ~{V52, 0, 0}/{V52, 1, 0}
+[79] ~Você pode ver os golpes do Pokémon.//Isso vai custar {V51, 0, 0} pt. Aceita?
+[83] ~Você comprou a lista de golpes//do Pokémon.
+[84] ~{V6, 0, 0}
+[85] ~{V6, 1, 0}
+[86] ~{V6, 2, 0}
+[87] ~{V6, 3, 0}
+[88] ~{COLOR 2}{V51, 4, 0}{COLOR 0}/{COLOR 2}{V51, 5, 0}{COLOR 0}
+[89] ~{V51, 0, 0}
+[90] ~--
+[91] ~Quer subir de categoria//por {V52, 0, 0} pt.?
+[95] ~{V3, 5, 0} já pode comprar//a lista de golpes do oponente.
