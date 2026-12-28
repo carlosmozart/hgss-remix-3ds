@@ -110,6 +110,15 @@ TEXTOS = {
         ('READY', 'Pronto', 0), ('CANNOT FLY HERE', 'Não dá para Voar aqui', 0), ('NEED STORM BADGE', 'Precisa da Insígnia da Tempestade', 0),
         ('NO POKEMON FOR FLY', 'Nenhum Pokémon sabe Voar', 0), ('TAKE A STEP FIRST', 'Dê um passo primeiro', 0), ('NO RUNNING SHOES YET', 'Ainda sem Tênis de Corrida', 0),
         ('SHINY POKEMON!', 'Um Pokémon shiny!', 0), ('HUNT UNPINNED', 'Busca desmarcada', 0), ('HUNT SET', 'Busca marcada', 0), ('HUNT COUNTER RESET', 'Contador zerado', 0),
+        ('BATTERY LOW: SAVE NOW', 'Bateria fraca: salve agora', 0), ('FPS ON', 'FPS ligado', 0), ('FPS OFF', 'FPS desligado', 0), ('SETTINGS (PAUSED)', 'OPCOES (PAUSA)', 0), ('WIDE FX IS SLOW', 'O efeito em tela larga é lento', 0),
+        # caixa de salvar do port; a letra aqui e a inteira do jogo, entao o limite e 4/5 do espaco
+        ('Would you like to save the game?', 'Quer salvar o jogo?', 160), ('Saving...', 'Salvando...', 140), ('Your progress has been saved!', 'O seu progresso foi salvo!', 160), ('Saved!', 'Salvo!', 140),
+        ('Yes', 'Sim', 17), ('No', 'Não', 17), ('SAVE?', 'SALVAR?', 0), ('SAVING', 'SALVANDO', 0), ('SAVED!', 'SALVO!', 0), ('YES', 'SIM', 0), ('NO', 'NAO', 0),
+        # escolha do servidor da GTS
+        ('Wi-Fi Setup', 'Configurar Wi-Fi', 180), ('GTS Server', 'Servidor da GTS', 180), ('Set up your connection in', 'Configure a sua conexão nas', 185),
+        ('Nintendo 3DS System Settings.', 'Configurações do Nintendo 3DS.', 185), ('Online connects on its own.', 'O jogo se conecta sozinho.', 185), ('Active', 'Ativo', 40),
+        ('%s  Lv. %u', '%s  Nv. %u', 0), ('Last seen: Seeking %s', 'Última vez: quer %s', 0), ('Last seen: Deposited', 'Última vez: depositado', 150),
+        ('Last seen: Trade ready for pickup', 'Troca pronta para buscar', 180), ('Last seen: Pokemon deposited', 'Última vez: Pokémon depositado', 180), ('A: Select   B: Back', 'A: Escolher   B: Voltar', 185),
         # aviso de efetividade no menu de golpes; em maiusculas, a fonte 3x5 de reserva, que so tem ASCII
         ('No effect', 'Sem efeito', 90), ('Resist x1/4', 'Resiste x1/4', 90), ('Resist x1/2', 'Resiste x1/2', 90), ('Super x2', 'Eficaz x2', 90), ('Super x4', 'Eficaz x4', 90),
         ('NO EFFECT', 'SEM EFEITO', 0), ('RESIST X1/4', 'RESISTE X1/4', 0), ('RESIST X1/2', 'RESISTE X1/2', 0), ('SUPER X2', 'EFICAZ X2', 0), ('SUPER X4', 'EFICAZ X4', 0),
@@ -133,6 +142,41 @@ TEXTOS = {
         ('FIRST MET, NEWEST', 'ENCONTRADOS HÁ POUCO', 190), ('%s met', '%s vistos', 0), ('LUCKIEST SHINIES', 'SHINIES MAIS RÁPIDOS', 190),
         ('No shiny yet. Keep hunting!', 'Nenhum shiny ainda. Continue!', 236), ('Shinies show here, fewest encounters first.', 'Eles ficam aqui, os mais rápidos primeiro.', 236),
         ('after %s', 'em %s', 0),
+    ],
+    'g3gpu.c': [('SHARP 3D: NO VRAM', '3D nítido: falta memória', 0), ('SHARP 3D: NO MEMORY', '3D nítido: falta memória', 0)],
+    # telas de erro: a letra do console do 3DS nao tem acentos, e a linha tem 36 letras
+    'main3ds.c': [
+        ('SAVE BACKUP FAILED - SD FULL?', 'A cópia do save falhou: cartão SD cheio?', 0), ('SAVE EXPORTED', 'Save exportado', 0), ('SAVE EXPORT FAILED', 'Falha ao exportar o save', 0),
+        (' ERROR', ' ERRO', 0), ('overlay init failed', 'Falha ao iniciar os modulos do jogo.', 0),
+        ('Not enough memory after the reset:\nthe last run had not finished closing.\nPress START, then open the game again\nfrom the HOME Menu. Your save is safe.',
+         'Falta memoria depois do reinicio:\no jogo anterior nao terminou de\nfechar. Aperte START e abra o jogo de\nnovo no Menu HOME. O save esta seguro.', 0),
+        ('ROM not found. Put your Pokemon SoulSilver (US) ROM at sdmc:/3ds/soulsilver3ds/soulsilver.nds', 'ROM nao encontrada. Copie a sua ROM do Pokemon SoulSilver (US) para sdmc:/3ds/soulsilver3ds/soulsilver.nds', 0),
+        ('soulsilver.sav invalid: must be exactly 512 KiB', 'soulsilver.sav invalido: precisa ter exatamente 512 KiB', 0),
+        ('This game screen is not in the 3DS port yet\n(%s).\nYour last in-game save is safe.\nPlease tell the developer which screen you opened.',
+         'Esta tela ainda nao existe no port\n(%s).\nO seu ultimo save esta seguro.\nAnote qual tela voce abriu e avise.', 0),
+        ('SoulSilver 3DS\n%s\nGAME CRASHED (type %d)\npc=%08lx lr=%08lx\nsp=%08lx far=%08lx\nup %lu s  field %d  battle %d\nLast log lines:\n',
+         'SoulSilver 3DS\n%s\nO JOGO TRAVOU (tipo %d)\npc=%08lx lr=%08lx\nsp=%08lx far=%08lx\n%lu s  campo %d  batalha %d\nFim do registro:\n', 0),
+        ('Full details: log.txt, boot.txt', 'Detalhes: log.txt, boot.txt', 0),
+    ],
+    'ribbons.c': [  # lista de fitas (X no resumo); nomes do 0424 sem "Fita de", duas colunas de 92 px
+        ('Smile', 'Sorriso', 73), ('Alert', 'Alerta', 73), ('Shock', 'Choque', 73), ('Downcast', 'Tristeza', 73), ('Careless', 'Descuido', 73), ('Relax', 'Relaxamento', 73),
+        ('Snooze', 'Soneca', 73), ('Effort', 'Esforço', 73), ('Legend', 'Lenda', 73), ('Ability', 'Capacidade', 73), ('Great Ability', 'Grande Capac.', 73), ('Double Ability', 'Capac. Dupla', 73),
+        ('Multi Ability', 'Capac. Múltipla', 73), ('Pair Ability', 'Capac. em Par', 73), ('World Ability', 'Cap. Mundial', 67),
+        ('Sinnoh Champ', 'Camp. Sinnoh', 73), ('Footprint', 'Pegada', 73), ('Gorgeous', 'Deslumbrante', 73), ('Royal', 'Real', 73), ('Gorgeous Royal', 'Real Deslumbr.', 73),
+        ('Record', 'Recorde', 73), ('History', 'História', 73), ('Red', 'Vermelha', 73), ('Green', 'Verde', 73), ('Blue', 'Azul', 73), ('Carnival', 'Carnaval', 73), ('Classic', 'Clássica', 73),
+        *[(x.strip(), y.strip(), 74) for en, pt in (('Cool', 'Estilo'), ('Beauty', 'Beleza'), ('Cute', 'Fofura'), ('Smart', 'Espert.'), ('Tough', 'Força'))
+          for x, y in [(f'{en} {a}', f'{pt} {b}') for a, b in (('', ''), ('Super', 'Super'), ('Hyper', 'Hiper'), ('Master', 'Mestre'))]
+          + [(f'S.{en} {a}', f'S.{pt} {b}') for a, b in (('', ''), ('Great', 'Grande'), ('Ultra', 'Ultra'), ('Master', 'Mestre'))]],
+        ('Champion', 'Campeão', 73), ('Winning', 'Vitória', 73), ('Victory', 'Triunfo', 73), ('Artist', 'Artista', 73), ('Marine', 'Mar', 73), ('Land', 'Terra', 73), ('Sky', 'Céu', 73),
+        ('Country', 'País', 73), ('National', 'Nacional', 73), ('Earth', 'Planeta', 73), ('World', 'Mundo', 73),
+        ('Earned in this game  %d/%d', 'Ganhas neste jogo  %d/%d', 150), ('Still available  %d', 'Ainda dá para ganhar  %d', 150), ('From earlier games  %d', 'De jogos anteriores  %d', 150),
+        ('X: next  %d/%d  *Wi-Fi ended', 'X: próxima %d/%d  *Fim do Wi-Fi', 150), ('X: next   %d/%d', 'X: próxima   %d/%d', 150), ('Nothing left!', 'Não falta nenhuma!', 150), ('None yet', 'Nenhuma ainda', 150),
+    ],
+    'ss3ds_slot2.c': [  # escolha do jogo de GBA; "note" guarda 11 letras, e "sStatus", 19
+        ('BAD DUMP', 'CÓPIA RUIM', 0), ('NO .SAV', 'SEM .SAV', 0), ('EMPTY SAV', 'SAV VAZIO', 0), ('NO MIGRATE', 'NÃO MIGRA', 0), ('NO FLASH SAVE', 'SEM SAVE FLASH', 125),
+        ('NOT DETECTED', 'NÃO DETECTADO', 125), ('NEED NATIONAL DEX', 'FALTA DEX NACIONAL', 125), ('OTHER LANGUAGE', 'OUTRO IDIOMA', 125), ('MIGRATE READY', 'MIGRAÇÃO PRONTA', 125),
+        ('GBA SLOT', 'SLOT DE GBA', 125), ('INSERTED', 'INSERIDO', 125), ('NO GAME PAK', 'SEM CARTUCHO', 125), ('WHICH GAME PAK?', 'QUAL CARTUCHO?', 170), ('IN', 'EM USO', 60),
+        ('A: INSERT   B: CLOSE', 'A: INSERIR   B: FECHAR', 170),
     ],
     'hunt.c': [('SHINY POKEMON!', 'Um Pokémon shiny!', 0)],
     'ss3ds_catchui.h': [
@@ -183,7 +227,7 @@ FICHA = re.compile(r'"(?:[^"\\\n]|\\.)*"|/\*.*?\*/|//[^\n]*|\'(?:[^\'\\\n]|\\.)+
 
 
 def em_c(t):
-    return ''.join('\\' + c if c in '"\\' else c if ord(c) < 128 else '\\%03o' % ord(c) for c in t)
+    return ''.join('\\n' if c == '\n' else '\\' + c if c in '"\\' else c if ord(c) < 128 else '\\%03o' % ord(c) for c in t)
 
 
 def traduzir(nome, texto):
@@ -236,6 +280,15 @@ def aplicar(troca, carrega, textos, golpes, habilidades, naturezas):
     troca(m, '    "SEAFOAM", "DIGLETT", ', '    %s, /* remix */\n    "SEAFOAM", "DIGLETT", ' % lista(KANTO))
     troca(m, '  if (!strncmp(u, "ROUTE ", 6)) { const int r = atoi(u + 6);', '  const int rota = !strncmp(u, "ROTA ", 5) ? 5 : !strncmp(u, "ROUTE ", 6) ? 6 : 0; /* remix */\n  if (rota) { const int r = atoi(u + rota);')
     troca(m, 'return pgIsKanto(i) && strncmp(P3DS_PgName[i], "Route", 5)', 'return pgIsKanto(i) && strncmp(P3DS_PgName[i], "Rota", 4) && strncmp(P3DS_PgName[i], "Route", 5)')
+    #   botao do mapa, caixa pequena de salvar, telas de erro e slot de GBA
+    troca(r, 'kMapBl[3]={"INFO","WORLD","LOCAL"}', 'kMapBl[3]={"INFO","MUNDO","LOCAL"}')
+    troca(r, 'const int bw=saving?70:56,', 'const int bw=saving?86:56,')
+    e = 'main3ds.c'
+    troca(e, '  START: exit   SELECT: power off"', '  START: sair   SELECT: desligar"')
+    troca(e, '            hold(b);\n', '            hold("O jogo parou: nenhuma imagem nova\\nem 10 segundos.\\nOs detalhes estao em log.txt."); /* remix: b fica no registro */\n')
+    g = 'ss3ds_slot2.c'  # "EMPTY" tambem e gravado em slot2-last.txt: so muda onde aparece na tela
+    for velho in ('tw = P3DS_GameFontWidth(1, "EMPTY");', '(w - tw) / 2, y + 32, "EMPTY"', 'if (i <= 0) return "EMPTY";'):
+        troca(g, velho, velho.replace('EMPTY', 'VAZIO'))
     #   paginas Y da batalha: "Habilidade" e "ATIVO" sao mais largos, e a data e dia/mes/ano
     c = 'ss3ds_catchui.h'
     troca(c, 'T.draw(b, 60, 68, w.ability', 'T.draw(b, 64, 68, w.ability')
@@ -275,8 +328,8 @@ def conferir(pasta=None):
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools'))
     import localize_portuguese as L
-    codigos = lambda t: re.findall(r'%(?:%|0?\d*[ds])', t)
-    limpo = lambda t: re.sub(r'%0?\d*d', '88', t).replace('%%', '0').replace('%s', '').translate(str.maketrans('%+<>|#~', '0------'))
+    codigos = lambda t: re.findall(r'%(?:%|0?\d*l?[dsux])', t)
+    limpo = lambda t: re.sub(r'%0?\d*l?[dux]', '88', t.replace('\n', ' ')).replace('%%', '0').replace('%s', '').translate(str.maketrans('%+<>|#~', '0------'))
     ds = lambda t: (L.largura(limpo(t)) * 4 + 4) // 5
     erros = []
     for nome, lista in TEXTOS.items():

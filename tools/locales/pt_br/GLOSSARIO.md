@@ -463,3 +463,7 @@ Os textos ficam em `port/ajustes/plataforma/painel_pt.py`, com a largura de cada
   Resiste x1/2 e x1/4, Eficaz x2 e x4. O tipo TERRESTRE é TERREST., porque a placa tem 44 px.
 - Busca de shiny (ZR): BUSCA, TOTAIS, MAIS, NOVOS, SHINY. Pin é marcar, Soft reset é reinício.
   Datas em dia/mês/ano e milhar com ponto.
+- Lista de fitas: nome do `0424` sem “Fita de”. Abreviados: Capac., Espert., Camp. Sinnoh; “S.” é
+  Super Concurso de Sinnoh.
+- Slot de GBA: Game Pak é cartucho, Insert é inserir, Migrate é migrar.
+- Telas de erro do port: sem acento, porque a letra do console do 3DS não os tem.

@@ -449,8 +449,12 @@ Estes textos estão no código do port, não na ROM.
   - [ ] Compilar e ver no jogo: as páginas contra um selvagem e contra um treinador.
   - [x] Página de busca de shiny fora da batalha (ZR). Falta compilar e ver no jogo.
 - [x] Mapa de encontros e DexNav (`painel_pt.py`).
-- [ ] Conquistas, fitas, tarefas diárias e festivais.
-- [ ] Tela de abertura, avisos e mensagens de erro.
+- [x] Lista de fitas (X no resumo), com os nomes do catálogo `0424`. Falta compilar e ver.
+      Conquistas, tarefas diárias e festivais foram recusados e ficam em inglês, desligados.
+- [x] Avisos (bateria, FPS, cópia do save), janela de salvar, escolha do servidor da GTS,
+      slot de GBA, pergunta do Repelente (ajuste `9550`) e telas de erro. As telas de erro não têm acento: a letra do console do
+      3DS não os desenha. A lista de `verbose_boot=1` fica em inglês, como o `log.txt`.
+  - [ ] Compilar e ver no jogo: salvar, ligar o FPS, a lista de fitas e a escolha da GTS.
 - [ ] Registros internos (`log.txt`) ficam em inglês, para relatar erros ao autor.
 
 **Pronto quando:** a tela de baixo e as configurações estão em português, sem

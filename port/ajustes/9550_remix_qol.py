@@ -4,6 +4,7 @@
  - everstone_sure: a Everstone sempre passa a natureza ao ovo (get_egg.c);
  - destiny_knot: segurado por um dos pais, passa cinco IVs em vez de tres (get_egg.c);
  - vitamin_max: vitaminas vao ate 252 em vez de 100 (use_item_on_mon.c);
+ - pergunta do Repelente em portugues: "Usar outro Repelente?" (scrcmd_message.c);
  - center_fast: Centro Pokemon com menos falas (script_manager.c, scrcmd_message.c, scrcmd_c.c).
 Com a opcao desligada, o jogo faz o mesmo que o original, inclusive na ordem dos sorteios.
 Roda na decompilacao preparada ($C). Pode rodar de novo."""
@@ -126,3 +127,14 @@ aplicar('src/scrcmd_c.c', '#include "alph_puzzle.h"\n', [
     ('BOOL ScrCmd_WaitButton(ScriptContext *ctx) {\n',
      'BOOL ScrCmd_WaitButton(ScriptContext *ctx) {\n    if (RemixNurseSkipWait(ctx)) {\n        return FALSE;\n    }\n', 1),
 ], 'BOOL RemixNurseSkipWait(ScriptContext *ctx);\n')
+
+# A pergunta do Repelente vem do pspoke, escrita com os codigos das letras do jogo: "Use another " vira "Usar outro ".
+p = 'src/field/scrcmd_message.c'
+velho = '0x013F, 0x0157, 0x0149, 0x01DE, 0x0145, 0x0152, 0x0153, 0x0158, 0x014C, 0x0149, 0x0156, 0x01DE, 0xFFFF'
+novo = '0x013F, 0x0157, 0x0145, 0x0156, 0x01DE, 0x0153, 0x0159, 0x0158, 0x0156, 0x0153, 0x01DE, 0xFFFF'
+s = open(p).read()
+if novo not in s:
+    if s.count(velho) != 1:
+        sys.exit('9550: ' + p + ': pergunta do Repelente nao encontrada')
+    open(p, 'w').write(s.replace(velho, novo))
+    print('9550: pergunta do Repelente em portugues')
