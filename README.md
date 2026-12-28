@@ -5,7 +5,7 @@ defeitos do original e funções novas, quase todas opcionais. Em desenvolviment
 
 - **Traduzir:** [docs/TRADUZIR.md](docs/TRADUZIR.md) mostra como continuar em qualquer PC.
 - **Compilar:** [tools/fase1/compilar.sh](tools/fase1/compilar.sh), no Ubuntu (WSL2). Ele baixa o port num commit fixo e aplica `port/ajustes/`.
-- **Planos e mudanças:** [ROADMAP](docs/ROADMAP.md), [mudanças](docs/MUDANCAS.md), [bugs](docs/BUGS.md), [chefes](docs/CHEFES.md) e [encontros](docs/ENCONTROS.md).
+- **Planos e mudanças:** [ROADMAP](docs/ROADMAP.md), [mudanças](docs/MUDANCAS.md), [testes](docs/TESTES.md), [bugs](docs/BUGS.md), [chefes](docs/CHEFES.md) e [encontros](docs/ENCONTROS.md).
 
 | Pasta | O que tem |
 |---|---|

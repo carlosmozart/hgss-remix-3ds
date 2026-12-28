@@ -550,7 +550,8 @@ no console e uma linha no changelog.
 
 ## Fase 11 — Teste e lançamento
 
-- [ ] Lista de testes no console, como a `TESTES-3DS.md` do emerald3ds.
+- [ ] Lista de testes no console, como a `TESTES-3DS.md` do emerald3ds. A primeira versão está em
+      [TESTES.md](TESTES.md), de 28/12/2026, com o que foi traduzido até agora.
 - [ ] Jogo completo em português em uma versão; na outra, os trechos diferentes.
 - [ ] Revisão dos textos por alguém que não traduziu.
 - [ ] Forma de instalar sem Linux: adaptar o programa de build do autor ou fazer
