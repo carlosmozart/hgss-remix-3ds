@@ -1,0 +1,22 @@
+# Fala Fácil: frases da Sala União.
+#! nomes dialogo
+[0] ~183:{V28, 0, 0}!//Olá!
+[1] ~183:Muito prazer!//Adoro {V28, 0, 0}!
+[2] ~183:Eu treino {V28, 0, 0}!//Batalhe comigo!
+[3] ~183:Vamos trocar!//Ofereço {V28, 0, 0}!
+[4] ~183:Vamos trocar!//Quero {V28, 0, 0}!
+[5] ~183:Entrei na Sala União.
+[6] ~183:Vamos desenhar!//Quero desenhar {V28, 0, 0}!
+[7] ~183:Preciso ir!//{V28, 0, 0}!
+[8] ~183:Quero ficar na minha...
+[9] ~183:Alguém quer//{V28, 0, 0}?
+[10] ~183:Vamos {V28, 0, 0}!
+[11] ~183:Quer {V28, 0, 0}?
+[12] ~183:Quero {V28, 0, 0}!
+[13] ~183:OK!
+[14] ~183:Não quero//{V28, 0, 0}.
+[15] ~183:Agora vou esperar no//Coliseu.
+[16] ~183:Fale comigo!
+[17] ~183:Você sabe onde eu estou?
+[18] ~183:Quero trocar {V28, 0, 0}.//Fale comigo.
+[19] ~183:Quero batalha {V28, 0, 0}!//Fale comigo!

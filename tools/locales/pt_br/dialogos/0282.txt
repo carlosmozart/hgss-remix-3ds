@@ -1,0 +1,16 @@
+# Fala Fácil: grupos de palavras.
+#! nomes dialogo tela=72 largura=72
+[0] ~POKéMON
+[1] ~POKéMON 2
+[2] ~GOLPE
+[3] ~GOLPE 2
+[4] ~ESTADO
+[5] ~TREINADOR
+[6] ~PESSOAS
+[7] ~SAUDAÇÕES
+[8] ~DIA A DIA
+[9] ~SENTIMENTOS
+[10] ~DIFÍCEIS
+[11] ~UNIÃO
+[12] ~???
+[13] ~VOLTAR

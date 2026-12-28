@@ -1,0 +1,11 @@
+# Fala Fácil: botões.
+#! nomes dialogo tela=42
+
+[0] f6fda10d33
+PRONTO
+
+[1] 1507c40f04
+VOLTAR
+
+[2] 5860c84587
+SAIR

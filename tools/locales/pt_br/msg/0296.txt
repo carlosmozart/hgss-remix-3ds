@@ -1,0 +1,62 @@
+# Fala Fácil: frases de quem vence a batalha.
+#! nomes dialogo
+
+[0] 678776c126 largura=183
+Venci!\n{STRVAR_1 28, 0, 0}!
+
+[1] 2da3ebae0b largura=183
+Venci!\nVenci com {STRVAR_1 28, 0, 0}!
+
+[2] 20d88ac0bf largura=183
+{STRVAR_1 28, 0, 0} é forte,\nnão é?
+
+[3] 351cbb4b5d largura=183
+No fim, é {STRVAR_1 28, 0, 0}\n{STRVAR_1 28, 1, 0}!
+
+[4] 403a5dc5a5 largura=183
+{STRVAR_1 28, 0, 0}, oba!
+
+[5] a3a67b65ff largura=183
+Oba, {STRVAR_1 28, 0, 0}!\n{STRVAR_1 28, 1, 0}!
+
+[6] ca6ba75489 largura=183
+Desculpe, é {STRVAR_1 28, 0, 0}\n{STRVAR_1 28, 1, 0}.
+
+[7] 4349caca34 largura=183
+{STRVAR_1 28, 0, 0}!\nAgradeço!
+
+[8] 04ca23606c largura=183
+O que eu sinto agora é\n{STRVAR_1 28, 0, 0}!
+
+[9] 8a53624810 largura=183
+Eu queria que todos vissem\n{STRVAR_1 28, 0, 0}!
+
+[10] 897d00e6de largura=183
+Foi tudo graças a\n{STRVAR_1 28, 0, 0}.
+
+[11] 8668e78ba6 largura=183
+Acho que venci com\n{STRVAR_1 28, 0, 0}!
+
+[12] 8c5b39496c largura=183
+A minha maior alegria é\n{STRVAR_1 28, 0, 0}!
+
+[13] 0563bb8f6b largura=183
+{STRVAR_1 28, 0, 0} garantiu\na vitória!
+
+[14] b8e4f186f6 largura=183
+{STRVAR_1 28, 0, 0}\nfoi muito bom!
+
+[15] 285c826e48 largura=183
+{STRVAR_1 28, 0, 0}\nfoi divertido, não foi?
+
+[16] bbdfbf706e largura=183
+Hã?\n{STRVAR_1 28, 0, 0}?!
+
+[17] a57b8d3101 largura=183
+{STRVAR_1 28, 0, 0} é o máximo!
+
+[18] 1d6d2d8c46 largura=183
+Alegria!\n{STRVAR_1 28, 0, 0}, alegria!
+
+[19] dda1fa2efd largura=183
+Que tal essa?!\n{STRVAR_1 28, 0, 0}!

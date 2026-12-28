@@ -1,0 +1,5 @@
+# Fala Fácil: botões.
+#! nomes dialogo tela=42
+[0] ~PRONTO
+[1] ~VOLTAR
+[2] ~SAIR

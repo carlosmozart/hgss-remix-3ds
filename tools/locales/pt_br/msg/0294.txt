@@ -1,0 +1,62 @@
+# Fala Fácil: frases do começo da batalha.
+#! nomes dialogo
+
+[0] b2922933c1 largura=183
+Por favor!\n{STRVAR_1 28, 0, 0}!
+
+[1] e3817c1284 largura=183
+Vai! {STRVAR_1 28, 0, 0}!
+
+[2] ef2287cb8d largura=183
+Vou batalhar com\n{STRVAR_1 28, 0, 0}!
+
+[3] 70188a70f9 largura=183
+É {STRVAR_1 28, 0, 0}!
+
+[4] 8350b1fbbe largura=183
+{STRVAR_1 28, 0, 0}, eu vou\ncom {STRVAR_1 28, 1, 0}!
+
+[5] e1fe00a114 largura=183
+Veja só: {STRVAR_1 28, 0, 0}!
+
+[6] b5a217da1b largura=183
+Vou mostrar {STRVAR_1 28, 0, 0}!
+
+[7] cfd1a0c189 largura=183
+Agora!\n{STRVAR_1 28, 0, 0}!
+
+[8] 1cb9ec1573 largura=183
+Minha estratégia:\n{STRVAR_1 28, 0, 0}!
+
+[9] 9d2a39ee9e largura=183
+Eu vou {STRVAR_1 28, 0, 0}!
+
+[10] 0653355717 largura=183
+Vou surpreender com\n{STRVAR_1 28, 0, 0}!
+
+[11] b8e7761627 largura=183
+Este é o começo de\n{STRVAR_1 28, 0, 0}!
+
+[12] 24a6a28f3c largura=183
+Esta batalha é\n{STRVAR_1 28, 0, 0}!
+
+[13] 159fc6c286 largura=183
+Acho que não perco\nem {STRVAR_1 28, 0, 0}!
+
+[14] ac5d9d9a1f largura=183
+A equipe {STRVAR_1 28, 0, 0} chegou!
+
+[15] d3a6b2f993 largura=183
+Você acha que pode vencer\n{STRVAR_1 28, 0, 0}?
+
+[16] 4713d859c6 largura=183
+{STRVAR_1 28, 0, 0}!\nPoder de {STRVAR_1 28, 1, 0}!
+
+[17] a28ba50f35 largura=183
+Este é o Pokémon\n{STRVAR_1 28, 0, 0}!
+
+[18] aa945addb5 largura=183
+{STRVAR_1 28, 0, 0} não vai perder!
+
+[19] 129721a6a8 largura=183
+Por favor, {STRVAR_1 28, 0, 0}!\n{STRVAR_1 28, 1, 0}!

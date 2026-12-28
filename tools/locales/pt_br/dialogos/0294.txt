@@ -1,0 +1,22 @@
+# Fala Fácil: frases do começo da batalha.
+#! nomes dialogo
+[0] ~183:Por favor!//{V28, 0, 0}!
+[1] ~183:Vai! {V28, 0, 0}!
+[2] ~183:Vou batalhar com//{V28, 0, 0}!
+[3] ~183:É {V28, 0, 0}!
+[4] ~183:{V28, 0, 0}, eu vou//com {V28, 1, 0}!
+[5] ~183:Veja só: {V28, 0, 0}!
+[6] ~183:Vou mostrar {V28, 0, 0}!
+[7] ~183:Agora!//{V28, 0, 0}!
+[8] ~183:Minha estratégia://{V28, 0, 0}!
+[9] ~183:Eu vou {V28, 0, 0}!
+[10] ~183:Vou surpreender com//{V28, 0, 0}!
+[11] ~183:Este é o começo de//{V28, 0, 0}!
+[12] ~183:Esta batalha é//{V28, 0, 0}!
+[13] ~183:Acho que não perco//em {V28, 0, 0}!
+[14] ~183:A equipe {V28, 0, 0} chegou!
+[15] ~183:Você acha que pode vencer//{V28, 0, 0}?
+[16] ~183:{V28, 0, 0}!//Poder de {V28, 1, 0}!
+[17] ~183:Este é o Pokémon//{V28, 0, 0}!
+[18] ~183:{V28, 0, 0} não vai perder!
+[19] ~183:Por favor, {V28, 0, 0}!//{V28, 1, 0}!

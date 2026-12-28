@@ -1,0 +1,62 @@
+# Fala Fácil: frases da Sala União.
+#! nomes dialogo
+
+[0] 89dd15cbc0 largura=183
+{STRVAR_1 28, 0, 0}!\nOlá!
+
+[1] 879c3ac01a largura=183
+Muito prazer!\nAdoro {STRVAR_1 28, 0, 0}!
+
+[2] fae2ee2ae4 largura=183
+Eu treino {STRVAR_1 28, 0, 0}!\nBatalhe comigo!
+
+[3] 3d9754ac8a largura=183
+Vamos trocar!\nOfereço {STRVAR_1 28, 0, 0}!
+
+[4] d3b33d4ebe largura=183
+Vamos trocar!\nQuero {STRVAR_1 28, 0, 0}!
+
+[5] 056c7b23a5 largura=183
+Entrei na Sala União.
+
+[6] e3bf958449 largura=183
+Vamos desenhar!\nQuero desenhar {STRVAR_1 28, 0, 0}!
+
+[7] 6ad8e05726 largura=183
+Preciso ir!\n{STRVAR_1 28, 0, 0}!
+
+[8] 8fcde38480 largura=183
+Quero ficar na minha…
+
+[9] 02ee29316d largura=183
+Alguém quer\n{STRVAR_1 28, 0, 0}?
+
+[10] 0a2035d05e largura=183
+Vamos {STRVAR_1 28, 0, 0}!
+
+[11] f55daa3b07 largura=183
+Quer {STRVAR_1 28, 0, 0}?
+
+[12] 0b9310dbc6 largura=183
+Quero {STRVAR_1 28, 0, 0}!
+
+[13] d9e172ae23 largura=183
+OK!
+
+[14] f5b50310f4 largura=183
+Não quero\n{STRVAR_1 28, 0, 0}.
+
+[15] 5d548ca914 largura=183
+Agora vou esperar no\nColiseu.
+
+[16] 29f63a3aff largura=183
+Fale comigo!
+
+[17] 2950b7031e largura=183
+Você sabe onde eu estou?
+
+[18] 2d627cfc93 largura=183
+Quero trocar {STRVAR_1 28, 0, 0}.\nFale comigo.
+
+[19] 260b18377b largura=183
+Quero batalha {STRVAR_1 28, 0, 0}!\nFale comigo!

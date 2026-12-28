@@ -383,6 +383,10 @@ Escolhas do projeto; não achei nome oficial para as Copas.
   neutra quando há e masculino quando não há.
 - Diferenças: BOAS-VINDAS em vez de BEM-VINDO, por ser neutro; RENDER-SE em vez de RENDER.
 - Sala União: INDIVIDUAL, DUPLA, MISTA, MÚLTIPLA; CÓD. AMIGO (Friend Code) e CHAT DE VOZ.
+- Grupos: ESTADO, TREINADOR, PESSOAS, SAUDAÇÕES, DIA A DIA (Lifestyle), SENTIMENTOS, DIFÍCEIS
+  (Tough Words) e UNIÃO. Confirm é PRONTO, para caber no botão.
+- Frases (`dialogos/0292.txt` a `0296.txt`): a palavra pode ser de qualquer gênero e número, então
+  não leva artigo nem adjetivo que dependa dela, sempre que der.
 - Howling é MICROFONIA; Gommage, ESFOLIAÇÃO; Money Rate, JUROS; Ace Card, TRUNFO.
 
 ### Menu do port (L + R + Y)

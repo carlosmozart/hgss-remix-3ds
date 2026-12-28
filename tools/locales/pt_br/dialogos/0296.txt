@@ -1,0 +1,22 @@
+# Fala Fácil: frases de quem vence a batalha.
+#! nomes dialogo
+[0] ~183:Venci!//{V28, 0, 0}!
+[1] ~183:Venci!//Venci com {V28, 0, 0}!
+[2] ~183:{V28, 0, 0} é forte,//não é?
+[3] ~183:No fim, é {V28, 0, 0}//{V28, 1, 0}!
+[4] ~183:{V28, 0, 0}, oba!
+[5] ~183:Oba, {V28, 0, 0}!//{V28, 1, 0}!
+[6] ~183:Desculpe, é {V28, 0, 0}//{V28, 1, 0}.
+[7] ~183:{V28, 0, 0}!//Agradeço!
+[8] ~183:O que eu sinto agora é//{V28, 0, 0}!
+[9] ~183:Eu queria que todos vissem//{V28, 0, 0}!
+[10] ~183:Foi tudo graças a//{V28, 0, 0}.
+[11] ~183:Acho que venci com//{V28, 0, 0}!
+[12] ~183:A minha maior alegria é//{V28, 0, 0}!
+[13] ~183:{V28, 0, 0} garantiu//a vitória!
+[14] ~183:{V28, 0, 0}//foi muito bom!
+[15] ~183:{V28, 0, 0}//foi divertido, não foi?
+[16] ~183:Hã?//{V28, 0, 0}?!
+[17] ~183:{V28, 0, 0} é o máximo!
+[18] ~183:Alegria!//{V28, 0, 0}, alegria!
+[19] ~183:Que tal essa?!//{V28, 0, 0}!

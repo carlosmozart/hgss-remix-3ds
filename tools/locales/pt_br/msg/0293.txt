@@ -1,0 +1,62 @@
+# Fala Fácil: frases de apresentação.
+#! nomes dialogo
+
+[0] 13b6416008 largura=183
+Olá!\n{STRVAR_1 28, 0, 0}!
+
+[1] bd782f6566 largura=183
+Adoro {STRVAR_1 28, 0, 0}!
+
+[2] b3c69748db largura=183
+Adoro {STRVAR_1 28, 0, 0}!\nE também {STRVAR_1 28, 1, 0}!
+
+[3] 4a9a82715c largura=183
+Isto é {STRVAR_1 28, 0, 0} e é\n{STRVAR_1 28, 1, 0}, não é?
+
+[4] 4f31eafb60 largura=183
+Faço qualquer coisa por\n{STRVAR_1 28, 0, 0}!
+
+[5] 699bfb8e4d largura=183
+Isto é {STRVAR_1 28, 0, 0} e é\n{STRVAR_1 28, 1, 0}!
+
+[6] 500b5e56bd largura=183
+{STRVAR_1 28, 0, 0} é\n{STRVAR_1 28, 1, 0} de verdade!
+
+[7] 9e99cead5d largura=183
+Talvez seja {STRVAR_1 28, 0, 0}…
+
+[8] 36bb658f61 largura=183
+Só sobrou\n{STRVAR_1 28, 0, 0}!
+
+[9] 82c51d314b largura=183
+É {STRVAR_1 28, 0, 0}!\nÉ {STRVAR_1 28, 1, 0}!
+
+[10] 366347fd92 largura=183
+No fim, prefiro\n{STRVAR_1 28, 0, 0}!
+
+[11] b3ac4f562e largura=183
+{STRVAR_1 28, 0, 0} é\n{STRVAR_1 28, 1, 0}?
+
+[12] 71597895cc largura=183
+Gosta de {STRVAR_1 28, 0, 0}?
+
+[13] f4e797837a largura=183
+O que você acha de\n{STRVAR_1 28, 0, 0}?
+
+[14] 91302d6a18 largura=183
+{STRVAR_1 28, 0, 0} é tão\n{STRVAR_1 28, 1, 0}!
+
+[15] a3fa9f807d largura=183
+{STRVAR_1 28, 0, 0} são\n{STRVAR_1 28, 1, 0}!
+
+[16] ecbb98bb16 largura=183
+{STRVAR_1 28, 0, 0}, né?
+
+[17] 1a7415161f largura=183
+Já viu {STRVAR_1 28, 0, 0}?\nÉ {STRVAR_1 28, 1, 0}!
+
+[18] 9f09cee50f largura=183
+Com licença…\nÉ {STRVAR_1 28, 0, 0}!
+
+[19] cd016ab391 largura=183
+{STRVAR_1 28, 0, 0}, né?\n{STRVAR_1 28, 1, 0}!

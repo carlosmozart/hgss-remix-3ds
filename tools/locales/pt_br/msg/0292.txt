@@ -1,0 +1,62 @@
+# Fala Fácil: frases de quem perde a batalha.
+#! nomes dialogo
+
+[0] bad3e5f914 largura=183
+Você venceu…\n{STRVAR_1 28, 0, 0}!
+
+[1] 4fb49aae1b largura=183
+{STRVAR_1 28, 0, 0} era tudo\no que eu queria evitar…
+
+[2] 088ef545dc largura=183
+Buááá!\n{STRVAR_1 28, 0, 0}!
+
+[3] 40b2d3e15f largura=183
+Quero ir para casa com\n{STRVAR_1 28, 0, 0}…
+
+[4] 4c2f89d698 largura=183
+{STRVAR_1 28, 0, 0}!\n{STRVAR_1 28, 1, 0}!
+
+[5] 0f4bd562d3 largura=183
+Será que é…?\n{STRVAR_1 28, 0, 0}…?
+
+[6] 798664ecde largura=183
+{STRVAR_1 28, 0, 0}!\nQue horror!
+
+[7] c8fa122ba3 largura=183
+Eu também confiava em\n{STRVAR_1 28, 0, 0}.
+
+[8] c9a16669b2 largura=183
+Você é {STRVAR_1 28, 0, 0},\nnão é?
+
+[9] 213a13dcb1 largura=183
+{STRVAR_1 28, 0, 0}!\nNão pode ser outra coisa.
+
+[10] ed807872be largura=183
+Que raiva! Não pude fazer nada…\nÉ {STRVAR_1 28, 0, 0}!
+
+[11] f32636e6cc largura=183
+{STRVAR_1 28, 0, 0} me entristece…
+
+[12] e386bd111f largura=183
+Que pena de\n{STRVAR_1 28, 0, 0}!
+
+[13] 86d3fd51cc largura=183
+O que eu sinto agora é\n{STRVAR_1 28, 0, 0}…
+
+[14] f3aceb993b largura=183
+Perdi, mas venci em\n{STRVAR_1 28, 0, 0}!
+
+[15] 1a22b6e328 largura=183
+Eu teria vencido se fosse\n{STRVAR_1 28, 0, 0}…
+
+[16] 5c702d4500 largura=183
+Agora só penso em\n{STRVAR_1 28, 0, 0}!
+
+[17] 31a9249df8 largura=183
+O jeito que eu perdi…\nParece {STRVAR_1 28, 0, 0}…
+
+[18] 8978236cdc largura=183
+{STRVAR_1 28, 0, 0} não é\n{STRVAR_1 28, 1, 0}?
+
+[19] 66d7e008e2 largura=183
+Puxa… Isso é mesmo\n{STRVAR_1 28, 0, 0}…
