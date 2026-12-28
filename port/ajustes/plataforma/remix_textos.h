@@ -1,11 +1,13 @@
 /* Remix: textos e graficos em portugues, lidos do cartao no lugar de arquivos da ROM.
- * Vem de tools/localize_portuguese.py --gerar (a/0/2/7) e tools/graficos_portugues.py (a/0/6/8, Pokedex). Entram como se
+ * Vem de tools/localize_portuguese.py --gerar (a/0/2/7) e tools/graficos_portugues.py (a/0/6/8, Pokedex); as
+ * imagens com palavras, de varios arquivos, vem juntas de tools/imagens_portugues.py. Entram como se
  * estivessem depois do fim da ROM: a entrada de cada um na tabela de arquivos passa a apontar para la, e o cache da ROM
  * serve tudo do mesmo jeito. Sem o arquivo, ou se ele nao servir, o jogo usa o da ROM. */
-#define REMIX_ARQS 2
+#define REMIX_ARQS 3
 static struct { const char *caminho; u32 n, base, size; } rt[REMIX_ARQS] = {   /* n: arquivos dentro do NARC no SoulSilver (US) */
     { "sdmc:/3ds/soulsilver3ds/textos_pt.narc", 829u, 0, 0 },
     { "sdmc:/3ds/soulsilver3ds/zukan_pt.narc", 123u, 0, 0 },
+    { "sdmc:/3ds/soulsilver3ds/imagens_pt.bin", 0, 0, 0 },   /* n: sem uso, ver P3DS_RemixImagens */
 };
 static u32 rtRom, rtFim;    /* tamanho real da ROM; fim do ultimo arquivo do cartao (0 = nenhum) */
 
@@ -23,6 +25,29 @@ u32 P3DS_RemixArquivo(int qual, unsigned char *ent, u32 romSize) {
     rt[qual].base = (romSize + BLK - 1) / BLK * BLK; rt[qual].size = (u32)n; rtFim = rt[qual].base + rt[qual].size;
     const u32 v[2] = { rt[qual].base, rtFim }; memcpy(ent, v, 8);
     PSPNativeMemLog("[TEXTOS] %s em uso (%lu bytes)", nome, (unsigned long)n);
+    return rtFim;
+}
+
+/* Imagens com palavras: 'RMXI', quantidade e, por arquivo, numero na ROM, tamanho na ROM, inicio e tamanho no pacote.
+ * O tamanho na ROM precisa bater em todos, senao nada muda. fat/nFat: a tabela de arquivos e quantas entradas ela tem. */
+u32 P3DS_RemixImagens(unsigned char *fat, u32 nFat, u32 romSize) {
+    FILE *f = fopen(rt[2].caminho, "rb");
+    if (!f) { PSPNativeMemLog("[TEXTOS] sem imagens_pt.bin: usa a ROM"); return romSize; }
+    u32 h[2] = { 0, 0 }, v[64][4], e[2]; long n = -1;
+    int ok = fread(h, 4, 2, f) == 2 && !memcmp(h, "RMXI", 4) && h[1] && h[1] <= 64 && fread(v, 16, h[1], f) == h[1]
+          && !fseek(f, 0, SEEK_END) && (n = ftell(f)) > 0 && (u32)n < 0x2000000u;
+    fclose(f);
+    for (u32 i = 0; ok && i < h[1]; i++) {
+        ok = v[i][0] < nFat && v[i][2] <= (u32)n && v[i][3] <= (u32)n - v[i][2];
+        if (ok) { memcpy(e, fat + v[i][0] * 8, 8); ok = e[1] - e[0] == v[i][1]; }
+    }
+    if (!ok) { PSPNativeMemLog("[TEXTOS] imagens_pt.bin invalido (%ld bytes): usa a ROM", n); return romSize; }
+    if (!rtFim) rtRom = romSize;
+    rt[2].base = (romSize + BLK - 1) / BLK * BLK; rt[2].size = (u32)n; rtFim = rt[2].base + rt[2].size;
+    for (u32 i = 0; i < h[1]; i++) {
+        e[0] = rt[2].base + v[i][2]; e[1] = e[0] + v[i][3]; memcpy(fat + v[i][0] * 8, e, 8);
+    }
+    PSPNativeMemLog("[TEXTOS] imagens_pt.bin em uso (%lu arquivos)", (unsigned long)h[1]);
     return rtFim;
 }
 

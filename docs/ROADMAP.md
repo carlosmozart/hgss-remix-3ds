@@ -293,8 +293,7 @@ Pokédex estão conferidas no console.
 
 ## Fase 5 — Menus, batalha e gráficos
 
-- [x] Menu principal, opções, menu Start, salvar. Conferidos no Azahar; “YES” e “NO”
-      são imagens e seguem em inglês.
+- [x] Menu principal, opções, menu Start, salvar. Conferidos no Azahar.
 - [x] Bolsa e equipe. Vistos no Azahar: bolsos, ações, dar item, ensinar MT e trocar
       de lugar. Falta ver descartar, vender, Cartas, Cápsulas e as regras de torneio.
 - [x] Resumo e Fitas (`0424`), PC (`0024`, `0025` e parte do `0191`), Cartas (`0232`,
@@ -313,15 +312,21 @@ Pokédex estão conferidas no console.
         o Relembrador de Golpes e o Castelo de Batalha.
   - [ ] Batalha por conexão e gravações (`0300`, `0638`).
 - [x] Pokégear: telefone, rádio, mapa e cartões. Agenda, uma ligação, mapa e temas vistos no
-      Azahar; falta ver um programa de rádio e o registro de contatos. O dia da semana do
-      relógio é imagem em inglês.
-- [x] Pergunta da tela do nome (`0249`). As teclas UPPER, lower, BACK e OK são imagem em inglês.
+      Azahar; falta ver um programa de rádio e o registro de contatos.
+- [x] Pergunta da tela do nome (`0249`).
 - [x] Pokédex (`0802`): lista, detalhes, área, tamanho, formas e busca, com a busca por
       altura e peso em metros e quilos (ajuste `9590`). As espécies não mudam de nome,
       então a ordem alfabética é a do jogo.
 - [x] Imagens da Pokédex: `tools/graficos_portugues.py` redesenha botões e títulos a
       partir da ROM do jogador e gera `zukan_pt.narc`, que vai para o cartão junto do
       `textos_pt.narc`. Serve de modelo para os outros gráficos com palavras.
+- [x] Demais imagens com palavras: `tools/imagens_portugues.py` redesenha tipos, estados,
+      PS, Cartão de Treinador, teclado do nome, dias do Pokégear, Sim e Não, categorias de
+      Concurso e placas do Pokéathlon em 17 arquivos da ROM e gera `imagens_pt.bin`. As
+      peças da barra da batalha ficam no código (ajuste `9598`). Os nomes estão no glossário.
+  - [ ] Ver em jogo as placas das outras provas do Pokéathlon; as da Barreira de Choque foram
+        vistas no Azahar. Ver também as caixas da batalha em dupla.
+  - [ ] Imagens das funções de conexão e da Praça, junto com os textos delas.
 - [x] Pokéathlon, Safári e Fronteira de Batalha.
 - [x] Menu de configurações do port (L + R + Y): `port/ajustes/plataforma/menu_pt.py`.
 - [ ] Botões do painel inferior do port (BOXES, SEARCH, WX) e páginas Y da batalha.
@@ -607,6 +612,6 @@ Ainda sem resposta: os outros itens da Fase 0 e as pendências de
 
 1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
    conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Traduzir o que ainda aparece em inglês na campanha: imagens com
-   palavras (Cartão de Treinador, tipos, títulos), Registro de Batalhas (`msg_0013`,
-   `msg_0026`), nomes de Selos e Acessórios, e as funções de conexão.
+2. Traduzir o que ainda aparece em inglês na campanha: Registro de
+   Batalhas (`msg_0013`, `msg_0026`), nomes de Selos e Acessórios, e as funções de
+   conexão, com as imagens delas.

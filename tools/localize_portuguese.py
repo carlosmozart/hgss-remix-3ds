@@ -265,7 +265,12 @@ def mostrar(numero: int, so_faltam: bool) -> None:
 # --- leitura da ROM -------------------------------------------------------------------------
 
 def arquivo_da_rom(rom: bytes, caminho: str) -> bytes:
-    fnt, _, fat, _ = struct.unpack_from('<4I', rom, 0x40)
+    inicio, fim = struct.unpack_from('<II', rom, struct.unpack_from('<I', rom, 0x48)[0] + 8 * numero_na_rom(rom, caminho))
+    return rom[inicio:fim]
+
+
+def numero_na_rom(rom: bytes, caminho: str) -> int:
+    fnt = struct.unpack_from('<I', rom, 0x40)[0]
     pasta = 0xF000
     *pastas, nome = caminho.split('/')
     for parte in pastas + [nome]:
@@ -284,8 +289,7 @@ def arquivo_da_rom(rom: bytes, caminho: str) -> bytes:
                 p += 2
             else:
                 if achado == parte:
-                    inicio, fim = struct.unpack_from('<II', rom, fat + 8 * primeiro)
-                    return rom[inicio:fim]
+                    return primeiro
                 primeiro += 1
     raise AssertionError
 

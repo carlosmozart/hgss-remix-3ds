@@ -101,6 +101,7 @@ compilar() {
     # Textos e graficos em portugues: copiar para sdmc:/3ds/soulsilver3ds/. Tem conteudo da ROM: nao distribuir.
     python3 "$AJUSTES/../../tools/localize_portuguese.py" --gerar "$rom" --saida "$saida/textos_pt.narc"
     python3 "$AJUSTES/../../tools/graficos_portugues.py" "$rom" --saida "$saida/zukan_pt.narc"
+    python3 "$AJUSTES/../../tools/imagens_portugues.py" "$rom" --saida "$saida/imagens_pt.bin"
     echo "Copiado para $saida"
   fi
   local g passo_remix

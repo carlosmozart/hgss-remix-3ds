@@ -369,3 +369,15 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
 
 - Abas: VISUAL, BATALHA, JOGO, SISTEMA e TESTES. Nomes e explicações em
   `port/ajustes/plataforma/menu_pt.py`; as chaves do `config.txt` não mudam.
+
+### Imagens com palavras
+
+- Desenhadas por `tools/imagens_portugues.py` a partir da ROM do jogador; as peças da barra
+  da batalha, que ficam no código, por `port/ajustes/9598_remix_barra_ps.py`.
+- Placas de tipo (32 pontos de largura): só FANTASM, TERREST e ESPERT são cortadas.
+- Estados: PAR, CON (congelado), DOR (dormindo), ENV (envenenado), QUE (queimado) e DES
+  (desmaiado). HP é PS.
+- Pokégear: DOM, SEG, TER, QUA, QUI, SEX, SÁB; no visor largo, DOMINGO, SEGUNDA, TERÇA e QUARTA.
+- Pokéathlon: FIM!, NOVO RECORDE!, PRONTO?, RODADA, GANHE PONTOS, VOLTAS:, TROCAR, PAF! (Hit),
+  PEGOU! (Get), GOL!, JOGADOR, PONTOS e 1º a 12º.
+- Ficam em inglês: marcas e enfeites (POKéATHLON, SILPH CO.), EXP, “Lv”, OK, SELECT e START.
