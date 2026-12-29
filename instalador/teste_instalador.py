@@ -71,6 +71,9 @@ class Testes(unittest.TestCase):
         self.assertNotIn(nome, t)
         self.assertNotIn('fulano', t)
 
+    def test_linha_sem_cor(self):
+        self.assertEqual(I.limpa_linha(b'10%\r\x1b[1m==> Montando\x1b[0m\r\n'), '==> Montando')
+
     def test_explica(self):
         self.assertIn('memória', I.explica('a\ncc1: out of memory allocating 65536 bytes'))
         self.assertIn('internet', I.explica("fatal: unable to access 'https://github.com/': x"))

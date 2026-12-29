@@ -116,6 +116,12 @@ def cartoes():
     return achou
 
 
+def limpa_linha(crua):
+    """Uma linha do Ubuntu sem os codigos de cor do terminal."""
+    linha = crua.replace(b'\0', b'').decode('utf-8', 'replace').rstrip()
+    return re.sub(r'\x1b\[[0-9;?]*[A-Za-z]', '', linha.rsplit('\r', 1)[-1])
+
+
 def limpa_nome(texto):
     """Tira o nome da pasta do usuario do registro, que as pessoas vao mandar para outras."""
     nome = Path.home().name
@@ -201,8 +207,7 @@ class Montagem:
                              stderr=subprocess.STDOUT, creationflags=SEM_JANELA)
         texto = []
         for i, crua in enumerate(iter(p.stdout.readline, b'')):
-            linha = crua.replace(b'\0', b'').decode('utf-8', 'replace').rstrip()
-            linha = linha.rsplit('\r', 1)[-1]
+            linha = limpa_linha(crua)
             if not linha:
                 continue
             texto.append(linha)

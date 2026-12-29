@@ -339,6 +339,13 @@ Corrigidos em 28/12/2026 e vistos no emulador:
 - **Busca DexNav:** só acha Pokémon com os Selvagens visíveis ligados; agora o painel avisa.
 - **Menu inicial:** “Online Settings” virou AJUSTES DE CONEXÃO (`port/ajustes/9596_remix_menu_conexao.py`).
 
+- **Travada ao mudar opções** (visto no New 3DS em 28/12/2026). O menu L + R + Y lia, gravava e relia o `config.txt` do cartão
+  para cada opção mudada, com o jogo parado. Agora a opção vale na memória, e uma tarefa grava tudo de uma vez, 0,4 s depois
+  da última mudança. HOME, tampa e saída gravam antes ([`remix_grava.h`](../port/ajustes/plataforma/remix_grava.h), com
+  teste em `teste_grava.c`). Falta confirmar no console.
+- **Avisos em inglês** que estavam escritos no código: o do PC em qualquer lugar (ajuste `9592`) e mais 44, como o de shiny
+  por perto e os itens que o parceiro acha ([`avisos_pt.py`](../port/ajustes/plataforma/avisos_pt.py)).
+
 ## Pedras de evolução em Goldenrod
 
 Pedido em 27/12/2026: vender as pedras em Goldenrod, liberadas conforme o número de

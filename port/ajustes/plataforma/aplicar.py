@@ -17,6 +17,7 @@ aqui = Path(__file__).resolve().parent
 rel = 'soulsilver3ds/platform/'
 textos = {}
 sys.path.insert(0, str(aqui))
+import avisos_pt  # noqa: E402
 import menu_pt  # noqa: E402
 import painel_pt  # noqa: E402
 
@@ -39,7 +40,16 @@ troca(c, 'int P3DS_CfgDefault(const char *key, int def) { for (',
       '#include "remix_cfg.h"\nint P3DS_CfgDefault(const char *key, int def) { int rv; if (RemixCfgFixed(key, &rv) || RemixCfgStart(key, &rv)) return rv; for (')
 troca(c, 'int P3DS_CfgInt(const char *key, int def) {\n', 'int P3DS_CfgInt(const char *key, int def) {\n    { int rv; if (RemixCfgFixed(key, &rv)) return rv; }\n')
 troca(c, 'int tbl = 0; if (!found) for (', 'int tbl = 0; if (!found && RemixCfgStart(key, &v)) tbl = 1; else if (!found) for (')
-troca(c, 'void P3DS_CfgWrite(const char *key, int val) {\n', 'void P3DS_CfgWrite(const char *key, int val) {\n    { int rv; if (RemixCfgFixed(key, &rv)) return; }\n')
+# gravacao em segundo plano: trocar uma opcao parava o jogo enquanto o cartao era lido e gravado
+carrega(c)
+ini = textos[c].find('void P3DS_CfgWrite(const char *key, int val) {\n')
+fim = textos[c].find('(setting lost on restart)", key, val); }\n', ini)
+if ini < 0 or fim < 0:
+    sys.exit('base limpa: psp_ctru.c: P3DS_CfgWrite nao encontrado')
+troca(c, textos[c][ini:textos[c].index('\n', fim) + 1], '#include "remix_grava.h"\n')
+troca('main3ds.c', 'PSPNative_SyncBackupIdle(why); P3DS_TaskFlush(1);', 'PSPNative_SyncBackupIdle(why); P3DS_TaskFlush(1); { extern int P3DS_CfgFlush(void); P3DS_CfgFlush(); }')
+troca('main3ds.c', '    PSPNative_CloseBackup();\n', '    PSPNative_CloseBackup();\n    { extern int P3DS_CfgEnd(void); if (!P3DS_CfgEnd()) PSPNativeMemLog("[3DS] exit: settings writer did not stop in time"); } /* remix */\n')
+troca('main3ds.c', 'void saveScale(void) {\n', 'void saveScale(void) {\n    { extern int P3DS_CfgFlush(void); P3DS_CfgFlush(); } /* remix */\n')
 
 # --- Fronteira de Batalha: a biblioteca grafica corta o bloco de desenhos da camada BG2 (blockID % 8), o que o DS nao faz.
 #     As salas pedem o bloco 8 (0x20000), os desenhos iam para o 0 e cobriam a camada de texto: fundo embaralhado, sem moldura.
@@ -300,14 +310,15 @@ static void drawToast(u32*img,u64 now){
 troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')
 
 # --- painel da tela de baixo em portugues (painel_pt.py); por ultimo, porque as trocas acima procuram o ingles
-golpes, habilidades, naturezas = {}, {}, {}
+golpes, habilidades, naturezas, artigos = {}, {}, {}, {}
 ferramentas = aqui.parents[2] / 'tools'
 if (ferramentas / 'localize_portuguese.py').exists():
     sys.path.insert(0, str(ferramentas))
     import localize_portuguese
-    golpes, habilidades, naturezas = ({i: t[2] for i, t in localize_portuguese.ler_catalogo(localize_portuguese.CATALOGOS / n)[1].items()}
-                                      for n in ('0750.txt', '0720.txt', '0034.txt'))
+    golpes, habilidades, naturezas, artigos = ({i: t[2] for i, t in localize_portuguese.ler_catalogo(localize_portuguese.CATALOGOS / n)[1].items()}
+                                      for n in ('0750.txt', '0720.txt', '0034.txt', '0223.txt'))
 painel_pt.aplicar(troca, carrega, textos, golpes, habilidades, naturezas)
+avisos_pt.aplicar(troca, artigos)
 
 # --- DexNav: quem aparece na busca e um dos Selvagens visiveis (wild_vis). Com eles desligados, a busca ficava em
 #     "Procurando..." para sempre; agora o painel e o aviso dizem o que ligar.
@@ -342,7 +353,7 @@ for nome, texto in textos.items():
     if destino.read_bytes() != texto.encode():
         destino.write_bytes(texto.encode())
         print('base limpa: alterado', nome)
-for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp')):
+for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_grava.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp')):
     texto = (aqui / cab).read_bytes().replace(b'\r\n', b'\n')
     destino = port / rel / cab
     if not destino.exists() or destino.read_bytes() != texto:
