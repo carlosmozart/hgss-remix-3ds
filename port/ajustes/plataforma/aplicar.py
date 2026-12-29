@@ -78,12 +78,43 @@ troca('../full/Makefile', '\telse $(BT) makebanner -i build/cia/banner.png',
 # piscavam como listras escuras nas entradas de batalha e nas trocas de mapa. Centro e laterais usam os mesmos registros.
 troca('gpuscale.c', 'hLeft = 3; } else if (hLeft) { hLeft--; if (!hLeft) hAmt = 0; } }', '} else hAmt = 0; }')
 troca('gpuscale.c', 'static unsigned hAmt, hLeft;', 'static unsigned hAmt;')
+# menus largos (resumo, equipe, Bolsa, Pokedex, PC): widecomp deixava o escurecimento das laterais para gpuscale, e gpuscale
+# achava que ja estava feito. So o centro escurecia: um quadrado preto ao abrir e fechar o resumo (video do autor, 28/12/2026).
+troca('widecomp.c', '&& !(side && (bgBld & 1))) {', '&& !(side && objMark && (bgBld & 1))) {')
+troca('widecomp.c', '            if (side) strip[y * 64 + (X < 32 ? X : X - 256)] = ',
+      '            if (side && !objMark && mm) { if (mm == 1) { r += (255 - r) * mf / 16; g += (255 - g) * mf / 16; b += (255 - b) * mf / 16; } else { r -= r * mf / 16; g -= g * mf / 16; b -= b * mf / 16; } } /* remix */\n'
+      '            if (side) strip[y * 64 + (X < 32 ? X : X - 256)] = ')
+# 60 quadros por segundo: todos os personagens sao o mesmo quadrado, e um que nao foi desenhado no quadro anterior podia ser
+# casado com o vizinho a um bloco de distancia (16 pixels; o limite era 19) e aparecer no meio do caminho entre os dois, por um
+# instante. Agora ate 10 pixels de onde a camera o levaria, ou 6 parado na tela (o jogador). Video do autor na escola de Violet.
+troca('g3soft.cpp', ' if(bestA&&bsA<bs){best=bestA;bs=bsA;}\n if(best&&bs<lim*wr){',
+      ' if(J.n<24&&bs>=0.08f*wr&&!(bestA&&bsA<0.05f*wr))best=bestA=nullptr; /* remix */\n'
+      ' if(bestA&&bsA<bs){best=bestA;bs=bsA;}\n if(best&&bs<lim*wr){')
+# ilustracao de entrada (Torre do Sino, cavernas, florestas): e o BG2 na frente do 3D, e as laterais mostravam o cenario ou uma
+# neblina calculada por engano (barras cinza). Agora ficam pretas com ela e o cenario surge junto com o centro (map_preview_graphic.c).
+troca('render3ds.cpp', '/* Extend each covered DS edge pixel outwards, including all four corners.',
+      '/* remix: a ilustracao de entrada cobre a tela? devolve quanto do 3D ja aparece (0..16), ou -1 */\n'
+      'static int rxPreview(){const u32 dc=*(volatile u32*)PSPNative_GfxRegisters;if(!P3DS_InField||!(dc&0x400)||reg16(0x50)!=0x2144)return -1;\n'
+      ' const unsigned a=reg16(0x52)&31,b=(reg16(0x52)>>8)&31;if(a+b!=16||(reg16(12)&3)>=(reg16(8)&3))return -1;return (int)b;}\n'
+      '/* Extend each covered DS edge pixel outwards, including all four corners.')
+troca('render3ds.cpp', 'if(P3DS_WideHazeCfg()&&(!wideFxCfg()', 'if(rxPreview()<0&&P3DS_WideHazeCfg()&&(!wideFxCfg()')
+troca('render3ds.cpp', '  if(!P3DS_WideStrip[0]&&fillReady&&gpuOk==1){',
+      '  {const int pv=act&&P3DS_WideStrip[0]?rxPreview():-1;if(pv>=0){static u32 pvb[2][64*192];for(int e=0;e<2;e++)if(P3DS_WideStrip[e]){const u32*o=P3DS_WideStrip[e];\n'
+      '   for(int i=0;i<64*192;i++){const u32 c=o[i];pvb[e][i]=((((c>>24)*pv)>>4)<<24)|((((c>>16&255)*pv)>>4)<<16)|((((c>>8&255)*pv)>>4)<<8)|255;}P3DS_WideStrip[e]=pvb[e];}}} /* remix */\n'
+      '  if(!P3DS_WideStrip[0]&&fillReady&&gpuOk==1){')
+# o botao CAIXAS da equipe e desenhado por cima da tela pronta: ficava aceso com a tela ja escura
+troca('render3ds.cpp', 'const bool chip=P3DS_MobilePcChipFooterShown();',
+      'const unsigned rmb=reg16((power&0x8000)?0x106C:0x6C);const bool chip=P3DS_MobilePcChipFooterShown()&&!((rmb>>14)&&(rmb&31));')
 # versao do .cia: o menu HOME guarda o icone junto com ela e so o troca quando ela muda. O port usa o numero de commits, que
 # aqui e sempre 1 (baixamos um commit so); vale a data da montagem, em meias horas desde 28/12/2026.
 troca('../full/Makefile', 'CIA_RUN   ?= $(SSGIT_N)\nCIA_MAJOR ?= $(shell echo $$(($(CIA_RUN) / 64)))\nCIA_MINOR ?= $(shell echo $$(($(CIA_RUN) % 64)))\n',
       'REMIX_V := $(shell v=$$((($$(date +%s) - 1798416000) / 1800)); [ $$v -ge 17 ] || v=17; [ $$v -le 65535 ] || v=65535; echo $$v)\n'
       'CIA_MAJOR := $(shell echo $$(($(REMIX_V) / 1024)))\nCIA_MINOR := $(shell echo $$(($(REMIX_V) / 16 % 64)))\nCIA_MICRO := $(shell echo $$(($(REMIX_V) % 16)))\n')
 troca('../full/Makefile', '-minor $(CIA_MINOR) -micro 0', '-minor $(CIA_MINOR) -micro $(CIA_MICRO)')
+# versao do remix: o numero fica so em versao.txt e sai na tela de titulo, no menu HOME, no log e nos relatorios de erro
+versao = 'v' + (aqui / 'versao.txt').read_text().strip()
+troca('../full/Makefile', 'SSVER  := run $(SSGIT_N) ($(SSGIT_H))\n', f'SSVER  := {versao}\n')
+troca('ss3ds_settings_ui.h', '"run %d (%15[^)])"', '"v%d (%15[^)])"')  # o menu lia so o formato "run N" do port
 # icone e nome, no menu HOME e no Homebrew Launcher
 troca('../full/Makefile', '\t$(BT) makesmdh -s "SoulSilver 3DS" -l "Pokemon SoulSilver native New 3DS port" -p "$(SSVER)" -i build/cia/icon.png',
       '\t$(BT) makesmdh -s "SoulSilver Remix" -l "Pokemon SoulSilver Remix" -p "HGSS Remix, $(SSVER)" -i cia/remix_icon.png')
@@ -162,6 +193,11 @@ troca(r, 'return SS3DS_Title2D(', 'return RemixTitle2D(')
 troca(r, 'static void drawEngineB(){\n', 'static void drawEngineB(){\n if(!P3DS_InTitle)RemixTitleFree();\n')
 troca(r, 'if(++n%300==0)PSPNativeMemLog("[TITLE2D]', 'if(++n%60==0)PSPNativeMemLog("[TITLE2D] camadas refeitas=%u reaproveitadas=%u",remixTitleFull,remixTitlePart),PSPNativeMemLog("[TITLE2D]')
 
+# --- IVs e EVs no resumo: o Y troca os numeros da propria pagina, como no emerald3ds, em vez de abrir uma caixa
+troca('ss3ds_glue.c', 'extern unsigned int sub_0208B278(unsigned int data);\n', 'extern unsigned int sub_0208B278(unsigned int data);\n#include "remix_ivs.h"\n')
+troca('ss3ds_glue.c', '    P3DS_SumAlive = 4;\n', '    RemixIvs((unsigned char *)data, P3DS_SumAlive <= 0);\n    P3DS_SumAlive = 4;\n')
+troca(r, 'static void drawSumIV(u32*img,int eye=0){', 'extern "C" {extern volatile int P3DS_SumPress;volatile int P3DS_SumPress;}static void drawSumIV(u32*img,int eye=0){')
+troca(r, '{sumShow^=1;PSPNativeMemLog("[UI] summary IV/EV box %d",sumShow);}', 'P3DS_SumPress++;')
 # --- caixas do resumo (IVs e fitas): o texto nitido do port saia por cima delas; com uma aberta, ele fica embaixo
 troca(r, 'const unsigned gtNow=(topOk?1u:0u)|', 'const unsigned gtNow=(topOk&&!sumShow&&!P3DS_RibbonShown()?1u:0u)|')
 troca('ribbons.c', 'void P3DS_RibbonDraw(unsigned *img) {\n', 'int P3DS_RibbonShown(void) { return sec >= 0 && onV && P3DS_SumOpen && haveValid; } /* remix */\nvoid P3DS_RibbonDraw(unsigned *img) {\n')
@@ -318,7 +354,15 @@ static void drawFala(u32*img){ /* remix */
  for(int q=3;q>=0;q--)P3DS_GameFontDraw34(img,256,256,192,x0+RF_LADO+1+(q&1),y0+3+(q>>1),t,q?kMsgSh:kMsgFg,1);}
 static void drawToast(u32*img,u64 now){
 """)
-troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')
+troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""#include "ss3ds_version.h"
+static void drawVersao(u32*img){ /* remix: versao no canto da tela de titulo */
+ if(!P3DS_InTitle||!useGF())return;
+ static const char t[]="HGSS Remix " SS3DS_VERSION;
+ const int x=252-P3DS_GameFontWidth(1,t),y=2;topTouch();P3DS_GameFontDraw(img,256,256,192,x,y,t,0x00FFFFFFu,0x00602010u,1,1);
+ if(titleWideValid&&!(reg16(0x106C)>>14&&(reg16(0x106C)&31))){static const char a[]="Remix por CARLOS MOZART";P3DS_GameFontDraw(img,256,256,192,252-P3DS_GameFontWidth(1,a),177,a,0x00FFFFFFu,0x00602010u,1,1);}}
+static void drawToast(u32*img,u64 now){
+""")
+troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')
 
 # --- painel da tela de baixo em portugues (painel_pt.py); por ultimo, porque as trocas acima procuram o ingles
 golpes, habilidades, naturezas, artigos = {}, {}, {}, {}
@@ -359,13 +403,89 @@ troca('ss3ds_gametext.c', '    return g.text && g.bpp8 == (int)w->bpp8', '    re
 troca('render3ds.cpp', ' if(k<0)return;const int ty=P3DS_MoveHint[6+k];',
       ' if(k<0||(!P3DS_TargetHint[3]&&!P3DS_TargetHint[5]))return;const int ty=P3DS_MoveHint[6+k];')
 
+# --- telas no jeito do emerald3ds (remix_telas.h, gancho 9571)
+troca('psp_ctru.c', 'volatile int P3DS_CampoInfo[48];', """/* remix: gancho 9571 */
+volatile int P3DS_RemixEfeito[16], P3DS_RemixMenu[8], P3DS_RemixLista[8], P3DS_RemixRepel; int P3DS_RemixCartao; int P3DS_RemixUltimaBola;
+char P3DS_RemixBolaNome[32], P3DS_RemixListaNome[4][32];
+volatile int P3DS_CampoInfo[48];""")
+#     efetividade: o resultado vem do jogo; "Efetivo" tambem aparece, e a opcao ganha "Sempre"
+troca(r, '"type_hint",2,{"OFF","ON"}', '"type_hint",3,{"OFF","ON","ALWAYS"}')
+troca(r, ' if(i>=MENU_N){const int v', ' if(i>=MENU_N||i==111){const int v')
+troca(r, ' if(i>=MENU_N){P3DS_CfgWrite', ' if(i>=MENU_N||i==111){P3DS_CfgWrite')
+troca(r, 'extern "C" volatile int P3DS_TargetHint[24];\n', 'extern "C" volatile int P3DS_TargetHint[24];\nextern "C" volatile int P3DS_RemixEfeito[16];\n')
+troca(r, '  bm[i]=hintMult(ty,t1)*(t2<18&&t2!=t1?hintMult(ty,t2):2);}', '  bm[i]=P3DS_RemixEfeito[k*4+(P3DS_TargetHint[14+i]&3)];(void)t2;}')
+troca(r, 'const int ty=P3DS_MoveHint[6+k];if(ty>=18||P3DS_MoveHint[10+k]<=0)return;', 'const int ty=P3DS_MoveHint[6+k];')
+troca(r, 'if(bm[i]<0||bm[i]==4)continue;', 'if(bm[i]<0)continue;')
+troca(r, 'const int mv=P3DS_MoveHint[2+k],ty=P3DS_MoveHint[6+k];if(mv<=0||mv>=468||ty>=18||P3DS_MoveHint[10+k]<=0)continue;', 'const int mv=P3DS_MoveHint[2+k];if(mv<=0||mv>=468)continue;')
+troca(r, 'const int t1=P3DS_MoveHint[14+2*f],t2=P3DS_MoveHint[15+2*f];if(t1>=18)continue;', 'if(P3DS_MoveHint[14+2*f]>=18)continue;')
+troca(r, '   int m=hintMult(ty,t1)*(t2<18&&t2!=t1?hintMult(ty,t2):2);/*', '   const int m=P3DS_RemixEfeito[k*4+1+2*f];/*')
+troca(r, 'if(f==0||m>best)best=m;', 'if(m>best)best=m;')
+troca(r, '  if(best<0||best==4)continue;\n', '  if(best<0)continue;\n')
+textos[r] = textos[r].replace('m==8?"EFICAZ X2":', 'm==4?"EFETIVO":m==8?"EFICAZ X2":').replace('best==8?"EFICAZ X2":', 'best==4?"EFETIVO":best==8?"EFICAZ X2":')
+troca(r, 'm==8?"Eficaz x2":"Eficaz x4";', 'm==4?"Efetivo":m==8?"Eficaz x2":"Eficaz x4";')
+troca(r, 'm==8?SUI_RGB(48,168,84):SUI_RGB(30,192,70);', 'm==4?SUI_RGB(84,112,170):m==8?SUI_RGB(48,168,84):SUI_RGB(30,192,70);')
+troca(r, 'else if(m<4)cc::triDn(img,px+5,py+3,SUI_RGB(255,255,255));else', 'else if(m<4)cc::triDn(img,px+5,py+3,SUI_RGB(255,255,255));else if(m==4)cc::rrect(img,px+6,py+3,px+12,py+7,2,SUI_RGB(255,255,255),SUI_RGB(255,255,255));else')
+#     batalha, lista e Repelente
+troca(r, 'static void hintSharpEnd(bool began){', 'static const SUiText kRtJogo={suiDraw,gw,suiDrawS,gwS};\nstatic void hintSharpEnd(bool began){')
+troca(r, '#include "ss3ds_huntui.h"\n', '#include "ss3ds_huntui.h"\n#include "remix_telas.h"\n')
+troca(r, ' drawTypeHint((u32*)bot);', ' drawMenuBatalha((u32*)bot);drawTypeHint((u32*)bot);')
+troca(r, 'const u32*cyImg=cyFrame(txOk);', 'const u32*cyImg=cyFrame(txOk);if(!cyImg)cyImg=rtQuadro(txOk); /* remix */')
+troca(r, '  if(cy.open)cyInput(kd,kh);\n', '  if(cy.open)cyInput(kd,kh);else if(rtL.aberta)rtTeclas(kd,kh);\n')
+troca(r, 'if(cy.release&&!cy.open){const u32 m=', 'if(cy.release&&!cy.open){const u32 m=KEY_CPAD_UP|KEY_CPAD_DOWN|')
+troca(r, 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);', 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);drawRepel(tt);if(stereo)drawRepel((u32*)eyeR);')
+#     cartao do menu inicial na tela larga
+troca(r, ' if(titleWideValid){P3DS_WideStrip[0]', ' if(rtCartaoLados()){P3DS_WideStrip[0]=P3DS_WideStrip[1]=rtLado;P3DS_WideFxOn=1;} /* remix */\n if(titleWideValid){P3DS_WideStrip[0]')
+#     IVs e EVs: tocar no botao da pagina aberta faz o mesmo que o Y
+troca(r, 'P3DS_SumPress++;prevK=k;}', """P3DS_SumPress++;prevK=k;
+  static bool tq=true;const bool tn=(k&KEY_TOUCH)!=0;if(tn&&!tq){touchPosition tp;hidTouchRead(&tp);int x,y;if(touchToDS(tp.px,tp.py,&x,&y)&&x>=RT_ATR_X0&&x<RT_ATR_X1&&y>=RT_ATR_Y0)P3DS_SumPress++;}tq=tn;}""")
+troca(r, '/* summary_ivs=1 (default 0 in SoulSilver)', 'static int touchToDS(int px,int py,int*x,int*y);enum{RT_ATR_X0=50,RT_ATR_X1=93,RT_ATR_Y0=165}; /* remix: botao ATRIBUTOS */\n/* summary_ivs=1 (default 0 in SoulSilver)')
+#     menu de opcoes: grupos na faixa, com ZL e ZR, toque ou passando do fim da lista
+troca(r, 'struct SAppTab{int n;SAppRow r[kMaxTabRows];};', 'struct SAppTab{int n;SAppRow r[kMaxTabRows];};\nstruct RemixGrupo{const char*nm;int ini,n;};enum{kMaxGrupos=6};struct RemixGrupos{int n;RemixGrupo g[kMaxGrupos];};\n'
+      'static const RemixGrupos kGrupos[]={%s};' % ','.join('{%d,{%s}}' % (len(g), ','.join('{"%s",%d,%d}' % (menu_pt.em_c(nm), i, n) for nm, i, n in g)) for g in menu_pt.grupos()))
+troca(r, 'const SAppTab&T=kTabs[tab];const int cnt=T.n;\n', """const RemixGrupos&G=kGrupos[tab];static int grp,grpTab=-1;if(grpTab!=tab){grpTab=tab;grp=0;}
+  if(G.n>1&&(kd&(KEY_ZL|KEY_ZR))){grp=(grp+(kd&KEY_ZR?1:G.n-1))%G.n;sel=0;}
+  if(G.n>1&&(kd&KEY_DUP)&&!sel){grp=(grp+G.n-1)%G.n;sel=G.g[grp].n;}else if(G.n>1&&(kd&KEY_DDOWN)&&sel==G.g[grp].n-1){grp=(grp+1)%G.n;sel=-1;}
+  struct{int n;const SAppRow*r;}T={G.n?G.g[grp].n:kTabs[tab].n,kTabs[tab].r+(G.n?G.g[grp].ini:0)};int cnt=T.n;
+""")
+troca(r, '    else{/* tap a row', """    else if(G.n>1&&y<kSaListY-1){const int g=remixGrupoToque(kSuiText,&G.g[0].nm,sizeof(RemixGrupo),G.n,x);if(g>=0&&g!=grp){grp=g;sel=0;T.n=cnt=G.g[g].n;T.r=kTabs[tab].r+G.g[g].ini;}}
+    else{/* tap a row""")
+troca(r, 'if(t>=0&&t<NT&&t!=tab){tab=t;sel=0;', 'if(t>=0&&t<NT&&t!=tab){tab=t;grpTab=t;grp=0;sel=0;T.n=cnt=kGrupos[t].n?kGrupos[t].g[0].n:kTabs[t].n;T.r=kTabs[t].r;')
+troca(r, 'suiAppBottom(bimg,kSuiText,kTabNm,NT,tab,cells,cnt,ltop);', '{const RemixGrupos&H=kGrupos[tab];suiAppBottom(bimg,kSuiText,kTabNm,NT,tab,cells,cnt,ltop,H.n>1?&H.g[0].nm:nullptr,sizeof(RemixGrupo),H.n,grp);}')
+u = 'ss3ds_settings_ui.h'
+troca(u, 'static void suiAppBottom(uint32_t *b, const SUiText &T, const char *const *tabs, int nt, int tab, const SUiCell *c, int n, int top) {\n', """/* remix: grupos; os nomes ficam a `passo` bytes um do outro */
+static const char *remixGrupoNome(const char *const *g, int passo, int i) { return *(const char *const *)((const char *)g + i * passo); }
+static int remixGrupoX(const SUiText &T, const char *const *g, int passo, int ng, int i) { /* larguras pelo texto; a sobra vai para todos */
+  int soma = 0, x = 0; for (int k = 0; k < ng; k++) { const int w = suiSWidth(T, remixGrupoNome(g, passo, k)) + 6; soma += w; if (k < i) x += w; }
+  return 3 + x + (250 - soma) * i / ng; }
+static int remixGrupoToque(const SUiText &T, const char *const *g, int passo, int ng, int x) { for (int i = 0; i < ng; i++) if (x < remixGrupoX(T, g, passo, ng, i + 1)) return i; return -1; }
+static void suiAppBottom(uint32_t *b, const SUiText &T, const char *const *tabs, int nt, int tab, const SUiCell *c, int n, int top, const char *const *grupos = nullptr, int passo = 0, int ng = 0, int g = 0) {
+""")
+troca(u, '  suiSDraw(T, b, 7, kSaBandY, tabs[tab], kSaWhite, kSaGreenO);\n  {', """  if (grupos) for (int i = 0; i < ng; i++) { const int x0 = remixGrupoX(T, grupos, passo, ng, i), x1 = remixGrupoX(T, grupos, passo, ng, i + 1); const char *const t = remixGrupoNome(grupos, passo, i);
+    if (i == g) saBox(b, x0 + 1, kSaBandY + 1, x1 - 1, kSaBandY + kSaBandH, kSaWhite, kSaWhite, 1);
+    suiSDraw(T, b, (x0 + x1 - suiSWidth(T, t)) / 2, kSaBandY, t, i == g ? kSaGreenO : kSaWhite, i == g ? kSaWhite : kSaGreenO); }
+  else suiSDraw(T, b, 7, kSaBandY, tabs[tab], kSaWhite, kSaGreenO);
+  if (!grupos) {""")
+troca(u, 'static const char *const kKey[3][2] = { { "L R", "aba" }, { "A", "mudar" }, { "B", "fechar" } };\n  for (auto &k : kKey) {',
+      'static const char *const kKey[4][2] = { { "L R", "aba" }, { "ZL ZR", "grupo" }, { "A", "mudar" }, { "B", "fechar" } };\n  for (auto &k : kKey) { if (!grupos && k[0][0] == \'Z\') continue;')
+
 for nome, texto in textos.items():
     destino = port / rel / nome
     if destino.read_bytes() != texto.encode():
         destino.write_bytes(texto.encode())
         print('base limpa: alterado', nome)
-for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_grava.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp'), ('remix_fala.h', 'render3ds.cpp')):
-    texto = (aqui / cab).read_bytes().replace(b'\r\n', b'\n')
+# logo do remix na tela de titulo: remix_logo.png vira 1 byte por ponto + paleta 0xAABBGGRR. Em cores cheias seriam 140 KB,
+# e a memoria fixa abaixo de 0x02800000 nao tem essa folga (mkld_ss.py recusa a ligacao).
+from PIL import Image
+_logo = Image.open(aqui / 'remix_logo.png').convert('RGBA').quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
+_pal = _logo.getpalette('RGBA')
+_pal += [0] * (1024 - len(_pal))
+_px = [str(p) for p in _logo.tobytes()]
+LOGO_H = (f'enum {{ REMIX_LOGO_W = {_logo.width}, REMIX_LOGO_H = {_logo.height} }};\nstatic const uint32_t remixLogoPal[256] = {{\n'
+          + ',\n'.join(f'0x{_pal[i + 3]:02X}{_pal[i + 2]:02X}{_pal[i + 1]:02X}{_pal[i]:02X}' for i in range(0, 1024, 4))
+          + '\n};\nstatic const uint8_t remixLogo[] = {\n' + ',\n'.join(','.join(_px[i:i + 32]) for i in range(0, len(_px), 32)) + '\n};\n')
+
+for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_logo.h', 'render3ds.cpp'), ('remix_grava.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp'), ('remix_fala.h', 'render3ds.cpp'), ('remix_ivs.h', 'ss3ds_glue.c'), ('remix_telas.h', 'render3ds.cpp')):
+    texto = LOGO_H.encode() if cab == 'remix_logo.h' else (aqui / cab).read_bytes().replace(b'\r\n', b'\n')
     destino = port / rel / cab
     if not destino.exists() or destino.read_bytes() != texto:
         destino.write_bytes(texto)

@@ -123,9 +123,11 @@ u32 RemixExp(Pokemon *mon, u32 exp) {
     return tem >= teto ? 0 : teto - tem;
 }
 
-// Compart. Exp.: 0 = como no original; 1 = Geracao 6; 2 = equilibrado. So vale com o item na Bolsa ou com alguem da equipe.
+// Compart. Exp.: 0 = como no original; 1 = Geracao 6; 2 = equilibrado. So vale com o item na Bolsa ou com alguem da equipe,
+// ou desde o inicio do jogo com exp_share_start, que faz de conta que voce ja tem o item (sozinha, usa a Geracao 6).
 int RemixCompartExp(Party *equipe, enum HeapID heapID) {
     int modo = P3DS_CfgInt("exp_share6", 0);
+    if (P3DS_CfgInt("exp_share_start", 0)) return modo == 2 ? 2 : 1;
     if (modo < 1 || modo > 2) return 0;
     for (int i = 0; i < Party_GetCount(equipe); i++) {
         if (GetMonData(Party_GetMonByIndex(equipe, i), MON_DATA_HELD_ITEM, NULL) == ITEM_EXP__SHARE) return modo;

@@ -7,6 +7,7 @@
    Cada pixel guardado: bits 0-7 = numero da cor; bits 8-13 = camada de onde veio (bit 13 = fundo). */
 #pragma once
 #include <stdlib.h>
+#include "remix_logo.h" /* gerado de remix_logo.png por aplicar.py: REMIX_LOGO_W, REMIX_LOGO_H, remixLogo[], remixLogoPal[] em 0xAABBGGRR */
 
 typedef struct {
     uint16_t top[320 * 192], below[320 * 192];
@@ -19,6 +20,38 @@ typedef struct {
 static RemixTitleCache *remixTitle;
 static void RemixTitleFree(void) { if (remixTitle) { free(remixTitle); remixTitle = 0; } }
 static unsigned remixTitleFull, remixTitlePart; /* para o log: quadros com camadas refeitas / reaproveitadas */
+
+/* O logo do remix entra no lugar da camada 2, que no original e so o logo "Pokemon SoulSilver Version". Ele segue o que o
+   jogo faz com essa camada: ligar e desligar, subir ao aparecer, transparencia da entrada, clarao e brilho geral. */
+enum { REMIX_LOGO_Y = 3, REMIX_LOGO_VO = 15, REMIX_CREDITO_SOBE = 12 };
+static void RemixLogo(const RemixTitleCache *t, const uint32_t *plain, const uint8_t *r, unsigned dc, unsigned eva, unsigned evy, unsigned mm, unsigned mf, uint32_t *out, int wide) {
+    if (!(dc & 0x400)) return;
+    const unsigned width = wide ? 320 : 256, bl = TitleR16(r, 0x50), eff = (bl & 4) ? (bl >> 6) & 3 : 0, forca = eff == 1 ? eva : 16;
+    int vo = TitleR16(r, 0x1A) & 511;
+    if (vo > 255) vo -= 512;
+    const int x0 = ((int)width - REMIX_LOGO_W) / 2, y0 = REMIX_LOGO_Y + REMIX_LOGO_VO - vo;
+    uint8_t v[256];
+    for (unsigned c = 0; c < 256; c++) {
+        unsigned q = c;
+        if (eff == 2) q += ((255 - q) * evy) >> 4; else if (eff == 3) q -= (q * evy) >> 4;
+        if (mm == 1) q += ((255 - q) * mf) >> 4; else if (mm == 2) q -= (q * mf) >> 4;
+        v[c] = (uint8_t)q;
+    }
+    for (int y = 0; y < REMIX_LOGO_H; y++) {
+        const int sy = y0 + y;
+        if ((unsigned)sy >= 192) continue;
+        const uint8_t *src = remixLogo + y * REMIX_LOGO_W;
+        const uint16_t *top = t->top + sy * width + x0;
+        uint32_t *o = out + sy * width + x0;
+        for (int x = 0; x < REMIX_LOGO_W; x++) {
+            const uint32_t c = remixLogoPal[src[x]], b = plain[top[x] & 255];
+            const unsigned a = ((c >> 24) + (c >> 31)) * forca >> 4, n = 256 - a;
+            if (!a) { o[x] = b; continue; }
+            o[x] = 0xFF000000u | ((v[c & 255] * a + (b & 255) * n) >> 8) | (((v[(c >> 8) & 255] * a + ((b >> 8) & 255) * n) >> 8) << 8) |
+                   (((v[(c >> 16) & 255] * a + ((b >> 16) & 255) * n) >> 8) << 16);
+        }
+    }
+}
 
 static inline void RemixTitlePx(uint16_t *top, uint16_t *below, unsigned c) { *below = *top; *top = (uint16_t)c; }
 
@@ -50,13 +83,13 @@ static void RemixTitleLayers(RemixTitleCache *t, const uint8_t *r, const uint8_t
     unsigned layers[4], n = 0;
     uint16_t tmp[256], sx3[320];
     const unsigned width = wide ? 320 : 256, off = wide ? 32 : 0;
-    for (unsigned p = 0; p < 4; p++) for (unsigned i = 0; i < 4; i++) if ((dc & (0x100u << i)) && (cnt[i] & 3) == p) layers[n++] = i;
+    for (unsigned p = 0; p < 4; p++) for (unsigned i = 0; i < 4; i++) if (i != 2 && (dc & (0x100u << i)) && (cnt[i] & 3) == p) layers[n++] = i;
     for (unsigned x = 0; x < width; x++) sx3[x] = (uint16_t)((4 * x + 2) / 5);
     for (unsigned y = 0; y < 192; y++) {
         uint16_t *top = t->top + y * width, *below = t->below + y * width;
         for (unsigned x = 0; x < width; x++) top[x] = below[x] = 32u << 8;
         for (unsigned k = n; k-- > 0;) {
-            const unsigned i = layers[k], ho = TitleR16(r, 0x10 + i * 4) & 511, vo = TitleR16(r, 0x12 + i * 4) & 511, tag = 0x100u << i;
+            const unsigned i = layers[k], ho = TitleR16(r, 0x10 + i * 4) & 511, vo = (TitleR16(r, 0x12 + i * 4) + (i == 1 ? REMIX_CREDITO_SOBE : 0)) & 511, tag = 0x100u << i;
             if (wide && i == 3) {
                 memset(tmp, 0, sizeof tmp);
                 RemixTitleRow(bg, cnt[i], ho, vo, y, tag, tmp, 0);
@@ -123,5 +156,6 @@ static int RemixTitle2D(const uint8_t *r, const uint8_t *bg, const uint16_t *pal
             out[x] = lo;
         } else out[x] = bright[a & 255];
     }
+    RemixLogo(t, plain, r, dc, eva, evy, mm, mf, out, wide);
     return 1;
 }

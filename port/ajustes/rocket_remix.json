@@ -1,0 +1,68 @@
+{
+ "_leia": "Equipes da Equipe Rocket e de Giovanni, aprovadas pelo autor em 29/12/2026 com as mudancas dele. Mesmo formato de chefes_remix.json. A 479 e luta em dupla ao lado do Lance: no maximo 3 Pokemon.",
+ "poco": {"id": 486, "iv": 100, "jog": [13, 14], "nome": "Proton 1", "onde": "Poço Slowpoke", "nota": "Ganha um Ekans e um Grimer e fica entre o Falkner (15) e o Bugsy (19). O Koffing continua sendo o último.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["EKANS", 14, "", ["WRAP", "POISON_STING", "BITE", "GLARE"]],
+   ["ZUBAT", 15, "", ["GUST", "BITE", "SUPERSONIC", "LEECH_LIFE"]],
+   ["GRIMER", 16, "", ["POUND", "MUD_SLAP", "SHADOW_SNEAK", "DISABLE"]],
+   ["KOFFING", 16, "ORAN_BERRY", ["SMOG", "PSYBEAM", "TACKLE", "SMOKE_SCREEN"]]
+  ]},
+ "qgpetrel": {"id": 488, "iv": 150, "jog": [30, 34], "nome": "Petrel 1", "onde": "Esconderijo de Mahogany, disfarçado de Lance", "nota": "Os três do original evoluem ou sobem de nível, e entra um Grimer. O Weezing pode se explodir.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["RATICATE", 33, "", ["HYPER_FANG", "CRUNCH", "SUCKER_PUNCH", "QUICK_ATTACK"], 2],
+   ["GOLBAT", 33, "", ["WING_ATTACK", "POISON_FANG", "BITE", "CONFUSE_RAY"]],
+   ["GRIMER", 34, "", ["SLUDGE", "SHADOW_PUNCH", "ROCK_TOMB", "SCREECH"]],
+   ["WEEZING", 35, "SITRUS_BERRY", ["SLUDGE", "SHADOW_BALL", "WILL_O_WISP", "SELFDESTRUCT"]]
+  ]},
+ "qgariana": {"id": 479, "iv": 150, "jog": [30, 34], "nome": "Ariana 1", "onde": "Esconderijo de Mahogany, você e Lance contra ela e um recruta", "nota": "Continua com três Pokémon, o limite da luta em dupla. O Gloom vira Vileplume. O recruta ao lado dela fica como no original.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["ARBOK", 35, "", ["POISON_FANG", "CRUNCH", "THUNDER_FANG", "GLARE"]],
+   ["VILEPLUME", 35, "SITRUS_BERRY", ["GIGA_DRAIN", "SLUDGE_BOMB", "SLEEP_POWDER", "STUN_SPORE"]],
+   ["MURKROW", 36, "", ["WING_ATTACK", "FAINT_ATTACK", "SUCKER_PUNCH", "CONFUSE_RAY"], 2]
+  ]},
+ "torrepetrel": {"id": 487, "iv": 200, "jog": [33, 37], "nome": "Petrel 2", "onde": "Torre de Rádio, disfarçado de diretor", "nota": "No original são cinco Koffing e um Weezing. A graça das explosões fica, mas com cinco espécies: quatro dos seis Pokémon podem se explodir.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["WEEZING", 37, "", ["SLUDGE_BOMB", "SHADOW_BALL", "SMOKE_SCREEN", "SELFDESTRUCT"]],
+   ["ELECTRODE", 37, "", ["THUNDERBOLT", "THUNDER_WAVE", "LIGHT_SCREEN", "EXPLOSION"], 2],
+   ["GOLEM", 37, "", ["EARTHQUAKE", "ROCK_SLIDE", "STEALTH_ROCK", "EXPLOSION"], 2],
+   ["RATICATE", 37, "", ["HYPER_FANG", "CRUNCH", "SUCKER_PUNCH", "QUICK_ATTACK"], 2],
+   ["MUK", 38, "BLACK_SLUDGE", ["POISON_JAB", "SHADOW_PUNCH", "ICE_PUNCH", "BRICK_BREAK"]],
+   ["WEEZING", 39, "SITRUS_BERRY", ["SLUDGE_BOMB", "FLAMETHROWER", "WILL_O_WISP", "EXPLOSION"]]
+  ]},
+ "torreproton": {"id": 706, "iv": 200, "jog": [34, 38], "nome": "Proton 2", "onde": "Torre de Rádio", "nota": "Só tinha dois Pokémon. O Golbat vira Crobat, e entram Hypno, Arbok, Ursaring e Muk.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["HYPNO", 37, "", ["PSYCHIC", "SHADOW_BALL", "HYPNOSIS", "REFLECT"]],
+   ["ARBOK", 38, "", ["POISON_JAB", "CRUNCH", "ICE_FANG", "GLARE"]],
+   ["URSARING", 38, "", ["SLASH", "CRUNCH", "BRICK_BREAK", "BULK_UP"]],
+   ["MUK", 38, "", ["POISON_JAB", "SHADOW_PUNCH", "ICE_PUNCH", "BRICK_BREAK"]],
+   ["CROBAT", 38, "", ["CROSS_POISON", "WING_ATTACK", "U_TURN", "CONFUSE_RAY"]],
+   ["WEEZING", 39, "BLACK_SLUDGE", ["SLUDGE_BOMB", "FLAMETHROWER", "WILL_O_WISP", "DESTINY_BOND"]]
+  ]},
+ "torreariana": {"id": 478, "iv": 200, "jog": [34, 38], "nome": "Ariana 2", "onde": "Torre de Rádio", "nota": "Os três dela continuam, com golpes de verdade, e entram Misdreavus, Muk e Nidoqueen. Sono, paralisia e queimadura atrasam a sua equipe.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["ARBOK", 39, "SITRUS_BERRY", ["POISON_JAB", "EARTHQUAKE", "CRUNCH", "GLARE"]],
+   ["MISDREAVUS", 39, "", ["SHADOW_BALL", "THUNDERBOLT", "WILL_O_WISP", "CONFUSE_RAY"]],
+   ["MUK", 39, "", ["POISON_JAB", "SHADOW_PUNCH", "THUNDER_PUNCH", "ROCK_SLIDE"]],
+   ["VILEPLUME", 39, "BLACK_SLUDGE", ["GIGA_DRAIN", "SLUDGE_BOMB", "SLEEP_POWDER", "MOONLIGHT"]],
+   ["NIDOQUEEN", 40, "", ["EARTHQUAKE", "POISON_JAB", "CRUNCH", "ICE_PUNCH"]],
+   ["MURKROW", 40, "SCOPE_LENS", ["DRILL_PECK", "FAINT_ATTACK", "SUCKER_PUNCH", "THUNDER_WAVE"], 2]
+  ]},
+ "archer": {"id": 485, "iv": 250, "jog": [34, 39], "nome": "Archer", "onde": "Alto da Torre de Rádio", "nota": "O chefe da invasão, agora com seis Pokémon. O Houndoom continua sendo o mais forte. O Gyarados lembra o Lago da Fúria, onde a Rocket forçava a evolução dos Magikarp.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["MAGNETON", 39, "MAGNET", ["THUNDERBOLT", "FLASH_CANNON", "TRI_ATTACK", "THUNDER_WAVE"]],
+   ["WEEZING", 40, "BLACK_SLUDGE", ["SLUDGE_BOMB", "SHADOW_BALL", "WILL_O_WISP", "EXPLOSION"]],
+   ["UMBREON", 40, "LEFTOVERS", ["FAINT_ATTACK", "TOXIC", "CONFUSE_RAY", "WISH"]],
+   ["GYARADOS", 40, "WACAN_BERRY", ["WATERFALL", "ICE_FANG", "EARTHQUAKE", "BITE"]],
+   ["NIDOKING", 41, "", ["EARTH_POWER", "SLUDGE_BOMB", "ICE_BEAM", "THUNDERBOLT"]],
+   ["HOUNDOOM", 42, "SITRUS_BERRY", ["FLAMETHROWER", "DARK_PULSE", "SLUDGE_BOMB", "NASTY_PLOT"], 2]
+  ]},
+ "giovanni": {"id": 700, "iv": 255, "jog": [34, 46], "nome": "Giovanni", "onde": "Cataratas Tohjo, evento do Celebi", "nota": "Seis Pokémon, com Persian e Rhydon ao lado dos quatro do original. Fica acima da Clair (46) e abaixo do Lance (58). Esta luta só abre com o Celebi de evento, que ainda não está no remix.", "decisao": "aprovada em 29/12/2026",
+  "equipe": [
+   ["PERSIAN", 47, "SILK_SCARF", ["FAKE_OUT", "SLASH", "AERIAL_ACE", "HYPNOSIS"], 2],
+   ["RHYDON", 48, "PASSHO_BERRY", ["EARTHQUAKE", "STONE_EDGE", "ICE_PUNCH", "STEALTH_ROCK"], 2],
+   ["KANGASKHAN", 48, "", ["RETURN", "EARTHQUAKE", "CRUNCH", "SUCKER_PUNCH"], 2],
+   ["HONCHKROW", 48, "SCOPE_LENS", ["DRILL_PECK", "NIGHT_SLASH", "SUCKER_PUNCH", "SUPERPOWER"], 2],
+   ["NIDOKING", 49, "LIFE_ORB", ["EARTH_POWER", "SLUDGE_BOMB", "ICE_BEAM", "THUNDERBOLT"]],
+   ["NIDOQUEEN", 50, "SITRUS_BERRY", ["EARTHQUAKE", "POISON_JAB", "CRUNCH", "SUPERPOWER"]]
+  ]}
+}

@@ -14,6 +14,7 @@ SN = ['OFF', 'ON']
 NOVAS = [
     ('kRxExpMult', 'EXP BONUS', 'exp_mult', ['OFF', '1.25X', '1.5X', '2X'], 'EXP extra', 'Mais experiência nas batalhas, até o dobro. O limite de nível continua valendo.'),
     ('kRxExpShare', 'EXP SHARE', 'exp_share6', ['OFF', 'GEN 6', 'BALANCED'], 'Compart. Exp. novo', 'Com o item na Bolsa ou na equipe. “Geração 6”: quem luta ganha tudo, e os outros, metade. “Equilibrado”: os grupos dividem essa EXP.'),
+    ('kRxShareStart', 'EXP SHARE FROM START', 'exp_share_start', SN, 'Exp. Share no início', 'Vale desde o primeiro Pokémon, como se você já tivesse o item. Sozinha, usa a “Geração 6”; em “Compart. Exp. novo” você escolhe “Equilibrado”.'),
     ('kRxCatchExp', 'CATCH EXP', 'catch_exp', SN, 'EXP por captura', 'Capturar um Pokémon também dá experiência.'),
     ('kRxLevelCap', 'LEVEL CAP', 'level_cap', SN, 'Limite de nível', 'Ninguém passa do nível do próximo líder. Vale para a EXP das batalhas e o Doce Raro.'),
     ('kRxHpType', 'HIDDEN POWER', 'hp_type', SN, 'Tipo do Poder Oculto', 'Mostra o tipo e o poder verdadeiros do Poder Oculto no resumo e na batalha.'),
@@ -26,10 +27,11 @@ NOVAS = [
     ('kRxSwap', 'SWAP ITEMS', 'swap_items', SN, 'Trocar itens', 'TROCAR no menu do item passa o item de um Pokémon para outro da equipe.'),
     ('kRxHeal', 'HEAL PARTY', 'party_heal', SN, 'Curar a equipe', 'Na tela da equipe, Y duas vezes cura todos com os remédios da Bolsa, do mais fraco ao mais forte.'),
     ('kRxMany', 'USE MANY', 'use_many', SN, 'Usar vários', 'Escolha quantos Doces Raros ou vitaminas usar de uma vez.'),
-    ('kRxBall', 'LAST BALL', 'last_ball', SN, 'Última Bola', 'Contra um Pokémon selvagem, L mostra a última Poké Bola usada, e L de novo joga.'),
-    ('kRxField', 'FIELD PAGE', 'battle_field', SN, 'Campo no painel Y', 'Y na batalha mostra os atributos alterados, o clima, as barreiras e quantos turnos faltam.'),
+    ('kRxBall', 'LAST BALL', 'last_ball', SN, 'Última Bola', 'Contra um Pokémon selvagem, um botão mostra a última Bola usada e quantas restam. Toque nele, ou aperte L duas vezes, para jogar.'),
+    ('kRxField', 'FIELD PAGE', 'battle_field', SN, 'Campo na batalha', 'O menu da batalha mostra o clima, os atributos alterados e as barreiras, com os turnos. Y abre a página completa.'),
     ('kRxSort', 'BAG SORT', 'bag_sort', ['OFF', 'BY TYPE', 'BY NAME'], 'Organizar a Bolsa', 'Ao abrir a Bolsa, põe os itens em ordem. A nova ordem fica no save.'),
-    ('kRxReg', 'MORE SHORTCUTS', 'more_reg', SN, 'Mais itens registrados', 'Registre mais dois itens na Bolsa: use com R + Y e L + Y. Registre de novo para tirar.'),
+    ('kRxReg', 'MORE SHORTCUTS', 'more_reg', SN, 'Mais itens registrados', 'Registre até quatro itens na Bolsa. Y abre a lista, com toque; R + Y e L + Y usam os dois últimos direto. Registre de novo para tirar.'),
+    ('kRxEgg', 'FAST EGGS', 'egg_one_cycle', SN, 'Ovos rápidos', 'Os Ovos da equipe passam a ter um ciclo só e nascem em até 510 passos.'),
     ('kRxDaycare', 'DAY CARE TO PC', 'daycare_pc', SN, 'Da Creche para o PC', 'Com seis na equipe, o Ovo ou o Pokémon que sai da Creche vai para uma Caixa.'),
     ('kRxBerry', 'BERRY TIMER', 'berry_time', SN, 'Tempo das Frutas', 'Nos vasos de Frutas, mostra o que está plantado e quanto falta para colher.'),
     ('kRxLeaders', 'DAILY LEADERS', 'daily_leaders', SN, 'Revanche diária', 'Com as 16 insígnias, os líderes aceitam a revanche em qualquer dia e hora, uma vez por dia. Ligue para eles.'),
@@ -37,6 +39,7 @@ NOVAS = [
     ('kRxDexBonus', 'DEX BONUS', 'dex_bonus', SN, 'Bônus da Pokédex', 'Com a Pokédex Nacional completa: mais Ovos na Creche e o triplo da chance de shiny.'),
     ('kRxStar', 'SHINY STAR', 'shiny_icon', SN, 'Estrela nos shiny', 'O ícone de um shiny ganha uma estrela na equipe, no PC e na batalha.'),
     ('kRxCatch', 'CATCH SWAP', 'catch_swap', SN, 'Trocar na captura', 'Com seis na equipe, a captura vai para o PC e o jogo pergunta quem você quer trocar por ela.'),
+    ('kRxRepel', 'REPEL STEPS', 'repel_steps', SN, 'Passos do Repelente', 'Mostra no canto da tela de cima quantos passos faltam para o Repelente acabar.'),
     ('kRxSpeaker', 'SPEAKER NAME', 'speaker_name', SN, 'Nome de quem fala', 'O nome sai da fala e aparece numa etiqueta sobre a caixa de texto.'),
 ]
 
@@ -52,9 +55,9 @@ LINHAS = [
      ('kStereoLookItem', 'Estilo do 3D', 'Fora das batalhas. “Fundo”: tudo para dentro da tela. “Salto”: o chão da frente sai da tela. “Clássico”: como era antes.'),
      ('20', '3D nas batalhas', 'Distância do fundo da batalha com o 3D ligado. “Inimigo longe”: o inimigo fica mais atrás e o seu Pokémon, mais perto.')],
     [('113', 'Corrigir bugs originais', 'Corrige erros de batalha e da inteligência dos jogos originais, como os da Bola Pesada e das Presas de Fogo.'),
-     ('kWildMixItem', 'Chefes mais difíceis', 'Líderes de Ginásio, Elite dos Quatro, Campeão, rival e Red com equipes mais fortes, acima do seu nível. Vale a partir da próxima batalha.'),
+     ('kWildMixItem', 'Chefes mais difíceis', 'Chefes com equipes melhores, acima do seu nível, e treino completo: Nature, EVs e IVs perfeitos. Vale a partir da próxima batalha.'),
      ('kB2Item', 'Johto mais cedo', 'Pokémon de Johto que só apareciam no fim surgem antes da Liga, a partir da próxima área. O PKHeX acusa a maioria; “Só legais” mantém os que ele aceita.'),
-     ('111', 'Aviso de efetividade', 'Mostra no menu de golpes se cada um é efetivo contra o inimigo.'),
+     ('111', 'Aviso de efetividade', 'Diz se cada golpe é efetivo contra o inimigo, contando a Habilidade conhecida. “Sim”: só espécies que você já viu antes. “Sempre”: todas.'),
      ('122', 'Estimativa de dano', 'Y na batalha: uma página com o dano estimado de cada golpe seu.'),
      ('57', 'Dados do inimigo', 'Y na batalha: detalhes do inimigo e a chance de captura.'),
      ('97', 'Selvagens visíveis', 'Os Pokémon selvagens andam pelo mapa. Encoste em um para batalhar.'),
@@ -87,7 +90,7 @@ LINHAS = [
      ('70', 'Pedra da Eternidade', 'O pai ou a mãe que segura uma Pedra da Eternidade sempre passa a Natureza para o Ovo.'),
      ('118', 'Laço Destino', 'O pai ou a mãe que segura um Laço Destino passa cinco IVs para o Ovo, em vez de três.'),
      ('114', 'Vitaminas até 252', 'As vitaminas aumentam os EVs até 252, em vez de 100. O PKHeX pode acusar Pokémon com pouca experiência.'),
-     ('26', 'IVs e EVs no resumo', 'Mostra os IVs e EVs exatos na tela de resumo.'),
+     ('26', 'IVs e EVs no resumo', 'Na página de atributos do resumo, aperte Y ou toque no botão dela: os números viram os IVs, depois os EVs, e voltam.'),
      ('22', 'Texto rápido', 'Acelera as caixas de texto: 2X, 4X ou na hora. Nunca pula uma pergunta.'),
      ('kTownLifeItem', 'Vida nas cidades', 'Seu parceiro reage ao clima e aos lugares; dias de festival trazem visitas e fogos. Precisa dos Selvagens visíveis e dos Selvagens com vida.'),
      ('133', 'Ajuda no Concurso', 'Detalhes do Concurso de Captura de Insetos na tela de baixo.' + PAINEL),
@@ -108,6 +111,49 @@ LINHAS = [
      ('kGtsPickerItem', 'Servidor do GTS', 'Coloca as opções de conexão no menu inicial.')],
 ]
 
+# grupos das abas compridas, na ordem dos chips: aba -> (nome, linhas). As outras abas ficam sem grupos.
+GRUPOS = {
+    'BATALHA': [
+        ('Regras', ['113', 'kWildMixItem', 'kB2Item']),
+        ('Avisos', ['111', '122', '57']),
+        ('Selvagens', ['97', '98', '128', '100', 'kDexNavItem', '110']),
+        ('Shiny', ['104', '103', '63', '123']),
+        ('Imagem', ['kBattleAreaItem', 'kBattleCameraItem', 'kUnionGuardItem', 'kFps60AreaItem', 'kBAlphaItem'])],
+    'JOGO': [
+        ('Campo', ['4', '50', '25', '78', '24', '132', 'kTownLifeItem']),
+        ('Pokémon', ['26', '106', '23', '28', '27', '114', '29']),
+        ('Ovos', ['70', '118', '125']),
+        ('Texto e som', ['22', '69', '79', '130', '131']),
+        ('Ajuda', ['124', '133'])],
+    'REMIX': [
+        ('EXP', ['kRxExpMult', 'kRxExpShare', 'kRxShareStart', 'kRxCatchExp', 'kRxLevelCap']),
+        ('Equipe', ['kRxHeal', 'kRxRelearn', 'kRxRename', 'kRxSwap', 'kRxRelease', 'kRxHpType', 'kRxStar']),
+        ('Batalha', ['kRxBall', 'kRxField', 'kRxCatch', 'kRxPickup', 'kRxLeaders']),
+        ('Bolsa', ['kRxReg', 'kRxSort', 'kRxMany', 'kRxRepel']),
+        ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry']),
+        ('Ovos e Dex', ['kRxEgg', 'kRxDaycare', 'kRxDexItems', 'kRxDexBonus'])],
+}
+for _aba, _grupos in GRUPOS.items():
+    _i = ABAS.index(_aba)
+    _linhas = {x[0]: x for x in LINHAS[_i]}
+    _ordem = [it for _, itens in _grupos for it in itens]
+    if sorted(_ordem) != sorted(_linhas):
+        raise SystemExit(f'menu: grupos de {_aba}: {sorted(set(_ordem) ^ set(_linhas))}')
+    LINHAS[_i] = [_linhas[it] for it in _ordem]
+
+
+def grupos():
+    """Por aba: (nome, primeira linha, quantas)."""
+    saida = []
+    for aba in ABAS:
+        ini, g = 0, []
+        for nome, itens in GRUPOS.get(aba, []):
+            g.append((nome, ini, len(itens)))
+            ini += len(itens)
+        saida.append(g)
+    return saida
+
+
 VALORES = {
     'OFF': 'Não', 'ON': 'Sim', 'ALL': 'Tudo', 'FIELD': 'Campo', 'FULL': 'Cheia', 'SHORT': 'Curta', 'LONG': 'Longa',
     'CLASSIC': 'Clássico', 'NEW': 'Novo', 'DEEP': 'Fundo', 'POP': 'Salto',
@@ -115,7 +161,7 @@ VALORES = {
     'LEGAL ONLY': 'Só legais', 'ON + TOWNS': 'Sim + cidades', 'CAMERA': 'Câmera', 'LIVE': 'Ao vivo',
     'CLOSE': 'Perto', 'WIDE': 'Larga', 'HIGH': 'Alta', 'NATIVE': 'Largo', 'INSTANT': 'Na hora',
     'PARTNER': 'Parceiro', 'FESTIVALS': 'Festivais', 'A: EXPORT': 'A: exportar', 'EXPORT ON CLOSE': 'Ao fechar',
-    'GEN 6': 'Geração 6', 'BALANCED': 'Equilibrado', '1.25X': '1,25X', '1.5X': '1,5X', '+ EARLIER FORMS': '+ evoluções', 'BY TYPE': 'Por tipo', 'BY NAME': 'Por nome',
+    'GEN 6': 'Geração 6', 'BALANCED': 'Equilibrado', '1.25X': '1,25X', '1.5X': '1,5X', '+ EARLIER FORMS': '+ evoluções', 'BY TYPE': 'Por tipo', 'BY NAME': 'Por nome', 'ALWAYS': 'Sempre',
 }
 # valores que ficam como estao
 IGUAIS = {'1:1', '-2', '-1', '0', '+1', '+2', '1X', '2X', '4X', '1', '2', '3', '4', '5', '6',
@@ -153,6 +199,10 @@ def conferir():
                 erros.append(f'nome largo ({larg(nome) * .8:.0f} px): {nome}')
             if linhas(dica, 216, 1) > 3 and linhas(dica, 216, .75) > 5:
                 erros.append(f'explicacao longa: {nome}')
+    for aba, g in GRUPOS.items():
+        soma = sum(larg(nome) * .8 + 6 for nome, _ in g)
+        if soma > 250:
+            erros.append(f'grupos largos ({soma:.0f} px): {aba}')
     erros += [f'valor largo: {v}' for v in VALORES.values() if larg(v) * .8 > 62 or len(v) > 22]
     print('\n'.join(erros) or 'menu: tudo cabe', f'({sum(map(len, LINHAS))} linhas)')
     return not erros

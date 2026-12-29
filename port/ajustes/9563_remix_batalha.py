@@ -16,11 +16,17 @@ def aplicar(caminho, trocas):
     print('9563: alterado', caminho)
 
 
+# arvore de uma compilacao anterior: a ultima Bola ficava na memoria da batalha, que e zerada a cada luta
+p = 'src/battle/battle_controller_player.c'
+s = open(p).read()
+if 'static u16 sRemixUltimaBola;\n' in s:
+    open(p, 'w').write(s.replace('static u16 sRemixUltimaBola;\n', 'extern int P3DS_RemixUltimaBola; // psp_ctru.c: a memoria daqui e zerada a cada batalha\n#define sRemixUltimaBola P3DS_RemixUltimaBola\n'))
 aplicar('src/battle/battle_controller_player.c', [
     ('#include "unk_02035900.h"\n', '''#include "unk_02035900.h"
 // REMIX 9563
 u16 gRemixBolaPedida; // o jogador apertou L: a escolha da Bolsa vira esta bola
-static u16 sRemixUltimaBola;
+extern int P3DS_RemixUltimaBola; // psp_ctru.c: a memoria daqui e zerada a cada batalha
+#define sRemixUltimaBola P3DS_RemixUltimaBola
 extern void P3DS_Toast(const char *text);
 extern int RemixItemQuantia(u16 item, int quantia, char *out, int max, enum HeapID heapID);
 

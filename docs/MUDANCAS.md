@@ -16,6 +16,9 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 |---|---|---|
 | Evolução por troca | Kadabra, Machoke, Graveler e Haunter evoluem no nível 36; as que pedem item evoluem usando o item da bolsa. **A evolução por troca de verdade continua valendo** | embutida |
 | Aviso de Repelente | Pergunta se quer usar outro | `repel_prompt` |
+| Versão na tela de título | “HGSS Remix v23” no canto da tela de cima, também no menu HOME e no menu L + R + Y | sempre ligado |
+| Logo na tela de título | Logo do remix no lugar do original, e “Remix por CARLOS MOZART” embaixo de “Developed by GAME FREAK” | sempre ligado |
+| Cartão de Treinador ao continuar | Personagem, insígnias, nome, dinheiro, Pokédex, lugar do save e tempo na tela de cima do menu inicial, que ficava preta. Ocupa a tela larga | sempre ligado |
 | Tela larga | Menus e batalhas ocupam a tela de cima | `wide_layouts` e afins |
 | Centro Pokémon rápido | A enfermeira faz uma pergunta curta e cura, sem as falas de espera e despedida | `center_fast` (nova) |
 | Bola Presenteada a cada 10 | A Premier Ball: uma para cada 10 Poké Bolas da mesma compra; era só uma | `premier_10` (nova) |
@@ -41,11 +44,11 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | Voar pelo mapa | Toque no destino | `pg_flytap` |
 | Reações do parceiro | Reage ao clima e ao lugar, **sem achar itens** | parte de `town_life` |
 | Festivais | Só visuais, em fins de semana e feriados | parte de `town_life` |
-| Eficácia dos golpes | Como no emerald3ds: mostra se o golpe é eficaz ou não | `type_hint` |
+| Eficácia dos golpes | Como no emerald3ds: diz se o golpe é efetivo, eficaz, resistido ou sem efeito, contando a Habilidade conhecida e os golpes de dano fixo. “Sim” só fala de espécies vistas antes daquela batalha; “Sempre”, de todas | `type_hint` |
 | Cálculo de dano | Estimativa de cada golpe | `dmg_check` |
-| Chefes mais difíceis | Líderes, Elite Four, Lance, rival e Red com equipes e níveis novos ([CHEFES.md](CHEFES.md)) | `boss_teams` (nova) |
+| Chefes mais difíceis | Líderes, Elite Four (as duas rodadas), Lance, rival, Red, Eusine, Kimono Girls, chefes e recrutas da Equipe Rocket e Giovanni com equipes e níveis novos, e Nature, EVs e IVs competitivos ([CHEFES.md](CHEFES.md)) | `boss_teams` (nova) |
 | Rival e captura | Dados do rival e chance de captura | `catch_overlay` |
-| IVs e EVs no resumo | Valores exatos | `summary_ivs` |
+| IVs e EVs no resumo | O Y, ou um toque no botão da página, troca os números dos atributos pelos IVs, depois pelos EVs, e volta | `summary_ivs` |
 | Onde encontrar | Locais, horários e chances | `pg_find` |
 | Rastreador e contagem | Lendários errantes, chance de ovo, encontros e shiny | `tracker`, `hunt_stats` |
 | Texto acelerado | Além da velocidade escolhida em Opções: 2x, 4x ou instantâneo | `fast_text` |
@@ -91,7 +94,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 
 ### Exp. Share da Geração 6
 
-- [ ] Só funciona depois que o jogador consegue o Exp. Share no jogo.
+- [x] Só funciona depois que o jogador consegue o Exp. Share no jogo, a não ser com a opção Exp. Share no início.
 - [ ] Quem batalha recebe a EXP inteira; os outros da equipe recebem metade.
 - [ ] Opções como as do emerald3ds: desligado, Geração 6 e Equilibrado.
 - [ ] Desligado, o item funciona como no original.
@@ -257,6 +260,8 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 |---|---|---|---|
 | EXP extra | `exp_mult` | Desligado | 1,25X, 1,5X ou 2X |
 | Compart. Exp. | `exp_share6` | Desligado | Geração 6 ou Equilibrado, só com o item. Um aviso diz que o resto da equipe ganhou EXP |
+| Exp. Share no início | `exp_share_start` | Desligado | Vale desde o primeiro Pokémon, como se você já tivesse o item. Sozinha, usa a Geração 6 |
+| Ovos rápidos | `egg_one_cycle` | Desligado | O Ovo da equipe passa a ter um ciclo só e nasce em até 510 passos, qualquer que seja a espécie |
 | Limite de nível | `level_cap` | Desligado | Até a próxima insígnia |
 | EXP por captura | `catch_exp` | Desligado | Automático |
 | Sem veneno no mapa | `no_field_poison` | Desligado | Automático |
@@ -269,10 +274,11 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Trocar itens entre a equipe | `swap_items` | Desligado | TROCAR no menu do item |
 | Curar a equipe | `party_heal` | Ligado | Y duas vezes na tela da equipe |
 | Usar vários de uma vez | `use_many` | Ligado | Escolhe a quantidade ao usar Doce Raro ou vitamina |
-| Última Bola | `last_ball` | Ligado | L no menu da batalha mostra a Bola; L de novo joga |
-| Atributos, clima e turnos | `battle_field` | Desligado | Página CAMPO do painel Y da batalha |
+| Última Bola | `last_ball` | Ligado | Botão no menu da batalha com a Bola e quantas restam; o toque joga. L mostra a Bola, e L de novo joga |
+| Atributos, clima e turnos | `battle_field` | Desligado | Etiquetas no menu da batalha e página CAMPO no Y |
 | Organizar a Bolsa | `bag_sort` | Desligado | Por tipo ou por nome, ao abrir. A nova ordem fica no save |
-| Mais itens registrados | `more_reg` | Desligado | R + Y e L + Y. O save só guarda dois: estes ficam no `config.txt` |
+| Mais itens registrados | `more_reg` | Desligado | Y abre a lista, com toque; R + Y e L + Y usam os dois últimos. O save só guarda dois: estes ficam no `config.txt` |
+| Passos do Repelente | `repel_steps` | Desligado | Quantos passos faltam, no canto da tela de cima |
 | Da Creche para o PC | `daycare_pc` | Desligado | Com seis na equipe |
 | Tempo das Frutas | `berry_time` | Desligado | Aviso no aparelho dos vasos |
 | Revanche diária | `daily_leaders` | Desligado | Ligar para o líder, com as 16 insígnias; uma vez por dia cada |
@@ -284,6 +290,7 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 
 Cuidados tomados:
 
+- **Ovos rápidos** e **Exp. Share no início** não deixam marca no Pokémon: o PKHeX não tem o que acusar.
 - **Trocar na captura** não deixa sair o único que sabe um golpe de MO, para ninguém ficar preso.
 - Pokémon que vai para o PC com Carta devolve a Carta em branco à Bolsa, porque as Caixas não guardam Cartas.
 - **Bônus da Pokédex** sorteia outro PID inteiro, com a natureza da Everstone respeitada: os shiny continuam legais.
@@ -337,10 +344,21 @@ Corrigidos em 28/12/2026 e vistos no emulador:
 - **Caixa de salvar das recepções:** o nome do jogador saía como “TEMPO:” (`port/ajustes/9560_remix_bugs.py`).
 - **Fala Fácil:** a caixa de texto subia e cobria uma linha da lista de palavras (`port/ajustes/plataforma/aplicar.py`).
 - **Texto nítido:** no Palco de Batalha, VOADOR saía do lugar.
+- **Efetividade:** a conta do aviso tem teste próprio, com 30 casos, em [`teste_efeito.py`](../port/ajustes/teste_efeito.py).
 - **Efetividade em dupla:** golpes como Dança Pétala marcavam o próprio Pokémon.
 - **Busca DexNav:** só acha Pokémon com os Selvagens visíveis ligados; agora o painel avisa.
 - **Menu inicial:** “Online Settings” virou AJUSTES DE CONEXÃO (`port/ajustes/9596_remix_menu_conexao.py`).
 
+- **Quadrado preto ao abrir e fechar o resumo** (filmado no New 3DS em 28/12/2026). Nos menus largos, só o centro da tela
+  escurecia na troca, e as laterais continuavam acesas. Agora a tela inteira escurece junto, e o botão CAIXAS também some
+  (`port/ajustes/plataforma/aplicar.py`). Medido no emulador: de 4 quadros errados em cada troca para nenhum.
+- **Barras nas laterais ao entrar em lugares com ilustração** (visto pelo autor no New 3DS em 29/12/2026, na Torre do Sino).
+  A ilustração cobre só o centro, e as laterais mostravam o cenário e uma neblina calculada por engano. Agora ficam pretas
+  com ela, e o cenário surge junto com o centro (`port/ajustes/plataforma/aplicar.py`). Visto no emulador.
+- **Personagem fora do lugar ao entrar em casas** (filmado no New 3DS em 28/12/2026, na escola de Violet). Para chegar a 60
+  quadros, o port desenha uma imagem entre duas do jogo e podia confundir duas pessoas iguais a um bloco de distância. O
+  limite caiu de 19 para 10 pixels (`port/ajustes/plataforma/aplicar.py`). No teste da conta, o erro foi de 8 pixels para
+  zero, com o andar e o correr iguais. Falta confirmar os três no New 3DS.
 - **Travada ao mudar opções** (visto no New 3DS em 28/12/2026). O menu L + R + Y lia, gravava e relia o `config.txt` do cartão
   para cada opção mudada, com o jogo parado. Agora a opção vale na memória, e uma tarefa grava tudo de uma vez, 0,4 s depois
   da última mudança. HOME, tampa e saída gravam antes ([`remix_grava.h`](../port/ajustes/plataforma/remix_grava.h), com

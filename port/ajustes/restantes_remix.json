@@ -1,0 +1,126 @@
+{
+ "_leia": "Aprovadas pelo autor em 29/12/2026, com a regra dele: se o nivel novo alcanca o da evolucao por nivel, o Pokemon entra evoluido. Chaves com 'equipe': mesmo formato de chefes_remix.json. Chaves com 'recrutas': id do treinador, nome mostrado, Pokemon com nivel (golpes do nivel, sem item, treino da ROM).",
+ "eusine": {"id": 498, "iv": 200, "jog": [25, 31], "nome": "Eusine", "onde": "Cianwood, depois do Suicune", "decisao": "aprovada em 29/12/2026", "nota": "Os três do original evoluem e entra um Alakazam. Fica um pouco abaixo do Chuck, que tem de 32 a 35.",
+  "equipe": [
+   ["HYPNO", 31, "", ["HYPNOSIS", "PSYBEAM", "HEADBUTT", "DISABLE"]],
+   ["ELECTRODE", 32, "", ["THUNDERBOLT", "THUNDER_WAVE", "SWIFT", "LIGHT_SCREEN"]],
+   ["ALAKAZAM", 32, "", ["PSYBEAM", "SHADOW_BALL", "RECOVER", "REFLECT"]],
+   ["GENGAR", 33, "SITRUS_BERRY", ["SHADOW_BALL", "SLUDGE_BOMB", "CONFUSE_RAY", "MEAN_LOOK"]]
+  ]},
+ "mahogany": {"jog": [30, 34], "nome": "Mahogany", "onde": "Esconderijo da Rocket, recrutas e cientistas", "decisao": "aprovada em 29/12/2026", "nota": "Todos ficam abaixo do Petrel e da Ariana do remix, que têm de 33 a 36. A quantidade de Pokémon não muda, porque são muitas lutas seguidas.",
+  "recrutas": [
+   [216, "Recruta 1", [["RATICATE", 28], ["RATICATE", 28], ["RATICATE", 28], ["RATICATE", 29]]],
+   [470, "Cientista Gregg", [["MAGNEMITE", 28], ["MAGNEMITE", 28], ["MAGNETON", 30]]],
+   [223, "Recruta 2", [["HYPNO", 29], ["GOLBAT", 30]]],
+   [224, "Recruta 3", [["GOLBAT", 28], ["GRIMER", 29], ["RATICATE", 29]]],
+   [218, "Recruta 4", [["GOLBAT", 32]]],
+   [219, "Recruta 5", [["RATICATE", 29], ["GOLBAT", 29], ["RATICATE", 29]]],
+   [220, "Recruta 6", [["VENONAT", 30], ["VENOMOTH", 31]]],
+   [222, "Recruta 7", [["RATICATE", 32]]],
+   [404, "Recruta 8", [["ARBOK", 31], ["GLOOM", 31]]],
+   [468, "Cientista Ross", [["KOFFING", 30], ["KOFFING", 31]]],
+   [469, "Cientista Mitch", [["DITTO", 32]]]
+  ]},
+ "parceira": {"id": 499, "iv": 100, "jog": [30, 34], "nome": "Recruta da Ariana", "onde": "Mahogany, ao lado da Ariana na luta em dupla", "decisao": "aprovada em 29/12/2026", "nota": "Com 18 e 20, ele não faz diferença ao lado da Ariana do remix, que tem 35 e 36. Na página anterior, este recruta ficou como no original; esta mudança é um convite para rever isso.",
+  "equipe": [
+   ["HYPNO", 31, "", ["PSYBEAM", "HYPNOSIS", "HEADBUTT", "DISABLE"]],
+   ["GRIMER", 32, "", ["SLUDGE", "DISABLE", "MINIMIZE", "ROCK_TOMB"]]
+  ]},
+ "torre": {"jog": [32, 37], "nome": "Torre de Rádio", "onde": "Goldenrod, recrutas e cientistas", "decisao": "aprovada em 29/12/2026", "nota": "Ficam abaixo dos chefes do remix, que têm de 37 a 42. Várias equipes evoluem; o recruta dos cinco Rattata agora tem cinco Raticate.",
+  "recrutas": [
+   [185, "Recruta 1", [["RATICATE", 32], ["RATICATE", 33]]],
+   [186, "Recruta 2", [["GRIMER", 32], ["GRIMER", 32], ["MUK", 34]]],
+   [187, "Recruta 3", [["RATICATE", 30], ["RATICATE", 30], ["RATICATE", 31], ["RATICATE", 31], ["RATICATE", 32]]],
+   [188, "Recruta 4", [["GOLBAT", 33], ["GOLBAT", 33]]],
+   [198, "Recruta 5", [["ARBOK", 35]]],
+   [189, "Recruta 6", [["KOFFING", 32], ["GRIMER", 32], ["GOLBAT", 32], ["RATICATE", 32]]],
+   [190, "Recruta 7", [["WEEZING", 35]]],
+   [191, "Recruta 8", [["RATICATE", 33], ["KOFFING", 34]]],
+   [471, "Cientista Garett", [["MAGNETON", 33], ["MAGNETON", 33], ["MAGNETON", 34]]],
+   [192, "Recruta 9", [["GOLBAT", 32], ["GOLBAT", 33], ["GRIMER", 32]]],
+   [472, "Cientista Trenton", [["PORYGON2", 35]]],
+   [200, "Recruta 10", [["ARBOK", 32], ["GLOOM", 32], ["ARBOK", 32], ["VILEPLUME", 34]]]
+  ]},
+ "subterraneo": {"jog": [32, 38], "nome": "Subterrâneo", "onde": "Goldenrod, armazém e passagens", "decisao": "aprovada em 29/12/2026", "nota": "Mesma faixa da Torre de Rádio. A quantidade de Pokémon não muda.",
+  "recrutas": [
+   [193, "Recruta 1", [["MUK", 33], ["KOFFING", 33], ["RATICATE", 34]]],
+   [195, "Recruta 2", [["RATICATE", 35]]],
+   [199, "Recruta 3", [["GLOOM", 33], ["VILEPLUME", 34]]],
+   [228, "Recruta 4", [["KOFFING", 33], ["MUK", 34]]],
+   [196, "Recruta 5", [["RATICATE", 34], ["GOLBAT", 34]]],
+   [197, "Recruta 6", [["GRIMER", 34], ["WEEZING", 35]]],
+   [227, "Recruta 7", [["KOFFING", 34], ["WEEZING", 35]]]
+  ]},
+ "zuki": {"id": 162, "iv": 250, "jog": [37, 42], "nome": "Zuki", "onde": "Teatro de Ecruteak, 1ª das cinco lutas seguidas", "decisao": "aprovada em 29/12/2026", "nota": "Cada Kimono Girl passa de um para dois Pokémon, e a evolução de Eevee fecha a luta. São dez no total e sem cura entre as lutas.",
+  "equipe": [
+   ["MISDREAVUS", 41, "", ["SHADOW_BALL", "WILL_O_WISP", "CONFUSE_RAY", "PSYBEAM"]],
+   ["UMBREON", 43, "LEFTOVERS", ["FAINT_ATTACK", "CONFUSE_RAY", "TOXIC", "WISH"]]
+  ]},
+ "naoko": {"id": 160, "iv": 250, "jog": [37, 42], "nome": "Naoko", "onde": "Teatro de Ecruteak, 2ª luta", "decisao": "aprovada em 29/12/2026", "nota": "Girafarig não teme Fantasma e cobre o Espeon, que ataca rápido.",
+  "equipe": [
+   ["GIRAFARIG", 41, "", ["PSYCHIC", "SHADOW_BALL", "THUNDERBOLT", "STOMP"]],
+   ["ESPEON", 43, "", ["PSYCHIC", "SHADOW_BALL", "CALM_MIND", "GRASS_KNOT"]]
+  ]},
+ "miki": {"id": 164, "iv": 250, "jog": [37, 42], "nome": "Miki", "onde": "Teatro de Ecruteak, 3ª luta", "decisao": "aprovada em 29/12/2026", "nota": "Ninetales confunde e queima antes do Flareon, que bate com força física.",
+  "equipe": [
+   ["NINETALES", 41, "", ["FLAMETHROWER", "CONFUSE_RAY", "WILL_O_WISP", "ENERGY_BALL"]],
+   ["FLAREON", 43, "", ["FIRE_FANG", "QUICK_ATTACK", "BITE", "DIG"]]
+  ]},
+ "sayo": {"id": 161, "iv": 250, "jog": [37, 42], "nome": "Sayo", "onde": "Teatro de Ecruteak, 4ª luta", "decisao": "aprovada em 29/12/2026", "nota": "Lanturn absorve golpes Elétricos e segura Fogo e Gelo. Jolteon é o mais rápido das cinco lutas.",
+  "equipe": [
+   ["LANTURN", 41, "", ["SURF", "THUNDERBOLT", "CONFUSE_RAY", "ICE_BEAM"]],
+   ["JOLTEON", 43, "", ["THUNDERBOLT", "SHADOW_BALL", "THUNDER_WAVE", "DOUBLE_KICK"]]
+  ]},
+ "kuni": {"id": 163, "iv": 250, "jog": [37, 42], "nome": "Kuni", "onde": "Teatro de Ecruteak, 5ª e última luta", "decisao": "aprovada em 29/12/2026", "nota": "Fecha com o Pokémon mais resistente das cinco, um nível acima das outras.",
+  "equipe": [
+   ["DEWGONG", 42, "", ["SURF", "ICE_BEAM", "SIGNAL_BEAM", "ENCORE"]],
+   ["VAPOREON", 44, "SITRUS_BERRY", ["SURF", "ICE_BEAM", "TOXIC", "SHADOW_BALL"]]
+  ]},
+ "rota24": {"jog": [48, 54], "nome": "Rota 24", "onde": "Kanto, o último recruta da Rocket", "decisao": "aprovada em 29/12/2026", "nota": "O Golbat 39 vira Crobat e chega perto do seu nível. Continua sendo uma luta curta.",
+  "recrutas": [[353, "Recruta", [["CROBAT", 52]]]]},
+ "will2": {"id": 702, "iv": 250, "jog": [58, 66], "nome": "Will 2", "onde": "Elite Four, segunda rodada", "decisao": "aprovada em 29/12/2026", "nota": "Fica com cinco dos seis originais; Alakazam entra no lugar do Grumpig. Bronzong arma Pedra Oculta logo no início.",
+  "equipe": [
+   ["BRONZONG", 68, "LEFTOVERS", ["STEALTH_ROCK", "GYRO_BALL", "EARTHQUAKE", "HYPNOSIS"]],
+   ["JYNX", 68, "FOCUS_SASH", ["LOVELY_KISS", "NASTY_PLOT", "ICE_BEAM", "PSYCHIC"]],
+   ["SLOWBRO", 69, "", ["SURF", "PSYCHIC", "FLAMETHROWER", "SLACK_OFF"], 2],
+   ["ALAKAZAM", 69, "LIFE_ORB", ["PSYCHIC", "FOCUS_BLAST", "SHADOW_BALL", "RECOVER"]],
+   ["GARDEVOIR", 69, "", ["PSYCHIC", "THUNDERBOLT", "FOCUS_BLAST", "CALM_MIND"]],
+   ["XATU", 70, "SITRUS_BERRY", ["PSYCHIC", "HEAT_WAVE", "U_TURN", "ROOST"], 2]
+  ]},
+ "koga2": {"id": 703, "iv": 250, "jog": [58, 66], "nome": "Koga 2", "onde": "Elite Four, segunda rodada", "decisao": "aprovada em 29/12/2026", "nota": "Drapion entra no lugar do Swalot e só teme Terra. Skuntank pode se explodir, e Venomoth faz dormir.",
+  "equipe": [
+   ["SKUNTANK", 69, "", ["POISON_JAB", "SUCKER_PUNCH", "FLAMETHROWER", "EXPLOSION"]],
+   ["VENOMOTH", 69, "FOCUS_SASH", ["SLEEP_POWDER", "BUG_BUZZ", "SLUDGE_BOMB", "PSYCHIC"]],
+   ["TOXICROAK", 70, "LIFE_ORB", ["SWORDS_DANCE", "POISON_JAB", "BRICK_BREAK", "SUCKER_PUNCH"], 2],
+   ["MUK", 70, "BLACK_SLUDGE", ["POISON_JAB", "SHADOW_SNEAK", "ICE_PUNCH", "CURSE"], 2],
+   ["DRAPION", 70, "", ["CROSS_POISON", "CRUNCH", "EARTHQUAKE", "SWORDS_DANCE"]],
+   ["CROBAT", 71, "SITRUS_BERRY", ["CROSS_POISON", "BRAVE_BIRD", "U_TURN", "CONFUSE_RAY"]]
+  ]},
+ "bruno2": {"id": 704, "iv": 250, "jog": [58, 66], "nome": "Bruno 2", "onde": "Elite Four, segunda rodada", "decisao": "aprovada em 29/12/2026", "nota": "Os seis do original, com golpes melhores. O Hariyama se queima de propósito para bater mais forte, e o Soco Dinâmico do Machamp não erra.",
+  "equipe": [
+   ["HITMONTOP", 70, "", ["FAKE_OUT", "CLOSE_COMBAT", "STONE_EDGE", "SUCKER_PUNCH"]],
+   ["HITMONLEE", 70, "", ["HI_JUMP_KICK", "BLAZE_KICK", "STONE_EDGE", "MACH_PUNCH"], 2],
+   ["HITMONCHAN", 70, "", ["DRAIN_PUNCH", "ICE_PUNCH", "THUNDER_PUNCH", "MACH_PUNCH"], 2],
+   ["HARIYAMA", 71, "FLAME_ORB", ["CLOSE_COMBAT", "PAYBACK", "STONE_EDGE", "BULLET_PUNCH"], 2],
+   ["LUCARIO", 71, "LIFE_ORB", ["SWORDS_DANCE", "CLOSE_COMBAT", "EXTREME_SPEED", "CRUNCH"]],
+   ["MACHAMP", 72, "SITRUS_BERRY", ["DYNAMIC_PUNCH", "STONE_EDGE", "BULLET_PUNCH", "ICE_PUNCH"], 2]
+  ]},
+ "karen2": {"id": 705, "iv": 250, "jog": [58, 66], "nome": "Karen 2", "onde": "Elite Four, segunda rodada", "decisao": "aprovada em 29/12/2026", "nota": "Os seis do original. Agora o Houndoom fecha a luta, como na primeira rodada, e o Spiritomb não tem fraquezas.",
+  "equipe": [
+   ["SPIRITOMB", 71, "SITRUS_BERRY", ["DARK_PULSE", "WILL_O_WISP", "SUCKER_PUNCH", "PAIN_SPLIT"]],
+   ["WEAVILE", 71, "FOCUS_SASH", ["NIGHT_SLASH", "ICE_PUNCH", "LOW_KICK", "ICE_SHARD"]],
+   ["ABSOL", 71, "SCOPE_LENS", ["SWORDS_DANCE", "NIGHT_SLASH", "PSYCHO_CUT", "SUCKER_PUNCH"], 2],
+   ["UMBREON", 72, "LEFTOVERS", ["PAYBACK", "CONFUSE_RAY", "TOXIC", "MOONLIGHT"]],
+   ["HONCHKROW", 72, "", ["DRILL_PECK", "SUCKER_PUNCH", "HEAT_WAVE", "THUNDER_WAVE"], 2],
+   ["HOUNDOOM", 73, "LIFE_ORB", ["NASTY_PLOT", "DARK_PULSE", "FLAMETHROWER", "SLUDGE_BOMB"]]
+  ]},
+ "lance2": {"id": 701, "iv": 255, "jog": [58, 66], "nome": "Lance 2", "onde": "Campeão, segunda rodada", "decisao": "aprovada em 29/12/2026", "nota": "Cinco dos seis originais, com a Kingdra no lugar da Altaria. Fica acima do Blue (70) e do rival (72), e abaixo do Red (84 a 90).",
+  "equipe": [
+   ["GYARADOS", 75, "WACAN_BERRY", ["DRAGON_DANCE", "WATERFALL", "ICE_FANG", "EARTHQUAKE"]],
+   ["SALAMENCE", 76, "LIFE_ORB", ["DRAGON_PULSE", "FLAMETHROWER", "EARTHQUAKE", "ROOST"]],
+   ["KINGDRA", 76, "LEFTOVERS", ["HYDRO_PUMP", "DRAGON_PULSE", "ICE_BEAM", "FLASH_CANNON"], 2],
+   ["CHARIZARD", 76, "CHARTI_BERRY", ["FIRE_BLAST", "AIR_SLASH", "DRAGON_PULSE", "FOCUS_BLAST"]],
+   ["GARCHOMP", 77, "FOCUS_SASH", ["SWORDS_DANCE", "OUTRAGE", "EARTHQUAKE", "FIRE_FANG"]],
+   ["DRAGONITE", 78, "YACHE_BERRY", ["DRAGON_DANCE", "OUTRAGE", "EARTHQUAKE", "FIRE_PUNCH"]]
+  ]}
+}

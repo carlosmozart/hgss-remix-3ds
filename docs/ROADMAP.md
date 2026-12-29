@@ -519,14 +519,44 @@ A lista, com o efeito e a chave de cada função, está em
 - [x] Encontros selvagens otimizados, em
       [BALANCEAMENTO.md](BALANCEAMENTO.md). Falta testar no console.
 - [x] Selos de tipo da Pokédex em português (17 selos; versão 19). Falta testar no console.
+- [ ] O autor ainda vê os tipos em inglês na Pokédex do console (29/12/2026). No emulador, a ficha e a busca saem em português:
+      conferir se o `zukan_pt.narc` novo foi copiado para o cartão.
+- [x] Exp. Share no início (`exp_share_start`) e Ovos rápidos, com um ciclo só (`egg_one_cycle`), como opções (versão 20).
+      Falta testar no console.
 - [x] Etiqueta com o nome de quem fala menor e com a moldura da caixa de diálogo. Falta testar no console.
 - [x] Silhueta preta ao colher Bolotas, em [MUDANCAS.md](MUDANCAS.md#defeitos-do-port-achados-nos-testes). Falta testar no console.
 - [x] Botão Liberar espaço no instalador, para a versão 0.0.2.
-- [ ] Personagem fora do lugar por um instante ao entrar em casas (visto no New 3DS em 28/12/2026). Ainda não reproduzido.
+- [x] Personagem fora do lugar por um instante ao entrar em casas (versão 20): a imagem intermediária dos 60 quadros confundia
+      duas pessoas iguais a um bloco de distância. Falta testar no console.
+- [x] Quadrado preto ao abrir e fechar o resumo (versão 20): as laterais da tela larga agora escurecem junto. Falta testar no console.
 - [x] Equipes do rival (seis lutas) e do Red, na opção `boss_teams`, em [CHEFES.md](CHEFES.md#rival-e-red). Falta testar no console.
-- [ ] Cartão de Treinador na tela Continuar (ideia de 28/12/2026): personagem, insígnias, nome, tempo de jogo e Pokédex
-      na tela de cima, que hoje fica preta. O menu (`main_menu.c`) só usa a tela de baixo, a memória de vídeo da outra já
-      está reservada, e o save já foi lido. Falta carregar ali os gráficos do Cartão. Esforço médio.
+- [x] Barras nas laterais da ilustração de entrada, como na Torre do Sino (versão 20). Falta testar no console.
+- [ ] Card personalizado, como o do emerald3ds (pedido de 28/12/2026, para outro momento).
+- [x] Cartão de Treinador na tela Continuar (versão 20): personagem, insígnias, nome, dinheiro, Pokédex e tempo na tela
+      de cima, pelo ajuste `9567_remix_cartao`. Falta testar no console.
+- [x] Nature, EVs e IVs competitivos em todos os chefes, na opção `boss_teams` (versão 20). Falta testar no console.
+- [x] Equipes novas da Equipe Rocket (sete lutas) e de Giovanni, aprovadas com mudanças em 29/12/2026, na opção `boss_teams`
+  (versão 21). Falta testar no console. A luta de Giovanni só abre com o Celebi de evento.
+- [x] Etiqueta com a versão no canto da tela de título (versão 21); o número fica em `port/ajustes/plataforma/versao.txt` e
+  sai também no menu HOME, no menu L + R + Y e nos relatórios de erro. Falta testar no console.
+- [x] IVs e EVs nos próprios números da página de atributos, com o Y, como no emerald3ds (versão 21, `summary_ivs`). Visto no
+  emulador; falta testar no console.
+- [x] Logo do remix no lugar do original na tela de título e “Remix por CARLOS MOZART” embaixo (versão 22). O logo é provisório:
+  para trocar, basta `port/ajustes/plataforma/remix_logo.png` (226x159, com transparência). Falta testar no console.
+- [x] Telas em comum com o emerald3ds (versão 23; ganchos 9567 e 9571, `plataforma/remix_telas.h`). Falta testar no console:
+  - Cartão ao continuar com o lugar do save e a tela larga.
+  - Aviso de efetividade com a Habilidade conhecida, golpes de dano fixo e "efetivo"; "Sim" só fala de espécies já vistas.
+  - Campo (atributos, clima, barreiras e turnos) e botão da Última Bola no menu da batalha.
+  - Itens registrados numa lista com toque, aberta pelo Y; R + Y e L + Y continuam.
+  - Grupos nas abas BATALHA, JOGO e REMIX do menu L + R + Y, com ZL/ZR, toque ou passando do fim da lista.
+  - IVs e EVs: o Y continua, e o toque no botão da página faz o mesmo. Os números ficam na tela de cima, que não tem toque.
+  - Passos do Repelente no mapa (`repel_steps`).
+  - A avaliar: velocidade do jogo com ZL/ZR.
+- [x] Eusine, Kimono Girls, recrutas da Rocket e segunda rodada da Elite Four e do Lance (versão 23), aprovados em 29/12/2026.
+  Regra do autor para todo time refeito: quem chega ao nível de evoluir, evolui (`confere_evolucao.py`).
+- [ ] Rebalancear o que falta. O autor escolhe:
+  - Treinadores dos ginásios de Kanto: 43 a 53, até 17 abaixo do líder do remix.
+  - Rotas depois de Ecruteak: em média 10 níveis abaixo do jogador em Johto e 5 a 15 em Kanto.
 - [x] Escolher entre as 14 ideias das hackroms Recharged (7 aprovadas e programadas), em
       [MUDANCAS.md](MUDANCAS.md#das-hackroms-recharged).
 

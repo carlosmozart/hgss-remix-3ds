@@ -17,6 +17,16 @@ for l in (R / 'tools/locales/pt_br/msg/0222.txt').read_text(encoding='utf-8').sp
     m = re.match(r'\[(\d+)\]', l)
     if m: i = int(m[1])
     elif i is not None and l.strip() and not l.startswith('#'): itpt.setdefault(i, l.strip())
+NAT, i = {}, None  # Natures em portugues, na ordem do jogo
+for l in (R / 'tools/locales/pt_br/msg/0034.txt').read_text(encoding='utf-8').splitlines():
+    m = re.match(r'\[(\d+)\]', l)
+    if m: i = int(m[1])
+    elif i is not None and l.strip() and not l.startswith('#'): NAT.setdefault(i, l.strip())
+NN = {m[1]: int(m[2]) for m in re.finditer(r'#define\s+NATURE_(\w+)\s+(\d+)\b', (R / 'include/constants/pokemon.h').read_text(encoding='utf-8'))}
+TREINO = json.loads((A / 'treino_remix.json').read_text(encoding='utf-8'))
+def tre(id_, pos):
+    n, *ev = TREINO[str(id_)][pos]
+    return NAT[NN[n]] + ' | ' + ' / '.join(f'{v} {a}' for a, v in zip(('PS', 'Atq', 'Def', 'Vel', 'AtE', 'DfE'), ev) if v)
 BLOCOS = [('Johto: Ginásios', 'falkner bugsy whitney morty chuck jasmine pryce clair'), ('Liga Pokémon', 'will koga bruno karen lance'), ('Kanto: Ginásios', 'surge sabrina misty erika janine brock blaine blue')]
 sys.path.insert(0, str(A)); import nivel_jogador as nj
 NOTA = {
@@ -68,13 +78,18 @@ out = """# Equipes dos líderes e da Elite Four
   ([`confere_chefes.py`](../port/ajustes/confere_chefes.py)). As exceções são o Pidgeotto e o Noctowl do
   Falkner, abaixo do nível de evolução; no original, o Pidgeotto já era assim.
 - Elite Four, Lance e os oito líderes de Kanto têm seis Pokémon. Só espécies de Kanto e Johto.
-- Os IVs sobem: máximos ou quase isso a partir do Chuck. Poções como no original. O Chuck
-  recebe a mesma IA dos outros.
+- **Treino completo em todos** (pedido do autor em 28/12/2026): IVs 31, 508 a 510 EVs e a Nature certa para os golpes,
+  do Falkner ao Red. Quem escolhe é [`treino_chefes.py`](../port/ajustes/treino_chefes.py), com as exceções escritas nele;
+  o resultado está em [`treino_remix.json`](../port/ajustes/treino_remix.json). A única exceção nos IVs é o Pelipper da
+  revanche do Falkner, com 30 em Ataque Especial, para o Poder Oculto ser Elétrico.
+- Poções como no original. O Chuck recebe a mesma IA dos outros.
 - Lance fica de 12 a 17 níveis acima da equipe: vai pedir preparo, tipos certos e itens.
 - **Revanches:** as dos líderes ficariam mais fracas que estas, então sobem 10 níveis com a
-  opção ligada. As da Elite Four e do Lance ficam como estão.
+  opção ligada. A segunda rodada da Elite Four e do Lance tem equipes novas.
 - **Rival e Red** entram na mesma opção (28/12/2026). A primeira luta com Silver, no nível 5, e a parceria com ele na Toca
   dos Dragões ficam como no original. Os dados estão em [`rival_remix.json`](../port/ajustes/rival_remix.json).
+- **Equipe Rocket e Giovanni** também (29/12/2026). A Ariana de Mahogany tem só três Pokémon porque a luta é em dupla, ao lado
+  do Lance. O Honchkrow do Giovanni é do original, a única espécie de fora de Kanto e Johto.
 - **Legalidade:** nenhum efeito; não dá para capturar Pokémon de treinadores.
 
 ## Como o nível do jogador foi estimado
@@ -91,13 +106,34 @@ for tit, nomes in BLOCOS:
     for k in nomes.split():
         t = eq[k]; o = orig[t['id']]
         nome = o['name'].split('}')[-1]
-        out += [f'### {nome}: {t.get("decisao", "a decidir")}', '', NOTA[k], '', f'**Jogador:** nível {nivel[k]}.', '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in o['party']) + '.', '', '| Equipe | Nível | Item | Golpes |', '|---|---|---|---|']
-        out += [f"| {n(s)} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} |" for s, lv, it, gs, *_ in t['equipe']] + ['']
+        out += [f'### {nome}: {t.get("decisao", "a decidir")}', '', NOTA[k], '', f'**Jogador:** nível {nivel[k]}.', '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in o['party']) + '.', '', '| Equipe | Nível | Item | Golpes | Nature | EVs |', '|---|---|---|---|---|---|']
+        out += [f"| {n(s)} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} | {tre(t['id'], i)} |" for i, (s, lv, it, gs, *_) in enumerate(t['equipe'])] + ['']
 LUTA = dict(azalea='Azalea', ecruteak='Ecruteak', goldenrod='Goldenrod', vitoria='Estrada da Vitória', mtmoon='Mt. Moon', indigo='Planalto Índigo', red='Red')
 out += ['## Rival e Red', '', 'O último Pokémon do Silver depende do seu inicial; as três opções estão no fim de cada tabela.', '']
 for k, t in json.loads((A / 'rival_remix.json').read_text(encoding='utf-8')).items():
     if k[0] == '_': continue
     o = orig[t['ids'][0]]['party']
-    out += [f"### {LUTA[k]}: {t['decisao']}", '', t['nota'], '', f"**Jogador:** nível {t['jog'][0]} a {t['jog'][1]}.", '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in o) + '.', '', '| Equipe | Nível | Item | Golpes |', '|---|---|---|---|']
-    out += [f"| {n(s)}{' (um dos três)' if x else ''} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} |" for x, L in ((0, t['comum']), (1, t['inicial'])) for s, lv, it, gs, *_ in L] + ['']
+    out += [f"### {LUTA[k]}: {t['decisao']}", '', t['nota'], '', f"**Jogador:** nível {t['jog'][0]} a {t['jog'][1]}.", '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in o) + '.', '', '| Equipe | Nível | Item | Golpes | Nature | EVs |', '|---|---|---|---|---|---|']
+    out += [f"| {n(s)}{' (um dos três)' if x else ''} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} | {tre(t['ids'][i if x else 0], len(t['comum']) if x else i)} |" for x, L in ((0, t['comum']), (1, t['inicial'])) for i, (s, lv, it, gs, *_) in enumerate(L)] + ['']
+out += ['## Equipe Rocket e Giovanni', '', 'Na ordem do jogo. Os recrutas estão mais abaixo. Os dados estão em [`rocket_remix.json`](../port/ajustes/rocket_remix.json).', '']
+for k, t in json.loads((A / 'rocket_remix.json').read_text(encoding='utf-8')).items():
+    if k[0] == '_': continue
+    out += [f"### {t['nome']}: {t['decisao']}", '', f"{t['onde']}. {t['nota']}", '', f"**Jogador:** nível {t['jog'][0]} a {t['jog'][1]}.", '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in orig[t['id']]['party']) + '.', '', '| Equipe | Nível | Item | Golpes | Nature | EVs |', '|---|---|---|---|---|---|']
+    out += [f"| {n(s)} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} | {tre(t['id'], i)} |" for i, (s, lv, it, gs, *_) in enumerate(t['equipe'])] + ['']
+out += ['## Eusine, Kimono Girls e segunda Elite Four', '', 'Regra para todo time refeito: se o nível novo alcança o da evolução por nível, o Pokémon entra evoluído ([`confere_evolucao.py`](../port/ajustes/confere_evolucao.py)). Os dados estão em [`restantes_remix.json`](../port/ajustes/restantes_remix.json).', '']
+for k, t in json.loads((A / 'restantes_remix.json').read_text(encoding='utf-8')).items():
+    if k[0] == '_' or 'equipe' not in t: continue
+    out += [f"### {t['nome']}: {t['decisao']}", '', f"{t['onde']}. {t['nota']}", '', f"**Jogador:** nível {t['jog'][0]} a {t['jog'][1]}.", '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in orig[t['id']]['party']) + '.', '', '| Equipe | Nível | Item | Golpes | Nature | EVs |', '|---|---|---|---|---|---|']
+    out += [f"| {n(s)} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} | {tre(t['id'], i)} |" for i, (s, lv, it, gs, *_) in enumerate(t['equipe'])] + ['']
+out += ['## Recrutas e cientistas da Rocket', '', 'Sem item e sem treino especial; os golpes são os últimos que a espécie aprende até o nível.', '', '| Lugar | Treinador | Original | Remix |', '|---|---|---|---|']
+for k, t in json.loads((A / 'restantes_remix.json').read_text(encoding='utf-8')).items():
+    for id_, quem, time in t.get('recrutas', []) if k[0] != '_' else []:
+        out.append(f"| {t['nome']} | {quem} | {', '.join(n(m['species'][8:]) + ' ' + str(m['level']) for m in orig[id_]['party'])} | {', '.join(f'{n(s)} {lv}' for s, lv in time)} |")
+out.append('')
+out += ['## Só com o treino novo', '', 'Estes ficam com os Pokémon, golpes e itens do original, mas também recebem IVs 31, EVs e Nature: as revanches dos', 'líderes e a dupla Lance e Clair. Na revanche da Clair, o Dragonair chega ao 62 e entra como Dragonite.', '', '| Treinador | Pokémon | Nível | Nature | EVs |', '|---|---|---|---|---|']
+import treino_chefes as tc
+for id_ in tc.ROM:
+    for i, m in enumerate(orig[id_]['party']):
+        out.append(f"| {orig[id_]['name'].split('}')[-1] if not i else ''} | {'Dragonite' if id_ == 719 and m['species'] == 'SPECIES_DRAGONAIR' else n(m['species'][8:])} | {m['level'] + 10 * (712 <= id_ <= 727)} | {tre(id_, i)} |")
+out.append('')
 (R / 'docs/CHEFES.md').write_text('\n'.join(out), encoding='utf-8', newline='\n')

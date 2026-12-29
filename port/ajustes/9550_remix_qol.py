@@ -3,6 +3,7 @@
  - premier_10: uma Bola Premier a cada 10 Poke Bolas compradas (shop_menu.c);
  - everstone_sure: a Everstone sempre passa a natureza ao ovo (get_egg.c);
  - destiny_knot: segurado por um dos pais, passa cinco IVs em vez de tres (get_egg.c);
+ - egg_one_cycle: o Ovo da equipe fica com um ciclo so e nasce na contagem seguinte (get_egg.c);
  - vitamin_max: vitaminas vao ate 252 em vez de 100 (use_item_on_mon.c);
  - pergunta do Repelente em portugues: "Usar outro Repelente?" (scrcmd_message.c);
  - center_fast: Centro Pokemon com menos falas (script_manager.c, scrcmd_message.c, scrcmd_c.c).
@@ -60,6 +61,19 @@ aplicar('src/get_egg.c', '#include "unk_02092BE8.h"\n', [
     ('    u8 monToInheritFrom[NUM_INHERITED_IVS];\n', '    u8 monToInheritFrom[REMIX_KNOT_IVS];\n', 1),
     ('i < NUM_INHERITED_IVS; i++', 'i < numIVs; i++', 3),
 ])
+
+# Ovos rapidos: na proxima contagem (a cada 255 passos), o Ovo vai para o ultimo ciclo, como se tivesse 1; na outra, nasce.
+s = open('src/get_egg.c').read()
+if 'egg_one_cycle' not in s:
+    velho = '                if (friendship != 0) {\n                    if (friendship >= to_sub) {\n'
+    if s.count(velho) != 1:
+        sys.exit('9550: get_egg.c: ciclos')
+    open('src/get_egg.c', 'w').write(s.replace(velho, '''                if (friendship != 0) {
+                    if (P3DS_CfgInt("egg_one_cycle", 0)) {
+                        friendship = 0;
+                    } else if (friendship >= to_sub) {
+'''))
+    print('9550: ciclos dos ovos')
 
 # As frutas que baixam EVs continuam como no original: acima de 100, caem para 100.
 aplicar('src/use_item_on_mon.c', '#include "pokemon_mood.h"\n', [
