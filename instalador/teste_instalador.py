@@ -67,7 +67,7 @@ class Testes(unittest.TestCase):
 
     def test_registro_sem_nome(self):
         nome = Path.home().name
-        t = I.limpa_nome(rf'C:\Users\{nome}\HGSS /mnt/c/Users/{nome}/x /home/fulano/hgss-remix')
+        t = I.limpa_nome(rf'C:\Users\{nome}\HGSS /mnt/c/Users/{nome}/x /home/fulano/hgss-remix' + '\nusuario=fulano')
         self.assertNotIn(nome, t)
         self.assertNotIn('fulano', t)
 

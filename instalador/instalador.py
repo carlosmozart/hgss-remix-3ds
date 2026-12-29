@@ -120,6 +120,7 @@ def limpa_nome(texto):
     """Tira o nome da pasta do usuario do registro, que as pessoas vao mandar para outras."""
     nome = Path.home().name
     texto = re.sub(r'(?i)([\\/]users[\\/])' + re.escape(nome), r'\1voce', texto)
+    texto = re.sub(r'(?m)^usuario=\S+', 'usuario=voce', texto)
     return re.sub(r'(/home/)[^/\s\'":]+', r'\1voce', texto)
 
 
