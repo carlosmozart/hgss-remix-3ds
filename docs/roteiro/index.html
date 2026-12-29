@@ -98,8 +98,8 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 /* DADOS: esta é a parte que muda. Tarefa = [estado, texto, nota]; f feito, a em andamento, p pendente, v depende do autor. */
 const DATA='29/12/2026';
 const AGORA='As funções aprovadas estão programadas: 26 opções na aba REMIX do menu L + R + Y. Quase todas foram vistas no emulador na compilação de 28/12.';
-const DEPOIS='Rever as equipes dos ginásios de Kanto e dos treinadores das rotas, com a regra de evolução.';
-const VOCE='Testar a versão 23 no New 3DS e escolher os Pokémon de evento.';
+const DEPOIS='Pôr no jogo os Pokémon de evento que você escolher.';
+const VOCE='Testar a versão 25 no New 3DS e escolher os Pokémon de evento.';
 const TEXTOS=[29988,43730];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
@@ -134,6 +134,9 @@ const DECISOES=[
 ['Caixa dos termos','“Poção” e “Rota 29”, como no HGSS, ou maiúsculas, como no Emerald.'],
 ['Autor do port','Propor ou não o suporte a idiomas para o projeto original.']];
 const DIARIO=[
+['29/12/2026','Versão 25: a regra do nível 36 vale também para os chefes já aprovados. Doze Pokémon evoluíram, como o Rhyperior do Brock e o Magmortar do Blaine; o Pikachu do Red ficou. No emulador, vi a luta da Zuki, com Mismagius'],
+['29/12/2026','Versão 24: níveis e equipes novos para 287 treinadores dos ginásios e das rotas, na opção Chefes mais difíceis. Do nível 36 em diante, eles também evoluem por pedra, troca ou felicidade. No emulador, vi uma luta do Ginásio de Blackthorn e uma da Ciclovia; o resto passou só na conferência automática'],
+['29/12/2026','Página com a proposta de níveis e equipes para 287 treinadores dos ginásios e das rotas, de Olivine ao último ginásio de Kanto, para você aprovar. Nada mudou no jogo'],
 ['29/12/2026','Versão 23: telas no jeito do emerald3ds (cartão com o lugar do save, efetividade com Habilidade, campo e botão da Última Bola no menu da batalha, lista de itens registrados, grupos no menu L + R + Y, toque nos IVs e EVs, passos do Repelente) e as 16 equipes aprovadas, com todo Pokémon já evoluído quando o nível permite. Visto no emulador; das equipes novas, só a luta da Zuki'],
 ['29/12/2026','Página com a proposta de equipes para Eusine, recrutas da Rocket, Kimono Girls e a segunda Elite Four, para você aprovar. Comparação das telas em comum com o emerald3ds, também à espera da sua escolha'],
 ['29/12/2026','Versão 22: logo do remix no lugar do original na tela de título, com “Remix por CARLOS MOZART” embaixo do crédito da Game Freak. Visto no emulador'],
@@ -208,7 +211,7 @@ function mostra(){
 function vai(i,foco){sel=i;$('busca').value='';mostra();history.replaceState(null,'','#fase-'+i);if(foco)document.querySelector(`.stop[data-i="${i}"]`).focus({preventScroll:true});if($('fase').getBoundingClientRect().top>innerHeight*.75)$('fase').scrollIntoView()}
 const todas=FASES.flatMap(f=>f.t);
 $('nums').innerHTML=`<div><b>${q(todas,'f')}/${todas.length}</b><span>tarefas feitas</span></div><div><b>${(TEXTOS[0]/TEXTOS[1]*100).toFixed(0)}%</b><span>dos textos em português</span></div>`;
-$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a>');$('data').textContent=DATA;
+$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/6KsHjLp1LePk3KNxwsc6eZ" style="color:inherit">Ver ginásios e rotas</a> <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a>');$('data').textContent=DATA;
 $('dec').innerHTML=DECISOES.map(d=>`<li><b>${E(d[0])}</b>${E(d[1])}</li>`).join('');
 $('dia').innerHTML=DIARIO.map(d=>`<li><b>${E(d[0])}</b><span>${E(d[1])}</span></li>`).join('');
 $('stops').addEventListener('click',e=>{const g=e.target.closest('.stop');if(g)vai(+g.dataset.i,1)});

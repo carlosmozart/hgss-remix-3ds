@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Remix 9570: equipes mais dificeis dos lideres, da Elite Four, de Lance, de Blue, do rival, de Red
-da Equipe Rocket, de Eusine, das Kimono Girls e dos recrutas (docs/CHEFES.md).
+da Equipe Rocket, de Eusine, das Kimono Girls, dos recrutas e dos treinadores de ginasio e de rota (docs/CHEFES.md).
 Opcao boss_teams (desligada; 0 = equipes da ROM). Os dados vem de chefes_remix.json, que o compilar.sh copia
 com o nome 9570_remix_chefes.json. A opcao e lida uma vez, quando a batalha comeca: mudar o menu no meio dela
 nao mistura as duas equipes. As revanches dos lideres (712 a 727) sobem 10 niveis.
@@ -94,6 +94,9 @@ static int RemixChefe(u32 idx) {
             if ((&dest->species_item_moves)[i].species == SPECIES_DRAGONAIR && (&dest->species_item_moves)[i].level >= 55) {
                 (&dest->species_item_moves)[i].species = SPECIES_DRAGONITE;
             }
+            if ((&dest->species_item_moves)[i].species == SPECIES_ONIX) { // regra do 36: evolui por troca
+                (&dest->species_item_moves)[i].species = SPECIES_STEELIX;
+            }
         }
     }
 ''')
@@ -101,6 +104,15 @@ if 'SPECIES_DRAGONITE' not in s:  # arvore de uma compilacao anterior, sem a evo
     troca('            (&dest->species_item_moves)[i].level += 10;\n', '''            (&dest->species_item_moves)[i].level += 10;
             if ((&dest->species_item_moves)[i].species == SPECIES_DRAGONAIR && (&dest->species_item_moves)[i].level >= 55) {
                 (&dest->species_item_moves)[i].species = SPECIES_DRAGONITE;
+            }
+            if ((&dest->species_item_moves)[i].species == SPECIES_ONIX) { // regra do 36: evolui por troca
+                (&dest->species_item_moves)[i].species = SPECIES_STEELIX;
+            }
+''')
+if 'SPECIES_STEELIX' not in s:  # idem, sem a do Onix da revanche do Brock
+    troca('            (&dest->species_item_moves)[i].level += 10;\n', '''            (&dest->species_item_moves)[i].level += 10;
+            if ((&dest->species_item_moves)[i].species == SPECIES_ONIX) { // regra do 36: evolui por troca
+                (&dest->species_item_moves)[i].species = SPECIES_STEELIX;
             }
 ''')
 if 'RemixCriar' not in s:  # separado: a arvore pode vir de uma compilacao anterior

@@ -13,7 +13,9 @@
   competitivos, dentro do que cada espécie aprende até aquele nível
   ([`confere_chefes.py`](../port/ajustes/confere_chefes.py)). As exceções são o Pidgeotto e o Noctowl do
   Falkner, abaixo do nível de evolução; no original, o Pidgeotto já era assim.
-- Elite Four, Lance e os oito líderes de Kanto têm seis Pokémon. Só espécies de Kanto e Johto.
+- Elite Four, Lance e os oito líderes de Kanto têm seis Pokémon. Só espécies de Kanto e Johto e as evoluções delas.
+- **Evolução** (regras do autor, 29/12/2026): quem chega ao nível de evoluir, evolui; do nível 36 em diante, também por
+  pedra, troca ou felicidade. A exceção é o Pikachu do Red.
 - **Treino completo em todos** (pedido do autor em 28/12/2026): IVs 31, 508 a 510 EVs e a Nature certa para os golpes,
   do Falkner ao Red. Quem escolhe é [`treino_chefes.py`](../port/ajustes/treino_chefes.py), com as exceções escritas nele;
   o resultado está em [`treino_remix.json`](../port/ajustes/treino_remix.json). A única exceção nos IVs é o Pelipper da
@@ -25,7 +27,10 @@
 - **Rival e Red** entram na mesma opção (28/12/2026). A primeira luta com Silver, no nível 5, e a parceria com ele na Toca
   dos Dragões ficam como no original. Os dados estão em [`rival_remix.json`](../port/ajustes/rival_remix.json).
 - **Equipe Rocket e Giovanni** também (29/12/2026). A Ariana de Mahogany tem só três Pokémon porque a luta é em dupla, ao lado
-  do Lance. O Honchkrow do Giovanni é do original, a única espécie de fora de Kanto e Johto.
+  do Lance.
+- **Ginásios e rotas** (29/12/2026): 287 treinadores, de Olivine ao último ginásio de Kanto, sem item nem treino. Os dados estão em
+  [`treinadores_remix.json`](../port/ajustes/treinadores_remix.json), gerado por [`rotas_remix.py`](../port/ajustes/rotas_remix.py).
+  Regras do autor: quem chega ao nível de evoluir, evolui; do nível 36 em diante, também por pedra, troca ou felicidade.
 - **Legalidade:** nenhum efeito; não dá para capturar Pokémon de treinadores.
 
 ## Como o nível do jogador foi estimado
@@ -227,7 +232,7 @@ Umbreon resiste e envenena; Houndoom com Trama Maldosa fecha.
 |---|---|---|---|---|---|
 | Umbreon | 48 | Sobras | Revide, Raio Confus., Tóxico, Desejo | Cuidadosa | 252 PS / 4 Def / 252 DfE |
 | Vileplume | 48 | — | Pó do Sono, Bomba Lodo, Gigadreno, Luar | Modesta | 252 PS / 252 AtE / 4 DfE |
-| Murkrow | 49 | — | Bico Broca, Soco Engan., Onda Calor, Onda Trovão | Carente | 252 Atq / 252 Vel / 4 AtE |
+| Honchkrow | 49 | — | Bico Broca, Soco Engan., Onda Calor, Onda Trovão | Carente | 252 Atq / 252 Vel / 4 AtE |
 | Sneasel | 49 | — | Atq. Dissim., Soco de Gelo, Caco de Gelo, Dança Espada | Alegre | 4 PS / 252 Atq / 252 Vel |
 | Gengar | 50 | — | Bola Sombria, Bomba Lodo, Expl. Focal., Laço Destino | Tímida | 4 PS / 252 Vel / 252 AtE |
 | Houndoom | 52 | Orbe da Vida | Trama Mald., Pulso Sombrio, Lança-chamas, Bomba Lodo | Tímida | 4 PS / 252 Vel / 252 AtE |
@@ -264,7 +269,7 @@ Ampharos é o sexto, resistente e com Paralisia. Raichu é o mais forte, com Tra
 | Electrode | 53 | — | Relâmpago, Tela de Luz, Onda Trovão, Explosão | Agitada | 4 Atq / 252 Vel / 252 AtE |
 | Magneton | 54 | — | Relâmpago, Canhão Flash, Onda Trovão, Substituição | Modesta | 4 PS / 252 Vel / 252 AtE |
 | Jolteon | 54 | — | Relâmpago, Bola Sombria, Feixe Sinal., Chute Duplo | Agitada | 4 PS / 252 Vel / 252 AtE |
-| Electabuzz | 55 | — | Soco Trovão, Soco de Gelo, Golpe Cruz., Rasteira | Alegre | 4 PS / 252 Atq / 252 Vel |
+| Electivire | 55 | — | Soco Trovão, Soco de Gelo, Golpe Cruz., Terremoto | Alegre | 4 PS / 252 Atq / 252 Vel |
 | Ampharos | 56 | Sobras | Relâmpago, Gema Poder., Feixe Sinal., Onda Trovão | Modesta | 252 PS / 252 AtE / 4 DfE |
 | Raichu | 57 | Orbe da Vida | Relâmpago, Nó de Grama, Expl. Focal., Trama Mald. | Tímida | 4 PS / 252 Vel / 252 AtE |
 
@@ -348,7 +353,7 @@ Tyranitar traz a areia, que aumenta a Defesa Especial de todos os tipo Pedra. On
 |---|---|---|---|---|---|
 | Golem | 61 | — | Pedra Oculta, Terremoto, Gume Pedra, Explosão | Firme | 252 PS / 252 Atq / 4 DfE |
 | Omastar | 62 | — | Surfar, Raio Congel., Poder Antigo, Tachinhas | Modesta | 252 PS / 252 AtE / 4 DfE |
-| Rhydon | 62 | — | Terremoto, Gume Pedra, Megachifre, Soco de Fogo | Firme | 252 PS / 252 Atq / 4 DfE |
+| Rhyperior | 62 | — | Terremoto, Gume Pedra, Megachifre, Soco de Fogo | Firme | 252 PS / 252 Atq / 4 DfE |
 | Kabutops | 63 | — | Dança Espada, Gume Pedra, Cachoeira, Aqua Jato | Firme | 4 PS / 252 Atq / 252 Vel |
 | Tyranitar | 64 | Fruta Chople | Gume Pedra, Mastigada, Terremoto, Soco de Gelo | Firme | 252 PS / 252 Atq / 4 DfE |
 | Steelix | 65 | Sobras | Terremoto, Girobola, Gume Pedra, Maldição | Valente | 252 PS / 252 Atq / 4 DfE |
@@ -366,7 +371,7 @@ Charizard é o sexto: não teme Terra, e a fruta segura um golpe de Pedra.
 | Ninetales | 64 | — | Trama Mald., Lança-chamas, Bola Energia, Hipnose | Tímida | 4 PS / 252 Vel / 252 AtE |
 | Magcargo | 64 | Sobras | Lança-chamas, Poder Terra, Gume Pedra, Fogo Fátuo | Quieta | 252 PS / 4 Atq / 252 AtE |
 | Flareon | 64 | — | Lança-chamas, Superpoder, Bola Sombria, Ataq. Rápido | Tranquila | 4 Atq / 252 Vel / 252 AtE |
-| Magmar | 65 | — | Soco de Fogo, Soco Trovão, Golpe Cruz., Raio Confus. | Firme | 4 PS / 252 Atq / 252 Vel |
+| Magmortar | 65 | — | Lança-chamas, Relâmpago, Expl. Focal., Raio Confus. | Modesta | 4 PS / 252 Vel / 252 AtE |
 | Charizard | 66 | Fruta Charti | Lança-chamas, Golpe de Ar, Pulso Dragão, Expl. Focal. | Tímida | 4 PS / 252 Vel / 252 AtE |
 | Rapidash | 68 | Orbe da Vida | Blitz Labar., Megachifre, Ricochete, Fogo Fátuo | Alegre | 4 PS / 252 Atq / 252 Vel |
 
@@ -374,7 +379,7 @@ Charizard é o sexto: não teme Terra, e a fruta segura um golpe de Pedra.
 
 Seis Pokémon de tipos variados, todos no ataque. É o mais forte de Kanto, antes de Red.
 
-**Jogador:** nível 57 a 65.
+**Jogador:** nível 58 a 65.
 
 **Original:** Exeggutor 55, Arcanine 58, Rhydon 58, Gyarados 52, Machamp 56, Pidgeot 60.
 
@@ -382,7 +387,7 @@ Seis Pokémon de tipos variados, todos no ataque. É o mais forte de Kanto, ante
 |---|---|---|---|---|---|
 | Exeggutor | 66 | — | Pó do Sono, Temp. Folhas, Psíquico, Explosão | Quieta | 252 PS / 4 Atq / 252 AtE |
 | Arcanine | 67 | — | Blitz Labar., Veloc. Extr., Mastigada, Presa Trov. | Alegre | 4 PS / 252 Atq / 252 Vel |
-| Rhydon | 67 | — | Terremoto, Gume Pedra, Megachifre, Avalanche | Firme | 252 PS / 252 Atq / 4 DfE |
+| Rhyperior | 67 | — | Terremoto, Gume Pedra, Megachifre, Avalanche | Firme | 252 PS / 252 Atq / 4 DfE |
 | Gyarados | 67 | Sobras | Dança Dragão, Cachoeira, Presa de Gelo, Terremoto | Firme | 4 PS / 252 Atq / 252 Vel |
 | Machamp | 68 | Fruta Lum | Soco Dinâmico, Gume Pedra, Soco Projétil, Soco de Gelo | Firme | 252 PS / 252 Atq / 4 DfE |
 | Pidgeot | 70 | Orbe da Vida | Retorno, Poleiro, Onda Calor, Giro em U | Sapeca | 252 Atq / 252 Vel / 4 AtE |
@@ -436,7 +441,7 @@ Durante a invasão da Equipe Rocket. O Golbat já virou Crobat. No original o Qu
 |---|---|---|---|---|---|
 | Crobat | 37 | — | Ataq. de Asa, Presa Venen., Mordida, Raio Confus. | Alegre | 4 PS / 252 Atq / 252 Vel |
 | Magneton | 38 | Ímã | Descarga, Bomba Ímã, Onda Trovão, Supersônico | Rabugenta | 4 Atq / 252 Vel / 252 AtE |
-| Haunter | 38 | — | Bola Sombria, Bomba Lodo, Hipnose, Raio Confus. | Tímida | 4 PS / 252 Vel / 252 AtE |
+| Gengar | 38 | — | Bola Sombria, Bomba Lodo, Hipnose, Raio Confus. | Tímida | 4 PS / 252 Vel / 252 AtE |
 | Sneasel | 38 | — | Soco de Gelo, Atq. Dissim., Quebra-telha, Ataq. Rápido | Alegre | 4 PS / 252 Atq / 252 Vel |
 | Meganium (um dos três) | 40 | Fruta Sitrus | Gigadreno, Panc. Corpo, Refletir, Síntese | Audaciosa | 252 PS / 252 Def / 4 DfE |
 | Typhlosion (um dos três) | 40 | Fruta Sitrus | Chuva Lava, Ataque Veloz, Quebra-telha, Ataq. Rápido | Agitada | 4 Atq / 252 Vel / 252 AtE |
@@ -562,7 +567,7 @@ Esconderijo de Mahogany, você e Lance contra ela e um recruta. Continua com tr�
 |---|---|---|---|---|---|
 | Arbok | 35 | — | Presa Venen., Mastigada, Presa Trov., Olhar Penet. | Firme | 4 PS / 252 Atq / 252 Vel |
 | Vileplume | 35 | Fruta Sitrus | Gigadreno, Bomba Lodo, Pó do Sono, Pó Atordoan. | Modesta | 252 PS / 252 AtE / 4 DfE |
-| Murkrow | 36 | — | Ataq. de Asa, Atq. Dissim., Soco Engan., Raio Confus. | Firme | 4 PS / 252 Atq / 252 Vel |
+| Honchkrow | 36 | — | Ataq. de Asa, Atq. Dissim., Soco Engan., Raio Confus. | Firme | 4 PS / 252 Atq / 252 Vel |
 
 ### Petrel 2: aprovada em 29/12/2026
 
@@ -600,7 +605,7 @@ Torre de Rádio. Só tinha dois Pokémon. O Golbat vira Crobat, e entram Hypno, 
 
 ### Ariana 2: aprovada em 29/12/2026
 
-Torre de Rádio. Os três dela continuam, com golpes de verdade, e entram Misdreavus, Muk e Nidoqueen. Sono, paralisia e queimadura atrasam a sua equipe.
+Torre de Rádio. Os três dela continuam, com golpes de verdade, e entram Mismagius, Muk e Nidoqueen. Sono, paralisia e queimadura atrasam a sua equipe.
 
 **Jogador:** nível 34 a 38.
 
@@ -609,11 +614,11 @@ Torre de Rádio. Os três dela continuam, com golpes de verdade, e entram Misdre
 | Equipe | Nível | Item | Golpes | Nature | EVs |
 |---|---|---|---|---|---|
 | Arbok | 39 | Fruta Sitrus | Golpe Enven., Terremoto, Mastigada, Olhar Penet. | Firme | 4 PS / 252 Atq / 252 Vel |
-| Misdreavus | 39 | — | Bola Sombria, Relâmpago, Fogo Fátuo, Raio Confus. | Modesta | 4 PS / 252 Vel / 252 AtE |
+| Mismagius | 39 | — | Bola Sombria, Relâmpago, Fogo Fátuo, Raio Confus. | Tímida | 4 PS / 252 Vel / 252 AtE |
 | Muk | 39 | — | Golpe Enven., Soco Sombrio, Soco Trovão, Desl. Pedras | Firme | 252 PS / 252 Atq / 4 DfE |
 | Vileplume | 39 | Lodo Preto | Gigadreno, Bomba Lodo, Pó do Sono, Luar | Modesta | 252 PS / 252 AtE / 4 DfE |
 | Nidoqueen | 40 | — | Terremoto, Golpe Enven., Mastigada, Soco de Gelo | Firme | 4 PS / 252 Atq / 252 Vel |
-| Murkrow | 40 | Lente Alcance | Bico Broca, Atq. Dissim., Soco Engan., Onda Trovão | Firme | 4 PS / 252 Atq / 252 Vel |
+| Honchkrow | 40 | Lente Alcance | Bico Broca, Atq. Dissim., Soco Engan., Onda Trovão | Firme | 4 PS / 252 Atq / 252 Vel |
 
 ### Archer: aprovada em 29/12/2026
 
@@ -634,7 +639,7 @@ Alto da Torre de Rádio. O chefe da invasão, agora com seis Pokémon. O Houndoo
 
 ### Giovanni: aprovada em 29/12/2026
 
-Cataratas Tohjo, evento do Celebi. Seis Pokémon, com Persian e Rhydon ao lado dos quatro do original. Fica acima da Clair (46) e abaixo do Lance (58). Esta luta só abre com o Celebi de evento, que ainda não está no remix.
+Cataratas Tohjo, evento do Celebi. Seis Pokémon, com Persian e Rhyperior ao lado dos quatro do original. Fica acima da Clair (46) e abaixo do Lance (58). Esta luta só abre com o Celebi de evento, que ainda não está no remix.
 
 **Jogador:** nível 34 a 46.
 
@@ -643,7 +648,7 @@ Cataratas Tohjo, evento do Celebi. Seis Pokémon, com Persian e Rhydon ao lado d
 | Equipe | Nível | Item | Golpes | Nature | EVs |
 |---|---|---|---|---|---|
 | Persian | 47 | Lenço de Seda | Fingimento, Talho, Ás dos Ares, Hipnose | Alegre | 4 PS / 252 Atq / 252 Vel |
-| Rhydon | 48 | Fruta Passho | Terremoto, Gume Pedra, Soco de Gelo, Pedra Oculta | Firme | 252 PS / 252 Atq / 4 DfE |
+| Rhyperior | 48 | Fruta Passho | Terremoto, Gume Pedra, Soco de Gelo, Pedra Oculta | Firme | 252 PS / 252 Atq / 4 DfE |
 | Kangaskhan | 48 | — | Retorno, Terremoto, Mastigada, Soco Engan. | Firme | 4 PS / 252 Atq / 252 Vel |
 | Honchkrow | 48 | Lente Alcance | Bico Broca, Talho Not., Soco Engan., Superpoder | Firme | 4 PS / 252 Atq / 252 Vel |
 | Nidoking | 49 | Orbe da Vida | Poder Terra, Bomba Lodo, Raio Congel., Relâmpago | Modesta | 4 PS / 252 Vel / 252 AtE |
@@ -691,7 +696,7 @@ Teatro de Ecruteak, 1ª das cinco lutas seguidas. Cada Kimono Girl passa de um p
 
 | Equipe | Nível | Item | Golpes | Nature | EVs |
 |---|---|---|---|---|---|
-| Misdreavus | 41 | — | Bola Sombria, Fogo Fátuo, Raio Confus., Feixe Psíq. | Modesta | 4 PS / 252 Vel / 252 AtE |
+| Mismagius | 41 | — | Bola Sombria, Fogo Fátuo, Raio Confus., Feixe Psíq. | Tímida | 4 PS / 252 Vel / 252 AtE |
 | Umbreon | 43 | Sobras | Atq. Dissim., Raio Confus., Tóxico, Desejo | Cuidadosa | 252 PS / 4 Def / 252 DfE |
 
 ### Naoko: aprovada em 29/12/2026

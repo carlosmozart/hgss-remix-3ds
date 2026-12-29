@@ -46,7 +46,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | Festivais | Só visuais, em fins de semana e feriados | parte de `town_life` |
 | Eficácia dos golpes | Como no emerald3ds: diz se o golpe é efetivo, eficaz, resistido ou sem efeito, contando a Habilidade conhecida e os golpes de dano fixo. “Sim” só fala de espécies vistas antes daquela batalha; “Sempre”, de todas | `type_hint` |
 | Cálculo de dano | Estimativa de cada golpe | `dmg_check` |
-| Chefes mais difíceis | Líderes, Elite Four (as duas rodadas), Lance, rival, Red, Eusine, Kimono Girls, chefes e recrutas da Equipe Rocket e Giovanni com equipes e níveis novos, e Nature, EVs e IVs competitivos ([CHEFES.md](CHEFES.md)) | `boss_teams` (nova) |
+| Chefes mais difíceis | Líderes, Elite Four (as duas rodadas), Lance, rival, Red, Eusine, Kimono Girls, chefes e recrutas da Equipe Rocket, Giovanni e 287 treinadores de ginásio e de rota, de Olivine em diante, com equipes e níveis novos, e Nature, EVs e IVs competitivos nos chefes ([CHEFES.md](CHEFES.md)) | `boss_teams` (nova) |
 | Rival e captura | Dados do rival e chance de captura | `catch_overlay` |
 | IVs e EVs no resumo | O Y, ou um toque no botão da página, troca os números dos atributos pelos IVs, depois pelos EVs, e volta | `summary_ivs` |
 | Onde encontrar | Locais, horários e chances | `pg_find` |

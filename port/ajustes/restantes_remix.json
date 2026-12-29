@@ -53,7 +53,7 @@
   ]},
  "zuki": {"id": 162, "iv": 250, "jog": [37, 42], "nome": "Zuki", "onde": "Teatro de Ecruteak, 1ª das cinco lutas seguidas", "decisao": "aprovada em 29/12/2026", "nota": "Cada Kimono Girl passa de um para dois Pokémon, e a evolução de Eevee fecha a luta. São dez no total e sem cura entre as lutas.",
   "equipe": [
-   ["MISDREAVUS", 41, "", ["SHADOW_BALL", "WILL_O_WISP", "CONFUSE_RAY", "PSYBEAM"]],
+   ["MISMAGIUS", 41, "", ["SHADOW_BALL", "WILL_O_WISP", "CONFUSE_RAY", "PSYBEAM"]],
    ["UMBREON", 43, "LEFTOVERS", ["FAINT_ATTACK", "CONFUSE_RAY", "TOXIC", "WISH"]]
   ]},
  "naoko": {"id": 160, "iv": 250, "jog": [37, 42], "nome": "Naoko", "onde": "Teatro de Ecruteak, 2ª luta", "decisao": "aprovada em 29/12/2026", "nota": "Girafarig não teme Fantasma e cobre o Espeon, que ataca rápido.",

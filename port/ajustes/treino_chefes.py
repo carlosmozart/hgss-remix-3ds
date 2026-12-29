@@ -13,7 +13,7 @@ def narc(p):
     b = (R / p).read_bytes(); n, = struct.unpack_from('<H', b, 24); fim = b.index(b'GMIF') + 8
     return [b[fim + s:fim + e] for s, e in struct.iter_unpack('<II', b[28:28 + 8 * n])]
 golpe, aprende = narc('files/poketool/waza/waza_tbl.narc'), narc('files/poketool/personal/wotbl.narc')
-inv = {v: k for k, v in mov.items()}
+inv = {v: k for k, v in mov.items() if not k.startswith('ATTRIBUTE_')}
 TIPOS = 'NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL MYSTERY FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK'.split()
 # Chefes da ROM que nao tem equipe nova: Lance e Clair em dupla, revanches.
 ROM = [*range(712, 728), 733, 734]
@@ -30,8 +30,8 @@ def do_nivel(s, lv):
 
 def recrutas():
     """id -> {'id', 'iv', 'equipe'} dos recrutas e cientistas: sem item e sem treino, com o IV da ROM."""
-    d = json.loads((A / 'restantes_remix.json').read_text(encoding='utf-8'))
-    return {i: {'id': i, 'iv': max(m['difficulty'] for m in TR[i]['party']), 'equipe': [[s, lv, '', do_nivel(s, lv)] for s, lv in time]}
+    d = {k: v for f in ('restantes', 'treinadores') for k, v in json.loads((A / f'{f}_remix.json').read_text(encoding='utf-8')).items()}
+    return {i: {'id': i, 'iv': max(m['difficulty'] for m in TR[i]['party']), 'equipe': [[s, lv, '', g[0] if g else do_nivel(s, lv)] for s, lv, *g in time]}
             for k, v in d.items() if k[0] != '_' for i, _, time in v.get('recrutas', [])}
 
 
@@ -50,6 +50,7 @@ def equipes():
             s, lv = m['species'][8:], m['level']; g = [x[5:] for x in m.get('moves', []) if x != 'MOVE_NONE']
             g = g or do_nivel(s, lv)
             if id_ == 719 and s == 'DRAGONAIR': s = 'DRAGONITE'  # evolui no 55; na revanche, chega ao 62
+            if id_ == 720 and s == 'ONIX': s = 'STEELIX'  # regra do 36
             r[id_].append((s, lv, m.get('item', 'ITEM_NONE')[5:].replace('NONE', ''), g))
     return r
 

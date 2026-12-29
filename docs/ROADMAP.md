@@ -553,8 +553,8 @@ A lista, com o efeito e a chave de cada função, está em
   - Passos do Repelente no mapa (`repel_steps`).
   - A avaliar: velocidade do jogo com ZL/ZR.
 - [x] Eusine, Kimono Girls, recrutas da Rocket e segunda rodada da Elite Four e do Lance (versão 23), aprovados em 29/12/2026.
-  Regra do autor para todo time refeito: quem chega ao nível de evoluir, evolui (`confere_evolucao.py`).
-- [ ] Rebalancear o que falta. O autor escolhe:
+  Regra do autor para todo time refeito: quem chega ao nível de evoluir, evolui; do nível 36 em diante, também por pedra, troca ou felicidade (versão 25), menos o Pikachu do Red (`confere_evolucao.py`).
+- [x] Rebalancear 287 treinadores de ginásio e de rota (`rotas_remix.py`), aprovados com mudanças em 29/12/2026 (versão 24). Falta testar no console. Antes:
   - Treinadores dos ginásios de Kanto: 43 a 53, até 17 abaixo do líder do remix.
   - Rotas depois de Ecruteak: em média 10 níveis abaixo do jogador em Johto e 5 a 15 em Kanto.
 - [x] Escolher entre as 14 ideias das hackroms Recharged (7 aprovadas e programadas), em

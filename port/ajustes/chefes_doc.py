@@ -77,7 +77,9 @@ out = """# Equipes dos líderes e da Elite Four
   competitivos, dentro do que cada espécie aprende até aquele nível
   ([`confere_chefes.py`](../port/ajustes/confere_chefes.py)). As exceções são o Pidgeotto e o Noctowl do
   Falkner, abaixo do nível de evolução; no original, o Pidgeotto já era assim.
-- Elite Four, Lance e os oito líderes de Kanto têm seis Pokémon. Só espécies de Kanto e Johto.
+- Elite Four, Lance e os oito líderes de Kanto têm seis Pokémon. Só espécies de Kanto e Johto e as evoluções delas.
+- **Evolução** (regras do autor, 29/12/2026): quem chega ao nível de evoluir, evolui; do nível 36 em diante, também por
+  pedra, troca ou felicidade. A exceção é o Pikachu do Red.
 - **Treino completo em todos** (pedido do autor em 28/12/2026): IVs 31, 508 a 510 EVs e a Nature certa para os golpes,
   do Falkner ao Red. Quem escolhe é [`treino_chefes.py`](../port/ajustes/treino_chefes.py), com as exceções escritas nele;
   o resultado está em [`treino_remix.json`](../port/ajustes/treino_remix.json). A única exceção nos IVs é o Pelipper da
@@ -89,7 +91,10 @@ out = """# Equipes dos líderes e da Elite Four
 - **Rival e Red** entram na mesma opção (28/12/2026). A primeira luta com Silver, no nível 5, e a parceria com ele na Toca
   dos Dragões ficam como no original. Os dados estão em [`rival_remix.json`](../port/ajustes/rival_remix.json).
 - **Equipe Rocket e Giovanni** também (29/12/2026). A Ariana de Mahogany tem só três Pokémon porque a luta é em dupla, ao lado
-  do Lance. O Honchkrow do Giovanni é do original, a única espécie de fora de Kanto e Johto.
+  do Lance.
+- **Ginásios e rotas** (29/12/2026): 287 treinadores, de Olivine ao último ginásio de Kanto, sem item nem treino. Os dados estão em
+  [`treinadores_remix.json`](../port/ajustes/treinadores_remix.json), gerado por [`rotas_remix.py`](../port/ajustes/rotas_remix.py).
+  Regras do autor: quem chega ao nível de evoluir, evolui; do nível 36 em diante, também por pedra, troca ou felicidade.
 - **Legalidade:** nenhum efeito; não dá para capturar Pokémon de treinadores.
 
 ## Como o nível do jogador foi estimado

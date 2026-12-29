@@ -32,7 +32,7 @@ assert all(len(treino.get(str(v['id']), v['equipe'])) == len(v['equipe']) for v 
 assert all(sum(m[1:]) <= 510 and max(m[1:]) <= 252 for v in treino.values() for m in v)
 novo = {v['id']: [mon(v['iv'], 0x20 if h else 0x10, l, e, i, g) for e, l, i, g, *h in v['equipe']] for v in eq.values()}
 tab = lambda f: ',\n'.join('{%d,%d,{%s}}' % (i, len(f(i)), ','.join(f(i))) for i in ids)
-lig = lambda i: novo.get(i) or [m.replace('SPECIES_DRAGONAIR', 'SPECIES_DRAGONITE') if i == 719 else m for m in orig(i, 10 if i in rev else 0)]
+lig = lambda i: novo.get(i) or [m.replace('SPECIES_DRAGONAIR', 'SPECIES_DRAGONITE') if i == 719 else m.replace('SPECIES_ONIX', 'SPECIES_STEELIX') if i == 720 else m for m in orig(i, 10 if i in rev else 0)]
 src = r'''
 #include <stdio.h>
 #include <string.h>
