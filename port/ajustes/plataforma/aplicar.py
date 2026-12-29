@@ -74,6 +74,12 @@ troca('../full/Makefile', '\telse $(BT) makebanner -i build/cia/banner.png',
       '\telse cp cia/remix_banner.png build/cia/banner.png; python3 cia/remix_som.py "$(SSROM)" build/cia/remix.wav '
       '$(ROOT)/pspoke/port/soulsilver-native-data/python $(ROOT)/tools/banner3d && mv build/cia/remix.wav build/cia/banner.wav '
       '|| echo "[BANNER] AVISO: som do remix falhou; fica o toque do port"; $(BT) makebanner -i build/cia/banner.png')
+# versao do .cia: o menu HOME guarda o icone junto com ela e so o troca quando ela muda. O port usa o numero de commits, que
+# aqui e sempre 1 (baixamos um commit so); vale a data da montagem, em meias horas desde 28/12/2026.
+troca('../full/Makefile', 'CIA_RUN   ?= $(SSGIT_N)\nCIA_MAJOR ?= $(shell echo $$(($(CIA_RUN) / 64)))\nCIA_MINOR ?= $(shell echo $$(($(CIA_RUN) % 64)))\n',
+      'REMIX_V := $(shell v=$$((($$(date +%s) - 1798416000) / 1800)); [ $$v -ge 17 ] || v=17; [ $$v -le 65535 ] || v=65535; echo $$v)\n'
+      'CIA_MAJOR := $(shell echo $$(($(REMIX_V) / 1024)))\nCIA_MINOR := $(shell echo $$(($(REMIX_V) / 16 % 64)))\nCIA_MICRO := $(shell echo $$(($(REMIX_V) % 16)))\n')
+troca('../full/Makefile', '-minor $(CIA_MINOR) -micro 0', '-minor $(CIA_MINOR) -micro $(CIA_MICRO)')
 # icone e nome, no menu HOME e no Homebrew Launcher
 troca('../full/Makefile', '\t$(BT) makesmdh -s "SoulSilver 3DS" -l "Pokemon SoulSilver native New 3DS port" -p "$(SSVER)" -i build/cia/icon.png',
       '\t$(BT) makesmdh -s "SoulSilver Remix" -l "Pokemon SoulSilver Remix" -p "HGSS Remix, $(SSVER)" -i cia/remix_icon.png')

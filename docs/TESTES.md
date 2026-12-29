@@ -89,8 +89,8 @@ Vêm desligadas; ligue só para testar.
 
 ## 9. Funções novas (aba REMIX do menu L + R + Y)
 
-- [ ] Mudar várias opções e fechar o menu: o jogo não dá mais a travada. Fechar o jogo logo depois e abrir de novo: elas
-      continuam mudadas.
+- [x] Mudar várias opções e fechar o menu: o jogo não dá mais a travada. (New 3DS, 28/12/2026)
+- [ ] Mudar opções, fechar o jogo logo depois e abrir de novo: elas continuam mudadas. (visto só no emulador)
 - [ ] EXP extra e EXP por captura: a mensagem mostra o valor certo e a subida de nível não trava.
 - [ ] Compart. Exp. novo, com e sem o item.
 - [ ] Limite de nível: para no nível do próximo líder.

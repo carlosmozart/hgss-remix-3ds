@@ -11,4 +11,6 @@ O instalador não traz ROM nem o jogo pronto: a montagem acontece no seu PC. O j
 
 **É uma beta.** Ninguém terminou a campanha nesta versão. Guarde cópias do save. Trocas e batalhas entre consoles não foram testadas.
 
+O instalador também é novo: ainda não foi testado num PC sem o Ubuntu nem com um cartão SD de verdade. Se algo der errado, clique em "Copiar registro" e cole o texto no aviso.
+
 [Funções e guia completo](https://carlosmozart.github.io/hgss-remix-3ds/) · [Avisar de um problema](https://github.com/carlosmozart/hgss-remix-3ds/issues)
