@@ -559,7 +559,8 @@ no console e uma linha no changelog.
 - [ ] Revisão dos textos por alguém que não traduziu.
 - [ ] Forma de instalar sem Linux: o nosso instalador (`instalador/`) pede a ROM, monta o jogo no Ubuntu do Windows e
       copia para o cartão. Em 28/12/2026, montou do zero em 13 minutos neste PC, e o jogo abriu no emulador.
-      Falta criar o `.exe` no GitHub e testar num Windows sem o Ubuntu.
+      O `.exe` sai na [página de versões](https://github.com/carlosmozart/hgss-remix-3ds/releases). Falta testar num
+      Windows sem o Ubuntu.
 - [ ] Não publicar ROM, `.cia` nem arquivo de mensagens pronto: ele mistura nossa
       tradução com textos do jogo.
 - [ ] Auditoria antes de publicar.

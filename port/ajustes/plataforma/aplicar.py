@@ -74,6 +74,10 @@ troca('../full/Makefile', '\telse $(BT) makebanner -i build/cia/banner.png',
       '\telse cp cia/remix_banner.png build/cia/banner.png; python3 cia/remix_som.py "$(SSROM)" build/cia/remix.wav '
       '$(ROOT)/pspoke/port/soulsilver-native-data/python $(ROOT)/tools/banner3d && mv build/cia/remix.wav build/cia/banner.wav '
       '|| echo "[BANNER] AVISO: som do remix falhou; fica o toque do port"; $(BT) makebanner -i build/cia/banner.png')
+# laterais da tela larga: o port segurava o ultimo escurecimento por mais 2 quadros. O centro ja tinha clareado, e as bordas
+# piscavam como listras escuras nas entradas de batalha e nas trocas de mapa. Centro e laterais usam os mesmos registros.
+troca('gpuscale.c', 'hLeft = 3; } else if (hLeft) { hLeft--; if (!hLeft) hAmt = 0; } }', '} else hAmt = 0; }')
+troca('gpuscale.c', 'static unsigned hAmt, hLeft;', 'static unsigned hAmt;')
 # versao do .cia: o menu HOME guarda o icone junto com ela e so o troca quando ela muda. O port usa o numero de commits, que
 # aqui e sempre 1 (baixamos um commit so); vale a data da montagem, em meias horas desde 28/12/2026.
 troca('../full/Makefile', 'CIA_RUN   ?= $(SSGIT_N)\nCIA_MAJOR ?= $(shell echo $$(($(CIA_RUN) / 64)))\nCIA_MINOR ?= $(shell echo $$(($(CIA_RUN) % 64)))\n',

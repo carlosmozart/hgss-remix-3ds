@@ -344,6 +344,10 @@ Corrigidos em 28/12/2026 e vistos no emulador:
   para cada opção mudada, com o jogo parado. Agora a opção vale na memória, e uma tarefa grava tudo de uma vez, 0,4 s depois
   da última mudança. HOME, tampa e saída gravam antes ([`remix_grava.h`](../port/ajustes/plataforma/remix_grava.h), com
   teste em `teste_grava.c`). Confirmado no New 3DS em 28/12/2026.
+- **Listras nas laterais** (visto no New 3DS em 28/12/2026). Nas piscadas da entrada e na saída da batalha, as bordas da tela
+  larga ficavam escuras por 2 quadros depois que o centro clareava. O port segurava o último escurecimento de propósito; agora
+  as laterais seguem o centro (`port/ajustes/plataforma/aplicar.py`). Medido no emulador: 6 quadros antes, nenhum depois.
+  Confirmado no New 3DS em 28/12/2026.
 - **Avisos em inglês** que estavam escritos no código: o do PC em qualquer lugar (ajuste `9592`) e mais 44, como o de shiny
   por perto e os itens que o parceiro acha ([`avisos_pt.py`](../port/ajustes/plataforma/avisos_pt.py)).
 

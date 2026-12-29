@@ -98,8 +98,8 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 /* DADOS: esta é a parte que muda. Tarefa = [estado, texto, nota]; f feito, a em andamento, p pendente, v depende do autor. */
 const DATA='28/12/2026';
 const AGORA='As funções aprovadas estão programadas: 26 opções na aba REMIX do menu L + R + Y. Quase todas foram vistas no emulador na compilação de 28/12.';
-const DEPOIS='Montar a beta 0.0.1, em que cada pessoa usa a própria ROM, e trocar os selos de tipo da Pokédex, ainda em inglês.';
-const VOCE='Testar a versão 12 no New 3DS e escolher os Pokémon de evento.';
+const DEPOIS='Corrigir o que aparecer na beta 0.0.1 e trocar os selos de tipo da Pokédex, ainda em inglês.';
+const VOCE='Jogar a beta, contar o que os amigos acharem e escolher os Pokémon de evento.';
 const TEXTOS=[29988,43730];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
@@ -127,13 +127,14 @@ const FASES=[
 {n:'HeartGold',x:1000,y:360,pr:'as duas versões forem do começo aos créditos sem travar',t:[
 ['p','Compilar e testar HeartGold','Nem o autor do port o jogou'],['p','Diferenças entre as versões'],['f','Fronteira de Batalha: fundo embaralhado em salas da Fábrica e do Castelo','Defeito do port, corrigido e visto no emulador'],['p','Fronteira e edição do Safári no 3DS'],['p','Cartão de Treinador na tela Continuar','Sua ideia: preencher a tela de cima, que hoje fica preta'],['p','Desempenho em transições e batalhas pesadas'],['p','3D e tela larga nas telas comuns'],['p','Suspender, fechar a tampa e voltar ao HOME'],['p','Save: ida e volta com o cartucho']]},
 {n:'Lançamento',x:1097,y:195,pr:'alguém de fora instalar e jogar seguindo só o guia',t:[
-['p','Jogo completo em português no console'],['p','Revisão dos textos por outra pessoa'],['f','Instalador que usa a ROM do jogador','Montou do zero neste PC, e o jogo abriu no emulador'],['p','Criar o .exe no GitHub e testar em outro PC'],['f','Ícone, logo e som próprios no menu HOME','Falta ver no console'],['p','Guia, lista de mudanças e créditos'],['p','Auditoria antes de publicar'],['v','Autorizar a publicação']]}];
+['p','Jogo completo em português no console'],['p','Revisão dos textos por outra pessoa'],['f','Instalador que usa a ROM do jogador','Montou do zero neste PC, e o jogo abriu no emulador'],['f','Beta 0.0.1 com o .exe no GitHub'],['p','Testar o instalador num PC sem o Ubuntu'],['f','Ícone, logo e som próprios no menu HOME','Conferidos no New 3DS'],['f','Menu de opções sem travada','Confirmado no New 3DS'],['p','Guia, lista de mudanças e créditos'],['p','Auditoria antes de publicar'],['f','Autorizar a publicação']]}];
 const DECISOES=[
 ['Encontros otimizados','Prontos, e a Pokédex mostra os lugares: Slugma, Murkrow, Houndour, Sneasel e Larvitar antes da Liga, e quatro raros mais comuns.'],['Pedras em Goldenrod','Prontas e vistas no emulador: básicas com 4, Moon e Sun com 5, as de Sinnoh com 7.'],['Balanceamento','Curva de Johto, Kanto e caminho até Red. Mudar os selvagens afeta a legalidade.'],
 ['Pokémon de evento','Quais entram e o que cada um pede.'],
 ['Caixa dos termos','“Poção” e “Rota 29”, como no HGSS, ou maiúsculas, como no Emerald.'],
 ['Autor do port','Propor ou não o suporte a idiomas para o projeto original.']];
 const DIARIO=[
+['28/12/2026','Publicada a beta 0.0.1, com o instalador para Windows. Conferidos no New 3DS: o menu de opções sem travada, as batalhas sem listras nas laterais e o logo, o ícone, a música e o grito do Lugia no menu HOME. Falta testar o instalador num PC sem o Ubuntu.'],
 ['28/12/2026','A versão 11 abriu no New 3DS. A página está online no GitHub Pages. O menu HOME ganhou o nosso logo e a música do encontro com o Lugia; falta ver no console.'],
 ['28/12/2026','Pronta a página de divulgação, com as funções e o passo a passo para montar o jogo. A montagem do zero, com as ferramentas já instaladas, funcionou.'],
 ['28/12/2026','Programadas 26 funções novas, na aba REMIX do menu. Vistas no emulador: EXP extra, Compart. Exp., limite de nível, EXP por captura, RELEMBRAR, APELIDO, trocar itens, curar a equipe, vários itens, última Bola, CAMPO, ordem da Bolsa, mais atalhos, Creche para o PC, tempo das Frutas, revanche diária, itens na Pokédex, estrela nos shiny, troca na captura e nome de quem fala.'],
