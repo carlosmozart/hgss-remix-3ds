@@ -1,0 +1,28 @@
+HGSS Remix, beta 0.0.1
+Projeto de fã, sem ligação com a Nintendo. Uso pessoal: os arquivos montados têm partes do jogo, então não os envie a ninguém.
+
+NO CARTÃO SD
+1. Se já existe um save em /3ds/soulsilver3ds, guarde uma cópia no computador.
+2. Copie o que está dentro da pasta "cartao SD" para a raiz do cartão. As pastas "3ds" e "cias" se juntam com as que já existem.
+   Se você escolheu o cartão no instalador, isso já foi feito.
+
+NO CONSOLE (New 3DS, New 3DS XL ou New 2DS XL, desbloqueado)
+3. Abra o Homebrew Launcher e escolha soulsilver3ds.
+   Na primeira vez, o jogo prepara um arquivo e demora mais.
+4. Se quiser o jogo no menu HOME, abra o FBI e instale cias/soulsilver3ds.cia.
+   Se o menu HOME travar com ele, apague o jogo pelo FBI e use o Homebrew Launcher. O save não se perde.
+5. Durante o jogo, aperte L + R + Y para escolher as opções. As novas estão na aba REMIX.
+Sem som: rode uma vez o homebrew DSP1.
+
+É UMA BETA
+- Ninguém terminou a campanha nesta versão. Salve com frequência e guarde cópias do save.
+- Só funciona com a SoulSilver americana, e só na linha New.
+- Trocas e batalhas com outra pessoa não foram testadas.
+- Ainda em inglês: os selos de tipo da Pokédex.
+- Na lista do telefone, o texto "Creche Pokémon" fica em cima do nome da Sra. Creche.
+
+DEU ERRADO?
+Conte o que estava fazendo e mande /3ds/soulsilver3ds/log.txt e log_crash.txt, do cartão.
+Se o problema foi na montagem, mande o arquivo registro.txt desta pasta.
+https://github.com/carlosmozart/hgss-remix-3ds/issues
+Nunca mande a ROM nem os arquivos do jogo.

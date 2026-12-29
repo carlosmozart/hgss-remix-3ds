@@ -6,6 +6,7 @@
 <meta property="og:title" content="HGSS Remix"><meta property="og:type" content="website"><meta property="og:url" content="https://carlosmozart.github.io/hgss-remix-3ds/">
 <meta property="og:description" content="Pokémon SoulSilver no New 3DS, em português do Brasil e do seu jeito. Projeto de fã, sem ROM.">
 <meta property="og:image" content="https://carlosmozart.github.io/hgss-remix-3ds/logo.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Nunito+Sans:wght@400;600;800&display=swap">
 <style>
@@ -99,13 +100,14 @@ footer{background:#17272b;color:#d8e6e3;font-size:16px}footer .in{display:grid;g
 <section class="band fut" id="futuro"><div class="in"><h2>O que ainda vem</h2><p>Sem data prometida. Cada parte sai quando estiver testada.</p><ol class="rota" id="rota"></ol></div></section>
 
 <section class="band" id="montar"><div class="in"><h2>Monte o jogo com a sua ROM</h2>
-<p>O projeto não distribui ROM nem jogo pronto. Você usa a cópia do seu próprio cartucho, e o seu computador monta o resto. Por enquanto é um caminho para quem não se assusta com comandos; o instalador fácil está nos planos.</p>
+<p>O projeto não distribui ROM nem jogo pronto. Você usa a cópia do seu próprio cartucho, e o seu computador monta o resto. O instalador cuida dos comandos: você escolhe a ROM e espera.</p>
 <div class="pre">
 <div><b>Console</b><p>New 3DS, New 3DS XL ou New 2DS XL, <a href="https://3ds.hacks.guide/">desbloqueado</a>.</p></div>
 <div><b>Computador</b><p>Windows 10 ou 11, internet e uns 20 GB livres (com folga). O ideal são 16 GB de memória.</p></div>
 <div><b>Cartucho</b><p>SoulSilver americana. O GodMode9, no 3DS desbloqueado, copia o cartucho para um arquivo <code>.nds</code>.</p></div>
 <div><b>Tempo</b><p id="tempo">A primeira montagem baixa muita coisa e pode passar de uma hora. As seguintes são mais rápidas.</p></div></div>
-<ol class="passos" id="passos"></ol></div></section>
+<ol class="passos" id="facil"></ol>
+<details><summary>Prefiro montar pelos comandos</summary><ol class="passos" id="passos"></ol></details></div></section>
 
 <section class="band patch"><div class="in"><h2>E um site de patch, como no GBA?</h2><div>
 <p>Para este jogo, ainda não funciona. Um patch de GBA altera a ROM e devolve outra ROM. O remix não é uma ROM de DS alterada: é um programa novo de 3DS, montado a partir do código, que lê a sua ROM.</p>
@@ -248,8 +250,8 @@ $('esc').addEventListener('click',v=>{const b=v.target.closest('button');if(b)de
 
 $('rota').innerHTML=[
 ['Teste no New 3DS','Jogar a campanha no console, do primeiro Pokémon aos créditos, e corrigir o que aparecer.'],
-['Beta 0.0.1','A primeira versão para outras pessoas, com guia e lista de problemas conhecidos.'],
-['Instalador fácil','Uma janela que pede a sua ROM, monta o jogo e copia para o cartão SD.'],
+['Beta com mais gente','Ouvir quem testar a 0.0.1 e corrigir o que aparecer.'],
+['Cartão na tela Continuar','Personagem, insígnias e dados do save na tela de cima, que hoje fica preta.'],
 ['Pokémon de evento','Um personagem entrega depois da Liga, cada um com a sua missão curta.'],
 ['Últimos detalhes em português','Os selos de tipo da Pokédex e o teclado de nomes com acentos.'],
 ['Conexão com outra pessoa','Testar trocas, batalhas e a Sala União entre dois consoles.'],
@@ -259,6 +261,16 @@ $('rota').innerHTML=[
 ].map(r=>`<li><h3>${r[0]}</h3><p>${r[1]}</p></li>`).join('');
 
 /* passos: [título, texto, comando, depois] */
+const passo=p=>`<li><div><h3>${p[0]}</h3><p>${p[1]}</p>${p[2]?`<div class="cod"><pre>${e(p[2])}</pre><button>Copiar</button></div>`:''}${p[3]?`<p>${p[3]}</p>`:''}</div></li>`;
+$('facil').innerHTML=[
+['Baixe o instalador','<span id="baixar"><a class="bt" style="background:var(--gold);margin:6px 0" href="https://github.com/carlosmozart/hgss-remix-3ds/releases/latest/download/HGSS-Remix-Instalador.exe">Baixar para Windows</a><br></span>Se o Windows disser que não conhece o programa, clique em “Mais informações” e “Executar assim mesmo”. Ele não tem assinatura paga, e o código está aberto no GitHub.'],
+['Escolha a sua ROM','O instalador confere se é a SoulSilver americana e só lê o arquivo. Se o cartão SD estiver no PC, clique em Procurar e ele copia tudo no final.'],
+['Clique em Montar o jogo','Na primeira vez, ele pode pedir para instalar o Ubuntu e reiniciar o PC. Depois, abra o instalador e clique de novo. Pode deixar o PC trabalhando sozinho.'],
+['Leve ao New 3DS','Sem o cartão no PC, copie depois o que estiver na pasta “cartao SD” para a raiz dele. No console, abra o Homebrew Launcher e escolha soulsilver3ds. Durante o jogo, L + R + Y abre as opções.','','O instalador guarda uma cópia do save que já estiver no cartão e nunca o troca. O jogo montado é para uso pessoal, não para compartilhar.']
+].map(passo).join('');
+/* sem versao publicada (404), avisa em vez de mostrar um botao quebrado */
+fetch('https://api.github.com/repos/carlosmozart/hgss-remix-3ds/releases/latest').then(r=>{if(r.status===404){
+$('baixar').innerHTML='<b>O instalador sai junto com a beta 0.0.1.</b> Até lá, dá para montar pelos comandos, logo abaixo. ';$('passos').parentNode.open=true}}).catch(()=>{});
 $('passos').innerHTML=[
 ['Instale o Ubuntu no Windows','Abra o PowerShell como administrador, rode o comando e reinicie. Na primeira abertura, o Ubuntu pede para criar um usuário e uma senha.','wsl --install -d Ubuntu-24.04','Se o PC tem 16 GB ou menos, crie o arquivo <code>.wslconfig</code> na sua pasta de usuário com as linhas <code>[wsl2]</code>, <code>memory=12GB</code> e <code>swap=16GB</code>. Um arquivo muito grande precisa disso para compilar. Com 8 GB, use <code>memory=6GB</code> e <code>swap=20GB</code>.'],
 ['Baixe o projeto','No terminal do Ubuntu. O segundo comando busca os textos de referência que as ferramentas consultam.','git clone https://github.com/carlosmozart/hgss-remix-3ds.git\ncd hgss-remix-3ds\npython3 tools/baixar_base.py',''],
@@ -266,7 +278,7 @@ $('passos').innerHTML=[
 ['Monte o jogo','Troque o primeiro caminho pelo da sua ROM. No Ubuntu, <code>C:\\</code> vira <code>/mnt/c/</code>. O script confere se é a SoulSilver americana e só lê o arquivo.','bash tools/fase1/compilar.sh compilar "/mnt/c/Jogos/SoulSilver.nds" /mnt/c/HGSS-Remix','O SHA-1 esperado é <code>f8dc38ea20c17541a43b58c5e6d18c1732c7e582</code>. Se der outro, a cópia é de outra região ou está alterada.'],
 ['Copie para o cartão SD','Coloque estes arquivos na pasta <code>/3ds/soulsilver3ds/</code> do cartão. A sua ROM precisa ter o nome <code>soulsilver.nds</code>.','soulsilver3ds.3dsx\ntextos_pt.narc\nzukan_pt.narc\nimagens_pt.bin\nsoulsilver.nds','Se já existe um save lá, guarde uma cópia no computador antes.'],
 ['Abra e escolha as suas opções','Abra o jogo pelo Homebrew Launcher. A montagem gera também um <code>.cia</code>, para instalar no menu HOME. Ele está em teste: uma versão antiga travou o menu, então prefira o <code>.3dsx</code> por enquanto. Na primeira vez, ele prepara um arquivo e demora mais. Já dentro do jogo, L + R + Y abre o menu, e a aba REMIX tem as funções novas.','','Sem som? Rode uma vez o homebrew DSP1. Os arquivos que você montou contêm partes do jogo: são para uso pessoal, não para compartilhar.']
-].map(p=>`<li><div><h3>${p[0]}</h3><p>${p[1]}</p>${p[2]?`<div class="cod"><pre>${e(p[2])}</pre><button>Copiar</button></div>`:''}${p[3]?`<p>${p[3]}</p>`:''}</div></li>`).join('');
+].map(passo).join('');
 $('passos').addEventListener('click',async v=>{const b=v.target.closest('button');if(!b)return;const p=b.previousElementSibling;
  try{await navigator.clipboard.writeText(p.textContent);b.textContent='Copiado'}catch{getSelection().selectAllChildren(p);b.textContent='Selecionado'}setTimeout(()=>b.textContent='Copiar',1800)});
 

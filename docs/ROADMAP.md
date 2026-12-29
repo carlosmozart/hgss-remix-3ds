@@ -519,6 +519,9 @@ A lista, com o efeito e a chave de cada função, está em
 - [x] Encontros selvagens otimizados, em
       [BALANCEAMENTO.md](BALANCEAMENTO.md). Falta testar no console.
 - [ ] Selos de tipo da Pokédex, ainda em inglês (“PSYCHC”).
+- [ ] Cartão de Treinador na tela Continuar (ideia de 28/12/2026): personagem, insígnias, nome, tempo de jogo e Pokédex
+      na tela de cima, que hoje fica preta. O menu (`main_menu.c`) só usa a tela de baixo, a memória de vídeo da outra já
+      está reservada, e o save já foi lido. Falta carregar ali os gráficos do Cartão. Esforço médio.
 - [x] Escolher entre as 14 ideias das hackroms Recharged (7 aprovadas e programadas), em
       [MUDANCAS.md](MUDANCAS.md#das-hackroms-recharged).
 
@@ -554,8 +557,9 @@ no console e uma linha no changelog.
       [TESTES.md](TESTES.md), de 28/12/2026, com o que foi traduzido até agora.
 - [ ] Jogo completo em português em uma versão; na outra, os trechos diferentes.
 - [ ] Revisão dos textos por alguém que não traduziu.
-- [ ] Forma de instalar sem Linux: adaptar o programa de build do autor ou fazer
-      o nosso. Ele pede a ROM, aplica a tradução e copia para o cartão.
+- [ ] Forma de instalar sem Linux: o nosso instalador (`instalador/`) pede a ROM, monta o jogo no Ubuntu do Windows e
+      copia para o cartão. Escrito em 28/12/2026. Falta terminar a prova da montagem do zero, criar o `.exe`
+      no GitHub e testar num Windows sem o Ubuntu.
 - [ ] Não publicar ROM, `.cia` nem arquivo de mensagens pronto: ele mistura nossa
       tradução com textos do jogo.
 - [ ] Auditoria antes de publicar.

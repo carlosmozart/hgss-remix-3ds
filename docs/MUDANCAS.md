@@ -313,7 +313,8 @@ Pedido em 27/12/2026:
   parado; o `compilar.sh` já o escolhe (`BANNER=flat`). Em 28/12/2026 o pacote versão 11, com ele, abriu no New 3DS.
 - **Imagem e som do menu HOME:** o banner parado mostra o logo provisório do remix (`remix_banner.png`) e toca a música do
   encontro com o Lugia, com o grito por cima. O som é tirado da ROM de cada pessoa na montagem (`remix_som.py`) e não fica
-  no repositório. Se falhar, a montagem avisa e usa o toque do port. Falta ver no console.
+  no repositório. Se falhar, a montagem avisa e usa o toque do port. O ícone (`remix_icon.png`) é a cabeça do Lugia com as
+  ondas de som, e o jogo aparece como “SoulSilver Remix”. Falta ver no console.
 
 ## Medida do MAGIKARP em centímetros
 

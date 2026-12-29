@@ -55,15 +55,21 @@ void *__wrap_G2_GetBG2CharPtr(void)
 extern int GX_GetBankForBGExtPltt(void);
 ''')
 # banner parado do menu HOME: o nosso logo e o som tirado da ROM; sem ROM ou com erro, fica o toque do port
-for nome in ('remix_banner.png', 'remix_som.py'):
+for nome in ('remix_banner.png', 'remix_som.py', 'remix_icon.png'):
     destino = port / 'soulsilver3ds/full/cia' / nome
     if not destino.exists() or destino.read_bytes() != (aqui / nome).read_bytes():
         destino.write_bytes((aqui / nome).read_bytes())
-troca('../full/Makefile', 'cia/art/banner.png $(ROOT)/tools/banner3d/make_banner.py', 'cia/art/banner.png cia/remix_banner.png cia/remix_som.py $(ROOT)/tools/banner3d/make_banner.py')
+troca('../full/Makefile', 'cia/art/banner.png $(ROOT)/tools/banner3d/make_banner.py', 'cia/art/banner.png cia/remix_banner.png cia/remix_som.py cia/remix_icon.png $(ROOT)/tools/banner3d/make_banner.py')
 troca('../full/Makefile', '\telse $(BT) makebanner -i build/cia/banner.png',
       '\telse cp cia/remix_banner.png build/cia/banner.png; python3 cia/remix_som.py "$(SSROM)" build/cia/remix.wav '
       '$(ROOT)/pspoke/port/soulsilver-native-data/python $(ROOT)/tools/banner3d && mv build/cia/remix.wav build/cia/banner.wav '
       '|| echo "[BANNER] AVISO: som do remix falhou; fica o toque do port"; $(BT) makebanner -i build/cia/banner.png')
+# icone e nome, no menu HOME e no Homebrew Launcher
+troca('../full/Makefile', '\t$(BT) makesmdh -s "SoulSilver 3DS" -l "Pokemon SoulSilver native New 3DS port" -p "$(SSVER)" -i build/cia/icon.png',
+      '\t$(BT) makesmdh -s "SoulSilver Remix" -l "Pokemon SoulSilver Remix" -p "HGSS Remix, $(SSVER)" -i cia/remix_icon.png')
+troca('../full/Makefile', 'soulsilver3ds.smdh: build/ss3ds_buildid.h cia/art/icon.png', 'soulsilver3ds.smdh: build/ss3ds_buildid.h cia/remix_icon.png')
+troca('../full/Makefile', '"SoulSilver 3DS ($(SSVER))" "native New 3DS port" "local build" cia/art/icon.png $@',
+      '"SoulSilver Remix" "Pokemon SoulSilver Remix" "HGSS Remix, $(SSVER)" cia/remix_icon.png $@')
 troca('../full/Makefile', '-Wl,--wrap=GX_BeginLoadBGExtPltt,', '-Wl,--wrap=G2_GetBG2CharPtr,--wrap=GX_BeginLoadBGExtPltt,')
 
 # --- conquistas: nada e registrado, avisado nem gravado

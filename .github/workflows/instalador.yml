@@ -1,0 +1,49 @@
+# Cria o instalador para Windows. Com uma marca de versao (v0.0.1), publica tambem na pagina de versoes.
+# O .exe so tem os arquivos de instalador/: nada de ROM, dados do jogo ou jogo pronto.
+name: Instalador
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  exe:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: instalador
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Conferir a versao
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          $v = python -c "import instalador; print('v' + instalador.VERSAO)"
+          if ($v -ne $env:GITHUB_REF_NAME) { throw "instalador.py diz $v, a marca diz $env:GITHUB_REF_NAME" }
+      - run: python teste_instalador.py
+      - run: python -m pip install pyinstaller==6.*
+      - name: Criar o .exe
+        run: >
+          python -m PyInstaller --noconfirm --onefile --windowed --name HGSS-Remix-Instalador --icon icone.ico
+          --add-data "montar.sh;." --add-data "LEIA-ME.txt;." --add-data "logo.png;." --add-data "icone.png;." instalador.py
+      - name: Ver se a janela abre
+        run: |
+          $p = Start-Process dist/HGSS-Remix-Instalador.exe -PassThru
+          Start-Sleep 12
+          $j = Get-Process HGSS-Remix-Instalador | Where-Object MainWindowTitle -like 'HGSS Remix*'
+          Get-Process HGSS-Remix-Instalador | Stop-Process -Force
+          if (-not $j) { throw 'a janela nao abriu' }
+          (Get-FileHash dist/HGSS-Remix-Instalador.exe).Hash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HGSS-Remix-Instalador
+          path: instalador/dist/HGSS-Remix-Instalador.exe
+      - name: Publicar a versao
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create $env:GITHUB_REF_NAME dist/HGSS-Remix-Instalador.exe --title "HGSS Remix, beta $env:GITHUB_REF_NAME" --notes-file NOTAS.md
