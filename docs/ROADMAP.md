@@ -518,7 +518,12 @@ A lista, com o efeito e a chave de cada função, está em
       (ajuste `9570`). Falta testar no console.
 - [x] Encontros selvagens otimizados, em
       [BALANCEAMENTO.md](BALANCEAMENTO.md). Falta testar no console.
-- [ ] Selos de tipo da Pokédex, ainda em inglês (“PSYCHC”).
+- [x] Selos de tipo da Pokédex em português (17 selos; versão 19). Falta testar no console.
+- [x] Etiqueta com o nome de quem fala menor e com a moldura da caixa de diálogo. Falta testar no console.
+- [x] Silhueta preta ao colher Bolotas, em [MUDANCAS.md](MUDANCAS.md#defeitos-do-port-achados-nos-testes). Falta testar no console.
+- [x] Botão Liberar espaço no instalador, para a versão 0.0.2.
+- [ ] Personagem fora do lugar por um instante ao entrar em casas (visto no New 3DS em 28/12/2026). Ainda não reproduzido.
+- [x] Equipes do rival (seis lutas) e do Red, na opção `boss_teams`, em [CHEFES.md](CHEFES.md#rival-e-red). Falta testar no console.
 - [ ] Cartão de Treinador na tela Continuar (ideia de 28/12/2026): personagem, insígnias, nome, tempo de jogo e Pokédex
       na tela de cima, que hoje fica preta. O menu (`main_menu.c`) só usa a tela de baixo, a memória de vídeo da outra já
       está reservada, e o save já foi lido. Falta carregar ali os gráficos do Cartão. Esforço médio.

@@ -52,7 +52,7 @@ LINHAS = [
      ('kStereoLookItem', 'Estilo do 3D', 'Fora das batalhas. “Fundo”: tudo para dentro da tela. “Salto”: o chão da frente sai da tela. “Clássico”: como era antes.'),
      ('20', '3D nas batalhas', 'Distância do fundo da batalha com o 3D ligado. “Inimigo longe”: o inimigo fica mais atrás e o seu Pokémon, mais perto.')],
     [('113', 'Corrigir bugs originais', 'Corrige erros de batalha e da inteligência dos jogos originais, como os da Bola Pesada e das Presas de Fogo.'),
-     ('kWildMixItem', 'Chefes mais difíceis', 'Líderes de Ginásio, Elite dos Quatro e Campeão com equipes mais fortes, acima do seu nível. Vale a partir da próxima batalha.'),
+     ('kWildMixItem', 'Chefes mais difíceis', 'Líderes de Ginásio, Elite dos Quatro, Campeão, rival e Red com equipes mais fortes, acima do seu nível. Vale a partir da próxima batalha.'),
      ('kB2Item', 'Johto mais cedo', 'Pokémon de Johto que só apareciam no fim surgem antes da Liga, a partir da próxima área. O PKHeX acusa a maioria; “Só legais” mantém os que ele aceita.'),
      ('111', 'Aviso de efetividade', 'Mostra no menu de golpes se cada um é efetivo contra o inimigo.'),
      ('122', 'Estimativa de dano', 'Y na batalha: uma página com o dano estimado de cada golpe seu.'),

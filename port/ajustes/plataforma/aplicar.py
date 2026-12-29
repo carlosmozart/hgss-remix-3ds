@@ -305,16 +305,17 @@ troca(r, '(P3DS_CfgInt("catch_overlay",0)||P3DS_HuntOn()))cyOpen();', '(P3DS_Cfg
 
 # --- nome de quem fala (speaker_name, gancho 9565): etiqueta encostada na caixa de texto
 troca('psp_ctru.c', 'volatile int P3DS_CampoInfo[48];', 'volatile char P3DS_FalaNome[24]; /* remix: gancho 9565 */\nvolatile int P3DS_CampoInfo[48];')
-troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""extern "C" volatile char P3DS_FalaNome[24];
+troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""#include "remix_fala.h"
+extern "C" volatile char P3DS_FalaNome[24];
 static void drawFala(u32*img){ /* remix */
  char t[24];for(int i=0;i<24;i++)t[i]=P3DS_FalaNome[i];t[23]=0;
  if(!t[0]||!P3DS_InField||P3DS_InBattle||!useGF())return;
- const int w=P3DS_GameFontWidth(1,t)+16,x0=8,y0=125,h=19;topTouch();
- for(int y=0;y<h;y++)for(int x=0;x<w;x++){
-  const int cx=x<w-1-x?x:w-1-x,cy=y;if(cx+cy<2)continue;   /* cantos de cima cortados */
-  const bool borda=!y||!cx||cx+cy==2;
-  img[(y0+y)*256+x0+x]=borda?kMsgFg:0x00F8F8F8u;}
- P3DS_GameFontDraw(img,256,256,192,x0+8,y0+2,t,kMsgFg,kMsgSh,1,1);}
+ static uint8_t blocos[18*32];static u32 cores[16];static bool tem; /* com a caixa ja sumindo, vale a ultima moldura */
+ if(RemixFalaMoldura((const uint8_t*)PSPNative_GfxRegisters,GPU::VRAMFlat_ABG,(const uint16_t*)GPU::Palette,blocos,cores))tem=true;
+ if(!tem)return;
+ const int w=P3DS_GameFontWidth34(1,t)+2*RF_LADO+2,x0=6,y0=128;topTouch();
+ RemixFalaCaixa(img,x0,y0,w,10,blocos,cores);
+ for(int q=3;q>=0;q--)P3DS_GameFontDraw34(img,256,256,192,x0+RF_LADO+1+(q&1),y0+3+(q>>1),t,q?kMsgSh:kMsgFg,1);}
 static void drawToast(u32*img,u64 now){
 """)
 troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')
@@ -363,7 +364,7 @@ for nome, texto in textos.items():
     if destino.read_bytes() != texto.encode():
         destino.write_bytes(texto.encode())
         print('base limpa: alterado', nome)
-for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_grava.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp')):
+for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_grava.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp'), ('remix_fala.h', 'render3ds.cpp')):
     texto = (aqui / cab).read_bytes().replace(b'\r\n', b'\n')
     destino = port / rel / cab
     if not destino.exists() or destino.read_bytes() != texto:

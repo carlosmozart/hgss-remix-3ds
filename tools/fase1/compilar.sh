@@ -87,6 +87,7 @@ compilar() {
   rm -f "$ganchos"/95??_remix_*
   cp "$AJUSTES"/95??_remix_* "$ganchos/"
   cp "$AJUSTES/chefes_remix.json" "$ganchos/9570_remix_chefes.json"
+  cp "$AJUSTES/rival_remix.json" "$ganchos/9570_remix_rival.json"
   cp "$AJUSTES/encontros_remix.json" "$ganchos/9580_remix_encontros.json"
   # Base limpa: menu, valores iniciais e o que foi removido (docs/MUDANCAS.md).
   python3 "$AJUSTES/plataforma/aplicar.py" "$PORT"

@@ -19,6 +19,7 @@ import sys
 import threading
 import time
 import webbrowser
+import winreg
 from pathlib import Path
 
 VERSAO = '0.0.1'
@@ -28,6 +29,8 @@ ROM_SHA1 = 'f8dc38ea20c17541a43b58c5e6d18c1732c7e582'
 ROM_TAMANHO = 134217728
 AQUI = Path(getattr(sys, '_MEIPASS', Path(__file__).resolve().parent))
 PADRAO = Path.home() / 'HGSS Remix'
+# As distribuicoes que ja existiam quando o instalador instalou o Ubuntu: so uma que nao esteja aqui pode ser apagada inteira.
+MARCA = Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'HGSS Remix' / 'ubuntu.txt'
 SEM_JANELA = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
 JOGO = ('soulsilver3ds.3dsx', 'textos_pt.narc', 'zukan_pt.narc', 'imagens_pt.bin')
 LINHAS = 13600  # tamanho do registro de uma montagem completa: serve so para a barra andar
@@ -157,6 +160,43 @@ def distribuicao():
     return ('ok', nome) if codigo == 0 else ('parada', texto.strip()[:300])
 
 
+def registradas():
+    """{nome: (codigo unico, disco virtual)} do que o WSL tem neste PC, lido do registro do Windows."""
+    achou = {}
+    try:
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r'Software\Microsoft\Windows\CurrentVersion\Lxss') as raiz:
+            for i in range(winreg.QueryInfoKey(raiz)[0]):
+                codigo = winreg.EnumKey(raiz, i)
+                try:
+                    with winreg.OpenKey(raiz, codigo) as k:
+                        pasta = winreg.QueryValueEx(k, 'BasePath')[0].removeprefix('\\\\?\\')
+                        achou[winreg.QueryValueEx(k, 'DistributionName')[0]] = codigo, Path(pasta) / 'ext4.vhdx'
+                except OSError:
+                    continue
+    except OSError:
+        pass
+    return achou
+
+
+def anota_antes():
+    """Guarda o que ja existia. Se ja houver uma marca, fica a mais antiga somada a atual, para nunca faltar ninguem."""
+    antes = {c for c, _ in registradas().values()}
+    if MARCA.is_file():
+        antes |= set(MARCA.read_text(encoding='ascii').split()[1:])
+    MARCA.parent.mkdir(parents=True, exist_ok=True)
+    MARCA.write_text('\n'.join(['hgss-remix', *sorted(antes)]), encoding='ascii')
+
+
+def e_nosso(nome):
+    """True se o Ubuntu apareceu depois que o instalador pediu a instalacao."""
+    try:
+        marca = MARCA.read_text(encoding='ascii').split()
+    except OSError:
+        return False
+    achou = registradas().get(nome)
+    return bool(achou) and marca[:1] == ['hgss-remix'] and achou[0] not in marca[1:]
+
+
 def instala_ubuntu():
     """Uma janela do Windows com permissao de administrador: atualiza o WSL e instala o Ubuntu."""
     dentro = ('wsl --update; wsl --install -d Ubuntu-24.04; if ($LASTEXITCODE -ne 0) { wsl --install -d Ubuntu }; exit $LASTEXITCODE')
@@ -242,6 +282,7 @@ class Montagem:
                                  'Se aparecer uma janela preta pedindo um usuário e uma senha, crie os dois e anote.'):
                 raise Cancelado
             self.etapa('Instalando o Ubuntu', .01)
+            anota_antes()
             instala_ubuntu()
             estado, nome = distribuicao()
             if estado == 'falta':
@@ -381,6 +422,62 @@ class Montagem:
         return limpa_nome(f'Instalador {VERSAO}, Windows {sys.getwindowsversion().build}, {memoria_do_pc()} GB\n' + '\n'.join(self.registro))
 
 
+def tamanho(mb):
+    return f'{mb / 1024:.1f} GB'.replace('.', ',') if mb >= 1024 else f'{mb} MB'
+
+
+class Limpeza(Montagem):
+    """Apaga o que a montagem deixou no Ubuntu. A pasta do jogo e o cartao nao sao tocados. roda() devolve a frase final."""
+
+    def __init__(self, diz, etapa, pergunta):
+        super().__init__('', '', '', diz, etapa, pergunta)
+
+    def _apaga_ubuntu(self, disco):
+        # Confere de novo, no ultimo instante, que e o Ubuntu do instalador.
+        if not e_nosso(self.ubuntu):
+            raise Falha('Este Ubuntu não foi posto pelo instalador. Nada foi apagado.')
+        codigo, texto = _roda(['wsl.exe', '--unregister', self.ubuntu], tempo=300)
+        if codigo or self.ubuntu in registradas() or disco.exists():
+            self.diz(texto.strip()[:300])
+            raise Falha('O Windows não conseguiu apagar o Ubuntu. Reinicie o PC e tente de novo.')
+        MARCA.unlink(missing_ok=True)
+
+    def roda(self):
+        self.etapa('Vendo quanto dá para liberar', 0)
+        try:
+            estado, nome = distribuicao()
+            if estado == 'falta':
+                return 'Não há nada para liberar: o Ubuntu não está neste PC.'
+            if estado != 'ok':
+                raise Falha('O Windows não conseguiu abrir o Ubuntu. Reinicie o PC e tente de novo.')
+            self.ubuntu = nome
+            self._manda('root', 'montar.sh', (AQUI / 'montar.sh').read_bytes().replace(b'\r\n', b'\n'))
+            info = dict(re.findall(r'^(\w+)=(\d+)$', self._passo('root', 'sobra'), re.M))
+            remix, alheio = int(info['tamanho']), int(info['alheio'])
+            disco = registradas().get(nome, ('', Path('?')))[1]
+            if e_nosso(nome) and not alheio and disco.is_file():
+                total = tamanho(disco.stat().st_size >> 20)
+                if self.pergunta('Apagar o Ubuntu', f'O Ubuntu que o instalador pôs neste PC ocupa {total}. Posso apagar tudo?\n\nO jogo montado, o '
+                                 'cartão SD e os seus saves não são tocados.\n\nPara montar uma versão nova do remix, o instalador vai baixar '
+                                 f'tudo de novo. Se você guardou algo seu no {nome}, responda não. Isto não tem volta.'):
+                    self.etapa('Apagando o Ubuntu', .5)
+                    self._apaga_ubuntu(disco)
+                    return f'Pronto! {total} liberados.'
+                raise Cancelado
+            if remix < 5:
+                return 'Não há nada para liberar: a montagem não deixou arquivos no Ubuntu.'
+            if not self.pergunta('Liberar espaço', f'Os arquivos da montagem ocupam {tamanho(remix)} no {nome}. Posso apagar?\n\nO jogo montado, o cartão '
+                                 'SD, os seus saves e o resto do Ubuntu não são tocados. A próxima montagem vai demorar como a primeira.\n\n'
+                                 'O espaço fica livre para o Ubuntu. O Windows não o recebe de volta na hora, porque o disco do Ubuntu não '
+                                 'encolhe sozinho.'):
+                raise Cancelado
+            self.etapa('Apagando os arquivos da montagem', .5)
+            self._passo('root', 'limpar')
+            return f'Pronto! {tamanho(remix)} liberados dentro do Ubuntu.'
+        except (OSError, subprocess.SubprocessError) as e:
+            raise Falha(f'O Windows recusou uma operação: {e}') from e
+
+
 # --- janela
 
 COR = dict(fundo='#fffdf6', tinta='#17343a', fraco='#4b676b', topo='#0a2233', ouro='#f6c445', verde='#16844f', vermelho='#b8321c',
@@ -470,7 +567,7 @@ def janela():
 
     acoes = tk.Frame(corpo, bg=COR['fundo'])
     acoes.grid(row=9, sticky='ew', pady=(px(16), px(8)))
-    acoes.columnconfigure(3, weight=1)
+    acoes.columnconfigure(4, weight=1)
 
     fase = tk.Label(corpo, text='', font=f_neg, bg=COR['fundo'], fg=COR['tinta'], anchor='w', justify='left', wraplength=px(570))
     fase.grid(row=10, sticky='ew')
@@ -513,7 +610,8 @@ def janela():
         c = cartao.get().strip()
         b_montar.config(state='normal' if livre and atual['ok'] and (not c or os.path.isdir(os.path.join(c, 'Nintendo 3DS'))) else 'disabled',
                         cursor='hand2' if livre else 'arrow')
-        b_cancelar.config(state='disabled' if livre else 'normal')
+        b_cancelar.config(state='disabled' if livre or isinstance(atual['m'], Limpeza) else 'normal')
+        b_liberar.config(state='normal' if livre else 'disabled')
         for w in w_rom + w_saida + w_cartao:
             w.config(state='normal' if livre else 'disabled')
 
@@ -550,6 +648,24 @@ def janela():
                 fila.put(('fim', None, 'O instalador tropeçou em algo inesperado. Use "Copiar registro" e me mande o texto.'))
         threading.Thread(target=trabalha, daemon=True).start()
 
+    def liberar():
+        fase.config(fg=COR['tinta'])
+        m = Limpeza(lambda x: fila.put(('diz', x)), lambda n, p: fila.put(('etapa', n, p)), pergunta)
+        atual['m'] = atual['ultima'] = m
+        libera()
+
+        def trabalha():
+            try:
+                fila.put(('limpo', m.roda(), None))
+            except Cancelado:
+                fila.put(('limpo', 'Nada foi apagado.', None))
+            except Falha as e:
+                fila.put(('limpo', None, str(e)))
+            except Exception as e:  # noqa: BLE001 - a janela nao pode ficar presa
+                m.diz(repr(e))
+                fila.put(('limpo', None, 'O instalador tropeçou em algo inesperado. Use "Copiar registro" e me mande o texto.'))
+        threading.Thread(target=trabalha, daemon=True).start()
+
     def cancela():
         m = atual['m']
         # A montagem pode terminar enquanto a pergunta esta aberta.
@@ -567,6 +683,9 @@ def janela():
 
     def fecha():
         m = atual['m']
+        if isinstance(m, Limpeza):
+            messagebox.showinfo('Liberar espaço', 'Espere terminar de liberar o espaço.')
+            return
         if m and not messagebox.askyesno('Fechar', 'A montagem está em andamento. Parar e fechar?'):
             return
         if atual['m'] is None:
@@ -577,7 +696,8 @@ def janela():
     b_montar = botao(acoes, 'Montar o jogo', monta, True)
     b_cancelar = botao(acoes, 'Cancelar', cancela)
     b_abrir = botao(acoes, 'Abrir a pasta', lambda: atual['pronto'] and os.startfile(atual['pronto']))
-    for i, b in enumerate((b_montar, b_cancelar, b_abrir)):
+    b_liberar = botao(acoes, 'Liberar espaço', liberar)
+    for i, b in enumerate((b_montar, b_cancelar, b_abrir, b_liberar)):
         b.grid(row=0, column=i, padx=(0, px(8)), sticky='ns')
     b_abrir.config(state='disabled')
     b_copiar = botao(rodape, 'Copiar registro', copia)
@@ -607,6 +727,12 @@ def janela():
                 elif tipo == 'sai':
                     t.destroy()
                     return
+                elif tipo == 'limpo':
+                    atual['m'] = None
+                    parte[0] = 0
+                    pinta()
+                    fase.config(text=a[0] or a[1], fg=COR['vermelho'] if a[1] else COR['verde'])
+                    libera()
                 elif tipo == 'fim':
                     atual['m'], atual['pronto'] = None, a[0]
                     fase.config(text=a[1] or ('Pronto! O jogo já está no cartão SD.' if cartao.get().strip() else
@@ -634,7 +760,7 @@ def janela():
     # Em tela baixa, o registro encolhe para a janela caber.
     t.update_idletasks()
     t.geometry(f'{t.winfo_reqwidth()}x{min(t.winfo_reqheight(), t.winfo_screenheight() - px(90))}')
-    t.partes = dict(rom=rom, saida=saida, cartao=cartao, montar=b_montar, fase=fase, cancelar=b_cancelar)
+    t.partes = dict(rom=rom, saida=saida, cartao=cartao, montar=b_montar, fase=fase, cancelar=b_cancelar, liberar=b_liberar)
     return t
 
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Remix 9570: equipes mais dificeis dos lideres, da Elite Four, de Lance e de Blue (docs/CHEFES.md).
+"""Remix 9570: equipes mais dificeis dos lideres, da Elite Four, de Lance, de Blue, do rival e de Red (docs/CHEFES.md).
 Opcao boss_teams (desligada; 0 = equipes da ROM). Os dados vem de chefes_remix.json, que o compilar.sh copia
 com o nome 9570_remix_chefes.json. A opcao e lida uma vez, quando a batalha comeca: mudar o menu no meio dela
 nao mistura as duas equipes. As revanches dos lideres (712 a 727) sobem 10 niveis.
@@ -10,6 +10,11 @@ from pathlib import Path
 
 eq = json.loads(Path(__file__).with_suffix('.json').read_text(encoding='utf-8'))
 eq = {k: v for k, v in eq.items() if k[0] != '_'}
+# O rival tem tres versoes de cada equipe, conforme o inicial dele; Red tem uma (rival_remix.json, copiado do mesmo jeito).
+for k, v in json.loads(Path(__file__).with_name('9570_remix_rival.json').read_text(encoding='utf-8')).items():
+    if k[0] != '_':
+        for i, id_ in enumerate(v['ids']):
+            eq[f'{k}{i}'] = {'id': id_, 'iv': v['iv'], 'equipe': v['comum'] + v['inicial'][i:i + 1]}
 h = ['// Gerado por 9570_remix_chefes.py. Nao editar.', '#include "constants/items.h"', '#include "constants/moves.h"', '#include "constants/species.h"', '']
 for k, v in eq.items():
     if not 1 <= len(v['equipe']) <= 6 or v['iv'] > 255:

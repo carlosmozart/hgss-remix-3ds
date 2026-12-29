@@ -2,6 +2,7 @@
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import instalador as I
 
@@ -78,6 +79,45 @@ class Testes(unittest.TestCase):
         self.assertIn('memória', I.explica('a\ncc1: out of memory allocating 65536 bytes'))
         self.assertIn('internet', I.explica("fatal: unable to access 'https://github.com/': x"))
         self.assertIn('nao entrou', I.explica('ERRO: o ajuste remix-9561 nao entrou'))
+
+    def limpeza(self, marca, alheio, resposta):
+        """Roda a limpeza com um Ubuntu de mentira e devolve (perguntas, comandos do Windows, frase)."""
+        disco = self.p / 'ext4.vhdx'
+        disco.write_bytes(b'x')
+        tem = {'Ubuntu': ('{novo}', disco)}
+        perguntas, comandos = [], []
+
+        def roda(args, *_, **__):
+            comandos.append(args[1])
+            if args[1] == '--unregister':
+                tem.clear()
+                disco.unlink()
+            return 0, ''
+        (self.p / 'marca').write_text(marca)
+        with mock.patch.multiple(I, MARCA=self.p / 'marca', registradas=lambda: tem, distribuicao=lambda: ('ok', 'Ubuntu'), _roda=roda):
+            m = I.Limpeza(nada, nada, lambda t, _: (perguntas.append(t), resposta)[1])
+            m._passo = lambda _, passo: comandos.append(passo) or f'tamanho=2000\nalheio={alheio}'
+            try:
+                return perguntas, comandos, m.roda()
+            except I.Cancelado:
+                return perguntas, comandos, None
+
+    def test_so_apaga_o_ubuntu_que_instalou(self):
+        for marca, alheio in (('', 0), ('hgss-remix\n{novo}', 0), ('hgss-remix\n{velho}', 1), ('outra coisa', 0)):
+            perguntas, comandos, _ = self.limpeza(marca, alheio, True)
+            self.assertEqual(perguntas, ['Liberar espaço'])
+            self.assertNotIn('--unregister', comandos)
+            self.assertIn('limpar', comandos)
+        perguntas, comandos, frase = self.limpeza('hgss-remix\n{velho}', 0, True)
+        self.assertEqual(perguntas, ['Apagar o Ubuntu'])
+        self.assertIn('--unregister', comandos)
+        self.assertIn('Pronto', frase)
+
+    def test_nao_e_nao(self):
+        for marca in ('', 'hgss-remix\n{velho}'):
+            _, comandos, frase = self.limpeza(marca, 0, False)
+            self.assertFalse({'--unregister', 'limpar'} & set(comandos))
+            self.assertIsNone(frase)
 
 
 if __name__ == '__main__':

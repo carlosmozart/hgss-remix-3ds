@@ -43,6 +43,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | Festivais | Só visuais, em fins de semana e feriados | parte de `town_life` |
 | Eficácia dos golpes | Como no emerald3ds: mostra se o golpe é eficaz ou não | `type_hint` |
 | Cálculo de dano | Estimativa de cada golpe | `dmg_check` |
+| Chefes mais difíceis | Líderes, Elite Four, Lance, rival e Red com equipes e níveis novos ([CHEFES.md](CHEFES.md)) | `boss_teams` (nova) |
 | Rival e captura | Dados do rival e chance de captura | `catch_overlay` |
 | IVs e EVs no resumo | Valores exatos | `summary_ivs` |
 | Onde encontrar | Locais, horários e chances | `pg_find` |
@@ -348,6 +349,11 @@ Corrigidos em 28/12/2026 e vistos no emulador:
   larga ficavam escuras por 2 quadros depois que o centro clareava. O port segurava o último escurecimento de propósito; agora
   as laterais seguem o centro (`port/ajustes/plataforma/aplicar.py`). Medido no emulador: 6 quadros antes, nenhum depois.
   Confirmado no New 3DS em 28/12/2026.
+- **Silhueta preta na colheita** (visto no New 3DS em 28/12/2026). Ao colher uma Bolota, o personagem ficava preto por um
+  quadro. No DS, a imagem nova chega à memória de vídeo antes de a tela ser montada; o port desenha na hora, e ela chegava
+  um quadro depois. Agora a cópia é feita no momento do pedido (`port/ajustes/9594_remix_imagem_na_hora.py`).
+- **Etiqueta com o nome** de quem fala: menor e com a mesma moldura escolhida para a caixa de diálogo
+  ([`remix_fala.h`](../port/ajustes/plataforma/remix_fala.h)).
 - **Avisos em inglês** que estavam escritos no código: o do PC em qualquer lugar (ajuste `9592`) e mais 44, como o de shiny
   por perto e os itens que o parceiro acha ([`avisos_pt.py`](../port/ajustes/plataforma/avisos_pt.py)).
 

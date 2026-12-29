@@ -7,6 +7,8 @@
 #   montar.sh ferramentas USUARIO       (administrador) compilador de 3DS; so na primeira vez
 #   montar.sh montar                    monta o jogo; ROM e saida vem de ~/hgss-remix/pedido.txt
 #   montar.sh parar                     (administrador) interrompe a montagem
+#   montar.sh sobra                     (administrador) quanto o remix ocupa e o que mais ha no Ubuntu
+#   montar.sh limpar                    (administrador) apaga as pastas hgss-remix
 #
 # Tudo fica em ~/hgss-remix: apagar essa pasta desfaz o que o instalador criou, menos as ferramentas do sistema.
 set -euo pipefail
@@ -93,6 +95,27 @@ parar() {
   done
 }
 
+pastas() { ls -d /root/hgss-remix /home/*/hgss-remix 2>/dev/null || true; }
+
+sobra() {
+  local p
+  p=$(pastas)
+  echo "tamanho=$([ -z "$p" ] && echo 0 || du -scm $p | awk 'END {print $1}')"
+  # Qualquer coisa fora do que o instalador cria: com isso, o Ubuntu nunca e apagado inteiro.
+  echo "alheio=$( { find /root /home/* /srv -mindepth 1 -maxdepth 1 ! -name '.*' ! -name hgss-remix
+                    find /opt -mindepth 1 -maxdepth 1 ! -name devkitpro; } 2>/dev/null | wc -l)"
+}
+
+limpar() {
+  local p
+  for p in $(pastas); do
+    [ ! -L "$p" ] || erro "$p e um atalho, nao uma pasta"
+    rm -rf --one-file-system -- "$p"
+  done
+  [ -z "$(pastas)" ] || erro "sobrou alguma coisa em $(pastas)"
+  echo limpo
+}
+
 # O grupo de processos fica anotado, para o botao Cancelar parar tudo.
 anota() {
   local f=/tmp/hgss-remix.$(id -u).pid
@@ -102,6 +125,6 @@ anota() {
 
 case "${1:-}" in
   base|projeto|ferramentas|montar) anota; passo=$1; shift; "$passo" "$@";;
-  situacao|parar) "$1";;
-  *) sed -n '2,11s/^# \{0,1\}//p' "$0"; exit 1;;
+  situacao|parar|sobra|limpar) "$1";;
+  *) sed -n '2,13s/^# \{0,1\}//p' "$0"; exit 1;;
 esac

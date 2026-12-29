@@ -248,6 +248,52 @@ def desenhar_medidas(sprites: Folha, busca: Folha) -> None:
         busca.gravar(t, px)
 
 
+SELOS = {36: 'NORMAL', 42: 'LUTADOR', 50: 'VOADOR', 46: 'VENENO', 44: 'TERRESTRE', 41: 'PEDRA', 47: 'INSETO', 43: 'FANTASMA', 45: 'AÇO',
+         37: 'FOGO', 39: 'ÁGUA', 38: 'PLANTA', 40: 'ELÉTRICO', 51: 'PSÍQUICO', 49: 'GELO', 52: 'DRAGÃO', 48: 'SOMBRIO'}
+
+
+def selo(ncer: bytes, folha: bytes, texto: str) -> bytes:
+    """Um selo de tipo (48x16) com o nome em português; as cores e a plaquinha são as da ROM."""
+    from imagens_nucleo import Blocos, celula  # imagens_portugues importa este arquivo
+    from imagens_portugues import SEM_ACENTO, engorda, palavra
+    blocos = Blocos(folha)
+    q = celula(ncer, blocos, 0)
+    if (q.w, q.h) != (48, 16):
+        sys.exit('selo de tipo com tamanho inesperado')
+    for y in range(3, 13):  # apaga o inglês com o fundo da própria linha (dois tipos têm duas cores)
+        for x in range(5, 43):
+            q.px[y][x] = q.px[y][2]
+        q.px[y][43] = q.px[y][4]
+    acento = any(c in 'ÁÉÍÓÚÃÇ' for c in texto)
+    lins = (2, 1, 1, 1, 2) if acento else (2, 1, 2, 2, 2)
+    for cols in ((2, 1, 2), (2, 1, 1), (1, 1, 1)):
+        pontos, larg = set(), 0
+        for c in texto:
+            letra, w = palavra(SEM_ACENTO.get(c, c), cols, lins)
+            if c == 'N' and cols[0] == 2:  # o N cheio parecia um M
+                w = 6
+                letra = {(x, y) for y, l in enumerate('##..## ##..## ###.## ###.## ###### ##.### ##.### ##..## ##..##'.split()) for x, p in enumerate(l) if p == '#'}
+            meio = w // 2
+            if c in 'ÁÉÍÓÚ':
+                letra = letra | {(meio, -3), (meio + 1, -3), (meio - 1, -2), (meio, -2)}
+            elif c == 'Ã':
+                letra = letra | {(1, -3), (2, -3), (w - 1, -3), (0, -2), (w - 2, -2), (w - 3, -2)}
+            elif c == 'Ç':
+                letra = letra | {(meio, 7), (meio, 8), (meio - 1, 8)}
+            pontos |= {(larg + x, y) for x, y in letra}
+            larg += w + 1
+        larg -= 1
+        if larg <= 37:
+            break
+    topo = 3 if not acento else 4 if 'Ç' in texto else 5
+    x0 = (48 - larg) // 2
+    for cor, grupo in ((15, engorda(pontos, [(1, 0), (0, 1), (1, 1)])), (14, pontos)):
+        for x, y in grupo:
+            q.px[topo + y][x0 + x] = cor
+    q.salvar()
+    return bytes(blocos.dados)
+
+
 def gerar(rom: bytes) -> bytes:
     original = base.arquivo_da_rom(rom, NARC_POKEDEX)
     crus = base.abrir_narc(original)
@@ -288,6 +334,12 @@ def gerar(rom: bytes) -> bytes:
     for i, x in {**t, **u, 1: g, 4: f, 12: sprites, 58: busca}.items():
         crus[i] = comprimir(bytes(x.dados)) if crus[i][0] == 0x10 else bytes(x.dados)
         if crus[i][0] == 0x10 and expandir(crus[i]) != x.dados:
+            sys.exit('erro ao comprimir')
+    ncer = expandir(crus[33])
+    for i, texto in SELOS.items():
+        novo = selo(ncer, expandir(crus[i]), texto)
+        crus[i] = comprimir(novo)
+        if expandir(crus[i]) != novo:
             sys.exit('erro ao comprimir')
     return base.montar_narc(original, crus)
 

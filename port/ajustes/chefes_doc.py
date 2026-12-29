@@ -72,7 +72,9 @@ out = """# Equipes dos líderes e da Elite Four
   recebe a mesma IA dos outros.
 - Lance fica de 12 a 17 níveis acima da equipe: vai pedir preparo, tipos certos e itens.
 - **Revanches:** as dos líderes ficariam mais fracas que estas, então sobem 10 níveis com a
-  opção ligada. As da Elite Four, do Lance e de Red ficam como estão.
+  opção ligada. As da Elite Four e do Lance ficam como estão.
+- **Rival e Red** entram na mesma opção (28/12/2026). A primeira luta com Silver, no nível 5, e a parceria com ele na Toca
+  dos Dragões ficam como no original. Os dados estão em [`rival_remix.json`](../port/ajustes/rival_remix.json).
 - **Legalidade:** nenhum efeito; não dá para capturar Pokémon de treinadores.
 
 ## Como o nível do jogador foi estimado
@@ -91,4 +93,11 @@ for tit, nomes in BLOCOS:
         nome = o['name'].split('}')[-1]
         out += [f'### {nome}: {t.get("decisao", "a decidir")}', '', NOTA[k], '', f'**Jogador:** nível {nivel[k]}.', '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in o['party']) + '.', '', '| Equipe | Nível | Item | Golpes |', '|---|---|---|---|']
         out += [f"| {n(s)} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} |" for s, lv, it, gs, *_ in t['equipe']] + ['']
+LUTA = dict(azalea='Azalea', ecruteak='Ecruteak', goldenrod='Goldenrod', vitoria='Estrada da Vitória', mtmoon='Mt. Moon', indigo='Planalto Índigo', red='Red')
+out += ['## Rival e Red', '', 'O último Pokémon do Silver depende do seu inicial; as três opções estão no fim de cada tabela.', '']
+for k, t in json.loads((A / 'rival_remix.json').read_text(encoding='utf-8')).items():
+    if k[0] == '_': continue
+    o = orig[t['ids'][0]]['party']
+    out += [f"### {LUTA[k]}: {t['decisao']}", '', t['nota'], '', f"**Jogador:** nível {t['jog'][0]} a {t['jog'][1]}.", '', '**Original:** ' + ', '.join(f"{n(m['species'][8:])} {m['level']}" for m in o) + '.', '', '| Equipe | Nível | Item | Golpes |', '|---|---|---|---|']
+    out += [f"| {n(s)}{' (um dos três)' if x else ''} | {lv} | {itpt.get(IT[it], it) if it else "—"} | {', '.join(map(g, gs))} |" for x, L in ((0, t['comum']), (1, t['inicial'])) for s, lv, it, gs, *_ in L] + ['']
 (R / 'docs/CHEFES.md').write_text('\n'.join(out), encoding='utf-8', newline='\n')

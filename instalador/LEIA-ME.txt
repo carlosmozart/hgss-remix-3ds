@@ -26,3 +26,5 @@ Conte o que estava fazendo e mande /3ds/soulsilver3ds/log.txt e log_crash.txt, d
 Se o problema foi na montagem, mande o arquivo registro.txt desta pasta.
 https://github.com/carlosmozart/hgss-remix-3ds/issues
 Nunca mande a ROM nem os arquivos do jogo.
+
+Para recuperar espaço no PC depois de copiar o jogo, abra o instalador e clique em "Liberar espaço". O jogo e os saves não são apagados.

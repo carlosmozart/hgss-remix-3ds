@@ -18,7 +18,9 @@
   recebe a mesma IA dos outros.
 - Lance fica de 12 a 17 níveis acima da equipe: vai pedir preparo, tipos certos e itens.
 - **Revanches:** as dos líderes ficariam mais fracas que estas, então sobem 10 níveis com a
-  opção ligada. As da Elite Four, do Lance e de Red ficam como estão.
+  opção ligada. As da Elite Four e do Lance ficam como estão.
+- **Rival e Red** entram na mesma opção (28/12/2026). A primeira luta com Silver, no nível 5, e a parceria com ele na Toca
+  dos Dragões ficam como no original. Os dados estão em [`rival_remix.json`](../port/ajustes/rival_remix.json).
 - **Legalidade:** nenhum efeito; não dá para capturar Pokémon de treinadores.
 
 ## Como o nível do jogador foi estimado
@@ -379,3 +381,132 @@ Seis Pokémon de tipos variados, todos no ataque. É o mais forte de Kanto, ante
 | Gyarados | 67 | Sobras | Dança Dragão, Cachoeira, Presa de Gelo, Terremoto |
 | Machamp | 68 | Fruta Lum | Soco Dinâmico, Gume Pedra, Soco Projétil, Soco de Gelo |
 | Pidgeot | 70 | Orbe da Vida | Retorno, Poleiro, Onda Calor, Giro em U |
+
+## Rival e Red
+
+O último Pokémon do Silver depende do seu inicial; as três opções estão no fim de cada tabela.
+
+### Azalea: aprovada em 28/12/2026
+
+Depois do Bugsy e antes da floresta. Mesmos três Pokémon, com golpes melhores e um item no inicial.
+
+**Jogador:** nível 15 a 17.
+
+**Original:** Gastly 14, Zubat 16, Bayleef 18.
+
+| Equipe | Nível | Item | Golpes |
+|---|---|---|---|
+| Gastly | 18 | — | Hipnose, Sombra Not., Lambida, Olhar Malvado |
+| Zubat | 18 | — | Ataq. de Asa, Mordida, Supersônico, Suga-vidas |
+| Bayleef (um dos três) | 20 | Fruta Oran | Folha Navalha, Pó Venenoso, Síntese, Refletir |
+| Quilava (um dos três) | 20 | Fruta Oran | Roda de Fogo, Ataq. Rápido, Cort. Fumaça, Encarar |
+| Croconaw (um dos três) | 20 | Fruta Oran | Rev. d’Água, Mordida, Ira, Face Assust. |
+
+### Ecruteak: aprovada em 28/12/2026
+
+Logo antes do Morty. Gastly e Zubat já evoluíram, como o nível deles permite.
+
+**Jogador:** nível 21 a 24.
+
+**Original:** Gastly 20, Magnemite 18, Zubat 20, Bayleef 22.
+
+| Equipe | Nível | Item | Golpes |
+|---|---|---|---|
+| Haunter | 25 | — | Soco Sombrio, Hipnose, Sombra Not., Raio Confus. |
+| Magnemite | 25 | — | Faísca, Onda Trovão, Expl. Sônica, Supersônico |
+| Golbat | 25 | — | Ataq. de Asa, Mordida, Raio Confus., Suga-vidas |
+| Bayleef (um dos três) | 27 | Fruta Sitrus | Folha Mágica, Pó Venenoso, Síntese, Refletir |
+| Quilava (um dos três) | 27 | Fruta Sitrus | Roda de Fogo, Ataq. Rápido, Cort. Fumaça, Espiral Def. |
+| Croconaw (um dos três) | 27 | Fruta Sitrus | Pulso d’Água, Mordida, Presa de Gelo, Face Assust. |
+
+### Goldenrod: aprovada em 28/12/2026
+
+Durante a invasão da Equipe Rocket. O Golbat já virou Crobat. No original o Quilava ainda não tinha evoluído nesta luta; aqui os três iniciais estão na forma final.
+
+**Jogador:** nível 33 a 37.
+
+**Original:** Golbat 32, Magnemite 30, Haunter 32, Sneasel 34, Meganium 34.
+
+| Equipe | Nível | Item | Golpes |
+|---|---|---|---|
+| Crobat | 37 | — | Ataq. de Asa, Presa Venen., Mordida, Raio Confus. |
+| Magneton | 38 | Ímã | Descarga, Bomba Ímã, Onda Trovão, Supersônico |
+| Haunter | 38 | — | Bola Sombria, Bomba Lodo, Hipnose, Raio Confus. |
+| Sneasel | 38 | — | Soco de Gelo, Atq. Dissim., Quebra-telha, Ataq. Rápido |
+| Meganium (um dos três) | 40 | Fruta Sitrus | Gigadreno, Panc. Corpo, Refletir, Síntese |
+| Typhlosion (um dos três) | 40 | Fruta Sitrus | Chuva Lava, Ataque Veloz, Quebra-telha, Ataq. Rápido |
+| Feraligatr (um dos três) | 40 | Fruta Sitrus | Cachoeira, Presa de Gelo, Mastigada, Face Assust. |
+
+### Estrada da Vitória: aprovada em 28/12/2026
+
+O último teste antes da Elite Four. Haunter e Kadabra já são Gengar e Alakazam, e a equipe chega a seis.
+
+**Jogador:** nível 39 a 44.
+
+**Original:** Sneasel 36, Golbat 38, Magneton 37, Haunter 37, Kadabra 37, Meganium 40.
+
+| Equipe | Nível | Item | Golpes |
+|---|---|---|---|
+| Sneasel | 45 | Cinta de Foco | Dança Espada, Soco de Gelo, Atq. Dissim., Quebra-telha |
+| Crobat | 45 | — | Cort. de Ar, Presa Venen., Giro em U, Raio Confus. |
+| Magneton | 45 | Ímã | Relâmpago, Canhão Flash, Onda Trovão, Triataque |
+| Gengar | 45 | — | Bola Sombria, Bomba Lodo, Hipnose, Raio Confus. |
+| Alakazam | 45 | — | Psíquico, Bola Sombria, Recuperação, Refletir |
+| Meganium (um dos três) | 47 | Sobras | Gigadreno, Panc. Corpo, Refletir, Síntese |
+| Typhlosion (um dos três) | 47 | Fruta Sitrus | Lança-chamas, Soco Trovão, Expl. Focal., Ataque Veloz |
+| Feraligatr (um dos três) | 47 | Fruta Sitrus | Cachoeira, Soco de Gelo, Mastigada, Dança Dragão |
+
+### Mt. Moon: aprovada em 28/12/2026
+
+Já em Kanto, entre a Misty e o Brock. A mesma equipe da Estrada da Vitória, toda evoluída, com golpes e itens mais fortes.
+
+**Jogador:** nível 50 a 58.
+
+**Original:** Sneasel 46, Golbat 47, Magneton 46, Gengar 48, Alakazam 48, Meganium 50.
+
+| Equipe | Nível | Item | Golpes |
+|---|---|---|---|
+| Sneasel | 59 | Cinta de Foco | Dança Espada, Soco de Gelo, Atq. Dissim., Caco de Gelo |
+| Crobat | 60 | Bico Afiado | Páss. Bravo, Corte-veneno, Giro em U, Raio Confus. |
+| Magneton | 59 | Ímã | Relâmpago, Canhão Flash, Onda Trovão, Triataque |
+| Gengar | 61 | Orbe da Vida | Bola Sombria, Bomba Lodo, Relâmpago, Hipnose |
+| Alakazam | 61 | — | Psíquico, Expl. Focal., Bola Sombria, Recuperação |
+| Meganium (um dos três) | 62 | Sobras | Gigadreno, Terremoto, Sanguessuga, Síntese |
+| Typhlosion (um dos três) | 62 | Carvão | Lança-chamas, Soco Trovão, Expl. Focal., Ataq. Rápido |
+| Feraligatr (um dos três) | 62 | Água Mística | Cachoeira, Soco de Gelo, Mastigada, Dança Dragão |
+
+### Planalto Índigo: aprovada em 28/12/2026
+
+A revanche que se repete. Todos os que evoluíram antes continuam evoluídos, com golpes e itens de fim de jogo. Fica logo acima do Blue.
+
+**Jogador:** nível 57 a 65.
+
+**Original:** Sneasel 55, Crobat 58, Magneton 55, Gengar 56, Alakazam 56, Meganium 60.
+
+| Equipe | Nível | Item | Golpes |
+|---|---|---|---|
+| Sneasel | 69 | Cinta de Foco | Dança Espada, Soco de Gelo, Atq. Dissim., Caco de Gelo |
+| Crobat | 71 | Bico Afiado | Páss. Bravo, Corte-veneno, Giro em U, Hipnose |
+| Magneton | 69 | Ímã | Relâmpago, Canhão Flash, Onda Trovão, Triataque |
+| Gengar | 71 | Orbe da Vida | Bola Sombria, Bomba Lodo, Expl. Focal., Hipnose |
+| Alakazam | 71 | Óculos Sábios | Psíquico, Expl. Focal., Bola Energia, Recuperação |
+| Meganium (um dos três) | 72 | Sobras | Gigadreno, Terremoto, Sanguessuga, Síntese |
+| Typhlosion (um dos três) | 72 | Carvão | Erupção, Lança-chamas, Soco Trovão, Expl. Focal. |
+| Feraligatr (um dos três) | 72 | Orbe da Vida | Cachoeira, Soco de Gelo, Mastigada, Dança Dragão |
+
+### Red: com o Espeon pedido em 28/12/2026
+
+O Espeon volta ao lugar do Lapras, como em Gold e Silver. Todos têm itens. Saem os golpes que deixam o Pokémon um turno parado, como Planta Mortal e Canhão de Água, e entram cobertura e preparação.
+
+**Jogador:** nível 61 a 72.
+
+**Original:** Pikachu 88, Lapras 80, Snorlax 82, Venusaur 84, Charizard 84, Blastoise 84.
+
+| Equipe | Nível | Item | Golpes |
+|---|---|---|---|
+| Pikachu | 90 | Esfera de Luz | Fingimento, Inv. Trovão, Nó de Grama, Quebra-telha |
+| Espeon | 84 | Sobras | Mente Calma, Psíquico, Bola Sombria, Nó de Grama |
+| Snorlax | 85 | Fruta Chople | Maldição, Panc. Corpo, Terremoto, Mastigada |
+| Venusaur | 86 | Orbe da Vida | Pó do Sono, Temp. Folhas, Bomba Lodo, Terremoto |
+| Charizard | 86 | Fruta Charti | Dança Dragão, Blitz Labar., Terremoto, Soco Trovão |
+| Blastoise | 86 | Cinto Perito | Jato d’Água, Nevasca, Expl. Focal., Canhão Flash |

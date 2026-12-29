@@ -13,8 +13,12 @@ h = (C / 'game-include/trainer_data.h').read_text()
 tipos = h[h.index('typedef struct TrainerMonSpecies {'):h.index('typedef struct BattleSetup')]
 tr = json.loads((R / 'files/poketool/trainer/trainers.json').read_text(encoding='utf-8'))['trainers']
 eq = {k: v for k, v in json.loads((R / 'port/ajustes/chefes_remix.json').read_text(encoding='utf-8')).items() if k[0] != '_'}
+for k, v in json.loads((R / 'port/ajustes/rival_remix.json').read_text(encoding='utf-8')).items():
+    if k[0] != '_':
+        for i, id_ in enumerate(v['ids']): eq[f'{k}{i}'] = {'id': id_, 'iv': v['iv'], 'equipe': v['comum'] + v['inicial'][i:i + 1]}
+assert len({v['id'] for v in eq.values()}) == len(eq)
 rev = range(712, 728)
-ids = [v['id'] for v in eq.values()] + [*rev, 701, 1]
+ids = [v['id'] for v in eq.values()] + [*rev, 701, 2, 265, 735]  # a 1a luta e a parceria com Silver nao mudam
 assert all(tr[i]['type'] == 'TRTYPE_MON_ITEM_MOVES' and len(tr[i]['party']) == 6 for i in rev)
 
 
