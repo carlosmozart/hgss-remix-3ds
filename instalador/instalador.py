@@ -551,10 +551,12 @@ def janela():
         threading.Thread(target=trabalha, daemon=True).start()
 
     def cancela():
-        if atual['m'] and messagebox.askyesno('Cancelar', 'Parar a montagem?'):
+        m = atual['m']
+        # A montagem pode terminar enquanto a pergunta esta aberta.
+        if m and messagebox.askyesno('Cancelar', 'Parar a montagem?') and atual['m'] is m:
             b_cancelar.config(state='disabled')
             fase.config(text='Parando...')
-            threading.Thread(target=atual['m'].cancela, daemon=True).start()
+            threading.Thread(target=m.cancela, daemon=True).start()
 
     def copia():
         m = atual.get('ultima')
@@ -564,10 +566,13 @@ def janela():
         t.after(1800, lambda: b_copiar.config(text='Copiar registro'))
 
     def fecha():
+        m = atual['m']
+        if m and not messagebox.askyesno('Fechar', 'A montagem está em andamento. Parar e fechar?'):
+            return
         if atual['m'] is None:
             t.destroy()
-        elif messagebox.askyesno('Fechar', 'A montagem está em andamento. Parar e fechar?'):
-            threading.Thread(target=lambda: (atual['m'].cancela(), fila.put(('sai',))), daemon=True).start()
+        else:
+            threading.Thread(target=lambda: (m.cancela(), fila.put(('sai',))), daemon=True).start()
 
     b_montar = botao(acoes, 'Montar o jogo', monta, True)
     b_cancelar = botao(acoes, 'Cancelar', cancela)
