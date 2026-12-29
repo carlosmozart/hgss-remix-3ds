@@ -26,7 +26,7 @@ aplicar('src/battle/battle_command.c', '#include "unk_0208805C.h"\n',
         'extern u32 RemixExp(Pokemon *mon, u32 exp);\n'
         'extern int RemixCompartExp(Party *equipe, enum HeapID heapID);\n'
         'extern BOOL RemixRecebeExp(Pokemon *mon);\n'
-        'extern void RemixAvisoPegar(Pokemon *mon, enum HeapID heapID);\n'
+        'extern void RemixAvisoPegar(Pokemon *mon, int lugar);\n'
         'static BOOL sRemixExpCaptura; // EXP por captura em andamento\n'
         'static BOOL sRemixCapturaFeita;\n'
         'static int sRemixModoExp;\n', [
@@ -112,9 +112,14 @@ static void Task_GetPokemon(SysTask *task, void *inData) {
     ('            data->state = STATE_GET_POKEMON_CHECK_MON_DATA;\n            UnkBallData_SetBallAnimation(',
      '            if (RemixExpPorCaptura(data, battlerId)) break;\n            data->state = STATE_GET_POKEMON_CHECK_MON_DATA;\n            UnkBallData_SetBallAnimation('),
     # Aviso da Habilidade Pegar
-    ('                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable1[lvl + j]);\n', '                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable1[lvl + j]);\n                    RemixAvisoPegar(mon, HEAP_ID_BATTLE);\n'),
-    ('                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable2[lvl + (99 - rnd)]);\n', '                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable2[lvl + (99 - rnd)]);\n                    RemixAvisoPegar(mon, HEAP_ID_BATTLE);\n'),
-    ('                SetMonData(mon, MON_DATA_HELD_ITEM, &j);\n', '                SetMonData(mon, MON_DATA_HELD_ITEM, &j);\n                RemixAvisoPegar(mon, HEAP_ID_BATTLE);\n'),
+    ('                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable1[lvl + j]);\n', '                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable1[lvl + j]);\n                    RemixAvisoPegar(mon, i);\n'),
+    ('                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable2[lvl + (99 - rnd)]);\n', '                    SetMonData(mon, MON_DATA_HELD_ITEM, &sPickupTable2[lvl + (99 - rnd)]);\n                    RemixAvisoPegar(mon, i);\n'),
+    ('                SetMonData(mon, MON_DATA_HELD_ITEM, &j);\n', '                SetMonData(mon, MON_DATA_HELD_ITEM, &j);\n                RemixAvisoPegar(mon, i);\n'),
+])
+
+# O aviso aparece de volta ao mapa
+aplicar('src/field_system.c', '#include "field_system.h"\n', 'extern void RemixPegarPasso(FieldSystem *fs);\n', [
+    ('        SS3DS_LvStep(fieldSystem); /* SS3DS 0207 */\n', '        SS3DS_LvStep(fieldSystem); /* SS3DS 0207 */\n        RemixPegarPasso(fieldSystem);\n'),
 ])
 
 # Limite de nivel tambem para o Doce Raro
@@ -165,3 +170,13 @@ aplicar('src/battle/battle_controller_player.c', '#include "unk_02035900.h"\n', 
     ('(int)GetMoveAttr(dmv, MOVEATTR_TYPE)', 'RemixGolpeMon(dmy, dmv, MOVEATTR_TYPE)'),
     ('(int)GetMoveAttr(dmv, MOVEATTR_POWER)', 'RemixGolpeMon(dmy, dmv, MOVEATTR_POWER)'),
 ])
+
+# Arvore preparada na beta 0.0.2: o aviso de Pegar recebia outra coisa no lugar da posicao do Pokemon na equipe.
+p = 'src/battle/battle_command.c'
+s = open(p).read()
+n = s.replace('RemixAvisoPegar(Pokemon *mon, enum HeapID heapID);', 'RemixAvisoPegar(Pokemon *mon, int lugar);').replace('RemixAvisoPegar(mon, HEAP_ID_BATTLE);', 'RemixAvisoPegar(mon, i);')
+if n != s:
+    open(p, 'w').write(n)
+    print('9561: aviso de Pegar atualizado')
+if n.count('RemixAvisoPegar(mon, i);') != 3:
+    sys.exit('9561: aviso de Pegar: esperava 3 chamadas')

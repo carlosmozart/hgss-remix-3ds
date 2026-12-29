@@ -48,7 +48,7 @@ static void Apelido(BoxPokemon *mon, char *out) {
 }
 
 // O unico da equipe que sabe um golpe de MO nao sai: sem ele, daria para ficar preso (numa ilha, por exemplo).
-static BOOL UnicoComMO(Party *equipe, int quem) {
+BOOL RemixUnicoComMO(Party *equipe, int quem) {
     for (int g = 0; g < MAX_MON_MOVES; g++) {
         u16 golpe = GetMonData(Party_GetMonByIndex(equipe, quem), MON_DATA_MOVE1 + g, NULL);
         BOOL outro = FALSE;
@@ -70,7 +70,7 @@ static void Troca(FieldSystem *fs, int quem) {
     char aviso[80], nome[24];
     int n = 0;
     if (quem >= Party_GetCount(equipe)) return;
-    if (UnicoComMO(equipe, quem)) {
+    if (RemixUnicoComMO(equipe, quem)) {
         P3DS_Toast("S\363 ele sabe esse golpe de MO: ningu\351m saiu");
         return;
     }

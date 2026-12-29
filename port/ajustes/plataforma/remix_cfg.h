@@ -33,12 +33,17 @@ static const RemixCfgRow kRemixStart[] = {
     { "exp_mult", 0 }, { "exp_share6", 0 }, { "exp_share_start", 0 }, { "egg_one_cycle", 0 }, { "catch_exp", 0 }, { "level_cap", 0 }, { "hp_type", 0 }, { "pickup_note", 0 },
     { "no_field_poison", 0 }, { "no_idle_calls", 0 }, { "release_item", 0 },
     { "relearn", 0 }, { "party_rename", 0 }, { "swap_items", 0 }, { "battle_field", 0 },
-    { "bag_sort", 0 }, { "more_reg", 0 }, { "daycare_pc", 0 }, { "berry_time", 0 }, { "daily_leaders", 0 }, { "dex_items", 0 }, { "dex_bonus", 0 }, { "shiny_icon", 0 }, { "catch_swap", 0 }, { "speaker_name", 0 }, { "repel_steps", 0 },
+    { "bag_sort", 0 }, { "more_reg", 0 }, { "daycare_pc", 0 }, { "berry_time", 0 }, { "daily_leaders", 0 }, { "event_mons", 0 }, { "dex_items", 0 }, { "dex_bonus", 0 }, { "shiny_icon", 0 }, { "catch_swap", 0 }, { "speaker_name", 0 }, { "repel_steps", 0 },
     /* imagem e medicao */
     { "weather_fx", 0 }, { "long_showers", 0 }, { "fps_counter", 0 },
 };
 
+/* No 3DS comum: sem terceiro nucleo, sem 60 quadros. */
+extern int P3DS_Comum;
+static const char *const kRemixComum0[] = { "g3_thread", "fps60", "fps60_battle", "speedcheck" };
+
 static int RemixCfgFixed(const char *key, int *v) {
+    if (P3DS_Comum) for (unsigned i = 0; i < sizeof kRemixComum0 / sizeof kRemixComum0[0]; i++) if (!strcmp(key, kRemixComum0[i])) { *v = 0; return 1; }
     if (!strncmp(key, "cheat_", 6)) { *v = 0; return 1; }
     for (unsigned i = 0; i < sizeof kRemixFixed / sizeof kRemixFixed[0]; i++) if (!strcmp(key, kRemixFixed[i].key)) { *v = kRemixFixed[i].v; return 1; }
     return 0; }

@@ -18,7 +18,7 @@ NOVAS = [
     ('kRxCatchExp', 'CATCH EXP', 'catch_exp', SN, 'EXP por captura', 'Capturar um Pokémon também dá experiência.'),
     ('kRxLevelCap', 'LEVEL CAP', 'level_cap', SN, 'Limite de nível', 'Ninguém passa do nível do próximo líder. Vale para a EXP das batalhas e o Doce Raro.'),
     ('kRxHpType', 'HIDDEN POWER', 'hp_type', SN, 'Tipo do Poder Oculto', 'Mostra o tipo e o poder verdadeiros do Poder Oculto no resumo e na batalha.'),
-    ('kRxPickup', 'PICKUP NOTE', 'pickup_note', SN, 'Aviso da Hab. Pegar', 'Depois da batalha, avisa quem pegou um item com Pegar ou Coleta de Mel.'),
+    ('kRxPickup', 'PICKUP NOTE', 'pickup_note', SN, 'Aviso da Hab. Pegar', 'De volta ao mapa, mostra quem achou um item com a Habilidade Pegar ou Coleta de Mel, e qual.'),
     ('kRxPoison', 'NO FIELD POISON', 'no_field_poison', SN, 'Sem veneno no mapa', 'Pokémon envenenados não perdem PS enquanto você anda.'),
     ('kRxCalls', 'NO IDLE CALLS', 'no_idle_calls', SN, 'Sem ligações de conversa', 'Ninguém liga só para conversar. As ligações da história continuam, e você ainda pode ligar para os outros.'),
     ('kRxRelease', 'KEEP ITEM', 'release_item', SN, 'Guardar item ao soltar', 'Ao soltar um Pokémon no PC, o item que ele segura volta para a Bolsa.'),
@@ -35,6 +35,7 @@ NOVAS = [
     ('kRxDaycare', 'DAY CARE TO PC', 'daycare_pc', SN, 'Da Creche para o PC', 'Com seis na equipe, o Ovo ou o Pokémon que sai da Creche vai para uma Caixa.'),
     ('kRxBerry', 'BERRY TIMER', 'berry_time', SN, 'Tempo das Frutas', 'Nos vasos de Frutas, mostra o que está plantado e quanto falta para colher.'),
     ('kRxLeaders', 'DAILY LEADERS', 'daily_leaders', SN, 'Revanche diária', 'Com as 16 insígnias, os líderes aceitam a revanche em qualquer dia e hora, uma vez por dia. Ligue para eles.'),
+    ('kRxEvents', 'EVENT POKEMON', 'event_mons', SN, 'Pokémon de evento', 'Depois da Liga, missões por Johto e Kanto dão Pokémon de distribuição. O entregador de verde das lojas dá as pistas.'),
     ('kRxDexItems', 'DEX ITEMS', 'dex_items', SN, 'Itens na Pokédex', 'A página de uma espécie capturada diz que itens os selvagens trazem.'),
     ('kRxDexBonus', 'DEX BONUS', 'dex_bonus', SN, 'Bônus da Pokédex', 'Com a Pokédex Nacional completa: mais Ovos na Creche e o triplo da chance de shiny.'),
     ('kRxStar', 'SHINY STAR', 'shiny_icon', SN, 'Estrela nos shiny', 'O ícone de um shiny ganha uma estrela na equipe, no PC e na batalha.'),
@@ -130,7 +131,7 @@ GRUPOS = {
         ('Equipe', ['kRxHeal', 'kRxRelearn', 'kRxRename', 'kRxSwap', 'kRxRelease', 'kRxHpType', 'kRxStar']),
         ('Batalha', ['kRxBall', 'kRxField', 'kRxCatch', 'kRxPickup', 'kRxLeaders']),
         ('Bolsa', ['kRxReg', 'kRxSort', 'kRxMany', 'kRxRepel']),
-        ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry']),
+        ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry', 'kRxEvents']),
         ('Ovos e Dex', ['kRxEgg', 'kRxDaycare', 'kRxDexItems', 'kRxDexBonus'])],
 }
 for _aba, _grupos in GRUPOS.items():

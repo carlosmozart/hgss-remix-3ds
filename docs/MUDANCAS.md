@@ -16,7 +16,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 |---|---|---|
 | Evolução por troca | Kadabra, Machoke, Graveler e Haunter evoluem no nível 36; as que pedem item evoluem usando o item da bolsa. **A evolução por troca de verdade continua valendo** | embutida |
 | Aviso de Repelente | Pergunta se quer usar outro | `repel_prompt` |
-| Versão na tela de título | “HGSS Remix v25” no canto da tela de cima, também no menu HOME e no menu L + R + Y | sempre ligado |
+| Versão na tela de título | “HGSS Remix v26” no canto da tela de cima, também no menu HOME e no menu L + R + Y | sempre ligado |
 | Logo na tela de título | Logo do remix no lugar do original, e “Remix por CARLOS MOZART” embaixo de “Developed by GAME FREAK” | sempre ligado |
 | Cartão de Treinador ao continuar | Personagem, insígnias, nome, dinheiro, Pokédex, lugar do save e tempo na tela de cima do menu inicial, que ficava preta. Ocupa a tela larga | sempre ligado |
 | Tela larga | Menus e batalhas ocupam a tela de cima | `wide_layouts` e afins |
@@ -101,19 +101,37 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 
 ### Pokémon de evento no pós-jogo
 
-Um NPC os entrega depois da Liga, cada um com uma condição ou missão curta.
+Aprovados em 29/12/2026 e programados na versão 26, na opção **Pokémon de evento**
+(`event_mons`, desligada no início). Só depois da Liga. O entregador de verde das lojas dá
+uma pista por conversa.
 
-- [ ] Escolher as espécies e a condição de cada uma.
-- [ ] Marcá-los como "encontro especial": é o que o jogo original exige para abrir
-      as cenas de Celebi, Arceus e Pichu. Conferido no código, falta testar.
-- [ ] Nível, golpes e local de encontro possíveis no HGSS, e o jogador como
-      treinador original.
-- [ ] Manter também o Mystery Gift do jogo, que recebe os cartões por servidores
-      da comunidade.
+| Pokémon | Onde | Missão |
+|---|---|---|
+| Celebi | Santuário da Floresta Ilex | De manhã, com o primeiro da equipe na amizade máxima |
+| Arceus | Ruínas de Alph | As 26 letras do Unown e a vitória sobre o Red |
+| Pichu shiny | Laboratório do Elm | Um Pichu nascido de Ovo na equipe |
+| Pedra Enigma | Entregador das lojas | Latios (ou Latias) capturado; a pedra abre a Latias em Pewter |
+| Mew | Ilha Cinnabar | Mewtwo na equipe |
+| Jirachi | Praça do Monte da Lua | Três noites diferentes |
+| Deoxys | Meteoritos da Rota 3 | Uma Pedra da Lua na Bolsa (não é gasta) |
+| Shaymin | Floricultura de Goldenrod | Cinco Frutas Lum |
+| Darkrai | Lavender | De noite, com quem saiba Hipnose |
+| Ovo de Manaphy | Porto de Olivine | Lapras na equipe |
+| Raikou, Entei e Suicune shiny | Torre Queimada | Os três do jogo capturados |
+| Pikachu do Ash | Laboratório do Oak | 16 insígnias e um Pikachu na equipe |
+| Heatran | Ilha Cinnabar | Magmar na equipe |
+| Regirock, Regice e Registeel | Túnel de Pedra, Trilha de Gelo e Usina de Força | Vencer o dono; depois ele troca o Regi por qualquer Pokémon |
+| Regigigas | Caverna Penhasco | Os três Regis na equipe |
 
-**Limite: Pokémon Bank.** Não dá para garantir que ele aceite os entregues pelo
-NPC. O Bank confere os dados com as distribuições reais, e estes são do remix. Eles
-são legítimos dentro do jogo e em trocas entre remixes.
+- Os presentes são **cópias fiéis de distribuições oficiais**: dono, número, golpes, item e fita.
+  Com o jogador como dono, o PKHeX os acusa. O Ovo de Manaphy e a Latias ficam no nome do jogador.
+- Os Regis são os do Platinum, no nível 30, com o dono do personagem que troca. A troca não aceita
+  Ovo, o único apto a lutar nem o único que sabe um golpe de MO.
+- Os donos dos Regis têm cinco Pokémon cada, dois níveis acima do mais forte da equipe (de 50 a 90).
+- O progresso fica em marcas do save que o jogo original não usa.
+- O Mystery Gift do jogo continua igual.
+
+**Limite: Pokémon Bank.** Não dá para garantir que ele aceite os entregues pelo remix.
 
 ## Sem decisão
 
@@ -265,7 +283,7 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Limite de nível | `level_cap` | Desligado | Até a próxima insígnia |
 | EXP por captura | `catch_exp` | Desligado | Automático |
 | Sem veneno no mapa | `no_field_poison` | Desligado | Automático |
-| Aviso da Habilidade Pegar | `pickup_note` | Desligado | Aviso depois da batalha |
+| Aviso da Habilidade Pegar | `pickup_note` | Desligado | De volta ao mapa, uma etiqueta no alto diz quem achou o quê, um de cada vez, como no emerald3ds. Vale também para Coleta de Mel |
 | Guardar item ao soltar | `release_item` | Desligado | Ao soltar no PC |
 | Tipo do Poder Oculto | `hp_type` | Desligado | No resumo e na batalha |
 | Sem ligações de conversa | `no_idle_calls` | Desligado | As da história continuam |
@@ -282,6 +300,7 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Da Creche para o PC | `daycare_pc` | Desligado | Com seis na equipe |
 | Tempo das Frutas | `berry_time` | Desligado | Aviso no aparelho dos vasos |
 | Revanche diária | `daily_leaders` | Desligado | Ligar para o líder, com as 16 insígnias; uma vez por dia cada |
+| Pokémon de evento | `event_mons` | Desligado | Missões depois da Liga; o entregador das lojas dá as pistas |
 | Itens na Pokédex | `dex_items` | Desligado | Aviso ao abrir DETALHES de uma espécie capturada |
 | Bônus da Pokédex | `dex_bonus` | Desligado | Com a Nacional completa: Ovos como no Oval Charm e o triplo da chance de shiny |
 | Estrela nos shiny | `shiny_icon` | Desligado | Equipe, PC e batalha |
@@ -294,7 +313,6 @@ Cuidados tomados:
 - **Trocar na captura** não deixa sair o único que sabe um golpe de MO, para ninguém ficar preso.
 - Pokémon que vai para o PC com Carta devolve a Carta em branco à Bolsa, porque as Caixas não guardam Cartas.
 - **Bônus da Pokédex** sorteia outro PID inteiro, com a natureza da Everstone respeitada: os shiny continuam legais.
-- Ficam de fora os Pokémon de evento, que esperam a escolha das espécies.
 
 Vistas no emulador em 28/12/2026, menos três: bônus da Pokédex, sem ligações de conversa e aviso da
 Habilidade Pegar. Nenhuma foi testada ainda no New 3DS.

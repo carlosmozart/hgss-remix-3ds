@@ -507,7 +507,7 @@ A lista, com o efeito e a chave de cada função, está em
 ### Novas, do remix
 
 - [x] Exp. Share da Geração 6, depois de obter o item. Falta testar no console.
-- [ ] Pokémon de evento entregues por um NPC depois da Liga.
+- [x] Pokémon de evento por missões depois da Liga, e os Regis por batalha e troca. Falta testar no console.
 - [x] RELEMBRAR no menu do Pokémon, como no emerald3ds. Falta testar no console.
 - [x] As 14 funções aprovadas do emerald3ds, em
       [MUDANCAS.md](MUDANCAS.md#vindas-do-emerald3ds). Falta testar no console.

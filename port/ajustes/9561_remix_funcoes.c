@@ -6,6 +6,9 @@
 #include "constants/moves.h"
 
 #include "bag.h"
+#include "field_system.h"
+#include "field/draw_map_name.h"
+#include "screen_fade.h"
 #include "item.h"
 #include "move.h"
 #include "party.h"
@@ -22,6 +25,7 @@
 
 extern int P3DS_CfgInt(const char *key, int def);
 extern void P3DS_Toast(const char *text);
+extern void PSPNativeMemLog(const char *fmt, ...);
 int RemixNumero(char *out, int v);
 
 // Texto do jogo -> Latin-1, para os avisos do port.
@@ -55,17 +59,57 @@ int RemixNomeItem(u16 item, char *out, int max, enum HeapID heapID) {
     return n;
 }
 
-// "PIDGEY pegou Ultra Bola" (Habilidades Pegar e Coleta de Mel, depois da batalha).
-void RemixAvisoPegar(Pokemon *mon, enum HeapID heapID) {
-    if (!P3DS_CfgInt("pickup_note", 0)) return;
-    u16 apelido[12];
-    char t[80];
-    GetMonData(mon, MON_DATA_NICKNAME, apelido);
-    apelido[11] = 0xFFFF;
-    int n = RemixTexto(apelido, t, sizeof(t));
-    n = Junta(t, n, sizeof(t), " pegou ");
-    RemixNomeItem(GetMonData(mon, MON_DATA_HELD_ITEM, NULL), t + n, sizeof(t) - n, heapID);
-    P3DS_Toast(t);
+// Aviso da Habilidade Pegar (e Coleta de Mel), como no emerald3ds: de volta ao mapa, uma etiqueta no alto a esquerda diz
+// "ZIGZAGOON achou Pocao!", um Pokemon de cada vez. Nao espera botao. Com conversa, menu, transicao ou a placa do lugar na
+// tela ela sai, e depois volta inteira. A plataforma desenha P3DS_PegarTexto.
+#define PEGAR_ESPERA 8 // quadros de mapa livre antes de aparecer (30 por segundo)
+#define PEGAR_TEMPO  90
+
+extern volatile char P3DS_PegarTexto[64];
+static u16 sAchou[PARTY_SIZE]; // o que cada um achou e ainda falta contar
+static u8 sPegarTempo;
+
+void RemixAvisoPegar(Pokemon *mon, int lugar) {
+    if (lugar >= 0 && lugar < PARTY_SIZE && P3DS_CfgInt("pickup_note", 0)) sAchou[lugar] = GetMonData(mon, MON_DATA_HELD_ITEM, NULL);
+}
+
+static BOOL MapaLivre(FieldSystem *fs) {
+    return FieldSystem_IsPlayerMovementAllowed(fs) && IsPaletteFadeFinished()
+        && !(fs->unk4 && fs->unk4->drawMapNameInfo && fs->unk4->drawMapNameInfo->onScreen);
+}
+
+// Todo quadro no mapa (field_system.c).
+void RemixPegarPasso(FieldSystem *fs) {
+    int i = PARTY_SIZE;
+    Party *equipe = SaveArray_Party_Get(fs->saveData);
+    // Na batalha esta funcao tambem roda, e a equipe do save ainda e a de antes dela: so olha os itens com o mapa livre.
+    if (MapaLivre(fs)) for (i = 0; i < PARTY_SIZE; i++) {
+        // Entregue ou trocado depois da batalha: ja nao e novidade.
+        if (sAchou[i] && (i >= Party_GetCount(equipe) || GetMonData(Party_GetMonByIndex(equipe, i), MON_DATA_HELD_ITEM, NULL) != sAchou[i])) sAchou[i] = 0;
+        if (sAchou[i]) break;
+    }
+    if (i == PARTY_SIZE) {
+        P3DS_PegarTexto[0] = 0;
+        sPegarTempo = 0;
+        return;
+    }
+    if (++sPegarTempo < PEGAR_ESPERA) return;
+    if (sPegarTempo >= PEGAR_ESPERA + PEGAR_TEMPO) {
+        P3DS_PegarTexto[0] = 0;
+        sPegarTempo = 0;
+        sAchou[i] = 0;
+    } else if (!P3DS_PegarTexto[0]) {
+        u16 apelido[12];
+        char t[64];
+        GetMonData(Party_GetMonByIndex(equipe, i), MON_DATA_NICKNAME, apelido);
+        apelido[11] = 0xFFFF;
+        int n = RemixTexto(apelido, t, sizeof(t));
+        n = Junta(t, n, sizeof(t), " achou ");
+        n += RemixNomeItem(sAchou[i], t + n, sizeof(t) - n - 1, HEAP_ID_DEFAULT);
+        n = Junta(t, n, sizeof(t), "!");
+        for (; n >= 0; n--) P3DS_PegarTexto[n] = t[n]; // a primeira letra por ultimo: ela liga o desenho
+        PSPNativeMemLog("[PEGAR] %s", t);
+    }
 }
 
 // Soltar no PC (ov14_021EC150): guarda antes o item na Bolsa. r0 = tela do PC: +4 Caixas, +8 equipe; posicao 30 em diante = equipe.

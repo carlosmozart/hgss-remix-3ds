@@ -18,6 +18,7 @@ rel = 'soulsilver3ds/platform/'
 textos = {}
 sys.path.insert(0, str(aqui))
 import avisos_pt  # noqa: E402
+import comum_3ds  # noqa: E402
 import menu_pt  # noqa: E402
 import painel_pt  # noqa: E402
 
@@ -65,11 +66,11 @@ void *__wrap_G2_GetBG2CharPtr(void)
 extern int GX_GetBankForBGExtPltt(void);
 ''')
 # banner parado do menu HOME: o nosso logo e o som tirado da ROM; sem ROM ou com erro, fica o toque do port
-for nome in ('remix_banner.png', 'remix_som.py', 'remix_icon.png'):
+for nome in ('remix_banner.png', 'remix_som.py', 'remix_comum.py', 'remix_icon.png'):
     destino = port / 'soulsilver3ds/full/cia' / nome
     if not destino.exists() or destino.read_bytes() != (aqui / nome).read_bytes():
         destino.write_bytes((aqui / nome).read_bytes())
-troca('../full/Makefile', 'cia/art/banner.png $(ROOT)/tools/banner3d/make_banner.py', 'cia/art/banner.png cia/remix_banner.png cia/remix_som.py cia/remix_icon.png $(ROOT)/tools/banner3d/make_banner.py')
+troca('../full/Makefile', 'cia/art/banner.png $(ROOT)/tools/banner3d/make_banner.py', 'cia/art/banner.png cia/remix_banner.png cia/remix_som.py cia/remix_comum.py cia/remix_icon.png $(ROOT)/tools/banner3d/make_banner.py')
 troca('../full/Makefile', '\telse $(BT) makebanner -i build/cia/banner.png',
       '\telse cp cia/remix_banner.png build/cia/banner.png; python3 cia/remix_som.py "$(SSROM)" build/cia/remix.wav '
       '$(ROOT)/pspoke/port/soulsilver-native-data/python $(ROOT)/tools/banner3d && mv build/cia/remix.wav build/cia/banner.wav '
@@ -122,6 +123,9 @@ troca('../full/Makefile', 'soulsilver3ds.smdh: build/ss3ds_buildid.h cia/art/ico
 troca('../full/Makefile', '"SoulSilver 3DS ($(SSVER))" "native New 3DS port" "local build" cia/art/icon.png $@',
       '"SoulSilver Remix" "Pokemon SoulSilver Remix" "HGSS Remix, $(SSVER)" cia/remix_icon.png $@')
 troca('../full/Makefile', '-Wl,--wrap=GX_BeginLoadBGExtPltt,', '-Wl,--wrap=G2_GetBG2CharPtr,--wrap=GX_BeginLoadBGExtPltt,')
+
+# --- 3DS comum
+comum_3ds.aplicar(troca)
 
 # --- conquistas: nada e registrado, avisado nem gravado
 troca('achievements.c', 'static void save(void) {\n', 'static void save(void) { return; /* remix: sem conquistas */\n')
@@ -340,7 +344,7 @@ troca(r, 'case cc::P_FOE:cc::foePage(', 'case cc::P_CAMPO:cc::campoPage(cy.img,T
 troca(r, '(P3DS_CfgInt("catch_overlay",0)||P3DS_HuntOn()))cyOpen();', '(P3DS_CfgInt("catch_overlay",0)||P3DS_CfgInt("battle_field",0)||P3DS_HuntOn()))cyOpen();')
 
 # --- nome de quem fala (speaker_name, gancho 9565): etiqueta encostada na caixa de texto
-troca('psp_ctru.c', 'volatile int P3DS_CampoInfo[48];', 'volatile char P3DS_FalaNome[24]; /* remix: gancho 9565 */\nvolatile int P3DS_CampoInfo[48];')
+troca('psp_ctru.c', 'volatile int P3DS_CampoInfo[48];', 'volatile char P3DS_FalaNome[24]; /* remix: gancho 9565 */\nvolatile char P3DS_PegarTexto[64]; /* remix: gancho 9561 */\nvolatile int P3DS_CampoInfo[48];')
 troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""#include "remix_fala.h"
 extern "C" volatile char P3DS_FalaNome[24];
 static void drawFala(u32*img){ /* remix */
@@ -362,7 +366,18 @@ static void drawVersao(u32*img){ /* remix: versao no canto da tela de titulo */
  if(titleWideValid&&!(reg16(0x106C)>>14&&(reg16(0x106C)&31))){static const char a[]="Remix por CARLOS MOZART";P3DS_GameFontDraw(img,256,256,192,252-P3DS_GameFontWidth(1,a),177,a,0x00FFFFFFu,0x00602010u,1,1);}}
 static void drawToast(u32*img,u64 now){
 """)
-troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')
+# --- quem achou item com a Habilidade Pegar (gancho 9561): etiqueta no alto, com o desenho da do emerald3ds
+troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""extern "C" volatile char P3DS_PegarTexto[64];
+static void drawPegar(u32*img){ /* remix */
+ char t[64];for(int i=0;i<64;i++)t[i]=P3DS_PegarTexto[i];t[63]=0;
+ if(!t[0]||!P3DS_InField||P3DS_InBattle||!useGF())return;
+ const int x0=8,y0=8;int w=P3DS_GameFontWidth34(1,t)+12;if(w>240)w=240;topTouch();
+ for(int y=1;y<16;y++){const int c=y==1||y==15?2:y==2||y==14?1:0;
+  for(int x=c;x<w-c;x++)img[(y0+y)*256+x0+x]=y>=3&&y<14&&x>=2&&x<w-2?0x00FFFFFFu:0x00948068u;}
+ for(int q=3;q>=0;q--)P3DS_GameFontDraw34(img,256,256,192,x0+6+(q&1),y0+3+(q>>1),t,q?kMsgSh:kMsgFg,1);}
+static void drawToast(u32*img,u64 now){
+""")
+troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawPegar(tt);if(stereo)drawPegar((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')
 
 # --- painel da tela de baixo em portugues (painel_pt.py); por ultimo, porque as trocas acima procuram o ingles
 golpes, habilidades, naturezas, artigos = {}, {}, {}, {}

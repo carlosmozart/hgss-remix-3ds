@@ -97,9 +97,9 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 <script>
 /* DADOS: esta é a parte que muda. Tarefa = [estado, texto, nota]; f feito, a em andamento, p pendente, v depende do autor. */
 const DATA='29/12/2026';
-const AGORA='As funções aprovadas estão programadas: 26 opções na aba REMIX do menu L + R + Y. Quase todas foram vistas no emulador na compilação de 28/12.';
-const DEPOIS='Pôr no jogo os Pokémon de evento que você escolher.';
-const VOCE='Testar a versão 25 no New 3DS e escolher os Pokémon de evento.';
+const AGORA='As funções aprovadas estão programadas: 27 opções na aba REMIX do menu L + R + Y. A versão 26 passou pelos testes no emulador em 29/12.';
+const DEPOIS='Ajustar a versão do 3DS comum com o resultado do teste num console de verdade. Depois, os defeitos do original que faltam e o cartão personalizado.';
+const VOCE='Testar a versão 26 no New 3DS, com a opção Pokémon de evento ligada, e achar alguém com um 3DS comum para testar o .cia dele.';
 const TEXTOS=[29988,43730];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
@@ -134,6 +134,11 @@ const DECISOES=[
 ['Caixa dos termos','“Poção” e “Rota 29”, como no HGSS, ou maiúsculas, como no Emerald.'],
 ['Autor do port','Propor ou não o suporte a idiomas para o projeto original.']];
 const DIARIO=[
+['29/12/2026','Primeira versão de teste para o 3DS comum, em um .cia separado. No emulador, o mapa subiu de 18 a 24 para 30 quadros, e a batalha fica em 30. A Pokédex e a Bolsa subiram de 19 e 18 para 30. O título e a abertura das telas ainda são lentos. Falta testar num console de verdade'],
+['29/12/2026','Corrigido um travamento da versão 26: o jogo fechava ao mostrar o segundo dos três cães shiny. Agora os três chegam, o jogo salva e o PKHeX aceita. O aviso da Habilidade Pegar também passou a mostrar o nome certo quando há mais de um Pokémon'],
+['29/12/2026','Medição do 3DS comum, no emulador: o jogo abre, carrega o save, anda e luta. A batalha fica em 30 quadros e o mapa em 18 a 24, por causa do menu da tela de baixo. Falta provar num console de verdade. Nada disso está na versão distribuída'],
+['29/12/2026','Versão 26: os Pokémon de evento entraram no jogo, cada um com a sua missão, e os três donos dos Regis trocam o deles depois de vencidos. Tudo fica na opção Pokémon de evento, desligada no início. O aviso da Habilidade Pegar agora aparece de volta ao mapa, um Pokémon de cada vez, como no emerald3ds. Falta testar no New 3DS'],
+['29/12/2026','Página com a proposta de Pokémon de evento: 14 opções, com missão, lugar e o que cada uma abre no jogo, para você aprovar. O PKHeX aceitou os 14 presentes quando são cópias fiéis das distribuições. Nada mudou no jogo'],
 ['29/12/2026','Lançada a beta 0.0.2, com tudo o que entrou desde a 0.0.1 e o botão Liberar espaço no instalador. O jogo foi montado do zero pelo caminho do instalador e aberto no emulador. Falta testar no New 3DS'],
 ['29/12/2026','Versão 25: a regra do nível 36 vale também para os chefes já aprovados. Doze Pokémon evoluíram, como o Rhyperior do Brock e o Magmortar do Blaine; o Pikachu do Red ficou. No emulador, vi a luta da Zuki, com Mismagius'],
 ['29/12/2026','Versão 24: níveis e equipes novos para 287 treinadores dos ginásios e das rotas, na opção Chefes mais difíceis. Do nível 36 em diante, eles também evoluem por pedra, troca ou felicidade. No emulador, vi uma luta do Ginásio de Blackthorn e uma da Ciclovia; o resto passou só na conferência automática'],
