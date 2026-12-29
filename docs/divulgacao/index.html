@@ -125,7 +125,7 @@ footer{background:#17272b;color:#d8e6e3;font-size:16px}footer .in{display:grid;g
 <footer class="band"><div class="in"><div><h3>Feito sobre o trabalho de muita gente</h3>
 <p>O HGSS Remix é um projeto independente de Carlos Mozart, baseado no <a href="https://github.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds">port nativo de unowncollectables</a>. Usa também o <a href="https://github.com/IbrahimIrfan/pspoke">pspoke</a>, de IbrahimIrfan, e a <a href="https://github.com/pret/pokeheartgold">decompilação do pret</a>.</p>
 <p><a href="https://github.com/carlosmozart/hgss-remix-3ds/blob/main/docs/CREDITOS.md">Todos os créditos</a> · <a href="https://github.com/carlosmozart/hgss-remix-3ds">Código no GitHub</a>, com licença GPL-3.0. Parte do código foi escrita com ajuda do Claude, da Anthropic.</p></div>
-<div><h3>Projeto de fã, sem fins lucrativos</h3><p>Pokémon pertence à Nintendo, Game Freak, Creatures e The Pokémon Company. O projeto não tem ligação com elas nem com o pret.</p><p>Os cenários em pixel art foram feitos para esta página; o logo é provisório. Informações de 28 de dezembro de 2026.</p></div></div></footer>
+<div><h3>Projeto de fã, sem fins lucrativos</h3><p>Pokémon pertence à Nintendo, Game Freak, Creatures e The Pokémon Company. O projeto não tem ligação com elas nem com o pret.</p><p>Os cenários em pixel art foram feitos para esta página; o logo é provisório. Informações de 29 de dezembro de 2026.</p></div></div></footer>
 
 <script>
 {
@@ -140,9 +140,9 @@ const F=[
 ['Imagens com palavras','Tipos, condições, Cartão de Treinador e botões redesenhados a partir da sua ROM.','lr'],
 ['Fala Fácil em ordem alfabética','As listas seguem a ordem do português.','lr']]],
 ['Batalha',[
-['Página CAMPO','Atributos alterados, clima, barreiras e turnos que faltam.','r'],
-['Última Bola','L mostra a última Poké Bola usada; L de novo joga.','lr'],
-['Aviso de efetividade','Diz no menu se o golpe é efetivo.',''],
+['Página CAMPO','Atributos alterados, clima, barreiras e turnos que faltam, também em etiquetas no menu da batalha.','r'],
+['Última Bola','Um botão no menu da batalha joga a última Poké Bola usada. Também dá para usar o L.','lr'],
+['Aviso de efetividade','Diz no menu se o golpe é efetivo, contando a Habilidade conhecida.','r'],
 ['Estimativa de dano','O dano provável de cada golpe seu.',''],
 ['Dados do inimigo','Detalhes do rival e a chance de captura.',''],
 ['Tipo do Poder Oculto','Tipo e poder verdadeiros, no resumo e na batalha.','r'],
@@ -150,6 +150,7 @@ const F=[
 ['Batalhas a 60 quadros','Mais imagens 3D por segundo, sem mudar a velocidade do jogo.','']]],
 ['Equipe e experiência',[
 ['Compart. Exp. novo','Depois de ganhar o item: regra da Geração 6 ou equilibrada.','r'],
+['Exp. Share no início','Vale desde o primeiro Pokémon, como nos jogos atuais.','r'],
 ['EXP extra','1,25X, 1,5X ou 2X.','r'],
 ['EXP por captura','Capturar também dá experiência.','r'],
 ['Limite de nível','Ninguém passa do nível do próximo líder.','r'],
@@ -158,20 +159,21 @@ const F=[
 ['Curar a equipe','Y duas vezes usa os remédios da Bolsa.','lr'],
 ['Evolução por troca','Também no nível 36 ou usando o item. Trocar continua valendo.','l'],
 ['Amizade a toda hora','Budew, Riolu e Chingling evoluem de dia ou de noite.','r'],
-['IVs e EVs no resumo','Os valores exatos.',''],
+['IVs e EVs no resumo','O Y, ou um toque, troca os atributos pelos valores exatos.','r'],
 ['Vitaminas até 252','Em vez de parar em 100.','r'],
 ['Lista de Fitas','As que o Pokémon tem e as que faltam.','']]],
 ['Bolsa e itens',[
 ['Organizar a Bolsa','Por tipo ou por nome.','r'],
 ['Usar vários de uma vez','Escolha quantos Doces Raros ou vitaminas.','lr'],
 ['Trocar itens','Passe o item de um Pokémon direto para outro.','r'],
-['Mais itens registrados','Quatro atalhos em vez de dois.','r'],
+['Mais itens registrados','Quatro em vez de dois. O Y abre a lista.','r'],
 ['Guardar item ao soltar','O item do Pokémon solto volta para a Bolsa.','r'],
 ['Aviso da Habilidade Pegar','Quem achou item depois da batalha.','r'],
 ['Tempo das Frutas','O que está no vaso e quanto falta.','r'],
 ['Bola Presenteada','Uma a cada 10 Poké Bolas compradas de uma vez.','lr'],
 ['Pedras em Goldenrod','À venda com 4, 5 e 7 insígnias.','lr'],
-['Aviso do Repelente','Pergunta se você quer usar outro.','l']]],
+['Aviso do Repelente','Pergunta se você quer usar outro.','l'],
+['Passos do Repelente','Quantos faltam, no canto da tela.','r']]],
 ['Captura e shiny',[
 ['Trocar na captura','Com seis na equipe, escolha quem vai para o PC.','r'],
 ['Estrela nos shiny','No ícone da equipe, do PC e da batalha.','r'],
@@ -198,9 +200,10 @@ const F=[
 ['Da Creche para o PC','Com seis na equipe, o Ovo vai para uma Caixa.','r'],
 ['Pedra da Eternidade','Sempre passa a Natureza para o Ovo.','lr'],
 ['Laço Destino','Passa cinco IVs, em vez de três.','r'],
+['Ovos rápidos','O Ovo da equipe nasce em até 510 passos.','r'],
 ['Aba de Ovos','Chance de Ovo e passos para chocar.','']]],
 ['Desafio e equilíbrio',[
-['Chefes mais difíceis','Líderes, Elite dos Quatro e Lance com equipes novas, acima do seu nível.','r'],
+['Chefes mais difíceis','Líderes, Elite dos Quatro, Lance, rival, Red e Equipe Rocket com equipes novas e treino completo. Ginásios e rotas também sobem de nível.','r'],
 ['Revanche diária','Com 16 insígnias, ligue para um líder em qualquer dia e hora.','r'],
 ['Johto mais cedo','Slugma, Murkrow, Houndour, Sneasel e Larvitar antes da Liga.','r']]],
 ['Ritmo e conversas',[
@@ -212,6 +215,7 @@ const F=[
 ['Correr com ZL','Liga e desliga os tênis.',''],
 ['Pular a abertura','Ao reiniciar pelos botões.','']]],
 ['Tela, som e sistema',[
+['Cartão ao continuar','Personagem, insígnias e dados do save na tela de cima.','lr'],
 ['Tela larga','O campo, as batalhas e os menus usam a tela de cima inteira.','l'],
 ['3D do console','Força, estilo e distância ajustáveis.',''],
 ['Clima e estações','Chuva, neve, neblina e árvores que mudam.',''],
@@ -250,10 +254,9 @@ $('esc').addEventListener('click',v=>{const b=v.target.closest('button');if(b)de
 
 $('rota').innerHTML=[
 ['Teste no New 3DS','Jogar a campanha no console, do primeiro Pokémon aos créditos, e corrigir o que aparecer.'],
-['Beta com mais gente','Ouvir quem testar a 0.0.1 e corrigir o que aparecer.'],
-['Cartão na tela Continuar','Personagem, insígnias e dados do save na tela de cima, que hoje fica preta.'],
+['Beta com mais gente','Ouvir quem testar a 0.0.2 e corrigir o que aparecer.'],
 ['Pokémon de evento','Um personagem entrega depois da Liga, cada um com a sua missão curta.'],
-['Últimos detalhes em português','Os selos de tipo da Pokédex e o teclado de nomes com acentos.'],
+['Últimos detalhes em português','O teclado de nomes com acentos e a revisão por outra pessoa.'],
 ['Conexão com outra pessoa','Testar trocas, batalhas e a Sala União entre dois consoles.'],
 ['Mais defeitos corrigidos do original','Grama invisível, a Kate da Rota 34, a pedra em que dá para surfar e outros.'],
 ['HeartGold','A outra versão, com os seus lendários e encontros.'],
@@ -270,7 +273,7 @@ $('facil').innerHTML=[
 ].map(passo).join('');
 /* sem versao publicada (404), avisa em vez de mostrar um botao quebrado */
 fetch('https://api.github.com/repos/carlosmozart/hgss-remix-3ds/releases/latest').then(r=>{if(r.status===404){
-$('baixar').innerHTML='<b>O instalador sai junto com a beta 0.0.1.</b> Até lá, dá para montar pelos comandos, logo abaixo. ';$('passos').parentNode.open=true}}).catch(()=>{});
+$('baixar').innerHTML='<b>O instalador sai junto com a beta 0.0.2.</b> Até lá, dá para montar pelos comandos, logo abaixo. ';$('passos').parentNode.open=true}}).catch(()=>{});
 $('passos').innerHTML=[
 ['Instale o Ubuntu no Windows','Abra o PowerShell como administrador, rode o comando e reinicie. Na primeira abertura, o Ubuntu pede para criar um usuário e uma senha.','wsl --install -d Ubuntu-24.04','Se o PC tem 16 GB ou menos, crie o arquivo <code>.wslconfig</code> na sua pasta de usuário com as linhas <code>[wsl2]</code>, <code>memory=12GB</code> e <code>swap=16GB</code>. Um arquivo muito grande precisa disso para compilar. Com 8 GB, use <code>memory=6GB</code> e <code>swap=20GB</code>.'],
 ['Baixe o projeto','No terminal do Ubuntu. O segundo comando busca os textos de referência que as ferramentas consultam.','git clone https://github.com/carlosmozart/hgss-remix-3ds.git\ncd hgss-remix-3ds\npython3 tools/baixar_base.py',''],

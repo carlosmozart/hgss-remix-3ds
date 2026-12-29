@@ -1,4 +1,4 @@
-HGSS Remix, beta 0.0.1
+HGSS Remix, beta 0.0.2
 Projeto de fã, sem ligação com a Nintendo. Uso pessoal: os arquivos montados têm partes do jogo, então não os envie a ninguém.
 
 NO CARTÃO SD
@@ -18,7 +18,7 @@ Sem som: rode uma vez o homebrew DSP1.
 - Ninguém terminou a campanha nesta versão. Salve com frequência e guarde cópias do save.
 - Só funciona com a SoulSilver americana, e só na linha New.
 - Trocas e batalhas com outra pessoa não foram testadas.
-- Ainda em inglês: os selos de tipo da Pokédex.
+- As telas e equipes novas desta versão ainda não foram testadas num New 3DS, só no emulador.
 - Na lista do telefone, o texto "Creche Pokémon" fica em cima do nome da Sra. Creche.
 
 DEU ERRADO?

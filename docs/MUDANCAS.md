@@ -16,7 +16,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 |---|---|---|
 | Evolução por troca | Kadabra, Machoke, Graveler e Haunter evoluem no nível 36; as que pedem item evoluem usando o item da bolsa. **A evolução por troca de verdade continua valendo** | embutida |
 | Aviso de Repelente | Pergunta se quer usar outro | `repel_prompt` |
-| Versão na tela de título | “HGSS Remix v23” no canto da tela de cima, também no menu HOME e no menu L + R + Y | sempre ligado |
+| Versão na tela de título | “HGSS Remix v25” no canto da tela de cima, também no menu HOME e no menu L + R + Y | sempre ligado |
 | Logo na tela de título | Logo do remix no lugar do original, e “Remix por CARLOS MOZART” embaixo de “Developed by GAME FREAK” | sempre ligado |
 | Cartão de Treinador ao continuar | Personagem, insígnias, nome, dinheiro, Pokédex, lugar do save e tempo na tela de cima do menu inicial, que ficava preta. Ocupa a tela larga | sempre ligado |
 | Tela larga | Menus e batalhas ocupam a tela de cima | `wide_layouts` e afins |

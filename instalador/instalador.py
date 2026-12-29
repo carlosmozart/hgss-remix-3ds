@@ -22,7 +22,7 @@ import webbrowser
 import winreg
 from pathlib import Path
 
-VERSAO = '0.0.1'
+VERSAO = '0.0.2'
 SITE = 'https://carlosmozart.github.io/hgss-remix-3ds/'
 PROBLEMAS = 'https://github.com/carlosmozart/hgss-remix-3ds/issues'
 ROM_SHA1 = 'f8dc38ea20c17541a43b58c5e6d18c1732c7e582'
