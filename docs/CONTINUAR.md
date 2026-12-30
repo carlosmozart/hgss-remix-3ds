@@ -40,8 +40,9 @@ Depois, abra o Claude Code nesta pasta e escreva:
 
 ## O que dá para fazer aqui
 
-1. **Cartão de treinador personalizado**, como no emerald3ds: montar uma página com ideias para o autor
-   escolher. Só programar depois da escolha. O cartão atual está em `port/ajustes/9567_remix_cartao.*`.
+1. **Cartão de treinador personalizado:** o do menu inicial foi programado em 30/12/2026
+   (`port/ajustes/9567_remix_cartao.inc`) e falta testar. Depois do teste, levar as mesmas opções ao cartão
+   do menu do jogo, que fica em `asm/overlay_trainer_card_main.s`.
 2. **Revisar a tradução**, seguindo [TRADUZIR.md](TRADUZIR.md). As três pendências pequenas (Senhora da
    Creche, Psychic e “Vitórias:”) foram resolvidas em 30/12/2026.
 3. **Planejar a versão HeartGold:** listar o que muda em relação à SoulSilver.
@@ -96,6 +97,16 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
 - [ ] `0019`: no Registro da Fronteira, “Sequência:” com o número não encosta em nada.
 - [ ] `0028`: o mesmo nos resultados das Salas de Batalha Wi-Fi. Depende de conexão.
 - [ ] `0759`: na pesquisa da Praça Wi-Fi, a resposta “Paranormal”. Depende de conexão.
+- [ ] Cartão do menu inicial, compilar (`9567_remix_cartao.inc`, `menu_pt.py`, `remix_cfg.h`, `remix_telas.h`,
+      `aplicar.py`). Ligue as opções em L + R + Y > REMIX > Cartão e volte ao menu inicial:
+  - tudo desligado: igual ao de antes, mas a moldura vai até o pé da tela, com as 16 insígnias dentro e sem
+    falhas no desenho; ver com 0, 8 e 16 insígnias, com as cores certas nas duas filas;
+  - `card_mon`: o primeiro da equipe ao lado do personagem, com as cores certas; ver com Ethan e com Lyra;
+  - `card_team`: as insígnias de Johto e a equipe se revezam a cada 4 segundos; ver com 1, 6 e um Ovo;
+  - `card_line1` e `card_line2`: os números batem com o save e cabem na linha;
+  - `card_stars`: R vira e desvira o cartão, também com a opção “L = A” do jogo; os textos não se tocam;
+  - `card_photo`: SELECT mostra “Foto salva”, e `cartoes/cartao_001.png` abre no celular com as cores certas;
+  - sem Pokédex e sem Pokémon (save novo), nada trava; escolher Continuar logo depois de apertar R também não.
 
 ## Na volta ao PC principal
 

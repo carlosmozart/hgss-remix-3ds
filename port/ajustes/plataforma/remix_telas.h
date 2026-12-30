@@ -2,7 +2,7 @@
    O jogo so anota os dados (gancho 9571); aqui fica o desenho e o toque da lista. */
 #pragma once
 extern "C" {
-extern volatile int P3DS_RemixEfeito[16], P3DS_RemixMenu[8], P3DS_RemixLista[8], P3DS_RemixRepel; extern int P3DS_RemixCartao;
+extern volatile int P3DS_RemixEfeito[16], P3DS_RemixMenu[8], P3DS_RemixLista[8], P3DS_RemixRepel; extern int P3DS_RemixCartao, P3DS_RemixFoto;
 extern char P3DS_RemixBolaNome[32], P3DS_RemixListaNome[4][32];
 }
 
@@ -26,6 +26,36 @@ static bool rtCartaoLados() {
         rtLado[y * 64 + x] = cor[b ? (e >> 12) * 16 + b : 0]; }
     return true;
 }
+
+/* --- foto do cartao (SELECT no menu inicial): PNG de 256x192, sem compressao, em cartoes/cartao_NNN.png --- */
+static u32 rtCrc(u32 c, const u8 *p, size_t n) {
+    while (n--) { c ^= *p++; for (int k = 0; k < 8; k++) c = c >> 1 ^ (c & 1 ? 0xEDB88320u : 0); }
+    return c; }
+static void rtBE(u8 *p, u32 v) { p[0] = (u8)(v >> 24); p[1] = (u8)(v >> 16); p[2] = (u8)(v >> 8); p[3] = (u8)v; }
+static bool rtParte(FILE *f, const char *tipo, const u8 *dados, size_t n) {
+    u8 a[8], b[4]; rtBE(a, (u32)n); memcpy(a + 4, tipo, 4); rtBE(b, ~rtCrc(rtCrc(~0u, a + 4, 4), dados, n));
+    return fwrite(a, 1, 8, f) == 8 && (!n || fwrite(dados, 1, n, f) == n) && fwrite(b, 1, 4, f) == 4; }
+static void rtFoto(const u32 *img) {
+    enum { LINHA = 1 + 256 * 3, BRUTO = LINHA * 192, BLOCO = 65535, BLOCOS = (BRUTO + BLOCO - 1) / BLOCO, TOTAL = 2 + BLOCOS * 5 + BRUTO + 4 };
+    char nome[80], aviso[80]; int num = 1; bool ok = false;
+    mkdir("sdmc:/3ds/soulsilver3ds/cartoes", 0777);
+    for (; num < 1000; num++) { snprintf(nome, sizeof nome, "sdmc:/3ds/soulsilver3ds/cartoes/cartao_%03d.png", num);
+        FILE *e = fopen(nome, "rb"); if (!e) break; fclose(e); }
+    u8 *z = num < 1000 ? (u8 *)malloc(TOTAL) : NULL;
+    if (z) { u32 a = 1, b = 0; size_t p = 0; z[p++] = 0x78; z[p++] = 0x01;
+        for (int i = 0; i < BRUTO; i++) {
+            if (i % BLOCO == 0) { const unsigned n = BRUTO - i < BLOCO ? BRUTO - i : BLOCO; z[p++] = i + (int)n == BRUTO; z[p++] = n & 255; z[p++] = n >> 8; z[p++] = ~n & 255; z[p++] = ~n >> 8 & 255; }
+            const int x = i % LINHA; const u8 v = x ? (u8)(img[i / LINHA * 256 + (x - 1) / 3] >> (x - 1) % 3 * 8) : 0;
+            z[p++] = v; a += v; if (a >= 65521) a -= 65521; b += a; if (b >= 65521) b -= 65521; }
+        rtBE(z + p, b << 16 | a); p += 4;
+        FILE *f = fopen(nome, "wb");
+        if (f) { static const u8 ini[8] = { 0x89, 'P', 'N', 'G', 13, 10, 26, 10 }, cab[13] = { 0, 0, 1, 0, 0, 0, 0, 192, 8, 2, 0, 0, 0 };
+            ok = fwrite(ini, 1, 8, f) == 8 && rtParte(f, "IHDR", cab, 13) && rtParte(f, "IDAT", z, p) && rtParte(f, "IEND", z, 0);
+            if (fclose(f)) ok = false; if (!ok) remove(nome); }
+        free(z); }
+    if (ok) snprintf(aviso, sizeof aviso, "Foto salva: cartao_%03d.png", num);
+    else snprintf(aviso, sizeof aviso, "Falha ao salvar a foto");
+    PSPNativeMemLog("[REMIX] foto do cartao: %s %s", nome, ok ? "ok" : "FALHOU"); P3DS_Toast(aviso); }
 
 /* --- batalha: botao da Ultima Bola e resumo do campo no menu de acao --- */
 static u32 rtCorBola(int item) {

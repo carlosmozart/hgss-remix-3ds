@@ -531,7 +531,12 @@ A lista, com o efeito e a chave de cada função, está em
 - [x] Quadrado preto ao abrir e fechar o resumo (versão 20): as laterais da tela larga agora escurecem junto. Falta testar no console.
 - [x] Equipes do rival (seis lutas) e do Red, na opção `boss_teams`, em [CHEFES.md](CHEFES.md#rival-e-red). Falta testar no console.
 - [x] Barras nas laterais da ilustração de entrada, como na Torre do Sino (versão 20). Falta testar no console.
-- [ ] Card personalizado, como o do emerald3ds (pedido de 28/12/2026, para outro momento).
+- [ ] Card personalizado, como o do emerald3ds (pedido de 28/12/2026). Das 11 ideias de
+      [roteiro/cartao.html](roteiro/cartao.html), o autor aprovou cinco em 30/12/2026: Pokémon ao lado, equipe,
+      escolher os dados, como ganhar as estrelas e salvar como imagem, com o Nº ID. A cor segue as estrelas,
+      como no original. A pedido do autor, a moldura do cartão foi esticada para caber as 16 insígnias, sempre.
+  - [x] No cartão do menu inicial (ajuste 9567, seis opções `card_*`, desligadas no início). Falta compilar e testar.
+  - [ ] No cartão do menu do jogo, depois do teste do primeiro.
 - [x] Cartão de Treinador na tela Continuar (versão 20): personagem, insígnias, nome, dinheiro, Pokédex e tempo na tela
       de cima, pelo ajuste `9567_remix_cartao`. Falta testar no console.
 - [x] Nature, EVs e IVs competitivos em todos os chefes, na opção `boss_teams` (versão 20). Falta testar no console.

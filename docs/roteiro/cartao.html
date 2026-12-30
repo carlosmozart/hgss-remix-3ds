@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Cartão de Treinador personalizado</title>
+<meta name="claude:search" content="Página para celular com 11 ideias para personalizar o Cartão de Treinador em um remix de HeartGold e SoulSilver. Um cartão de exemplo muda ao tocar em cada ideia. Dá para aprovar, pedir ajuste ou recusar, responder duas perguntas e copiar as respostas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141d2e);--ink:light-dark(#1c2a42,#e9eef6);--soft:light-dark(#54637b,#a9b7cc);--line:light-dark(#d5dde8,#33425c);--pane:light-dark(#eef3f9,#1d2940);--sky:light-dark(#a9cbe6,#22355a);--roof:#c8452f;--ok:light-dark(#22724e,#79d3a7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Nunito Sans",sans-serif;line-height:1.1;margin:0}p{margin:0}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:32px}h3{font-size:21px}
+.in{max-width:1000px;margin:auto;padding-inline:16px}
+header{background:var(--sky);padding-block:24px 26px}
+header .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px 28px;align-items:center}
+header p{margin:8px 0 14px}header small{display:block;margin-top:8px;font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--roof);outline-offset:2px}
+#chips{display:flex;flex-wrap:wrap;gap:8px}
+/* o cartão: as medidas acompanham a largura, na proporção 256 x 192 da tela */
+#tela{container-type:inline-size;border-radius:12px;overflow:hidden;box-shadow:0 0 0 6px #2b2f3a}
+#card{--c:#5fae7b;--d:#2f6d49;aspect-ratio:256/192;padding:4cqw;color:#26303b;font-weight:700;font-size:max(12px,4.1cqw);line-height:1.25;display:grid;grid-template-rows:auto 1fr auto;gap:1.6cqw;background:var(--c)}
+#card.fundo{background:radial-gradient(circle at 82% 38%,#fff6 0 17cqw,transparent 17.3cqw),radial-gradient(circle at 82% 38%,#fff4 0 30cqw,transparent 30.3cqw),linear-gradient(160deg,var(--d),var(--c) 60%,#f4d58d)}
+#card>div{background:#fffd;border-radius:1.8cqw;padding:1cqw 2.4cqw}
+.topo{display:flex;justify-content:space-between;gap:3cqw}
+.meio{display:grid;grid-template-columns:1fr 29cqw;gap:2cqw;position:relative}
+.lin{display:flex;justify-content:space-between;gap:2cqw;border-bottom:1px solid #0002}
+.lin span{color:#5a6673}.lin b{white-space:nowrap}
+.tit{color:var(--d)}
+.quem{display:flex;align-items:end;justify-content:center;position:relative}
+.quem svg:first-child{height:32cqw}.quem .fav{width:13cqw;margin-left:-5cqw}
+.ass{position:absolute;right:1cqw;top:0;width:20cqw}
+.pe{display:grid;grid-template-columns:repeat(8,1fr);gap:.8cqw 2cqw;justify-items:center}
+.pe i{width:5.4cqw;height:5.4cqw;background:var(--b);transform:rotate(45deg) scale(.78);border-radius:1cqw;box-shadow:inset -.8cqw -.8cqw #0003}
+.pe i.nao{background:none;box-shadow:inset 0 0 0 1px #0003}
+.pe.eq{grid-template-columns:repeat(6,1fr)}.pe.eq svg{width:11.6cqw}
+.est{color:#a86a00;white-space:nowrap}
+main{padding-block:28px 36px}
+section{margin-bottom:40px}section>p{max-width:65ch;margin:6px 0 16px}
+.lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+article{background:var(--pane);border-radius:12px;padding:16px;scroll-margin-top:12px;display:flex;flex-direction:column}
+article h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+article h3 small{flex:none;font:600 14px "Nunito Sans",sans-serif;color:var(--soft)}
+dl{margin:8px 0 10px}dt{font-size:14px;font-weight:700;color:var(--soft);margin-top:6px}dd{margin:0}
+.rec{border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.linha{display:flex;flex-wrap:wrap;gap:8px}
+article .linha{margin-top:auto;padding-top:12px}
+.bt{flex:none;max-width:100%;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg)}
+.bt[aria-pressed=true]{background:var(--ok);color:var(--bg);border-color:var(--ok)}
+.bt.m[aria-pressed=true]{background:var(--roof);color:#fff;border-color:var(--roof)}
+.bt.r[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ver{align-self:start;min-height:44px;padding:0;border:0;background:none;text-decoration:underline;font-weight:600}
+textarea{width:100%;min-height:72px;margin-top:10px;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:inherit}
+footer{background:var(--sky);padding-block:26px 34px}footer p{margin:6px 0 14px}
+.cop{min-height:48px;padding:8px 20px;border:0;border-radius:24px;background:var(--roof);color:#fff;font-weight:700}
+#saida{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+</style></head><body>
+<header id="topo"><div class="in">
+<div><h1>Cartão de Treinador personalizado</h1><p>Toque nas ideias para ver no cartão. Cor e personagem mudam a cada toque.</p><p><b>Já decidido em 30/12/2026:</b> Pokémon ao lado, equipe, escolher os dados, como ganhar as estrelas e salvar como imagem. A cor segue as estrelas.</p><div id="chips"></div></div>
+<div><div id="tela"><div id="card" role="img" aria-label="Cartão de exemplo com as ideias ligadas"></div></div><small>Desenho e dados de exemplo. No jogo, valem os gráficos da sua ROM e os dados do seu save.</small></div>
+</div></header>
+<main class="in"><div id="corpo"></div>
+<section><h2>O que vale para todas</h2><p>As escolhas ficariam no arquivo de opções do remix, fora do save. Por isso, nada muda na legalidade dos seus Pokémon no PKHeX, e quem se conecta com você continua vendo o cartão original. Tudo entra desligado no início.</p><div id="perg" class="lista"></div></section></main>
+<footer><div class="in"><h2>Suas respostas</h2><p id="conta"></p><div class="linha"><button class="bt" id="todos">Seguir as sugestões no resto</button><button class="bt" id="desfaz" hidden>Desfazer</button><button class="cop" id="copia">Copiar respostas</button></div><p style="margin-top:12px">Depois é só colar no chat. Nada é programado antes disso.</p><div id="saida" aria-live="polite"></div></div></footer>
+<script>{
+// cada ideia: id, nome, esforço, hoje, como ficaria, sugestão (sim, mudar ou nao), motivo, texto da mudança sugerida
+const G=[
+['Aparência','Como o cartão se parece.',[
+['cor','Cor do cartão','pequeno','A cor depende só das estrelas. Quem ganha uma estrela perde a cor de antes.','Você escolhe entre as cores que o jogo já tem.','sim','As cores já estão na ROM, e o cartão do Continuar já sabe trocá-las.'],
+['quem','Personagem','médio','O cartão mostra sempre o Ethan ou a Lyra.','Você escolhe entre os 16 personagens que o cartão já sabe desenhar, os mesmos usados para outros jogadores.','sim','É a mudança que mais aparece, e os desenhos já estão na ROM. Só o cartão muda: no mapa, o personagem é o mesmo.'],
+['fundo','Fundo ilustrado','grande','O fundo é liso, com um desenho que anda na diagonal.','Alguns fundos novos, como Torre do Sino, Ilhas Redemoinho e Monte Prata.','mudar','Os desenhos precisam ser feitos do zero, e o cartão usa poucas cores. Começaria com dois e veria no console.','Só dois fundos no começo: Torre do Sino e Ilhas Redemoinho.']]],
+['Seus Pokémon','Hoje o cartão não mostra nenhum.',[
+['fav','Pokémon ao lado','médio','Só o personagem aparece.','O primeiro da equipe aparece ao lado do personagem.','sim','Combina com o HGSS, em que o primeiro da equipe anda com você.'],
+['equipe','Equipe no cartão','médio','Para ver a equipe, é preciso continuar o jogo.','Os ícones dos seis se alternam com as insígnias, no pé do cartão.','sim','Ajuda a lembrar onde você parou. Os ícones já existem no jogo.']]],
+['Informações','O que está escrito.',[
+['dados','Escolher os dados','médio','As linhas são fixas: saldo, Pokédex, lugar do save e tempo.','Você troca as linhas por outras que o save já conta, como passos, Ovos chocados, Pokémon capturados e vitórias na Liga.','sim','O jogo guarda esses números, mas quase não os mostra.'],
+['titulo','Título','médio','Não existe.','Uma linha sob o nome, como “Mestre dos Dragões” ou “Criador de Pokémon”.','mudar','Você recusou as conquistas, então eu deixaria os títulos livres, sem nada para desbloquear.','Lista fixa de uns 20 títulos, todos liberados desde o início.'],
+['frase','Frase da Fala Fácil','médio','A Fala Fácil só aparece em cartas, na conexão e em algumas conversas.','Uma frase montada com as palavras dela, onde hoje fica o lugar do save.','nao','Disputa espaço com o título, que diz algo parecido e é mais simples de escolher.'],
+['estrelas','Como ganhar as estrelas','pequeno','A cor muda, mas o jogo não explica por quê.','As cinco estrelas aparecem no cartão, com o que falta para cada uma. Entre elas estão vencer a Liga, completar a Pokédex Nacional e somar 100 vitórias seguidas na Fronteira.','sim','É um objetivo do próprio jogo que quase ninguém conhece. Os outros dois requisitos eu confirmo no código antes.']]],
+['Extras','Para mostrar o cartão a alguém.',[
+['ass','Assinatura no Continuar','pequeno','A sua assinatura só aparece no verso do cartão, dentro do jogo.','Ela aparece também no cartão da tela Continuar.','sim','O desenho já está no save; é só mostrar.'],
+['foto','Salvar como imagem','médio','Só fotografando a tela.','Um botão grava o cartão como imagem no cartão SD, para mandar aos amigos.','mudar','É bom para divulgar o remix. O número de ID deveria sair escondido, porque ajuda a copiar um Pokémon seu.','Esconder o Nº ID na imagem.']]]];
+const P=[
+['onde','Em qual cartão?',['Nos dois','Só na tela Continuar','Só no menu do jogo'],'Sugiro nos dois. O do menu dá mais trabalho, porque o código dele ainda não foi convertido para C.'],
+['livre','Cores e personagens liberados?',['Todos desde o início','Cores conforme as estrelas'],'Sugiro todos desde o início. A segunda opção mantém o valor das estrelas.']];
+const $=i=>document.getElementById(i),T=G.flatMap(g=>g[2]),ROT={sim:'aprovar',mudar:'aprovar com ajuste',nao:'deixar de fora'};
+const CORES=[['#5fae7b','#2f6d49'],['#6aa6d8','#24598a'],['#d98a5f','#8a4420'],['#b9c0c9','#4f5a66'],['#e0b84c','#7d5a08'],['#6b6f80','#2b2f3a']];
+const GENTE=[['#c8452f','#2b2f3a','#5b3a26'],['#2f6db0','#e7e2d3','#c9973f'],['#7b4c9c','#d9d3ea','#2c2320'],['#2f8a5b','#f1ead0','#8a3b22']];
+const EQ=['#5a83c4','#d9a441','#c65d4a','#6aa564','#8d6bb3','#7e8792'];
+let ex={cor:0,quem:0};
+try{ex=Object.assign(ex,JSON.parse(localStorage.getItem('cartao-exemplo')||'{}'))}catch(e){}
+const gente=([r,c,k])=>`<svg viewBox="0 0 60 100" aria-hidden="true"><path d="M20 66h20l3 30h-9l-4-20-4 20h-9z" fill="#39465c"/><path d="M15 42q15-9 30 0l4 24-7 2-1-8v8H19v-8l-1 8-7-2z" fill="${r}"/><path d="M26 40h8v26h-8z" fill="${c}"/><circle cx="30" cy="25" r="13" fill="#f2c9a4"/><path d="M16 28q-2-19 14-19t14 19q-4-8-14-8t-14 8z" fill="${k}"/><path d="M15 19q2-14 15-14t15 14z" fill="${r}"/><path d="M12 18h28v4H12z" fill="${c}"/><path d="M25 27v3M35 27v3" stroke="#26303b" stroke-width="2.4" stroke-linecap="round"/></svg>`;
+const bicho=(c,k='')=>`<svg class="${k}" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 5l9 9h6l9-9 1 16q3 5 0 10-5 7-13 7T7 31q-3-5 0-10z" fill="${c}"/><ellipse cx="20" cy="31" rx="7" ry="5" fill="#fff8"/><path d="M14 21v3M26 21v3" stroke="#26303b" stroke-width="3" stroke-linecap="round"/></svg>`;
+function pinta(){
+ const l=(a,b,k='')=>`<div class="lin ${k}"><span>${a}</span><b>${b}</b></div>`,c=CORES[ex.cor%CORES.length],k=$('card');
+ k.style.setProperty('--c',c[0]);k.style.setProperty('--d',c[1]);k.className=ex.fundo?'fundo':'';
+ k.innerHTML=`<div class="topo"><span>Nº ID <b>${ex.foto?'-----':'08106'}</b></span>${ex.estrelas?'<span class="est">★★★☆☆</span>':''}<span>NOME <b>ETHAN</b></span></div>
+<div class="meio"><div>${ex.titulo?'<div class="tit">Mestre dos Dragões</div>':''}${ex.dados?l('PASSOS','84.210')+l('OVOS','37'):l('SALDO','$48.200')+l('POKéDEX','163')}${ex.frase?'<div class="lin"><b>VAMOS BATALHAR JÁ!</b></div>':l('LOCAL','Ecruteak')}${l('TEMPO','62:18')}</div><div class="quem">${gente(GENTE[ex.quem%GENTE.length])}${ex.fav?bicho(EQ[0],'fav'):''}</div>${ex.ass?'<svg class="ass" viewBox="0 -8 80 44" aria-label="Assinatura" style="top:auto;bottom:0;right:auto;left:18cqw;width:24cqw"><path d="M4 22Q14-4 16 14T24 22 34 10 38 22 50 8 52 22 74 12" fill="none" stroke="#26303b" stroke-width="2.6" stroke-linecap="round"/></svg>':''}</div>
+<div class="pe ${ex.equipe?'eq':''}">${ex.equipe?EQ.map(c=>bicho(c)).join(''):['#8fb7d9','#b5c94c','#e59ab5','#8d6bb3','#c98a4b','#9aa3ad','#9fd8e6','#555b6b'].map(b=>`<i style="--b:${b}"></i>`).join('')+'<i class="nao"></i>'.repeat(8)}</div>`;
+ document.querySelectorAll('[data-x]').forEach(b=>b.setAttribute('aria-pressed',!!ex[b.dataset.x]));
+}
+function liga(k){ex[k]=k==='cor'?(ex.cor+1)%CORES.length:k==='quem'?(ex.quem+1)%GENTE.length:!ex[k];
+ if(ex[k]&&k==='frase')ex.titulo=false;if(ex[k]&&k==='titulo')ex.frase=false;
+ try{localStorage.setItem('cartao-exemplo',JSON.stringify(ex))}catch(e){}pinta()}
+const vazio=()=>({v:{},n:{},p:{}});let R=vazio(),antes=null;
+try{R=Object.assign(R,JSON.parse(localStorage.getItem('cartao-resp')||'{}'))}catch(e){}
+const salva=()=>{try{localStorage.setItem('cartao-resp',JSON.stringify(R))}catch(e){}};
+$('chips').innerHTML=T.map(t=>`<button class="bt" data-x="${t[0]}">${t[1]}</button>`).join('')+'<button class="ver" id="limpa">Limpar</button>';
+$('corpo').innerHTML=G.map(g=>`<section><h2>${g[0]}</h2><p>${g[1]}</p><div class="lista">${g[2].map(t=>`<article id="${t[0]}"><h3>${t[1]}<small>esforço ${t[2]}</small></h3><dl><dt>Hoje</dt><dd>${t[3]}</dd><dt>Como ficaria</dt><dd>${t[4]}</dd></dl><button class="ver" data-ver="${t[0]}" aria-label="Ver ${t[1]} no cartão">Ver no cartão</button><p class="rec"><b>Sugiro ${ROT[t[5]]}.</b> ${t[6]}</p><div class="linha">${[['sim','','Aprovo'],['mudar','m','Com ajuste'],['nao','r','Não quero']].map(b=>`<button class="bt ${b[1]}" data-k="${t[0]}" data-v="${b[0]}">${b[2]}</button>`).join('')}</div><textarea id="nota-${t[0]}" data-n="${t[0]}" aria-label="O que ajustar em ${t[1]}" placeholder="O que ajustar?" hidden></textarea></article>`).join('')}</div></section>`).join('');
+$('perg').innerHTML=P.map(p=>`<article><h3>${p[1]}</h3><p style="margin-top:8px">${p[3]}</p><div class="linha">${p[2].map((o,i)=>`<button class="bt" data-p="${p[0]}" data-i="${i}">${o}</button>`).join('')}</div></article>`).join('');
+const por=(t,v)=>{R.v[t[0]]=v;if(v==='mudar'&&!R.n[t[0]]&&t[7])R.n[t[0]]=t[7]};
+function marca(){
+ document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',R.v[b.dataset.k]===b.dataset.v));
+ document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',R.p[b.dataset.p]===+b.dataset.i));
+ document.querySelectorAll('[data-n]').forEach(a=>{const k=a.dataset.n;a.hidden=R.v[k]!=='mudar';if(a!==document.activeElement)a.value=R.n[k]||''});
+ const q=v=>T.filter(t=>(R.v[t[0]]||'')===v).length,s=P.filter(p=>R.p[p[0]]==null).length;
+ $('conta').textContent=`Aprovadas: ${q('sim')}. Com ajuste: ${q('mudar')}. Recusadas: ${q('nao')}. Ideias sem resposta: ${q('')}. Perguntas sem resposta: ${s}.`;
+ $('todos').hidden=!q('')&&!s;$('desfaz').hidden=!antes;$('saida').textContent='';
+}
+$('chips').onclick=e=>{const b=e.target.closest('[data-x]');if(b)liga(b.dataset.x);else if(e.target.id==='limpa'){ex={cor:0,quem:0};try{localStorage.removeItem('cartao-exemplo')}catch(e){}pinta()}};
+$('corpo').onclick=e=>{const x=e.target.closest('[data-ver]');if(x){const k=x.dataset.ver;if(k==='cor'||k==='quem'||!ex[k])liga(k);$('tela').scrollIntoView({block:'center'});return}
+ const b=e.target.closest('[data-v]');if(!b)return;const t=T.find(t=>t[0]===b.dataset.k);por(t,R.v[t[0]]===b.dataset.v?'':b.dataset.v);antes=null;salva();marca()};
+$('corpo').oninput=e=>{const k=e.target.dataset.n;if(k){R.n[k]=e.target.value;salva()}};
+$('perg').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;const k=b.dataset.p,i=+b.dataset.i;if(R.p[k]===i)delete R.p[k];else R.p[k]=i;antes=null;salva();marca()};
+$('todos').onclick=()=>{antes=JSON.stringify(R);T.forEach(t=>{if(!R.v[t[0]])por(t,t[5])});P.forEach(p=>{if(R.p[p[0]]==null)R.p[p[0]]=0});salva();marca()};
+$('desfaz').onclick=()=>{R=JSON.parse(antes);antes=null;salva();marca()};
+$('copia').onclick=async()=>{const f=v=>T.filter(t=>(R.v[t[0]]||'')===v),j=v=>f(v).map(t=>t[1]).join(', '),l=['Cartão de Treinador personalizado'];
+ if(f('sim').length)l.push('Aprovo: '+j('sim'));f('mudar').forEach(t=>l.push(`Com ajuste, ${t[1]}: ${(R.n[t[0]]||'').trim()||'(sem detalhe)'}`));
+ if(f('nao').length)l.push('Não quero: '+j('nao'));if(f('').length)l.push('Sem resposta: '+j(''));
+ P.forEach(p=>l.push(`${p[1]} ${R.p[p[0]]==null?'(sem resposta)':p[2][R.p[p[0]]]}`));
+ const t=l.join('\n');try{await navigator.clipboard.writeText(t);$('saida').textContent='Copiado:\n'+t}catch(e){$('saida').textContent='Selecione e copie:\n'+t}};
+pinta();marca();
+}</script></body></html>

@@ -18,7 +18,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | Aviso de Repelente | Pergunta se quer usar outro | `repel_prompt` |
 | Versão na tela de título | “HGSS Remix v27” no canto da tela de cima, também no menu HOME e no menu L + R + Y | sempre ligado |
 | Logo na tela de título | Logo do remix no lugar do original, e “Remix por CARLOS MOZART” embaixo de “Developed by GAME FREAK” | sempre ligado |
-| Cartão de Treinador ao continuar | Personagem, insígnias, nome, dinheiro, Pokédex, lugar do save e tempo na tela de cima do menu inicial, que ficava preta. Ocupa a tela larga | sempre ligado |
+| Cartão de Treinador ao continuar | Personagem, as 16 insígnias dentro da moldura, nome, dinheiro, Pokédex, lugar do save e tempo na tela de cima do menu inicial, que ficava preta. Ocupa a tela larga | sempre ligado |
 | Tela larga | Menus e batalhas ocupam a tela de cima | `wide_layouts` e afins |
 | Centro Pokémon rápido | A enfermeira faz uma pergunta curta e cura, sem as falas de espera e despedida | `center_fast` (nova) |
 | Bola Presenteada a cada 10 | A Premier Ball: uma para cada 10 Poké Bolas da mesma compra; era só uma | `premier_10` (nova) |
@@ -306,6 +306,12 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Estrela nos shiny | `shiny_icon` | Desligado | Equipe, PC e batalha |
 | Trocar na captura | `catch_swap` | Desligado | Com seis na equipe, escolhe quem sai logo depois da batalha |
 | Nome de quem fala | `speaker_name` | Desligado | Etiqueta só nas falas que já traziam “Nome: ” no texto |
+| Parceiro no cartão | `card_mon` | Desligado | O primeiro da equipe ao lado do personagem, no cartão do menu inicial. Ainda não testado, como as cinco abaixo |
+| Equipe no cartão | `card_team` | Desligado | As insígnias de Johto e a equipe se revezam a cada 4 segundos |
+| Cartão: linha 1 | `card_line1` | Saldo | Ou passos, Ovos chocados, capturas ou vitórias na Liga |
+| Cartão: linha 2 | `card_line2` | Local | As mesmas escolhas |
+| Estrelas do cartão | `card_stars` | Desligado | R vira o cartão: vencer a Liga, completar a Pokédex Nacional (sem os míticos), 100 vitórias seguidas na Fronteira, ter o melhor recorde em todas as provas do Pokéathlon e ganhar a coroa de Folhas Brilhantes |
+| Foto do cartão | `card_photo` | Desligado | SELECT salva um PNG em `cartoes`, no cartão SD, com o Nº ID |
 
 Cuidados tomados:
 

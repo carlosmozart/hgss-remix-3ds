@@ -42,6 +42,12 @@ NOVAS = [
     ('kRxCatch', 'CATCH SWAP', 'catch_swap', SN, 'Trocar na captura', 'Com seis na equipe, a captura vai para o PC e o jogo pergunta quem você quer trocar por ela.'),
     ('kRxRepel', 'REPEL STEPS', 'repel_steps', SN, 'Passos do Repelente', 'Mostra no canto da tela de cima quantos passos faltam para o Repelente acabar.'),
     ('kRxSpeaker', 'SPEAKER NAME', 'speaker_name', SN, 'Nome de quem fala', 'O nome sai da fala e aparece numa etiqueta sobre a caixa de texto.'),
+    ('kRxCardMon', 'CARD PARTNER', 'card_mon', SN, 'Parceiro no cartão', 'O primeiro Pokémon da equipe aparece ao seu lado no cartão do menu inicial. As opções do cartão valem na próxima vez que esse menu abrir.'),
+    ('kRxCardTeam', 'CARD TEAM', 'card_team', SN, 'Equipe no cartão', 'No cartão do menu inicial, as insígnias de Johto e a sua equipe se revezam a cada 4 segundos.'),
+    ('kRxCardL1', 'CARD LINE 1', 'card_line1', ['MONEY', 'STEPS', 'EGGS', 'CAUGHT', 'LEAGUE WINS'], 'Cartão: linha 1', 'O que o cartão do menu inicial mostra no lugar do saldo.'),
+    ('kRxCardL2', 'CARD LINE 2', 'card_line2', ['PLACE', 'STEPS', 'EGGS', 'CAUGHT', 'LEAGUE WINS'], 'Cartão: linha 2', 'O que o cartão do menu inicial mostra no lugar do local.'),
+    ('kRxCardStars', 'CARD STARS', 'card_stars', SN, 'Estrelas do cartão (R)', 'R no menu inicial vira o cartão e mostra o que falta para cada uma das cinco estrelas.'),
+    ('kRxCardPhoto', 'CARD PHOTO', 'card_photo', SN, 'Foto do cartão (SELECT)', 'SELECT no menu inicial salva o cartão como imagem na pasta cartoes do cartão SD. O seu número de ID aparece nela.'),
 ]
 
 LINHAS = [
@@ -132,7 +138,8 @@ GRUPOS = {
         ('Batalha', ['kRxBall', 'kRxField', 'kRxCatch', 'kRxPickup', 'kRxLeaders']),
         ('Bolsa', ['kRxReg', 'kRxSort', 'kRxMany', 'kRxRepel']),
         ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry', 'kRxEvents']),
-        ('Ovos e Dex', ['kRxEgg', 'kRxDaycare', 'kRxDexItems', 'kRxDexBonus'])],
+        ('Ovos e Dex', ['kRxEgg', 'kRxDaycare', 'kRxDexItems', 'kRxDexBonus']),
+        ('Cartão', ['kRxCardMon', 'kRxCardTeam', 'kRxCardL1', 'kRxCardL2', 'kRxCardStars', 'kRxCardPhoto'])],
 }
 for _aba, _grupos in GRUPOS.items():
     _i = ABAS.index(_aba)
@@ -163,6 +170,7 @@ VALORES = {
     'CLOSE': 'Perto', 'WIDE': 'Larga', 'HIGH': 'Alta', 'NATIVE': 'Largo', 'INSTANT': 'Na hora',
     'PARTNER': 'Parceiro', 'FESTIVALS': 'Festivais', 'A: EXPORT': 'A: exportar', 'EXPORT ON CLOSE': 'Ao fechar',
     'GEN 6': 'Geração 6', 'BALANCED': 'Equilibrado', '1.25X': '1,25X', '1.5X': '1,5X', '+ EARLIER FORMS': '+ evoluções', 'BY TYPE': 'Por tipo', 'BY NAME': 'Por nome', 'ALWAYS': 'Sempre',
+    'MONEY': 'Saldo', 'PLACE': 'Local', 'STEPS': 'Passos', 'EGGS': 'Ovos', 'CAUGHT': 'Capturas', 'LEAGUE WINS': 'Liga',
 }
 # valores que ficam como estao
 IGUAIS = {'1:1', '-2', '-1', '0', '+1', '+2', '1X', '2X', '4X', '1', '2', '3', '4', '5', '6',

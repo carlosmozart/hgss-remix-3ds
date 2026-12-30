@@ -420,7 +420,7 @@ troca('render3ds.cpp', ' if(k<0)return;const int ty=P3DS_MoveHint[6+k];',
 
 # --- telas no jeito do emerald3ds (remix_telas.h, gancho 9571)
 troca('psp_ctru.c', 'volatile int P3DS_CampoInfo[48];', """/* remix: gancho 9571 */
-volatile int P3DS_RemixEfeito[16], P3DS_RemixMenu[8], P3DS_RemixLista[8], P3DS_RemixRepel; int P3DS_RemixCartao; int P3DS_RemixUltimaBola;
+volatile int P3DS_RemixEfeito[16], P3DS_RemixMenu[8], P3DS_RemixLista[8], P3DS_RemixRepel; int P3DS_RemixCartao, P3DS_RemixFoto; int P3DS_RemixUltimaBola;
 char P3DS_RemixBolaNome[32], P3DS_RemixListaNome[4][32];
 volatile int P3DS_CampoInfo[48];""")
 #     efetividade: o resultado vem do jogo; "Efetivo" tambem aparece, e a opcao ganha "Sempre"
@@ -448,6 +448,9 @@ troca(r, 'const u32*cyImg=cyFrame(txOk);', 'const u32*cyImg=cyFrame(txOk);if(!cy
 troca(r, '  if(cy.open)cyInput(kd,kh);\n', '  if(cy.open)cyInput(kd,kh);else if(rtL.aberta)rtTeclas(kd,kh);\n')
 troca(r, 'if(cy.release&&!cy.open){const u32 m=', 'if(cy.release&&!cy.open){const u32 m=KEY_CPAD_UP|KEY_CPAD_DOWN|')
 troca(r, 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);', 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);drawRepel(tt);if(stereo)drawRepel((u32*)eyeR);')
+#     foto do cartao: a tela de cima ja pronta, sem as laterais
+troca(r, ' const u32 *top=(power&0x8000)?display[0]:display[1],*bot=(power&0x8000)?display[1]:display[0];\n',
+      ' const u32 *top=(power&0x8000)?display[0]:display[1],*bot=(power&0x8000)?display[1]:display[0];\n if(P3DS_RemixFoto&&!bStale&&!(power&0x8000)){P3DS_RemixFoto=0;rtFoto(top);} /* remix */\n')
 #     cartao do menu inicial na tela larga
 troca(r, ' if(titleWideValid){P3DS_WideStrip[0]', ' if(rtCartaoLados()){P3DS_WideStrip[0]=P3DS_WideStrip[1]=rtLado;P3DS_WideFxOn=1;} /* remix */\n if(titleWideValid){P3DS_WideStrip[0]')
 #     IVs e EVs: tocar no botao da pagina aberta faz o mesmo que o Y
