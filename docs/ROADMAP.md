@@ -160,8 +160,9 @@ serve para isso.
         a evolução por troca de verdade continua funcionando.
 - [ ] Rotina para atualizar a base: ramo separado, build, lista curta de testes e
       só então fusão.
-- [ ] Adaptar o `release_audit.py` do emerald3ds: recusar ROMs, saves, binários
-      e trechos da ROM.
+- [x] Auditoria (`tools/auditoria.py`, escrita do zero): recusa ROM, save, jogo pronto, gráficos do jogo, trechos
+      da ROM, falas em inglês, imagem sem origem anotada e dados pessoais, também nos commits antigos. Em 30/12/2026,
+      0 recusados.
 - [x] Créditos do port, do pspoke, do melonDS e da decompilação ([CREDITOS.md](CREDITOS.md)).
 - [ ] Guardar cópias locais do port, do pspoke e das duas decompilações fixadas.
 - [ ] Decidir o destino do fork atual. Apagá-lo é decisão sua; a cópia local
@@ -606,7 +607,8 @@ no console e uma linha no changelog.
       Windows sem o Ubuntu.
 - [ ] Não publicar ROM, `.cia` nem arquivo de mensagens pronto: ele mistura nossa
       tradução com textos do jogo.
-- [ ] Auditoria antes de publicar.
+- [x] Auditoria antes de publicar: o GitHub a roda antes de criar o instalador e de publicar a página. Falta ver
+      a primeira execução lá. O `.exe` pronto não é aberto; só os arquivos de que ele é feito.
 - [ ] Guia de instalação, changelog, créditos e problemas conhecidos.
 - [ ] Oferecer a tradução ao port original, depois do seu teste e autorização.
 

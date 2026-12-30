@@ -19,6 +19,8 @@ jobs:
       url: ${{ steps.pagina.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Auditoria (nada do jogo pode ir junto)
+        run: python3 tools/auditoria.py docs/divulgacao
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs/divulgacao

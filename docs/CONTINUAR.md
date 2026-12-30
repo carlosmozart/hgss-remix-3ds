@@ -67,7 +67,14 @@ python tools/montar_dialogos.py
 python tools/localize_portuguese.py --check
 ```
 
-Os dois últimos precisam terminar com 0 erros. Os testes `port/ajustes/teste_*.py` precisam da árvore
+Os dois últimos precisam terminar com 0 erros. Antes de publicar, rode também a auditoria, que recusa ROM,
+save, gráficos do jogo e dados pessoais; imagem nova precisa da origem anotada em `tools/auditoria.toml`:
+
+```powershell
+python tools/auditoria.py --historico --rom SUA_ROM.nds
+```
+
+Os testes `port/ajustes/teste_*.py` precisam da árvore
 do jogo preparada no Ubuntu: não rodam aqui.
 
 ## Para o Claude

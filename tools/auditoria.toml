@@ -1,0 +1,21 @@
+# Exceções de tools/auditoria.py. Toda imagem, som ou binário publicado precisa de uma linha aqui, dizendo de onde veio.
+# Só anote depois de olhar o arquivo: nada tirado do jogo pode entrar.
+
+[origem]
+"soulsilverremix.jpeg" = "Logo provisório entregue pelo autor do remix; arte com o Lugia, não tirada da ROM"
+"card2.jpeg" = "Ícone entregue pelo autor do remix; arte com o Lugia, não tirada da ROM"
+"docs/divulgacao/logo.jpg" = "soulsilverremix.jpeg reduzido"
+"docs/divulgacao/logo.webp" = "soulsilverremix.jpeg reduzido"
+"docs/divulgacao/icone.png" = "card2.jpeg reduzido"
+"instalador/logo.png" = "soulsilverremix.jpeg reduzido"
+"instalador/icone.png" = "card2.jpeg reduzido"
+"instalador/icone.ico" = "card2.jpeg reduzido"
+"port/ajustes/plataforma/remix_logo.png" = "soulsilverremix.jpeg recortado"
+"port/ajustes/plataforma/remix_banner.png" = "soulsilverremix.jpeg recortado"
+"port/ajustes/plataforma/remix_icon.png" = "card2.jpeg reduzido"
+
+# Caminhos de exemplo, que não são de ninguém
+[livres]
+"instalador/teste_instalador.py" = ["/home/fulano/"]
+"tools/teste_auditoria.py" = ["/home/fulano/"]
+"tools/auditoria.toml" = ["/home/fulano/"]

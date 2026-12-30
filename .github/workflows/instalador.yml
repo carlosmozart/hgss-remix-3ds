@@ -24,6 +24,8 @@ jobs:
         run: |
           $v = python -c "import instalador; print('v' + instalador.VERSAO)"
           if ($v -ne $env:GITHUB_REF_NAME) { throw "instalador.py diz $v, a marca diz $env:GITHUB_REF_NAME" }
+      - name: Auditoria (nada do jogo pode ir junto)
+        run: python ../tools/auditoria.py
       - run: python teste_instalador.py
       - run: python -m pip install pyinstaller==6.*
       - name: Criar o .exe
