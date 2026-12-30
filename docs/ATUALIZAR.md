@@ -82,8 +82,5 @@ compilação.
 
 **PKHeX:** o cenário e o Terminal não mudam nenhum Pokémon. Os presentes dos eventos ficariam fora.
 
-**Para melhorar na nossa Última Bola**, visto na comparação e ainda não mudado:
-
-- a do port não joga a Bola se o selvagem está fora de alcance (Voar, Cavar) ou atrás de um Substituto. A nossa não confere
-  isso, e a Bolsa do jogo tem uma recusa própria para Pokémon fora de vista;
-- a do port nunca escolhe a Bola Mestra. A nossa lembra a última usada, qualquer que seja.
+**O que a comparação melhorou na nossa Última Bola** (ajuste `9568`, em 30/12/2026, ainda sem compilar): ela não joga mais
+contra Pokémon fora de alcance (Voar, Cavar) ou atrás de um Substituto, e nunca escolhe a Bola Mestra.

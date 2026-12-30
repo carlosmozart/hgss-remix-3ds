@@ -16,6 +16,8 @@ Antes de lançar: tirar os ◻ do que passou nos testes e apagar o que não pass
   em jogo.
 - ◻ **Cartão de Treinador do menu inicial:** a cor segue as suas estrelas, e as 16 insígnias ficam dentro do cartão. Dá
   para mostrar o parceiro ou a equipe, escolher os dados, ver como ganhar cada estrela e salvar o cartão como imagem.
+- ◻ **Última Bola:** o botão some quando o Pokémon está fora de alcance ou com Substituto, e nunca escolhe a Bola Mestra.
+- ◻ **Escolher a Bola:** opção nova que abre, no menu da batalha, uma lista para trocar a Bola do botão.
 
 ### Tradução
 

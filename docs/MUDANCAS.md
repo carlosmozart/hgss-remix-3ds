@@ -292,7 +292,8 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Trocar itens entre a equipe | `swap_items` | Desligado | TROCAR no menu do item |
 | Curar a equipe | `party_heal` | Ligado | Y duas vezes na tela da equipe |
 | Usar vários de uma vez | `use_many` | Ligado | Escolhe a quantidade ao usar Doce Raro ou vitamina |
-| Última Bola | `last_ball` | Ligado | Botão no menu da batalha com a Bola e quantas restam; o toque joga. L mostra a Bola, e L de novo joga |
+| Última Bola | `last_ball` | Ligado | Botão no menu da batalha com a Bola e quantas restam; o toque joga. L mostra a Bola, e L de novo joga. Some quando o selvagem está fora de alcance (Voar, Cavar) ou com Substituto, como a Bolsa recusa; nunca escolhe a Bola Mestra |
+| Escolher a Bola | `pick_ball` | Desligado | Botão com uma seta ao lado da Última Bola (ou SELECT) abre a lista das Bolas, com toque; a escolhida passa a ser a do botão. A Bola Mestra fica só na Bolsa. Precisa da Última Bola ligada. Ideia do menu do emerald3ds; ajuste `9572` |
 | Atributos, clima e turnos | `battle_field` | Desligado | Etiquetas no menu da batalha e página CAMPO no Y |
 | Organizar a Bolsa | `bag_sort` | Desligado | Por tipo ou por nome, ao abrir. A nova ordem fica no save |
 | Mais itens registrados | `more_reg` | Desligado | Y abre a lista, com toque; R + Y e L + Y usam os dois últimos. O save só guarda dois: estes ficam no `config.txt` |

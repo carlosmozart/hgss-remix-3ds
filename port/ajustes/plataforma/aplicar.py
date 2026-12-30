@@ -526,7 +526,7 @@ troca('render3ds.cpp', ' if(k<0)return;const int ty=P3DS_MoveHint[6+k];',
 # --- telas no jeito do emerald3ds (remix_telas.h, gancho 9571)
 troca('psp_ctru.c', 'volatile int P3DS_CampoInfo[48];', """/* remix: gancho 9571 */
 volatile int P3DS_RemixEfeito[16], P3DS_RemixMenu[8], P3DS_RemixLista[8], P3DS_RemixRepel; int P3DS_RemixCartao, P3DS_RemixFoto; int P3DS_RemixUltimaBola;
-char P3DS_RemixBolaNome[32], P3DS_RemixListaNome[4][32];
+char P3DS_RemixBolaNome[32], P3DS_RemixListaNome[4][32]; volatile int P3DS_RemixBolas[56]; char P3DS_RemixBolasNome[24][32]; /* 9572 */
 volatile int P3DS_CampoInfo[48];""")
 #     efetividade: o resultado vem do jogo; "Efetivo" tambem aparece, e a opcao ganha "Sempre"
 troca(r, '"type_hint",2,{"OFF","ON"}', '"type_hint",3,{"OFF","ON","ALWAYS"}')
@@ -551,7 +551,7 @@ troca(r, '#include "ss3ds_huntui.h"\n', '#include "ss3ds_huntui.h"\n#include "re
 troca(r, ' drawTypeHint((u32*)bot);', ' drawMenuBatalha((u32*)bot);drawTypeHint((u32*)bot);')
 troca(r, 'const u32*cyImg=cyFrame(txOk);', 'const u32*cyImg=cyFrame(txOk);if(!cyImg)cyImg=rtQuadro(txOk); /* remix */')
 troca(r, '  if(cy.open)cyInput(kd,kh);\n', '  if(cy.open)cyInput(kd,kh);else if(rtL.aberta)rtTeclas(kd,kh);\n')
-troca(r, 'if(cy.release&&!cy.open){const u32 m=', 'if(cy.release&&!cy.open){const u32 m=KEY_CPAD_UP|KEY_CPAD_DOWN|')
+troca(r, 'if(cy.release&&!cy.open){const u32 m=', 'if(cy.release&&!cy.open){const u32 m=KEY_CPAD_UP|KEY_CPAD_DOWN|KEY_CPAD_LEFT|KEY_CPAD_RIGHT|')
 troca(r, 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);', 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);drawRepel(tt);if(stereo)drawRepel((u32*)eyeR);')
 #     foto do cartao: a tela de cima ja pronta, sem as laterais
 troca(r, ' const u32 *top=(power&0x8000)?display[0]:display[1],*bot=(power&0x8000)?display[1]:display[0];\n',

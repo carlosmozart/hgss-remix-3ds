@@ -130,6 +130,22 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - evoluir depois de uma batalha, com pedra e com Doce Raro: as laterais continuam a borda e não piscam;
   - trocar com um personagem do jogo: o mesmo. Se a borda tiver desenho, podem aparecer riscos horizontais;
   - logo depois da cena, batalha, mapa e menu da equipe têm as laterais de sempre.
+- [ ] Última Bola, compilar (`9568_remix_bola.*`), contra um selvagem:
+  - batalha comum: o botão aparece, e o toque ou L duas vezes jogam a Bola, como antes;
+  - selvagem que usou Voar ou Cavar, no turno em que some: o botão some e L não faz nada; ele volta no turno seguinte.
+    Abra a Bolsa nesse turno: o jogo também recusa a Bola;
+  - selvagem com Substituto: o mesmo, até o boneco quebrar;
+  - jogar a Bola Mestra pela Bolsa: na batalha seguinte, o botão mostra outra Bola.
+- [ ] Escolher a Bola, compilar (`9572_remix_escolher_bola.*`, `aplicar.py`, `menu_pt.py`, `remix_cfg.h`, `remix_telas.h`).
+  Ligar em L + R + Y, REMIX, Batalha, “Escolher a Bola”, com dois tipos de Bola ou mais na Bolsa:
+  - o botão com a seta aparece à esquerda da Última Bola; o toque nele não escolhe LUTAR;
+  - a seta e SELECT abrem a lista; toque e A escolhem, B e o X vermelho fecham sem mudar nada;
+  - a Bola escolhida aparece no botão, e o toque nele joga essa mesma Bola;
+  - com a lista aberta, o menu da batalha não se mexe; ao fechar, nada é escolhido sozinho;
+  - mais de 12 tipos: L e R mudam de página;
+  - a Bola Mestra não está na lista; com um tipo só, a seta some;
+  - com “Campo na batalha” ligado, as etiquetas do clima não passam por cima da seta;
+  - com a opção desligada, tudo fica como antes. Os itens registrados (Y no mapa) usam a mesma tela: confira também.
 - [ ] Luzes e personagens duplicados, com `60 FPS FIELD` ligado (`plataforma/aplicar.py`):
   - Ecruteak à noite, parado e andando: cada luz fica no lugar, sem outra ao lado; ver por alguns minutos;
   - personagens, cercas e árvores iguais lado a lado também não saem do lugar; ver a pé e de bicicleta;

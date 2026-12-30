@@ -28,6 +28,7 @@ NOVAS = [
     ('kRxHeal', 'HEAL PARTY', 'party_heal', SN, 'Curar a equipe', 'Na tela da equipe, Y duas vezes cura todos com os remédios da Bolsa, do mais fraco ao mais forte.'),
     ('kRxMany', 'USE MANY', 'use_many', SN, 'Usar vários', 'Escolha quantos Doces Raros ou vitaminas usar de uma vez.'),
     ('kRxBall', 'LAST BALL', 'last_ball', SN, 'Última Bola', 'Contra um Pokémon selvagem, um botão mostra a última Bola usada e quantas restam. Toque nele, ou aperte L duas vezes, para jogar.'),
+    ('kRxPick', 'PICK BALL', 'pick_ball', SN, 'Escolher a Bola', 'Ao lado da Última Bola, um botão com uma seta abre a lista das suas Bolas; SELECT também abre. A Bola Mestra fica só na Bolsa.'),
     ('kRxField', 'FIELD PAGE', 'battle_field', SN, 'Campo na batalha', 'O menu da batalha mostra o clima, os atributos alterados e as barreiras, com os turnos. Y abre a página completa.'),
     ('kRxSort', 'BAG SORT', 'bag_sort', ['OFF', 'BY TYPE', 'BY NAME'], 'Organizar a Bolsa', 'Ao abrir a Bolsa, põe os itens em ordem. A nova ordem fica no save.'),
     ('kRxReg', 'MORE SHORTCUTS', 'more_reg', SN, 'Mais itens registrados', 'Registre até quatro itens na Bolsa. Y abre a lista, com toque; R + Y e L + Y usam os dois últimos direto. Registre de novo para tirar.'),
@@ -135,7 +136,7 @@ GRUPOS = {
     'REMIX': [
         ('EXP', ['kRxExpMult', 'kRxExpShare', 'kRxShareStart', 'kRxCatchExp', 'kRxLevelCap']),
         ('Equipe', ['kRxHeal', 'kRxRelearn', 'kRxRename', 'kRxSwap', 'kRxRelease', 'kRxHpType', 'kRxStar']),
-        ('Batalha', ['kRxBall', 'kRxField', 'kRxCatch', 'kRxPickup', 'kRxLeaders']),
+        ('Batalha', ['kRxBall', 'kRxPick', 'kRxField', 'kRxCatch', 'kRxPickup', 'kRxLeaders']),
         ('Bolsa', ['kRxReg', 'kRxSort', 'kRxMany', 'kRxRepel']),
         ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry', 'kRxEvents']),
         ('Ovos e Dex', ['kRxEgg', 'kRxDaycare', 'kRxDexItems', 'kRxDexBonus']),
