@@ -16,6 +16,22 @@ O HGSS Remix é um projeto **novo e independente**, de Carlos Mozart. Ele usa pa
 O código do port e o do remix foram escritos com ajuda do Claude (Anthropic). A lista completa do port está no
 `docs/THIRD_PARTY.md` dele.
 
+## Tradução
+
+A tradução para o português do Brasil é de Carlos Mozart, com ajuda do Claude (Anthropic). Ela aproveita textos de dois
+projetos do mesmo autor, o HoennKantoWiki e o Pokémon Emerald para 3DS. Os nomes oficiais do Brasil foram conferidos na
+[Bulbapedia](https://bulbapedia.bulbagarden.net/), que também serviu para a lista de defeitos do jogo original.
+
+## Imagens
+
+O logo e o ícone com o Lugia foram entregues pelo autor do remix e são provisórios. **A confirmar antes do lançamento:**
+quem fez os dois desenhos e se podem ser usados.
+
+## Ideias
+
+Várias opções seguem ideias de outros jogos e projetos, refeitas aqui sem copiar código: o Emerald para 3DS, os jogos
+oficiais mais novos e as versões Recharged Yellow e Recharged Emerald, de Jaizu.
+
 ## Regras
 
 - O remix usa e altera código GPL-3.0. Por isso, o código do remix também é GPL-3.0, com o fonte disponível para quem receber o jogo.

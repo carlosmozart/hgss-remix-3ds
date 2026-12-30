@@ -612,7 +612,9 @@ no console e uma linha no changelog.
       tradução com textos do jogo.
 - [x] Auditoria antes de publicar: o GitHub a roda antes de criar o instalador e de publicar a página. Falta ver
       a primeira execução lá. O `.exe` pronto não é aberto; só os arquivos de que ele é feito.
-- [ ] Guia de instalação, changelog, créditos e problemas conhecidos.
+- [ ] Guia de instalação, changelog, créditos e problemas conhecidos. Escritos em 30/12/2026:
+      [GUIA.md](GUIA.md), [NOVIDADES.md](NOVIDADES.md) e [CREDITOS.md](CREDITOS.md). Falta a revisão do autor, a origem
+      do logo e do ícone e acertar as novidades depois dos testes (os itens com ◻).
 - [ ] Oferecer a tradução ao port original, depois do seu teste e autorização.
 
 **Pronto quando:** alguém de fora instala e joga seguindo só o guia.
