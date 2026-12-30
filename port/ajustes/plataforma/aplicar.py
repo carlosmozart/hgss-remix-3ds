@@ -117,6 +117,31 @@ troca('render3ds.cpp', '  if(!P3DS_WideStrip[0]&&fillReady&&gpuOk==1){',
       '  {const int pv=act&&P3DS_WideStrip[0]?rxPreview():-1;if(pv>=0){static u32 pvb[2][64*192];for(int e=0;e<2;e++)if(P3DS_WideStrip[e]){const u32*o=P3DS_WideStrip[e];\n'
       '   for(int i=0;i<64*192;i++){const u32 c=o[i];pvb[e][i]=((((c>>24)*pv)>>4)<<24)|((((c>>16&255)*pv)>>4)<<16)|((((c>>8&255)*pv)>>4)<<8)|255;}P3DS_WideStrip[e]=pvb[e];}}} /* remix */\n'
       '  if(!P3DS_WideStrip[0]&&fillReady&&gpuOk==1){')
+# loja: a faixa da descricao (BG1, linhas 141 a 191) vai de uma borda a outra do DS, e as laterais mostravam so o cenario. Ela
+# continua nas laterais, linha a linha; no modo NATIVE tambem embaixo. Reconhecida pelo desenho: as duas bordas iguais em
+# todas essas linhas e nada nas cinco de cima (shop_menu.c, narc a/0/6/0, telas 2 e 3).
+troca('render3ds.cpp', '/* Extend each covered DS edge pixel outwards, including all four corners.',
+      '/* remix: faixa da loja; cor de cada linha (0xRRGGBBAA) em cor[141..191] */\n'
+      'static bool rxLoja(u32*cor){const u32 dc=reg32(0);const unsigned c=reg16(10);if(!P3DS_InField||(dc&0x208)!=0x208||(c&0x80)||(c&3)>=(reg16(8)&3))return false;\n'
+      ' const unsigned w=(c>>14)&1?64:32,h=(c>>14)&2?64:32,charb=((c>>2)&15)*0x4000+((dc>>24)&7)*0x10000,mapb=((c>>8)&31)*0x800+((dc>>27)&7)*0x10000;\n'
+      ' auto px=[&](unsigned x,unsigned y)->int{x=(x+reg16(0x14))&(w*8-1);y=(y+reg16(0x16))&(h*8-1);const unsigned tx=x>>3,ty=y>>3;\n'
+      '  const u16 me=*(const u16*)(GPU::VRAMFlat_ABG+((mapb+((tx>>5)+(ty>>5)*(w>>5))*0x800+((ty&31)*32+(tx&31))*2)&0x7FFFF));\n'
+      '  unsigned fx=x&7,fy=y&7;if(me&0x400)fx=7-fx;if(me&0x800)fy=7-fy;const u8 q=GPU::VRAMFlat_ABG[(charb+(me&0x3FF)*32+fy*4+(fx>>1))&0x7FFFF];\n'
+      '  const unsigned ci=(fx&1)?q>>4:q&15;return ci?(int)(((const u16*)GPU::Palette)[(me>>12)*16+ci]&0x7FFF):-1;};\n'
+      ' for(int y=191;y>=136;y--){const int a=px(0,y),b=px(255,y);if(y<141){if(a>=0||b>=0)return false;continue;}if(a<0||a!=b)return false;\n'
+      '  const u32 r=a&31,g=(a>>5)&31,l=(a>>10)&31;cor[y]=(((r<<3)|(r>>2))<<24)|(((g<<3)|(g>>2))<<16)|(((l<<3)|(l>>2))<<8)|255;}\n'
+      ' return true;}\n'
+      '/* Extend each covered DS edge pixel outwards, including all four corners.')
+troca('render3ds.cpp', '  if(!P3DS_WideStrip[0]&&fillReady&&gpuOk==1){',
+      '  {static u32 ljc[192],ljb[2][64*192];const bool lj=act&&P3DS_WideStrip[0]&&rxLoja(ljc);\n'
+      '   {static bool lp;if(lj!=lp){lp=lj;PSPNativeMemLog("[WIDE] remix: faixa da loja nas laterais %s",lj?"ligada":"desligada");}}\n'
+      '   if(lj)for(int e=0;e<2;e++)if(P3DS_WideStrip[e]){memcpy(ljb[e],P3DS_WideStrip[e],sizeof ljb[e]);for(int y=141;y<192;y++)for(int x=0;x<64;x++)ljb[e][y*64+x]=ljc[y];P3DS_WideStrip[e]=ljb[e];}} /* remix */\n'
+      '  if(!P3DS_WideStrip[0]&&fillReady&&gpuOk==1){')
+troca('render3ds.cpp', ' return out.dirty;\n}\n/* battle_area (gpucomp.c) */',
+      ' {static u32 cor[192];if(rxLoja(cor)){const unsigned mb=reg16(0x6C),md=mb>>14;unsigned mf=mb&31;if(mf>16)mf=16; /* remix: esta parte nao recebe o escurecimento da tela */\n'
+      '  for(int y=141;y<216;y++){u32 c=cor[y<192?y:191];if(mf&&(md==1||md==2)){u32 o=255;for(int k=8;k<32;k+=8){u32 v=(c>>k)&255;v=md==1?v+(255-v)*mf/16:v-v*mf/16;o|=v<<k;}c=o;}\n'
+      '   for(int x=-72;x<328;x++)if(y>=192||x<0||x>=256)out.put(x,y,c);}}}\n'
+      ' return out.dirty;\n}\n/* battle_area (gpucomp.c) */')
 # o botao CAIXAS da equipe e desenhado por cima da tela pronta: ficava aceso com a tela ja escura
 troca('render3ds.cpp', 'const bool chip=P3DS_MobilePcChipFooterShown();',
       'const unsigned rmb=reg16((power&0x8000)?0x106C:0x6C);const bool chip=P3DS_MobilePcChipFooterShown()&&!((rmb>>14)&&(rmb&31));')

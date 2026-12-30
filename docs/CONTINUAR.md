@@ -134,6 +134,10 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - Ecruteak à noite, parado e andando: cada luz fica no lugar, sem outra ao lado; ver por alguns minutos;
   - personagens, cercas e árvores iguais lado a lado também não saem do lugar; ver a pé e de bicicleta;
   - o movimento continua tão suave quanto antes, também ao entrar e sair de casas.
+- [ ] Faixa da loja (`plataforma/aplicar.py`):
+  - comprar e vender num Poké Mart: a faixa da descrição vai de um lado ao outro da tela, sem emenda visível;
+  - ver também uma loja que não vende por dinheiro, e com as telas larga e NATIVE;
+  - ao abrir e fechar a loja, a faixa surge e some junto com o centro; fora da loja, nada muda nas laterais.
 - [ ] Geonet: países em ordem (África do Sul depois de Afeganistão) e o lugar escolhido é o que fica marcado;
   ver também uma região, como Brasil > São Paulo.
 

@@ -137,7 +137,8 @@ primeira visita a cada mapa. Ficam na Fase 10.
       repetido só faz par de perto (`aplicar.py`). A simulação repete o defeito e some com a correção. Falta
       compilar e ver.
 - [ ] Na loja, a faixa com a descrição do item continua com a largura do DS, no meio da
-      tela larga.
+      tela larga. Agora ela segue até as bordas da tela, com a mesma cor de cada linha; no modo NATIVE, também
+      embaixo (`aplicar.py`). Falta compilar e ver.
 
 ## Erros corrigidos
 
