@@ -189,7 +189,12 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - o cartão de cima aparece uma vez só, na posição certa e sem estar de cabeça para baixo, nas telas larga, esticada
     e NATIVE; ao fechar, some junto com o menu. No log, `[REMIX] cartao do menu: camada pronta`;
   - abrir e fechar o menu umas 20 vezes, no campo e na batalha: não trava nem perde memória;
-  - painel de toque, mapa, DexNav, página ZR e dados de batalha: cores novas, sem letra branca sobre dourado.
+  - painel de toque, mapa, DexNav, página ZR e dados de batalha: cores novas, com o título das páginas de batalha legível;
+  - na tela de cima, com letra inteira e sem cortar: nome de quem fala (encostado na caixa, sem cobrir o texto), aviso
+    de item da Habilidade Pegar (testar com apelido e item compridos) e passos do Repelente;
+  - painel: botão tocado com letra escura, e botão desativado legível, mas mais fraco que os outros;
+  - slot de GBA: linha escolhida em dourado, “EM USO” e “A: INSERIR   B: FECHAR” inteiros; miniaturas do mapa e do
+    DexNav com fundo grafite.
 - [ ] Caminho até Red (`9570`, `9581`, `9586`), depois da Liga:
   - **Chefes mais difíceis** ligado: no Dojo, Falkner chega ao 72, Blaine ao 75 e Blue ao 82; a última revanche de um
     treinador do telefone segue [TELEFONE.md](TELEFONE.md);

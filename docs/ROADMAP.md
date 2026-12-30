@@ -551,6 +551,9 @@ A lista, com o efeito e a chave de cada função, está em
 - [x] Interface do port em branco, prata e dourado, com letra mais grossa no menu L + R + Y (pedido de 30/12/2026):
       `plataforma/interface.py` e `plataforma/remix_menu.h`. O texto da tela de cima do menu era reduzido e depois
       esticado; agora é desenhado no tamanho da tela. Visto só em imagem simulada: falta compilar e testar.
+- [x] Revisão da interface, em 30/12/2026: letra inteira nas etiquetas da tela de cima e no slot de GBA, mais contraste
+      nas páginas de batalha e nos botões do painel, e fundo grafite nas miniaturas. O verde continua nos pinos e no
+      fundo do mapa. Visto só em imagem simulada: falta compilar e testar.
 - [x] Caminho até Red: as sete propostas de [roteiro/caminho_red.html](roteiro/caminho_red.html) foram aprovadas em
       30/12/2026 e programadas. Dojo de 72 a 75 e [telefone](TELEFONE.md) de 66 a 72, na opção `boss_teams`;
       [19 veteranos](VETERANOS.md) com uma luta por dia (`veterans`, ajuste 9586); e selvagens de 60 a 70

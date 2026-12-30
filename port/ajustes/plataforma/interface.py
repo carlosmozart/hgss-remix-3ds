@@ -32,7 +32,7 @@ SOLTAS = {
     ('ss3ds_blnative.h', 'bnRGB'): {
         '46, 208, 155': OURO, '24, 153, 115': OURO2, '40, 190, 142': '255, 226, 140', '26, 108, 95': '176, 122, 20', '24, 120, 72': '92, 72, 30',
         '104, 200, 140': '244, 196, 72', '0, 84, 64': TINTA_OURO, '7, 33, 54': '74, 80, 98', '200, 208, 211': '222, 226, 234', '77, 100, 114': '110, 117, 138',
-        '60, 80, 94': '88, 94, 114', '246, 93, 77': OURO, '212, 59, 60': OURO2},
+        '60, 80, 94': '88, 94, 114', '246, 93, 77': OURO, '212, 59, 60': OURO2, '150, 160, 170': '100, 106, 122'},
     ('ss3ds_pgmap.h', 'SUI_RGB'): {
         '176, 214, 196': '196, 203, 217', '214, 240, 230': '240, 243, 248', '168, 218, 196': '196, 203, 217', '200, 232, 218': '220, 225, 235',
         '190, 214, 206': '172, 180, 196', '40, 130, 100': '110, 117, 138', '14, 120, 90': GRAFITE, '12, 110, 84': '84, 90, 110', '140, 170, 160': '176, 182, 196',
@@ -46,8 +46,8 @@ SOLTAS = {
 }
 # paginas de batalha: letra clara sobre grafite, com dourado no titulo e na aba escolhida
 BATALHA = {
-    'kBg0': '74, 80, 98', 'kBg1': '34, 38, 50', 'kBar0': '196, 140, 32', 'kBar1': '132, 88, 8', 'kBarSh': '60, 38, 0', 'kSh': '20, 23, 32', 'kDim': '196, 202, 216',
-    'kCard0': '92, 99, 120', 'kCard1': '58, 63, 80', 'kCardEdge': '196, 203, 217', 'kTrack': '34, 38, 50',
+    'kBg0': '74, 80, 98', 'kBg1': '34, 38, 50', 'kBar0': '156, 102, 10', 'kBar1': '112, 72, 4', 'kBarSh': '60, 38, 0', 'kSh': '20, 23, 32', 'kDim': '214, 219, 230',
+    'kCard0': '84, 90, 110', 'kCard1': '58, 63, 80', 'kCardEdge': '196, 203, 217', 'kTrack': '34, 38, 50',
 }
 
 
@@ -61,7 +61,7 @@ def nomes(textos, troca, arq, macro, cores):
 
 def aplica(troca, textos, carrega):
     u, s, r, g, m, x = 'ss3ds_settings_ui.h', 'ss3ds_sharptext.h', 'render3ds.cpp', 'gpuscale.c', 'ss3ds_pgmap.h', 'ss3ds_pgextra.h'
-    for a in (u, s, r, g, m, x, 'ss3ds_minimap.h', 'ss3ds_blnative.h', 'ss3ds_catchui.h'):
+    for a in (u, s, r, g, m, x, 'ss3ds_minimap.h', 'ss3ds_blnative.h', 'ss3ds_catchui.h', 'ss3ds_slot2.c'):
         carrega(a)
     # antes das cores: as faixas verdes tinham letra branca; no dourado ela sumiria, entao elas viram grafite
     grafite = f'suiMix(SUI_RGB({GRAFITE}), SUI_RGB({GRAFITE2}), '
@@ -79,8 +79,25 @@ def aplica(troca, textos, carrega):
         troca(m, v, n)
     troca(x, 'cap, SUI_RGB(255, 255, 255), kBlSelO);', 'cap, kBlSelO, kBlPress);')
     q = 'ss3ds_minimap.h'
-    troca(q, 't, pressed ? SUI_RGB(255, 255, 255) : on ? kBlText : SUI_RGB(150, 160, 170), pressed ? kBlSelO : kBlSilverHi);', 't, pressed ? kBlSelO : on ? kBlText : SUI_RGB(130, 136, 150), pressed ? kBlPress : kBlSilverHi);')
+    troca(q, 't, pressed ? SUI_RGB(255, 255, 255) : on ? kBlText : SUI_RGB(150, 160, 170), pressed ? kBlSelO : kBlSilverHi);', 't, pressed ? kBlSelO : on ? kBlText : SUI_RGB(100, 106, 122), pressed ? kBlPress : kBlSilverHi);')
     troca(q, 't, pressed ? SUI_RGB(255, 255, 255) : kBlText, pressed ? kBlSelO : kBlSilverHi);', 't, pressed ? kBlSelO : kBlText, pressed ? kBlPress : kBlSilverHi);')
+    n = 'ss3ds_blnative.h'
+    troca(n, 'if (on) bnTextO(c, x, y, label, WHITE, SEL_INK);', 'if (on) bnText(c, x, y, label, SEL_INK);')
+    troca(n, 'if (sel) bnTextO(c, tx, ty, t, SEL_TXT, SEL_TXT_O); else', 'if (sel) bnText(c, tx, ty, t, SEL_TXT_O); else')
+    troca(n, 'static void bnTextO(', 'static inline void bnTextO(')
+    # quadros das miniaturas: grafite. O verde do fundo do mapa e dos pinos fica: ali ele e do mapa ou diferencia
+    troca(m, 'x == 33 || y == 33 ? edge : SUI_RGB(0, 60, 46)', 'x == 33 || y == 33 ? edge : SUI_RGB(46, 51, 66)')
+    troca(m, '(d.state >= 3 ? SUI_RGB(0, 70, 54) : SUI_RGB(0, 60, 46))', '(d.state >= 3 ? SUI_RGB(62, 68, 86) : SUI_RGB(46, 51, 66))')
+    troca(m, 'suiMix(SUI_RGB(0, 70, 54), SUI_RGB(250, 250, 255), brightness, 31)', 'suiMix(SUI_RGB(46, 51, 66), SUI_RGB(250, 250, 255), brightness, 31)')
+    troca(x, 'suiPx(b, x, y, SUI_RGB(0, 60, 46)); /* dim the list behind */', 'suiPx(b, x, y, SUI_RGB(46, 51, 66)); /* dim the list behind */')
+    # slot de GBA: selecao dourada e letra inteira; o fundo azul e o da tela Continuar do jogo
+    l = 'ss3ds_slot2.c'
+    troca(l, '#define kSel 0x00F0D890u', '#define kSel 0x0096E6FFu')
+    for a in ('"EM USO"', 'sCarts[i - 1].note', '"A: INSERIR   B: FECHAR"'):
+        troca(l, f'P3DS_GameFontWidth34(1, {a})', f'P3DS_GameFontWidth(1, {a})')
+    troca(l, 'P3DS_GameFontDraw34(bot, 256, 256, 192, x + w - 16 - iw, ry + 2, "EM USO", kFg, 1)', 'P3DS_GameFontDraw(bot, 256, 256, 192, x + w - 16 - iw, ry, "EM USO", kFg, kSh, 1, 1)')
+    troca(l, 'P3DS_GameFontDraw34(bot, 256, 256, 192, x + w - 16 - iw, ry + 2, sCarts[i - 1].note, kRed, 1)', 'P3DS_GameFontDraw(bot, 256, 256, 192, x + w - 16 - iw, ry, sCarts[i - 1].note, kRed, kSh, 1, 1)')
+    troca(l, 'P3DS_GameFontDraw34(bot, 256, 256, 192, x + (w - tw) / 2, y + h - 18, "A: INSERIR   B: FECHAR", kFg, 1)', 'P3DS_GameFontDraw(bot, 256, 256, 192, x + (w - tw) / 2, y + h - 18, "A: INSERIR   B: FECHAR", kFg, kSh, 1, 1)')
     # a sombra das letras claras das faixas acompanha o grafite
     for a in (m, x):
         textos[a] = re.sub(r'(wh|SUI_RGB\(255, 255, 255\)|kPgGold), (?:kBlSelO|kBlBlue)\);', r'\1, SUI_RGB(40, 44, 58));', textos[a])
@@ -88,7 +105,7 @@ def aplica(troca, textos, carrega):
         nomes(textos, troca, arq, 'SUI_RGB', cores)
     nomes(textos, troca, u, 'SUI_RGB', CORES)
     nomes(textos, troca, 'ss3ds_catchui.h', 'CC_RGB', BATALHA)
-    for a, b in (('CC_RGB(64, 86, 148), CC_RGB(36, 50, 100)', 'CC_RGB(110, 117, 138), CC_RGB(74, 80, 98)'),
+    for a, b in (('CC_RGB(64, 86, 148), CC_RGB(36, 50, 100)', 'CC_RGB(84, 90, 110), CC_RGB(62, 68, 86)'),
                  ('CC_RGB(255, 120, 120), CC_RGB(150, 24, 40)', 'CC_RGB(130, 138, 158), CC_RGB(62, 68, 86)')):
         troca('ss3ds_catchui.h', a, b)
     for (arq, macro), cores in SOLTAS.items():

@@ -459,9 +459,9 @@ static void drawFala(u32*img){ /* remix */
  static uint8_t blocos[18*32];static u32 cores[16];static bool tem; /* com a caixa ja sumindo, vale a ultima moldura */
  if(RemixFalaMoldura((const uint8_t*)PSPNative_GfxRegisters,GPU::VRAMFlat_ABG,(const uint16_t*)GPU::Palette,blocos,cores))tem=true;
  if(!tem)return;
- const int w=P3DS_GameFontWidth34(1,t)+2*RF_LADO+2,x0=6,y0=128;topTouch();
- RemixFalaCaixa(img,x0,y0,w,10,blocos,cores);
- for(int q=3;q>=0;q--)P3DS_GameFontDraw34(img,256,256,192,x0+RF_LADO+1+(q&1),y0+3+(q>>1),t,q?kMsgSh:kMsgFg,1);}
+ const int w=P3DS_GameFontWidth(1,t)+2*RF_LADO+2,x0=6,y0=125;topTouch(); /* letra inteira: a de 3/4 perde tracos na tela larga */
+ RemixFalaCaixa(img,x0,y0,w,13,blocos,cores);
+ P3DS_GameFontDraw(img,256,256,192,x0+RF_LADO+1,y0+3,t,kMsgFg,kMsgSh,1,1);}
 static void drawToast(u32*img,u64 now){
 """)
 troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""#include "ss3ds_version.h"
@@ -477,10 +477,11 @@ troca(r, 'static void drawToast(u32*img,u64 now){\n', r"""extern "C" volatile ch
 static void drawPegar(u32*img){ /* remix */
  char t[64];for(int i=0;i<64;i++)t[i]=P3DS_PegarTexto[i];t[63]=0;
  if(!t[0]||!P3DS_InField||P3DS_InBattle||!useGF())return;
- const int x0=8,y0=8;int w=P3DS_GameFontWidth34(1,t)+12;if(w>240)w=240;topTouch();
- for(int y=1;y<16;y++){const int c=y==1||y==15?2:y==2||y==14?1:0;
-  for(int x=c;x<w-c;x++)img[(y0+y)*256+x0+x]=y>=3&&y<14&&x>=2&&x<w-2?0x00FFFFFFu:0x00948068u;}
- for(int q=3;q>=0;q--)P3DS_GameFontDraw34(img,256,256,192,x0+6+(q&1),y0+3+(q>>1),t,q?kMsgSh:kMsgFg,1);}
+ const int x0=8,y0=6;int w=P3DS_GameFontWidth(1,t)+13;const bool cabe=w<=240;if(!cabe)w=P3DS_GameFontWidth34(1,t)+13;if(w>240)w=240;topTouch(); /* a letra reduzida so fica se a inteira nao couber */
+ for(int y=1;y<20;y++){const int c=y==1||y==19?2:y==2||y==18?1:0;
+  for(int x=c;x<w-c;x++)img[(y0+y)*256+x0+x]=y>=3&&y<18&&x>=2&&x<w-2?0x00FFFFFFu:0x00948068u;}
+ if(cabe)P3DS_GameFontDraw(img,256,256,192,x0+6,y0+3,t,kMsgFg,kMsgSh,1,1);
+ else P3DS_GameFontDraw34(img,256,256,192,x0+6,y0+5,t,kMsgFg,1);}
 static void drawToast(u32*img,u64 now){
 """)
 troca(r, 'drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);', 'drawVersao(tt);if(stereo)drawVersao((u32*)eyeR);drawFala(tt);if(stereo)drawFala((u32*)eyeR);drawPegar(tt);if(stereo)drawPegar((u32*)eyeR);drawToast(tt,nowT);if(stereo)drawToast((u32*)eyeR,nowT);')

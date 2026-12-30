@@ -167,6 +167,6 @@ static void rtTeclas(u32 kd, u32 kh) { const int n = rtTotal(); const bool toque
 /* --- mapa: passos que faltam para o Repelente acabar --- */
 static void drawRepel(u32 *img) {
     const int n = P3DS_RemixRepel; if (n <= 0 || !P3DS_InField || P3DS_InBattle || P3DS_MenuOpen || !P3DS_CfgInt("repel_steps", 0) || !useGF()) return;
-    char t[24]; snprintf(t, sizeof t, "Repelente: %d", n); const int w = P3DS_GameFontWidth34(1, t), x = 250 - w; topTouch();
-    cc::rrect(img, x - 6, 3, 254, 17, 6, SUI_RGB(74, 80, 98), SUI_RGB(46, 50, 66), 200);
-    P3DS_GameFontDraw34(img, 256, 256, 192, x, 4, t, n <= 20 ? SUI_RGB(255, 190, 110) : SUI_RGB(240, 246, 255), 1); }
+    char t[24]; snprintf(t, sizeof t, "Repelente: %d", n); const int w = P3DS_GameFontWidth(1, t), x = 248 - w; topTouch();
+    cc::rrect(img, x - 6, 3, 254, 20, 7, SUI_RGB(74, 80, 98), SUI_RGB(46, 50, 66), 200);
+    P3DS_GameFontDraw(img, 256, 256, 192, x, 4, t, n <= 20 ? SUI_RGB(255, 200, 120) : SUI_RGB(255, 255, 255), SUI_RGB(30, 34, 46), 1, 1); }
