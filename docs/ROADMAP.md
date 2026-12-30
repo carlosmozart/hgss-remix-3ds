@@ -597,6 +597,8 @@ no console e uma linha no changelog.
 
 ## Fase 10 — HeartGold, estabilidade e desempenho
 
+- [x] Logo (`card1.jpeg`) e ícone (`heartgoldremix.jpeg`) do HeartGold Remix, entregues pelo autor em 30/12/2026.
+      Ainda não são usados em nenhum lugar.
 - [ ] **HeartGold:** compilar, testar no Azahar e depois no console. É território
       novo: nem o autor o jogou.
 - [ ] Conferir as diferenças entre as versões: abertura, lendários, encontros e
@@ -742,7 +744,7 @@ Ainda sem resposta:
 
 - destino do fork antigo (Fase 2);
 - minijogos do Wi-Fi Club (Fase 10);
-- origem do logo e do ícone, e a logo final (Fase 11).
+- uso do logo e do ícone, feitos com a IA do Google, e a logo final (Fase 11).
 
 ## Próximos passos
 
