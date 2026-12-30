@@ -116,7 +116,7 @@ comporta para distinguir os erros dele dos nossos.
 - [x] Azahar: abertura, menu e início de um novo jogo.
 - [x] Azahar: carregar um save existente, campo e início de uma batalha.
 - [ ] Salvar, fechar e continuar, no Azahar e no New 3DS. Não há registro do teste; está no
-      [TESTES.md](TESTES.md#1-primeiros-10-minutos).
+      [TESTES.md](TESTES.md#2-primeiros-10-minutos).
 - [x] New 3DS: o `.3dsx` rodou em 26/12/2026 e o `.cia`, em 28/12/2026 (pacote 11, com o banner parado).
 - [ ] Jogar até a primeira insígnia no New 3DS. Os defeitos do port já vão para
       [BUGS.md](BUGS.md#imagem-do-port).
@@ -515,7 +515,7 @@ A lista, com o efeito e a chave de cada função, está em
 [MUDANCAS.md](MUDANCAS.md).
 
 - [ ] Testar no New 3DS as aprovadas; todas já estão traduzidas. A lista está no
-      [TESTES.md](TESTES.md#9-funções-novas-aba-remix-do-menu-l--r--y).
+      [TESTES.md](TESTES.md#7-funções-do-remix).
 - [x] Separar as que vêm juntas: troca e amizade (`9510`); reações, festivais e lojas (`9520`).
 - [x] Retirar as removidas, também dos menus: o `aplicar.py` para com erro se uma linha do menu ficar sem decisão.
 
@@ -620,8 +620,10 @@ no console e uma linha no changelog.
 
 ## Fase 11 — Teste e lançamento
 
-- [x] Lista de testes no console: [TESTES.md](TESTES.md), mais as mudanças recentes em "A testar", no
-      [CONTINUAR.md](CONTINUAR.md#a-testar-no-pc-principal).
+- [x] Lista de testes no console: [TESTES.md](TESTES.md), agora uma só, na ordem do jogo.
+- [x] Preparar a próxima compilação (30/12/2026): 33 dos 34 ajustes do remix foram aplicados em ordem numa cópia do código
+      do port, duas vezes. Um erro pararia a compilação, o caminho de um arquivo no `9589`, e foi corrigido.
+      O `9530` depende do SDK e não rodou, mas não mudou desde a última compilação.
 - [ ] Jogo completo em português em uma versão; na outra, os trechos diferentes.
 - [ ] Revisão dos textos por alguém que não traduziu.
       - Em 30/12/2026, três pendências resolvidas: Senhora da Creche, Paranormal (Psychic, na pesquisa da
@@ -746,8 +748,8 @@ Ainda sem resposta:
 
 Situação em 30/12/2026: a tradução dos textos está pronta; o que falta é quase todo de teste.
 
-1. **Compilar o ramo `sem-teste`** e seguir "A testar", no [CONTINUAR.md](CONTINUAR.md#a-testar-no-pc-principal).
-2. **Testar no New 3DS** a lista do [TESTES.md](TESTES.md), com MTs, MOs, Cut, lojas e evolução por troca.
+1. **Compilar o ramo `sem-teste`** e fazer as partes 1 a 4 do [TESTES.md](TESTES.md).
+2. **Testar no New 3DS** o resto da lista, com MTs, MOs, Cut, lojas e evolução por troca.
 3. Acertar as [novidades](NOVIDADES.md) com o resultado, juntar ao `main` e lançar a próxima beta.
 4. Levar o cartão personalizado ao menu do jogo.
 5. HeartGold, por último.

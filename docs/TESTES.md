@@ -1,125 +1,192 @@
 # Roteiro de testes
 
-Para a compilação com o commit `775d6f3` ou mais novo. Marque o que funcionou e anote o que falhou.
+A lista única do que falta ver no jogo. Vai do mais arriscado ao mais demorado. Marque o que funcionou e anote o que falhou.
 
-## Antes de começar
+**Se o tempo for curto, faça as partes 1 a 4:** elas mostram se o jogo compila, abre, salva e batalha.
 
-- [ ] `git pull` no projeto. Não é preciso rodar `limpar`: os ajustes novos entram numa árvore já preparada.
+| Save | Partes |
+|---|---|
+| Qualquer um, com dois tipos de Bola na Bolsa | 1 a 6 |
+| Sem ter ido a Kanto | 5 (mapa e telefone) |
+| Depois da Liga, com as 16 insígnias | 7 a 9 |
+| Jogo novo | 10 |
+
+## 1. Compilar
+
+- [ ] Buscar o ramo `sem-teste`, no commit mais novo. Não rode `limpar`: os ajustes entram na árvore já preparada.
 - [ ] Copiar o `soulsilver.sav` do cartão SD para um lugar seguro.
-- [ ] Compilar informando a pasta de saída. Ela recebe o jogo e três arquivos: `textos_pt.narc`,
-      `zukan_pt.narc` e `imagens_pt.bin`.
-- [ ] Copiar os três para `sdmc:/3ds/soulsilver3ds/`, junto do jogo novo. Não misturar com os antigos.
-- [ ] Se a compilação parar em `painel:` ou num número `95xx`, guardar a mensagem inteira.
+- [ ] Compilar informando a pasta de saída. A primeira vez demora mais: o port traduz o código da evolução e do
+      Pokéathlon de novo.
+- [ ] Copiar para `sdmc:/3ds/soulsilver3ds/`, junto do jogo novo: `textos_pt.narc`, `zukan_pt.narc` e
+      `imagens_pt.bin`. Não misturar com os antigos.
+
+Se a compilação parar, guarde a mensagem inteira. `95xx` é um ajuste do jogo; `painel:`, `interface` ou um arquivo
+`.cpp` é a plataforma; `remix: trecho nao encontrado` é o código traduzido do original.
 
 **Como anotar:** tela, o que você fez, o que apareceu e uma foto. Guarde também o `log.txt`.
 Procure sempre: texto cortado, letra faltando, acento virando espaço, palavra em inglês.
 
-## 1. Primeiros 10 minutos
+## 2. Primeiros 10 minutos
 
-- [ ] O jogo abre e o save antigo continua.
-- [ ] L + R + Y abre as configurações. Passar pelas abas VISUAL, BATALHA, JOGO, SISTEMA e TESTES.
-- [ ] Salvar respondendo **Não** e depois **Sim**: “Quer salvar o jogo?”, “Salvando...”, “O seu progresso
-      foi salvo!”. A caixa de Sim e Não não pode cortar o “Não”.
+Com as opções como estão, sem ligar nada novo.
+
+- [ ] O jogo abre, e o save antigo continua.
+- [ ] Menu inicial: a moldura do cartão vai até o pé da tela, com as 16 insígnias dentro e sem falhas no desenho.
+- [ ] Salvar respondendo **Não** e depois **Sim**: “Quer salvar o jogo?”, “Salvando...”, “O seu progresso foi salvo!”.
+      A caixa de Sim e Não não corta o “Não”.
 - [ ] Fechar, abrir de novo e continuar do ponto salvo.
+- [ ] L + R + Y: as cinco abas têm letras inteiras em cima e embaixo, nada cortado. Mudar de linha, grupo e aba
+      atualiza a descrição, e tocar num grupo abre o grupo certo.
+- [ ] O cartão de cima do menu aparece uma vez só, na posição certa, nas telas larga, esticada e NATIVE; ao fechar,
+      some junto. No log: `[REMIX] cartao do menu: camada pronta`.
+- [ ] Abrir e fechar esse menu umas 20 vezes, no campo e na batalha: não trava.
 - [ ] TESTES › Contador de FPS: “FPS ligado” e “FPS desligado”.
 
-## 2. Ligar as opções dos testes
+## 3. Batalha
 
-Vêm desligadas; ligue só para testar.
+- [ ] Nomes nas caixas de PS (PIDGEY, PIDGEOTTO e outros), seus e do rival: sem letra cortada nem borrada. Ver também
+      em dupla, com apelido, ao trocar de Pokémon e depois de abrir a Bolsa. Se falhar, guarde as linhas `[GTEXT]` do log.
+- [ ] Nomes dos golpes e PP nítidos; o nome de quem fala fica encostado na caixa, sem cobrir o texto.
+- [ ] Última Bola, contra um selvagem: o toque no botão, ou L duas vezes, joga a Bola.
+- [ ] Selvagem que usou Voar ou Cavar, no turno em que some: o botão some e L não faz nada; ele volta depois. A Bolsa
+      também recusa a Bola nesse turno. Com Substituto, o mesmo, até o boneco quebrar.
+- [ ] Jogar a Bola Mestra pela Bolsa: na batalha seguinte, o botão mostra outra Bola.
+- [ ] Subir de nível, aprender um golpe e evoluir. **As laterais da evolução continuam a borda e não piscam.**
+      Ver também com pedra e com Doce Raro. Podem aparecer riscos horizontais se a borda tiver desenho.
+- [ ] Trocar com um personagem do jogo: as laterais também não piscam. Depois, mapa, batalha e equipe têm as de sempre.
+- [ ] Aviso de item da Habilidade Pegar: inteiro, também com apelido e item compridos.
 
-| Aba | Opção | Para o teste |
-|---|---|---|
-| SISTEMA | Menu inferior | 3 |
-| JOGO | Localizador da Pokédex, Aba de Ovos | 3 |
-| BATALHA | Selvagens visíveis, Busca DexNav | 3 |
-| BATALHA | Aviso de efetividade, Estimativa de dano, Dados do inimigo | 4 |
-| BATALHA | Aviso de shiny, Contador de encontros, Dados da busca (ZR) | 4 e 5 |
-| JOGO | Lista de Fitas (X) | 6 |
+## 4. Escolher a Bola
 
-## 3. Painel da tela de baixo
+Ligue em L + R + Y › REMIX › Batalha.
 
-- [ ] Botões da direita: POKéDEX, POKéMON, BOLSA, GEAR, CARTÃO, SALVAR, OPÇÕES, MAPA, CORRER.
-- [ ] Abas: MAPA, FONE, RÁDIO, EQUIPE, BOLSA e OVOS.
-- [ ] Lugares e itens com acento, sem espaço no meio da palavra.
-- [ ] RÁDIO: sintonizar um programa.
-- [ ] MAPA: tocar num lugar, abrir um Pokémon e começar uma busca do DexNav (visto no emulador em 28/12/2026). Sem os Selvagens visíveis, o painel pede para ligar.
-- [ ] OVOS: com dois Pokémon na Creche.
-- [ ] Save que nunca foi a Kanto: Kanto **não** aparece no mapa. **Este é o mais importante do painel.**
+- [ ] A seta aparece à esquerda da Última Bola, e o toque nela não escolhe LUTAR.
+- [ ] A seta e SELECT abrem a lista; toque e A escolhem; B e o X vermelho fecham sem mudar nada.
+- [ ] A Bola escolhida aparece no botão, e o toque nele joga essa mesma Bola.
+- [ ] Com a lista aberta, o menu da batalha não se mexe; ao fechar, nada é escolhido sozinho.
+- [ ] Mais de 12 tipos: L e R mudam de página. A Bola Mestra não está na lista. Com um tipo só, a seta some.
+- [ ] Com “Campo na batalha” ligado, as etiquetas do clima não passam por cima da seta.
+- [ ] Desligada, tudo fica como antes. Os itens registrados (Y no mapa) usam a mesma tela: confira também.
 
-## 4. Batalha
+## 5. No mapa e nas cidades
 
-- [ ] Contra um selvagem, apertar Y e passar por todas as páginas: DADOS, CAPTURA, BUSCA e DANO.
-- [ ] Contra um treinador, o mesmo, com INIMIGO e EQUIPE. (visto no emulador em 28/12/2026)
-- [ ] Menu de golpes: “Eficaz x2”, “Resiste x1/2” e “Sem efeito”.
-- [ ] Habilidade, natureza e golpes em português nas páginas, e certos para aquele Pokémon.
-- [ ] Batalha em dupla: caixas de PS e aviso de efetividade. (visto no emulador em 28/12/2026)
-- [ ] Subir de nível, aprender um golpe e evoluir.
-
-## 5. Busca de shiny (ZR)
-
-- [ ] Fora da batalha, ZR abre BUSCA, TOTAIS, MAIS, NOVOS e SHINY.
-- [ ] X marca e desmarca a busca; Y mostra todas as espécies.
-- [ ] Datas em dia/mês/ano e milhares com ponto.
-- [ ] ZERAR **apaga os contadores** da espécie mostrada: use uma que você não esteja contando.
-
-## 6. Resumo, itens e cidades
-
-- [ ] X no resumo: a lista de fitas abre, muda de página e fecha. Nomes sem invadir a outra coluna.
-- [ ] Deixar um Repelente acabar tendo outro igual na Bolsa: “Usar outro Repelente?”. Responder Sim e Não. (visto no emulador em 28/12/2026)
+- [ ] Ecruteak à noite, com `60 FPS FIELD`, parado e andando por alguns minutos: cada luz fica no lugar, sem outra ao
+      lado. Personagens, cercas e árvores iguais também não saem do lugar, a pé e de bicicleta, e o movimento é suave.
+- [ ] Poké Mart, comprar e vender: a faixa da descrição vai de um lado ao outro da tela e some junto com a loja. Ver nas
+      telas larga e NATIVE, e numa loja que não vende por dinheiro.
 - [ ] Comprar 20 Poké Bolas de uma vez: vêm 2 Bolas Presenteadas.
 - [ ] Centro Pokémon: pergunta curta, cura e fim da conversa sem travar.
-- [ ] Casa dos selos: nomes dos Selos.
-- [ ] Vasos de Frutas: REGAR, PLANTAR, ADUBAR e COLHER.
-- [ ] Álbum de fotos: legenda e data.
+- [ ] Repelente acabando, com outro igual na Bolsa: “Usar outro Repelente?”. Responder Sim e Não. (visto no emulador)
+      O contador de passos aparece inteiro.
+- [ ] Menu da equipe com menos de seis: tocar num lugar vazio não faz nada, também ao trocar de lugar. Tocar num
+      Pokémon, em Sair, e usar os botões seguem iguais.
+- [ ] Apelido: a quarta fila do teclado mostra Á À Â Ã É Ê Í Ó Ô Õ Ú Ç Ü, em maiúsculas e minúsculas, cada letra no
+      centro da tecla. O toque e o direcional escolhem a certa.
+- [ ] O apelido (ex.: Trovão) aparece certo na equipe, no resumo, na batalha, no PC e no painel, e continua depois de
+      salvar e abrir. No PKHeX, nenhum aviso novo por causa do nome.
+- [ ] Save sem Kanto: ligar várias vezes para Ethan ou Lyra; não cita lugares de Kanto.
+- [ ] Creche da Rota 34: a senhora se apresenta como “Senhora da Creche”, sem cortar.
+- [ ] Descartar 3 de um item na Bolsa, pôr Bolotas no Liquidificador e ganhar o primeiro ponto do Cartão Azul: o número
+      vem depois do nome, e nada fica cortado.
+- [ ] “Nv.” na tela de lembrar golpes, sem cortar.
+- [ ] Casa dos selos: nomes dos Selos. Vasos de Frutas: REGAR, PLANTAR, ADUBAR e COLHER. Álbum: legenda e data.
 - [ ] Pokédex: formas do ROTOM.
+- [ ] Ruínas de Alph: a palavra AGUA aparece inteira; a frase dos símbolos da sala pequena e a do Relatório UNOWN cabem.
+- [ ] Fala Fácil: listas por grupo e por letra em ordem portuguesa (visto no emulador), com Á junto de A. Uma frase com
+      palavras longas cabe, e uma frase antiga continua com as mesmas palavras.
+- [ ] Geonet: África do Sul depois de Afeganistão, e o lugar escolhido é o que fica marcado. Ver Brasil › São Paulo.
 
-## 7. Fala Fácil
+## 6. Painel de baixo e páginas do port
 
-- [ ] Escolher palavras por grupo e por letra: listas em ordem alfabética portuguesa. (visto no emulador em 28/12/2026)
-- [ ] Letras com acento no lugar certo (por exemplo, Á junto de A).
-- [ ] Montar uma frase com palavras longas e ver se cabe.
-- [ ] Uma frase gravada antes da troca continua com as mesmas palavras.
+Vêm desligados; ligue só para testar.
 
-## 8. Mais adiante na história
+| Aba | Opção |
+|---|---|
+| SISTEMA | Menu inferior |
+| JOGO | Localizador da Pokédex, Aba de Ovos, Lista de Fitas (X) |
+| BATALHA | Selvagens visíveis, Busca DexNav, Aviso de efetividade, Estimativa de dano, Dados do inimigo |
+| BATALHA | Aviso de shiny, Contador de encontros, Dados da busca (ZR) |
 
-- [ ] Safári, Concurso de Captura de Insetos e provas do Pokéathlon.
-- [ ] Cenas da Equipe Rocket.
-- [ ] Fronteira de Batalha: roleta do Arcade e etiquetas CATEG. do Palco. (visto no emulador em 28/12/2026)
-- [ ] Registro de Batalhas: menus e Registro da Fronteira vazio vistos no emulador; falta com vídeos e estatísticas.
+- [ ] Save que nunca foi a Kanto: Kanto **não** aparece no mapa. **Este é o mais importante do painel.**
+- [ ] Botões: POKéDEX, POKéMON, BOLSA, GEAR, CARTÃO, SALVAR, OPÇÕES, MAPA, CORRER. O tocado tem letra escura; o
+      desativado é legível, mas mais fraco que os outros.
+- [ ] Abas MAPA, FONE (com “Sra. da Creche”), RÁDIO (sintonizar), EQUIPE, BOLSA e OVOS (com dois na Creche).
+- [ ] MAPA: tocar num lugar, abrir um Pokémon e começar uma busca do DexNav. (visto no emulador)
+- [ ] Batalha, Y: DADOS, CAPTURA, BUSCA e DANO contra um selvagem; INIMIGO e EQUIPE contra um treinador. Títulos
+      legíveis, e habilidade, natureza e golpes certos para aquele Pokémon.
+- [ ] Menu de golpes: “Eficaz x2”, “Resiste x1/2” e “Sem efeito”.
+- [ ] Fora da batalha, ZR: BUSCA, TOTAIS, MAIS, NOVOS e SHINY. X marca e desmarca; Y mostra todas as espécies. Datas
+      em dia/mês/ano. ZERAR **apaga os contadores** da espécie mostrada: use uma que você não esteja contando.
+- [ ] X no resumo: a lista de fitas abre, muda de página e fecha, sem um nome invadir a outra coluna.
+- [ ] Slot de GBA: linha escolhida em dourado, “EM USO” e “A: INSERIR   B: FECHAR” inteiros.
+- [ ] Miniaturas do mapa e do DexNav com fundo grafite.
 
-## 9. Funções novas (aba REMIX do menu L + R + Y)
+## 7. Funções do remix
 
-- [x] Mudar várias opções e fechar o menu: o jogo não dá mais a travada. (New 3DS, 28/12/2026)
-- [x] Entrar e sair de uma batalha: as laterais da tela de cima não piscam mais. (New 3DS, 28/12/2026)
-- [x] Mudar opções, fechar o jogo e abrir de novo: elas continuam mudadas. (New 3DS, 28/12/2026)
-- [ ] EXP extra e EXP por captura: a mensagem mostra o valor certo e a subida de nível não trava.
-- [ ] Compart. Exp. novo, com e sem o item.
-- [ ] Limite de nível: para no nível do próximo líder.
-- [ ] RELEMBRAR, APELIDO e TROCAR na tela da equipe.
-- [ ] Y duas vezes na tela da equipe: cura e gasta os remédios da Bolsa.
+Uma de cada vez, na aba REMIX. Já vistas no New 3DS em 28/12/2026: fechar o menu sem travar, laterais sem piscar ao entrar
+na batalha, e opções que continuam mudadas ao reabrir o jogo.
+
+Cartão do menu inicial (mude a opção e volte ao menu inicial):
+
+- [ ] Insígnias com 0, 8 e 16, com as cores certas nas duas filas.
+- [ ] Pokémon ao lado: o primeiro da equipe, com as cores certas; ver com Ethan e com Lyra.
+- [ ] Equipe no cartão: reveza com as insígnias de Johto a cada 4 segundos; ver com 1, com 6 e com um Ovo.
+- [ ] Dados escolhidos: os números batem com o save e cabem na linha.
+- [ ] Como ganhar as estrelas: R vira e desvira, também com “L = A”; os textos não se tocam. Escolher Continuar logo
+      depois do R não trava.
+- [ ] Salvar como imagem: SELECT mostra “Foto salva”, e `cartoes/cartao_001.png` abre no celular com as cores certas.
+
+Outras:
+
+- [ ] EXP extra e EXP por captura: valor certo na mensagem, e a subida de nível não trava.
+- [ ] Compart. Exp. novo, com e sem o item. Limite de nível: para no do próximo líder.
+- [ ] RELEMBRAR, APELIDO e TROCAR na equipe. Y duas vezes: cura e gasta os remédios da Bolsa.
 - [ ] Usar 5 Doces Raros de uma vez, com golpe novo e evolução no meio.
-- [ ] L duas vezes na batalha: joga a última Bola.
 - [ ] Painel Y da batalha, página CAMPO, com clima e atributos alterados.
 - [ ] Bolsa por tipo e por nome; R + Y e L + Y com itens registrados.
-- [ ] Creche com seis na equipe: o Ovo vai para o PC.
-- [ ] Vasos de Frutas: tempo que falta.
-- [ ] Ligar para um líder depois das 16 insígnias.
-- [ ] Pokédex: itens dos selvagens.
-- [ ] Estrela nos shiny: equipe, PC e batalha.
+- [ ] Creche com seis na equipe: o Ovo vai para o PC. Vasos de Frutas: tempo que falta.
+- [ ] Pokédex: itens dos selvagens. Estrela nos shiny: equipe, PC e batalha.
 - [ ] Captura com seis na equipe: trocar um e depois recusar com B.
 - [ ] Nome de quem fala: Professor Elm, Mamãe e um líder.
 
-## 10. Conexão
+## 8. Depois da Liga: caminho até Red
 
-Sozinho:
+- [ ] **Chefes mais difíceis:** no Dojo, Falkner chega ao 72, Blaine ao 75 e Blue ao 82. Ligar para um líder depois das
+      16 insígnias. A última revanche dos treinadores do telefone segue [TELEFONE.md](TELEFONE.md).
+- [ ] **Veteranos:** os 19 de [VETERANOS.md](VETERANOS.md) aparecem no chão, de frente para o caminho, sem tapar passagem
+      nem piscar. Sem a opção, ou antes da Liga, ninguém aparece.
+- [ ] Falar com um: Não encerra; Sim abre a batalha com o nome, o retrato, a equipe e a fala de derrota dele. Conferir o
+      Dom. Dragões Raul (3º andar), cuja classe não aparece no jogo original.
+- [ ] Vencer: não luta de novo no mesmo dia; no dia seguinte, luta. Perder: Centro Pokémon.
+- [ ] Salvar ao lado de um veterano e abrir de novo; repetir com a opção desligada. Ninguém pode ficar preso no save.
+- [ ] **Selvagens fortes (ILEGAL):** do 60 ao 70 no Monte Prata (fora e dentro) e na Caverna Cerulean, na grama, no surfe
+      e na pesca. Desligado: níveis do original. O aviso aparece inteiro no menu. **Não capture num save que você queira
+      manter legal no PKHeX.**
 
-- [ ] Menu inicial, AJUSTES DE CONEXÃO: “Servidor do GTS” e “Configurar Wi-Fi” (visto no emulador em 28/12/2026). B volta.
-- [ ] Pal Pad, Geonet e o começo do Pokéwalker e do Presente Misterioso.
+## 9. Resto da história
+
+- [ ] Pokéathlon, Corrida de Revezamento: trombar nos outros times; a prova termina, e quem para de cansaço é o Pokémon que
+      está correndo.
+- [ ] Pokéathlon, Quebra-bloco: cansar um Pokémon até parar e trocar logo; nada trava, e a reserva mostra gotas de suor.
+- [ ] Hall da Fama, pelo PC: “Nv.” sem cortar.
+- [ ] Safári, Concurso de Captura de Insetos e cenas da Equipe Rocket.
+- [ ] Fronteira de Batalha: roleta do Arcade e etiquetas CATEG. do Palco. (visto no emulador)
+- [ ] Registro de Batalhas com vídeos e estatísticas; no Registro da Fronteira, “Sequência:” não encosta no número.
+
+## 10. Jogo novo
+
+Guarde o save atual antes.
+
+- [ ] Menu inicial com um save sem Pokédex e sem Pokémon, com as opções do cartão ligadas: nada trava.
+- [ ] Nome do jogador com acento: aparece certo nas falas e no Cartão de Treinador.
+
+## 11. Conexão
+
+- [ ] AJUSTES DE CONEXÃO: “Servidor do GTS” e “Configurar Wi-Fi”; B volta. (visto no emulador)
+- [ ] Pal Pad e o começo do Pokéwalker e do Presente Misterioso.
 - [ ] Recepção da Sala União: a conversa foi vista no emulador; falta entrar na sala.
-
-Com outra pessoa:
-
-- [ ] Sala União: cumprimentar, trocar, batalhar e criar um grupo.
+- [ ] Com outra pessoa: cumprimentar, trocar, batalhar e criar um grupo.
+- [ ] Com servidor: “Sequência:” nas Salas de Batalha Wi-Fi, e a resposta “Paranormal” na pesquisa da Praça Wi-Fi.
 
 ## Não precisa provocar
 

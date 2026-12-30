@@ -26,7 +26,7 @@ def paises():
     if MARCA in s:
         return
     ordem = json.loads(Path(__file__).with_suffix('.json').read_text(encoding='ascii'))
-    numeros = {n: int(v) for n, v in re.findall(r'#define\s+(\w+)\s+(\d+)', Path('include/constants/geonet_globe.h').read_text(encoding='utf-8'))}
+    numeros = {n: int(v) for n, v in re.findall(r'#define\s+(\w+)\s+(\d+)', Path('game-include/constants/geonet_globe.h').read_text(encoding='utf-8'))}
     tabela = re.findall(r'\.gmm\s*=\s*NARC_msg_msg_(\d{4})_bin,\s*\.msgIds\s*=\s*(\w+),', s)
     if len(tabela) != 19 or {b for b, _ in tabela} != set(ordem):
         sys.exit('9589: tabela de paises diferente da esperada')
