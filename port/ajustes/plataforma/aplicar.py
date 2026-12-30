@@ -555,6 +555,12 @@ bodies['ov07_0221C3C0'] = bodies['ov07_0221C3C0'].replace('pop {r3, pc}', 'pop {
 remix_troca('ov74_0222B5F8', '\tadd r1, #0xb8\n\tmov r0, #0\n\tstr r0, [r1]\n', '')
 # Fala Facil: as listas do menu sao refeitas na ordem portuguesa (RemixFalaFacil, gancho 9599).
 remix_troca('sub_02091880', '\tbl sub_02091B44\n\tadd r0, r4, #0\n', '\tbl sub_02091B44\n\tadd r0, r4, #0\n\tbl RemixFalaFacil\n\tadd r0, r4, #0\n')
+# Pokeathlon, Corrida de Revezamento: a trombada cansava, no time atingido, o Pokemon com o numero do corredor do outro
+# time; agora cansa quem esta correndo (other->current, em 0x8b).
+remix_troca('ov96_021FF764', '_021FF94C:\n\tldr r0, [sp, #0x14]\n\tmov r1, #0x1c\n', '_021FF94C:\n\tadd r0, r5, #0\n\tadd r0, #0x8b\n\tldrb r0, [r0]\n\tmov r1, #0x1c\n')
+# Pokeathlon, Quebra-bloco: a reserva sem folego recebia a animacao 26, que so existe para quem joga (as da reserva vao
+# de 0 a 18), ou um valor qualquer. Usa a 17, as gotas de suor, a unica de cansaco que ela tem.
+remix_troca('ov96_0220BD38', '\tmov r0, #0x11\n\tstr r0, [sp, #4]\n', '\tmov r0, #0x11\n\tstr r0, [sp, #4]\n\tstr r0, [sp, #8]\n')
 ''' + FIM + ALVO)
 if (tradutor / 'port.py').read_text() != s:
     (tradutor / 'port.py').write_text(s)

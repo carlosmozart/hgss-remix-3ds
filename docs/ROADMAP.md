@@ -484,8 +484,8 @@ A lista, com causa e correção, está em [BUGS.md](BUGS.md).
 - [x] **Batalha e IA:** a falta da checagem de Encore não tem efeito.
 - [ ] **Travamentos e memória:** ponteiros nulos em `billboard_lists.c` e índices fora do limite em `map_object.c`,
       sem caso conhecido no jogo. Os de `bg_window.c` e `communication_error.c` não têm efeito.
-- [ ] **Pokéathlon:** cerca de 20 anotações, várias na IA dos rivais e na
-      contagem de estatísticas.
+- [x] **Pokéathlon:** as 20 anotações lidas em 30/12/2026. Corrigidos o cansaço no Revezamento e a reserva sem
+      fôlego no Quebra-bloco; falta compilar e ver no jogo. O resto fica como no original, com o motivo em BUGS.md.
 - [ ] **Frontier e conexão:** a comparação de datas não tem efeito sem o servidor; faltam os comandos sem retorno,
       que pedem dois consoles.
 - [ ] Os demais comentários `UB`, sem mudança visível.

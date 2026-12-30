@@ -118,6 +118,10 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - menu da equipe com menos de seis Pokémon: tocar num lugar vazio não faz nada, também ao trocar de lugar;
     tocar num Pokémon, em Sair, e usar os botões seguem iguais;
   - ligar para Ethan ou Lyra várias vezes, num save sem Kanto: ele ou ela não fala de lugares de Kanto.
+- [ ] Pokéathlon, em `plataforma/aplicar.py`. A primeira compilação demora mais, porque o port traduz tudo de novo:
+  - Corrida de Revezamento: trombar nos outros times; a prova termina normalmente e, quando o atingido está cansado,
+    quem para é o Pokémon que está correndo;
+  - Quebra-bloco: cansar um Pokémon até parar e trocar logo; nada trava, e a reserva mostra só as gotas de suor.
 
 ## Na volta ao PC principal
 

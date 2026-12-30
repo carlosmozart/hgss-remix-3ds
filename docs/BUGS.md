@@ -226,10 +226,30 @@ troca no último turno, como deveria: o contador já está em 0 quando a IA esco
 
 ## Pokéathlon
 
-Cerca de 20 anotações, ainda sem correção. Ficam em código traduzido, e algumas mudam a dificuldade das provas: o
-autor decide quais. As principais: rivais controlados pelo jogo que decidem
-errado no Goal Roll e no Pennant Capture, força e dano que usam a mesma tabela no
-Ring Drop e cansaço cobrado do Pokémon errado no Relay Run.
+São 20 anotações na decompilação, todas lidas em 30/12/2026. As provas ficam em código traduzido, então as correções
+entram em [`aplicar.py`](../port/ajustes/plataforma/aplicar.py), antes da tradução.
+
+**Corrigidos. Falta compilar e ver no jogo:**
+
+| Prova | No jogo original |
+|---|---|
+| Corrida de Revezamento | Numa trombada, o cansaço do time atingido podia ir para um Pokémon que estava descansando |
+| Quebra-bloco | Um Pokémon da reserva sem fôlego pedia uma animação que não existe para a reserva. Agora mostra as gotas de suor. Dura menos de um segundo, até ele recuperar fôlego |
+
+**Deixados como no original:**
+
+| Prova | Anotação | Motivo |
+|---|---|---|
+| Pega-bandeira | Pokémon fora da tela continuam ligados | O jogo já descarta na hora de desenhar o que está fora da tela. O limite "certo" conta a partir do pé, e faria um Pokémon grande sumir com a cabeça ainda à vista |
+| Lança-bola | Com duas bolas, um rival de cada time às vezes vai na mais distante | Muda a dificuldade: decisão do autor |
+| Pega-bandeira | Rivais dão peso dobrado a quatro pontos, em vez de avaliar oito | Muda a dificuldade: decisão do autor |
+| Fora do Ringue | A força do pulo usa a tabela do dano; quem leva o pulo desliza mais | Corrigir enfraqueceria muito o pulo |
+| Corrida de Revezamento | Não guarda quem já trombou com quem | A trombada já para o corredor, o que quase esconde o erro |
+| Pega-bandeira e Revezamento | Começar em cima da borda de um obstáculo pode falhar na colisão | Raro, e mexe na colisão da prova toda |
+
+As demais são casos que não acontecem ou que o jogador não vê.
+
+**Legalidade:** nenhuma mexe nos dados dos Pokémon.
 
 ## Travamentos possíveis
 
