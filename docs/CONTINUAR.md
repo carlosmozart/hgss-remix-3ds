@@ -130,6 +130,10 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - evoluir depois de uma batalha, com pedra e com Doce Raro: as laterais continuam a borda e não piscam;
   - trocar com um personagem do jogo: o mesmo. Se a borda tiver desenho, podem aparecer riscos horizontais;
   - logo depois da cena, batalha, mapa e menu da equipe têm as laterais de sempre.
+- [ ] Luzes e personagens duplicados, com `60 FPS FIELD` ligado (`plataforma/aplicar.py`):
+  - Ecruteak à noite, parado e andando: cada luz fica no lugar, sem outra ao lado; ver por alguns minutos;
+  - personagens, cercas e árvores iguais lado a lado também não saem do lugar; ver a pé e de bicicleta;
+  - o movimento continua tão suave quanto antes, também ao entrar e sair de casas.
 - [ ] Geonet: países em ordem (África do Sul depois de Afeganistão) e o lugar escolhido é o que fica marcado;
   ver também uma região, como Brasil > São Paulo.
 

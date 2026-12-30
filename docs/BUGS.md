@@ -131,6 +131,11 @@ primeira visita a cada mapa. Ficam na Fase 10.
       batalha e repetia blocos soltos do fundo; na troca, cada lado passava da cor da borda para o preto.
       Agora as duas continuam a cor da borda da imagem, linha por linha (`aplicar.py` e `9587`). Falta
       compilar e ver.
+- [ ] Luzes de Ecruteak duplicadas por um instante, à noite (vídeo do autor, 30/12/2026). Com os 60 quadros
+      ligados, o port cria uma imagem entre dois quadros e às vezes juntava uma luz com a vizinha igual. Ela
+      aparecia no meio do caminho entre as duas. O objeto agora é reconhecido pela forma, e um que aparece
+      repetido só faz par de perto (`aplicar.py`). A simulação repete o defeito e some com a correção. Falta
+      compilar e ver.
 - [ ] Na loja, a faixa com a descrição do item continua com a largura do DS, no meio da
       tela larga.
 

@@ -91,6 +91,20 @@ troca('widecomp.c', '            if (side) strip[y * 64 + (X < 32 ? X : X - 256)
 troca('g3soft.cpp', ' if(bestA&&bsA<bs){best=bestA;bs=bsA;}\n if(best&&bs<lim*wr){',
       ' if(J.n<24&&bs>=0.08f*wr&&!(bestA&&bsA<0.05f*wr))best=bestA=nullptr; /* remix */\n'
       ' if(bestA&&bsA<bs){best=bestA;bs=bsA;}\n if(best&&bs<lim*wr){')
+# o mesmo com objetos maiores, como as luzes de Ecruteak a noite (video do autor, 30/12/2026): a identidade era o endereco da
+# lista de desenho, que muda quando o port a regrava. A primeira copia saia sem endereco e a segunda com um novo; no quadro
+# seguinte so havia um par possivel, com limite de um terco da tela, e a luz aparecia no meio do caminho ate a vizinha. O passo
+# da camera (mdG) tambem podia sair errado e deslocar quem estivesse sem par, como personagens. Agora a identidade e a forma
+# (primeiro e ultimo vertice), e o que apareceu repetido nos ultimos 600 quadros nunca usa o limite largo nem mede a camera.
+troca('g3soft.cpp', 'const void*key=J.replay?(J.xfKey?J.xfKey:(const void*)J.v):nullptr;u32 sig=0;\n if(!J.replay){const GuVertex&a=',
+      'const void*key=nullptr;u32 sig=0; /* remix */\n {const GuVertex&a=')
+troca('g3soft.cpp', ' mdTot++;\n const MDraw *best=nullptr,',
+      ' static struct{u32 id;unsigned tick,rep;}mdRep[1024];static unsigned mdTick;if(!mdTot)mdTick++; /* remix */\n'
+      ' auto&R=mdRep[sig>>22];if(R.id!=sig){R.id=sig;R.rep=0;}else if(R.tick==mdTick)R.rep=mdTick;R.tick=mdTick;\n'
+      ' const bool repet=R.rep&&mdTick-R.rep<600;\n'
+      ' mdTot++;\n const MDraw *best=nullptr,')
+troca('g3soft.cpp', 'const float lim=J.n<24?0.15f:(cand>1?0.1f:0.6f);', 'const float lim=J.n<24?0.15f:(cand>1||repet?0.1f:0.6f);')
+troca('g3soft.cpp', 'if(cand==1&&rigid&&J.n>=24){mdG[0]=', 'if(cand==1&&!repet&&rigid&&J.n>=24){mdG[0]=')
 # ilustracao de entrada (Torre do Sino, cavernas, florestas): e o BG2 na frente do 3D, e as laterais mostravam o cenario ou uma
 # neblina calculada por engano (barras cinza). Agora ficam pretas com ela e o cenario surge junto com o centro (map_preview_graphic.c).
 troca('render3ds.cpp', '/* Extend each covered DS edge pixel outwards, including all four corners.',

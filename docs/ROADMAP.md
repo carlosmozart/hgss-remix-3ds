@@ -530,6 +530,7 @@ A lista, com o efeito e a chave de cada função, está em
 - [x] Botão Liberar espaço no instalador, para a versão 0.0.2.
 - [x] Personagem fora do lugar por um instante ao entrar em casas (versão 20): a imagem intermediária dos 60 quadros confundia
       duas pessoas iguais a um bloco de distância. Falta testar no console.
+- [x] Luzes duplicadas à noite em Ecruteak: o mesmo erro, com objetos maiores. Falta compilar e testar no console.
 - [x] Quadrado preto ao abrir e fechar o resumo (versão 20): as laterais da tela larga agora escurecem junto. Falta testar no console.
 - [x] Equipes do rival (seis lutas) e do Red, na opção `boss_teams`, em [CHEFES.md](CHEFES.md#rival-e-red). Falta testar no console.
 - [x] Barras nas laterais da ilustração de entrada, como na Torre do Sino (versão 20). Falta testar no console.
