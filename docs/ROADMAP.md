@@ -86,8 +86,8 @@ Cada item traz uma sugestão. As respostas vão para [Decisões](#decisões).
 
 - [x] **Jogo principal.** SoulSilver (US) primeiro; HeartGold na Fase 10.
 - [x] **Caixa dos termos.** A de HGSS ("Poção", "Rota 29"), com as espécies em maiúsculas, como diz o glossário.
-- [ ] **Relação com o autor do port.** Sugestão: propor cedo o suporte a idiomas,
-      para que ele entre no projeto original.
+- [x] **Relação com o port original.** Decidido em 30/12/2026: o remix é independente e não se junta ao port. A tradução
+      não será oferecida a ele. O port continua como base, com os créditos e a licença GPL-3.0.
 - [x] **O que muda no jogo.** Decidido em [MUDANCAS.md](MUDANCAS.md).
 - [x] **Nome do repositório:** `hgss-remix-3ds`; `hgss-remix` é o fork antigo.
 
@@ -439,8 +439,8 @@ Ethan e Lyra trocam de papel conforme o jogador.
 
 Estes textos estão no código do port, não na ROM.
 
-- [ ] Interface do port com inglês e português à escolha. Hoje ela sai sempre em português; só vale a pena se a
-      tradução for oferecida ao port original.
+- [x] Interface do port só em português. A escolha de idioma só serviria para oferecer a tradução ao port original, o que
+      foi descartado em 30/12/2026.
 - [x] Nomes sem duas traduções: lugares e itens vêm do jogo; golpes, Habilidades, naturezas e fitas, dos catálogos.
 - [x] Configurações: abas, linhas e descrições (`menu_pt.py`).
 - [x] Painel da tela de toque: coluna de botões, mapa, telefone, rádio, equipe, bolsa,
@@ -595,7 +595,7 @@ no console e uma linha no changelog.
       (`blockID % 8` em `G2_GetBG2CharPtr`), o que o DS não faz: o bloco 8 ia para o 0 e
       cobria a camada de texto. Corrigido em `port/ajustes/plataforma/aplicar.py`; Castelo,
       Fábrica, Arcade, Palco e Torre conferidos no Azahar.
-- [ ] Defeitos do port: corrigir ou relatar ao autor. A lista está em [BUGS.md](BUGS.md#imagem-do-port).
+- [ ] Defeitos do port: corrigir aqui os que atrapalham o jogo. A lista está em [BUGS.md](BUGS.md#imagem-do-port).
 - [ ] Desempenho: transições, batalhas pesadas e primeira visita a cada mapa.
 - [ ] 3D estereoscópico e tela larga em todas as telas comuns.
 - [ ] Suspender, fechar a tampa, voltar ao HOME e reiniciar.
@@ -625,7 +625,6 @@ no console e uma linha no changelog.
 - [ ] Guia de instalação, changelog, créditos e problemas conhecidos. Escritos em 30/12/2026:
       [GUIA.md](GUIA.md), [NOVIDADES.md](NOVIDADES.md) e [CREDITOS.md](CREDITOS.md). Falta a revisão do autor, a origem
       do logo e do ícone e acertar as novidades depois dos testes (os itens com ◻).
-- [ ] Oferecer a tradução ao port original, depois do seu teste e autorização.
 
 **Pronto quando:** alguém de fora instala e joga seguindo só o guia.
 
@@ -722,10 +721,10 @@ Platinum.
 | 26/12/2026 | Base: o port nativo da unowncollectables. A ROM de DS vira opcional |
 | 26/12/2026 | Começar por SoulSilver (US) |
 | 26/12/2026 | O autor do remix escolhe cada mudança; as do port não entram por padrão |
+| 30/12/2026 | O remix é independente e não se junta ao port original |
 
 Ainda sem resposta:
 
-- contato com o autor do port (Fase 0) e a oferta da tradução (Fase 11);
 - destino do fork antigo (Fase 2);
 - minijogos do Wi-Fi Club (Fase 10);
 - origem do logo e do ícone, e a logo final (Fase 11).
