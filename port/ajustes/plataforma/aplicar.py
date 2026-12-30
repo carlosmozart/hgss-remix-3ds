@@ -19,6 +19,7 @@ textos = {}
 sys.path.insert(0, str(aqui))
 import avisos_pt  # noqa: E402
 import comum_3ds  # noqa: E402
+import interface  # noqa: E402
 import menu_pt  # noqa: E402
 import painel_pt  # noqa: E402
 
@@ -591,6 +592,9 @@ troca(u, '  suiSDraw(T, b, 7, kSaBandY, tabs[tab], kSaWhite, kSaGreenO);\n  {', 
 troca(u, 'static const char *const kKey[3][2] = { { "L R", "aba" }, { "A", "mudar" }, { "B", "fechar" } };\n  for (auto &k : kKey) {',
       'static const char *const kKey[4][2] = { { "L R", "aba" }, { "ZL ZR", "grupo" }, { "A", "mudar" }, { "B", "fechar" } };\n  for (auto &k : kKey) { if (!grupos && k[0][0] == \'Z\') continue;')
 
+# --- cores e letras da interface (por ultimo: conta com os textos e telas ja no lugar)
+interface.aplica(troca, textos, carrega)
+
 for nome, texto in textos.items():
     destino = port / rel / nome
     if destino.read_bytes() != texto.encode():
@@ -607,7 +611,7 @@ LOGO_H = (f'enum {{ REMIX_LOGO_W = {_logo.width}, REMIX_LOGO_H = {_logo.height} 
           + ',\n'.join(f'0x{_pal[i + 3]:02X}{_pal[i + 2]:02X}{_pal[i + 1]:02X}{_pal[i]:02X}' for i in range(0, 1024, 4))
           + '\n};\nstatic const uint8_t remixLogo[] = {\n' + ',\n'.join(','.join(_px[i:i + 32]) for i in range(0, len(_px), 32)) + '\n};\n')
 
-for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_logo.h', 'render3ds.cpp'), ('remix_grava.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp'), ('remix_fala.h', 'render3ds.cpp'), ('remix_ivs.h', 'ss3ds_glue.c'), ('remix_telas.h', 'render3ds.cpp')):
+for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_logo.h', 'render3ds.cpp'), ('remix_grava.h', 'psp_ctru.c'), ('remix_textos.h', 'romcache3ds.c'), ('remix_titulo.h', 'render3ds.cpp'), ('remix_fala.h', 'render3ds.cpp'), ('remix_ivs.h', 'ss3ds_glue.c'), ('remix_telas.h', 'render3ds.cpp'), ('remix_menu.h', 'render3ds.cpp')):
     texto = LOGO_H.encode() if cab == 'remix_logo.h' else (aqui / cab).read_bytes().replace(b'\r\n', b'\n')
     destino = port / rel / cab
     if not destino.exists() or destino.read_bytes() != texto:

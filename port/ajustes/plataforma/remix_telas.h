@@ -97,12 +97,12 @@ static void drawMenuBatalha(u32 *img) {
     if (ve != antes || marca != ult) { antes = ve; ult = marca; BLINV; } if (!ve) return;
     const bool nitido = hintSharpBegin(img); const SUiText &T = nitido ? kSuiText : kRtJogo;
     if (campo) rtCampo(img, T, troca ? 98 : 126);
-    if (bola) { char q[12]; snprintf(q, sizeof q, "x%d", P3DS_RemixMenu[2]); const u32 cor = SUI_RGB(44, 62, 104);
-        cc::rrect(img, 130, 21, 253, 38, 7, SUI_RGB(8, 14, 30), SUI_RGB(8, 14, 30), 150); cc::rrect(img, 129, 19, 252, 36, 7, SUI_RGB(214, 226, 250), SUI_RGB(150, 170, 214));
+    if (bola) { char q[12]; snprintf(q, sizeof q, "x%d", P3DS_RemixMenu[2]); const u32 cor = SUI_RGB(74, 80, 98);
+        cc::rrect(img, 130, 21, 253, 38, 7, SUI_RGB(20, 23, 32), SUI_RGB(20, 23, 32), 150); cc::rrect(img, 129, 19, 252, 36, 7, SUI_RGB(240, 243, 248), SUI_RGB(150, 170, 214));
         cc::rrect(img, 130, 20, 251, 35, 6, cc::mixc(cor, SUI_RGB(255, 255, 255), 50), cor); rtBola(img, 140, 27, rtCorBola(bola));
-        suiSDraw(T, img, 150, 21, P3DS_RemixBolaNome, SUI_RGB(255, 255, 255), SUI_RGB(12, 20, 44)); suiSDraw(T, img, 246 - suiSWidth(T, q), 21, q, SUI_RGB(255, 226, 120), SUI_RGB(12, 20, 44));
-        if (troca) { cc::rrect(img, 102, 21, 127, 38, 7, SUI_RGB(8, 14, 30), SUI_RGB(8, 14, 30), 150); cc::rrect(img, 101, 19, 126, 36, 7, SUI_RGB(214, 226, 250), SUI_RGB(150, 170, 214)); /* escolher a Bola (9572) */
-            cc::rrect(img, 102, 20, 125, 35, 6, cc::mixc(cor, SUI_RGB(255, 255, 255), 50), cor); cc::triDn(img, 109, 26, SUI_RGB(12, 20, 44)); cc::triDn(img, 109, 25, SUI_RGB(255, 255, 255)); } }
+        suiSDraw(T, img, 150, 21, P3DS_RemixBolaNome, SUI_RGB(255, 255, 255), SUI_RGB(30, 34, 46)); suiSDraw(T, img, 246 - suiSWidth(T, q), 21, q, SUI_RGB(255, 226, 120), SUI_RGB(30, 34, 46));
+        if (troca) { cc::rrect(img, 102, 21, 127, 38, 7, SUI_RGB(20, 23, 32), SUI_RGB(20, 23, 32), 150); cc::rrect(img, 101, 19, 126, 36, 7, SUI_RGB(240, 243, 248), SUI_RGB(150, 170, 214)); /* escolher a Bola (9572) */
+            cc::rrect(img, 102, 20, 125, 35, 6, cc::mixc(cor, SUI_RGB(255, 255, 255), 50), cor); cc::triDn(img, 109, 26, SUI_RGB(30, 34, 46)); cc::triDn(img, 109, 25, SUI_RGB(255, 255, 255)); } }
     hintSharpEnd(nitido); }
 
 /* --- itens registrados: lista na tela de toque, aberta pelo Y. A mesma tela serve para escolher a Bola na batalha (bolas; gancho 9572) --- */
@@ -118,7 +118,7 @@ enum { RT_BPAG = 12, RT_BY = 26, RT_BH = 24 };
 static int rtBolasN() { const int n = P3DS_RemixBolas[2]; return n < 0 ? 0 : n > 24 ? 24 : n; }
 static void rtBolasDes(u32 *b, const SUiText &T) {
     const int n = rtBolasN(), pag = rtL.sel / RT_BPAG, pags = (n + RT_BPAG - 1) / RT_BPAG; char t[48]; snprintf(t, sizeof t, "%d/%d", pag + 1, pags);
-    cc::frameT(b, T, "ESCOLHER A BOLA", pags > 1 ? t : "", SUI_RGB(64, 86, 148), 0, nullptr, 0);
+    cc::frameT(b, T, "ESCOLHER A BOLA", pags > 1 ? t : "", SUI_RGB(92, 99, 120), 0, nullptr, 0);
     for (int i = pag * RT_BPAG; i < n && i < (pag + 1) * RT_BPAG; i++) { const int k = i % RT_BPAG, x = k & 1 ? 130 : 4, y = RT_BY + k / 2 * RT_BH; const bool on = i == rtL.sel;
         if (on) cc::card(b, x, y, x + 122, y + 22, SUI_RGB(255, 236, 140), SUI_RGB(238, 176, 52)); else cc::card(b, x, y, x + 122, y + 22);
         const u32 cor = on ? SUI_RGB(70, 40, 6) : cc::kTx, som = on ? SUI_RGB(255, 244, 190) : cc::kSh; snprintf(t, sizeof t, "x%d", P3DS_RemixBolas[32 + i]);
@@ -168,5 +168,5 @@ static void rtTeclas(u32 kd, u32 kh) { const int n = rtTotal(); const bool toque
 static void drawRepel(u32 *img) {
     const int n = P3DS_RemixRepel; if (n <= 0 || !P3DS_InField || P3DS_InBattle || P3DS_MenuOpen || !P3DS_CfgInt("repel_steps", 0) || !useGF()) return;
     char t[24]; snprintf(t, sizeof t, "Repelente: %d", n); const int w = P3DS_GameFontWidth34(1, t), x = 250 - w; topTouch();
-    cc::rrect(img, x - 6, 3, 254, 17, 6, SUI_RGB(24, 34, 66), SUI_RGB(14, 20, 44), 200);
+    cc::rrect(img, x - 6, 3, 254, 17, 6, SUI_RGB(74, 80, 98), SUI_RGB(46, 50, 66), 200);
     P3DS_GameFontDraw34(img, 256, 256, 192, x, 4, t, n <= 20 ? SUI_RGB(255, 190, 110) : SUI_RGB(240, 246, 255), 1); }

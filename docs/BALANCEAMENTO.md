@@ -44,7 +44,7 @@ As demais ideias, no fim da página, continuam sem decisão.
 | Antes de Clair | Rotas 44 e 45: 20 a 27 | Clair 41 |
 | Antes da Liga | Rotas 26 e 27: 28 a 32; Victory Road: 32 a 36 | Elite 4 de 40 a 47; Lance 50 |
 | Chegada a Kanto | Rotas 1 a 4: 2 a 10; 5 a 11: 12 a 19 | Líderes de 50 a 59 |
-| Antes de Red | Mt. Silver: 41 a 44 fora, até 51 na caverna; Cerulean Cave: até 49 | Blue 60; Red 80 a 88 |
+| Antes de Red | Mt. Silver: 41 a 44 fora, até 51 na caverna; Cerulean Cave: até 49 | Blue 60; Red 80 a 88. No remix, com as opções ligadas: revanches do Dojo de 72 a 75 (Blue 82), telefone de 66 a 72, veteranos de 70 a 82 e Red de 84 a 90 |
 
 A coluna do chefe traz o nível mais alto de cada um. Contam só os selvagens da grama e
 das cavernas, sem pesca, surfe, Safári nem revanches (que chegam a 75).

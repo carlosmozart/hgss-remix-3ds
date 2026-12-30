@@ -23,6 +23,7 @@ for l in (R / 'tools/locales/pt_br/msg/0034.txt').read_text(encoding='utf-8').sp
     if m: i = int(m[1])
     elif i is not None and l.strip() and not l.startswith('#'): NAT.setdefault(i, l.strip())
 NN = {m[1]: int(m[2]) for m in re.finditer(r'#define\s+NATURE_(\w+)\s+(\d+)\b', (R / 'include/constants/pokemon.h').read_text(encoding='utf-8'))}
+REVANCHE = json.loads(re.search(r'^REVANCHE = (.*)$', (A / '9570_remix_chefes.py').read_text(encoding='utf-8'), re.M)[1])
 TREINO = json.loads((A / 'treino_remix.json').read_text(encoding='utf-8'))
 def tre(id_, pos):
     n, *ev = TREINO[str(id_)][pos]
@@ -86,8 +87,9 @@ out = """# Equipes dos líderes e da Elite Four
   revanche do Falkner, com 30 em Ataque Especial, para o Poder Oculto ser Elétrico.
 - Poções como no original. O Chuck recebe a mesma IA dos outros.
 - Lance fica de 12 a 17 níveis acima da equipe: vai pedir preparo, tipos certos e itens.
-- **Revanches:** as dos líderes ficariam mais fracas que estas, então sobem 10 níveis com a
-  opção ligada. A segunda rodada da Elite Four e do Lance tem equipes novas.
+- **Revanches:** as dos líderes ficariam mais fracas que estas, então sobem de 10 a 16 níveis com a
+  opção ligada: chegam a 72 a 75, e o Blue, a 82. As últimas revanches por telefone vão a 66 a 72
+  ([TELEFONE.md](TELEFONE.md)). A segunda rodada da Elite Four e do Lance tem equipes novas.
 - **Rival e Red** entram na mesma opção (28/12/2026). A primeira luta com Silver, no nível 5, e a parceria com ele na Toca
   dos Dragões ficam como no original. Os dados estão em [`rival_remix.json`](../port/ajustes/rival_remix.json).
 - **Equipe Rocket e Giovanni** também (29/12/2026). A Ariana de Mahogany tem só três Pokémon porque a luta é em dupla, ao lado
@@ -135,10 +137,10 @@ for k, t in json.loads((A / 'restantes_remix.json').read_text(encoding='utf-8'))
     for id_, quem, time in t.get('recrutas', []) if k[0] != '_' else []:
         out.append(f"| {t['nome']} | {quem} | {', '.join(n(m['species'][8:]) + ' ' + str(m['level']) for m in orig[id_]['party'])} | {', '.join(f'{n(s)} {lv}' for s, lv in time)} |")
 out.append('')
-out += ['## Só com o treino novo', '', 'Estes ficam com os Pokémon, golpes e itens do original, mas também recebem IVs 31, EVs e Nature: as revanches dos', 'líderes e a dupla Lance e Clair. Na revanche da Clair, o Dragonair chega ao 62 e entra como Dragonite.', '', '| Treinador | Pokémon | Nível | Nature | EVs |', '|---|---|---|---|---|']
+out += ['## Só com o treino novo', '', 'Estes ficam com os Pokémon, golpes e itens do original, mas também recebem IVs 31, EVs e Nature: as revanches dos', 'líderes e a dupla Lance e Clair. Na revanche da Clair, o Dragonair chega ao 66 e entra como Dragonite; na do Brock, o Onix entra como Steelix.', '', '| Treinador | Pokémon | Nível | Nature | EVs |', '|---|---|---|---|---|']
 import treino_chefes as tc
 for id_ in tc.ROM:
     for i, m in enumerate(orig[id_]['party']):
-        out.append(f"| {orig[id_]['name'].split('}')[-1] if not i else ''} | {'Dragonite' if id_ == 719 and m['species'] == 'SPECIES_DRAGONAIR' else n(m['species'][8:])} | {m['level'] + 10 * (712 <= id_ <= 727)} | {tre(id_, i)} |")
+        out.append(f"| {orig[id_]['name'].split('}')[-1] if not i else ''} | {'Dragonite' if id_ == 719 and m['species'] == 'SPECIES_DRAGONAIR' else 'Steelix' if id_ == 720 and m['species'] == 'SPECIES_ONIX' else n(m['species'][8:])} | {m['level'] + (REVANCHE[id_ - 712] if 712 <= id_ <= 727 else 0)} | {tre(id_, i)} |")
 out.append('')
 (R / 'docs/CHEFES.md').write_text('\n'.join(out), encoding='utf-8', newline='\n')

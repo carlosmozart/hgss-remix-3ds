@@ -80,7 +80,9 @@ Nunca mande a ROM, o save de outra pessoa nem os arquivos do jogo montado.
 Quase sempre. O PKHeX pode acusar:
 
 - Pokémon com EVs acima de 100 vindos da opção **Vitaminas até 252**;
-- parte dos **encontros antecipados**. No modo “Só legais”, o jogo usa apenas os que ele aceita.
+- parte dos **encontros antecipados**. No modo “Só legais”, o jogo usa apenas os que ele aceita;
+- **todo Pokémon capturado com a opção Selvagens fortes (ILEGAL) ligada**, no Monte Prata e na Caverna Cerulean. Desligar
+  a opção depois não conserta quem já foi capturado. Batalhar contra eles não traz problema. Ela vem desligada.
 
 Os **Pokémon de evento**, que chegam na próxima versão, são cópias fiéis das distribuições e quase todos vêm com o dono
 original. O Pokémon Bank usa regras próprias, e não dá para garantir que ele aceite os Pokémon de evento.

@@ -167,6 +167,24 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
 - [ ] “Nv.” no lugar de “Lv.” no Hall da Fama, pelo PC, e na tela de lembrar golpes; nada cortado.
 - [ ] Frases com quantidade: descartar 3 de um item na Bolsa, pôr Bolotas no Liquidificador e o primeiro ponto do
       Cartão Azul (rádio da Buena). O número vem depois do nome, e nada fica cortado.
+- [ ] Interface em branco, prata e dourado (`plataforma/interface.py`, `plataforma/remix_menu.h`):
+  - menu L + R + Y: nas cinco abas, letras inteiras em cima e embaixo, nada cortado; mudar de linha, grupo e aba
+    atualiza a descrição; tocar nos grupos acerta o grupo certo;
+  - o cartão de cima aparece uma vez só, na posição certa e sem estar de cabeça para baixo, nas telas larga, esticada
+    e NATIVE; ao fechar, some junto com o menu. No log, `[REMIX] cartao do menu: camada pronta`;
+  - abrir e fechar o menu umas 20 vezes, no campo e na batalha: não trava nem perde memória;
+  - painel de toque, mapa, DexNav, página ZR e dados de batalha: cores novas, sem letra branca sobre dourado.
+- [ ] Caminho até Red (`9570`, `9581`, `9586`), depois da Liga:
+  - **Chefes mais difíceis** ligado: no Dojo, Falkner chega ao 72, Blaine ao 75 e Blue ao 82; a última revanche de um
+    treinador do telefone segue [TELEFONE.md](TELEFONE.md);
+  - **Veteranos** ligado: os 19 de [VETERANOS.md](VETERANOS.md) aparecem de frente para o caminho, no chão, sem tapar
+    passagem nem piscar; sem a opção, ou antes da Liga, ninguém aparece;
+  - falar com um: Não encerra; Sim abre a batalha com o nome, o retrato, a equipe e a fala de derrota dele. Conferir
+    o Dom. Dragões Raul (3º andar), cuja classe não aparece no jogo original;
+  - vencer: ele diz para voltar amanhã e não luta de novo no mesmo dia; no dia seguinte, luta. Perder: Centro Pokémon;
+  - salvar ao lado de um veterano e abrir de novo; repetir com a opção desligada. Ninguém pode ficar preso no save;
+  - **Selvagens fortes (ILEGAL)** ligado: do 60 ao 70 no Monte Prata (fora e dentro) e na Caverna Cerulean, na grama, no
+    surfe e na pesca. Desligado: níveis do original. O aviso aparece inteiro no menu.
 
 ## Na volta ao PC principal
 

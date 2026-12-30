@@ -88,7 +88,7 @@ compilar() {
   cp "$AJUSTES"/95??_remix_* "$ganchos/"
   cp "$AJUSTES/chefes_remix.json" "$ganchos/9570_remix_chefes.json"
   cp "$AJUSTES/rival_remix.json" "$ganchos/9570_remix_rival.json"
-  for f in rocket restantes recrutas; do cp "$AJUSTES/${f}_remix.json" "$ganchos/9570_remix_$f.json"; done
+  for f in rocket restantes recrutas telefone; do cp "$AJUSTES/${f}_remix.json" "$ganchos/9570_remix_$f.json"; done
   cp "$AJUSTES/treino_remix.json" "$ganchos/9570_remix_treino.json"
   cp "$AJUSTES/encontros_remix.json" "$ganchos/9580_remix_encontros.json"
   # Base limpa: menu, valores iniciais e o que foi removido (docs/MUDANCAS.md).

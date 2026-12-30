@@ -1,0 +1,2 @@
+# HGSS Remix 9586: treinadores novos na Rota 28, no Monte Prata e na Caverna Cerulean, opcao veterans (docs/CHEFES.md).
+step remix-9586 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9586_remix_veteranos.py' && for f in 'src/remix_veteranos.c remix_veteranos.o none' 'src/field/field_control.c field__field_control.o 1' 'src/field_system.c field_system.o none' 'src/trainer_data.c trainer_data.o none'; do bash rebuild_game_object.sh \$f || exit 1; done"

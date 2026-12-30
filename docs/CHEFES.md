@@ -22,8 +22,9 @@
   revanche do Falkner, com 30 em Ataque Especial, para o Poder Oculto ser Elétrico.
 - Poções como no original. O Chuck recebe a mesma IA dos outros.
 - Lance fica de 12 a 17 níveis acima da equipe: vai pedir preparo, tipos certos e itens.
-- **Revanches:** as dos líderes ficariam mais fracas que estas, então sobem 10 níveis com a
-  opção ligada. A segunda rodada da Elite Four e do Lance tem equipes novas.
+- **Revanches:** as dos líderes ficariam mais fracas que estas, então sobem de 10 a 16 níveis com a
+  opção ligada: chegam a 72 a 75, e o Blue, a 82. As últimas revanches por telefone vão a 66 a 72
+  ([TELEFONE.md](TELEFONE.md)). A segunda rodada da Elite Four e do Lance tem equipes novas.
 - **Rival e Red** entram na mesma opção (28/12/2026). A primeira luta com Silver, no nível 5, e a parceria com ele na Toca
   dos Dragões ficam como no original. Os dados estão em [`rival_remix.json`](../port/ajustes/rival_remix.json).
 - **Equipe Rocket e Giovanni** também (29/12/2026). A Ariana de Mahogany tem só três Pokémon porque a luta é em dupla, ao lado
@@ -877,100 +878,100 @@ Sem item e sem treino especial; os golpes são os últimos que a espécie aprend
 ## Só com o treino novo
 
 Estes ficam com os Pokémon, golpes e itens do original, mas também recebem IVs 31, EVs e Nature: as revanches dos
-líderes e a dupla Lance e Clair. Na revanche da Clair, o Dragonair chega ao 62 e entra como Dragonite.
+líderes e a dupla Lance e Clair. Na revanche da Clair, o Dragonair chega ao 66 e entra como Dragonite; na do Brock, o Onix entra como Steelix.
 
 | Treinador | Pokémon | Nível | Nature | EVs |
 |---|---|---|---|---|
-| Falkner | Staraptor | 60 | Alegre | 4 PS / 252 Atq / 252 Vel |
-|  | Noctowl | 62 | Calma | 252 PS / 4 Def / 252 DfE |
-|  | Swellow | 62 | Alegre | 4 PS / 252 Atq / 252 Vel |
-|  | Honchkrow | 64 | Carente | 252 Atq / 252 Vel / 4 AtE |
-|  | Pelipper | 58 | Modesta | 4 PS / 252 Vel / 252 AtE |
-|  | Pidgeot | 66 | Rebelde | 252 PS / 252 Def / 4 DfE |
-| Bugsy | Scizor | 66 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Shedinja | 58 | Firme | 252 Atq / 252 Vel |
-|  | Yanmega | 62 | Tímida | 4 PS / 252 Vel / 252 AtE |
-|  | Pinsir | 65 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Heracross | 64 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Vespiquen | 62 | Rebelde | 252 PS / 252 Def / 4 DfE |
-| Whitney | Girafarig | 62 | Modesta | 4 PS / 252 Vel / 252 AtE |
-|  | Lickilicky | 60 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Bibarel | 64 | Modesta | 4 PS / 252 Vel / 252 AtE |
-|  | Delcatty | 64 | Audaciosa | 252 PS / 252 Def / 4 DfE |
-|  | Clefable | 62 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Miltank | 68 | Rebelde | 252 PS / 252 Def / 4 DfE |
-| Morty | Drifblim | 62 | Modesta | 4 PS / 252 Vel / 252 AtE |
-|  | Dusknoir | 62 | Rebelde | 252 PS / 252 Def / 4 DfE |
-|  | Sableye | 62 | Firme | 252 PS / 252 Atq / 4 DfE |
-|  | Mismagius | 64 | Tímida | 252 PS / 4 Def / 252 Vel |
-|  | Gengar | 67 | Tímida | 4 PS / 252 Vel / 252 AtE |
-|  | Gengar | 67 | Tímida | 4 PS / 252 Vel / 252 AtE |
-| Pryce | Abomasnow | 66 | Valente | 252 PS / 252 Atq / 4 AtE |
-|  | Dewgong | 68 | Cuidadosa | 252 PS / 4 Def / 252 DfE |
-|  | Glalie | 62 | Tranquila | 4 PS / 252 Vel / 252 AtE |
-|  | Froslass | 62 | Agitada | 4 Atq / 252 Vel / 252 AtE |
-|  | Walrein | 64 | Tranquila | 4 Atq / 252 Vel / 252 AtE |
-|  | Mamoswine | 70 | Firme | 4 PS / 252 Atq / 252 Vel |
-| Jasmine | Metagross | 62 | Firme | 4 PS / 252 Atq / 252 Vel |
+| Falkner | Staraptor | 66 | Alegre | 4 PS / 252 Atq / 252 Vel |
+|  | Noctowl | 68 | Calma | 252 PS / 4 Def / 252 DfE |
+|  | Swellow | 68 | Alegre | 4 PS / 252 Atq / 252 Vel |
+|  | Honchkrow | 70 | Carente | 252 Atq / 252 Vel / 4 AtE |
+|  | Pelipper | 64 | Modesta | 4 PS / 252 Vel / 252 AtE |
+|  | Pidgeot | 72 | Rebelde | 252 PS / 252 Def / 4 DfE |
+| Bugsy | Scizor | 72 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Shedinja | 64 | Firme | 252 Atq / 252 Vel |
+|  | Yanmega | 68 | Tímida | 4 PS / 252 Vel / 252 AtE |
+|  | Pinsir | 71 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Heracross | 70 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Vespiquen | 68 | Rebelde | 252 PS / 252 Def / 4 DfE |
+| Whitney | Girafarig | 67 | Modesta | 4 PS / 252 Vel / 252 AtE |
+|  | Lickilicky | 65 | Modesta | 252 PS / 252 AtE / 4 DfE |
+|  | Bibarel | 69 | Modesta | 4 PS / 252 Vel / 252 AtE |
+|  | Delcatty | 69 | Audaciosa | 252 PS / 252 Def / 4 DfE |
+|  | Clefable | 67 | Modesta | 252 PS / 252 AtE / 4 DfE |
+|  | Miltank | 73 | Rebelde | 252 PS / 252 Def / 4 DfE |
+| Morty | Drifblim | 67 | Modesta | 4 PS / 252 Vel / 252 AtE |
+|  | Dusknoir | 67 | Rebelde | 252 PS / 252 Def / 4 DfE |
+|  | Sableye | 67 | Firme | 252 PS / 252 Atq / 4 DfE |
+|  | Mismagius | 69 | Tímida | 252 PS / 4 Def / 252 Vel |
+|  | Gengar | 72 | Tímida | 4 PS / 252 Vel / 252 AtE |
+|  | Gengar | 72 | Tímida | 4 PS / 252 Vel / 252 AtE |
+| Pryce | Abomasnow | 70 | Valente | 252 PS / 252 Atq / 4 AtE |
+|  | Dewgong | 72 | Cuidadosa | 252 PS / 4 Def / 252 DfE |
+|  | Glalie | 66 | Tranquila | 4 PS / 252 Vel / 252 AtE |
+|  | Froslass | 66 | Agitada | 4 Atq / 252 Vel / 252 AtE |
+|  | Walrein | 68 | Tranquila | 4 Atq / 252 Vel / 252 AtE |
+|  | Mamoswine | 74 | Firme | 4 PS / 252 Atq / 252 Vel |
+| Jasmine | Metagross | 65 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Magnezone | 69 | Modesta | 252 PS / 252 AtE / 4 DfE |
+|  | Skarmory | 65 | Relaxada | 252 PS / 4 Atq / 252 Def |
+|  | Bronzong | 63 | Valente | 252 PS / 252 Atq / 4 AtE |
+|  | Empoleon | 65 | Quieta | 252 PS / 4 Atq / 252 AtE |
+|  | Steelix | 75 | Firme | 252 PS / 252 Atq / 4 DfE |
+| Chuck | Medicham | 68 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Hitmonchan | 66 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Hitmonlee | 69 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Breloom | 68 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Primeape | 70 | Alegre | 4 PS / 252 Atq / 252 Vel |
+|  | Poliwrath | 74 | Firme | 4 PS / 252 Atq / 252 Vel |
+| Clair | Gyarados | 70 | Carente | 4 PS / 252 Atq / 252 Vel |
+|  | Dragonite | 66 | Carente | 252 Atq / 252 Vel / 4 AtE |
+|  | Aerodactyl | 66 | Alegre | 4 PS / 252 Atq / 252 Vel |
+|  | Kingdra | 70 | Modesta | 4 PS / 252 Vel / 252 AtE |
+|  | Charizard | 66 | Agitada | 252 Atq / 252 Vel / 4 AtE |
+|  | Dragonite | 74 | Modesta | 4 PS / 252 Vel / 252 AtE |
+| Brock | Golem | 68 | Firme | 252 PS / 252 Atq / 4 DfE |
+|  | Relicanth | 67 | Firme | 252 PS / 252 Atq / 4 DfE |
+|  | Omastar | 69 | Modesta | 252 PS / 252 AtE / 4 DfE |
+|  | Steelix | 74 | Rebelde | 252 PS / 252 Def / 4 DfE |
+|  | Kabutops | 68 | Sapeca | 4 PS / 252 Atq / 252 Vel |
+|  | Rampardos | 70 | Firme | 252 PS / 252 Atq / 4 DfE |
+| Misty | Starmie | 74 | Tímida | 4 PS / 252 Vel / 252 AtE |
+|  | Quagsire | 70 | Valente | 252 PS / 252 Atq / 4 AtE |
+|  | Lapras | 70 | Modesta | 252 PS / 252 AtE / 4 DfE |
+|  | Lanturn | 68 | Modesta | 252 PS / 252 AtE / 4 DfE |
+|  | Floatzel | 68 | Alegre | 4 PS / 252 Atq / 252 Vel |
+|  | Milotic | 74 | Audaciosa | 252 PS / 252 Def / 4 AtE |
+| Lt. Surge | Raichu | 74 | Agitada | 4 PS / 252 Vel / 252 AtE |
+|  | Manectric | 66 | Agitada | 4 PS / 252 Vel / 252 AtE |
 |  | Magnezone | 66 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Skarmory | 62 | Relaxada | 252 PS / 4 Atq / 252 Def |
-|  | Bronzong | 60 | Valente | 252 PS / 252 Atq / 4 AtE |
-|  | Empoleon | 62 | Quieta | 252 PS / 4 Atq / 252 AtE |
-|  | Steelix | 72 | Firme | 252 PS / 252 Atq / 4 DfE |
-| Chuck | Medicham | 64 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Hitmonchan | 62 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Hitmonlee | 65 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Breloom | 64 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Primeape | 66 | Alegre | 4 PS / 252 Atq / 252 Vel |
-|  | Poliwrath | 70 | Firme | 4 PS / 252 Atq / 252 Vel |
-| Clair | Gyarados | 66 | Carente | 4 PS / 252 Atq / 252 Vel |
-|  | Dragonite | 62 | Carente | 252 Atq / 252 Vel / 4 AtE |
-|  | Aerodactyl | 62 | Alegre | 4 PS / 252 Atq / 252 Vel |
-|  | Kingdra | 66 | Modesta | 4 PS / 252 Vel / 252 AtE |
-|  | Charizard | 62 | Agitada | 252 Atq / 252 Vel / 4 AtE |
-|  | Dragonite | 70 | Modesta | 4 PS / 252 Vel / 252 AtE |
-| Brock | Golem | 65 | Firme | 252 PS / 252 Atq / 4 DfE |
-|  | Relicanth | 64 | Firme | 252 PS / 252 Atq / 4 DfE |
-|  | Omastar | 66 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Onix | 71 | Rebelde | 252 PS / 252 Def / 4 DfE |
-|  | Kabutops | 65 | Sapeca | 4 PS / 252 Atq / 252 Vel |
-|  | Rampardos | 67 | Firme | 252 PS / 252 Atq / 4 DfE |
-| Misty | Starmie | 70 | Tímida | 4 PS / 252 Vel / 252 AtE |
-|  | Quagsire | 66 | Valente | 252 PS / 252 Atq / 4 AtE |
-|  | Lapras | 66 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Lanturn | 64 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Floatzel | 64 | Alegre | 4 PS / 252 Atq / 252 Vel |
-|  | Milotic | 70 | Audaciosa | 252 PS / 252 Def / 4 AtE |
-| Lt. Surge | Raichu | 70 | Agitada | 4 PS / 252 Vel / 252 AtE |
-|  | Manectric | 62 | Agitada | 4 PS / 252 Vel / 252 AtE |
-|  | Magnezone | 62 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Electrode | 62 | Agitada | 4 Atq / 252 Vel / 252 AtE |
-|  | Pachirisu | 68 | Agitada | 4 Atq / 252 Vel / 252 AtE |
-|  | Electivire | 66 | Agitada | 252 Atq / 252 Vel / 4 AtE |
-| Erika | Shiftry | 64 | Carente | 252 Atq / 252 Vel / 4 AtE |
-|  | Jumpluff | 63 | Agitada | 4 Atq / 252 Vel / 252 AtE |
-|  | Victreebel | 66 | Rabugenta | 4 Atq / 252 Vel / 252 AtE |
-|  | Bellossom | 66 | Modesta | 252 PS / 252 AtE / 4 DfE |
-|  | Tangrowth | 70 | Firme | 252 PS / 252 Atq / 4 DfE |
-|  | Roserade | 65 | Modesta | 4 PS / 252 Vel / 252 AtE |
-| Janine | Crobat | 62 | Agitada | 252 Atq / 252 Vel / 4 AtE |
-|  | Weezing | 66 | Quieta | 252 PS / 4 Atq / 252 AtE |
-|  | Toxicroak | 62 | Firme | 4 PS / 252 Atq / 252 Vel |
-|  | Ariados | 68 | Rebelde | 252 PS / 252 Def / 4 DfE |
-|  | Venomoth | 69 | Modesta | 4 PS / 252 Vel / 252 AtE |
-|  | Drapion | 65 | Alegre | 4 PS / 252 Atq / 252 Vel |
-| Sabrina | Alakazam | 70 | Tímida | 4 PS / 252 Vel / 252 AtE |
-|  | Espeon | 68 | Tímida | 4 PS / 252 Vel / 252 AtE |
-|  | Mr. Mime | 66 | Modesta | 4 PS / 252 Vel / 252 AtE |
-|  | Jynx | 64 | Tímida | 4 PS / 252 Vel / 252 AtE |
-|  | Wobbuffet | 63 | Audaciosa | 4 PS / 252 Def / 252 DfE |
-|  | Gallade | 63 | Firme | 4 PS / 252 Atq / 252 Vel |
-| Blaine | Torkoal | 64 | Quieta | 252 PS / 4 Atq / 252 AtE |
-|  | Camerupt | 67 | Quieta | 252 PS / 4 Atq / 252 AtE |
-|  | Rapidash | 70 | Agitada | 252 Atq / 252 Vel / 4 AtE |
-|  | Magcargo | 68 | Quieta | 252 PS / 4 Atq / 252 AtE |
-|  | Houndoom | 64 | Agitada | 4 PS / 252 Vel / 252 AtE |
-|  | Magmortar | 72 | Tranquila | 4 PS / 252 Vel / 252 AtE |
+|  | Electrode | 66 | Agitada | 4 Atq / 252 Vel / 252 AtE |
+|  | Pachirisu | 72 | Agitada | 4 Atq / 252 Vel / 252 AtE |
+|  | Electivire | 70 | Agitada | 252 Atq / 252 Vel / 4 AtE |
+| Erika | Shiftry | 68 | Carente | 252 Atq / 252 Vel / 4 AtE |
+|  | Jumpluff | 67 | Agitada | 4 Atq / 252 Vel / 252 AtE |
+|  | Victreebel | 70 | Rabugenta | 4 Atq / 252 Vel / 252 AtE |
+|  | Bellossom | 70 | Modesta | 252 PS / 252 AtE / 4 DfE |
+|  | Tangrowth | 74 | Firme | 252 PS / 252 Atq / 4 DfE |
+|  | Roserade | 69 | Modesta | 4 PS / 252 Vel / 252 AtE |
+| Janine | Crobat | 67 | Agitada | 252 Atq / 252 Vel / 4 AtE |
+|  | Weezing | 71 | Quieta | 252 PS / 4 Atq / 252 AtE |
+|  | Toxicroak | 67 | Firme | 4 PS / 252 Atq / 252 Vel |
+|  | Ariados | 73 | Rebelde | 252 PS / 252 Def / 4 DfE |
+|  | Venomoth | 74 | Modesta | 4 PS / 252 Vel / 252 AtE |
+|  | Drapion | 70 | Alegre | 4 PS / 252 Atq / 252 Vel |
+| Sabrina | Alakazam | 74 | Tímida | 4 PS / 252 Vel / 252 AtE |
+|  | Espeon | 72 | Tímida | 4 PS / 252 Vel / 252 AtE |
+|  | Mr. Mime | 70 | Modesta | 4 PS / 252 Vel / 252 AtE |
+|  | Jynx | 68 | Tímida | 4 PS / 252 Vel / 252 AtE |
+|  | Wobbuffet | 67 | Audaciosa | 4 PS / 252 Def / 252 DfE |
+|  | Gallade | 67 | Firme | 4 PS / 252 Atq / 252 Vel |
+| Blaine | Torkoal | 67 | Quieta | 252 PS / 4 Atq / 252 AtE |
+|  | Camerupt | 70 | Quieta | 252 PS / 4 Atq / 252 AtE |
+|  | Rapidash | 73 | Agitada | 252 Atq / 252 Vel / 4 AtE |
+|  | Magcargo | 71 | Quieta | 252 PS / 4 Atq / 252 AtE |
+|  | Houndoom | 67 | Agitada | 4 PS / 252 Vel / 252 AtE |
+|  | Magmortar | 75 | Tranquila | 4 PS / 252 Vel / 252 AtE |
 | Blue | Exeggutor | 77 | Quieta | 252 PS / 4 Atq / 252 AtE |
 |  | Machamp | 79 | Firme | 252 PS / 252 Atq / 4 DfE |
 |  | Rhyperior | 80 | Firme | 252 PS / 252 Atq / 4 DfE |

@@ -3,7 +3,8 @@
 da Equipe Rocket, de Eusine, das Kimono Girls, dos recrutas e dos treinadores de ginasio e de rota (docs/CHEFES.md).
 Opcao boss_teams (desligada; 0 = equipes da ROM). Os dados vem de chefes_remix.json, que o compilar.sh copia
 com o nome 9570_remix_chefes.json. A opcao e lida uma vez, quando a batalha comeca: mudar o menu no meio dela
-nao mistura as duas equipes. As revanches dos lideres (712 a 727) sobem 10 niveis.
+nao mistura as duas equipes. As revanches dos lideres no Dojo (712 a 727) sobem de 10 a 16 niveis (REVANCHE), e a ultima
+revanche por telefone de cada treinador vai a 66 a 72 (telefone.py).
 Roda na decompilacao preparada ($C). Pode rodar de novo."""
 import json
 import re
@@ -17,7 +18,7 @@ for k, v in json.loads(Path(__file__).with_name('9570_remix_rival.json').read_te
     if k[0] != '_':
         for i, id_ in enumerate(v['ids']):
             eq[f'{k}{i}'] = {'id': id_, 'iv': v['iv'], 'equipe': v['comum'] + v['inicial'][i:i + 1]}
-eq.update({k: v for f in ('rocket', 'restantes', 'recrutas') for k, v in json.loads(Path(__file__).with_name(f'9570_remix_{f}.json').read_text(encoding='utf-8')).items() if k[0] != '_' and 'equipe' in v})
+eq.update({k: v for f in ('rocket', 'restantes', 'recrutas', 'telefone') for k, v in json.loads(Path(__file__).with_name(f'9570_remix_{f}.json').read_text(encoding='utf-8')).items() if k[0] != '_' and 'equipe' in v})
 h = ['// Gerado por 9570_remix_chefes.py. Nao editar.', '#include "constants/items.h"', '#include "constants/moves.h"', '#include "constants/pokemon.h"', '#include "constants/species.h"', '']
 for k, v in eq.items():
     if not 1 <= len(v['equipe']) <= 6 or v['iv'] > 255:
@@ -30,6 +31,9 @@ for k, v in eq.items():
 h += ['', 'static const struct { u16 id; u8 npoke; u8 ia; const TRPOKE_ITEM_CUSTMOVES *mons; } sRemixChefes[] = {']
 h += [f'    {{ {v["id"]}, {len(v["equipe"])}, {v.get("ia", 0)}, sRemix_{k} }},' for k, v in eq.items()]
 h += ['};', '']
+# Niveis a mais nas revanches do Dojo, de Falkner (712) a Blue (727): os lideres chegam a 72 a 75, e Blue fica no 82.
+REVANCHE = [16, 16, 15, 15, 14, 13, 14, 14, 13, 14, 14, 14, 15, 14, 13, 10]
+h += [f'static const u8 sRemixRevanche[16] = {{ {", ".join(map(str, REVANCHE))} }};', '']
 # Nature e EVs (PS, Ataque, Defesa, Velocidade, Ataque Esp., Defesa Esp.) de todos os chefes: treino_chefes.py.
 tr = json.loads(Path(__file__).with_name('9570_remix_treino.json').read_text(encoding='utf-8'))
 h += ['static const struct { u16 id; struct { u8 nature, ev[6]; } m[6]; } sRemixTreino[] = {']
@@ -146,5 +150,7 @@ if 'RemixCriar' not in s:  # separado: a arvore pode vir de uma compilacao anter
 
 void CreateNPCTrainerParty(BattleSetup *enemies, int partyIndex, enum HeapID heapID) {
 """)
+if s.count('.level += 10;') == 1:  # arvore nova ou de uma compilacao anterior, com 10 niveis para todos
+    troca('.level += 10;', '.level += sRemixRevanche[idx - 712];')
 p.write_text(s)
 print(f'9570: {len(eq)} equipes')

@@ -19,6 +19,7 @@ Decisões tomadas em 26/12/2026. Efeitos levantados pela leitura do port no comm
 | Versão na tela de título | “HGSS Remix v27” no canto da tela de cima, também no menu HOME e no menu L + R + Y | sempre ligado |
 | Logo na tela de título | Logo do remix no lugar do original, e “Remix por CARLOS MOZART” embaixo de “Developed by GAME FREAK” | sempre ligado |
 | Cartão de Treinador ao continuar | Personagem, as 16 insígnias dentro da moldura, nome, dinheiro, Pokédex, lugar do save e tempo na tela de cima do menu inicial, que ficava preta. Ocupa a tela larga | sempre ligado |
+| Cores da interface | Menu L + R + Y, painel de toque e páginas de batalha em branco, prata e dourado; a letra do menu é mais grossa. Não mexe em Pokémon nem no save | sempre ligado |
 | Tela larga | Menus e batalhas ocupam a tela de cima | `wide_layouts` e afins |
 | Centro Pokémon rápido | A enfermeira faz uma pergunta curta e cura, sem as falas de espera e despedida | `center_fast` (nova) |
 | Bola Presenteada a cada 10 | A Premier Ball: uma para cada 10 Poké Bolas da mesma compra; era só uma | `premier_10` (nova) |
@@ -302,6 +303,8 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Tempo das Frutas | `berry_time` | Desligado | Aviso no aparelho dos vasos |
 | Revanche diária | `daily_leaders` | Desligado | Ligar para o líder, com as 16 insígnias; uma vez por dia cada |
 | Pokémon de evento | `event_mons` | Desligado | Missões depois da Liga; o entregador das lojas dá as pistas |
+| Veteranos | `veterans` | Desligado | 19 treinadores na Rota 28, no Monte Prata e na Caverna Cerulean, depois da Liga; uma luta por dia com cada um. Sem efeito no PKHeX. Lista em [VETERANOS.md](VETERANOS.md); ajuste `9586` |
+| **Selvagens fortes (ILEGAL)** | `strong_wild` | Desligado | Selvagens de 60 a 70 no Monte Prata e na Caverna Cerulean. **Quem for capturado com a opção ligada fica ilegal no PKHeX**, porque o nível não existe ali no jogo original; desligar depois não conserta. Só batalhar não tem problema. Ajuste `9581` |
 | Itens na Pokédex | `dex_items` | Desligado | Aviso ao abrir DETALHES de uma espécie capturada |
 | Bônus da Pokédex | `dex_bonus` | Desligado | Com a Nacional completa: Ovos como no Oval Charm e o triplo da chance de shiny |
 | Estrela nos shiny | `shiny_icon` | Desligado | Equipe, PC e batalha |

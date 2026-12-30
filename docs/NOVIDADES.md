@@ -18,6 +18,12 @@ Antes de lançar: tirar os ◻ do que passou nos testes e apagar o que não pass
   para mostrar o parceiro ou a equipe, escolher os dados, ver como ganhar cada estrela e salvar o cartão como imagem.
 - ◻ **Última Bola:** o botão some quando o Pokémon está fora de alcance ou com Substituto, e nunca escolhe a Bola Mestra.
 - ◻ **Escolher a Bola:** opção nova que abre, no menu da batalha, uma lista para trocar a Bola do botão.
+- ◻ **Veteranos:** opção nova com 19 treinadores fortes na Rota 28, no Monte Prata e na Caverna Cerulean, depois da Liga.
+  Cada um luta uma vez por dia.
+- ◻ **Chefes mais difíceis:** no Dojo, os líderes chegam ao nível 72 a 75, e 46 treinadores do telefone ficam mais fortes
+  na última revanche.
+- ◻ **Selvagens fortes (ILEGAL):** opção nova, desligada, com selvagens de 60 a 70 no Monte Prata e na Caverna Cerulean.
+  **Quem for capturado com ela ligada fica ilegal no PKHeX.**
 
 ### Tradução
 
@@ -27,6 +33,7 @@ Antes de lançar: tirar os ◻ do que passou nos testes e apagar o que não pass
 
 ### Imagem
 
+- ◻ **Interface em branco, prata e dourado**, com letras mais fáceis de ler no menu L + R + Y.
 - ◻ Nomes nas caixas de batalha sem letras cortadas nem borradas.
 - ◻ Laterais da tela sem piscar na evolução e na troca.
 - ◻ Luzes de Ecruteak sem se duplicar à noite, com os 60 quadros ligados.
@@ -53,7 +60,7 @@ Antes de lançar: tirar os ◻ do que passou nos testes e apagar o que não pass
 - A montagem gera também um pacote para o 3DS comum. **Ele nunca rodou num console de verdade** e não vem no instalador.
 - Uma auditoria recusa ROM, save e dados do jogo antes de cada publicação.
 
-As novidades desta versão não criam Pokémon ilegais no PKHeX. Os de evento são cópias fiéis das distribuições oficiais.
+Só uma novidade desta versão cria Pokémon ilegais no PKHeX: a opção **Selvagens fortes (ILEGAL)**, que vem desligada. Os de evento são cópias fiéis das distribuições oficiais.
 As opções antigas que ele pode acusar estão no [guia](GUIA.md#os-pokémon-continuam-legais).
 
 ## 0.0.2, 29 de dezembro de 2026

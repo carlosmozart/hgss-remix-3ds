@@ -547,6 +547,13 @@ A lista, com o efeito e a chave de cada função, está em
 - [x] Quadrado preto ao abrir e fechar o resumo (versão 20): as laterais da tela larga agora escurecem junto. Falta testar no console.
 - [x] Equipes do rival (seis lutas) e do Red, na opção `boss_teams`, em [CHEFES.md](CHEFES.md#rival-e-red). Falta testar no console.
 - [x] Barras nas laterais da ilustração de entrada, como na Torre do Sino (versão 20). Falta testar no console.
+- [x] Interface do port em branco, prata e dourado, com letra mais grossa no menu L + R + Y (pedido de 30/12/2026):
+      `plataforma/interface.py` e `plataforma/remix_menu.h`. O texto da tela de cima do menu era reduzido e depois
+      esticado; agora é desenhado no tamanho da tela. Visto só em imagem simulada: falta compilar e testar.
+- [x] Caminho até Red: as sete propostas de [roteiro/caminho_red.html](roteiro/caminho_red.html) foram aprovadas em
+      30/12/2026 e programadas. Dojo de 72 a 75 e [telefone](TELEFONE.md) de 66 a 72, na opção `boss_teams`;
+      [19 veteranos](VETERANOS.md) com uma luta por dia (`veterans`, ajuste 9586); e selvagens de 60 a 70
+      (`strong_wild`, ajuste 9581), com o aviso ILEGAL no nome. Red fica como estava. Falta compilar e testar.
 - [ ] Card personalizado, como o do emerald3ds (pedido de 28/12/2026). Das 11 ideias de
       [roteiro/cartao.html](roteiro/cartao.html), o autor aprovou cinco em 30/12/2026: Pokémon ao lado, equipe,
       escolher os dados, como ganhar as estrelas e salvar como imagem, com o Nº ID. A cor segue as estrelas,

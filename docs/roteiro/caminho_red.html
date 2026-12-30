@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Caminho até Red</title>
+<meta name="claude:search" content="Página para celular com propostas de treino entre o último ginásio de Kanto e o Red em um remix de SoulSilver. Dá para aprovar cada proposta, ver a que nível a equipe chega e copiar as respostas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141d2e);--ink:light-dark(#1c2a42,#e9eef6);--soft:light-dark(#54637b,#a9b7cc);--line:light-dark(#d5dde8,#33425c);--pane:light-dark(#eef3f9,#1d2940);--sky:light-dark(#a9cbe6,#22355a);--band:light-dark(#3f7099,#6d9fd0);--roof:#c8452f;--ok:light-dark(#22724e,#79d3a7)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Nunito Sans",sans-serif;line-height:1.1;margin:0}p{margin:0}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:28px}h3{font-size:19px}
+.in{max-width:820px;margin:auto;padding-inline:16px}
+header,footer{background:var(--sky);padding-block:24px}header p,footer p{max-width:62ch;margin:8px 0 0}
+#conta{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+.reg{display:grid;gap:8px}.reg div{display:grid;grid-template-columns:5.6em 1fr 2.2em;gap:8px;align-items:center;font-size:15px}
+.tri{height:14px;border-radius:7px;background:var(--pane);position:relative;overflow:hidden}
+.tri i{position:absolute;inset:0 auto 0 0;background:var(--band);border-radius:7px;transition:width .25s}.reg b{font:700 20px/1 "Baloo 2",sans-serif;text-align:right}
+@media (prefers-reduced-motion:reduce){.tri i{transition:none}}
+section{scroll-margin-top:76px;padding-block:26px;border-bottom:1px solid var(--line)}section>p{margin-top:8px;max-width:66ch}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 0;font-size:15px}dt{color:var(--soft)}dd{margin:0}
+details{margin-top:8px}summary{cursor:pointer;min-height:44px;padding-block:10px;font-weight:700}
+details ul{margin:0;padding:0;list-style:none}details li{padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.linha{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}button{font:inherit;color:inherit}
+.bt{min-height:44px;padding:6px 16px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);cursor:pointer}
+.bt[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.bt[data-v=sim][aria-pressed=true]{background:var(--ok);border-color:var(--ok)}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--roof);outline-offset:2px}
+label{display:block;margin-top:12px;font-size:15px;color:var(--soft)}
+textarea{width:100%;min-height:56px;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:inherit}
+.cop{min-height:48px;margin-top:14px;padding:8px 20px;border:0;border-radius:24px;background:var(--roof);color:#fff;font-weight:700;cursor:pointer}
+#saida{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+</style></head><body>
+<header><div class="in"><h1>Caminho até Red</h1>
+<p>Vencendo todos os treinadores até o Blue, uma equipe de seis chega perto do nível 65, e uma de quatro, do 74. O Red do remix vai do 84 ao 90. Depois do Blue, só a Liga e o Dojo ainda rendem.</p>
+<p>Estas propostas enchem esse intervalo. Elas se somam: aprove as que quiser e veja o nível mudar. Nada muda no jogo até você responder.</p></div></header>
+<div id="conta"><div class="in reg" aria-live="polite"><div><span>Equipe de 6</span><span class="tri"><i id="b6"></i></span><b id="n6"></b></div><div><span>Equipe de 4</span><span class="tri"><i id="b4"></i></span><b id="n4"></b></div></div></div>
+<main class="in" id="lista"></main>
+<footer><div class="in"><h2>Suas respostas</h2><p id="tot"></p><button class="cop" id="copia">Copiar respostas</button><p>Depois é só colar no chat.</p><div id="saida" aria-live="polite"></div>
+<p>Os níveis são estimativas: contam uma vitória contra cada treinador e 25% a mais dos selvagens, com a EXP dividida por igual. Vencer a Liga de novo rende cerca de 1 nível por volta para cada um dos seis.</p></div></footer>
+<script>{
+const P=[
+{id:'dojo',t:'Líderes mais fortes no Dojo',x:258128,d:'Os 16 líderes já aceitam revanche no Dojo de Luta, em Saffron, todos com seis Pokémon. Só que param entre o 56 e o 62, e o Blue, no 72. Eles subiriam para 72 a 75, e o Blue, para 80. Dá para repetir em outros dias.',k:'Não muda nada: são Pokémon de treinadores.',e:'Pequeno: só equipes. É a que mais rende.',l:['Falkner, Bugsy e Morty: 72','Whitney: 73','Pryce, Chuck, Clair, Brock, Misty, Surge, Erika, Janine e Sabrina: 74','Jasmine e Blaine: 75','Blue: 80']},
+{id:'fone',t:'Revanches por telefone mais fortes',x:254747,d:'A última equipe de 43 treinadores da sua agenda fica entre o 52 e o 63. Ela subiria para 66 a 72, e quem já devia ter evoluído entraria evoluído. As revanches do começo do jogo ficam como estão.',k:'Não muda nada.',e:'Médio: 43 equipes, que mostro antes para você aprovar.',l:['Joey, Dana, Alan e Krise: 67','Chad, Arnie, Todd e Reena: 68','Brent, Ian e Walt: 69','Jamie, Liz e Tiffany: 70 e 71','Wilton: 72']},
+{id:'monte',t:'Dez treinadores no Monte Prata',x:104222,d:'Hoje a montanha só tem selvagens até o Red. Entrariam dez veteranos, um pouco mais fortes a cada andar, do 74 ao 82. O último andar continua vazio, só com o Red.',k:'Não muda nada.',e:'Grande: pessoas, falas e equipes novas em vários mapas. Precisa de teste de caminho e de save.',l:['Montanhista: Steelix, Golem e Rhyperior, 75','Médium: Mismagius, Gengar e Houndoom, 75','Faixa Preta: Machamp, Hariyama e Heracross, 76','Esquiadora: Weavile, Mamoswine e Froslass, 77','Craque: Tyranitar, Salamence, Scizor e Gyarados, 80','Domador de Dragões: Dragonite, Arcanine, Togekiss e Garchomp, 82']},
+{id:'r28',t:'Três veteranos na Rota 28',x:26378,d:'A rota antes da montanha não tem ninguém para enfrentar. Três treinadores, do 70 ao 74, avisariam pela força o que vem pela frente.',k:'Não muda nada.',e:'Médio: um mapa só. É um bom teste antes do Monte Prata.',l:['Noctowl, Ursaring e Piloswine, 70','Feraligatr, Ampharos e Xatu, 72','Typhlosion, Meganium e Crobat, 74']},
+{id:'cav',t:'Seis treinadores na Caverna Cerulean',x:48162,d:'A caverna do Mewtwo também não tem treinadores. Entrariam seis, do 70 ao 76, longe da sala dele.',k:'Não muda nada.',e:'Grande: três andares.',l:['Golduck, Parasect e Wobbuffet, 70','Electrode, Magnezone e Lanturn, 71','Kingler, Golbat e Politoed, 72','Alakazam, Hypno e Slowking, 73','Rhydon, Machamp e Ditto, 74','Gengar, Absol e Umbreon, 76']},
+{id:'dia',t:'Os treinadores novos lutam de novo',x:0,d:'Os veteranos do Monte Prata, da Rota 28 e da caverna aceitariam outra luta a cada dia. Só vale com uma das três propostas anteriores.',k:'Não muda nada.',e:'Médio: usa a mudança de dia que o jogo já tem.'},
+{id:'selva',t:'Selvagens mais fortes no fim do jogo',x:0,d:'Os do Monte Prata e da Caverna Cerulean param perto do 50. Subiriam para 60 a 70, como opção desligada no início.',k:'Atenção: quem for capturado com a opção ligada fica ilegal no PKHeX, porque o nível não existe naquele lugar no jogo original. Por isso eu deixaria esta de fora.',e:'Pequeno.'}];
+const Q=[{id:'red',t:'E o Red?',o:['Fica do 84 ao 90','Baixa para 80 a 86']}];
+const $=i=>document.getElementById(i),K='caminho-red-1';let R={};try{R=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const r=k=>R[k]||(R[k]={v:'',n:''}),salva=()=>{try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}};
+const BASE=1334286,cresc=n=>Math.floor(1.2*n**3-15*n*n+100*n-140),nivel=(x,q)=>{const e=135+x*1.25/q;let n=5;while(n<100&&cresc(n+1)<=e)n++;return n};
+const V=[['sim','Aprovo'],['mudar','Quero mudar'],['nao','Não quero']];
+$('lista').innerHTML=P.map(p=>`<section id="${p.id}"><h2>${p.t}</h2><p>${p.d}</p><dl>${p.x?`<dt>Rende</dt><dd>${nivel(BASE+p.x,6)-nivel(BASE,6)||"menos de 1"} ${nivel(BASE+p.x,6)-nivel(BASE,6)>1?'níveis':'nível'} para uma equipe de 6</dd>`:''}<dt>PKHeX</dt><dd>${p.k}</dd><dt>Trabalho</dt><dd>${p.e}</dd></dl>${p.l?`<details><summary>Exemplos</summary><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul></details>`:''}<div class="linha">${V.map(v=>`<button class="bt" data-k="${p.id}" data-v="${v[0]}">${v[1]}</button>`).join('')}</div><label for="n-${p.id}">O que mudar (opcional)</label><textarea id="n-${p.id}" data-n="${p.id}"></textarea></section>`).join('')
++Q.map(q=>`<section><h2>${q.t}</h2><p>Com tudo aprovado, uma equipe de seis chega perto do 74. O Red foi pensado para ser um pouco mais forte que você.</p><div class="linha">${q.o.map(o=>`<button class="bt" data-k="${q.id}" data-v="${o}">${o}</button>`).join('')}</div></section>`).join('');
+function pinta(){document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',r(b.dataset.k).v===b.dataset.v));
+ const x=BASE+P.reduce((s,p)=>s+(r(p.id).v==='sim'?p.x:0),0);for(const q of [6,4]){const n=nivel(x,q);$('n'+q).textContent=n;$('b'+q).style.width=(n-50)/40*100+'%'}
+ const c=v=>P.filter(p=>r(p.id).v===v).length;$('tot').textContent=`Aprovadas: ${c('sim')}. Para mudar: ${c('mudar')}. Recusadas: ${c('nao')}. Sem resposta: ${c('')}.`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const a=r(b.dataset.k);a.v=a.v===b.dataset.v?'':b.dataset.v;salva();pinta()});
+document.querySelectorAll('[data-n]').forEach(t=>{t.value=r(t.dataset.n).n;t.oninput=()=>{r(t.dataset.n).n=t.value;salva()}});
+$('copia').onclick=async()=>{const f=v=>P.filter(p=>r(p.id).v===v).map(p=>p.t),l=['Caminho até Red'];for(const [v,n] of [['sim','Aprovo'],['mudar','Quero mudar'],['nao','Não quero'],['','Sem resposta']])if(f(v).length)l.push(n+': '+f(v).join(', '));P.forEach(p=>{const n=r(p.id).n.trim();if(n)l.push(p.t+': '+n)});Q.forEach(q=>{if(r(q.id).v)l.push(q.t+' '+r(q.id).v)});
+ const t=l.join('\n');try{await navigator.clipboard.writeText(t);$('saida').textContent='Copiado:\n'+t}catch(e){$('saida').textContent='Selecione e copie:\n'+t}};
+pinta();
+}</script></body></html>
