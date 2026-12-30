@@ -166,7 +166,9 @@ serve para isso.
       da ROM, falas em inglês, imagem sem origem anotada e dados pessoais, também nos commits antigos. Em 30/12/2026,
       0 recusados.
 - [x] Créditos do port, do pspoke, do melonDS e da decompilação ([CREDITOS.md](CREDITOS.md)).
-- [ ] Guardar cópias locais do port, do pspoke e das duas decompilações fixadas.
+- [x] Cópias locais do port, do montador, do pspoke, das decompilações e das bibliotecas, nas versões usadas (30/12/2026).
+      Ficam em `hgss-remix-copias`, ao lado deste repositório, com um `LEIA-ME.md`; nunca são publicadas. Restauradas
+      sem internet, uma a uma. Falta montar o jogo com elas e copiar a pasta para o PC principal.
 - [ ] Decidir o destino do fork atual. Apagá-lo é decisão sua; a cópia local
       continua útil como referência.
 
