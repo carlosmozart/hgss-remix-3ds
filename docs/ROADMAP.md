@@ -85,8 +85,7 @@ Depois da Fase 3, tradução (4 a 7) e código (8 a 10) podem andar em paralelo.
 Cada item traz uma sugestão. As respostas vão para [Decisões](#decisões).
 
 - [x] **Jogo principal.** SoulSilver (US) primeiro; HeartGold na Fase 10.
-- [ ] **Caixa dos termos.** Sugestão: seguir HGSS ("Poção", "Rota 29"), não as
-      maiúsculas do Emerald. As espécies ficam como no jogo (BULBASAUR).
+- [x] **Caixa dos termos.** A de HGSS ("Poção", "Rota 29"), com as espécies em maiúsculas, como diz o glossário.
 - [ ] **Relação com o autor do port.** Sugestão: propor cedo o suporte a idiomas,
       para que ele entre no projeto original.
 - [x] **O que muda no jogo.** Decidido em [MUDANCAS.md](MUDANCAS.md).
@@ -116,12 +115,13 @@ comporta para distinguir os erros dele dos nossos.
 - [x] Compilar e gerar o `.3dsx` e o `.cia`, no disco do Linux (26/12/2026, 11 min).
 - [x] Azahar: abertura, menu e início de um novo jogo.
 - [x] Azahar: carregar um save existente, campo e início de uma batalha.
-- [ ] Azahar: salvar, fechar e continuar.
-- [ ] New 3DS: o mesmo, com o `.3dsx` primeiro. O autor avisa que a animação do
-      ícone do `.cia` não foi testada no menu HOME.
-- [ ] Jogar até a primeira insígnia e anotar os defeitos do port.
-- [ ] Copiar o save antes de qualquer teste.
-- [ ] Fixar o commit que funcionou.
+- [ ] Salvar, fechar e continuar, no Azahar e no New 3DS. Não há registro do teste; está no
+      [TESTES.md](TESTES.md#1-primeiros-10-minutos).
+- [x] New 3DS: o `.3dsx` rodou em 26/12/2026 e o `.cia`, em 28/12/2026 (pacote 11, com o banner parado).
+- [ ] Jogar até a primeira insígnia no New 3DS. Os defeitos do port já vão para
+      [BUGS.md](BUGS.md#imagem-do-port).
+- [x] Copiar o save antes de qualquer teste: é o primeiro passo do [TESTES.md](TESTES.md).
+- [x] Fixar o commit que funcionou: `38cbae7`, no `compilar.sh`.
 
 **Pronto quando:** SoulSilver compilado aqui chega à primeira insígnia no seu
 New 3DS, e a lista de defeitos existentes está escrita.
@@ -146,7 +146,7 @@ serve para isso.
 - [x] Criar o repositório novo, público e sem ligação de fork, com `LICENSE` (GPL-3.0),
       `README.md` e créditos: [hgss-remix-3ds](https://github.com/carlosmozart/hgss-remix-3ds).
 - [x] Trazer este roadmap, o glossário e um `CLAUDE.md` com as regras.
-- [ ] Definir as pastas:
+- [x] Definir as pastas:
   - `tools/locales/pt_br/`: catálogos, glossário e referências;
   - `tools/`: ferramenta de tradução e auditoria;
   - `port/ajustes/`: mudanças no jogo, numa faixa de números só nossa (95xx).
@@ -204,12 +204,11 @@ O número real é menor: há textos repetidos, sem uso e nomes que não mudam.
 
 ### Tarefas
 
-- [ ] **Prova:** trocar um texto de New Bark no arquivo de mensagens e vê-lo no
-      console, com `ã`, `õ` e `ç`.
+- [ ] **Prova no console:** um texto com `ã`, `õ` e `ç` no New 3DS. No Azahar, provado em 26/12/2026.
 - [x] Patch: se houver `sdmc:/3ds/soulsilver3ds/textos_pt.narc`, o port o usa; sem
       ele, ou se estiver cortado, usa a ROM (ajuste `9540` e
       `plataforma/remix_textos.h`). Os três casos foram testados no Azahar.
-- [ ] `tools/localize_portuguese.py`:
+- [x] `tools/localize_portuguese.py`:
   - [x] Lê os textos da ROM do jogador (`--rom`): os 44.457 textos em inglês
         são iguais aos `.gmm`. Os outros 4.789 são sobras sem inglês. O arquivo
         `0729` (738 textos, nomes de treinadores) não tem `.gmm` e não foi
@@ -220,20 +219,17 @@ O número real é menor: há textos repetidos, sem uso e nomes que não mudam.
   - [x] Confere caracteres, largura em pixels, limite de letras e nomes repetidos.
   - [x] Confere o número de linhas por página (`\n`, `\r`), antes dos diálogos.
   - [x] `--check`, `--status` e `--show`.
-  - [ ] Reaproveita a tradução de textos repetidos.
 - [ ] Fontes do jogo: os acentos do português **já existem** nas fontes 0, 1, 2 e
       4. Só a fonte 3 não tem letras acentuadas: descobrir onde ela aparece.
-- [ ] Fonte da interface do port: hoje ela só aceita `é`. Incluir os outros
-      acentos, que já estão na fonte da ROM.
-- [ ] Conferir o "texto nítido" do port com acentos, nas duas telas.
+- [x] Fonte da interface do port: aceita os acentos do português (`plataforma/aplicar.py` e ajuste `9592`).
+- [x] "Texto nítido" do port com acentos: visto no Azahar nas opções, nas falas e na Bolsa.
 - [x] Glossário: [`tools/locales/pt_br/GLOSSARIO.md`](../tools/locales/pt_br/GLOSSARIO.md),
       adaptado do emerald3ds.
-- [ ] Copiar `data/gen4/` do HoennKantoWiki como referência. **O wiki não é
-      alterado.**
+- [x] Textos do HoennKantoWiki: já aproveitados na Fase 4, sem copiar os dados para cá.
 - [x] Verificar o que depende da ordem das palavras: "selvagem" depois do nome,
       "Pokémon Semente", artigos e plurais dos itens. Revisto em 30/12/2026 nas frases com itens, lugares, espécies,
       classes e números; os lugares do telefone foram comparados com a agenda da ROM. Onze frases corrigidas; falta ver em jogo.
-- [ ] Manter o código de idioma do jogo em inglês, por causa do save e das trocas.
+- [x] Manter o código de idioma do jogo em inglês, por causa do save e das trocas: nenhum ajuste o muda.
 - [x] Traduzir New Bark (T20) inteira como teste. Falta ver no New 3DS.
 - [x] Montar os diálogos com quebra de linha automática (`tools/montar_dialogos.py`)
       e guia para continuar em outro PC ([TRADUZIR.md](TRADUZIR.md)).
@@ -269,13 +265,11 @@ Vem antes dos diálogos, que citam esses nomes.
 - [x] Nomes (26/12/2026): 1.976 textos em `tools/locales/pt_br/msg/` — golpes,
       habilidades, itens, naturezas, tipos, classes e lugares. Falta o autor
       revisar e falta vê-los no jogo.
-- [ ] Trocar os termos do wiki pelos oficiais (HP vira PS) e refazer as quebras
-      de linha.
-- [ ] Limites de tamanho: golpes e habilidades até 72 px, a largura do maior nome
+- [x] Trocar os termos do wiki pelos oficiais (HP vira PS) e refazer as quebras
+      de linha. Em 30/12/2026, nenhum "HP" nos textos em português.
+- [x] Limites de tamanho: golpes e habilidades até 72 px, a largura do maior nome
       em inglês; golpes até 15 letras (`GetMoveName`). Itens e classes usam 76 px
-      e lugares, 96 px e 21 letras. Testado no Azahar com só os nomes mais
-      largos: cabem, e sobra espaço, na mochila, na batalha, no resumo, na agenda
-      e no mapa. Falta ver a loja, o PC e a placa de entrada dos lugares.
+      e lugares, 96 px e 21 letras. A ferramenta recusa o que passa. Falta ver a placa de entrada dos lugares.
 - [x] Nomes dentro de frases: "X usou Y!" (`msg_0003`, montadas pela ferramenta a
       partir dos nomes), resumo do Pokémon (`0302`), meses (`0239`), itens com
       artigo e no plural (`0223`, `0224`). Vistos no Azahar, menos o artigo. Nas frases vale o
@@ -287,8 +281,8 @@ Vem antes dos diálogos, que citam esses nomes.
 - [x] Categorias (`0816`; o `0823` é o da página “Dex EN” e fica em inglês): AllGenWiki, encurtadas como no emerald3ds quando não
       cabem em 140 px.
 - [x] Medidas em metros e quilos (`0812` a `0815`), com os valores do próprio jogo.
-- [ ] Pokédex em outros idiomas: fica como está; é uma função do jogo.
-- [ ] Espécies ficam como no original.
+- [x] Pokédex em outros idiomas: fica como está; é uma função do jogo.
+- [x] Espécies ficam como no original.
 
 **Pronto quando:** a checagem passa e as telas de Bolsa, golpes, resumo e
 Pokédex estão conferidas no console.
@@ -306,13 +300,13 @@ Pokédex estão conferidas no console.
 - [x] Batalha: mensagens (`msg_0197`, `0003`), Bolsa (`0005`), equipe (`0006`),
       condições, atributos e sabores (`0044`, `0443`, `0639`). Vistos no Azahar:
       menu, Bolsa, equipe, troca, golpe, desmaio, fuga e captura contra selvagem.
-  - [ ] Ver em jogo: treinador, batalha dupla, subida de nível, aprender golpe,
-        evolução, Safári e Concurso de Insetos.
+  - [ ] Ver em jogo: subida de nível, aprender golpe, evolução, Safári e Concurso de Insetos.
+        Treinador e batalha em dupla foram vistos no Azahar em 28/12/2026.
   - [x] Descrições de golpes (`0749`), itens (`0221`) e Habilidades (`0722`).
         Vistas no Azahar na Bolsa, no resumo e na batalha; falta
         a tela de detalhe do golpe na batalha,
         o Relembrador de Golpes e o Castelo de Batalha.
-  - [ ] Batalha por conexão e gravações (`0300`, `0638`).
+  - [x] Batalha por conexão e gravações (`0300`, `0638`) traduzidas. Falta ver no jogo.
 - [x] Pokégear: telefone, rádio, mapa e cartões. Agenda, uma ligação, mapa e temas vistos no
       Azahar; falta ver um programa de rádio e o registro de contatos.
 - [x] Pergunta da tela do nome (`0249`).
@@ -342,14 +336,14 @@ Pokédex estão conferidas no console.
       erros de conexão e as estatísticas do Registro da Fronteira.
   - [ ] Ver em jogo: o menu inicial, a lista de locais de batalha e as estatísticas. Vários
         botões e nomes de locais ficaram mais largos que os do inglês.
-- [ ] Condições, tipos e atributos com as abreviações do glossário.
+- [x] Condições, tipos e atributos com as abreviações do glossário, nos textos e nas imagens.
 - [ ] Fala Fácil:
   - [x] As 389 palavras (`msg_0285` a `0291`), em 28/12/2026; 246 vieram do emerald3ds.
   - [x] Ordem alfabética portuguesa nas listas por grupo e por letra, em 28/12/2026 (ajuste
         `9599`, gerado por `tools/ordem_fala_facil.py`). As palavras são guardadas como
         números, então saves e trocas não mudam. Testado no computador, fora do jogo.
   - [x] Nomes das Habilidades em maiúsculas (`msg_0721`), os mesmos do `0720`, em 28/12/2026.
-  - [ ] Compilar o jogo com o ajuste `9599`.
+  - [x] Compilar com o ajuste `9599`: listas em ordem, vistas no Azahar em 28/12/2026.
   - [x] A tela de escolha (`msg_0282` a `0284`) e as 100 frases que usam as palavras (`0292` a
         `0296`), em 28/12/2026.
   - [ ] Ver em jogo, com palavras longas nas frases.
@@ -372,10 +366,11 @@ Pokédex estão conferidas no console.
         sem eles o Pal Pad, a Geonet, o começo do Pokéwalker e do Presente Misterioso.
   - [x] Países e regiões em ordem alfabética portuguesa (`9589`, gerado por `tools/ordem_paises.py`).
         O número gravado no save não muda. Falta compilar e ver na Geonet.
-- [ ] **Gráficos com palavras:** inventário, depois ícones de tipo e condição,
-      botões da tela de toque, títulos e logo. Só arte própria no repositório; o
-      resto é redesenhado a partir da ROM do jogador.
-- [ ] Créditos: originais mantidos, com uma página do projeto.
+- [x] **Gráficos com palavras:** feitos nos itens acima (Pokédex, tipos, condições, botões, placas e logo), sempre
+      redesenhados a partir da ROM do jogador.
+- [x] Os dois últimos textos em inglês, "Lv." no Hall da Fama (`0181`) e ao lembrar golpes (`0747`), viraram "Nv.".
+      Em 30/12/2026, só restam em inglês nomes próprios, menus de teste e a Pokédex em outros idiomas.
+- [x] Créditos: originais mantidos, com os títulos traduzidos, e os do projeto em [CREDITOS.md](CREDITOS.md).
 
 **Pronto quando:** nenhuma tela comum mostra inglês e nenhum texto está cortado,
 com e sem a tela larga.
@@ -436,29 +431,28 @@ Ethan e Lyra trocam de papel conforme o jogador.
 
 Estes textos estão no código do port, não na ROM.
 
-- [ ] Uma função de texto com inglês e português, como o `CTR_TEXT` do
-      emerald3ds, escolhida na compilação ou nas configurações.
-- [ ] Tabelas fixas de espécies, golpes, habilidades e áreas: preferir ler os
-      nomes do arquivo de mensagens, para não haver duas traduções.
+- [ ] Interface do port com inglês e português à escolha. Hoje ela sai sempre em português; só vale a pena se a
+      tradução for oferecida ao port original.
+- [x] Nomes sem duas traduções: lugares e itens vêm do jogo; golpes, Habilidades, naturezas e fitas, dos catálogos.
 - [x] Configurações: abas, linhas e descrições (`menu_pt.py`).
 - [x] Painel da tela de toque: coluna de botões, mapa, telefone, rádio, equipe, bolsa,
       ovos, clima, DexNav e seus avisos (`painel_pt.py`). Os lugares e os itens vêm do
       jogo, agora com acento (ajuste `9592`), e os golpes vêm do catálogo `0750`.
-  - [ ] Compilar com o `painel_pt.py` e o ajuste `9592`.
-  - [ ] Ver no jogo: a coluna de botões, as abas, uma busca no DexNav, o rádio, a Creche
-        e, em Kanto, se as áreas continuam escondidas até a primeira visita.
+  - [x] Compilar com o `painel_pt.py` e o ajuste `9592` (28/12/2026).
+  - [ ] Ver no jogo: o rádio, a Creche e, em Kanto, se as áreas continuam escondidas até a primeira visita.
+        O painel, o mapa e a busca no DexNav foram vistos no Azahar em 28/12/2026.
 - [x] Dados de batalha, captura, dano e busca (Y na batalha) e aviso de efetividade no
       menu de golpes. Habilidades e naturezas vêm dos catálogos `0720` e `0034`.
-  - [ ] Compilar e ver no jogo: as páginas contra um selvagem e contra um treinador.
-  - [x] Página de busca de shiny fora da batalha (ZR). Falta compilar e ver no jogo.
+  - [x] Páginas da batalha vistas no Azahar em 28/12/2026, contra um treinador e em dupla.
+  - [x] Página de busca de shiny fora da batalha (ZR). Vista no Azahar em 28/12/2026.
 - [x] Mapa de encontros e DexNav (`painel_pt.py`).
-- [x] Lista de fitas (X no resumo), com os nomes do catálogo `0424`. Falta compilar e ver.
+- [x] Lista de fitas (X no resumo), com os nomes do catálogo `0424`. Vista no Azahar em 28/12/2026.
       Conquistas, tarefas diárias e festivais foram recusados e ficam em inglês, desligados.
 - [x] Avisos (bateria, FPS, cópia do save), janela de salvar, escolha do servidor da GTS,
       slot de GBA, pergunta do Repelente (ajuste `9550`) e telas de erro. As telas de erro não têm acento: a letra do console do
       3DS não os desenha. A lista de `verbose_boot=1` fica em inglês, como o `log.txt`.
-  - [ ] Compilar e ver no jogo: salvar, ligar o FPS, a lista de fitas e a escolha da GTS.
-- [ ] Registros internos (`log.txt`) ficam em inglês, para relatar erros ao autor.
+  - [ ] Ver no jogo: a janela de salvar, o aviso do FPS e a escolha do servidor da GTS.
+- [x] Registros internos (`log.txt`) ficam em inglês, para relatar erros ao autor.
 
 **Pronto quando:** a tela de baixo e as configurações estão em português, sem
 texto cortado.
@@ -476,7 +470,7 @@ A lista, com causa e correção, está em [BUGS.md](BUGS.md).
 
 - [x] **Primeira correção: barra de HP lenta.** Conferida numa batalha no Azahar;
       falta ver no console.
-- [ ] Completar a lista com efeito, como reproduzir, chave e situação.
+- [x] Completar a lista com efeito, chave e situação: está em [BUGS.md](BUGS.md).
 - [x] Juntar bugs conhecidos pela comunidade (listas da Bulbapedia, 27/12/2026).
 - [x] **Segunda leva: 15 bugs** de batalha, IA, campo e gravação (ajuste `9560`,
       27/12/2026). Falta ver no console.
@@ -503,9 +497,10 @@ Bugs dos quais jogadores gostam ou dependem são discutidos antes de sair.
 A lista, com o efeito e a chave de cada função, está em
 [MUDANCAS.md](MUDANCAS.md).
 
-- [ ] Traduzir e testar as aprovadas, ligadas ou como opção.
-- [ ] Separar as que vêm juntas: troca e amizade; reações, festivais e lojas.
-- [ ] Retirar as removidas, também dos menus.
+- [ ] Testar no New 3DS as aprovadas; todas já estão traduzidas. A lista está no
+      [TESTES.md](TESTES.md#9-funções-novas-aba-remix-do-menu-l--r--y).
+- [x] Separar as que vêm juntas: troca e amizade (`9510`); reações, festivais e lojas (`9520`).
+- [x] Retirar as removidas, também dos menus: o `aplicar.py` para com erro se uma linha do menu ficar sem decisão.
 
 ### Novas, do remix
 
@@ -586,20 +581,20 @@ no console e uma linha no changelog.
       (`blockID % 8` em `G2_GetBG2CharPtr`), o que o DS não faz: o bloco 8 ia para o 0 e
       cobria a camada de texto. Corrigido em `port/ajustes/plataforma/aplicar.py`; Castelo,
       Fábrica, Arcade, Palco e Torre conferidos no Azahar.
-- [ ] Defeitos anotados na Fase 1: corrigir ou relatar ao autor.
+- [ ] Defeitos do port: corrigir ou relatar ao autor. A lista está em [BUGS.md](BUGS.md#imagem-do-port).
 - [ ] Desempenho: transições, batalhas pesadas e primeira visita a cada mapa.
 - [ ] 3D estereoscópico e tela larga em todas as telas comuns.
 - [ ] Suspender, fechar a tampa, voltar ao HOME e reiniciar.
 - [ ] Save: ida e volta entre o port e uma cópia do save do cartucho.
-- [ ] Wi-Fi Plaza e minijogos do Wi-Fi Club: hoje não funcionam no port. Decidir
-      se ficam fora.
+- [x] Wi-Fi Plaza: fica fechado, porque não funciona no port ([MUDANCAS.md](MUDANCAS.md#sem-decisão)).
+- [ ] Minijogos do Wi-Fi Club: hoje não funcionam no port. Decidir se ficam fora.
 
 **Pronto quando:** as duas versões vão do começo aos créditos sem travar.
 
 ## Fase 11 — Teste e lançamento
 
-- [ ] Lista de testes no console, como a `TESTES-3DS.md` do emerald3ds. A primeira versão está em
-      [TESTES.md](TESTES.md), de 28/12/2026, com o que foi traduzido até agora.
+- [x] Lista de testes no console: [TESTES.md](TESTES.md), mais as mudanças recentes em "A testar", no
+      [CONTINUAR.md](CONTINUAR.md#a-testar-no-pc-principal).
 - [ ] Jogo completo em português em uma versão; na outra, os trechos diferentes.
 - [ ] Revisão dos textos por alguém que não traduziu.
       - Em 30/12/2026, três pendências resolvidas: Senhora da Creche, Paranormal (Psychic, na pesquisa da
@@ -609,8 +604,8 @@ no console e uma linha no changelog.
       copia para o cartão. Em 28/12/2026, montou do zero em 13 minutos neste PC, e o jogo abriu no emulador.
       O `.exe` sai na [página de versões](https://github.com/carlosmozart/hgss-remix-3ds/releases). Falta testar num
       Windows sem o Ubuntu.
-- [ ] Não publicar ROM, `.cia` nem arquivo de mensagens pronto: ele mistura nossa
-      tradução com textos do jogo.
+- [x] Não publicar ROM, `.cia` nem arquivo de mensagens pronto: ele mistura nossa
+      tradução com textos do jogo. O `.gitignore` e a auditoria barram.
 - [x] Auditoria antes de publicar: o GitHub a roda antes de criar o instalador e de publicar a página. Falta ver
       a primeira execução lá. O `.exe` pronto não é aberto; só os arquivos de que ele é feito.
 - [ ] Guia de instalação, changelog, créditos e problemas conhecidos. Escritos em 30/12/2026:
@@ -714,12 +709,20 @@ Platinum.
 | 26/12/2026 | Começar por SoulSilver (US) |
 | 26/12/2026 | O autor do remix escolhe cada mudança; as do port não entram por padrão |
 
-Ainda sem resposta: os outros itens da Fase 0 e as pendências de
-[MUDANCAS.md](MUDANCAS.md).
+Ainda sem resposta:
+
+- contato com o autor do port (Fase 0) e a oferta da tradução (Fase 11);
+- teclado de nomes com acentos (Fase 5);
+- destino do fork antigo (Fase 2);
+- minijogos do Wi-Fi Club (Fase 10);
+- origem do logo e do ícone, e a logo final (Fase 11).
 
 ## Próximos passos
 
-1. Continuar o teste no New 3DS: o primeiro, em 26/12/2026, correu bem. Falta
-   conferir MTs, MOs, Cut, lojas e evolução por troca.
-2. Compilar e ver no jogo a Fala Fácil, a Sala União, os Selos e Acessórios e as funções
-   de conexão, com as imagens delas.
+Situação em 30/12/2026: a tradução dos textos está pronta; o que falta é quase todo de teste.
+
+1. **Compilar o ramo `sem-teste`** e seguir "A testar", no [CONTINUAR.md](CONTINUAR.md#a-testar-no-pc-principal).
+2. **Testar no New 3DS** a lista do [TESTES.md](TESTES.md), com MTs, MOs, Cut, lojas e evolução por troca.
+3. Acertar as [novidades](NOVIDADES.md) com o resultado, juntar ao `main` e lançar a próxima beta.
+4. Levar o cartão personalizado ao menu do jogo.
+5. HeartGold, por último.

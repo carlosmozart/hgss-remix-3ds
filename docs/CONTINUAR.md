@@ -140,6 +140,7 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - ao abrir e fechar a loja, a faixa surge e some junto com o centro; fora da loja, nada muda nas laterais.
 - [ ] Geonet: países em ordem (África do Sul depois de Afeganistão) e o lugar escolhido é o que fica marcado;
   ver também uma região, como Brasil > São Paulo.
+- [ ] “Nv.” no lugar de “Lv.” no Hall da Fama, pelo PC, e na tela de lembrar golpes; nada cortado.
 - [ ] Frases com quantidade: descartar 3 de um item na Bolsa, pôr Bolotas no Liquidificador e o primeiro ponto do
       Cartão Azul (rádio da Buena). O número vem depois do nome, e nada fica cortado.
 
