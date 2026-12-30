@@ -1,8 +1,8 @@
 # Pesquisa da Praça: segunda resposta. As perguntas estão no 0761.
 #! nomes dialogo
 [0] ~46:Batalhas
-[1] ~33:Médium
-[2] ~55:Tipo Grama
+[1] ~58:Paranormal
+[2] ~55:Planta
 [3] ~36:Trocar
 [4,18,40,44,46] ~18:Não
 [5] ~78:Loja de Dptos.

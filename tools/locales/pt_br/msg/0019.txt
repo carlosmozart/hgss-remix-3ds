@@ -80,7 +80,7 @@ Aluguel/Troca
 Pts. do Castelo
 
 [50] b1744b8245
-Vitórias: {STRVAR_1 53, 0, 0}
+Sequência: {STRVAR_1 53, 0, 0}
 
 [51] 13f33e0c37
 Rec. de {STRVAR_1 0, 0, 0}
@@ -89,7 +89,7 @@ Rec. de {STRVAR_1 0, 0, 0}
 {STRVAR_1 53, 0, 0} pt.
 
 [54] b1744b8245
-Vitórias: {STRVAR_1 53, 0, 0}
+Sequência: {STRVAR_1 53, 0, 0}
 
 [55] df53c3daa5
 Jogos vencidos: {STRVAR_1 53, 0, 0}

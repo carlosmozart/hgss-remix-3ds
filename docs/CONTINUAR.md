@@ -42,10 +42,8 @@ Depois, abra o Claude Code nesta pasta e escreva:
 
 1. **Cartão de treinador personalizado**, como no emerald3ds: montar uma página com ideias para o autor
    escolher. Só programar depois da escolha. O cartão atual está em `port/ajustes/9567_remix_cartao.*`.
-2. **Revisar a tradução**, seguindo [TRADUZIR.md](TRADUZIR.md). Pendências pequenas:
-   - o rótulo do nome da Sra. da Creche;
-   - Psychic aparece como “Médium”: conferir o nome oficial;
-   - `0028.txt`, texto 15: “Vitórias:”.
+2. **Revisar a tradução**, seguindo [TRADUZIR.md](TRADUZIR.md). As três pendências pequenas (Senhora da
+   Creche, Psychic e “Vitórias:”) foram resolvidas em 30/12/2026.
 3. **Planejar a versão HeartGold:** listar o que muda em relação à SoulSilver.
 4. **Logo final** e textos da página de divulgação.
 
@@ -93,7 +91,11 @@ do jogo preparada no Ubuntu: não rodam aqui.
 
 Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar lá.
 
-- [ ] (nada ainda)
+- [ ] `0439`: na Creche da Rota 34, a senhora se apresenta como “Senhora da Creche”; o texto cabe na caixa.
+- [ ] `painel_pt.py`, compilar: no painel de toque, aba FONE, o contato aparece como “Sra. da Creche”.
+- [ ] `0019`: no Registro da Fronteira, “Sequência:” com o número não encosta em nada.
+- [ ] `0028`: o mesmo nos resultados das Salas de Batalha Wi-Fi. Depende de conexão.
+- [ ] `0759`: na pesquisa da Praça Wi-Fi, a resposta “Paranormal”. Depende de conexão.
 
 ## Na volta ao PC principal
 

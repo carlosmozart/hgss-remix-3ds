@@ -2,7 +2,7 @@
 #! nomes dialogo
 [0] ~48:{COLOR 1}NOTÍCIAS{COLOR 0}
 [1] ~24:HORA
-[2] PRAÇA//GENTE
+[2] NA//PRAÇA
 [3] ~94:ÚLTIMAS NOTÍCIAS
 [5] ~900:{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2}{V3, 1, 0}{COLOR 0} procura gente para jogar... Vagas: {COLOR 1}{V50, 2, 0}{COLOR 0}...
 [6] ~900:{COLOR 1}{STRVAR_3 0, 0, 0}{COLOR 0}: {COLOR 2} {V3, 1, 0}{COLOR 0}, {COLOR 3}{V3, 2, 0}{COLOR 0}, {COLOR 4}{V3, 3, 0}{COLOR 0} e {COLOR 5}{V3, 4, 0}{COLOR 0} estão jogando...

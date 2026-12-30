@@ -2,7 +2,7 @@
 #! nomes dialogo
 [0] ~92:Encher a Pokédex
 [1] ~45:Detetive
-[2] ~49:Tipo Água
+[2] ~49:Água
 [3] ~40:De tudo
 [4] ~70:Quero trocar
 [5] ~78:Salão de Jogos

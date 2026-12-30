@@ -25,7 +25,7 @@
 [25] Pela atuação de hoje, Pokéatleta {P} pode entrar na sala da “Amizade”. Meus parabéns!|
 [26] Boas-vindas. Aqui é a recepção do Link do Pokéathlon.|Você e os seus amigos podem competir no mesmo circuito.|Quer tentar?
 [27] Decidam quem vai liderar o grupo.|As outras pessoas devem escolher “ENTRAR NO GRUPO”.
-[28] A Comunicação Sem Fio do DS será iniciada.
+[28] A comunicação sem fio do DS vai ser iniciada.
 [29] Erro de comunicação.|Refaça o registro desde o começo, por favor.
 [30] {STRVAR_4 1, 3, 0}. A cor da sua equipe é vermelho.
 [31] =30 vermelho>azul

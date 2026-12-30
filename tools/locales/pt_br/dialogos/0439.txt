@@ -18,7 +18,7 @@
 [18,48] Os dois parecem se dar bem.
 [19,49] Os dois não parecem gostar muito um do outro.
 [20,50] Os dois preferem brincar com outros Pokémon a brincar um com o outro...
-[21] Eu sou a Sra. Creche. Podemos criar Pokémon para você.|Quer que a gente crie um Pokémon seu?
+[21] Eu sou a Senhora da Creche. Podemos criar Pokémon para você.|Quer que a gente crie um Pokémon seu?
 [22] Qual Pokémon devemos criar para você?
 [23,41] Certo, vamos criar {V0, 0, 0} por um tempo.|Volte mais tarde para buscar.
 [24] Podemos criar dois Pokémon seus. Quer que a gente crie mais um?
@@ -32,7 +32,7 @@
 [32] A sua equipe de Pokémon está cheia. Abra um espaço e volte aqui.
 [33] Se quiser {V0, 0, 0} de volta, vai custar ${V53, 1, 0}. Pode ser?
 [34] Excelente! Aqui está o seu Pokémon.
-[35] {V3, 1, 0} buscou {V0, 0, 0} com a Sra. Creche.
+[35] {V3, 1, 0} buscou {V0, 0, 0} com a Senhora da Creche.
 [36] Hã? Mas você só tem um Pokémon aí.|Você não pode sair por aí sem nenhum Pokémon. Volte outra hora.
 [37] Quer o seu Pokémon de volta?
 [38] Se deixar esse Pokémon comigo, com o que você vai batalhar?|Volte outra hora.

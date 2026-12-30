@@ -592,6 +592,9 @@ no console e uma linha no changelog.
       [TESTES.md](TESTES.md), de 28/12/2026, com o que foi traduzido até agora.
 - [ ] Jogo completo em português em uma versão; na outra, os trechos diferentes.
 - [ ] Revisão dos textos por alguém que não traduziu.
+      - Em 30/12/2026, três pendências resolvidas: Senhora da Creche, Paranormal (Psychic, na pesquisa da
+        Praça) e “Sequência:” (win streak). Outras 23 correções, que estavam só em `msg/`, passaram para
+        `dialogos/`, para a montagem não as desfazer. Falta ver no jogo.
 - [ ] Forma de instalar sem Linux: o nosso instalador (`instalador/`) pede a ROM, monta o jogo no Ubuntu do Windows e
       copia para o cartão. Em 28/12/2026, montou do zero em 13 minutos neste PC, e o jogo abriu no emulador.
       O `.exe` sai na [página de versões](https://github.com/carlosmozart/hgss-remix-3ds/releases). Falta testar num

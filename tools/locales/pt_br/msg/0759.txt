@@ -4,8 +4,8 @@
 [0] d1221bfe7d largura=46
 Batalhas
 
-[1] 0d32f6d295 largura=33
-Médium
+[1] 0d32f6d295 largura=58
+Paranormal
 
 [2] 8a524a02c6 largura=55
 Planta

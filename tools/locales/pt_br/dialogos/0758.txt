@@ -1,8 +1,8 @@
 # Pesquisa da Praça: primeira resposta. As perguntas estão no 0761.
 #! nomes dialogo
 [0] ~71:Bem tranquila
-[1] ~61:Celebridade
-[2] ~49:Tipo Fogo
+[1] ~61:Estrela
+[2] ~49:Fogo
 [3] ~46:Batalhar
 [4,18,40,44,46] ~15:Sim
 [5] ~82:Centro Pokémon

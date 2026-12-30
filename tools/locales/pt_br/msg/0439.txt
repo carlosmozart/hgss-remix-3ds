@@ -59,7 +59,7 @@ Os dois não parecem gostar muito um\ndo outro.
 Os dois preferem brincar com outros\nPokémon a brincar um com o outro…
 
 [21] 4114c8b7f6
-Eu sou a Sra. Creche. Podemos criar\nPokémon para você.\rQuer que a gente crie um\nPokémon seu?{YESNO 0}
+Eu sou a Senhora da Creche. Podemos\ncriar Pokémon para você.\rQuer que a gente crie um\nPokémon seu?{YESNO 0}
 
 [22] 4fc3cadd3e
 Qual Pokémon devemos criar para você?\r
@@ -101,7 +101,7 @@ Se quiser {STRVAR_1 0, 0, 0} de volta, vai\ncustar ${STRVAR_1 53, 1, 0}. Pode se
 Excelente! Aqui está o seu Pokémon.\r
 
 [35] d13ba3a66d
-{STRVAR_1 3, 1, 0} buscou {STRVAR_1 0, 0, 0} com a\nSra. Creche.\r
+{STRVAR_1 3, 1, 0} buscou {STRVAR_1 0, 0, 0} com a\nSenhora da Creche.\r
 
 [36] aef42dc2ee
 Hã? Mas você só tem um Pokémon aí.\rVocê não pode sair por aí sem nenhum\nPokémon. Volte outra hora.

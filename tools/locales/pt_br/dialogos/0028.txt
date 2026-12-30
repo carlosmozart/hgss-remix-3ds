@@ -8,7 +8,7 @@
 [11] ~42:{COLOR 1}RECORDE{COLOR 0}
 [12] ~23:{COLOR 1}CAT.{COLOR 0}
 [14] ~12:{V51, 0, 0}
-[15] ~75:Vitórias: {V53, 0, 0}
+[15] ~88:Sequência: {V53, 0, 0}
 [17] ~39:Cat. {V51, 0, 0}
 [18] ~44:Sala {V52, 1, 0}
 [19] ~92:LISTA DE LÍDERES

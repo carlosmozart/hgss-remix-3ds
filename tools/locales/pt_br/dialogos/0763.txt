@@ -4,6 +4,6 @@
 [2] ~41:O estilo
 [4] ~65:Dois ou três
 [5] ~50:Já adulto
-[6] ~49:Tipo Fogo
+[6] ~49:Fogo
 [7] ~81:Defender antes
 [8] ~33:Amigos

@@ -271,7 +271,8 @@ Escolhas do projeto, sem forma oficial conhecida, salvo quando indicado.
   Cidade Aquela Gente, Música Pokémon, Patrulha de Busca Pokémon, Perfil de Treinador.
 - Lugares e papéis: Ponte da Pepita (Nugget Bridge), Imitadora (Copycat), Casa Pokémon,
   Portão de Recepção, Diretor do Pal Park, Artesão de Poké Bolas, Guarda do Safári,
-  Sr./Sra. Creche e Homem da Creche.
+  Sr. Creche e Homem da Creche. Day-Care Lady é Senhora da Creche, o nome oficial; no telefone fica
+  Sra. Creche, porque a janela de quem liga tem 72 px, e no painel de toque, Sra. da Creche.
 - Itens citados: Pokéboneco de CLEFAIRY, Fragmento de Estrela, Pedra Brilho, Pedra
   Crepúsculo, Pedra Alvorada, Pedra Oval.
 - Ethan e Lyra na agenda: Amizade de Infância, sem gênero. O Baoba mantém a fala invertida.
@@ -424,7 +425,7 @@ Escolhas do projeto. Das Copas, só a Little Cup tem nome oficial: Copinha.
 ### Últimos textos
 
 - Vasos de Frutas (`0248.txt`): REGAR, PLANTAR, ADUBAR e COLHER.
-- Quadro de recordes (`0421.txt`): win streak é vitórias seguidas; Link Multi, Múltipla em conexão.
+- Quadro de recordes (`0421.txt`): win streak é vitórias seguidas e, onde só há o número, “Sequência:”; Link Multi, Múltipla em conexão.
 - ROTOM (`0802.txt`), nomes oficiais: CALOR (Heat), LAVAGEM (Wash), CONGELANTE (Frost), VENTILADOR (Fan) e CORTE (Mow).
 - Com artigo, a espécie é sempre “um” (`0238.txt`), e a classe vai por extenso (`0731.txt`).
 - Classes oficiais: Senhorita Aroma, Maníaco da Ruína, Dama de Sombrinha, Estrela (Idol), Modelo (Beauty) e

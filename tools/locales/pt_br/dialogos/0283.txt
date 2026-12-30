@@ -1,6 +1,6 @@
 # Fala Fácil: perguntas e modos da tela de escolha.
 #! nomes dialogo tela=210
-[0] ~Escolha uma palavra ou frase.
+[0] ~Escolha uma palavra.
 [1] ~O que sente no começo da batalha?
 [2] ~O que você diz se vencer a batalha?
 [3] ~O que você diz se perder a batalha?

@@ -25,7 +25,7 @@
 [47] ~Nível Livre
 [48] ~Aluguel/Troca
 [49] ~Pts. do Castelo
-[50,54] ~Vitórias: {V53, 0, 0}
+[50,54] ~Sequência: {V53, 0, 0}
 [51] ~Rec. de {V0, 0, 0}
 [53] ~{V53, 0, 0} pt.
 [55] ~Jogos vencidos: {V53, 0, 0}

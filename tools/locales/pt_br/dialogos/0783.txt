@@ -5,7 +5,7 @@
 [2] ~83:British Columbia
 [3] ~45:Manitoba
 [4] ~73:New Brunswick
-[5] ~143:Newfoundland and Labrador
+[5] ~143:Terra Nova e Labrador
 [6] ~118:Northwest Territories
 [7] ~61:Nova Scotia
 [8] ~42:Nunavut

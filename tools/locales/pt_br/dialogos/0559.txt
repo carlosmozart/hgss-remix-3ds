@@ -12,7 +12,7 @@
 [20] Primo: ...!|Para saber disso, você é fã de verdade!|Você treina Pokémon, certo? Vou mexer uns pauzinhos por você.|Acho que posso lhe dar este Ovo. Cuide bem dele!|...|Sua equipe está completa, e não posso entregá-lo!
 [21] Hmm...|Pode me dizer de que tipo de Treinador você mais gosta?
 [22] Que tipo de Treinador você quer ser?
-[23] {V14, 0, 0} é o tipo de Treinador que você quer ser?
+[23] {V14, 0, 0} é o tipo que//você quer ser?
 [24] Entendi! Então {V14, 0, 0} é o tipo de que você gosta.|Nesse caso, os outros também podem passar a ver você assim.
 [25] Fale comigo de novo se quiser dizer de que tipo de Treinador você mais gosta.
 [26] Olá! Já confundiram você com {V14, 0, 0}, não foi?|Mas acho que outro tipo de Treinador também combina com você.|Então, que tal me dizer de que tipo você gosta?

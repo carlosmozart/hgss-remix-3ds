@@ -25,8 +25,8 @@ Resultados das Salas Wi-Fi
 [14] dfb90ea39a largura=12
 {STRVAR_1 51, 0, 0}
 
-[15] b1744b8245 largura=75
-Vitórias: {STRVAR_1 53, 0, 0}
+[15] b1744b8245 largura=88
+Sequência: {STRVAR_1 53, 0, 0}
 
 [17] c870abd679 largura=39
 Cat. {STRVAR_1 51, 0, 0}

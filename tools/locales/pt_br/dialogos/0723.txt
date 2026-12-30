@@ -777,7 +777,7 @@
 [774] Qual é o seu motivo? O que trouxe você aqui?
 [775] Você perdeu. E agora, o que vai fazer?
 [776] Toque outra vez.
-[777] Vamos manter esta partida seca.
+[777] Nada de drama nesta batalha.
 [778] Admiro a sua técnica.
 [779] Continuo humilde...
 [780] É sério? Uma batalha? E contra mim?

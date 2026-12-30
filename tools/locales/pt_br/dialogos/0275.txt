@@ -68,7 +68,7 @@
 [68,86] ~30:{V51, 9, 0}/{V51, 10, 0}
 [69] {V1, 1, 0} saiu para um Passeio.//Rota: {STRVAR_34 19, 8, 0}.
 [70] ~54:Partida: {STRVAR_34 19, 8, 0}!
-[71] ~103:Volta às {V33, 6, 0} da manhã.
+[71] ~103:Volta às {V33, 6, 0} AM.
 [72] {V1, 1, 0} está tão contente! Este dia vai ficar na memória para sempre!
 [73] {V1, 1, 0} brincou bastante e está muito contente!
 [74] {V1, 1, 0} está muito feliz! Está na cara dele!
@@ -86,5 +86,5 @@
 [87] ~16:{V33, 6, 0} AM
 [88] ~16:{V33, 6, 0} PM
 [89] ~21:Sair
-[90] ~103:Volta às {V33, 6, 0} da tarde.
+[90] ~103:Volta às {V33, 6, 0} PM.
 [91] ~125:{V0, 11, 0}:{V0, 12, 0}

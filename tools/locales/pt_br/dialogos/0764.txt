@@ -6,6 +6,6 @@
 [3] ~83:Não, mas me dá!
 [4] ~62:É o primeiro
 [5] ~73:No meio-termo
-[6] ~49:Tipo Água
+[6] ~49:Água
 [7] ~86:Usar Habilidades
 [8] ~36:Irmãos

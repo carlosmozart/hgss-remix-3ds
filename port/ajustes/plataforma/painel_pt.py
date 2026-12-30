@@ -49,7 +49,7 @@ TEXTOS = {
         ('FLY', 'VOAR', 28), ('WILD POKEMON', 'SELVAGENS', 65),
     ],
     'ss3ds_pgextra.h': [
-        ('Mom', 'Mamãe', 0), ('Day-Care Man', 'Sr. Creche', 0), ('Day-Care Lady', 'Sra. Creche', 0), ('Bike Shop', 'Bicicletaria', 0),
+        ('Mom', 'Mamãe', 0), ('Day-Care Man', 'Sr. Creche', 0), ('Day-Care Lady', 'Sra. da Creche', 0), ('Bike Shop', 'Bicicletaria', 0),
         ('MAP', 'MAPA', 0), ('PHONE', 'FONE', 0), ('RADIO', 'RÁDIO', 0), ('PARTY', 'EQUIPE', 0), ('BAG', 'BOLSA', 0), ('EGGS', 'OVOS', 0),
         ('EGG', 'OVO', 0), ('Phone: ', 'Tel.: ', 0), ('TAP TO CALL (%d)', 'TOQUE E LIGUE (%d)', 110), ('PLACE', 'LUGAR', 50), ('REMATCH', 'REVANCHE', 50),
         ('Contacts load after', 'Os contatos aparecem depois', 170), ('your first step in the field.', 'do seu primeiro passo.', 170),

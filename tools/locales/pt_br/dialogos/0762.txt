@@ -4,6 +4,6 @@
 [2] ~44:A fofura
 [4] ~30:Todos
 [5] ~57:Na infância
-[6] ~55:Tipo Grama
+[6] ~55:Planta
 [7] ~70:Atacar antes
 [8] ~21:Pais

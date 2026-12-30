@@ -69,7 +69,7 @@
 [66] Este é o balcão do Link do Safári.|Aqui você troca Zonas de Safári.|Quer se conectar com amigos para trocar Zonas de Safári?
 [67] Quer salvar o jogo?
 [68] Já existe um jogo salvo. Quer salvar por cima dele?
-[69] Salvando... Não desligue o aparelho.
+[69] Salvando... Não desligue o console.
 [70] {P} salvou o jogo.
 [71] Decidam qual de vocês dois vai liderar o grupo.|A outra pessoa deve escolher “ENTRAR NO GRUPO”.
 [72] Escolha com quem trocar Zonas de Safári.
@@ -86,9 +86,9 @@
 [83] O Link do Safári terminou!|Vá ao balcão aqui ao lado, por favor.
 [84] Desculpe, mas ainda não dá para usar isto.
 [85] Volte sempre.
-[86] A Comunicação Sem Fio do DS será iniciada.
+[86] A comunicação sem fio do DS vai ser iniciada.
 [87] Erro de comunicação.|Refaça o registro desde o começo, por favor.
-[88] Salvando... Não desligue o aparelho.
+[88] Salvando... Não desligue o console.
 [89] {P} salvou o jogo.
 [91] As Áreas da Zona de Safári foram trocadas.
 [92] Esta é a recepção do Link do Safári.|...Ou melhor... vai ser.|Ainda não está pronta. Volte mais tarde, por favor.
