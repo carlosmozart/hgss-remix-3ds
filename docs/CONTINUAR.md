@@ -114,6 +114,10 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - `card_stars`: R vira e desvira o cartão, também com a opção “L = A” do jogo; os textos não se tocam;
   - `card_photo`: SELECT mostra “Foto salva”, e `cartoes/cartao_001.png` abre no celular com as cores certas;
   - sem Pokédex e sem Pokémon (save novo), nada trava; escolher Continuar logo depois de apertar R também não.
+- [ ] `9588_remix_nao_iniciados.*`, compilar:
+  - menu da equipe com menos de seis Pokémon: tocar num lugar vazio não faz nada, também ao trocar de lugar;
+    tocar num Pokémon, em Sair, e usar os botões seguem iguais;
+  - ligar para Ethan ou Lyra várias vezes, num save sem Kanto: ele ou ela não fala de lugares de Kanto.
 
 ## Na volta ao PC principal
 

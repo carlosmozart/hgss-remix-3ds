@@ -179,6 +179,38 @@ opção "Fix original bugs" (`bug_fixes`).
 
 Nada disso foi visto ainda no New 3DS.
 
+### Terceira leva (30/12/2026)
+
+Ajuste [`9588_remix_nao_iniciados.py`](../port/ajustes/9588_remix_nao_iniciados.py): lugares em que o jogo lê um valor
+que ninguém guardou. Valem sempre, sem opção, porque só há um resultado certo. **Só lidos no código e aplicados numa
+cópia dele: falta compilar e ver no jogo.**
+
+| Problema | No jogo original |
+|---|---|
+| Ligação do amigo de infância | Ethan ou Lyra pode falar de lugares que você ainda não alcançou |
+| Sorteio de acessório | Quem dá um acessório ao acaso podia escolher um que não cabe mais no Estojo de Moda |
+| Menu da equipe | Tocar num lugar vazio, ou em Sair quando não se pode sair, dava uma resposta qualquer; agora não faz nada |
+| Trocar Pokémon de lugar | O mesmo, ao tocar num lugar vazio |
+
+**Legalidade:** nenhuma mexe em Pokémon.
+
+### Conferidos e deixados como estão
+
+| Anotação na decompilação | Por que não muda nada |
+|---|---|
+| Encore sem checagem própria | Com Encore, o jogo escolhe o golpe sozinho; a lista de golpes nem abre |
+| Tutor de golpes, página sem valor | Os roteiros nunca pedem essa página |
+| Laço sem fim em `bg_window.c` | Só ocorre em camada de 256 cores, e as telas que chamam a função usam 16 |
+| Memória não liberada em `communication_error.c` | O jogo reinicia logo depois do aviso |
+| Loja com tabela curta (`scrcmd_mart.c`) | Esse tipo de loja usa outra tabela, que tem os sete dias |
+| Itens escondidos, uma leitura a mais (`script_manager.c`) | O que vem depois da lista nunca parece um item |
+| Holofotes do Hall da Fama | A tabela tem seis, e o jogo cria seis |
+| Tamanho trocado na Pokédex (`ov18_021E5C40.c`) | Os dois tamanhos são iguais |
+| Zona Safari, escrita sem conferir o endereço | O único roteiro que chama sempre manda um endereço válido |
+| Nome do treinador com 11 letras na batalha | Nada chama esse trecho |
+| Datas das Salas Wi-Fi (`frontier_data.c`) | Dependem do servidor da Nintendo, que não existe mais |
+| `BUGFIX_SPRITE_ANIM_SIZE` | **Não ligar:** muda o tamanho de uma estrutura que o código traduzido lê por posição fixa |
+
 Fontes: listas da Bulbapedia de
 [batalha](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_IV) e de
 [mapa](https://bulbapedia.bulbagarden.net/wiki/List_of_overworld_glitches_in_Generation_IV),
@@ -194,16 +226,16 @@ troca no último turno, como deveria: o contador já está em 0 quando a IA esco
 
 ## Pokéathlon
 
-Cerca de 20 anotações. As principais: rivais controlados pelo jogo que decidem
+Cerca de 20 anotações, ainda sem correção. Ficam em código traduzido, e algumas mudam a dificuldade das provas: o
+autor decide quais. As principais: rivais controlados pelo jogo que decidem
 errado no Goal Roll e no Pennant Capture, força e dano que usam a mesma tabela no
 Ring Drop e cansaço cobrado do Pokémon errado no Relay Run.
 
 ## Travamentos possíveis
 
-Leitura de memória inválida ou laço sem fim em situações raras:
-`billboard_lists.c`, `bg_window.c`, `map_object.c`, `player_avatar_movement.c`,
-`code_entry.c`, `frontier_data.c`. Memória não liberada em
-`communication_error.c`.
+Leitura de memória inválida em situações raras, sem caso conhecido no jogo:
+`billboard_lists.c`, `map_object.c`, `player_avatar_movement.c`, `code_entry.c`. Os de `bg_window.c`,
+`frontier_data.c` e `communication_error.c` foram conferidos e não têm efeito (tabela acima).
 
 ## Como cada correção é feita
 

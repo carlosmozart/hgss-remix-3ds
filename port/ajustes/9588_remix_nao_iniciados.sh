@@ -1,0 +1,2 @@
+# HGSS Remix 9588: valores que o jogo original usa sem ter guardado nada neles (docs/BUGS.md).
+step remix-9588 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9588_remix_nao_iniciados.py' && for f in 'src/party_menu.c party_menu.o none' 'src/scrcmd_c.c scrcmd_c.o none' 'src/application/pokegear/phone/scripts/phone_scripts_childhood_friend.c application__pokegear__phone__scripts__phone_scripts_childhood_friend.o 101'; do bash rebuild_game_object.sh \$f || exit 1; done"

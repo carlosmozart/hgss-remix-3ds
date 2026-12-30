@@ -478,16 +478,16 @@ A lista, com causa e correção, está em [BUGS.md](BUGS.md).
 - [x] Juntar bugs conhecidos pela comunidade (listas da Bulbapedia, 27/12/2026).
 - [x] **Segunda leva: 15 bugs** de batalha, IA, campo e gravação (ajuste `9560`,
       27/12/2026). Falta ver no console.
-- [ ] **Já escritos na nossa decompilação, só desligados:** faltam o tamanho das
-      animações (`BUGFIX_SPRITE_ANIM_SIZE`) e o da Pokédex (`BUGFIX`).
-- [ ] **Batalha e IA:** índices fora do limite; falta da checagem de Encore.
-- [ ] **Travamentos e memória:** ponteiros nulos em `billboard_lists.c`, laço
-      infinito em `bg_window.c`, índices fora do limite em `map_object.c`,
-      memória não liberada em `communication_error.c`.
-- [ ] **Campo e menus:** valores não iniciados no menu da equipe e no tutor de golpes.
+- [x] **Terceira leva: valores não iniciados** (ajuste `9588`, 30/12/2026): ligação do amigo de infância,
+      sorteio de acessório e dois toques no menu da equipe. Falta compilar e ver no jogo.
+- [x] **Já escritos na nossa decompilação, só desligados:** os dois ficam desligados; o motivo está em BUGS.md.
+- [x] **Batalha e IA:** a falta da checagem de Encore não tem efeito.
+- [ ] **Travamentos e memória:** ponteiros nulos em `billboard_lists.c` e índices fora do limite em `map_object.c`,
+      sem caso conhecido no jogo. Os de `bg_window.c` e `communication_error.c` não têm efeito.
 - [ ] **Pokéathlon:** cerca de 20 anotações, várias na IA dos rivais e na
       contagem de estatísticas.
-- [ ] **Frontier e conexão:** comparação de datas, comandos sem retorno.
+- [ ] **Frontier e conexão:** a comparação de datas não tem efeito sem o servidor; faltam os comandos sem retorno,
+      que pedem dois consoles.
 - [ ] Os demais comentários `UB`, sem mudança visível.
 
 Bugs dos quais jogadores gostam ou dependem são discutidos antes de sair.
