@@ -599,6 +599,10 @@ no console e uma linha no changelog.
 
 - [x] Logo (`card1.jpeg`) e ícone (`heartgoldremix.jpeg`) do HeartGold Remix, entregues pelo autor em 30/12/2026.
       Ainda não são usados em nenhum lugar.
+- [ ] Preparar o remix para a HeartGold (levantado em 30/12/2026, nada feito): o `compilar.sh` e o instalador só
+      aceitam a SoulSilver; `aplicar.py` só altera a pasta `pspoke`, e o port monta a HeartGold em `pspoke-hg`; Mantine,
+      Phanpy e Gligar já existem nela, então faltam trocas para os exclusivos da SoulSilver (`encontros_remix.json`);
+      logo, ícone e nome são fixos; textos e imagens precisam ser conferidos com a ROM dela.
 - [ ] **HeartGold:** compilar, testar no Azahar e depois no console. É território
       novo: nem o autor o jogou.
 - [ ] Conferir as diferenças entre as versões: abertura, lendários, encontros e
@@ -622,6 +626,7 @@ no console e uma linha no changelog.
 
 ## Fase 11 — Teste e lançamento
 
+- [ ] Seis ideias para depois dos testes, em [roteiro/ideias.html](roteiro/ideias.html), à espera da resposta do autor.
 - [x] Lista de testes no console: [TESTES.md](TESTES.md), agora uma só, na ordem do jogo.
 - [x] Preparar a próxima compilação (30/12/2026): 33 dos 34 ajustes do remix foram aplicados em ordem numa cópia do código
       do port, duas vezes. Um erro pararia a compilação, o caminho de um arquivo no `9589`, e foi corrigido.

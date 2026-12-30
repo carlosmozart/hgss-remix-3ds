@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Ideias para o remix</title>
+<meta name="claude:search" content="Página para celular com seis propostas de função e missão para um remix de SoulSilver: Rayquaza sem troca, torneio de líderes, caderno de missões, Safári, Bolas do Kurt e despedida do rival. Dá para aprovar, pedir mudança, escolher detalhes e copiar as respostas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1a17);--ink:light-dark(#26231c,#f3efe4);--soft:light-dark(#635d50,#bdb5a3);--line:light-dark(#d6d3cb,#4a463d);--ouro:light-dark(#f2c541,#8a6512);--noouro:light-dark(#26231c,#fff);--sel:light-dark(#26231c,#f3efe4);--jade:#1d7a55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Grandstander,"Nunito Sans",sans-serif;line-height:1.08;margin:0}h1{font-size:clamp(34px,7vw,50px)}h2{font-size:28px}p{margin:0;max-width:64ch}
+.in{max-width:860px;margin:auto;padding-inline:16px}
+header,footer{background:var(--ouro);color:var(--noouro)}header .in{padding-top:28px}header p{margin-top:10px}
+svg{display:block;width:100%;height:auto;margin-top:12px}
+#conta{position:sticky;top:0;z-index:2;background:var(--sel);color:var(--bg);font-weight:700;padding-block:12px}
+main section{padding-block:30px;border-bottom:1px solid var(--line)}section>p{margin-top:8px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:14px 0 0}dt{color:var(--soft)}dd{margin:0}
+.linha{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.per{margin-top:18px;font-weight:700}
+button{font:inherit;color:inherit;cursor:pointer}
+.bt{min-height:44px;padding:8px 16px;border:2px solid var(--line);border-radius:10px;background:var(--bg);text-align:start}
+.bt[aria-pressed=true]{background:var(--sel);color:var(--bg);border-color:var(--sel)}.bt[data-v=sim][aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:#fff}
+:is(button,textarea):focus-visible{outline:3px solid #c08a14;outline-offset:2px}
+label{display:block;margin-top:14px;color:var(--soft)}
+textarea{display:block;width:100%;min-height:60px;margin-top:4px;font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit}
+footer .in{padding-block:30px}footer p{margin-top:8px}
+.cop{min-height:48px;margin-top:16px;padding:10px 22px;border:0;border-radius:10px;background:#26231c;color:#fff;font-weight:700}
+#saida{margin-top:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+</style></head><body>
+<header><div class="in"><h1>Ideias para o remix</h1>
+<p>Seis propostas para depois dos testes. Todas entrariam como opção desligada, e nada muda no jogo até você responder.</p>
+<svg viewBox="0 0 860 250" role="img" aria-label="O orbe azul do Kyogre e o orbe vermelho do Groudon apontam para o Orbe Verde do Rayquaza">
+<path d="M0 250V214L70 176L132 206L214 150L300 200L392 128L430 104L470 128L556 196L640 154L724 204L796 172L860 210V250Z" fill="#26231c"/>
+<path d="M392 250V132L430 104L470 132V250Z" fill="#4a4130"/><path d="M414 250V206Q431 184 448 206V250Z" fill="#ffe9a6"/>
+<g fill="none" stroke="#26231c" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round"><path d="M206 92Q300 30 378 52"/><path d="M654 92Q560 30 482 52"/></g>
+<g stroke="#26231c" stroke-width="5"><circle cx="164" cy="92" r="36" fill="#2f6fc4"/><circle cx="696" cy="92" r="36" fill="#cf3f2c"/><circle cx="430" cy="56" r="44" fill="#2f9e6e"/></g>
+<g fill="#fff" opacity=".75"><ellipse cx="152" cy="78" rx="11" ry="7"/><ellipse cx="684" cy="78" rx="11" ry="7"/><ellipse cx="415" cy="39" rx="14" ry="8"/></g>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"><path d="M146 104q9-10 18 0t18 0"/><path d="M680 110l16-18l16 18"/><path d="M410 70q10-18 22-6t20-8"/></g>
+</svg></div></header>
+<div id="conta" aria-live="polite"><div class="in" id="tot"></div></div>
+<main class="in" id="lista"></main>
+<footer><div class="in"><h2>Suas respostas</h2><p>Copie e cole no chat. Elas também ficam guardadas neste aparelho.</p><button class="cop" id="copia">Copiar respostas</button><div id="saida" aria-live="polite"></div></div></footer>
+<script>{
+const P=[
+{id:'ray',t:'Rayquaza sem troca',h:'O Oak só dá o Orbe Verde a quem leva na equipe o Kyogre da HeartGold e o Groudon da SoulSilver. Quem tem uma versão só depende de outra pessoa.',d:'Com a opção ligada, bastaria levar o Groudon que você capturou. O Oak daria o orbe, e a batalha na Torre Enterrada seria a de sempre.',k:'Deve continuar legal: lugar, nível e captura são os originais.',e:'Pequeno. É a que eu faria primeiro.',q:'Quando o Oak aceitaria?',o:['Assim que eu mostrar o Groudon','Só depois de vencer o Red']},
+{id:'cad',t:'Caderno de missões',h:'As pistas das missões de Pokémon de evento só vêm do entregador de verde, uma por conversa.',d:'Uma página na tela de baixo listaria as missões: a pista, o lugar e se já foi feita. Não é lista de conquistas, e não dá prêmio.',k:'Sem impacto.',e:'Médio: uma página nova no painel de toque.',q:'O que ele mostraria?',o:['Só as pistas que já ouvi','Todas as pistas desde o começo']},
+{id:'tor',t:'Torneio dos Líderes',h:'As revanches do Dojo de Luta são uma por vez, e dá para curar a equipe entre elas.',d:'Um torneio no Dojo: líderes seguidos, um mais forte que o outro, sem curar entre as lutas. Usaria as equipes fortes que você já aprovou.',k:'Sem impacto: são Pokémon de Treinadores.',e:'Grande: chaves, falas e regras novas.',q:'Quantas lutas seguidas?',o:['Três','Quatro','Oito, em um desafio longo']},
+{id:'saf',t:'Safári sem espera',h:'Parte dos Pokémon do Safári só aparece depois que os objetos ficam muitos dias reais na área.',d:'Os objetos fariam efeito completo logo depois de colocados. Você ainda precisaria escolher e montar cada área.',k:'Deve continuar legal, porque os Pokémon e os níveis são os mesmos. Confiro no PKHeX antes de programar.',e:'Médio.'},
+{id:'kurt',t:'Bolas do Kurt na hora',h:'O Kurt só entrega as Bolas no dia seguinte.',d:'Ele entregaria as Bolas logo depois de receber as Bolotas. A quantidade e os tipos não mudam.',k:'Sem impacto: são as mesmas Bolas.',e:'Pequeno.'},
+{id:'silver',t:'Despedida do Silver',h:'O rival continua lutando depois da Liga, mas a história dele não tem um fim depois do Red.',d:'Depois de vencer o Red, uma última luta e uma cena curta fechariam a história dele. A equipe seria um pouco mais fraca que a do Red.',k:'Sem impacto.',e:'Médio: cena, falas e equipe nova, que mostro antes para você aprovar.',q:'Onde seria?',o:['Em New Bark, onde tudo começou','No Toca do Dragão','No Monte Prata, na saída']}];
+const V=[['sim','Aprovo'],['mudar','Quero mudar'],['nao','Não quero']],K='ideias-remix-1',$=i=>document.getElementById(i);
+let R={};try{R=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){}
+const r=k=>R[k]||(R[k]={v:'',n:'',o:''}),salva=()=>{try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}};
+$('lista').innerHTML=P.map(p=>`<section id="${p.id}"><h2>${p.t}</h2><p>${p.d}</p><dl><dt>Hoje</dt><dd>${p.h}</dd><dt>PKHeX</dt><dd>${p.k}</dd><dt>Trabalho</dt><dd>${p.e}</dd></dl>
+<div class="linha" role="group" aria-label="Resposta: ${p.t}">${V.map(v=>`<button class="bt" data-k="${p.id}" data-c="v" data-v="${v[0]}">${v[1]}</button>`).join('')}</div>
+${p.q?`<p class="per">${p.q}</p><div class="linha" role="group" aria-label="${p.q}">${p.o.map(o=>`<button class="bt" data-k="${p.id}" data-c="o" data-v="${o}">${o}</button>`).join('')}</div>`:''}
+<label for="n-${p.id}">Comentário (opcional)</label><textarea id="n-${p.id}" data-n="${p.id}"></textarea></section>`).join('');
+const c=v=>P.filter(p=>r(p.id).v===v);
+function pinta(){document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',(r(b.dataset.k)[b.dataset.c]||'')===b.dataset.v));
+ const f=c('').length;$('tot').textContent=f?`Respondidas: ${P.length-f} de ${P.length}`:'Tudo respondido. Copie no fim da página.'}
+$('lista').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const a=r(b.dataset.k),q=b.dataset.c;a[q]=a[q]===b.dataset.v?'':b.dataset.v;salva();pinta()});
+document.querySelectorAll('[data-n]').forEach(t=>{t.value=r(t.dataset.n).n;t.oninput=()=>{r(t.dataset.n).n=t.value;salva()}});
+$('copia').onclick=async()=>{const l=['Ideias para o remix'];[...V,['','Sem resposta']].forEach(([v,n])=>{const x=c(v);if(x.length)l.push(n+': '+x.map(p=>p.t).join(', '))});
+ P.forEach(p=>{const a=r(p.id);if(a.o)l.push(`${p.t}: ${p.q} ${a.o}`);if((a.n||'').trim())l.push(`${p.t}, comentário: ${a.n.trim()}`)});
+ const t=l.join('\n');try{await navigator.clipboard.writeText(t);$('saida').textContent='Copiado:\n'+t}catch(e){$('saida').textContent='Selecione e copie:\n'+t}};
+pinta();
+}</script></body></html>

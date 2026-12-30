@@ -99,7 +99,7 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 const DATA='30/12/2026';
 const AGORA='A tradução dos textos está pronta. O ramo sem-teste junta o cartão personalizado e correções de imagem, de bugs e de frases que ainda não foram compilados.';
 const DEPOIS='Compilar e testar no PC principal, acertar o que falhar e lançar a próxima beta. Depois, o cartão do menu do jogo. HeartGold fica por último.';
-const VOCE='Testar no New 3DS o roteiro docs/TESTES.md (com pouco tempo, as partes 1 a 4), revisar o guia e dizer de onde vieram o logo e o ícone.';
+const VOCE='Testar no New 3DS o roteiro docs/TESTES.md (com pouco tempo, as partes 1 a 4), revisar o guia e responder a página de ideias.';
 const TEXTOS=[30192,30192];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
@@ -132,6 +132,7 @@ const DECISOES=[
 ['Logo e ícone','De onde vieram os dois desenhos do Lugia, e qual será a logo final.'],
 ['Fork antigo','Apagar ou manter.']];
 const DIARIO=[
+['30/12/2026','Página com seis ideias para depois dos testes (ideias.html): Rayquaza sem troca, caderno de missões, torneio, Safári, Kurt e Silver. Falta a sua resposta. O que falta para a HeartGold entrou no roadmap.'],
 ['30/12/2026','Página de divulgação corrigida: os Pokémon de evento saíram de “O que ainda vem” e aparecem como prontos, com a marca “Na próxima beta”. Falta publicar.'],
 ['30/12/2026','Logo e ícone do HeartGold Remix, com o Ho-Oh, guardados no projeto. Ainda não são usados em nenhum lugar.'],
 ['30/12/2026','Preparo da compilação: 33 dos 34 ajustes aplicados em ordem numa cópia do código do port. Um erro que pararia a compilação foi corrigido, na ordem dos países. As duas listas de teste viraram uma, em docs/TESTES.md.'],
@@ -242,7 +243,7 @@ function mostra(){
 function vai(i,foco){sel=i;$('busca').value='';mostra();history.replaceState(null,'','#fase-'+i);if(foco)document.querySelector(`.stop[data-i="${i}"]`).focus({preventScroll:true});if($('fase').getBoundingClientRect().top>innerHeight*.75)$('fase').scrollIntoView()}
 const todas=FASES.flatMap(f=>f.t);
 $('nums').innerHTML=`<div><b>${q(todas,'f')}/${todas.length}</b><span>tarefas feitas</span></div><div><b>${TEXTOS[1]-TEXTOS[0]}</b><span>textos por traduzir</span></div>`;
-$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/6KsHjLp1LePk3KNxwsc6eZ" style="color:inherit">Ver ginásios e rotas</a> <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a> <a href="cartao.html" style="color:inherit">Ver ideias do cartão</a> <a href="caminho_red.html" style="color:inherit">Ver o caminho até Red</a>');$('data').textContent=DATA;
+$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/6KsHjLp1LePk3KNxwsc6eZ" style="color:inherit">Ver ginásios e rotas</a> <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a> <a href="cartao.html" style="color:inherit">Ver ideias do cartão</a> <a href="caminho_red.html" style="color:inherit">Ver o caminho até Red</a> <a href="https://claude.ai/artifact/QkBYmYE9WgG2ahQLunbdit" style="color:inherit">Responder as ideias</a>');$('data').textContent=DATA;
 $('dec').innerHTML=DECISOES.map(d=>`<li><b>${E(d[0])}</b>${E(d[1])}</li>`).join('');
 $('dia').innerHTML=DIARIO.map(d=>`<li><b>${E(d[0])}</b><span>${E(d[1])}</span></li>`).join('');
 $('stops').addEventListener('click',e=>{const g=e.target.closest('.stop');if(g)vai(+g.dataset.i,1)});
