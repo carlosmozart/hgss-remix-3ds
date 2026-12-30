@@ -6,3 +6,4 @@
 - Diga o impacto na legalidade dos Pokémon (PKHeX) ao propor funções.
 - Nunca envie ROM, save, `.narc` ou o jogo pronto. Nada vai para o pret nem para o port original sem pedido do autor.
 - Confira antes de concluir: `python tools/montar_dialogos.py` e `python tools/localize_portuguese.py --check`.
+- Em um PC sem emulador nem Ubuntu, leia primeiro `docs/CONTINUAR.md`.
