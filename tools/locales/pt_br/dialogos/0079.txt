@@ -2,6 +2,6 @@
 [1] Hmmm. Quando foi que isto apareceu...?|O que será que estes símbolos querem dizer...|..................
 [2] Ei, você! Vamos voltar para o Centro de Pesquisa!
 [3] Os símbolos no painel de pedra eram assim...
-[4] NOSSOS AMIGOS OLHAM PARA CIMA E NOS FELICITAM DE CORAÇÃO
+[4] %NOSSOS AMIGOS//OLHAM PARA CIMA E//NOS FELICITAM
 [5] O que será que isso quer dizer? Precisamos examinar as ruínas mais uma vez.
 [6] {P} abriu o Relatório UNOWN e fez anotações!

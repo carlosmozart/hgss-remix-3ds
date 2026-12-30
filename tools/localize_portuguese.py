@@ -28,7 +28,8 @@ Opções da linha "#!": largura (pixels, por linha), letras (limite do código d
 codigos (espaço no jogo, em unidades de 16 bits, contando os {…} e o fim), linhas (mesmo
 número de linhas do inglês), maxlinhas (linhas que cabem na janela) e unicos (dois textos em
 inglês diferentes não podem virar o mesmo). Com "nomes", cada {STRVAR_1 …} conta a largura
-do maior nome que o jogo põe ali; com "dialogo", cada página cabe nas 2 linhas da caixa; com "fonte=4", mede-se com a letra dos botões. Sem
+do maior nome que o jogo põe ali; com "dialogo", cada página cabe nas 2 linhas da caixa; com "fonte=4", mede-se com a letra dos botões;
+com "fonte=3", com as letras dos UNOWN, que só têm A a Z, ! e ?. Sem
 "largura", vale a da caixa de diálogo. "[355] hash largura=80" muda o limite de um texto só.
 
 0003.txt é diferente: guarda só os nomes por extenso dos golpes abreviados em 0750.txt, com
@@ -74,7 +75,8 @@ def ler_larguras(numero: int) -> bytes:
     return fonte[inicio:inicio + total]
 
 
-LARGURAS = {n: ler_larguras(n) for n in (0, 4)}
+LARGURAS = {n: ler_larguras(n) for n in (0, 3, 4)}
+UNOWN = 3   # a fonte 3 é o alfabeto dos UNOWN: só A a Z, ! e ? têm desenho; o resto sai em branco
 
 # Pixels do maior texto que cada tipo de {STRVAR_1 tipo, campo, 0} recebe na batalha:
 # espécie, apelido, pessoa, lugar, Habilidade, golpe, item, Caixa, atributo, classe, tipo, sabor,
@@ -176,6 +178,8 @@ def conferir_texto(ingles: str, portugues: str, opcoes: dict) -> list[str]:
     fora = sorted({c for c in sem if c not in CHARMAP})
     if fora:
         return erros + [f'letras que a fonte não tem: {" ".join(fora)}']
+    if opcoes.get('fonte') == UNOWN and (fora := sorted(set(re.sub(r'[A-Za-z!? ]', '', sem)))):
+        erros.append(f'letras que os UNOWN não têm: {" ".join(fora)}')
     if unidos := [t for t in (ingles, portugues) if t.endswith(('\\r', '\\f', '\\n'))]:
         if len(unidos) == 1:
             erros.append('só um dos textos termina com quebra')

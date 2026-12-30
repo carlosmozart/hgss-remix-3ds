@@ -12,8 +12,8 @@ Ei, você! Vamos voltar para o Centro\nde Pesquisa!\r
 [3] 1c717d2ce9
 Os símbolos no painel de pedra\neram assim…\r
 
-[4] 2485d3cbec
-NOSSOS AMIGOS OLHAM PARA CIMA E NOS\nFELICITAM DE CORAÇÃO\r
+[4] 2485d3cbec fonte=3
+NOSSOS AMIGOS\nOLHAM PARA CIMA E\fNOS FELICITAM\r
 
 [5] f3a29c1f84
 O que será que isso quer dizer?\nPrecisamos examinar as ruínas mais\fuma vez.\r

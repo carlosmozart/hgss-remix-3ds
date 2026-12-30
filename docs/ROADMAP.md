@@ -221,8 +221,11 @@ O número real é menor: há textos repetidos, sem uso e nomes que não mudam.
   - [x] Confere caracteres, largura em pixels, limite de letras e nomes repetidos.
   - [x] Confere o número de linhas por página (`\n`, `\r`), antes dos diálogos.
   - [x] `--check`, `--status` e `--show`.
-- [ ] Fontes do jogo: os acentos do português **já existem** nas fontes 0, 1, 2 e
-      4. Só a fonte 3 não tem letras acentuadas: descobrir onde ela aparece.
+- [x] Fontes do jogo: os acentos do português **já existem** nas fontes 0, 1, 2 e
+      4. A fonte 3 é o alfabeto dos UNOWN: só tem A a Z, ! e ? (visto no código em 30/12/2026).
+- [x] Textos nas letras dos UNOWN, corrigidos em 30/12/2026: a frase da sala pequena (`0079`, 4) e a do Relatório UNOWN
+      (`0001`, 15) agora são iguais, sem acento e na largura certa; ÁGUA virou AGUA (`0198`, 2). O `--check` acusa
+      acento, pontuação e linha larga nessa fonte (`fonte=3`). Falta ver no jogo.
 - [x] Fonte da interface do port: aceita os acentos do português (`plataforma/aplicar.py` e ajuste `9592`).
 - [x] "Texto nítido" do port com acentos: visto no Azahar nas opções, nas falas e na Bolsa.
 - [x] Glossário: [`tools/locales/pt_br/GLOSSARIO.md`](../tools/locales/pt_br/GLOSSARIO.md),

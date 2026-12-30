@@ -146,6 +146,8 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - a Bola Mestra não está na lista; com um tipo só, a seta some;
   - com “Campo na batalha” ligado, as etiquetas do clima não passam por cima da seta;
   - com a opção desligada, tudo fica como antes. Os itens registrados (Y no mapa) usam a mesma tela: confira também.
+- [ ] Letras dos UNOWN nas Ruínas de Alph (só textos): a palavra AGUA aparece inteira; a frase dos símbolos da sala
+  pequena e a do Relatório UNOWN cabem na caixa, sem letra faltando.
 - [ ] Luzes e personagens duplicados, com `60 FPS FIELD` ligado (`plataforma/aplicar.py`):
   - Ecruteak à noite, parado e andando: cada luz fica no lugar, sem outra ao lado; ver por alguns minutos;
   - personagens, cercas e árvores iguais lado a lado também não saem do lugar; ver a pé e de bicicleta;

@@ -13,7 +13,7 @@
 [12] ~184:Há letras UNOWN riscadas no chão das ruínas. Achar a sala parece uma enorme descoberta! Os Pesquisadores se empolgaram e disseram que iam lá conferir.
 [13] ~184:Não existem só 26 formas de UNOWN. Descobriram mais duas! Mas onde será que essas outras duas formas se escondem...?
 [14] ~184:{CURSOR_Y 24}Estas são as letras riscadas no chão da sala pequena, copiadas neste relatório.
-[15] ~150:{CURSOR_Y 72}OS NOSSOS AMIGOS OLHAM PARA O ALTO E NOS SAÚDAM DE CORAÇÃO
+[15] %~169:{CURSOR_Y 72}NOSSOS AMIGOS//OLHAM PARA CIMA E//NOS FELICITAM
 [16] ~184:{CURSOR_Y 120}Ainda não sabemos o que isso pode querer dizer.
 [17] ~184:Os Pesquisadores disseram que vão ter de examinar as ruínas de novo, mas...?
 [18] ~184:No passado, parece que os UNOWN viviam nestas ruínas com parentes dos humanos. Na parte de baixo das ruínas há uma estátua de Pokémon. Entendemos que foram esses parentes que a fizeram.

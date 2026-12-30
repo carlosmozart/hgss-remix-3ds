@@ -17,6 +17,8 @@ entradas novas são acrescentadas e as que já estão em msg/0040.txt não mudam
     ~Linha um//Linha dois      tela ou botão: só as quebras que você puser
     ~~1: Um//^^^dois           ~~ se a tela começa com número; ^ é um espaço que não some
     ~218:texto corrido          tela com quebra automática nessa largura
+    %texto                      sai nas letras dos UNOWN: sem acento nem pontuação, só ! e ?;
+                               vem antes do ~ (%~204:texto)
     =3 menino>menina ; o>a     copia o texto 3 com trocas
     {P} {R}                    nome do jogador e do rival
     {V4, 2, 0}                 o mesmo que {STRVAR_1 4, 2, 0}
@@ -120,6 +122,8 @@ def montar(numero: int, caminho) -> int:
         texto = texto.replace('{P}', '{STRVAR_1 3, 0, 0}').replace('{R}', '{STRVAR_1 3, 1, 0}')
         texto = re.sub(r'\{V(\d+), ?(\d+), ?0\}', r'{STRVAR_1 \1, \2, 0}', texto)
         texto = texto.replace('...', '…').replace("'", '’')
+        unown = {'fonte': L.UNOWN} if texto[0] == '%' else {}
+        texto = texto.removeprefix('%')
         original, pronto = ingles[i], montar_texto(texto, '{YESNO' in ingles[i], corrido)
         if '{YESNO 0}' in original:
             pronto += '{YESNO 0}'
@@ -127,13 +131,13 @@ def montar(numero: int, caminho) -> int:
             pronto = '{ALN_CENTER}' + pronto
         pronto += re.search(r'(?:\\[nrf])*$', original)[0]
         fixa = re.match(r'~(\d+):', texto)
-        problemas = L.conferir_texto(original, pronto, {'nomes': 1, 'largura': int(fixa[1]) if fixa else L.CAIXA, **(gerais if corrido else {})})
-        if texto[0] == '~' and not fixa and L.largura(pronto) > max(L.largura(original), tela):
-            problemas.append(f'{L.largura(pronto)} px; o inglês tem {L.largura(original)}. Veja no jogo e ajuste "tela="')
+        problemas = L.conferir_texto(original, pronto, {'nomes': 1, 'largura': int(fixa[1]) if fixa else L.CAIXA, **unown, **(gerais if corrido else {})})
+        if texto[0] == '~' and not fixa and L.largura(pronto, unown) > max(L.largura(original, unown), tela):
+            problemas.append(f'{L.largura(pronto, unown)} px; o inglês tem {L.largura(original, unown)}. Veja no jogo e ajuste "tela="')
         for p in problemas:
             print(f'{numero:04d} [{i}] {p}: {pronto[:90]}')
         erros += len(problemas)
-        proprias = (' dialogo=0' if texto[0] == '~' and pronto.count('\\n') > 1 else '') + (f' largura={fixa[1]}' if fixa else '')
+        proprias = (' dialogo=0' if texto[0] == '~' and pronto.count('\\n') > 1 else '') + (f' largura={fixa[1]}' if fixa else '') + (f' fonte={L.UNOWN}' if unown else '')
         blocos[i] = f'[{i}] {L.resumo(original)}{proprias}\n{pronto}\n'
     faltam = [i for i, t in enumerate(ingles) if L.CODIGO.sub('', t).strip(' -?') and i not in textos]
     if faltam and numero not in SO_UMA_PARTE:

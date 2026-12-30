@@ -364,6 +364,8 @@ Localizado, não ao pé da letra: “É super efetivo!”, “Não é muito efet
 - Nos créditos, só os títulos mudam; os nomes das pessoas ficam iguais.
 - Relatório UNOWN: cada palavra começa com a letra do UNOWN; K, W e Y usam KARMA, WATT
   e YANG.
+- Letras dos UNOWN não têm acento: AGUA, FUGA, LUZ e “NOSSOS AMIGOS OLHAM PARA CIMA E NOS
+  FELICITAM”. Em `dialogos/`, comece o texto com `%`.
 - Datas na ordem dia, mês, ano (04 jul. 2026). No Cartão: SALDO, PONTOS, V e D.
 - Scratch-Off Card é Raspadinha; Photo Album é Álbum de Fotos.
 

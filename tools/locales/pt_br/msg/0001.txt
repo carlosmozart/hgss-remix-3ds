@@ -40,8 +40,8 @@ Não existem só 26 formas de\nUNOWN. Descobriram mais duas! Mas\nonde será que
 [14] 75f2a72e45 dialogo=0 largura=184
 {CURSOR_Y 24}Estas são as letras riscadas no\nchão da sala pequena, copiadas\nneste relatório.
 
-[15] 873cbd2194 dialogo=0 largura=150
-{CURSOR_Y 72}OS NOSSOS AMIGOS OLHAM\nPARA O ALTO E NOS SAÚDAM\nDE CORAÇÃO
+[15] 873cbd2194 dialogo=0 largura=169 fonte=3
+{CURSOR_Y 72}NOSSOS AMIGOS\nOLHAM PARA CIMA E\nNOS FELICITAM
 
 [16] 619fa5490f largura=184
 {CURSOR_Y 120}Ainda não sabemos o que isso pode\nquerer dizer.
