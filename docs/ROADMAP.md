@@ -158,8 +158,10 @@ serve para isso.
         chaves fixas, que ignoram o `config.txt`.
   - [ ] Conferir no jogo que Cut, MTs, MOs e lojas agem como no original, e que
         a evolução por troca de verdade continua funcionando.
-- [ ] Rotina para atualizar a base: ramo separado, build, lista curta de testes e
-      só então fusão.
+- [x] Rotina para atualizar a base: ramo separado, build, lista curta de testes e só então fusão. Está em
+      [ATUALIZAR.md](ATUALIZAR.md), com a análise do port até `f6c4b18` (30/12/2026).
+- [ ] Atualizar a base para `f6c4b18` ou mais novo, depois dos testes do `sem-teste`. Sugestão: trazer o cenário da
+      batalha e o Terminal Global, desligado. O autor decide.
 - [x] Auditoria (`tools/auditoria.py`, escrita do zero): recusa ROM, save, jogo pronto, gráficos do jogo, trechos
       da ROM, falas em inglês, imagem sem origem anotada e dados pessoais, também nos commits antigos. Em 30/12/2026,
       0 recusados.
@@ -478,6 +480,8 @@ A lista, com causa e correção, está em [BUGS.md](BUGS.md).
       sorteio de acessório e dois toques no menu da equipe. Falta compilar e ver no jogo.
 - [x] **Já escritos na nossa decompilação, só desligados:** os dois ficam desligados; o motivo está em BUGS.md.
 - [x] **Batalha e IA:** a falta da checagem de Encore não tem efeito.
+- [ ] **Última Bola:** recusar o arremesso contra Pokémon fora de alcance ou com Substituto, e nunca escolher a Bola
+      Mestra ([ATUALIZAR.md](ATUALIZAR.md#análises)).
 - [ ] **Travamentos e memória:** ponteiros nulos em `billboard_lists.c` e índices fora do limite em `map_object.c`,
       sem caso conhecido no jogo. Os de `bg_window.c` e `communication_error.c` não têm efeito.
 - [x] **Pokéathlon:** as 20 anotações lidas em 30/12/2026. Corrigidos o cansaço no Revezamento e a reserva sem
