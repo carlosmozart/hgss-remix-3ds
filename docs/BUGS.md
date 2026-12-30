@@ -269,9 +269,19 @@ As demais são casos que não acontecem ou que o jogador não vê.
 
 ## Travamentos possíveis
 
-Leitura de memória inválida em situações raras, sem caso conhecido no jogo:
-`billboard_lists.c`, `map_object.c`, `player_avatar_movement.c`, `code_entry.c`. Os de `bg_window.c`,
-`frontier_data.c` e `communication_error.c` foram conferidos e não têm efeito (tabela acima).
+Leitura de memória inválida: lidos em 30/12/2026, **nenhum acontece no jogo e nada foi mudado**.
+
+| Arquivo | Falha | Por que não acontece |
+| --- | --- | --- |
+| `map_object.c` | Lista de objetos vazia ainda é lida uma vez | O mapa sempre cria a lista com 64 lugares |
+| `map_object.c` | Personagem de número variável 117 passa do limite | Nenhum mapa usa: o maior é o 111 |
+| `billboard_lists.c` | Figura sem textura, paleta ou material | As 846 figuras da ROM têm textura e paleta, e os 14 modelos têm material |
+| `billboard_lists.c` | Objeto de uma imagem só, virado de lado | Pedras, Bolas e placas não viram; o Snorlax nunca é virado; o bloqueio `SPRITE_STOP`, quando vira, está invisível |
+| `player_avatar_movement.c` | Som dos passos lê além da tabela | Só lê memória do próprio jogo; o som é conferido antes de tocar |
+| `code_entry.c` | Ponteiro usado antes de ser conferido | Quem chama sempre cria a tela antes |
+
+Ao criar evento novo, não vire Snorlax nem use `SPRITE_STOP` visível: a figura só tem uma imagem. Os de `bg_window.c`,
+`frontier_data.c` e `communication_error.c` também não têm efeito (tabela acima).
 
 ## Como cada correção é feita
 

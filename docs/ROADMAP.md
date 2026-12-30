@@ -489,8 +489,8 @@ A lista, com causa e correção, está em [BUGS.md](BUGS.md).
       Última Bola ou por SELECT (ajuste `9572`, 30/12/2026). Falta compilar e ver no jogo.
 - [ ] **Visual novo do menu da batalha**, com LUTAR e a Bola em cima, na ideia do emerald3ds. Decidir depois dos testes;
       o código e a arte de lá não podem ser copiados (licença).
-- [ ] **Travamentos e memória:** ponteiros nulos em `billboard_lists.c` e índices fora do limite em `map_object.c`,
-      sem caso conhecido no jogo. Os de `bg_window.c` e `communication_error.c` não têm efeito.
+- [x] **Travamentos e memória:** as anotações de `billboard_lists.c`, `map_object.c`, `player_avatar_movement.c` e
+      `code_entry.c`, lidas em 30/12/2026, não acontecem no jogo. Nada mudou; os motivos estão em BUGS.md.
 - [x] **Pokéathlon:** as 20 anotações lidas em 30/12/2026. Corrigidos o cansaço no Revezamento e a reserva sem
       fôlego no Quebra-bloco; falta compilar e ver no jogo. O resto fica como no original, com o motivo em BUGS.md.
 - [ ] **Frontier e conexão:** a comparação de datas não tem efeito sem o servidor; faltam os comandos sem retorno,
