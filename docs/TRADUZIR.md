@@ -72,6 +72,12 @@ de compilar de novo:
 python tools/ordem_fala_facil.py
 ```
 
+Com os países e regiões (`0780` a `0798`) é igual:
+
+```powershell
+python tools/ordem_paises.py
+```
+
 ## Ver no jogo
 
 ```powershell

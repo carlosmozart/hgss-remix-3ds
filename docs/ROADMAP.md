@@ -369,7 +369,8 @@ Pokédex estão conferidas no console.
         (`0236`, `0753` a `0767`, `0776`, `0777`, `0801`).
   - [ ] Ver em jogo. Várias dependem dos servidores da Nintendo ou de outro aparelho; dá para ver
         sem eles o Pal Pad, a Geonet, o começo do Pokéwalker e do Presente Misterioso.
-  - [ ] Países e regiões seguem a ordem alfabética do inglês.
+  - [x] Países e regiões em ordem alfabética portuguesa (`9589`, gerado por `tools/ordem_paises.py`).
+        O número gravado no save não muda. Falta compilar e ver na Geonet.
 - [ ] **Gráficos com palavras:** inventário, depois ícones de tipo e condição,
       botões da tela de toque, títulos e logo. Só arte própria no repositório; o
       resto é redesenhado a partir da ROM do jogador.

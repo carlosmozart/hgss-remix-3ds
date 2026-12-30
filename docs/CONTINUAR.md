@@ -122,6 +122,15 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - Corrida de Revezamento: trombar nos outros times; a prova termina normalmente e, quando o atingido está cansado,
     quem para é o Pokémon que está correndo;
   - Quebra-bloco: cansar um Pokémon até parar e trocar logo; nada trava, e a reserva mostra só as gotas de suor.
+- [ ] Nomes nas caixas de batalha, compilar (`9589_remix_paises.*` e texto nítido em `plataforma/aplicar.py`):
+  - PIDGEY, PIDGEOTTO e outros nomes, seus e do rival, sem letra cortada; ver também em dupla e com apelido;
+  - nomes dos golpes, PP e teclado do nome continuam nítidos. Se ainda houver falha, mande as linhas `[GTEXT]` do log.
+- [ ] Laterais da evolução e da troca (`plataforma/aplicar.py` e `9587_remix_defeitos.c`):
+  - evoluir depois de uma batalha, com pedra e com Doce Raro: as laterais continuam a borda e não piscam;
+  - trocar com um personagem do jogo: o mesmo. Se a borda tiver desenho, podem aparecer riscos horizontais;
+  - logo depois da cena, batalha, mapa e menu da equipe têm as laterais de sempre.
+- [ ] Geonet: países em ordem (África do Sul depois de Afeganistão) e o lugar escolhido é o que fica marcado;
+  ver também uma região, como Brasil > São Paulo.
 
 ## Na volta ao PC principal
 

@@ -128,6 +128,12 @@ void RemixCachoeira(void **trabalho) {
     }
 }
 
+// --- Tela larga: a cena de evolucao avisa a cada quadro que esta na tela, e as laterais continuam a borda da imagem.
+void RemixEvolucao(void) {
+    extern volatile int P3DS_RemixLados; // render3ds.cpp
+    P3DS_RemixLados = 10;
+}
+
 // --- Animacoes dos golpes: algumas deixam o Pokemon um ou dois pixels fora do lugar. Guarda so o byte de baixo.
 static u8 sLugar[4][2];
 

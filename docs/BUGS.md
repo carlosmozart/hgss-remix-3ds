@@ -121,6 +121,15 @@ primeira visita a cada mapa. Ficam na Fase 10.
 - [x] A fala do vendedor sumia da caixa quando o menu Comprar/Vender abria. O texto
       nítido do port tirava as letras da imagem e não as devolvia quando o jogo soltava a
       janela com a caixa ainda na tela. Corrigido no mesmo arquivo; conferido no Azahar.
+- [ ] Nas caixas de batalha, algumas letras do nome do Pokémon apareciam cortadas (PIDGEY e PIDGEOTTO, New
+      3DS, 30/12/2026). Pela foto, só alguns blocos de 8x8 do nome iam para o texto nítido, e o resto ficava na
+      imagem ampliada. Causa provável: o jogo não dizia a camada dessa janela, e o texto nítido lia um valor
+      qualquer (`9589`). Além disso, um texto reconhecido só em parte agora fica todo na imagem
+      (`aplicar.py`). Falta compilar e ver.
+- [ ] Laterais piscando na evolução e na troca (New 3DS, 30/12/2026). Na evolução, o port ainda se achava em
+      batalha e repetia blocos soltos do fundo; na troca, cada lado passava da cor da borda para o preto.
+      Agora as duas continuam a cor da borda da imagem, linha por linha (`aplicar.py` e `9587`). Falta
+      compilar e ver.
 - [ ] Na loja, a faixa com a descrição do item continua com a largura do DS, no meio da
       tela larga.
 

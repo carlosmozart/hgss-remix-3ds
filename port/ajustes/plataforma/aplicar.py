@@ -288,7 +288,64 @@ troca(g, 'GtBg cov[3]; int nc = 0;', 'GtBg cov[3]; int covB[3]; int nc = 0;')
 troca(g, '(o.prio == g.prio && ob < b)) cov[nc++] = o; }', '(o.prio == g.prio && ob < b)) { covB[nc] = ob; cov[nc++] = o; } }')
 troca(g, 'covered = bgOpaque(V, vmask, &cov[k], sx, sy);', 'covered = winShows(R, dc, covB[k], sx, sy) && bgOpaque(V, vmask, &cov[k], sx, sy); /* remix */')
 troca(g, 'g->prio < o->prio) covered = bgOpaque(V, vmask, g, X, Y); }', 'g->prio < o->prio) covered = winShows(R, dc, b, X, Y) && bgOpaque(V, vmask, g, X, Y); } /* remix */')
-#     as letras soltas valem para o teclado e o campo (tela de baixo), nao para a pergunta da tela de cima
+#     Nomes das caixas de batalha e outros textos feitos de sprites: cada bloco de 8x8 era reconhecido sozinho. Se so uma parte
+#     do texto era reconhecida, ela saia em 1:1 e o resto ficava na imagem ampliada, com as letras cortadas. Cada bloco guarda
+#     quais vizinhos dele tinham letras (1 esquerda, 2 direita, 4 cima, 8 baixo); faltando um, o texto todo fica na imagem
+troca(g, 'u16 next; u8 used, x0, x1; } GtRec;', 'u16 next; u8 used, x0, x1, viz; } GtRec;')
+troca(g, 'typedef struct { int16_t x, y; u16 rec; u8 eng, scr, pal, prio, semi, hf, vf; } GtOt;', 'typedef struct { int16_t x, y; u16 rec, gi; u8 eng, scr, pal, prio, semi, hf, vf, fora; } GtOt;')
+troca(g, 'static void recAdd(const u8 *full, const u8 *ers) {', 'static void recAdd(const u8 *full, const u8 *ers, unsigned viz) {')
+troca(g, 'if (r) { r->seen = gObjFrame; return; }', 'if (r) { r->seen = gObjFrame; r->viz &= (u8)viz; return; }')
+troca(g, 'r->used = 1; r->x0 = 7; r->x1 = 0;', 'r->used = 1; r->viz = (u8)viz; r->x0 = 7; r->x1 = 0;')
+troca(g, '/* a window on no BG: keep each of its tiles', '''/* remix: este bloco da janela tem letras? (o mesmo teste de snapLoose) */
+static int temLetra(const GtWin *w, int tx, int ty) {
+    const int W = w->wT, wpx = W * 8; if (tx < 0 || ty < 0 || tx >= W || ty >= w->hT) return 0;
+    for (int py = 0; py < 8; py++) for (int px = 0; px < 8; px++) { const int X = tx * 8 + px, Y = ty * 8 + py, i = Y * wpx + X; const unsigned u = w->und[i];
+        if (u != kNoInk && w->val[i] != u && nibAt((const u8 *)w->buf, W, X, Y) == w->val[i]) return 1; }
+    return 0;
+}
+/* a window on no BG: keep each of its tiles''')
+troca(g, 'if (n) recAdd(full, ers); }', 'if (n) recAdd(full, ers, (unsigned)(temLetra(w, tx - 1, ty) | temLetra(w, tx + 1, ty) << 1 | temLetra(w, tx, ty - 1) << 2 | temLetra(w, tx, ty + 1) << 3)); }')
+troca(g, "/* start of a present: find the text tiles visible sprites show", '''/* remix: tira da lista os blocos de um texto que nao foi reconhecido inteiro e devolve as letras deles a imagem */
+static void soInteiros(unsigned *sig) {
+    static u8 volta[kObjT0 + kObjT1]; static const s8 dx[4] = { -8, 8, 0, 0 }, dy[4] = { 0, 0, -8, 8 };
+    if (gOtN > 256) return;                                              /* texto demais para comparar a cada quadro */
+    int mudou = 1, tirou = 0;
+    while (mudou) { mudou = 0;
+        for (unsigned a = 0; a < gOtN; a++) { GtOt *o = &gOt[a]; if (o->fora) continue;
+            if (volta[o->gi]) { o->fora = 1; mudou = 1; continue; }
+            const unsigned viz = gRec[o->rec].viz;
+            for (int k = 0; k < 4 && !o->fora; k++) { if (!(viz & (1u << k))) continue;
+                const int x = o->x + (o->hf ? -dx[k] : dx[k]), y = o->y + (o->vf ? -dy[k] : dy[k]); int tem = 0;
+                if (x <= -80 || x >= 328 || y <= -8 || y >= 192) continue;   /* fora da tela */
+                for (unsigned b = 0; b < gOtN && !tem; b++) tem = !gOt[b].fora && gOt[b].eng == o->eng && gOt[b].x == x && gOt[b].y == y;
+                if (!tem) { o->fora = 1; volta[o->gi] = 1; mudou = tirou = 1; } } } }
+    if (!tirou) return;
+    unsigned n = 0;
+    for (unsigned k = 0; k < gErN; k++) { const unsigned gi = gErList[k], e = gi >= kObjT0; u8 *V = P3DS_GtObjVram((int)e);
+        if (!volta[gi]) { gErList[n++] = (u16)gi; continue; }
+        if (gEr[gi] && V) memcpy(V + (gi - (e ? kObjT0 : 0)) * 32, gRec[gEr[gi] - 1].full, 32);
+        gEr[gi] = 0; volta[gi] = 0; }
+    gErN = n; n = 0;
+    for (unsigned a = 0; a < gOtN; a++) if (!gOt[a].fora) gOt[n++] = gOt[a];
+    gOtN = n; sig[0] = fnv(sig[0], n + 1); sig[1] = fnv(sig[1], n + 1);
+    static unsigned lg; if (lg < 12) { lg++; PSPNativeMemLog("[GTEXT] remix: texto de sprite incompleto ficou na imagem (%u blocos nitidos)", n); }
+}
+/* start of a present: find the text tiles visible sprites show''')
+troca(g, 'o->rec = (u16)(ri - 1);\n', 'o->rec = (u16)(ri - 1); o->gi = (u16)gi; o->fora = 0;\n')
+troca(g, '    gOtSig[0] = sig[0]; gOtSig[1] = sig[1];\n', '    soInteiros(sig);\n    gOtSig[0] = sig[0]; gOtSig[1] = sig[1];\n')
+
+# --- laterais da evolucao e da troca. Na evolucao, o port ainda se achava em batalha e repetia blocos soltos do fundo de um
+#     lado, com preto do outro; na troca, cada lado passava da cor da borda para o preto conforme a animacao. Agora as duas
+#     continuam a cor da borda da imagem, linha por linha, sem escolher de novo a cada quadro
+troca(r, 'static void wideFill(const u32*C){', 'extern "C" {volatile int P3DS_RemixLados;} /* remix: quadros que faltam; RemixEvolucao renova */\nstatic bool ladosNow;\nstatic void wideFill(const u32*C){')
+troca(r, 'const bool clamp=P3DS_WideEdgeClamp||clampOn[side];', 'const bool clamp=P3DS_WideEdgeClamp||ladosNow||clampOn[side];')
+troca(r, 'const bool namingNow=P3DS_WideScreenName&&!strcmp(P3DS_WideScreenName,"naming");\n',
+      'const bool namingNow=P3DS_WideScreenName&&!strcmp(P3DS_WideScreenName,"naming");\n'
+      ' ladosNow=P3DS_RemixLados>0||(P3DS_WideScreenName&&!strcmp(P3DS_WideScreenName,"trade"));if(P3DS_RemixLados>0)P3DS_RemixLados--;if(ladosNow)P3DS_PlateOn=0; /* remix */\n')
+troca(r, 'if(wideCfg>0&&!namingNow&&!P3DS_InIntroMovie', 'if(wideCfg>0&&!namingNow&&!ladosNow&&!P3DS_InIntroMovie')
+troca(r, 'else if(wideCfg>0&&P3DS_ScaleMode()==1&&P3DS_InWideKind>0', 'else if(wideCfg>0&&!ladosNow&&P3DS_ScaleMode()==1&&P3DS_InWideKind>0')
+
+#     Tela do nome: as letras soltas valem para o teclado e o campo (tela de baixo), nao para a pergunta da tela de cima
 troca(g, 'const int nameGap = namingScr && prev', 'const int nameGap = namingScr && e == 0 && prev')
 
 # --- tela larga: a caixa de golpes do PC (BG2, que desliza) ficava longe da borda direita, e a barra do item na tela da
@@ -561,12 +618,14 @@ remix_troca('ov96_021FF764', '_021FF94C:\n\tldr r0, [sp, #0x14]\n\tmov r1, #0x1c
 # Pokeathlon, Quebra-bloco: a reserva sem folego recebia a animacao 26, que so existe para quem joga (as da reserva vao
 # de 0 a 18), ou um valor qualquer. Usa a 17, as gotas de suor, a unica de cansaco que ela tem.
 remix_troca('ov96_0220BD38', '\tmov r0, #0x11\n\tstr r0, [sp, #4]\n', '\tmov r0, #0x11\n\tstr r0, [sp, #4]\n\tstr r0, [sp, #8]\n')
+# Evolucao: a tarefa que roda a cada quadro avisa a tela larga (RemixEvolucao, gancho 9587).
+remix_troca('sub_02075D08', '\tbl sub_02075E14\n', '\tbl sub_02075E14\n\tbl RemixEvolucao\n')
 ''' + FIM + ALVO)
 if (tradutor / 'port.py').read_text() != s:
     (tradutor / 'port.py').write_text(s)
     print('base limpa: alterado port.py do tradutor')
 args = json.loads((tradutor / 'arg-overrides.json').read_text())
-novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, 'RemixFalaFacil': 1, 'RemixSoltar': 3, 'RemixTocarBGM': 1, 'RemixTerreno': 1, 'RemixParceiroPara': 1, 'RemixParceiroAltura': 1, 'RemixCachoeira': 1, 'RemixAnimComeco': 1, 'RemixAnimFim': 1, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
+novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, 'RemixFalaFacil': 1, 'RemixSoltar': 3, 'RemixTocarBGM': 1, 'RemixTerreno': 1, 'RemixParceiroPara': 1, 'RemixParceiroAltura': 1, 'RemixCachoeira': 1, 'RemixEvolucao': 0, 'RemixAnimComeco': 1, 'RemixAnimFim': 1, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
 if novos != args:
     (tradutor / 'arg-overrides.json').write_text(json.dumps(novos, indent=1) + '\n')
 
