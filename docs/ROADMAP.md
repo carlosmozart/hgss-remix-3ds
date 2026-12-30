@@ -500,7 +500,8 @@ A lista, com causa e correção, está em [BUGS.md](BUGS.md).
       fôlego no Quebra-bloco; falta compilar e ver no jogo. O resto fica como no original, com o motivo em BUGS.md.
 - [ ] **Frontier e conexão:** a comparação de datas não tem efeito sem o servidor; faltam os comandos sem retorno,
       que pedem dois consoles.
-- [ ] Os demais comentários `UB`, sem mudança visível.
+- [x] Os demais comentários `UB`, relidos em 30/12/2026: ficam como no original. Quase todos só falham com um valor que o
+      jogo nunca manda. O único que não foi analisado a fundo é o toque na tela de rankings (`view_rankings.c`).
 
 Bugs dos quais jogadores gostam ou dependem são discutidos antes de sair.
 

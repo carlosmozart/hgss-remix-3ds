@@ -1,6 +1,6 @@
 # Balanceamento
 
-Levantamento de 27/12/2026. **Nada daqui foi mudado no jogo ainda.** Os níveis saem dos
+Levantamento de 27/12/2026, com o jogo original. O que já mudou está em [Decidido](#decidido). Os níveis saem dos
 dados do jogo (`trainers.json` e `gs_enc_data.json`); as reclamações, de fóruns e blogs,
 então são opinião de jogadores.
 
@@ -20,7 +20,13 @@ então são opinião de jogadores.
       insígnias, para não quebrar a progressão (decisão de 27/12/2026). Aprovado e
       programado; vista no emulador. Lista em [ENCONTROS.md](ENCONTROS.md).
 
-As demais ideias, no fim da página, continuam sem decisão.
+- [x] **Treinadores de rota e de ginásio:** feito em 29/12/2026, na mesma opção dos chefes, de Olivine até Kanto. Dos 390
+      treinadores comuns dos mapas, 302 têm equipe nova. Os outros 88 ficam como no original: quase todos são de antes de
+      Olivine, e alguns são piada, como o Kyler e seus Magikarp. Não afeta a legalidade.
+- [x] **Caminho até Red:** feito em 30/12/2026, com o Dojo, o telefone, os [veteranos](VETERANOS.md) e uma opção de
+      selvagens fortes, que deixa as capturas ilegais.
+
+Só o nível dos **selvagens** de Johto e Kanto continua como no original.
 
 ## Encontros selvagens otimizados
 
@@ -53,7 +59,7 @@ das cavernas, sem pesca, surfe, Safári nem revanches (que chegam a 75).
 
 | Reclamação | O que dizem | O que conferi |
 |---|---|---|
-| Curva de níveis | Selvagens e treinadores ficam muito abaixo dos líderes, e sobra treino repetitivo | Os selvagens confirmam (tabela acima). Falta medir os treinadores comuns |
+| Curva de níveis | Selvagens e treinadores ficam muito abaixo dos líderes, e sobra treino repetitivo | Os selvagens confirmam (tabela acima). Os treinadores comuns foram refeitos em 29/12/2026 |
 | Kanto fraca | Treinadores e selvagens fracos demais para quem venceu a Liga | Selvagens confirmam |
 | Salto até Red | De 60 para 88 sem bom lugar para treinar | Confirmado |
 | Pokémon de Johto tarde demais | Alguns só aparecem no pós-jogo | Slugma só nas Rotas 16 a 18; Sneasel só no Mt. Silver e na Rota 28. Houndour, Murkrow, Misdreavus e Larvitar também aparecem no Safári |
@@ -65,10 +71,10 @@ salto. Por isso a sugestão é não mexer no jogo normal sem uma opção.
 
 ## Ideias para decidir
 
-1. **Curva de Johto:** subir selvagens e treinadores entre Morty e a Liga. Reduz o
-   treino repetitivo sem mexer nos líderes.
-2. **Kanto:** subir selvagens e treinadores comuns para perto dos líderes.
-3. **Caminho até Red:** um lugar de treino entre os níveis 55 e 75.
+1. **Curva de Johto:** treinadores feitos. Subir os selvagens entre Morty e a Liga continua sem decisão, e deixaria as
+   capturas ilegais.
+2. **Kanto:** treinadores feitos. O mesmo vale para os selvagens.
+3. **Caminho até Red:** feito, acima.
 4. **Pokémon de Johto antes da Liga:** virou a opção de encontros otimizados, acima.
 5. **Pedras:** virou a venda em Goldenrod, acima.
 

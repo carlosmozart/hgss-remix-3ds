@@ -38,18 +38,34 @@ Depois, abra o Claude Code nesta pasta e escreva:
 
 > Leia docs/CONTINUAR.md e continue de onde paramos.
 
-## O que dá para fazer aqui
+## O que já está pronto: não refazer
 
-1. **Cartão de treinador personalizado:** o do menu inicial foi programado em 30/12/2026
-   (`port/ajustes/9567_remix_cartao.inc`) e falta testar. Depois do teste, levar as mesmas opções ao cartão
-   do menu do jogo, que fica em `asm/overlay_trainer_card_main.s`.
-2. **Revisar a tradução**, seguindo [TRADUZIR.md](TRADUZIR.md). As três pendências pequenas (Senhora da
-   Creche, Psychic e “Vitórias:”) foram resolvidas em 30/12/2026.
-3. **Planejar a versão HeartGold:** listar o que muda em relação à SoulSilver.
-4. **Logo final** e textos da página de divulgação.
+Conferido no código e nos dados em 30/12/2026. "Pronto" quer dizer programado; o que falta ver no jogo está em
+[A testar](#a-testar-no-pc-principal) e no [TESTES.md](TESTES.md).
 
-Só no PC principal: menus mais leves, velocidade com ZL/ZR, travamentos, 3DS comum e tudo que depende
-de medir ou ver o jogo. O pacote novo do 3DS comum espera juntar mais melhorias.
+| Área | Situação |
+|---|---|
+| Tradução da ROM | Completa: 30.192 textos. Os outros da ROM ficam iguais ao original de propósito: menus de teste, Pokédex em outros idiomas, nomes próprios, números e símbolos |
+| Tradução do port | Completa. Ficam em inglês só o `log.txt` e as funções recusadas |
+| Chefes, rival, Red e Rocket | Equipes, Nature, EVs e IVs prontos ([CHEFES.md](CHEFES.md)) |
+| Treinadores de rota e ginásio | 302 de 390 refeitos em 29/12/2026; os outros 88 ficam como no original de propósito |
+| Caminho até Red | Dojo, [telefone](TELEFONE.md), [veteranos](VETERANOS.md) e selvagens fortes |
+| Encontros antecipados e pedras | Prontos ([ENCONTROS.md](ENCONTROS.md)) |
+| Funções do menu REMIX | Todas as opções têm código, valor inicial e linha em [MUDANCAS.md](MUDANCAS.md) |
+| Bugs do original | Todos os que têm efeito visível conhecido foram corrigidos ou têm o motivo em [BUGS.md](BUGS.md) |
+| Cartão do menu inicial e interface nova | Prontos |
+| Auditoria, guia, novidades e créditos | Escritos; o autor ainda vai revisar os textos |
+
+**Antes de propor qualquer item, confira os dados e o código, e não só as listas.**
+
+## O que falta de verdade
+
+- **Compilar e testar** no PC principal. Quase tudo abaixo espera isso.
+- **Depois dos testes:** cartão no menu do jogo (`asm/overlay_trainer_card_main.s`), visual novo do menu da batalha
+  e atualização da base do port ([ATUALIZAR.md](ATUALIZAR.md)).
+- **HeartGold:** por último, a pedido do autor.
+- **Decisões do autor:** origem do logo e do ícone, fork antigo e minijogos do Clube Wi-Fi.
+- **Só no PC principal:** desempenho, 3DS comum, travamentos e tudo que depende de medir ou ver o jogo.
 
 ## O que dá para conferir aqui
 
@@ -122,7 +138,7 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - Corrida de Revezamento: trombar nos outros times; a prova termina normalmente e, quando o atingido está cansado,
     quem para é o Pokémon que está correndo;
   - Quebra-bloco: cansar um Pokémon até parar e trocar logo; nada trava, e a reserva mostra só as gotas de suor.
-- [ ] Nomes nas caixas de batalha, compilar (`9589_remix_paises.*` e texto nítido em `plataforma/aplicar.py`):
+- [ ] Nomes nas caixas de batalha, compilar (`9589_remix_paises.*`, que também cuida dessas caixas, e texto nítido em `plataforma/aplicar.py`):
   - PIDGEY, PIDGEOTTO e outros nomes, seus e do rival, sem letra cortada nem borrada, tão nítidos quanto a caixa de
     mensagem; ver também em dupla, com apelido, ao trocar de Pokémon e depois de abrir a Bolsa;
   - nomes dos golpes, PP e teclado do nome continuam nítidos. Se ainda houver falha, mande as linhas `[GTEXT]` do log.
@@ -162,7 +178,7 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - comprar e vender num Poké Mart: a faixa da descrição vai de um lado ao outro da tela, sem emenda visível;
   - ver também uma loja que não vende por dinheiro, e com as telas larga e NATIVE;
   - ao abrir e fechar a loja, a faixa surge e some junto com o centro; fora da loja, nada muda nas laterais.
-- [ ] Geonet: países em ordem (África do Sul depois de Afeganistão) e o lugar escolhido é o que fica marcado;
+- [ ] Geonet (`9589_remix_paises.*`): países em ordem (África do Sul depois de Afeganistão) e o lugar escolhido é o que fica marcado;
   ver também uma região, como Brasil > São Paulo.
 - [ ] “Nv.” no lugar de “Lv.” no Hall da Fama, pelo PC, e na tela de lembrar golpes; nada cortado.
 - [ ] Frases com quantidade: descartar 3 de um item na Bolsa, pôr Bolotas no Liquidificador e o primeiro ponto do

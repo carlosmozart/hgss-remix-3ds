@@ -640,7 +640,7 @@ Alto da Torre de Rádio. O chefe da invasão, agora com seis Pokémon. O Houndoo
 
 ### Giovanni: aprovada em 29/12/2026
 
-Cataratas Tohjo, evento do Celebi. Seis Pokémon, com Persian e Rhyperior ao lado dos quatro do original. Fica acima da Clair (46) e abaixo do Lance (58). Esta luta só abre com o Celebi de evento, que ainda não está no remix.
+Cataratas Tohjo, evento do Celebi. Seis Pokémon, com Persian e Rhyperior ao lado dos quatro do original. Fica acima da Clair (46) e abaixo do Lance (58). Esta luta só abre com o Celebi de evento, que vem na opção Pokémon de evento.
 
 **Jogador:** nível 34 a 46.
 

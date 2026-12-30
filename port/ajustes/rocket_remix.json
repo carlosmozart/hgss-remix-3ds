@@ -56,7 +56,7 @@
    ["NIDOKING", 41, "", ["EARTH_POWER", "SLUDGE_BOMB", "ICE_BEAM", "THUNDERBOLT"]],
    ["HOUNDOOM", 42, "SITRUS_BERRY", ["FLAMETHROWER", "DARK_PULSE", "SLUDGE_BOMB", "NASTY_PLOT"], 2]
   ]},
- "giovanni": {"id": 700, "iv": 255, "jog": [34, 46], "nome": "Giovanni", "onde": "Cataratas Tohjo, evento do Celebi", "nota": "Seis Pokémon, com Persian e Rhyperior ao lado dos quatro do original. Fica acima da Clair (46) e abaixo do Lance (58). Esta luta só abre com o Celebi de evento, que ainda não está no remix.", "decisao": "aprovada em 29/12/2026",
+ "giovanni": {"id": 700, "iv": 255, "jog": [34, 46], "nome": "Giovanni", "onde": "Cataratas Tohjo, evento do Celebi", "nota": "Seis Pokémon, com Persian e Rhyperior ao lado dos quatro do original. Fica acima da Clair (46) e abaixo do Lance (58). Esta luta só abre com o Celebi de evento, que vem na opção Pokémon de evento.", "decisao": "aprovada em 29/12/2026",
   "equipe": [
    ["PERSIAN", 47, "SILK_SCARF", ["FAKE_OUT", "SLASH", "AERIAL_ACE", "HYPNOSIS"], 2],
    ["RHYPERIOR", 48, "PASSHO_BERRY", ["EARTHQUAKE", "STONE_EDGE", "ICE_PUNCH", "STEALTH_ROCK"], 2],
