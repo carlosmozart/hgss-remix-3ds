@@ -640,8 +640,8 @@ no console e uma linha no changelog.
 - [x] Auditoria antes de publicar: o GitHub a roda antes de criar o instalador e de publicar a página. Falta ver
       a primeira execução lá. O `.exe` pronto não é aberto; só os arquivos de que ele é feito.
 - [ ] Guia de instalação, changelog, créditos e problemas conhecidos. Escritos em 30/12/2026:
-      [GUIA.md](GUIA.md), [NOVIDADES.md](NOVIDADES.md) e [CREDITOS.md](CREDITOS.md). Falta a revisão do autor, a origem
-      do logo e do ícone e acertar as novidades depois dos testes (os itens com ◻).
+      [GUIA.md](GUIA.md), [NOVIDADES.md](NOVIDADES.md) e [CREDITOS.md](CREDITOS.md). Falta a revisão do autor
+      e acertar as novidades depois dos testes (os itens com ◻).
 
 **Pronto quando:** alguém de fora instala e joga seguindo só o guia.
 
@@ -744,7 +744,7 @@ Ainda sem resposta:
 
 - destino do fork antigo (Fase 2);
 - minijogos do Wi-Fi Club (Fase 10);
-- uso do logo e do ícone, feitos com a IA do Google, e a logo final (Fase 11).
+- a logo final (Fase 11). O uso das imagens atuais foi liberado pelo autor em 30/12/2026.
 
 ## Próximos passos
 

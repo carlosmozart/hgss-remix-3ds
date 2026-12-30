@@ -25,8 +25,8 @@ projetos do mesmo autor, o HoennKantoWiki e o Pokémon Emerald para 3DS. Os nome
 ## Imagens
 
 Os logos e ícones com o Lugia (SoulSilver) e o Ho-Oh (HeartGold) foram entregues pelo autor do remix e são provisórios.
-A marca de origem (C2PA) dentro das quatro imagens diz que foram criadas com a IA generativa do Google. **A confirmar
-antes do lançamento:** se podem ser usadas.
+A marca de origem (C2PA) dentro das quatro imagens diz que foram criadas com a IA generativa do Google. O autor liberou
+o uso delas no projeto em 30/12/2026.
 
 ## Ideias
 

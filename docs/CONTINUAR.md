@@ -64,7 +64,7 @@ Conferido no código e nos dados em 30/12/2026. "Pronto" quer dizer programado; 
 - **Depois dos testes:** cartão no menu do jogo (`asm/overlay_trainer_card_main.s`), visual novo do menu da batalha
   e atualização da base do port ([ATUALIZAR.md](ATUALIZAR.md)).
 - **HeartGold:** por último, a pedido do autor.
-- **Decisões do autor:** origem do logo e do ícone, fork antigo e minijogos do Clube Wi-Fi.
+- **Decisões do autor:** logo final, fork antigo e minijogos do Clube Wi-Fi.
 - **Só no PC principal:** desempenho, 3DS comum, travamentos e tudo que depende de medir ou ver o jogo.
 
 ## O que dá para conferir aqui
