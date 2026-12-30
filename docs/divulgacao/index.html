@@ -53,7 +53,7 @@ h1{align-self:center;width:min(100%,64svh,620px);min-width:min(100%,430px)}h1 im
 .grupo{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px 32px;padding:26px 0;border-top:3px solid var(--ink);margin-top:22px}
 .grupo h3{color:var(--red);font-size:33px}.grupo ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px}
 .grupo b{font-weight:800;display:block;line-height:1.3}.grupo li p{font-size:16px;line-height:1.45;color:var(--mut)}
-.et{display:inline-block;font-size:13px;font-weight:800;padding:1px 8px;border-radius:5px;margin-top:6px;border:2px solid currentColor}.et.l{background:#16844f;color:#fff;border-color:#16844f}
+.et{display:inline-block;font-size:13px;font-weight:800;padding:1px 8px;border-radius:5px;margin-top:6px;border:2px solid currentColor}.et.l{background:#16844f;color:#fff;border-color:#16844f}.et.n{background:var(--gold);color:#17343a;border-color:var(--gold)}
 
 /* futuro */
 .fut{background:var(--deep);color:#fff}.rota{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px}
@@ -130,7 +130,7 @@ footer{background:#17272b;color:#d8e6e3;font-size:16px}footer .in{display:grid;g
 <script>
 {
 const $=i=>document.getElementById(i),e=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
-/* [nome, descrição, marcas]: l começa ligada, r feita pelo remix, x experimental. Sem r: veio do port. */
+/* [nome, descrição, marcas]: l começa ligada, r feita pelo remix, x experimental, n pronta mas só na próxima beta. Sem r: veio do port. */
 const F=[
 ['Tradução',[
 ['Campanha inteira','Johto, Liga Pokémon e Kanto, com as falas de treinadores, telefone e rádio.','lr'],
@@ -168,7 +168,7 @@ const F=[
 ['Trocar itens','Passe o item de um Pokémon direto para outro.','r'],
 ['Mais itens registrados','Quatro em vez de dois. O Y abre a lista.','r'],
 ['Guardar item ao soltar','O item do Pokémon solto volta para a Bolsa.','r'],
-['Aviso da Habilidade Pegar','De volta ao mapa, uma etiqueta diz quem achou o item e qual.','r'],
+['Aviso da Habilidade Pegar','Diz quem achou o item e qual. Na próxima beta, a etiqueta aparece de volta ao mapa.','r'],
 ['Tempo das Frutas','O que está no vaso e quanto falta.','r'],
 ['Bola Presenteada','Uma a cada 10 Poké Bolas compradas de uma vez.','lr'],
 ['Pedras em Goldenrod','À venda com 4, 5 e 7 insígnias.','lr'],
@@ -204,7 +204,7 @@ const F=[
 ['Aba de Ovos','Chance de Ovo e passos para chocar.','']]],
 ['Desafio e equilíbrio',[
 ['Chefes mais difíceis','Líderes, Elite dos Quatro, Lance, rival, Red e Equipe Rocket com equipes novas e treino completo. Ginásios e rotas também sobem de nível.','r'],
-['Pokémon de evento','Depois da Liga, missões por Johto e Kanto dão Celebi, Arceus, Mew e outros. Três Treinadores trocam os Regis com quem os vencer.','r'],
+['Pokémon de evento','Depois da Liga, missões por Johto e Kanto dão Celebi, Arceus, Mew e outros. Três Treinadores trocam os Regis com quem os vencer.','rn'],
 ['Revanche diária','Com 16 insígnias, ligue para um líder em qualquer dia e hora.','r'],
 ['Johto mais cedo','Slugma, Murkrow, Houndour, Sneasel e Larvitar antes da Liga.','r']]],
 ['Ritmo e conversas',[
@@ -235,7 +235,7 @@ let fil='';
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function lista(){const q=norm($('busca').value.trim());let n=0;
  $('lista').innerHTML=F.map(([g,l])=>{const v=l.filter(f=>(!fil||f[2].includes(fil))&&(!q||norm(g+' '+f[0]+' '+f[1]).includes(q)));n+=v.length;
-  return v.length?`<section class="grupo"><h3>${g}</h3><ul>${v.map(f=>`<li><b>${e(f[0])}</b><p>${e(f[1])}</p>${f[2].includes('l')?`<span class="et l">${g==='Tradução'||g==='Defeitos corrigidos'?'Incluído':'Já ligada'}</span>`:`<span class="et">${f[2].includes('x')?'Opção experimental':'Opção'}</span>`}${f[2].includes('r')?'':' <span class="et">Do port</span>'}</li>`).join('')}</ul></section>`:''}).join('');
+  return v.length?`<section class="grupo"><h3>${g}</h3><ul>${v.map(f=>`<li><b>${e(f[0])}</b><p>${e(f[1])}</p>${f[2].includes('l')?`<span class="et l">${g==='Tradução'||g==='Defeitos corrigidos'?'Incluído':'Já ligada'}</span>`:`<span class="et">${f[2].includes('x')?'Opção experimental':'Opção'}</span>`}${f[2].includes('n')?' <span class="et n">Na próxima beta</span>':''}${f[2].includes('r')?'':' <span class="et">Do port</span>'}</li>`).join('')}</ul></section>`:''}).join('');
  $('conta').textContent=n?`${n} de ${todas.length} itens. “Do port” marca o que já existia no port original e foi traduzido.`:'Nada encontrado. Tente outra palavra.'}
 $('busca').addEventListener('input',lista);
 document.querySelectorAll('.filt button').forEach(b=>b.addEventListener('click',()=>{fil=b.dataset.f;document.querySelectorAll('.filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));lista()}));lista();
@@ -256,7 +256,6 @@ $('esc').addEventListener('click',v=>{const b=v.target.closest('button');if(b)de
 $('rota').innerHTML=[
 ['Teste no New 3DS','Jogar a campanha no console, do primeiro Pokémon aos créditos, e corrigir o que aparecer.'],
 ['Beta com mais gente','Ouvir quem testar a 0.0.2 e corrigir o que aparecer.'],
-['Pokémon de evento','Um personagem entrega depois da Liga, cada um com a sua missão curta.'],
 ['Últimos detalhes em português','O teclado de nomes com acentos e a revisão por outra pessoa.'],
 ['Conexão com outra pessoa','Testar trocas, batalhas e a Sala União entre dois consoles.'],
 ['Mais defeitos corrigidos do original','Grama invisível, a Kate da Rota 34, a pedra em que dá para surfar e outros.'],
