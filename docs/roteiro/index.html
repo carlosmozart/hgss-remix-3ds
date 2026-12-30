@@ -99,7 +99,7 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 const DATA='30/12/2026';
 const AGORA='A tradução dos textos está pronta. O ramo sem-teste junta o cartão personalizado e correções de imagem, de bugs e de frases que ainda não foram compilados.';
 const DEPOIS='Compilar e testar no PC principal, acertar o que falhar e lançar a próxima beta. Depois, as seis ideias aprovadas e o cartão do menu do jogo. HeartGold fica por último.';
-const VOCE='Testar no New 3DS o roteiro docs/TESTES.md (com pouco tempo, as partes 1 a 4), revisar o guia e aprovar as duas missões.';
+const VOCE='Testar no New 3DS o roteiro docs/TESTES.md (com pouco tempo, as partes 1 a 4) e revisar o guia.';
 const TEXTOS=[30192,30192];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
@@ -132,6 +132,7 @@ const DECISOES=[
 ['Logo e ícone','De onde vieram os dois desenhos do Lugia, e qual será a logo final.'],
 ['Fork antigo','Apagar ou manter.']];
 const DIARIO=[
+['30/12/2026','As duas missões foram aprovadas. O Kyogre entrou na equipe da Dalva, no lugar do Lanturn, e as revanches do Silver continuam depois da despedida. Falta programar, depois dos testes.'],
 ['30/12/2026','Falas, etapas e equipes da missão do Kyogre e da despedida do Silver escritas em missoes.html, para o autor aprovar. Os golpes foram conferidos. Nada programado.'],
 ['30/12/2026','As seis ideias foram aprovadas para depois dos testes: missão do Kyogre, caderno de missões, torneio com 4 ou 8 lutas, Safári sem espera, Bolas do Kurt na hora e despedida do Silver em New Bark. Nada programado ainda.'],
 ['30/12/2026','Página com seis ideias para depois dos testes (ideias.html): Rayquaza sem troca, caderno de missões, torneio, Safári, Kurt e Silver. Falta a sua resposta. O que falta para a HeartGold entrou no roadmap.'],
@@ -245,7 +246,7 @@ function mostra(){
 function vai(i,foco){sel=i;$('busca').value='';mostra();history.replaceState(null,'','#fase-'+i);if(foco)document.querySelector(`.stop[data-i="${i}"]`).focus({preventScroll:true});if($('fase').getBoundingClientRect().top>innerHeight*.75)$('fase').scrollIntoView()}
 const todas=FASES.flatMap(f=>f.t);
 $('nums').innerHTML=`<div><b>${q(todas,'f')}/${todas.length}</b><span>tarefas feitas</span></div><div><b>${TEXTOS[1]-TEXTOS[0]}</b><span>textos por traduzir</span></div>`;
-$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/6KsHjLp1LePk3KNxwsc6eZ" style="color:inherit">Ver ginásios e rotas</a> <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a> <a href="cartao.html" style="color:inherit">Ver ideias do cartão</a> <a href="caminho_red.html" style="color:inherit">Ver o caminho até Red</a> <a href="https://claude.ai/artifact/QkBYmYE9WgG2ahQLunbdit" style="color:inherit">Ver as seis ideias aprovadas</a> <a href="https://claude.ai/artifact/U51GY6bCabfy8rQ4jpkUmd" style="color:inherit">Aprovar as duas missões</a>');$('data').textContent=DATA;
+$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/6KsHjLp1LePk3KNxwsc6eZ" style="color:inherit">Ver ginásios e rotas</a> <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a> <a href="cartao.html" style="color:inherit">Ver ideias do cartão</a> <a href="caminho_red.html" style="color:inherit">Ver o caminho até Red</a> <a href="https://claude.ai/artifact/QkBYmYE9WgG2ahQLunbdit" style="color:inherit">Ver as seis ideias aprovadas</a> <a href="https://claude.ai/artifact/U51GY6bCabfy8rQ4jpkUmd" style="color:inherit">Ver as duas missões aprovadas</a>');$('data').textContent=DATA;
 $('dec').innerHTML=DECISOES.map(d=>`<li><b>${E(d[0])}</b>${E(d[1])}</li>`).join('');
 $('dia').innerHTML=DIARIO.map(d=>`<li><b>${E(d[0])}</b><span>${E(d[1])}</span></li>`).join('');
 $('stops').addEventListener('click',e=>{const g=e.target.closest('.stop');if(g)vai(+g.dataset.i,1)});

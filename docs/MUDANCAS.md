@@ -145,14 +145,18 @@ Aprovadas pelo autor em 30/12/2026. **Nada programado ainda.** Todas entram como
 | Torneio dos Líderes | No Dojo, sem curar entre as lutas. O jogo pergunta o formato: 4 ou 8 batalhas | Sem efeito |
 | Safári sem espera | Os objetos fazem efeito completo logo depois de colocados | Conferir antes de programar |
 | Bolas do Kurt na hora | Ele entrega as Bolas logo depois de receber as Bolotas | Sem efeito |
-| Despedida do Silver | Depois do Red, última luta e cena curta em New Bark. A equipe é mostrada antes ao autor | Sem efeito |
+| Despedida do Silver | Depois do Red, última luta e cena curta em New Bark. As revanches da semana continuam | Sem efeito |
 
 **Kyogre, como fazer.** `ScrCmd_CheckKyogreGroudonInParty` pede na equipe um Kyogre com origem HeartGold (7) e um Groudon
 com origem SoulSilver (8). O Kyogre da missão segue o método dos Regis (`CriaRegi`, ajuste `9585`): cópia do encontro
 original, aqui o da HeartGold, no nível 50, na Torre Enterrada, com personalidade e IVs do mesmo sorteio e outro
 Treinador como dono. Com os dois na equipe, o roteiro original do Oak entrega o Orbe Verde sem mudança, e o Rayquaza é o
 de sempre. Na HeartGold, a missão é a inversa: entrega o Groudon da SoulSilver. As etapas, falas e equipes
-da missão e da despedida do Silver estão em [roteiro/missoes.html](roteiro/missoes.html), à espera da aprovação do autor.
+da missão e da despedida do Silver estão em [roteiro/missoes.html](roteiro/missoes.html), aprovadas em 30/12/2026:
+
+- **Dalva:** o mais forte fica dois níveis acima do mais forte do jogador (de 50 a 90), como nos Regis. O autor pediu o
+  Kyogre na equipe. Ele entrou por último, no lugar do Lanturn. O Kyogre entregue continua sendo o do encontro, nível 50.
+- **Silver:** equipe do 82 ao 85. As revanches da semana continuam depois da despedida.
 
 ## Sem decisão
 

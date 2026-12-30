@@ -628,7 +628,7 @@ no console e uma linha no changelog.
 
 - [ ] Seis funções aprovadas pelo autor em 30/12/2026, para programar depois dos testes. Detalhes em
       [MUDANCAS.md](MUDANCAS.md#aprovadas-para-depois-dos-testes); a página de propostas é [roteiro/ideias.html](roteiro/ideias.html).
-      Falas e equipes do Kyogre e do Silver: [roteiro/missoes.html](roteiro/missoes.html), à espera da aprovação:
+      Falas e equipes do Kyogre e do Silver: [roteiro/missoes.html](roteiro/missoes.html), aprovadas em 30/12/2026:
   - [ ] Missão do Kyogre (abre o caminho para o Rayquaza sem troca);
   - [ ] Caderno de missões;
   - [ ] Torneio dos Líderes, com 4 ou 8 lutas;
