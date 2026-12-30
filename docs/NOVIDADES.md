@@ -21,6 +21,7 @@ Antes de lançar: tirar os ◻ do que passou nos testes e apagar o que não pass
 
 ### Tradução
 
+- ◻ Teclado de nomes com acentos, para escrever nomes como José e Trovão.
 - ◻ Países e regiões da Geonet em ordem alfabética portuguesa.
 - ◻ Correções em falas da Creche, na pesquisa da Praça Wi-Fi e nos recordes da Fronteira.
 

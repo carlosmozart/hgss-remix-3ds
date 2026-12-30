@@ -146,6 +146,12 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
   - a Bola Mestra não está na lista; com um tipo só, a seta some;
   - com “Campo na batalha” ligado, as etiquetas do clima não passam por cima da seta;
   - com a opção desligada, tudo fica como antes. Os itens registrados (Y no mapa) usam a mesma tela: confira também.
+- [ ] Acentos no teclado de nomes, compilar (`9573_remix_teclado.*`). Dar um apelido a um Pokémon:
+  - a quarta fila mostra Á À Â Ã É Ê Í Ó Ô Õ Ú Ç Ü em maiúsculas e em minúsculas, cada letra no centro da tecla;
+  - o toque e o direcional escolhem a letra certa; as outras teclas continuam no lugar;
+  - o apelido (ex.: Trovão) aparece certo na equipe, no resumo, na batalha, no PC e no painel de baixo;
+  - salvar, fechar e abrir: o nome continua igual. Abrir o save no PKHeX: nenhum aviso novo por causa do nome;
+  - num jogo novo, o nome do jogador com acento aparece certo nas falas e no Cartão de Treinador.
 - [ ] Letras dos UNOWN nas Ruínas de Alph (só textos): a palavra AGUA aparece inteira; a frase dos símbolos da sala
   pequena e a do Relatório UNOWN cabem na caixa, sem letra faltando.
 - [ ] Luzes e personagens duplicados, com `60 FPS FIELD` ligado (`plataforma/aplicar.py`):

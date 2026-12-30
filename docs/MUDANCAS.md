@@ -362,6 +362,13 @@ acentos. GOLPE vai de A a L e GOLPE 2, de M a Z, pelos nomes em português. Na l
 palavras de texto igual aparecem uma vez só. Quando o jogo está em inglês, a ordem é a original.
 Saves e trocas não mudam (`port/ajustes/9599_remix_fala_facil.py`).
 
+## Acentos no teclado de nomes
+
+Pedido em 30/12/2026: a quarta fila do teclado, vazia no original, tem Á À Â Ã É Ê Í Ó Ô Õ Ú Ç Ü, em maiúsculas e
+minúsculas. Vale para o jogador, o rival, os apelidos, as Caixas e os grupos, nos dois idiomas. Nenhuma outra tecla muda.
+Ainda não foi compilado nem visto no jogo. O PKHeX conhece essas letras na 4ª geração e não tem regra contra elas. Não foi
+conferido como o nome aparece num cartucho japonês ou coreano (`port/ajustes/9573_remix_teclado.py`).
+
 ## Defeitos do port achados nos testes
 
 Corrigidos em 28/12/2026 e vistos no emulador:

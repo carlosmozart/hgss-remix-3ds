@@ -301,7 +301,10 @@ Pokédex estão conferidas no console.
       `0233`) e loja (`0435`). Vistos no Azahar: as três páginas do resumo, uma Fita,
       os quatro modos do PC, ler uma Carta, comprar e vender. Falta ver a página do
       ovo, soltar um Pokémon até o fim, os nomes dos fundos e escrever uma Carta.
-- [ ] Teclado de nomes: o port usa uma tela própria; decidir se aceita acentos.
+- [ ] Teclado de nomes com acentos: programado em 30/12/2026 (`9573`), **falta compilar e ver no jogo**. Pedido do
+      autor: sempre à vista, sem opção. A 4ª fila das páginas de maiúsculas e minúsculas, vazia no original, recebe
+      Á À Â Ã É Ê Í Ó Ô Õ Ú Ç Ü. Pela leitura do código do PKHeX, os acentos são aceitos. Não conferido: troca com
+      cartucho japonês ou coreano e servidores de GTS.
 - [x] Batalha: mensagens (`msg_0197`, `0003`), Bolsa (`0005`), equipe (`0006`),
       condições, atributos e sabores (`0044`, `0443`, `0639`). Vistos no Azahar:
       menu, Bolsa, equipe, troca, golpe, desmaio, fuga e captura contra selvagem.
@@ -723,7 +726,6 @@ Platinum.
 Ainda sem resposta:
 
 - contato com o autor do port (Fase 0) e a oferta da tradução (Fase 11);
-- teclado de nomes com acentos (Fase 5);
 - destino do fork antigo (Fase 2);
 - minijogos do Wi-Fi Club (Fase 10);
 - origem do logo e do ícone, e a logo final (Fase 11).
