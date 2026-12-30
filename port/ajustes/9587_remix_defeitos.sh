@@ -1,0 +1,2 @@
+# HGSS Remix 9587: defeitos do original no mapa, na musica, nas animacoes e no U-turn (docs/BUGS.md).
+step remix-9587 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9587_remix_defeitos.py' && for f in 'src/remix_defeitos.c remix_defeitos.o none' 'src/script_manager.c script_manager.o none' 'src/terrain_attributes.c terrain_attributes.o none' 'src/battle/battle_controller_player.c battle__battle_controller_player.o 12'; do bash rebuild_game_object.sh \$f || exit 1; done"

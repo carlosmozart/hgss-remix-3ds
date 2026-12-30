@@ -158,29 +158,36 @@ New 3DS.
 
 **Legalidade:** nenhuma correção gera Pokémon ilegal. A da Rage evita um caso.
 
-## Erros ainda sem correção
+### Segunda leva (versão 27)
 
-| Problema | Efeito | Por que ficou |
+Ajuste [`9587_remix_defeitos.py`](../port/ajustes/9587_remix_defeitos.py). Todos seguem a
+opção "Fix original bugs" (`bug_fixes`).
+
+| Problema | No jogo original | Conferido |
 |---|---|---|
-| Efeitos visuais em duplas | Alguns golpes usam a direção do alvo errado | Só visual; é código ARM traduzido |
-| Imagem deslocada | Facade, Strength, DynamicPunch, Spit Up e Helping Hand movem o Pokémon 1 ou 2 pixels a cada uso | Só visual; está nos dados das animações |
-| Mystery Gift | Os brilhos começam todos juntos, em vez de alternados | Só visual; é código ARM traduzido |
-| U-turn com King's Rock ou Razor Fang | Vale o item de quem entra, não o de quem atacou | A conferir no código |
-| Kate, na Rota 34 | Só batalha se o jogador vier reto; falando de lado, ela age como se já tivesse perdido | Está nos dados do mapa |
-| Grama invisível | Alguns quadros das Rotas 28, 43 e 44 e do Safári parecem vazios, mas têm Pokémon | Está nos dados do mapa |
-| Dark Cave, lado da Rota 45 | Dá para usar Surf em uma pedra | Está nos dados do mapa |
-| Guarda do Indigo Plateau | Não sai da frente depois de consultar a lista da GS Cup, até sair e voltar | Está no roteiro do mapa |
-| GB Sounds | Desligar durante o Surf entre a Rota 20 e Cinnabar deixa o jogo sem música | A conferir no código |
-| Parceiro no ar | Fica flutuando se pular um degrau ao sobreviver ao veneno, ou subindo a cada resumo aberto | A conferir no código |
-| Ginásio de Cianwood | O parceiro aparece um andar abaixo ao trocar o primeiro da equipe atrás da cachoeira | A conferir no código |
-| Descer a cachoeira de lado | O jogador desce virado para a esquerda ou para a direita | A conferir no código |
+| Kate, na Rota 34 | Só batalha se o jogador vier reto; falando de lado, ela age como se já tivesse perdido | No Azahar, com e sem a correção |
+| Dark Cave, lado da Rota 45 | Dá para usar Surf em uma pedra; agora é chão | No Azahar, com e sem a correção |
+| Parceiro no ar | Fica flutuando se pular um degrau ao sobreviver ao veneno, ou subindo a cada resumo aberto | No Azahar, com e sem a correção (só o caso do veneno) |
+| Guarda do Indigo Plateau | Não sai da frente depois de consultar a lista da GS Cup, até sair e voltar | No Azahar, só com a correção: ele sai de novo |
+| Imagem deslocada | Facade, Strength, DynamicPunch, Spit Up e Helping Hand movem o Pokémon 1 ou 2 pixels a cada uso | No Azahar, só Facade e com a correção: sem desvio. O resto, em teste no computador |
+| U-turn com King's Rock ou Razor Fang | Vale o item de quem entra, não o de quem atacou | Em teste no computador, com e sem a correção |
+| GB Sounds | Desligar durante o Surf entre a Rota 20 e Cinnabar deixa o jogo sem música | No Azahar a música volta, mas o erro também não apareceu sem a correção |
+| Ginásio de Cianwood | O parceiro aparece um andar abaixo ao trocar o primeiro da equipe atrás da cachoeira | No Azahar fica no lugar certo, mas o erro também não apareceu sem a correção |
+| Descer a cachoeira de lado | O jogador desce virado para a esquerda ou para a direita | No Azahar a descida normal funciona; não consegui repetir o erro |
+| Grama invisível | Alguns quadros das Rotas 28, 43 e 44, do Safári e do Mt. Silver parecem vazios, mas têm Pokémon | Só no código e nos mapas |
+| Mystery Gift | Os brilhos começam todos juntos, em vez de alternados | Só no código: precisa receber um presente |
+
+Nada disso foi visto ainda no New 3DS.
 
 Fontes: listas da Bulbapedia de
 [batalha](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_IV) e de
 [mapa](https://bulbapedia.bulbagarden.net/wiki/List_of_overworld_glitches_in_Generation_IV),
 mais [Acid rain](https://bulbapedia.bulbagarden.net/wiki/Acid_rain) e
 [Rage](https://bulbapedia.bulbagarden.net/wiki/Rage_glitch), lidas em 27/12/2026. Os da
-tabela acima que vieram só delas ainda não foram reproduzidos.
+segunda leva que não foram reproduzidos estão marcados na tabela.
+
+**Não é bug:** a lista da Bulbapedia diz que alguns golpes usam a direção do alvo errado em
+duplas. Pelo código, o valor testado é igual em todas as linhas da tabela, e a direção sai certa.
 
 **Não é bug:** a decompilação diz que a IA nunca reage à Perish Song. Pelo código, ela
 troca no último turno, como deveria: o contador já está em 0 quando a IA escolhe.

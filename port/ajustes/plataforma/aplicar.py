@@ -539,6 +539,17 @@ for funcao, nome in (('ov18_021EFD00', 'AlturaTexto'), ('ov18_021EFDB4', 'PesoTe
                 '\tadd r0, r4, #0\n\tadd r1, r5, #0\n\tadd r2, r6, #0\n')
 # Soltar no PC: guarda o item (gancho 9561).
 remix_troca('ov14_021EC150', '\tbl ov14_021E6100\n', '\tbl RemixSoltar\n')
+# Defeitos do original no mapa, na musica e nas animacoes (gancho 9587).
+remix_troca('SoundSys_ToggleGBSounds', '\tbl PlayBGM\n', '\tbl RemixTocarBGM\n')
+remix_troca('ov01_021F4AE4', '\tbl NARC_ReadFile\n', '\tbl NARC_ReadFile\n\tadd r0, r4, #0\n\tbl RemixTerreno\n')
+remix_troca('sub_020659CC', '\tbl MapObject_ClearEndMovement\n', '\tbl RemixParceiroPara\n')
+remix_troca('ov01_022059AC', '\tbl ov01_021F9048\n', '\tbl RemixParceiroAltura\n')
+remix_troca('ov01_021F2B80', '\tadd r4, r0, #0\n\tldr r0, [r4, #0x40]\n', '\tadd r4, r0, #0\n\tbl RemixCachoeira\n\tldr r0, [r4, #0x40]\n')
+remix_troca('ov07_0221C01C', '\tstr r3, [sp, #4]\n\tbl ov07_0221C69C\n', '\tstr r3, [sp, #4]\n\tadd r0, r3, #0\n\tbl RemixAnimComeco\n\tadd r0, r4, #0\n\tbl ov07_0221C69C\n')
+remix_troca('ov07_0221C3C0', '\tpush {r3, lr}\n', '\tpush {r3, r4, lr}\n\tadd r4, r0, #0\n\tbl RemixAnimFim\n\tadd r0, r4, #0\n')
+bodies['ov07_0221C3C0'] = bodies['ov07_0221C3C0'].replace('pop {r3, pc}', 'pop {r3, r4, pc}')
+# Mystery Gift: o atraso sorteado de cada brilho era apagado logo depois.
+remix_troca('ov74_0222B5F8', '\tadd r1, #0xb8\n\tmov r0, #0\n\tstr r0, [r1]\n', '')
 # Fala Facil: as listas do menu sao refeitas na ordem portuguesa (RemixFalaFacil, gancho 9599).
 remix_troca('sub_02091880', '\tbl sub_02091B44\n\tadd r0, r4, #0\n', '\tbl sub_02091B44\n\tadd r0, r4, #0\n\tbl RemixFalaFacil\n\tadd r0, r4, #0\n')
 ''' + FIM + ALVO)
@@ -546,7 +557,7 @@ if (tradutor / 'port.py').read_text() != s:
     (tradutor / 'port.py').write_text(s)
     print('base limpa: alterado port.py do tradutor')
 args = json.loads((tradutor / 'arg-overrides.json').read_text())
-novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, 'RemixFalaFacil': 1, 'RemixSoltar': 3, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
+novos = {**args, 'RemixAiScore': 1, 'RemixAiPartnerType2': 2, 'RemixFalaFacil': 1, 'RemixSoltar': 3, 'RemixTocarBGM': 1, 'RemixTerreno': 1, 'RemixParceiroPara': 1, 'RemixParceiroAltura': 1, 'RemixCachoeira': 1, 'RemixAnimComeco': 1, 'RemixAnimFim': 1, **{'RemixDex' + n: 3 for n in ('AlturaTexto', 'PesoTexto', 'AlturaDigitos', 'PesoDigitos')}}
 if novos != args:
     (tradutor / 'arg-overrides.json').write_text(json.dumps(novos, indent=1) + '\n')
 

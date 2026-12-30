@@ -97,9 +97,9 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 <script>
 /* DADOS: esta é a parte que muda. Tarefa = [estado, texto, nota]; f feito, a em andamento, p pendente, v depende do autor. */
 const DATA='29/12/2026';
-const AGORA='As funções aprovadas estão programadas: 27 opções na aba REMIX do menu L + R + Y. A versão 26 passou pelos testes no emulador em 29/12.';
-const DEPOIS='Ajustar a versão do 3DS comum com o resultado do teste num console de verdade. Depois, os defeitos do original que faltam e o cartão personalizado.';
-const VOCE='Testar a versão 26 no New 3DS, com a opção Pokémon de evento ligada, e achar alguém com um 3DS comum para testar o .cia dele.';
+const AGORA='As funções aprovadas estão programadas: 27 opções na aba REMIX do menu L + R + Y. A versão 27 corrige mais 11 defeitos do original e passou pelos testes no emulador em 29/12.';
+const DEPOIS='Ajustar a versão do 3DS comum com o resultado do teste num console de verdade. Depois, o cartão personalizado. O próximo .cia do 3DS comum sai quando houver mais melhorias juntas.';
+const VOCE='Testar a versão 27 no New 3DS, com a opção Pokémon de evento ligada, e achar alguém com um 3DS comum para testar o .cia dele.';
 const TEXTOS=[29988,43730];
 const FASES=[
 {n:'Decisões',x:90,y:460,pr:'todas as escolhas de escopo estiverem registradas',t:[
@@ -134,6 +134,7 @@ const DECISOES=[
 ['Caixa dos termos','“Poção” e “Rota 29”, como no HGSS, ou maiúsculas, como no Emerald.'],
 ['Autor do port','Propor ou não o suporte a idiomas para o projeto original.']];
 const DIARIO=[
+['29/12/2026','Versão 27: mais 11 defeitos do original corrigidos, como a Kate da Rota 34 que não batalhava, o guarda do Planalto Índigo, a pedra da Caverna Escura e o parceiro flutuando no degrau. O 12º não era defeito. Três deles não se repetiram no emulador nem no jogo original, e dois só foram conferidos no código'],
 ['29/12/2026','Primeira versão de teste para o 3DS comum, em um .cia separado. No emulador, o mapa subiu de 18 a 24 para 30 quadros, e a batalha fica em 30. A Pokédex e a Bolsa subiram de 19 e 18 para 30. O título e a abertura das telas ainda são lentos. Falta testar num console de verdade'],
 ['29/12/2026','Corrigido um travamento da versão 26: o jogo fechava ao mostrar o segundo dos três cães shiny. Agora os três chegam, o jogo salva e o PKHeX aceita. O aviso da Habilidade Pegar também passou a mostrar o nome certo quando há mais de um Pokémon'],
 ['29/12/2026','Medição do 3DS comum, no emulador: o jogo abre, carrega o save, anda e luta. A batalha fica em 30 quadros e o mapa em 18 a 24, por causa do menu da tela de baixo. Falta provar num console de verdade. Nada disso está na versão distribuída'],

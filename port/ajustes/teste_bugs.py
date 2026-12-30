@@ -78,12 +78,15 @@ int main(){
 
 # As contas da IA sao codigo ARM traduzido: confere as funcoes em C e que a traducao as chama nos lugares certos.
 s = (T / 'soulsilver-native-play/maploader/overworld_native.c').read_text()
-for nome, chamada, vezes in (('ov12_02258800', 'RemixAiScore(', 3), ('ov10_0221CB80', 'RemixAiPartnerType2(', 1)):
+for nome, chamada, vezes in (('ov12_02258800', 'RemixAiScore(', 3), ('ov10_0221CB80', 'RemixAiPartnerType2(', 1),
+                             ('SoundSys_ToggleGBSounds', 'RemixTocarBGM(', 1), ('ov01_021F4AE4', 'RemixTerreno(', 1), ('sub_020659CC', 'RemixParceiroPara(', 1),
+                             ('ov01_022059AC', 'RemixParceiroAltura(', 1), ('ov01_021F2B80', 'RemixCachoeira(', 1),
+                             ('ov07_0221C01C', 'RemixAnimComeco(', 1), ('ov07_0221C3C0', 'RemixAnimFim(', 1)):
     i = re.search(rf'^[^\n;]*\b\w*{nome}\([^;{{]*\)\s*\{{', s, re.M).start()
     achei = s[i:s.index('\n}\n', i)].count(chamada)
-    print(f'IA: {nome} chama {chamada[:-1]}: {achei} de {vezes}')
+    print(f'traducao: {nome} chama {chamada[:-1]}: {achei} de {vezes}')
     if achei != vezes:
-        sys.exit('a traducao nao tem as correcoes da IA')
+        sys.exit('a traducao nao tem as correcoes')
 roda('tb2', '''
 #include <stdio.h>
 typedef unsigned char u8; typedef struct{int t1,t2;} BattleContext; enum{BMON_DATA_TYPE_1=27,BMON_DATA_TYPE_2};
@@ -92,4 +95,44 @@ static int lig; int P3DS_CfgInt(const char*k,int d){return lig;} int GetBattlerV
      + f(util, 'int RemixAiPartnerType2(BattleContext *ctx, int battlerId)') + '''
 int main(){BattleContext c={4,2};int e=0;for(lig=0;lig<2;lig++){int a=RemixAiScore(320),t=RemixAiPartnerType2(&c,1);
 printf("IA: nota 320 vira %d; tipo 2 (2) lido como %d; opcao=%d\\n",a,t,lig);e+=a!=(lig?320:64)||t!=(lig?2:4);}return e;}
+''')
+
+# Ajuste 9587: U-turn, roteiros da Kate e do guarda, mapas e sobra das animacoes.
+d = 'remix_defeitos.c'
+roda('tb3', r'''
+#include <stdio.h>
+#include <string.h>
+typedef unsigned char u8; typedef signed char s8; typedef unsigned short u16; typedef unsigned u32; typedef int BOOL;
+#define TRUE 1
+#define FALSE 0
+#define NELEMS(a) (sizeof(a)/sizeof(*(a)))
+static int lig, erros; int P3DS_CfgInt(const char*k,int d){return lig;}
+#define LIGADO P3DS_CfgInt("bug_fixes", 1)
+#define V(nome, valor, certo) do{int v_=(valor),c_=(certo);printf("%-52s opcao=%d: %d%s\n",nome,lig,v_,v_==c_?"":"  <-- ERRADO");erros+=v_!=c_;}while(0)
+enum{MAP_ROUTE_34=38,MAP_POKEMON_LEAGUE_ENTRANCE=300,VAR_UNK_4097=0x4097,VAR_TEMP_x4005=0x4005};
+typedef struct{int mapId;}Location; typedef struct{int x,z;}LocalMapObject; typedef struct{Location*location;LocalMapObject*mapObjectManager;u16 kate,saiu;}FieldSystem;
+u16*GetVarPointer(FieldSystem*f,int v){return v==0x4097?&f->kate:&f->saiu;}
+LocalMapObject*MapObjectManager_GetFirstActiveObjectByID(LocalMapObject*o,int id){return id==8?o:0;} int MapObject_GetXCoord(LocalMapObject*o){return o->x;} int MapObject_GetZCoord(LocalMapObject*o){return o->z;}
+typedef struct{int xy[2];}Pokepic; enum{POKEPIC_X,POKEPIC_Y}; int Pokepic_GetAttr(Pokepic*p,int a){return p->xy[a];} void Pokepic_SetAttr(Pokepic*p,int a,int v){p->xy[a]=v;}
+enum{BATTLER_NONE=255,HOLD_EFFECT_FLINCH_CHANCE=5,MOVE_STATUS_FAIL=1,BATTLE_STATUS2_UTURN=16,NARC_a_0_0_1=0,BATTLE_SUBSCRIPT_FLINCH_MON=1,CONTROLLER_COMMAND_RUN_SCRIPT=22};
+typedef void BattleSystem; typedef struct{int battlerIdAttacker,battlerIdTarget,moveStatusFlag,battleStatus2,moveNoCur,battlerIdStatChange,statChangeType,commandNext,command;struct{int physicalDamage,specialDamage;}selfTurnData[4];struct{int hp;}battleMons[4];struct{struct{int unkB;}moveData[2];}trainerAIData;int item;}BattleContext;
+int GetBattlerHeldItemEffect(BattleContext*c,int b){return c->item;} int GetHeldItemModifier(BattleContext*c,int b,int x){return 100;} int BattleSystem_Random(void*b){return 0;} void ReadBattleScriptFromNarc(BattleContext*c,int a,int b){}
+static u8 sRemixPivo[2];
+''' + f('battle/battle_controller_player.c', 'static BOOL TryItemFlinch(BattleSystem *battleSystem, BattleContext *ctx)')
+     + f(d, 'static u8 *Roteiro(u8 *base, int n)').replace('{ // endereco', '{\n// endereco') + f(d, 'void RemixRoteiro(FieldSystem *fieldSystem, u8 *base, u16 scriptId)')
+     + 'static u8 sLugar[4][2];\n' + f(d, 'void RemixAnimComeco(void *arranjo)')
+     + f(d, 'void RemixAnimFim(void **sistema)').replace('(u8 *)sistema[0xC0 / 4] + 0xB0', '(u8 *)sistema').replace('RemixAnimFim(void **', 'RemixAnimFim(void *') + r'''
+int kate(int valor){static u8 b[200];memset(b,0,200);b[5*4]=100-24;b[8*4]=60-36;u8 ini[]={0x49,0,0xdc,5,0x60,0,0x68,0,0x29,0,4,0x40,0x2b,2,0x11,0,0x97,0x40,2,0,0x1c,0,1,1,0,0,0};memcpy(b+60,ini,27);b[118]=81;
+ Location l={38};FieldSystem f={&l,0,valor,0};RemixRoteiro(&f,b,9);return b[78]*1000+60+27+(b[83]|b[84]<<8|b[85]<<16|b[86]<<24);}
+int guarda(int x){static u8 b[200];LocalMapObject o={x,8};Location l={300};FieldSystem f={&l,&o,0,1};RemixRoteiro(&f,b,9);return f.saiu;}
+int uturn(int pivo,int de,int entrou){BattleContext c={0};c.battlerIdTarget=1;c.battleStatus2=pivo?16:0;c.selfTurnData[1].physicalDamage=-9;c.battleMons[1].hp=9;c.trainerAIData.moveData[0].unkB=32;c.item=entrou;sRemixPivo[0]=de;sRemixPivo[1]=100;return TryItemFlinch(0,&c);}
+int sobra(int dx){Pokepic p={{64,112}};struct{void*x[2];}n;Pokepic*pics[4]={&p};
+ static u8 a[0xC+sizeof(pics)];memset(sLugar,0,8);sLugar[0][0]=64;sLugar[0][1]=112;p.xy[0]+=dx;RemixAnimFim((void*)pics);return p.xy[0]-64;}
+int main(){
+ for(lig=0;lig<2;lig++){
+  V("Kate com as irmas vencidas (valor, destino)",kate(1),lig?1118:2088);V("Kate ja vencida",kate(2),2088);V("Kate antes das irmas",kate(0),2088);
+  V("guarda de volta ao lugar",guarda(11),!lig);V("guarda fora do lugar",guarda(10),1);
+  V("U-turn com King's Rock, entra sem item",uturn(1,5,0),lig);V("U-turn sem item, entra com King's Rock",uturn(1,0,5),!lig);V("outro golpe com King's Rock",uturn(0,0,5),1);
+  V("animacao deixa 2 pixels",sobra(2),lig?0:2);V("animacao deixa -1 pixel",sobra(-1),lig?0:-1);V("golpe que tira da tela",sobra(80),80);}
+ return erros;}
 ''')
