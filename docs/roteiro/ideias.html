@@ -28,7 +28,8 @@ footer .in{padding-block:30px}footer p{margin-top:8px}
 #saida{margin-top:14px;white-space:pre-wrap;overflow-wrap:anywhere}
 </style></head><body>
 <header><div class="in"><h1>Ideias para o remix</h1>
-<p>Seis propostas para depois dos testes. Todas entrariam como opção desligada, e nada muda no jogo até você responder.</p>
+<p><b>Respondida em 30/12/2026: as seis foram aprovadas. A do Rayquaza mudou: vira uma missão que termina com um Kyogre legítimo. Esta página fica como registro.</b></p>
+<p>Todas entram como opção desligada, depois dos testes. Nada foi programado ainda.</p>
 <svg viewBox="0 0 860 250" role="img" aria-label="O orbe azul do Kyogre e o orbe vermelho do Groudon apontam para o Orbe Verde do Rayquaza">
 <path d="M0 250V214L70 176L132 206L214 150L300 200L392 128L430 104L470 128L556 196L640 154L724 204L796 172L860 210V250Z" fill="#26231c"/>
 <path d="M392 250V132L430 104L470 132V250Z" fill="#4a4130"/><path d="M414 250V206Q431 184 448 206V250Z" fill="#ffe9a6"/>
@@ -47,7 +48,7 @@ const P=[
 {id:'tor',t:'Torneio dos Líderes',h:'As revanches do Dojo de Luta são uma por vez, e dá para curar a equipe entre elas.',d:'Um torneio no Dojo: líderes seguidos, um mais forte que o outro, sem curar entre as lutas. Usaria as equipes fortes que você já aprovou.',k:'Sem impacto: são Pokémon de Treinadores.',e:'Grande: chaves, falas e regras novas.',q:'Quantas lutas seguidas?',o:['Três','Quatro','Oito, em um desafio longo']},
 {id:'saf',t:'Safári sem espera',h:'Parte dos Pokémon do Safári só aparece depois que os objetos ficam muitos dias reais na área.',d:'Os objetos fariam efeito completo logo depois de colocados. Você ainda precisaria escolher e montar cada área.',k:'Deve continuar legal, porque os Pokémon e os níveis são os mesmos. Confiro no PKHeX antes de programar.',e:'Médio.'},
 {id:'kurt',t:'Bolas do Kurt na hora',h:'O Kurt só entrega as Bolas no dia seguinte.',d:'Ele entregaria as Bolas logo depois de receber as Bolotas. A quantidade e os tipos não mudam.',k:'Sem impacto: são as mesmas Bolas.',e:'Pequeno.'},
-{id:'silver',t:'Despedida do Silver',h:'O rival continua lutando depois da Liga, mas a história dele não tem um fim depois do Red.',d:'Depois de vencer o Red, uma última luta e uma cena curta fechariam a história dele. A equipe seria um pouco mais fraca que a do Red.',k:'Sem impacto.',e:'Médio: cena, falas e equipe nova, que mostro antes para você aprovar.',q:'Onde seria?',o:['Em New Bark, onde tudo começou','No Toca do Dragão','No Monte Prata, na saída']}];
+{id:'silver',t:'Despedida do Silver',h:'O rival continua lutando depois da Liga, mas a história dele não tem um fim depois do Red.',d:'Depois de vencer o Red, uma última luta e uma cena curta fechariam a história dele. A equipe seria um pouco mais fraca que a do Red.',k:'Sem impacto.',e:'Médio: cena, falas e equipe nova, que mostro antes para você aprovar.',q:'Onde seria?',o:['Em New Bark, onde tudo começou','Na Toca do Dragão','No Monte Prata, na saída']}];
 const V=[['sim','Aprovo'],['mudar','Quero mudar'],['nao','Não quero']],K='ideias-remix-1',$=i=>document.getElementById(i);
 let R={};try{R=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){}
 const r=k=>R[k]||(R[k]={v:'',n:'',o:''}),salva=()=>{try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}};

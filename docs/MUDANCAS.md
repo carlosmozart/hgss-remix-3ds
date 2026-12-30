@@ -134,6 +134,26 @@ uma pista por conversa.
 
 **Limite: Pokémon Bank.** Não dá para garantir que ele aceite os entregues pelo remix.
 
+## Aprovadas para depois dos testes
+
+Aprovadas pelo autor em 30/12/2026. **Nada programado ainda.** Todas entram como opção desligada no início.
+
+| Função | O que o autor decidiu | Efeito no PKHeX |
+|---|---|---|
+| Missão do Kyogre | Começa assim que o jogador mostra o Groudon ao Oak. É uma missão, e no fim o jogador recebe um Kyogre legítimo | Deve ficar legal; conferir antes de lançar |
+| Caderno de missões | Página na tela de baixo só com as pistas que o jogador já ouviu | Sem efeito |
+| Torneio dos Líderes | No Dojo, sem curar entre as lutas. O jogo pergunta o formato: 4 ou 8 batalhas | Sem efeito |
+| Safári sem espera | Os objetos fazem efeito completo logo depois de colocados | Conferir antes de programar |
+| Bolas do Kurt na hora | Ele entrega as Bolas logo depois de receber as Bolotas | Sem efeito |
+| Despedida do Silver | Depois do Red, última luta e cena curta em New Bark. A equipe é mostrada antes ao autor | Sem efeito |
+
+**Kyogre, como fazer.** `ScrCmd_CheckKyogreGroudonInParty` pede na equipe um Kyogre com origem HeartGold (7) e um Groudon
+com origem SoulSilver (8). O Kyogre da missão segue o método dos Regis (`CriaRegi`, ajuste `9585`): cópia do encontro
+original, aqui o da HeartGold, no nível 50, na Torre Enterrada, com personalidade e IVs do mesmo sorteio e outro
+Treinador como dono. Com os dois na equipe, o roteiro original do Oak entrega o Orbe Verde sem mudança, e o Rayquaza é o
+de sempre. Na HeartGold, a missão é a inversa: entrega o Groudon da SoulSilver. As etapas, falas e equipes
+da missão e da despedida do Silver estão em [roteiro/missoes.html](roteiro/missoes.html), à espera da aprovação do autor.
+
 ## Sem decisão
 
 Nenhuma função do port está sem decisão. Se uma atualização do port trouxer outra, ela

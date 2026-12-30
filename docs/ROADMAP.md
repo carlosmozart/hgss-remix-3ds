@@ -626,7 +626,15 @@ no console e uma linha no changelog.
 
 ## Fase 11 — Teste e lançamento
 
-- [ ] Seis ideias para depois dos testes, em [roteiro/ideias.html](roteiro/ideias.html), à espera da resposta do autor.
+- [ ] Seis funções aprovadas pelo autor em 30/12/2026, para programar depois dos testes. Detalhes em
+      [MUDANCAS.md](MUDANCAS.md#aprovadas-para-depois-dos-testes); a página de propostas é [roteiro/ideias.html](roteiro/ideias.html).
+      Falas e equipes do Kyogre e do Silver: [roteiro/missoes.html](roteiro/missoes.html), à espera da aprovação:
+  - [ ] Missão do Kyogre (abre o caminho para o Rayquaza sem troca);
+  - [ ] Caderno de missões;
+  - [ ] Torneio dos Líderes, com 4 ou 8 lutas;
+  - [ ] Safári sem espera;
+  - [ ] Bolas do Kurt na hora;
+  - [ ] Despedida do Silver, em New Bark.
 - [x] Lista de testes no console: [TESTES.md](TESTES.md), agora uma só, na ordem do jogo.
 - [x] Preparar a próxima compilação (30/12/2026): 33 dos 34 ajustes do remix foram aplicados em ordem numa cópia do código
       do port, duas vezes. Um erro pararia a compilação, o caminho de um arquivo no `9589`, e foi corrigido.
