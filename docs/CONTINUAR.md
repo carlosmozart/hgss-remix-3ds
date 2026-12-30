@@ -123,7 +123,8 @@ Anote aqui cada mudança: arquivo, o que deve acontecer no jogo e como chegar l�
     quem para é o Pokémon que está correndo;
   - Quebra-bloco: cansar um Pokémon até parar e trocar logo; nada trava, e a reserva mostra só as gotas de suor.
 - [ ] Nomes nas caixas de batalha, compilar (`9589_remix_paises.*` e texto nítido em `plataforma/aplicar.py`):
-  - PIDGEY, PIDGEOTTO e outros nomes, seus e do rival, sem letra cortada; ver também em dupla e com apelido;
+  - PIDGEY, PIDGEOTTO e outros nomes, seus e do rival, sem letra cortada nem borrada, tão nítidos quanto a caixa de
+    mensagem; ver também em dupla, com apelido, ao trocar de Pokémon e depois de abrir a Bolsa;
   - nomes dos golpes, PP e teclado do nome continuam nítidos. Se ainda houver falha, mande as linhas `[GTEXT]` do log.
 - [ ] Laterais da evolução e da troca (`plataforma/aplicar.py` e `9587_remix_defeitos.c`):
   - evoluir depois de uma batalha, com pedra e com Doce Raro: as laterais continuam a borda e não piscam;

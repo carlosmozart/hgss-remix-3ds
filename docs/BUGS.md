@@ -125,7 +125,8 @@ primeira visita a cada mapa. Ficam na Fase 10.
       3DS, 30/12/2026). Pela foto, só alguns blocos de 8x8 do nome iam para o texto nítido, e o resto ficava na
       imagem ampliada. Causa provável: o jogo não dizia a camada dessa janela, e o texto nítido lia um valor
       qualquer (`9589`). Além disso, um texto reconhecido só em parte agora fica todo na imagem
-      (`aplicar.py`). Falta compilar e ver.
+      (`aplicar.py`). Quando o nome inteiro não era reconhecido, ele saía borrado, pela mesma causa. A lista de
+      blocos do texto nítido também dobrou, para um nome não perder só uma parte. Falta compilar e ver.
 - [ ] Laterais piscando na evolução e na troca (New 3DS, 30/12/2026). Na evolução, o port ainda se achava em
       batalha e repetia blocos soltos do fundo; na troca, cada lado passava da cor da borda para o preto.
       Agora as duas continuam a cor da borda da imagem, linha por linha (`aplicar.py` e `9587`). Falta

@@ -304,6 +304,15 @@ static int temLetra(const GtWin *w, int tx, int ty) {
     return 0;
 }
 /* a window on no BG: keep each of its tiles''')
+#     O port guarda os blocos com letras e, com a lista cheia, descarta os mais antigos um a um: um nome perdia so uma parte.
+#     O dobro de lugares, e o log diz quantos blocos de cada nome (janela de 8x2) foram guardados e quantos ja sairam
+troca(g, 'enum { kRec = 1024,', 'enum { kRec = 2048,')
+troca(g, 'static unsigned gObjErased, gObjRecs, gObjBack;', 'static unsigned gObjErased, gObjRecs, gObjBack, gObjFora;')
+troca(g, '        gRecN--; }\n', '        gRecN--; gObjFora++; }\n')
+troca(g, 'void P3DS_GtRemove(const void *buf) {\n', 'static unsigned gRecN, gObjFora; /* remix: definidas adiante */\nvoid P3DS_GtRemove(const void *buf) {\n')
+troca(g, 'if (gWin[i].loose) snapLoose(&gWin[i]); else restoreVram(&gWin[i]); /* remix */',
+      'if (gWin[i].loose) { snapLoose(&gWin[i]); if (gWin[i].wT == 8 && gWin[i].hT == 2) { static unsigned lg; if (lg < 40) { lg++; '
+      'PSPNativeMemLog("[GTEXT] remix: nome guardado, %u pontos; %u blocos na lista, %u descartados", gWin[i].nInk, gRecN, gObjFora); } } } else restoreVram(&gWin[i]); /* remix */')
 troca(g, 'if (n) recAdd(full, ers); }', 'if (n) recAdd(full, ers, (unsigned)(temLetra(w, tx - 1, ty) | temLetra(w, tx + 1, ty) << 1 | temLetra(w, tx, ty - 1) << 2 | temLetra(w, tx, ty + 1) << 3)); }')
 troca(g, "/* start of a present: find the text tiles visible sprites show", '''/* remix: tira da lista os blocos de um texto que nao foi reconhecido inteiro e devolve as letras deles a imagem */
 static void soInteiros(unsigned *sig) {
