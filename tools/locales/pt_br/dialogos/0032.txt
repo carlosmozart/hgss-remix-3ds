@@ -20,7 +20,7 @@
 [22] Você pode conhecer os Pokémon do seu oponente.
 [23] Batalhe contra um Treinador.
 [24] Você pode passar a vez e não batalhar contra um Treinador.
-[25] Isso vai custar {V52, 0, 0} Pontos do Castelo. Aceita?
+[25] Custo em Pontos do Castelo: {V52, 0, 0}. Aceita?
 [28] Sinto muitíssimo. Faltam Pontos do Castelo.
 [29] De agora em diante, você pode escolher “Passar” e evitar a batalha contra um Treinador.|Se não quiser enfrentar alguém, escolha “Passar”.
 [30] Caitlin: ...Darach! Os Pontos do Castelo deste Treinador, já!

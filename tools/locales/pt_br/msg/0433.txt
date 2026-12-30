@@ -35,7 +35,7 @@ Parabéns!\rRaspadinhas premiadas: {STRVAR_1 50, 0, 0}!\r
 Que pena! Não há mais espaço\npara {STRVAR_1 8, 0, 0}!\r
 
 [13] 8fee34ada4
-Você recebeu {STRVAR_1 50, 1, 0} {STRVAR_1 8, 0, 0}!
+Você recebeu {STRVAR_1 8, 0, 0}!\nQuantidade: {STRVAR_1 50, 1, 0}.
 
 [14] f0528db3fe
 Lamento, mas você não tem PB\nsuficientes. Volte sempre.

@@ -33,13 +33,13 @@
 [30] ~O suco está quase pronto...
 [31] ~Só mais um pouco para o suco.
 [32] ~O Suco de Bolota está pronto!
-[33] ~Ainda cabem {V50, 0, 0} Bolotas.
+[33] ~Espaço para Bolotas: {V50, 0, 0}.
 [34] ~Não cabem mais Bolotas.
 [35] ~O que fazer com o Suco?
 [36] ~Você provou o Suco de Bolota!
 [37] ~Escolha as Bolotas para dar.
 [38] ~Dar quantas?
-[39] ~Dar {V51, 1, 0} {V8, 0, 0}?
+[39] ~Dar {V8, 0, 0} ({V51, 1, 0})?
 [40] ~Bolota Vermelha//Uma Bolota vermelha.//O cheiro invade o nariz.
 [41] ~Bolota Amarela//Uma Bolota amarela.//Tem um aroma revigorante.
 [42] ~Bolota Azul//Uma Bolota azul.//Tem um leve cheiro de grama.

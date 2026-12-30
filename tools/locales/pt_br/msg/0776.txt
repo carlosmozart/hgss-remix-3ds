@@ -35,7 +35,7 @@ Aguardando o grupo…\nBotão B: Cancelar
 O jogo já vai começar!\nAguarde.
 
 [15] 1c06a243ba largura=102
-Faltam {STRVAR_1 51, 0, 0} segundos
+Tempo: {STRVAR_1 51, 0, 0} s
 
 [16] fddcdf3c81
 Já há jogadores suficientes.\nQue comece o jogo!

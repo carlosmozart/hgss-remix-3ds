@@ -19,10 +19,10 @@ Alô… Oh, olá. É você, {STRVAR_1 3, 0, 0}?\r
 Os seus Pokémon estão muito bem.\r
 
 [6] 8a44792ee1
-O seu {STRVAR_1 0, 10, 0} já subiu uns\n{STRVAR_1 52, 11, 0} níveis.\r
+Níveis que o seu {STRVAR_1 0, 10, 0} já\nsubiu: {STRVAR_1 52, 11, 0}.\r
 
 [7] 2b60529bb1
-O seu {STRVAR_1 0, 12, 0} já subiu uns\n{STRVAR_1 52, 13, 0} níveis.\r
+Níveis que o seu {STRVAR_1 0, 12, 0} já\nsubiu: {STRVAR_1 52, 13, 0}.\r
 
 [8] a71d067418
 Podemos criar dois dos seus Pokémon.\rSe quiser deixar mais um, passe aqui\nquando quiser.

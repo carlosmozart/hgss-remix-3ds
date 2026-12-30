@@ -27,7 +27,7 @@
 [30] Buena: Sua Bolsa está cheia!
 [32] Buena: Ouça o meu programa de novo amanhã!
 [33] Junte pontos no Cartão Azul e ganhe ótimos prêmios!
-[34] Seu Cartão Azul agora tem {V51, 0, 0} pontos.
+[34] Pontos no seu Cartão Azul agora: {V51, 0, 0}.
 [35] Parabéns!|Agora você tem {V51, 0, 0} pontos. O prêmio é: {V8, 1, 0}! Aqui está!
 [36] Seu Cartão Azul chegou ao máximo de pontos. Vou lhe dar um novo!
 [37] Você recebeu um novo Cartão Azul!

@@ -3750,7 +3750,7 @@ As dimensões se distorceram!
 {STRVAR_1 1, 0, 0} do Mundo da Distorção\napareceu!\r
 
 [1269] 049fc79347
-Locutor: Acabaram suas\n{STRVAR_1 8, 0, 0}!\fFim de jogo!\r
+Locutor: Não sobrou nenhuma\n{STRVAR_1 8, 0, 0}!\fFim de jogo!\r
 
 [1270] 9f27bdbf8c largura=64 fonte=4
 BOLA

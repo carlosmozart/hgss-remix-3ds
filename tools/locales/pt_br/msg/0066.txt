@@ -100,7 +100,7 @@ Buena: Ouça o meu programa de\nnovo amanhã!\r
 Junte pontos no Cartão Azul e ganhe\nótimos prêmios!
 
 [34] d1db8225c2
-Seu Cartão Azul agora tem {STRVAR_1 51, 0, 0} pontos.
+Pontos no seu Cartão Azul agora: {STRVAR_1 51, 0, 0}.
 
 [35] b3efa3cfc3
 Parabéns!\rAgora você tem {STRVAR_1 51, 0, 0} pontos. O prêmio é:\n{STRVAR_1 8, 1, 0}! Aqui está!\r

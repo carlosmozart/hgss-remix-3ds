@@ -11,7 +11,7 @@
 [8] Alguém teve que sair.|O jogo foi cancelado://{STRVAR_3 0, 0, 0}.|
 [10] Aguardando o grupo...//Botão B: Cancelar
 [11] O jogo já vai começar!//Aguarde.
-[15] ~102:Faltam {V51, 0, 0} segundos
+[15] ~102:Tempo: {V51, 0, 0} s
 [16] Já há jogadores suficientes. Que comece o jogo!
 [17] Alguém teve que sair. Refaça a inscrição desde o começo.|
 [18] O tempo de espera acabou.//Que comece o jogo!

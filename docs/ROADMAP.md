@@ -230,8 +230,9 @@ O número real é menor: há textos repetidos, sem uso e nomes que não mudam.
       adaptado do emerald3ds.
 - [ ] Copiar `data/gen4/` do HoennKantoWiki como referência. **O wiki não é
       alterado.**
-- [ ] Verificar o que depende da ordem das palavras: "selvagem" depois do nome,
-      "Pokémon Semente", artigos e plurais dos itens.
+- [x] Verificar o que depende da ordem das palavras: "selvagem" depois do nome,
+      "Pokémon Semente", artigos e plurais dos itens. Revisto em 30/12/2026 nas frases com itens, lugares, espécies,
+      classes e números; os lugares do telefone foram comparados com a agenda da ROM. Onze frases corrigidas; falta ver em jogo.
 - [ ] Manter o código de idioma do jogo em inglês, por causa do save e das trocas.
 - [x] Traduzir New Bark (T20) inteira como teste. Falta ver no New 3DS.
 - [x] Montar os diálogos com quebra de linha automática (`tools/montar_dialogos.py`)

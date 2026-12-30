@@ -41,10 +41,10 @@ Não dá para segurar {STRVAR_1 8, 0, 0}
 Quantas unidades de\n{STRVAR_1 8, 0, 0} descartar?
 
 [54] fb2fb0ecf2
-Descartou {STRVAR_1 51, 1, 0} de {STRVAR_1 8, 0, 0}
+Descartou\n{STRVAR_1 8, 0, 0} ({STRVAR_1 51, 1, 0}).
 
 [55] 3e159090b0
-Quer mesmo descartar\n{STRVAR_1 52, 1, 0} de {STRVAR_1 8, 0, 0}?
+Quer mesmo descartar\n{STRVAR_1 8, 0, 0} ({STRVAR_1 52, 1, 0})?
 
 [57] 8b711466e8
 Não dá para descer da Bicicleta aqui.

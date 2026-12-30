@@ -95,6 +95,7 @@ novo. **Esse arquivo tem textos da ROM: não envie nem distribua.** O Git já o 
 - "Você", em tom informal. Quem joga pode ser menino ou menina: prefira frases neutras.
 - Espécies em maiúsculas (PIKACHU). Golpes, itens e Habilidades com iniciais maiúsculas.
 - Não ponha ponto logo depois de um golpe ou item em variável: o nome curto pode terminar em ponto.
+- Nome com quantidade: ponha o número depois, "Dar Bolota Vermelha (3)?", "Pontos: 1". Em várias telas o nome não vai para o plural, e o número pode ser 1.
 - Lugares ficam em inglês: "Cidade de Violet" nas falas, só "Violet" nas placas do mapa.
 
 ## Guardar e levar para o outro PC

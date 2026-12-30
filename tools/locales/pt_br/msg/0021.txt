@@ -99,7 +99,7 @@ Só mais um pouco para o suco.
 O Suco de Bolota está pronto!
 
 [33] 20dcc82402
-Ainda cabem {STRVAR_1 50, 0, 0} Bolotas.
+Espaço para Bolotas: {STRVAR_1 50, 0, 0}.
 
 [34] 72b02928bd
 Não cabem mais Bolotas.
@@ -117,7 +117,7 @@ Escolha as Bolotas para dar.
 Dar quantas?
 
 [39] 2171caec71
-Dar {STRVAR_1 51, 1, 0} {STRVAR_1 8, 0, 0}?
+Dar {STRVAR_1 8, 0, 0} ({STRVAR_1 51, 1, 0})?
 
 [40] d6304ec565 dialogo=0
 Bolota Vermelha\nUma Bolota vermelha.\nO cheiro invade o nariz.

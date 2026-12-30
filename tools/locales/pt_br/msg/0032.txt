@@ -62,7 +62,7 @@ Batalhe contra um Treinador.
 Você pode passar a vez e não batalhar\ncontra um Treinador.
 
 [25] 151fb04b4f
-Isso vai custar {STRVAR_1 52, 0, 0} Pontos do\nCastelo. Aceita?
+Custo em Pontos do Castelo:\n{STRVAR_1 52, 0, 0}. Aceita?
 
 [28] ad9f83f5af
 Sinto muitíssimo. Faltam Pontos\ndo Castelo.\r
