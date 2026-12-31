@@ -386,6 +386,41 @@ Cuidados tomados:
 Vistas no emulador em 28/12/2026, menos três: bônus da Pokédex, sem ligações de conversa e aviso da
 Habilidade Pegar. Nenhuma foi testada ainda no New 3DS.
 
+## Marcas do save usadas pelo remix
+
+Conferidas em 31/12/2026 nos mapas (`files/fielddata/eventdata` e a ROM), nos roteiros, no código em C e no assembly.
+Nenhuma se repete entre os ajustes. O jogo tem 2.912 marcas (`0x000` a `0xB5F`) e apaga `0xAA0` a `0xB5F` todo dia.
+
+| Marca | Ajuste | Para que serve | O jogo usa? |
+|---|---|---|---|
+| `0x40` a `0x4D` | 9585, missões | Presente recebido, uma por Pokémon | Não |
+| `0x4E` | 9585 | Recebeu o Ovo de MANAPHY | Não |
+| `0x4F` | 9585 | Recebeu a encomenda (Pedra Enigma) | Não |
+| `0x50` e `0x51` | 9585 | Noites do JIRACHI | Não |
+| `0x52` a `0x54` | 9585 | Venceu os donos dos Regis | Não |
+| `0x55`, `0x56` e `0x58` | 9585 | Trocou pelos Regis | Não |
+| `0x59` | 9574, Silver | A despedida já aconteceu | Não |
+| `0x5A` a `0x5D` | 9576, Kyogre | Oak, Sr. Pokémon, porto e batalha vencida | Não |
+| `0x900` a `0x910` | 9577, caderno | Pistas já ouvidas | Não |
+| `0x911` | 9576, Kyogre | Recebeu o KYOGRE | Não |
+| `0xB00` | 9585 | JIRACHI: já dormiu hoje. Apagada todo dia | Não |
+| `0xB10` a `0xB22` | 9586, veteranos | Já lutou hoje, uma por treinador. Apagadas todo dia | Não |
+
+**Não usar:** `0x57` esconde um personagem na Rota 44, `0x5E` esconde um em Olivine e `0x61` é usada pelo código. As marcas
+`0x900` a `0x911` ficam no fim da faixa dos treinadores (`0x550` mais o número); o último treinador do jogo usa `0x831`.
+
+O remix não cria variáveis. Estas são do jogo:
+
+| Variável ou marca | Ajuste | O que o remix faz |
+|---|---|---|
+| `VAR_SCENE_EMBEDDED_TOWER` | 9576 e 9577 | Só lê: etapa da Torre Enterrada |
+| `VAR_UNK_4131` | 9574 e 9585 | Só lê: já venceu o Red |
+| `VAR_UNK_4097` | 9587 | Só lê: cena da Rota 34 |
+| `FLAG_GAME_CLEAR`, `FLAG_UNK_0BC`, `FLAG_GOT_RED_SCALE` e `FLAG_EXCHANGED_RED_SCALE` | 9574, 9576, 9585 e 9586 | Só lê: Liga vencida, fala do Oak e Escama Vermelha |
+| `VAR_UNK_404C` | 9585 | Grava ao entregar o ARCEUS, como o presente original |
+| `VAR_UNK_4043` | 9585 | Grava ao entregar a Pedra Enigma, como o presente original |
+| `VAR_TEMP_x4005` | 9587 | Zera a cena do guarda da Liga; é temporária, vale só no mapa |
+
 ## Encontros selvagens otimizados
 
 Pedido em 27/12/2026: **opção**, desligada no início, que antecipa os Pokémon de Johto que
