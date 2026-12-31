@@ -43,6 +43,7 @@ NOVAS = [
     ('kRxEvents', 'EVENT POKEMON', 'event_mons', SN, 'Pokémon de evento', 'Depois da Liga, missões por Johto e Kanto dão Pokémon de distribuição. O entregador de verde das lojas dá as pistas.'),
     ('kRxVets', 'VETERANS', 'veterans', SN, 'Veteranos', 'Depois da Liga, 19 treinadores fortes esperam na Rota 28, no Monte Prata e na Caverna Cerulean. Fale com eles: uma luta por dia com cada um.'),
     ('kRxWild', 'STRONG WILD (ILLEGAL)', 'strong_wild', SN, 'Selvagens fortes (ILEGAL)', 'Selvagens do 60 ao 70 no Monte Prata e na Caverna Cerulean. ATENÇÃO: quem você capturar com isto ligado fica ILEGAL no PKHeX.'),
+    ('kRxBoth', 'BOTH VERSIONS (ILLEGAL)', 'both_versions', SN, 'Duas versões (ILEGAL)', 'Selvagens das duas versões. Quem for capturado com isto ligado fica ilegal no PKHeX, e desligar depois não conserta. Só batalhar não tem problema. Vale também com Johto mais cedo em “Só legais”.'),
     ('kRxDexItems', 'DEX ITEMS', 'dex_items', SN, 'Itens na Pokédex', 'A página de uma espécie capturada diz que itens os selvagens trazem.'),
     ('kRxDexBonus', 'DEX BONUS', 'dex_bonus', SN, 'Bônus da Pokédex', 'Com a Pokédex Nacional completa: mais Ovos na Creche e o triplo da chance de shiny.'),
     ('kRxStar', 'SHINY STAR', 'shiny_icon', SN, 'Estrela nos shiny', 'O ícone de um shiny ganha uma estrela na equipe, no PC e na batalha.'),
@@ -144,7 +145,7 @@ GRUPOS = {
         ('Equipe', ['kRxHeal', 'kRxRelearn', 'kRxRename', 'kRxSwap', 'kRxRelease', 'kRxHpType', 'kRxStar']),
         ('Batalha', ['kRxBall', 'kRxPick', 'kRxField', 'kRxCatch', 'kRxPickup', 'kRxLeaders']),
         ('Bolsa', ['kRxReg', 'kRxSort', 'kRxMany', 'kRxRepel']),
-        ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry', 'kRxEvents', 'kRxVets', 'kRxWild', 'kRxKurt', 'kRxSafari', 'kRxSilver', 'kRxCup']),
+        ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry', 'kRxEvents', 'kRxVets', 'kRxWild', 'kRxKurt', 'kRxSafari', 'kRxSilver', 'kRxCup', 'kRxBoth']),
         ('Ovos e Dex', ['kRxEgg', 'kRxDaycare', 'kRxDexItems', 'kRxDexBonus']),
         ('Cartão', ['kRxCardMon', 'kRxCardTeam', 'kRxCardL1', 'kRxCardL2', 'kRxCardStars', 'kRxCardPhoto'])],
 }

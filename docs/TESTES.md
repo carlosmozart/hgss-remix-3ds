@@ -224,6 +224,17 @@ tem de agir como no original.
 - [ ] Torneio, desligada: o homem fala das revanches por telefone, como no original. Um Líder com revanche marcada continua
       lá e luta normalmente, com a opção ligada ou não.
 
+- [ ] **Selvagens das duas versões (ILEGAL)**, ligada (no menu, grupo Mundo, “Duas versões (ILEGAL)”). **Use uma cópia do save: quem for capturado fica
+      ilegal.** O aviso aparece inteiro no menu. Na Rota 36 ou 37, saia e entre algumas vezes: Growlithe e Vulpix aparecem,
+      os dois. Os selvagens visíveis e a batalha mostram a mesma espécie.
+- [ ] Duas versões, ligada, outros lugares: Mantine no surfe da Rota 41; Spinarak e Caterpie na Cabeçada; na Rota 3 ou na
+      Rota 9 em dia de enxame, a espécie do rádio é a do mato, também depois de reiniciar.
+- [ ] Duas versões, ligada, telas: a Pokédex mostra as Rotas 36 e 37 na área do Growlithe, e o localizador lista as duas
+      espécies. Veja se o Pokégear demora mais para abrir na primeira vez.
+- [ ] Duas versões, com as outras opções: com Johto mais cedo, os encontros dele continuam; com Selvagens fortes, Donphan
+      no Monte Prata vem do 60 ao 70.
+- [ ] Duas versões, desligada: só os exclusivos da SoulSilver, e a Pokédex e o localizador voltam ao original.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma

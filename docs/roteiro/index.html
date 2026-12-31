@@ -132,9 +132,10 @@ const DECISOES=[
 ['Logo e ícone','De onde vieram os dois desenhos do Lugia, e qual será a logo final.'],
 ['Fork antigo','Apagar ou manter.']];
 const DIARIO=[
+['31/12/2026','Ramo ideias: Selvagens das duas versões (ILEGAL) aprovada e programada, como opção desligada. Capturas ficam ilegais no PKHeX. Sem compilar.'],
 ['31/12/2026','Ramo ideias: Torneio dos Líderes programado, como opção desligada. No Dojo, com 4 ou 8 batalhas e Blue na final. Sem compilar.'],
 ['31/12/2026','Ramo ideias: despedida do Silver programada, como opção desligada. Última luta em New Bark, depois do Red. Sem compilar.'],
-['31/12/2026','Levantamento dos selvagens que diferem entre as duas versões, com espécies, lugares e chances (versoes.html). Falta a sua aprovação; nada programado.'],
+['31/12/2026','Levantamento dos selvagens que diferem entre as duas versões, com espécies, lugares e chances (versoes.html). Aprovado no mesmo dia.'],
 ['31/12/2026','Ramo ideias: Safári sem espera programado, como opção desligada. As capturas ficam legais no PKHeX. Sem compilar.'],
 ['31/12/2026','Ramo ideias: Bolas do Kurt na hora programada, como opção desligada. Sem compilar.'],
 ['31/12/2026','Código ainda não compilado relido de novo (interface, cartão, veteranos e lista de Bolas): nenhum erro novo. O logo do HeartGold Remix passou a se chamar heartgold_logo.jpeg.'],
@@ -252,7 +253,7 @@ function mostra(){
 function vai(i,foco){sel=i;$('busca').value='';mostra();history.replaceState(null,'','#fase-'+i);if(foco)document.querySelector(`.stop[data-i="${i}"]`).focus({preventScroll:true});if($('fase').getBoundingClientRect().top>innerHeight*.75)$('fase').scrollIntoView()}
 const todas=FASES.flatMap(f=>f.t);
 $('nums').innerHTML=`<div><b>${q(todas,'f')}/${todas.length}</b><span>tarefas feitas</span></div><div><b>${TEXTOS[1]-TEXTOS[0]}</b><span>textos por traduzir</span></div>`;
-$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/6KsHjLp1LePk3KNxwsc6eZ" style="color:inherit">Ver ginásios e rotas</a> <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a> <a href="cartao.html" style="color:inherit">Ver ideias do cartão</a> <a href="caminho_red.html" style="color:inherit">Ver o caminho até Red</a> <a href="https://claude.ai/artifact/QkBYmYE9WgG2ahQLunbdit" style="color:inherit">Ver as seis ideias aprovadas</a> <a href="https://claude.ai/artifact/U51GY6bCabfy8rQ4jpkUmd" style="color:inherit">Ver as duas missões aprovadas</a>');$('data').textContent=DATA;
+$('agora').textContent=AGORA;$('depois').textContent=DEPOIS;$('voce').textContent=VOCE;$('voce').insertAdjacentHTML('beforeend',' <a href="https://claude.ai/artifact/6KsHjLp1LePk3KNxwsc6eZ" style="color:inherit">Ver ginásios e rotas</a> <a href="https://claude.ai/artifact/EzPvSnwqiqfPBKnHJ6cQBc" style="color:inherit">Ver as equipes</a> <a href="https://claude.ai/artifact/HZLp4ers4iaxr1zEwHvdoY" style="color:inherit">Ver as 16 novas</a> <a href="https://claude.ai/artifact/NGh5cpm3dYWD3GnEKYeKst" style="color:inherit">Ver encontros e pedras</a> <a href="versoes.html" style="color:inherit">Ver os selvagens das duas versões</a> <a href="cartao.html" style="color:inherit">Ver ideias do cartão</a> <a href="caminho_red.html" style="color:inherit">Ver o caminho até Red</a> <a href="https://claude.ai/artifact/QkBYmYE9WgG2ahQLunbdit" style="color:inherit">Ver as seis ideias aprovadas</a> <a href="https://claude.ai/artifact/U51GY6bCabfy8rQ4jpkUmd" style="color:inherit">Ver as duas missões aprovadas</a>');$('data').textContent=DATA;
 $('dec').innerHTML=DECISOES.map(d=>`<li><b>${E(d[0])}</b>${E(d[1])}</li>`).join('');
 $('dia').innerHTML=DIARIO.map(d=>`<li><b>${E(d[0])}</b><span>${E(d[1])}</span></li>`).join('');
 $('stops').addEventListener('click',e=>{const g=e.target.closest('.stop');if(g)vai(+g.dataset.i,1)});

@@ -163,11 +163,20 @@ da missão e da despedida do Silver estão em [roteiro/missoes.html](roteiro/mis
   Kyogre na equipe. Ele entrou por último, no lugar do Lanturn. O Kyogre entregue continua sendo o do encontro, nível 50.
 - **Silver:** equipe do 82 ao 85. As revanches da semana continuam depois da despedida.
 
-## Selvagens das duas versões: espera a resposta do autor
+## Selvagens das duas versões
 
-Opção `both_versions`, pedida em 31/12/2026, desligada no início. **Nada programado.** A lista de espécies, lugares e chances
-está em [roteiro/versoes.html](roteiro/versoes.html). **Quem for capturado com ela ligada fica ilegal no PKHeX.**
+Opção `both_versions`, pedida e aprovada em 31/12/2026, desligada no início. Ajuste `9582`, ainda não compilado. A lista de
+espécies, lugares e chances está em [roteiro/versoes.html](roteiro/versoes.html). **Quem for capturado com ela ligada fica
+ilegal no PKHeX, e desligar depois não conserta. Só batalhar não tem problema.**
 
+- **Nome no menu:** “Duas versões (ILEGAL)”. O nome completo tem 160 pixels e a coluna só aceita 125; ele abre a explicação.
+- **Encontros comuns:** cada vaga com um exclusivo da outra versão vale metade do tempo para cada uma. O sorteio acontece
+  ao entrar na área e vale até sair. O nível é o da vaga da sua versão.
+- **Enxames:** metade dos dias, com a espécie certa no rádio. Só mudam os da Rota 3 (Baltoy ou Gulpin) e da Rota 9 (Sableye
+  ou Mawile). As tabelas têm outros, como o da Rota 42, mas o jogo nunca sorteia enxame nesses lugares.
+- **Cabeçada:** metade, com os cinco pares fixos.
+- **Pokédex e localizador:** mostram as duas espécies. No localizador, a chance já vem dividida.
+- **Marca de versão:** o Pokémon continua marcado com a versão do jogo, por decisão do autor.
 - A ROM da SoulSilver traz a tabela da HeartGold (`a/0/3/7`; a dela é `a/1/3/6`), com o mesmo formato. Dá para ler de lá.
   53 dos 142 lugares diferem: na grama, no surfe da Rota 41 e nos enxames. Pesca, Rock Smash e Safári são iguais.
 - A tabela da Cabeçada (`a/2/5/2`) vem só na versão da SoulSilver. As trocas são cinco pares fixos, como Ledyba e Spinarak.
@@ -175,7 +184,7 @@ está em [roteiro/versoes.html](roteiro/versoes.html). **Quem for capturado com 
   As exceções são de outros lugares: Sandshrew e Sandslash (Ekans e Arbok na HeartGold) no Safári, e as famílias de Caterpie
   e de Weedle no Concurso de Captura de Insetos.
 - Junto com Johto mais cedo (`9580`), a troca dele vale por cima. Selvagens fortes (`9581`) muda o nível no fim. Com Johto
-  mais cedo em “Só legais”, esta opção continua ilegal, e o menu precisa dizer isso.
+  mais cedo em “Só legais”, esta opção continua ilegal, e o menu diz isso.
 
 ## Sem decisão
 
@@ -352,6 +361,7 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Pokémon de evento | `event_mons` | Desligado | Missões depois da Liga; o entregador das lojas dá as pistas |
 | Veteranos | `veterans` | Desligado | 19 treinadores na Rota 28, no Monte Prata e na Caverna Cerulean, depois da Liga; uma luta por dia com cada um. Sem efeito no PKHeX. Lista em [VETERANOS.md](VETERANOS.md); ajuste `9586` |
 | **Selvagens fortes (ILEGAL)** | `strong_wild` | Desligado | Selvagens de 60 a 70 no Monte Prata e na Caverna Cerulean. **Quem for capturado com a opção ligada fica ilegal no PKHeX**, porque o nível não existe ali no jogo original; desligar depois não conserta. Só batalhar não tem problema. Ajuste `9581` |
+| **Selvagens das duas versões (ILEGAL)** | `both_versions` | Desligado | Os exclusivos da outra versão também aparecem, com metade da chance: na grama, no surfe da Rota 41, na Cabeçada e em metade dos dias de enxame. Os da sua versão continuam. **Quem for capturado com a opção ligada fica ilegal no PKHeX**, porque não existe ali na sua versão; desligar depois não conserta. Só batalhar não tem problema. Ajuste `9582`, ainda não testado |
 | Itens na Pokédex | `dex_items` | Desligado | Aviso ao abrir DETALHES de uma espécie capturada |
 | Bônus da Pokédex | `dex_bonus` | Desligado | Com a Nacional completa: Ovos como no Oval Charm e o triplo da chance de shiny |
 | Estrela nos shiny | `shiny_icon` | Desligado | Equipe, PC e batalha |

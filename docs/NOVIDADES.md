@@ -24,6 +24,9 @@ Antes de lançar: tirar os ◻ do que passou nos testes e apagar o que não pass
   na última revanche.
 - ◻ **Selvagens fortes (ILEGAL):** opção nova, desligada, com selvagens de 60 a 70 no Monte Prata e na Caverna Cerulean.
   **Quem for capturado com ela ligada fica ilegal no PKHeX.**
+- ◻ **Selvagens das duas versões (ILEGAL):** opção nova, desligada, que traz os exclusivos da outra versão com metade da
+  chance. **Quem for capturado com ela ligada fica ilegal no PKHeX, e desligar depois não conserta.** Só batalhar não tem
+  problema.
 
 ### Tradução
 
@@ -60,7 +63,7 @@ Antes de lançar: tirar os ◻ do que passou nos testes e apagar o que não pass
 - A montagem gera também um pacote para o 3DS comum. **Ele nunca rodou num console de verdade** e não vem no instalador.
 - Uma auditoria recusa ROM, save e dados do jogo antes de cada publicação.
 
-Só uma novidade desta versão cria Pokémon ilegais no PKHeX: a opção **Selvagens fortes (ILEGAL)**, que vem desligada. Os de evento são cópias fiéis das distribuições oficiais.
+Só duas novidades desta versão criam Pokémon ilegais no PKHeX: as opções **Selvagens fortes (ILEGAL)** e **Selvagens das duas versões (ILEGAL)**, que vêm desligadas. Os de evento são cópias fiéis das distribuições oficiais.
 As opções antigas que ele pode acusar estão no [guia](GUIA.md#os-pokémon-continuam-legais).
 
 ## 0.0.2, 29 de dezembro de 2026

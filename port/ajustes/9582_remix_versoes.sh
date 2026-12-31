@@ -1,0 +1,2 @@
+# HGSS Remix 9582: selvagens das duas versoes, opcao both_versions. Capturas ficam ILEGAIS no PKHeX.
+step remix-9582 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9582_remix_versoes.py' && for f in 'src/map_events.c map_events.o none' 'src/field/field_control.c field__field_control.o 1' 'src/field/headbutt.c field__headbutt.o 1' 'src/application/pokedex/ov18_021E5C40.c application__pokedex__ov18_021E5C40.o 18'; do bash rebuild_game_object.sh \$f || exit 1; done"

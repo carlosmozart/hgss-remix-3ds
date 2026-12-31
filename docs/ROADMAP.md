@@ -635,8 +635,8 @@ no console e uma linha no changelog.
   - [x] Safári sem espera (`safari_now`, ajuste 9593), legal no PKHeX;
   - [x] Bolas do Kurt na hora (`kurt_now`, ajuste 9591);
   - [x] Despedida do Silver, em New Bark (`silver_farewell`, ajuste 9574).
-- [ ] **Selvagens das duas versões (ILEGAL)**, `both_versions`: levantamento pronto; falta o autor aprovar a lista em
-      [roteiro/versoes.html](roteiro/versoes.html). Nada programado.
+- [x] **Selvagens das duas versões (ILEGAL)**, `both_versions`, ajuste 9582 (31/12/2026): aprovada pelo autor com metade da
+      chance, enxames e Cabeçada. **Ilegal no PKHeX**, com aviso no menu, no guia e nas novidades. Falta compilar e testar.
 - [x] Lista de testes no console: [TESTES.md](TESTES.md), agora uma só, na ordem do jogo.
 - [x] Preparar a próxima compilação (30/12/2026): 33 dos 34 ajustes do remix foram aplicados em ordem numa cópia do código
       do port, duas vezes. Um erro pararia a compilação, o caminho de um arquivo no `9589`, e foi corrigido.
