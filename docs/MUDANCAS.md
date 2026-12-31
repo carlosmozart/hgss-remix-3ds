@@ -163,6 +163,20 @@ da missão e da despedida do Silver estão em [roteiro/missoes.html](roteiro/mis
   Kyogre na equipe. Ele entrou por último, no lugar do Lanturn. O Kyogre entregue continua sendo o do encontro, nível 50.
 - **Silver:** equipe do 82 ao 85. As revanches da semana continuam depois da despedida.
 
+## Selvagens das duas versões: espera a resposta do autor
+
+Opção `both_versions`, pedida em 31/12/2026, desligada no início. **Nada programado.** A lista de espécies, lugares e chances
+está em [roteiro/versoes.html](roteiro/versoes.html). **Quem for capturado com ela ligada fica ilegal no PKHeX.**
+
+- A ROM da SoulSilver traz a tabela da HeartGold (`a/0/3/7`; a dela é `a/1/3/6`), com o mesmo formato. Dá para ler de lá.
+  53 dos 142 lugares diferem: na grama, no surfe da Rota 41 e nos enxames. Pesca, Rock Smash e Safári são iguais.
+- A tabela da Cabeçada (`a/2/5/2`) vem só na versão da SoulSilver. As trocas são cinco pares fixos, como Ledyba e Spinarak.
+- PKHeX, conferido em `encounter_ss.pkl` e `encounter_hg.pkl`: os exclusivos da outra versão não existem nesses lugares.
+  As exceções são de outros lugares: Sandshrew e Sandslash (Ekans e Arbok na HeartGold) no Safári, e as famílias de Caterpie
+  e de Weedle no Concurso de Captura de Insetos.
+- Junto com Johto mais cedo (`9580`), a troca dele vale por cima. Selvagens fortes (`9581`) muda o nível no fim. Com Johto
+  mais cedo em “Só legais”, esta opção continua ilegal, e o menu precisa dizer isso.
+
 ## Sem decisão
 
 Nenhuma função do port está sem decisão. Se uma atualização do port trouxer outra, ela
