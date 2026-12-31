@@ -597,7 +597,7 @@ no console e uma linha no changelog.
 
 ## Fase 10 — HeartGold, estabilidade e desempenho
 
-- [x] Logo (`card1.jpeg`) e ícone (`heartgoldremix.jpeg`) do HeartGold Remix, entregues pelo autor em 30/12/2026.
+- [x] Logo (`heartgold_logo.jpeg`) e ícone (`heartgoldremix.jpeg`) do HeartGold Remix, entregues pelo autor em 30/12/2026.
       Ainda não são usados em nenhum lugar.
 - [ ] Preparar o remix para a HeartGold (levantado em 30/12/2026, nada feito): o `compilar.sh` e o instalador só
       aceitam a SoulSilver; `aplicar.py` só altera a pasta `pspoke`, e o port monta a HeartGold em `pspoke-hg`; Mantine,
@@ -639,6 +639,8 @@ no console e uma linha no changelog.
 - [x] Preparar a próxima compilação (30/12/2026): 33 dos 34 ajustes do remix foram aplicados em ordem numa cópia do código
       do port, duas vezes. Um erro pararia a compilação, o caminho de um arquivo no `9589`, e foi corrigido.
       O `9530` depende do SDK e não rodou, mas não mudou desde a última compilação.
+      Em 31/12/2026, nova leitura da interface, do cartão, dos veteranos (derrota e volta ao mapa) e da lista de Bolas
+      (batalha que muda de tela com ela aberta): nenhum erro novo. Continua sem compilar.
 - [ ] Jogo completo em português em uma versão; na outra, os trechos diferentes.
 - [ ] Revisão dos textos por alguém que não traduziu.
       - Em 30/12/2026, três pendências resolvidas: Senhora da Creche, Paranormal (Psychic, na pesquisa da

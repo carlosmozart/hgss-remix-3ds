@@ -4,7 +4,8 @@
 [origem]
 "soulsilverremix.jpeg" = "Logo provisório entregue pelo autor do remix; arte com o Lugia, não tirada da ROM"
 "card2.jpeg" = "Ícone entregue pelo autor do remix; arte com o Lugia, não tirada da ROM"
-"card1.jpeg" = "Logo do HeartGold Remix entregue pelo autor do remix; arte com o Ho-Oh, feita com a IA do Google (marca C2PA), não tirada da ROM"
+"heartgold_logo.jpeg" = "Logo do HeartGold Remix entregue pelo autor do remix; arte com o Ho-Oh, feita com a IA do Google (marca C2PA), não tirada da ROM"
+"card1.jpeg" = "nome antigo de heartgold_logo.jpeg, só no histórico do Git"
 "heartgoldremix.jpeg" = "Ícone do HeartGold Remix entregue pelo autor do remix; arte com o Ho-Oh, feita com a IA do Google (marca C2PA), não tirada da ROM"
 "docs/divulgacao/logo.jpg" = "soulsilverremix.jpeg reduzido"
 "docs/divulgacao/logo.webp" = "soulsilverremix.jpeg reduzido"
