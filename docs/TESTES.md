@@ -248,6 +248,18 @@ tem de agir como no original.
       no PKHeX: HeartGold, nível 50, Torre Enterrada, Bola Mergulho e Dalva como Treinadora, sem erro.
 - [ ] Kyogre, desligada: Oak, Sr. Pokémon e torre iguais ao original, e ninguém a mais no cais.
 
+- [ ] **Caderno de missões** (grupo Mundo; precisa de “Pokémon de evento” ou “Missão do Kyogre” ligada). SELECT no mapa abre
+      a página. Num save sem pistas, ela diz que ainda não há nada anotado.
+- [ ] Caderno: fale com o entregador de verde. O lugar da pista aparece na lista, com o texto embaixo. Fale outra vez: entra
+      mais uma, e nenhuma que você não ouviu.
+- [ ] Caderno: fale direto com uma pessoa da missão, sem passar pelo entregador. A pista dela também entra.
+- [ ] Caderno: faça uma missão. Ela vai para o fim da lista, com “Feita”.
+- [ ] Caderno, botões e toque: cima e baixo escolhem; L e R mudam de página com mais de cinco pistas; tocar numa linha escolhe;
+      B, SELECT ou o X fecham, e a página não abre de novo sozinha. O personagem não anda com ela aberta.
+- [ ] Caderno, com SELECT + START e L + R + SELECT: os atalhos do port continuam iguais.
+- [ ] Caderno: salve, feche o jogo e abra. As pistas continuam lá.
+- [ ] Caderno, desligada: SELECT no mapa não faz nada, como no original.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma

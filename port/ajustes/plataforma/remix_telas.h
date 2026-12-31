@@ -4,6 +4,7 @@
 extern "C" {
 extern volatile int P3DS_RemixEfeito[16], P3DS_RemixMenu[8], P3DS_RemixLista[8], P3DS_RemixRepel; extern int P3DS_RemixCartao, P3DS_RemixFoto;
 extern char P3DS_RemixBolaNome[32], P3DS_RemixListaNome[4][32]; extern volatile int P3DS_RemixBolas[56]; extern char P3DS_RemixBolasNome[24][32];
+extern volatile int P3DS_RemixCaderno[24]; extern char P3DS_RemixCadernoNome[18][32], P3DS_RemixCadernoPista[18][200];
 }
 
 /* --- Cartao do menu inicial: o fundo que anda (BG1 do motor B, texto de 256x256) segue nas laterais da tela larga --- */
@@ -106,13 +107,13 @@ static void drawMenuBatalha(u32 *img) {
     hintSharpEnd(nitido); }
 
 /* --- itens registrados: lista na tela de toque, aberta pelo Y. A mesma tela serve para escolher a Bola na batalha (bolas; gancho 9572) --- */
-static struct { bool aberta, toque; int sel; u32 *img; SBtxList *tx; int des;  bool solta, bolas; } rtL;
+static struct { bool aberta, toque; int sel; u32 *img; SBtxList *tx; int des;  bool solta, bolas, caderno; } rtL;
 static bool rtListaAberta() { return rtL.aberta; }
 static const char *const kRtAtalho[4] = { "Y", "", "R + Y", "L + Y" };
 static int rtLinha(int n) { for (int i = 0; i < 4; i++) if (P3DS_RemixLista[2 + i] && !n--) return i; return -1; }
 static int rtTotal() { int n = 0; for (int i = 0; i < 4; i++) n += P3DS_RemixLista[2 + i] != 0; return n; }
-static void rtFecha(int resp) { if (!rtL.aberta) return; rtL.aberta = false; if (rtL.bolas) { P3DS_RemixBolas[1] = resp; P3DS_RemixBolas[0] = 0; } else { P3DS_RemixLista[1] = resp; P3DS_RemixLista[0] = 0; } cy.release = true; P3DS_CatchMask = 1;
-    free(rtL.img); rtL.img = nullptr; P3DS_GpuInvalidateBot(); P3DS_TxOn = 0; txShownL = nullptr; BLINV; PSPNativeMemLog("[REMIX] lista de %s: %d", rtL.bolas ? "Bolas" : "itens registrados", resp); }
+static void rtFecha(int resp) { if (!rtL.aberta) return; rtL.aberta = false; if (rtL.caderno) P3DS_RemixCaderno[0] = 0; else if (rtL.bolas) { P3DS_RemixBolas[1] = resp; P3DS_RemixBolas[0] = 0; } else { P3DS_RemixLista[1] = resp; P3DS_RemixLista[0] = 0; } cy.release = true; P3DS_CatchMask = 1;
+    free(rtL.img); rtL.img = nullptr; P3DS_GpuInvalidateBot(); P3DS_TxOn = 0; txShownL = nullptr; BLINV; PSPNativeMemLog("[REMIX] lista de %s: %d", rtL.caderno ? "pistas" : rtL.bolas ? "Bolas" : "itens registrados", resp); }
 /* Bolas: paginas de duas colunas com seis linhas */
 enum { RT_BPAG = 12, RT_BY = 26, RT_BH = 24 };
 static int rtBolasN() { const int n = P3DS_RemixBolas[2]; return n < 0 ? 0 : n > 24 ? 24 : n; }
@@ -135,16 +136,40 @@ static void rtBolasTeclas(u32 kd, bool toque) { const int n = rtBolasN(); int s 
         if (touchToDS(tp.px, tp.py, &x, &y)) { if (cc::hit(0, x, y) == -2) { rtFecha(0); return; }
             const int k = (y - RT_BY) / RT_BH * 2 + (x >= 128), i = s / RT_BPAG * RT_BPAG + k; if (y >= RT_BY && k < RT_BPAG && i < n) { rtFecha(P3DS_RemixBolas[8 + i]); return; } } }
     rtL.toque = toque; }
+/* Caderno de missoes (9577): cinco linhas por pagina e, embaixo, a pista da linha escolhida */
+enum { RT_CPAG = 5, RT_CY = 26, RT_CH = 17 };
+static int rtCadN() { const int n = P3DS_RemixCaderno[1]; return n < 0 ? 0 : n > 18 ? 18 : n; }
+static void rtCadParagrafo(const SUiText &T, u32 *b, int x, int y, int larg, int linhas, const char *t) {
+    char l[64]; while (*t && linhas--) { int n = 0, corte = 0;
+        while (t[n] && n < 63) { l[n] = t[n]; l[n + 1] = 0; if (suiSWidth(T, l) > larg) break; n++; if (!t[n] || t[n] == ' ') corte = n; }
+        if (!corte) corte = n ? n : 1; memcpy(l, t, corte); l[corte] = 0; suiSDraw(T, b, x, y, l, cc::kTx, cc::kSh); y += 13; t += corte; while (*t == ' ') t++; } }
+static void rtCadDes(u32 *b, const SUiText &T) {
+    const int n = rtCadN(), pag = rtL.sel / RT_CPAG, pags = (n + RT_CPAG - 1) / RT_CPAG; char t[16]; snprintf(t, sizeof t, "%d/%d", pag + 1, pags);
+    cc::frameT(b, T, "CADERNO", pags > 1 ? t : "", SUI_RGB(92, 99, 120), 0, nullptr, 0);
+    if (!n) { cc::card(b, 4, 60, 252, 100); rtCadParagrafo(T, b, 12, 67, 232, 2, "As pistas que voc\352 ouvir sobre as miss\365es ficam anotadas aqui."); cc::centre(T, b, 0, 256, 173, "B fecha", cc::kDim, cc::kSh); return; }
+    for (int i = pag * RT_CPAG; i < n && i < (pag + 1) * RT_CPAG; i++) { const int y = RT_CY + i % RT_CPAG * RT_CH; const bool on = i == rtL.sel;
+        if (on) cc::card(b, 4, y, 252, y + 16, SUI_RGB(255, 236, 140), SUI_RGB(238, 176, 52)); else cc::card(b, 4, y, 252, y + 16);
+        const u32 som = on ? SUI_RGB(255, 244, 190) : cc::kSh; suiSDraw(T, b, 12, y + 1, P3DS_RemixCadernoNome[i], on ? SUI_RGB(70, 40, 6) : cc::kTx, som);
+        if (P3DS_RemixCaderno[2 + i]) suiSDraw(T, b, 244 - suiSWidth(T, "Feita"), y + 1, "Feita", on ? SUI_RGB(120, 76, 14) : cc::kDim, som); }
+    cc::card(b, 4, 114, 252, 171); rtCadParagrafo(T, b, 12, 117, 232, 4, P3DS_RemixCadernoPista[rtL.sel]);
+    cc::centre(T, b, 0, 256, 173, pags > 1 ? "L e R mudam   B fecha" : "B fecha", cc::kDim, cc::kSh); }
+static void rtCadTeclas(u32 kd, bool toque) { const int n = rtCadN(); int s = rtL.sel; const int pag = s / RT_CPAG;
+    if (n > 0) { if (kd & (KEY_DUP | KEY_CPAD_UP)) s = (s + n - 1) % n; else if (kd & (KEY_DDOWN | KEY_CPAD_DOWN)) s = (s + 1) % n;
+        else if (kd & (KEY_R | KEY_DRIGHT | KEY_CPAD_RIGHT)) s = (pag + 1) * RT_CPAG < n ? (pag + 1) * RT_CPAG : 0; else if (kd & (KEY_L | KEY_DLEFT | KEY_CPAD_LEFT)) s = pag ? (pag - 1) * RT_CPAG : (n - 1) / RT_CPAG * RT_CPAG; }
+    if (toque && !rtL.toque) { touchPosition tp; hidTouchRead(&tp); int x, y;
+        if (touchToDS(tp.px, tp.py, &x, &y)) { if (cc::hit(0, x, y) == -2) { rtFecha(0); return; }
+            const int k = (y - RT_CY) / RT_CH, i = pag * RT_CPAG + k; if (y >= RT_CY && k < RT_CPAG && i < n) s = i; } }
+    rtL.sel = s; rtL.toque = toque; }
 static const u32 *rtQuadro(bool txOk) {
-    if (!rtL.aberta) { const bool bolas = P3DS_RemixBolas[0] == 1; if (!bolas && P3DS_RemixLista[0] != 1) return nullptr;
-        if (cy.open || (bolas && cy.release) || !(rtL.img = (u32 *)malloc(256 * 192 * 4))) { P3DS_RemixLista[0] = 0; P3DS_RemixBolas[0] = 0; return nullptr; }
-        rtL.aberta = true; rtL.sel = 0; rtL.des = -1; rtL.toque = true; rtL.solta = false; rtL.bolas = bolas; P3DS_CatchMask = 1;
+    if (!rtL.aberta) { const bool bolas = P3DS_RemixBolas[0] == 1, caderno = !bolas && P3DS_RemixCaderno[0] == 1; if (!bolas && !caderno && P3DS_RemixLista[0] != 1) return nullptr;
+        if (cy.open || (bolas && cy.release) || !(rtL.img = (u32 *)malloc(256 * 192 * 4))) { P3DS_RemixLista[0] = 0; P3DS_RemixBolas[0] = 0; P3DS_RemixCaderno[0] = 0; return nullptr; }
+        rtL.aberta = true; rtL.sel = 0; rtL.des = -1; rtL.toque = true; rtL.solta = false; rtL.bolas = bolas; rtL.caderno = caderno; P3DS_CatchMask = 1;
         if (bolas) for (int i = 0; i < rtBolasN(); i++) if (P3DS_RemixBolas[8 + i] == P3DS_RemixMenu[1]) rtL.sel = i; }
     if ((rtL.bolas ? !P3DS_InBattle || P3DS_RemixMenu[0] <= 0 : !P3DS_InField) || P3DS_MenuOpen || P3DS_ConsoleOnBottom()) { rtFecha(0); return nullptr; }
     const int marca = rtL.sel * 2 + txOk;
     if (marca != rtL.des) { rtL.des = marca; if (!rtL.tx) rtL.tx = (SBtxList *)calloc(1, sizeof(SBtxList));
         const bool rec = txOk && rtL.tx; if (rec) btxBegin(*gBtx, rtL.img); const SUiText &T = rec ? kSuiText : kRtJogo; u32 *b = rtL.img;
-        if (rtL.bolas) rtBolasDes(b, T); else {
+        if (rtL.caderno) rtCadDes(b, T); else if (rtL.bolas) rtBolasDes(b, T); else {
         cc::frameT(b, T, "ITENS REGISTRADOS", "", 0, 0, nullptr, 0);
         for (int i = 0, n = rtTotal(); i < n; i++) { const int k = rtLinha(i), y = 28 + i * 34; const bool on = i == rtL.sel;
             if (on) cc::card(b, 6, y, 250, y + 30, SUI_RGB(255, 236, 140), SUI_RGB(238, 176, 52)); else cc::card(b, 6, y, 250, y + 30);
@@ -155,8 +180,9 @@ static const u32 *rtQuadro(bool txOk) {
     if (txOk && rtL.tx) btxShow(rtL.tx); else P3DS_TxOn = 0;
     P3DS_OvN = 0; return rtL.img; }
 static void rtTeclas(u32 kd, u32 kh) { const int n = rtTotal(); const bool toque = kh & KEY_TOUCH;
-    if (!rtL.solta) { rtL.solta = !(kh & (KEY_A | KEY_B | KEY_Y | KEY_START | KEY_TOUCH)); return; } /* o Y que abriu a lista ainda esta apertado neste quadro */
-    if (kd & (KEY_B | KEY_Y | KEY_START)) { rtFecha(0); return; }
+    if (!rtL.solta) { rtL.solta = !(kh & (KEY_A | KEY_B | KEY_Y | KEY_START | KEY_SELECT | KEY_TOUCH)); return; } /* o Y que abriu a lista ainda esta apertado neste quadro */
+    if (kd & (KEY_B | KEY_Y | KEY_START | KEY_SELECT)) { rtFecha(0); return; }
+    if (rtL.caderno) { rtCadTeclas(kd, toque); return; }
     if (rtL.bolas) { rtBolasTeclas(kd, toque); return; }
     if (kd & KEY_A) { rtFecha(rtLinha(rtL.sel) + 1); return; }
     if (kd & (KEY_DUP | KEY_CPAD_UP)) rtL.sel = (rtL.sel + n - 1) % n; if (kd & (KEY_DDOWN | KEY_CPAD_DOWN)) rtL.sel = (rtL.sel + 1) % n;
