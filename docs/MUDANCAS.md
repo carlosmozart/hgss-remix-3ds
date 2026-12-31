@@ -214,7 +214,7 @@ vitaminas e Destiny Knot. Centro, loja e menu foram vistos no Azahar
 | Vitaminas sem limite de 100 | Vão até o máximo do atributo; hoje param em 100 (`use_item_on_mon.c`) | Sword e Shield | pequeno | Opção |
 | Bola Presenteada a cada 10 | Hoje é só uma por compra (`shop_menu.c`) | Sun e Moon em diante | pequeno | Ligada |
 | Centro Pokémon rápido | Atendimento com menos falas | Scarlet e Violet | pequeno | Ligada |
-| Mover vários no PC | Seleciona um grupo e move de uma vez | Black e White em diante | grande | Fora |
+| Mover vários no PC | Seleciona um grupo e move de uma vez | Black e White em diante | grande | Reconsiderada: ver [Suas ideias](#suas-ideias) |
 | Buscar no PC | Procura por espécie, tipo ou marca | X e Y em diante | grande | Fora |
 | Evoluir quando quiser | Quem já pode evoluir evolui pelo menu | Legends: Arceus | médio | Fora |
 | Trocar a Habilidade | Entre as duas da espécie, como a Ability Capsule | X e Y | médio | Fora |
@@ -400,6 +400,15 @@ insígnias. As insígnias e os preços propostos estão em [ENCONTROS.md](ENCONT
 
 ## Suas ideias
 
+Anotadas em 31/12/2026, a pedido do autor. **Nenhuma foi programada.** Ficam para depois dos testes do ramo `sem-teste`
+e das funções já aprovadas, e entram como opção desligada no início. Pela leitura, nenhuma deve afetar o PKHeX; confirmar
+ao programar.
+
 | Mudança | O que faz | Situação |
 |---|---|---|
-| | | |
+| Acelerar o jogo com ZL/ZR | Batalhas e caminhadas mais rápidas. ZL já pode ligar a corrida (`zl_run`): resolver o conflito | Anotada. Esforço grande; fazer no PC com emulador e medir no New 3DS |
+| Voltorb Flip sem perder o nível | Perder uma rodada não derruba o nível do jogo; ele só sobe ou fica igual (`voltorb_flip_game.c`) | Anotada. Esforço pequeno |
+| Árvores boas de Headbutt | Marca as árvores com os Pokémon raros, que mudam conforme o Nº ID (`headbutt_tree.c`) | Anotada. Esforço médio |
+| Agenda da semana | Página na tela de baixo com o que acontece no dia, como Lapras na Union Cave, Concurso de Insetos e irmãos da semana. Só consulta, sem prêmios: não é a volta das tarefas diárias | Anotada. Esforço médio |
+| Pesca menos frustrante | Mais chance de fisgar e mais tempo para apertar o botão, com os mesmos Pokémon e níveis (`encounter_check.c`, `fishing.c`) | Anotada. Esforço pequeno |
+| Mover vários no PC | Seleciona um grupo e move de uma vez | Estava fora; reconsiderada em 31/12/2026. Esforço grande, por último |
