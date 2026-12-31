@@ -18,6 +18,19 @@ FALAS = {
                    'Agora, só quero batalhar de novo. Deve ser isso que chamam de amizade.|Tch! Não conte a ninguém!',
         'ADEUS': 'Vou dar um oi ao Professor Elm. Pela porta, desta vez.|Continue forte, %s. Quem vai vencer você sou eu!',
     },
+    '9575_remix_torneio': {
+        'OLA': 'Olá! Os Líderes estão aqui para um torneio, e você já tem as 16 Insígnias.|'
+               'São batalhas seguidas, sem curar a equipe entre elas. Qual torneio você quer?',
+        'QUATRO': '4 batalhas',
+        'OITO': '8 batalhas',
+        'SAIR': 'Agora não',
+        'NAO': 'Tudo bem. Prepare a equipe e volte quando quiser!',
+        'COMECA': 'Que comece o torneio!|',
+        'VENCEU': 'Você venceu!|',
+        'SEGUE': '|Quer continuar?',
+        'PAROU': 'O torneio acaba aqui. Volte quando quiser recomeçar!',
+        'CAMPEAO': 'Você venceu o Torneio dos Líderes!|O Dojo nunca viu batalhas assim. Parabéns, %s!',
+    },
 }
 
 if __name__ == '__main__':
@@ -25,7 +38,7 @@ if __name__ == '__main__':
         s = '// Gerado por missoes_textos.py. Nao editar. \\r = pagina nova.\nenum {\n'
         s += ''.join(f'    T_{k},\n' for k in falas) + '};\nstatic const char *const sTexto[] = {\n'
         for k, v in falas.items():
-            q = quebra(v)
+            q = ('\\r' if v[0] == '|' else '') + quebra(v)
             assert len(q) < 480, k
             s += f'    [T_{k}] = "{q}",\n'
         Path(__file__).with_name(nome + '.inc').write_text(s + '};\n', encoding='utf-8', newline='\n')

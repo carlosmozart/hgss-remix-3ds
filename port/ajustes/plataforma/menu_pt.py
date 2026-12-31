@@ -38,6 +38,7 @@ NOVAS = [
     ('kRxKurt', 'KURT NOW', 'kurt_now', SN, 'Bolas do Kurt na hora', 'O Kurt entrega as Bolas logo depois de receber as Bolotas, sem esperar o dia seguinte.'),
     ('kRxSafari', 'SAFARI NOW', 'safari_now', SN, 'Safári sem espera', 'Os objetos que você põe nas áreas do Safári atraem os Pokémon na hora, como se já tivessem passado os 250 dias do jogo original.'),
     ('kRxSilver', 'SILVER FAREWELL', 'silver_farewell', SN, 'Despedida do Silver', 'Depois da primeira vitória sobre o Red, o seu rival espera em New Bark, ao lado do laboratório, para uma última batalha.'),
+    ('kRxCup', 'LEADER CUP', 'leader_cup', SN, 'Torneio dos Líderes', 'Com 16 Insígnias, fale com o homem do Dojo de Saffron: 4 ou 8 batalhas seguidas contra os Líderes, sem curar entre elas.'),
     ('kRxLeaders', 'DAILY LEADERS', 'daily_leaders', SN, 'Revanche diária', 'Com as 16 insígnias, os líderes aceitam a revanche em qualquer dia e hora, uma vez por dia. Ligue para eles.'),
     ('kRxEvents', 'EVENT POKEMON', 'event_mons', SN, 'Pokémon de evento', 'Depois da Liga, missões por Johto e Kanto dão Pokémon de distribuição. O entregador de verde das lojas dá as pistas.'),
     ('kRxVets', 'VETERANS', 'veterans', SN, 'Veteranos', 'Depois da Liga, 19 treinadores fortes esperam na Rota 28, no Monte Prata e na Caverna Cerulean. Fale com eles: uma luta por dia com cada um.'),
@@ -143,7 +144,7 @@ GRUPOS = {
         ('Equipe', ['kRxHeal', 'kRxRelearn', 'kRxRename', 'kRxSwap', 'kRxRelease', 'kRxHpType', 'kRxStar']),
         ('Batalha', ['kRxBall', 'kRxPick', 'kRxField', 'kRxCatch', 'kRxPickup', 'kRxLeaders']),
         ('Bolsa', ['kRxReg', 'kRxSort', 'kRxMany', 'kRxRepel']),
-        ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry', 'kRxEvents', 'kRxVets', 'kRxWild', 'kRxKurt', 'kRxSafari', 'kRxSilver']),
+        ('Mundo', ['kRxPoison', 'kRxCalls', 'kRxSpeaker', 'kRxBerry', 'kRxEvents', 'kRxVets', 'kRxWild', 'kRxKurt', 'kRxSafari', 'kRxSilver', 'kRxCup']),
         ('Ovos e Dex', ['kRxEgg', 'kRxDaycare', 'kRxDexItems', 'kRxDexBonus']),
         ('Cartão', ['kRxCardMon', 'kRxCardTeam', 'kRxCardL1', 'kRxCardL2', 'kRxCardStars', 'kRxCardPhoto'])],
 }

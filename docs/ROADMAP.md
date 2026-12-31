@@ -631,7 +631,7 @@ no console e uma linha no changelog.
       Falas e equipes do Kyogre e do Silver: [roteiro/missoes.html](roteiro/missoes.html), aprovadas em 30/12/2026:
   - [ ] Missão do Kyogre (abre o caminho para o Rayquaza sem troca);
   - [ ] Caderno de missões;
-  - [ ] Torneio dos Líderes, com 4 ou 8 lutas;
+  - [x] Torneio dos Líderes, com 4 ou 8 lutas (`leader_cup`, ajuste 9575);
   - [x] Safári sem espera (`safari_now`, ajuste 9593), legal no PKHeX;
   - [x] Bolas do Kurt na hora (`kurt_now`, ajuste 9591);
   - [x] Despedida do Silver, em New Bark (`silver_farewell`, ajuste 9574).

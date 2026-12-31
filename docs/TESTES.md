@@ -215,6 +215,15 @@ tem de agir como no original.
 - [ ] Silver, depois: salve, reabra e volte a New Bark. Ele não aparece mais, e a revanche da semana continua.
 - [ ] Silver, desligada: ninguém ao lado do laboratório.
 
+- [ ] **Torneio dos Líderes** (grupo Mundo). Precisa das 16 Insígnias. No Dojo de Saffron, fale com o homem do fundo: abre um
+      menu com “4 batalhas”, “8 batalhas” e “Agora não”. Veja se o menu cabe na tela e não cobre a fala. B sai sem lutar.
+- [ ] Torneio, 4 batalhas: antes de cada uma ele diz o número e o Líder. O PS, os PP e os estados ficam como a luta anterior
+      deixou. A última é sempre Blue. No fim, a fala de campeão, e você volta a andar.
+- [ ] Torneio, parar e perder: diga “Não” depois de uma vitória; o torneio acaba ali. Em outra tentativa, perca: você volta ao
+      Centro Pokémon.
+- [ ] Torneio, desligada: o homem fala das revanches por telefone, como no original. Um Líder com revanche marcada continua
+      lá e luta normalmente, com a opção ligada ou não.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma

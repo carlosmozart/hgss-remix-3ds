@@ -143,7 +143,7 @@ Aprovadas pelo autor em 30/12/2026. Todas entram como opção desligada no iníc
 |---|---|---|---|
 | Missão do Kyogre | Começa assim que o jogador mostra o Groudon ao Oak. É uma missão, e no fim o jogador recebe um Kyogre legítimo | Deve ficar legal; conferir antes de lançar | Falta |
 | Caderno de missões | Página na tela de baixo só com as pistas que o jogador já ouviu | Sem efeito | Falta |
-| Torneio dos Líderes | No Dojo, sem curar entre as lutas. O jogo pergunta o formato: 4 ou 8 batalhas | Sem efeito | Falta |
+| Torneio dos Líderes | No Dojo, sem curar entre as lutas. O jogo pergunta o formato: 4 ou 8 batalhas | Sem efeito | Programada: `leader_cup`, ajuste `9575` |
 | Safári sem espera | Os objetos fazem efeito completo logo depois de colocados | Legal, conferido antes de programar | Programada: `safari_now`, ajuste `9593` |
 | Bolas do Kurt na hora | Ele entrega as Bolas logo depois de receber as Bolotas | Sem efeito | Programada: `kurt_now`, ajuste `9591` |
 | Despedida do Silver | Depois do Red, última luta e cena curta em New Bark. As revanches da semana continuam | Sem efeito | Programada: `silver_farewell`, ajuste `9574` |
@@ -347,6 +347,7 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Bolas do Kurt na hora | `kurt_now` | Desligado | O Kurt entrega as Bolas na mesma conversa. Quem já estava esperando recebe na conversa seguinte. Sem efeito no PKHeX: são as mesmas Bolas. Ajuste `9591`, ainda não testado |
 | Safári sem espera | `safari_now` | Desligado | Os objetos valem como depois de 250 dias. Os dias do save não mudam: desligar volta ao ponto em que cada área estava. Com a opção ligada, o Baoba não liga para avisar de Pokémon novos, porque nada mais muda com os dias. Capturas legais no PKHeX. Ajuste `9593`, ainda não testado |
 | Despedida do Silver | `silver_farewell` | Desligado | Depois da primeira vitória sobre o Red, o rival espera em New Bark, ao lado do laboratório. Equipe do 82 ao 85, com o inicial que ele tem no save. Vencido, ele entra no laboratório pela porta e não volta; as revanches da semana continuam. Usa uma marca do save (`0x59`) que o jogo não usa. Sem efeito no PKHeX. Ajuste `9574`, ainda não testado |
+| Torneio dos Líderes | `leader_cup` | Desligado | Com as 16 Insígnias, o homem do Dojo de Saffron oferece um torneio de 4 ou 8 batalhas. Os Líderes são sorteados do mais fraco ao mais forte, e Blue é sempre a final. Valem as equipes das revanches com os níveis a mais (até 75; Blue, 82), mesmo com as equipes difíceis desligadas. Não há cura entre as lutas, mas os itens da Bolsa valem dentro delas, e dá para parar depois de cada vitória. Cada vitória paga o prêmio da revanche; não há outro prêmio nem limite por dia. Perder leva ao Centro Pokémon. Não grava nada no save. Sem efeito no PKHeX. Ajuste `9575`, ainda não testado |
 | Revanche diária | `daily_leaders` | Desligado | Ligar para o líder, com as 16 insígnias; uma vez por dia cada |
 | Pokémon de evento | `event_mons` | Desligado | Missões depois da Liga; o entregador das lojas dá as pistas |
 | Veteranos | `veterans` | Desligado | 19 treinadores na Rota 28, no Monte Prata e na Caverna Cerulean, depois da Liga; uma luta por dia com cada um. Sem efeito no PKHeX. Lista em [VETERANOS.md](VETERANOS.md); ajuste `9586` |
