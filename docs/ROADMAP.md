@@ -632,7 +632,7 @@ no console e uma linha no changelog.
   - [ ] Missão do Kyogre (abre o caminho para o Rayquaza sem troca);
   - [ ] Caderno de missões;
   - [ ] Torneio dos Líderes, com 4 ou 8 lutas;
-  - [ ] Safári sem espera;
+  - [x] Safári sem espera (`safari_now`, ajuste 9593), legal no PKHeX;
   - [x] Bolas do Kurt na hora (`kurt_now`, ajuste 9591);
   - [ ] Despedida do Silver, em New Bark.
 - [x] Lista de testes no console: [TESTES.md](TESTES.md), agora uma só, na ordem do jogo.

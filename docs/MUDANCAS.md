@@ -144,9 +144,13 @@ Aprovadas pelo autor em 30/12/2026. Todas entram como opção desligada no iníc
 | Missão do Kyogre | Começa assim que o jogador mostra o Groudon ao Oak. É uma missão, e no fim o jogador recebe um Kyogre legítimo | Deve ficar legal; conferir antes de lançar | Falta |
 | Caderno de missões | Página na tela de baixo só com as pistas que o jogador já ouviu | Sem efeito | Falta |
 | Torneio dos Líderes | No Dojo, sem curar entre as lutas. O jogo pergunta o formato: 4 ou 8 batalhas | Sem efeito | Falta |
-| Safári sem espera | Os objetos fazem efeito completo logo depois de colocados | Conferir antes de programar | Falta |
+| Safári sem espera | Os objetos fazem efeito completo logo depois de colocados | Legal, conferido antes de programar | Programada: `safari_now`, ajuste `9593` |
 | Bolas do Kurt na hora | Ele entrega as Bolas logo depois de receber as Bolotas | Sem efeito | Programada: `kurt_now`, ajuste `9591` |
 | Despedida do Silver | Depois do Red, última luta e cena curta em New Bark. As revanches da semana continuam | Sem efeito | Falta |
+
+**Safári e PKHeX, conferido em 31/12/2026.** A tabela do PKHeX para a SoulSilver e para a HeartGold já traz todas as
+espécies e níveis que os objetos atraem, na grama, no surfe e nas três varas, nas 12 áreas da ROM. Ele não guarda nem pede
+quantos dias a área tem. Quem for capturado com a opção ligada fica igual a quem esperou os 250 dias.
 
 **Kyogre, como fazer.** `ScrCmd_CheckKyogreGroudonInParty` pede na equipe um Kyogre com origem HeartGold (7) e um Groudon
 com origem SoulSilver (8). O Kyogre da missão segue o método dos Regis (`CriaRegi`, ajuste `9585`): cópia do encontro
@@ -327,6 +331,7 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Da Creche para o PC | `daycare_pc` | Desligado | Com seis na equipe |
 | Tempo das Frutas | `berry_time` | Desligado | Aviso no aparelho dos vasos |
 | Bolas do Kurt na hora | `kurt_now` | Desligado | O Kurt entrega as Bolas na mesma conversa. Quem já estava esperando recebe na conversa seguinte. Sem efeito no PKHeX: são as mesmas Bolas. Ajuste `9591`, ainda não testado |
+| Safári sem espera | `safari_now` | Desligado | Os objetos valem como depois de 250 dias. Os dias do save não mudam: desligar volta ao ponto em que cada área estava. Com a opção ligada, o Baoba não liga para avisar de Pokémon novos, porque nada mais muda com os dias. Capturas legais no PKHeX. Ajuste `9593`, ainda não testado |
 | Revanche diária | `daily_leaders` | Desligado | Ligar para o líder, com as 16 insígnias; uma vez por dia cada |
 | Pokémon de evento | `event_mons` | Desligado | Missões depois da Liga; o entregador das lojas dá as pistas |
 | Veteranos | `veterans` | Desligado | 19 treinadores na Rota 28, no Monte Prata e na Caverna Cerulean, depois da Liga; uma luta por dia com cada um. Sem efeito no PKHeX. Lista em [VETERANOS.md](VETERANOS.md); ajuste `9586` |

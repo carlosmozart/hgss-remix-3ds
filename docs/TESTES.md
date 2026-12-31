@@ -200,6 +200,12 @@ tem de agir como no original.
       das Bolotas: ele se lamenta, e nada trava.
 - [ ] Kurt, primeira vez: a neta pede o número do Kurt na conversa seguinte, e não na primeira.
 
+- [ ] **Safári sem espera** (grupo Mundo). Precisa poder mudar as áreas e colocar objetos. Ponha vários objetos do mesmo tipo
+      numa área, entre e procure na grama: aparecem espécies que não estavam lá. Exemplo: Metang na Montanha, com oito
+      pedras de qualquer tipo.
+- [ ] Safári, desligada: na mesma área, os Pokémon voltam aos de antes. Se possível, abrir no PKHeX um capturado com a
+      opção ligada: tem de ficar legal.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma

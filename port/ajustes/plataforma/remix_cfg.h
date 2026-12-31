@@ -33,7 +33,7 @@ static const RemixCfgRow kRemixStart[] = {
     { "exp_mult", 0 }, { "exp_share6", 0 }, { "exp_share_start", 0 }, { "egg_one_cycle", 0 }, { "catch_exp", 0 }, { "level_cap", 0 }, { "hp_type", 0 }, { "pickup_note", 0 },
     { "no_field_poison", 0 }, { "no_idle_calls", 0 }, { "release_item", 0 },
     { "relearn", 0 }, { "party_rename", 0 }, { "swap_items", 0 }, { "battle_field", 0 }, { "pick_ball", 0 },
-    { "bag_sort", 0 }, { "more_reg", 0 }, { "daycare_pc", 0 }, { "berry_time", 0 }, { "daily_leaders", 0 }, { "event_mons", 0 }, { "veterans", 0 }, { "strong_wild", 0 }, { "kurt_now", 0 }, { "dex_items", 0 }, { "dex_bonus", 0 }, { "shiny_icon", 0 }, { "catch_swap", 0 }, { "speaker_name", 0 }, { "repel_steps", 0 },
+    { "bag_sort", 0 }, { "more_reg", 0 }, { "daycare_pc", 0 }, { "berry_time", 0 }, { "daily_leaders", 0 }, { "event_mons", 0 }, { "veterans", 0 }, { "strong_wild", 0 }, { "safari_now", 0 }, { "kurt_now", 0 }, { "dex_items", 0 }, { "dex_bonus", 0 }, { "shiny_icon", 0 }, { "catch_swap", 0 }, { "speaker_name", 0 }, { "repel_steps", 0 },
     { "card_mon", 0 }, { "card_team", 0 }, { "card_line1", 0 }, { "card_line2", 0 }, { "card_stars", 0 }, { "card_photo", 0 },
     /* imagem e medicao */
     { "weather_fx", 0 }, { "long_showers", 0 }, { "fps_counter", 0 },
