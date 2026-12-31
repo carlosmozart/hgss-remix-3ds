@@ -1,6 +1,8 @@
 // HGSS Remix: parte comum das missoes do ramo ideias (9574 a 9576): letras, conversa, personagem no mapa e equipe do adversario.
 // Incluido no meio de cada arquivo; tudo aqui e static. Mesmo metodo do 9585 e do 9586.
 #define COMUM static __attribute__((unused))
+extern int P3DS_CfgInt(const char *key, int def);
+extern void PSPNativeMemLog(const char *fmt, ...);
 
 typedef struct {
     u16 especie, item;

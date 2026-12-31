@@ -1,0 +1,33 @@
+// Gerado por missoes_textos.py. Nao editar. \r = pagina nova.
+enum {
+    T_OAK,
+    T_SR,
+    T_PORTO_SEM,
+    T_PORTO,
+    T_PORTO_FIM,
+    T_TORRE,
+    T_NAO,
+    T_PERDEU,
+    T_ENTREGA,
+    T_CHEIO,
+    T_RECEBEU,
+    T_RECEBEU_PC,
+    T_MOSTRE,
+    T_FIM,
+};
+static const char *const sTexto[] = {
+    [T_OAK] = "Ah, %s!\rQuem trouxe o Orbe Vermelho de Hoenn\ntrouxe também o Orbe Azul.\rPergunte ao Sr. Pokémon com quem ele\nficou.",
+    [T_SR] = "O Orbe Azul? Ficou com a Dalva, uma\nTreinadora que vive do mar.\rO meu conhecido disse que só um\ncoração dourado\racordaria o Pokémon daquele Orbe.\nPensei nela na hora!\rProcure no porto de Olivine. Ela passa\no dia olhando as ondas.",
+    [T_PORTO_SEM] = "O mar anda agitado. Alguém acordou o\nPokémon da terra, tenho certeza.\rSe foi você, traga GROUDON. Preciso\nver com os meus olhos.",
+    [T_PORTO] = "Então foi você que acordou GROUDON!\rEu sou a Dalva. Capturei KYOGRE na\nTorre Enterrada,\re ele não sossega desde que GROUDON\nacordou.\rAcho que os dois querem se encontrar.\rMas só entrego KYOGRE a quem aguentar\numa tempestade.\rEspero você na Torre Enterrada!",
+    [T_PORTO_FIM] = "Espero você na Torre Enterrada!",
+    [T_TORRE] = "O povo de Hoenn fez esta torre para\nunir o mar, a terra e o céu.\rMostre que a terra sabe enfrentar a\nchuva. Quer batalhar comigo?",
+    [T_NAO] = "Sem pressa. A maré espera.",
+    [T_PERDEU] = "A chuva parou… Que batalha linda!",
+    [T_ENTREGA] = "KYOGRE olha para você como nunca olhou\npara mim.\rO mar não é de ninguém, %s. Eu\nsó cuidei de KYOGRE por um tempo.\rAgora é com você.",
+    [T_CHEIO] = "A sua equipe e o seu PC estão cheios.\nAbra um lugar e volte.",
+    [T_RECEBEU] = "Você recebeu KYOGRE!",
+    [T_RECEBEU_PC] = "Você recebeu KYOGRE!\rKYOGRE foi enviado para o PC.",
+    [T_MOSTRE] = "Mostre os dois ao Professor Oak. Ele\nvai adorar contar o resto do mito.",
+    [T_FIM] = "O mar voltou a ficar calmo. Obrigada,\n%s.",
+};

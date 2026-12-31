@@ -235,6 +235,19 @@ tem de agir como no original.
       no Monte Prata vem do 60 ao 70.
 - [ ] Duas versões, desligada: só os exclusivos da SoulSilver, e a Pokédex e o localizador voltam ao original.
 
+- [ ] **Missão do Kyogre** (grupo Mundo). Precisa do Groudon da Torre Enterrada. No laboratório de Pallet, fale com o Oak:
+      depois da fala dele sobre os dois lendários, ele cita o Orbe Azul sozinho, uma vez só.
+- [ ] Kyogre, Sr. Pokémon (casa da Rota 30): fala da Dalva. Com a Escama Vermelha na Bolsa, a troca pelo Compartilhador de
+      Exp. continua possível na conversa seguinte.
+- [ ] Kyogre, porto de Olivine: a Dalva está na beira do cais, de frente para o mar. Sem o Groudon na equipe, ela pede para
+      vê-lo; com ele, marca o encontro na torre.
+- [ ] Kyogre, Torre Enterrada: “Não” encerra. “Sim” abre a batalha com o nome Dalva, seis Pokémon e o Kyogre por último. Se
+      perder, ela continua lá.
+- [ ] Kyogre, entrega: retrato, som e Kyogre na equipe; repita com a equipe cheia (vai para o PC). Falar de novo não dá outro.
+- [ ] Kyogre, final: com Groudon e Kyogre na equipe, o Oak entrega o Orbe Verde, e o Rayquaza aparece na torre. Abra o Kyogre
+      no PKHeX: HeartGold, nível 50, Torre Enterrada, Bola Mergulho e Dalva como Treinadora, sem erro.
+- [ ] Kyogre, desligada: Oak, Sr. Pokémon e torre iguais ao original, e ninguém a mais no cais.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma

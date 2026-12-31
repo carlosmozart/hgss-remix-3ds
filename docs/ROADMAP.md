@@ -629,7 +629,7 @@ no console e uma linha no changelog.
 - [ ] Seis funções aprovadas pelo autor em 30/12/2026, programadas no ramo `ideias`, sem compilar. Marcada = escrita, não testada. Detalhes em
       [MUDANCAS.md](MUDANCAS.md#aprovadas-para-depois-dos-testes); a página de propostas é [roteiro/ideias.html](roteiro/ideias.html).
       Falas e equipes do Kyogre e do Silver: [roteiro/missoes.html](roteiro/missoes.html), aprovadas em 30/12/2026:
-  - [ ] Missão do Kyogre (abre o caminho para o Rayquaza sem troca);
+  - [x] Missão do Kyogre (`kyogre_quest`, ajuste 9576), que abre o caminho para o Rayquaza sem troca;
   - [ ] Caderno de missões;
   - [x] Torneio dos Líderes, com 4 ou 8 lutas (`leader_cup`, ajuste 9575);
   - [x] Safári sem espera (`safari_now`, ajuste 9593), legal no PKHeX;

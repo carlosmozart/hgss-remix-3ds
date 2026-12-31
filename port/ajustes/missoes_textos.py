@@ -31,6 +31,31 @@ FALAS = {
         'PAROU': 'O torneio acaba aqui. Volte quando quiser recomeçar!',
         'CAMPEAO': 'Você venceu o Torneio dos Líderes!|O Dojo nunca viu batalhas assim. Parabéns, %s!',
     },
+    '9576_remix_kyogre': {
+        'OAK': 'Ah, %s! Quem trouxe o Orbe Vermelho de Hoenn trouxe também o Orbe Azul.|'
+               'Pergunte ao Sr. Pokémon com quem ele ficou.',
+        'SR': 'O Orbe Azul? Ficou com a Dalva, uma Treinadora que vive do mar.|'
+              'O meu conhecido disse que só um coração dourado|acordaria o Pokémon daquele Orbe. Pensei nela na hora!|'
+              'Procure no porto de Olivine. Ela passa o dia olhando as ondas.',
+        'PORTO_SEM': 'O mar anda agitado. Alguém acordou o Pokémon da terra, tenho certeza.|'
+                     'Se foi você, traga GROUDON. Preciso ver com os meus olhos.',
+        'PORTO': 'Então foi você que acordou GROUDON!|'
+                 'Eu sou a Dalva. Capturei KYOGRE na Torre Enterrada,|e ele não sossega desde que GROUDON acordou.|'
+                 'Acho que os dois querem se encontrar. Mas só entrego KYOGRE a quem aguentar uma tempestade.|'
+                 'Espero você na Torre Enterrada!',
+        'PORTO_FIM': 'Espero você na Torre Enterrada!',
+        'TORRE': 'O povo de Hoenn fez esta torre para unir o mar, a terra e o céu.|'
+                 'Mostre que a terra sabe enfrentar a chuva. Quer batalhar comigo?',
+        'NAO': 'Sem pressa. A maré espera.',
+        'PERDEU': 'A chuva parou… Que batalha linda!',
+        'ENTREGA': 'KYOGRE olha para você como nunca olhou para mim.|'
+                   'O mar não é de ninguém, %s. Eu só cuidei de KYOGRE por um tempo. Agora é com você.',
+        'CHEIO': 'A sua equipe e o seu PC estão cheios. Abra um lugar e volte.',
+        'RECEBEU': 'Você recebeu KYOGRE!',
+        'RECEBEU_PC': 'Você recebeu KYOGRE!|KYOGRE foi enviado para o PC.',
+        'MOSTRE': 'Mostre os dois ao Professor Oak. Ele vai adorar contar o resto do mito.',
+        'FIM': 'O mar voltou a ficar calmo. Obrigada, %s.',
+    },
 }
 
 if __name__ == '__main__':

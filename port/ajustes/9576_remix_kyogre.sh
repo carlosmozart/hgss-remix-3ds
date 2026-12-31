@@ -1,0 +1,2 @@
+# HGSS Remix 9576: missao do Kyogre, opcao kyogre_quest (docs/MUDANCAS.md).
+step remix-9576 bash -c "cd '$C' && python3 '$ROOT/scripts/ss3ds_hooks.d/9576_remix_kyogre.py' && for f in 'src/remix_kyogre.c remix_kyogre.o none' 'src/field/field_control.c field__field_control.o 1' 'src/field_system.c field_system.o none' 'src/trainer_data.c trainer_data.o none'; do bash rebuild_game_object.sh \$f || exit 1; done"

@@ -13,6 +13,8 @@ s = p.read_text()
 if 'REMIX 9591' not in s:
     for velho, novo in (
         ('void SetUpScriptContextForMap(FieldSystem *fieldSystem, ScriptContext *ctx, u16 scriptId, u32 unused_r3) {\n', '''// REMIX 9591: posicoes no roteiro da casa do Kurt, conferidas byte a byte antes de mudar.
+#include "constants/maps.h"
+extern int P3DS_CfgInt(const char *key, int def);
 static void RemixKurt(FieldSystem *fieldSystem, u8 *base, u16 scriptId) {
     // 0x189: SetFlag FLAG_DAILY_KURT_MAKING_BALLS; NPCMsg 5 ("volte amanha")
     static const u8 espera[] = { 0x1E, 0x00, 0xA2, 0x0A, 0x2D, 0x00, 0x05 };
