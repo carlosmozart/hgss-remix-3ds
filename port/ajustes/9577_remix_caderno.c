@@ -9,7 +9,7 @@
 #include "system.h"
 
 // Marcas do save no fim da faixa dos Treinadores (0x550 + numero; o jogo tem 738, ate 0x831). Nenhum roteiro as usa.
-#define MARCA_OUVIU(m) (0x900 + (m)) // 0x900 a 0x910
+#define MARCA_OUVIU(m) (0x900 + (m)) // 0x900 a 0x910; 0x911 e do 9576
 #define EVENTOS 17 // M_QTD do 9585
 #define LINHAS  18 // o mesmo tamanho em psp_ctru.c
 
@@ -56,8 +56,8 @@ static void Anota(const char *nome, const char *pista, BOOL feita) {
     P3DS_RemixCaderno[1] = n + 1;
 }
 
-static const char *PistaKyogre(FieldSystem *fs) { // marcas do 9576: 0x5A Oak, 0x5B Sr. Pokemon, 0x5C porto, 0x5D venceu, 0x5E recebeu
-    if (Marca(fs, 0x5E)) {
+static const char *PistaKyogre(FieldSystem *fs) { // marcas do 9576: 0x5A Oak, 0x5B Sr. Pokemon, 0x5C porto, 0x5D venceu, 0x911 recebeu
+    if (Marca(fs, 0x911)) {
         return *GetVarPointer(fs, VAR_SCENE_EMBEDDED_TOWER) >= 5 ? "O Professor Oak viu GROUDON e KYOGRE juntos." : "Mostre GROUDON e KYOGRE juntos ao Professor Oak.";
     }
     if (Marca(fs, 0x5D)) return "Abra um lugar na equipe ou no PC e fale com a Dalva na Torre Enterrada.";
@@ -75,7 +75,7 @@ BOOL RemixCadernoAbre(FieldSystem *fs, u16 teclas) {
     P3DS_RemixCaderno[1] = 0;
     for (int feita = 0; feita < 2; feita++) { // as que faltam vem primeiro
         if (P3DS_CfgInt("kyogre_quest", 0) && Marca(fs, 0x5A)
-            && (Marca(fs, 0x5E) && *GetVarPointer(fs, VAR_SCENE_EMBEDDED_TOWER) >= 5) == feita) {
+            && (Marca(fs, 0x911) && *GetVarPointer(fs, VAR_SCENE_EMBEDDED_TOWER) >= 5) == feita) {
             Anota("O outro lado do mito", PistaKyogre(fs), feita);
         }
         for (int m = 0; m < EVENTOS && P3DS_CfgInt("event_mons", 0); m++) {

@@ -66,7 +66,7 @@ extern void sub_02060F78(LocalMapObject *object); // acerta a altura pelo chao
 #define MARCA_SR     0x5B
 #define MARCA_PORTO  0x5C
 #define MARCA_VENCEU 0x5D
-#define MARCA_DADO   0x5E
+#define MARCA_DADO   0x911 // 0x5E esconde um personagem de Olivine; 0x900 a 0x910 sao do 9577
 #define OBJ_ID       0xE4 // 0xC0 a 0xEF nao vao para o save (9585)
 #define OBJ_PRIMEIRO 0    // o Oak no laboratorio e o Sr. Pokemon em casa sao o objeto 0
 #define TREINADORA   TRAINER_ACE_TRAINER_F_SALMA // da a musica, a classe, o retrato e o premio

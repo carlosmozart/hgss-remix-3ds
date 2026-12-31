@@ -244,6 +244,7 @@ tem de agir como no original.
 - [ ] Kyogre, Torre Enterrada: “Não” encerra. “Sim” abre a batalha com o nome Dalva, seis Pokémon e o Kyogre por último. Se
       perder, ela continua lá.
 - [ ] Kyogre, entrega: retrato, som e Kyogre na equipe; repita com a equipe cheia (vai para o PC). Falar de novo não dá outro.
+- [ ] Kyogre, marca do save: depois de receber o Kyogre, saia de Olivine e volte. O personagem em 252,271 continua lá.
 - [ ] Kyogre, final: com Groudon e Kyogre na equipe, o Oak entrega o Orbe Verde, e o Rayquaza aparece na torre. Abra o Kyogre
       no PKHeX: HeartGold, nível 50, Torre Enterrada, Bola Mergulho e Dalva como Treinadora, sem erro.
 - [ ] Kyogre, desligada: Oak, Sr. Pokémon e torre iguais ao original, e ninguém a mais no cais.
