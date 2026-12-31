@@ -14,7 +14,8 @@ O projeto não distribui ROM nem jogo pronto. O instalador usa a cópia do seu p
 | Computador | Windows 10 ou 11, internet e uns 20 GB livres no disco C. O ideal são 16 GB de memória |
 | Tempo | A primeira montagem pode passar de uma hora. As seguintes são mais rápidas |
 
-HeartGold, SoulSilver de outros países e o 3DS comum ainda não são aceitos.
+O instalador já reconhece a HeartGold americana, mas o remix ainda não foi testado com ela. Cópias de outros países e o 3DS
+comum ainda não são aceitos.
 
 ## 1. Montar o jogo no PC
 
@@ -52,7 +53,7 @@ Se você escolheu o cartão no instalador, isso já foi feito. Se não:
 
 | Problema | O que fazer |
 |---|---|
-| O instalador recusa a ROM | Ela não é a SoulSilver americana, ou foi alterada. Faça outra cópia do cartucho |
+| O instalador recusa a ROM | Ela não é a SoulSilver nem a HeartGold americana, ou foi alterada. Faça outra cópia do cartucho |
 | A montagem parou | Clique em “Copiar registro” e cole o texto no [aviso de problema](https://github.com/carlosmozart/hgss-remix-3ds/issues) |
 | O jogo não tem som | Rode uma vez o homebrew DSP1 |
 | O menu HOME trava com o jogo instalado | Apague o jogo pelo FBI e use o Homebrew Launcher. O save fica no cartão |

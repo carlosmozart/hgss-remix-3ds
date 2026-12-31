@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila o port nativo de SoulSilver com os ajustes do remix (port/ajustes), dentro do Ubuntu (WSL2).
+# Compila o port nativo de SoulSilver ou HeartGold (a ROM decide; HeartGold ainda nao testada) com os ajustes do remix (port/ajustes), dentro do Ubuntu (WSL2).
 #
 #   bash compilar.sh checar                 mostra o que falta
 #   sudo bash compilar.sh preparar          instala as ferramentas (uma vez)
@@ -14,7 +14,8 @@ PORT_URL=https://github.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3d
 PORT_COMMIT=38cbae7fe143182c8313d5aa09da342b3473561a
 BUILDER_URL=https://github.com/unowncollectables/patch-builder.git
 BUILDER_COMMIT=6c56543200c42e384fed545ed681b0c99e034fdb
-ROM_SHA1=f8dc38ea20c17541a43b58c5e6d18c1732c7e582
+SS_SHA1=f8dc38ea20c17541a43b58c5e6d18c1732c7e582
+HG_SHA1=4fcded0e2713dc03929845de631d0932ea2b5a37
 
 AJUSTES=$(cd "$(dirname "$0")/../../port/ajustes" && pwd)
 
@@ -71,10 +72,18 @@ compilar() {
   [ -f "$rom" ] || erro "ROM nao encontrada: $rom"
   rom=$(realpath "$rom")
   sha=$(sha1sum "$rom" | cut -d' ' -f1)
-  [ "$sha" = "$ROM_SHA1" ] || erro "esta ROM nao e a SoulSilver (US) esperada.
-  SHA-1 dela:     $sha
-  SHA-1 esperado: $ROM_SHA1"
-  echo "ROM conferida."
+  # Cada versao tem os seus nomes, a sua arvore preparada e o seu montador; o projeto do port e o mesmo.
+  local nome pspoke montador
+  case "$sha" in
+    "$SS_SHA1") nome=soulsilver3ds pspoke=pspoke montador=ss_build.sh; export P3DS_SOULSILVER="$rom";;
+    "$HG_SHA1") nome=heartgold3ds pspoke=pspoke-hg montador=hg_build.sh; export P3DS_HEARTGOLD="$rom" REMIX_APLICAR="$AJUSTES/plataforma/aplicar.py"
+      echo "AVISO: a HeartGold com o remix nunca foi testada.";;
+    *) erro "esta ROM nao e a SoulSilver (US) nem a HeartGold (US) esperada.
+  SHA-1 dela:       $sha
+  SHA-1 SoulSilver: $SS_SHA1
+  SHA-1 HeartGold:  $HG_SHA1";;
+  esac
+  echo "ROM conferida: $nome."
   baixar "$PORT" "$PORT_URL" "$PORT_COMMIT"
   baixar "$BUILDER" "$BUILDER_URL" "$BUILDER_COMMIT"
   # A ordem da Fala Facil fica no codigo; se os textos mudaram, e preciso refaze-la antes.
@@ -82,8 +91,9 @@ compilar() {
     python3 "$AJUSTES/../../tools/ordem_fala_facil.py" --check || erro "ordem da Fala Facil desatualizada."
   fi
   # Os ajustes entram pelo mesmo mecanismo dos do port, depois dos dele (numeros 95xx).
-  (cd "$PORT" && bash scripts/bootstrap.sh)
-  local ganchos="$PORT/pspoke/scripts/ss3ds_hooks.d"
+  if [ "$pspoke" = pspoke ]; then (cd "$PORT" && bash scripts/bootstrap.sh)
+  else (cd "$PORT" && bash scripts/hg_build.sh --prepare); fi
+  local ganchos="$PORT/$pspoke/scripts/ss3ds_hooks.d"
   rm -f "$ganchos"/95??_remix_*
   cp "$AJUSTES"/95??_remix_* "$ganchos/"
   cp "$AJUSTES/chefes_remix.json" "$ganchos/9570_remix_chefes.json"
@@ -92,7 +102,7 @@ compilar() {
   cp "$AJUSTES/treino_remix.json" "$ganchos/9570_remix_treino.json"
   cp "$AJUSTES/encontros_remix.json" "$ganchos/9580_remix_encontros.json"
   # Base limpa: menu, valores iniciais e o que foi removido (docs/MUDANCAS.md).
-  python3 "$AJUSTES/plataforma/aplicar.py" "$PORT"
+  python3 "$AJUSTES/plataforma/aplicar.py" "$PORT" "$pspoke"
   export PSPOKE_QOL_INSTANT_TEXT=0 PSPOKE_QOL_MOVE_BUFFS=0
   export PSPOKE_QOL_TRADE_EVOS=1 PSPOKE_QOL_REPEL_PROMPT=1 PSPOKE_QOL_FORGET_HMS=1
   # Banner parado no .cia: o Lugia em 3D e o suspeito de travar o menu HOME (docs/MUDANCAS.md).
@@ -100,15 +110,15 @@ compilar() {
   mkdir -p "$BASE/logs"
   local log="$BASE/logs/build-$(date +%Y%m%d-%H%M%S).log"
   echo "Compilando. Registro completo: $log"
-  P3DS_ROOT="$PORT" P3DS_SOULSILVER="$rom" bash "$BUILDER/ss_build.sh" build link cia 2>&1 | tee "$log"
-  local jogo="$PORT/soulsilver3ds/full/soulsilver3ds.3dsx"
+  P3DS_ROOT="$PORT" bash "$BUILDER/$montador" build link cia 2>&1 | tee "$log"
+  local jogo="$PORT/$nome/full/$nome.3dsx"
   [ -f "$jogo" ] || erro "o jogo nao foi gerado; veja $log"
   if [ -n "$saida" ]; then
     mkdir -p "$saida"
     cp -f "$jogo" "$saida/"
     [ ! -f "${jogo%.3dsx}.cia" ] || cp -f "${jogo%.3dsx}.cia" "$saida/"
     [ ! -f "${jogo%.3dsx}-comum.cia" ] || cp -f "${jogo%.3dsx}-comum.cia" "$saida/"  # para o 3DS comum
-    # Textos e graficos em portugues: copiar para sdmc:/3ds/soulsilver3ds/. Tem conteudo da ROM: nao distribuir.
+    # Textos e graficos em portugues: copiar para sdmc:/3ds/$nome/. Tem conteudo da ROM: nao distribuir.
     python3 "$AJUSTES/../../tools/localize_portuguese.py" --gerar "$rom" --saida "$saida/textos_pt.narc"
     python3 "$AJUSTES/../../tools/graficos_portugues.py" "$rom" --saida "$saida/zukan_pt.narc"
     python3 "$AJUSTES/../../tools/imagens_portugues.py" "$rom" --saida "$saida/imagens_pt.bin"
@@ -125,7 +135,7 @@ compilar() {
 
 limpar() {
   [ "$(id -u)" != 0 ] || erro "rode sem sudo."
-  rm -rf "${PORT:?}/pspoke/.work"
+  rm -rf "${PORT:?}/pspoke/.work" "${PORT:?}/pspoke-hg/.work"
   echo "Arvore preparada apagada; a proxima compilacao parte do zero."
 }
 

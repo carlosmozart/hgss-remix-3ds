@@ -598,11 +598,13 @@ no console e uma linha no changelog.
 ## Fase 10 — HeartGold, estabilidade e desempenho
 
 - [x] Logo (`heartgold_logo.jpeg`) e ícone (`heartgoldremix.jpeg`) do HeartGold Remix, entregues pelo autor em 30/12/2026.
-      Ainda não são usados em nenhum lugar.
-- [ ] Preparar o remix para a HeartGold (levantado em 30/12/2026, nada feito): o `compilar.sh` e o instalador só
-      aceitam a SoulSilver; `aplicar.py` só altera a pasta `pspoke`, e o port monta a HeartGold em `pspoke-hg`; Mantine,
-      Phanpy e Gligar já existem nela, então faltam trocas para os exclusivos da SoulSilver (`encontros_remix.json`);
-      logo, ícone e nome são fixos; textos e imagens precisam ser conferidos com a ROM dela.
+      Viraram `remix_logo_hg.png`, `remix_banner_hg.png` e `remix_icon_hg.png`, em `port/ajustes/plataforma/`.
+- [x] Montagem preparada para a HeartGold (31/12/2026, ramo `ideias`, sem compilar): o `compilar.sh` e o instalador
+      reconhecem a versão pela ROM; `aplicar.py` também altera `pspoke-hg`; nome, logo, ícone, banner e som do menu HOME
+      mudam com ela. Os saves e a pasta do cartão são separados.
+- [ ] Preparar o jogo para a HeartGold: Mantine, Phanpy e Gligar já existem nela, então faltam trocas para os exclusivos da
+      SoulSilver (`encontros_remix.json`); a missão do Kyogre só existe na SoulSilver, e a inversa, com o Groudon, está por
+      fazer; textos e imagens precisam ser gerados com a ROM dela.
 - [ ] **HeartGold:** compilar, testar no Azahar e depois no console. É território
       novo: nem o autor o jogou.
 - [ ] Conferir as diferenças entre as versões: abertura, lendários, encontros e

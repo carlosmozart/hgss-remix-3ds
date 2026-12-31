@@ -260,6 +260,16 @@ tem de agir como no original.
 - [ ] Caderno: salve, feche o jogo e abra. As pistas continuam lá.
 - [ ] Caderno, desligada: SELECT no mapa não faz nada, como no original.
 
+## HeartGold (ramo `ideias`; por último)
+
+- [ ] Antes, monte de novo a SoulSilver: o `compilar.sh` mudou, e ela precisa sair igual a antes.
+- [ ] `compilar.sh compilar` com a ROM da HeartGold (US): avisa que ela não foi testada e gera `heartgold3ds.3dsx` e `.cia`.
+      Se parar em textos ou imagens, a mensagem diz qual arquivo difere da SoulSilver.
+- [ ] Menu HOME: nome “HeartGold Remix”, ícone e logo do Ho-Oh, com a música e o grito dele. O título fica ao lado do da
+      SoulSilver, sem trocar o lugar dela.
+- [ ] O save fica em `3ds/heartgold3ds/heartgold.sav`, e o da SoulSilver não muda.
+- [ ] Instalador: escolha a ROM da HeartGold. A nota diz que é uma cópia perfeita e que ainda não foi testada.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma

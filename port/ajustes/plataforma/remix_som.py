@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Som do menu HOME: a musica do encontro com o Lugia, com o grito dele, tocada a partir da ROM de cada pessoa.
+"""Som do menu HOME: a musica do encontro com o Lugia (na HeartGold, o Ho-Oh), com o grito dele, tocada a partir da ROM de cada pessoa.
 
     python3 remix_som.py ROM SAIDA.wav PASTA_DO_NDSPY PASTA_DO_BANNER3D
 
@@ -154,9 +154,10 @@ def principal(rom, saida):
     dados = open(rom, 'rb').read()
     arq = next(f for f in parse_nitrofs(dados) if f['path'].endswith('gs_sound_data.sdat'))
     D = soundArchive.SDAT(dados[arq['offset']:arq['offset'] + arq['size']])
-    som = toca(D, 'SEQ_GS_E_LUGIA', 3.2)
+    hg = dados[12:16] == b'IPKE'
+    som = toca(D, 'SEQ_GS_E_HOUOU' if hg else 'SEQ_GS_E_LUGIA', 3.2)
     som = som / np.abs(som).max()
-    g = grito(D, 249)[:int(1.82 * R)]
+    g = grito(D, 250 if hg else 249)[:int(1.82 * R)]
     n = int(.05 * R)
     g[-n:] *= (np.cos(np.linspace(0, np.pi, n))[:, None] + 1) / 2
     g[:60] *= np.linspace(0, 1, 60)[:, None]

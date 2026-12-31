@@ -82,7 +82,7 @@ montar() {
     bash "$PROJETO/tools/fase1/compilar.sh" limpar
   fi
   echo "$ajustes" > "$PASTA/ajustes.txt"
-  rm -f "$HGSS_BASE"/port/soulsilver3ds/full/soulsilver3ds.{3dsx,cia}
+  rm -f "$HGSS_BASE"/port/soulsilver3ds/full/soulsilver3ds.{3dsx,cia} "$HGSS_BASE"/port/heartgold3ds/full/heartgold3ds.{3dsx,cia}
   bash "$PROJETO/tools/fase1/compilar.sh" compilar "$rom" "$saida"
 }
 

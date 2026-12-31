@@ -25,14 +25,16 @@ from pathlib import Path
 VERSAO = '0.0.2'
 SITE = 'https://carlosmozart.github.io/hgss-remix-3ds/'
 PROBLEMAS = 'https://github.com/carlosmozart/hgss-remix-3ds/issues'
-ROM_SHA1 = 'f8dc38ea20c17541a43b58c5e6d18c1732c7e582'
+# codigo no cabecalho da ROM -> nome, comeco dos nomes de arquivo e SHA-1 da copia perfeita
+VERSOES = {'IPGE': ('SoulSilver', 'soulsilver', 'f8dc38ea20c17541a43b58c5e6d18c1732c7e582'),
+           'IPKE': ('HeartGold', 'heartgold', '4fcded0e2713dc03929845de631d0932ea2b5a37')}
 ROM_TAMANHO = 134217728
 AQUI = Path(getattr(sys, '_MEIPASS', Path(__file__).resolve().parent))
 PADRAO = Path.home() / 'HGSS Remix'
 # As distribuicoes que ja existiam quando o instalador instalou o Ubuntu: so uma que nao esteja aqui pode ser apagada inteira.
 MARCA = Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'HGSS Remix' / 'ubuntu.txt'
 SEM_JANELA = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
-JOGO = ('soulsilver3ds.3dsx', 'textos_pt.narc', 'zukan_pt.narc', 'imagens_pt.bin')
+JOGO = ('textos_pt.narc', 'zukan_pt.narc', 'imagens_pt.bin')  # mais o .3dsx, que muda de nome com a versao
 LINHAS = 13600  # tamanho do registro de uma montagem completa: serve so para a barra andar
 MEMORIA_MINIMA = 17  # GB, somando a memoria e a troca do Ubuntu
 
@@ -72,6 +74,15 @@ def explica(texto):
 
 # --- conferencias
 
+def versao_da_rom(caminho):
+    """(nome, comeco dos nomes de arquivo, SHA-1), ou None se nao for uma das duas americanas."""
+    try:
+        with open(caminho, 'rb') as f:
+            return VERSOES.get(f.read(16)[12:16].decode('ascii', 'replace'))
+    except OSError:
+        return None
+
+
 def confere_rom(caminho):
     """None se for a ROM certa; senao, uma frase com o problema."""
     p = Path(caminho)
@@ -80,12 +91,10 @@ def confere_rom(caminho):
             return 'Arquivo não encontrado.'
         with open(p, 'rb') as f:
             codigo = f.read(16)[12:16].decode('ascii', 'replace')
-            if codigo[:3] == 'IPK':
-                return 'Esta é a HeartGold. Por enquanto, o remix só funciona com a SoulSilver americana.'
-            if codigo[:3] == 'IPG' and codigo != 'IPGE':
-                return 'Esta SoulSilver é de outra região. É preciso a americana.'
-            if codigo != 'IPGE':
-                return 'Este arquivo não é a SoulSilver americana em formato .nds. Se for um .zip, extraia antes.'
+            if codigo not in VERSOES:
+                if codigo[:3] in ('IPG', 'IPK'):
+                    return f'Esta {"SoulSilver" if codigo[:3] == "IPG" else "HeartGold"} é de outra região. É preciso a americana.'
+                return 'Este arquivo não é a SoulSilver nem a HeartGold americana em formato .nds. Se for um .zip, extraia antes.'
             if p.stat().st_size < ROM_TAMANHO:
                 return 'Esta cópia foi cortada. Faça outra pelo GodMode9, sem a opção "trim".'
             f.seek(0)
@@ -94,9 +103,14 @@ def confere_rom(caminho):
                 conta.update(bloco)
     except OSError as e:
         return f'Não consegui ler o arquivo: {e.strerror}.'
-    if conta.hexdigest() != ROM_SHA1:
-        return 'É a SoulSilver americana, mas a cópia está alterada. Faça outra direto do cartucho.'
+    if conta.hexdigest() != VERSOES[codigo][2]:
+        return f'É a {VERSOES[codigo][0]} americana, mas a cópia está alterada. Faça outra direto do cartucho.'
     return None
+
+
+def nota_da_rom(caminho):
+    nome = (versao_da_rom(caminho) or VERSOES['IPGE'])[0]
+    return f'{nome} americana, cópia perfeita.' + (' O remix ainda não foi testado com ela.' if nome == 'HeartGold' else '')
 
 
 def confere_saida(pasta):
@@ -231,6 +245,8 @@ class Montagem:
         self.parar = threading.Event()
         self.registro = []
         self.ubuntu = self.usuario = ''
+        self.base = (versao_da_rom(self.rom) or VERSOES['IPGE'])[1]
+        self.jogo = self.base + '3ds'
 
     def diz(self, texto):
         self.registro.append(texto)
@@ -328,15 +344,16 @@ class Montagem:
     def _separa(self, bruto):
         """Monta a pasta que vai para a raiz do cartao."""
         raiz = self.saida / 'cartao SD'
-        pasta = raiz / '3ds' / 'soulsilver3ds'
+        pasta = raiz / '3ds' / self.jogo
         pasta.mkdir(parents=True, exist_ok=True)
-        for nome in JOGO:
+        for nome in (self.jogo + '.3dsx', *JOGO):
             if not (bruto / nome).is_file() or not (bruto / nome).stat().st_size:
                 raise Falha(f'A montagem terminou sem o arquivo {nome}. Use "Copiar registro" e me mande o texto.')
             shutil.move(bruto / nome, pasta / nome)
-        if (bruto / 'soulsilver3ds.cia').is_file():
+        cia = self.jogo + '.cia'
+        if (bruto / cia).is_file():
             (raiz / 'cias').mkdir(exist_ok=True)
-            shutil.move(bruto / 'soulsilver3ds.cia', raiz / 'cias' / 'soulsilver3ds.cia')
+            shutil.move(bruto / cia, raiz / 'cias' / cia)
         shutil.rmtree(bruto, ignore_errors=True)
         shutil.copyfile(AQUI / 'LEIA-ME.txt', self.saida / 'LEIA-ME.txt')
         return raiz
@@ -346,17 +363,18 @@ class Montagem:
         destino = Path(self.cartao)
         if not (destino / 'Nintendo 3DS').is_dir():
             raise Falha('O jogo está pronto no PC, mas não encontrei mais o cartão SD. Copie o conteúdo da pasta "cartao SD" para ele.')
-        antes = destino / '3ds' / 'soulsilver3ds'
-        saves = [p for p in antes.glob('soulsilver.sav*') if p.is_file()] if antes.is_dir() else []
+        antes = destino / '3ds' / self.jogo
+        saves = [p for p in antes.glob(self.base + '.sav*') if p.is_file()] if antes.is_dir() else []
         if saves:
             guarda = self.saida / 'copias do save' / datetime.datetime.now().strftime('%Y-%m-%d %Hh%Mm%S')
             guarda.mkdir(parents=True)
             for p in saves:
                 shutil.copy2(p, guarda / p.name)
             self.diz(f'Cópia do save guardada em {guarda}')
-        arquivos = [p for p in raiz.rglob('*') if p.is_file()]
+        # A outra versao pode estar na mesma pasta do PC: so vai a que acabou de ser montada.
+        arquivos = [p for p in raiz.rglob('*') if p.is_file() and (self.jogo in p.relative_to(raiz).parts or p.name == self.jogo + '.cia')]
         # A ROM so vai se ainda nao estiver la, do mesmo tamanho.
-        arquivos = [p for p in arquivos if not (p.name == 'soulsilver.nds' and (destino / p.relative_to(raiz)).is_file()
+        arquivos = [p for p in arquivos if not (p.name == self.base + '.nds' and (destino / p.relative_to(raiz)).is_file()
                                                 and (destino / p.relative_to(raiz)).stat().st_size == p.stat().st_size)]
         if shutil.disk_usage(destino).free < sum(p.stat().st_size for p in arquivos) + (64 << 20):
             raise Falha('O jogo está pronto no PC, mas o cartão SD não tem espaço. Libere uns 300 MB nele.')
@@ -385,7 +403,7 @@ class Montagem:
             if shutil.disk_usage(self.saida.anchor).free < 1 << 30:
                 raise Falha('Falta espaço na pasta do jogo. Libere pelo menos 1 GB nesse disco.')
             # A ROM vai para a pasta do cartao antes: o Ubuntu nem sempre enxerga pendrives.
-            final = self.saida / 'cartao SD' / '3ds' / 'soulsilver3ds' / 'soulsilver.nds'
+            final = self.saida / 'cartao SD' / '3ds' / self.jogo / (self.base + '.nds')
             final.parent.mkdir(parents=True, exist_ok=True)
             if final.resolve() != self.rom.resolve() and (not final.is_file() or confere_rom(final)):
                 shutil.copyfile(self.rom, final)
@@ -542,7 +560,7 @@ def janela():
         return v, n, [e, *bs]
 
     def escolhe_rom():
-        a = filedialog.askopenfilename(title='Escolha a sua SoulSilver', filetypes=[('Jogo de DS', '*.nds'), ('Todos', '*.*')])
+        a = filedialog.askopenfilename(title='Escolha a sua ROM', filetypes=[('Jogo de DS', '*.nds'), ('Todos', '*.*')])
         if a:
             rom.set(os.path.normpath(a))
 
@@ -559,7 +577,7 @@ def janela():
             messagebox.showinfo('Cartão SD', 'Não encontrei o cartão. Coloque no PC o cartão que tem a pasta "Nintendo 3DS" e tente de novo.' if not achou
                                 else 'Há mais de um cartão: ' + ', '.join(achou) + '\nDigite no campo a letra do que você quer usar.')
 
-    rom, n_rom, w_rom = campo(0, 'Sua SoulSilver americana (.nds)', 'A cópia do seu próprio cartucho. O arquivo só é lido.', ('Escolher', escolhe_rom))
+    rom, n_rom, w_rom = campo(0, 'Sua SoulSilver ou HeartGold americana (.nds)', 'A cópia do seu próprio cartucho. O arquivo só é lido.', ('Escolher', escolhe_rom))
     saida, n_saida, w_saida = campo(3, 'Pasta do jogo montado', 'Fica aqui no PC. Precisa de uns 20 GB livres no disco C na primeira vez.', ('Escolher', escolhe_saida))
     nota_cartao = 'Opcional. Se ficar vazio, você copia os arquivos depois.'
     cartao, n_cartao, w_cartao = campo(6, 'Cartão SD do New 3DS', nota_cartao, ('Procurar', acha_cartao))
@@ -720,7 +738,7 @@ def janela():
                     pinta()
                 elif tipo == 'rom' and a[0] == atual['conta']:
                     atual['ok'] = a[1] is None
-                    n_rom.config(text=a[1] or 'SoulSilver americana, cópia perfeita.', fg=COR['vermelho'] if a[1] else COR['verde'])
+                    n_rom.config(text=a[1] or nota_da_rom(rom.get()), fg=COR['vermelho'] if a[1] else COR['verde'])
                     libera()
                 elif tipo == 'pergunta':
                     a[2].put(messagebox.askyesno(a[0], a[1]))

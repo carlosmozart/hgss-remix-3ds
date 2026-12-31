@@ -16,7 +16,8 @@ Sem som: rode uma vez o homebrew DSP1.
 
 É UMA BETA
 - Ninguém terminou a campanha nesta versão. Salve com frequência e guarde cópias do save.
-- Só funciona com a SoulSilver americana, e só na linha New.
+- Funciona só com as versões americanas, e só na linha New. Com a HeartGold, o remix ainda não foi testado.
+  As pastas e os arquivos dela se chamam heartgold3ds, no lugar de soulsilver3ds.
 - Trocas e batalhas com outra pessoa não foram testadas.
 - As telas e equipes novas desta versão ainda não foram testadas num New 3DS, só no emulador.
 - Na lista do telefone, o texto "Creche Pokémon" fica em cima do nome da Sra. Creche.

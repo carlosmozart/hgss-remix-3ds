@@ -13,6 +13,10 @@ import sys
 from pathlib import Path
 
 port = Path(sys.argv[1])
+# 'pspoke' (SoulSilver) ou 'pspoke-hg' (HeartGold). O port monta a HeartGold com os mesmos arquivos de soulsilver3ds/, passados
+# por scripts/hg_rename.py; aqui muda so o que esse filtro nao alcanca: imagens, nome e o pspoke dela.
+pspoke = sys.argv[2] if len(sys.argv) > 2 else 'pspoke'
+HG = pspoke == 'pspoke-hg'
 aqui = Path(__file__).resolve().parent
 rel = 'soulsilver3ds/platform/'
 textos = {}
@@ -68,9 +72,10 @@ extern int GX_GetBankForBGExtPltt(void);
 ''')
 # banner parado do menu HOME: o nosso logo e o som tirado da ROM; sem ROM ou com erro, fica o toque do port
 for nome in ('remix_banner.png', 'remix_som.py', 'remix_comum.py', 'remix_icon.png'):
-    destino = port / 'soulsilver3ds/full/cia' / nome
-    if not destino.exists() or destino.read_bytes() != (aqui / nome).read_bytes():
-        destino.write_bytes((aqui / nome).read_bytes())
+    destino = port / ('heartgold3ds' if HG else 'soulsilver3ds') / 'full/cia' / nome
+    origem = aqui / (nome.replace('.png', '_hg.png') if HG else nome)
+    if not destino.exists() or destino.read_bytes() != origem.read_bytes():
+        destino.write_bytes(origem.read_bytes())
 troca('../full/Makefile', 'cia/art/banner.png $(ROOT)/tools/banner3d/make_banner.py', 'cia/art/banner.png cia/remix_banner.png cia/remix_som.py cia/remix_comum.py cia/remix_icon.png $(ROOT)/tools/banner3d/make_banner.py')
 troca('../full/Makefile', '\telse $(BT) makebanner -i build/cia/banner.png',
       '\telse cp cia/remix_banner.png build/cia/banner.png; python3 cia/remix_som.py "$(SSROM)" build/cia/remix.wav '
@@ -599,6 +604,19 @@ troca(u, 'static const char *const kKey[3][2] = { { "L R", "aba" }, { "A", "muda
 # --- cores e letras da interface (por ultimo: conta com os textos e telas ja no lugar)
 interface.aplica(troca, textos, carrega)
 
+if HG:
+    for nome, velho in (('../full/Makefile', 'SoulSilver Remix'), ('ss3ds_settings_ui.h', 'Pok\\351mon SoulSilver')):
+        if velho not in textos[nome]:
+            sys.exit(f'base limpa: {nome}: nome da HeartGold: nao achei {velho!r}')
+        textos[nome] = textos[nome].replace(velho, velho.replace('SoulSilver', 'HeartGold'))
+    # O hg_build.sh desfaz as mudancas em pspoke-hg antes de compilar; as nossas voltam logo depois.
+    hg = port / 'scripts/hg_build.sh'
+    s, linha = hg.read_text(encoding='utf-8'), '  python3 "$ROOT/scripts/hg_rename.py" tree "$HG"\n'
+    if 'REMIX_APLICAR' not in s:
+        if s.count(linha) != 1:
+            sys.exit('base limpa: hg_build.sh: fim da preparacao nao encontrado')
+        hg.write_text(s.replace(linha, linha + '  python3 "${REMIX_APLICAR:?}" "$ROOT" pspoke-hg   # remix\n'), encoding='utf-8', newline='\n')
+
 for nome, texto in textos.items():
     destino = port / rel / nome
     if destino.read_bytes() != texto.encode():
@@ -607,7 +625,7 @@ for nome, texto in textos.items():
 # logo do remix na tela de titulo: remix_logo.png vira 1 byte por ponto + paleta 0xAABBGGRR. Em cores cheias seriam 140 KB,
 # e a memoria fixa abaixo de 0x02800000 nao tem essa folga (mkld_ss.py recusa a ligacao).
 from PIL import Image
-_logo = Image.open(aqui / 'remix_logo.png').convert('RGBA').quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
+_logo = Image.open(aqui / ('remix_logo_hg.png' if HG else 'remix_logo.png')).convert('RGBA').quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
 _pal = _logo.getpalette('RGBA')
 _pal += [0] * (1024 - len(_pal))
 _px = [str(p) for p in _logo.tobytes()]
@@ -623,7 +641,7 @@ for cab, usa in (('remix_cfg.h', 'psp_ctru.c'), ('remix_logo.h', 'render3ds.cpp'
         (port / rel / usa).touch()
 # --- IA das batalhas: e codigo ARM traduzido, entao a correcao entra antes da traducao. O script do port percebe que o
 #     port.py mudou, traduz e recompila tudo uma vez. As funcoes RemixAi* ficam no gancho 9560.
-tradutor = port / 'pspoke/port/soulsilver-native-play/maploader'
+tradutor = port / pspoke / 'port/soulsilver-native-play/maploader'
 INI, FIM, ALVO = '# remix: inicio\n', '# remix: fim\n', '# This Thumb BL lands on the shared epilogue'
 s = (tradutor / 'port.py').read_text()
 if INI in s:
@@ -688,9 +706,9 @@ if novos != args:
 # --- arquivos novos do remix (remix_*.o): sempre na memoria, fora dos overlays. Sem isto, remontar as bibliotecas para em
 #     "Unclassified object".
 #     Com a arvore ja preparada, altera a copia dela: a do port nao tem o caminho da ROM e seria copiada por cima.
-reg = port / 'pspoke/.work/tree/test_out/soulsilver-native-overlays/build_registry.py'
+reg = port / pspoke / '.work/tree/test_out/soulsilver-native-overlays/build_registry.py'
 if not reg.exists():
-    reg = port / 'pspoke/port/soulsilver-native-overlays/build_registry.py'
+    reg = port / pspoke / 'port/soulsilver-native-overlays/build_registry.py'
 s = reg.read_text()
 VELHO, NOVO = "re.match(r'unk_(?:data_)?020[0-9a-fA-F]+\\.o$',name)", "re.match(r'(?:remix_\\w+|unk_(?:data_)?020[0-9a-fA-F]+)\\.o$',name)"
 if NOVO not in s:

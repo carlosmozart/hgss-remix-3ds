@@ -17,13 +17,14 @@ class Testes(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.p = Path(self.tmp.name)
 
-    def montagem(self, cartao=''):
+    def montagem(self, cartao='', codigo=b'IPGE'):
+        (self.p / 'rom.nds').write_bytes(bytes(12) + codigo)
         m = I.Montagem(self.p / 'rom.nds', self.p / 'saida é', cartao, nada, nada, lambda *_: False)
         bruto = m.saida / 'montagem'
         bruto.mkdir(parents=True)
-        for n in (*I.JOGO, 'soulsilver3ds.cia'):
+        for n in (*I.JOGO, m.jogo + '.3dsx', m.jogo + '.cia'):
             (bruto / n).write_bytes(n.encode())
-        nds = m.saida / 'cartao SD/3ds/soulsilver3ds/soulsilver.nds'
+        nds = m.saida / 'cartao SD/3ds' / m.jogo / (m.base + '.nds')
         nds.parent.mkdir(parents=True)
         nds.write_bytes(b'rom nova')
         return m, bruto
@@ -47,6 +48,23 @@ class Testes(unittest.TestCase):
         self.assertEqual(guardados, {'soulsilver.sav': b'meu save', 'soulsilver.sav.bak1': b'antes'})
         self.assertFalse(bruto.exists())
 
+    def test_heartgold(self):
+        c = self.p / 'cartao'
+        (c / 'Nintendo 3DS').mkdir(parents=True)
+        for v in ('heartgold', 'soulsilver'):
+            (c / f'3ds/{v}3ds').mkdir(parents=True)
+            (c / f'3ds/{v}3ds/{v}.sav').write_bytes(v.encode())
+        m, bruto = self.montagem(str(c), b'IPKE')
+        outra = m.saida / 'cartao SD/3ds/soulsilver3ds/textos_pt.narc'
+        outra.parent.mkdir(parents=True)
+        outra.write_bytes(b'da outra montagem')
+        m._copia(m._separa(bruto))
+        self.assertEqual({p.name for p in (c / '3ds/heartgold3ds').iterdir()}, {'heartgold3ds.3dsx', 'heartgold.nds', 'heartgold.sav', *I.JOGO})
+        self.assertEqual([p.name for p in (c / '3ds/soulsilver3ds').iterdir()], ['soulsilver.sav'])
+        self.assertTrue((c / 'cias/heartgold3ds.cia').is_file())
+        self.assertEqual([p.name for p in (m.saida / 'copias do save').rglob('*') if p.is_file()], ['heartgold.sav'])
+        self.assertIn('testado', I.nota_da_rom(self.p / 'rom.nds'))
+
     def test_cartao_sumiu(self):
         m, bruto = self.montagem(str(self.p / 'nao existe'))
         raiz = m._separa(bruto)
@@ -60,7 +78,7 @@ class Testes(unittest.TestCase):
             m._separa(bruto)
 
     def test_rom(self):
-        for codigo, frase in ((b'IPKE', 'HeartGold'), (b'IPGD', 'outra região'), (b'CPUE', 'não é'), (b'IPGE', 'cortada')):
+        for codigo, frase in ((b'IPKD', 'HeartGold é de outra'), (b'IPKE', 'cortada'), (b'IPGD', 'outra região'), (b'CPUE', 'não é'), (b'IPGE', 'cortada')):
             f = self.p / 'x.nds'
             f.write_bytes(b'POKEMON SS\0\0' + codigo + bytes(100))
             self.assertIn(frase, I.confere_rom(f))

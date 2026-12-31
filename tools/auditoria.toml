@@ -16,6 +16,9 @@
 "port/ajustes/plataforma/remix_logo.png" = "soulsilverremix.jpeg recortado"
 "port/ajustes/plataforma/remix_banner.png" = "soulsilverremix.jpeg recortado"
 "port/ajustes/plataforma/remix_icon.png" = "card2.jpeg reduzido"
+"port/ajustes/plataforma/remix_logo_hg.png" = "heartgold_logo.jpeg recortado"
+"port/ajustes/plataforma/remix_banner_hg.png" = "heartgold_logo.jpeg recortado"
+"port/ajustes/plataforma/remix_icon_hg.png" = "heartgoldremix.jpeg reduzido"
 
 # Caminhos de exemplo, que não são de ninguém
 [livres]
