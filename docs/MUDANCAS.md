@@ -136,16 +136,17 @@ uma pista por conversa.
 
 ## Aprovadas para depois dos testes
 
-Aprovadas pelo autor em 30/12/2026. **Nada programado ainda.** Todas entram como opção desligada no início.
+Aprovadas pelo autor em 30/12/2026. Todas entram como opção desligada no início. Estão sendo programadas no ramo
+`ideias`, separado do `sem-teste`. **Nada foi compilado nem testado.** A coluna da direita diz o que já está escrito.
 
-| Função | O que o autor decidiu | Efeito no PKHeX |
-|---|---|---|
-| Missão do Kyogre | Começa assim que o jogador mostra o Groudon ao Oak. É uma missão, e no fim o jogador recebe um Kyogre legítimo | Deve ficar legal; conferir antes de lançar |
-| Caderno de missões | Página na tela de baixo só com as pistas que o jogador já ouviu | Sem efeito |
-| Torneio dos Líderes | No Dojo, sem curar entre as lutas. O jogo pergunta o formato: 4 ou 8 batalhas | Sem efeito |
-| Safári sem espera | Os objetos fazem efeito completo logo depois de colocados | Conferir antes de programar |
-| Bolas do Kurt na hora | Ele entrega as Bolas logo depois de receber as Bolotas | Sem efeito |
-| Despedida do Silver | Depois do Red, última luta e cena curta em New Bark. As revanches da semana continuam | Sem efeito |
+| Função | O que o autor decidiu | Efeito no PKHeX | Situação |
+|---|---|---|---|
+| Missão do Kyogre | Começa assim que o jogador mostra o Groudon ao Oak. É uma missão, e no fim o jogador recebe um Kyogre legítimo | Deve ficar legal; conferir antes de lançar | Falta |
+| Caderno de missões | Página na tela de baixo só com as pistas que o jogador já ouviu | Sem efeito | Falta |
+| Torneio dos Líderes | No Dojo, sem curar entre as lutas. O jogo pergunta o formato: 4 ou 8 batalhas | Sem efeito | Falta |
+| Safári sem espera | Os objetos fazem efeito completo logo depois de colocados | Conferir antes de programar | Falta |
+| Bolas do Kurt na hora | Ele entrega as Bolas logo depois de receber as Bolotas | Sem efeito | Programada: `kurt_now`, ajuste `9591` |
+| Despedida do Silver | Depois do Red, última luta e cena curta em New Bark. As revanches da semana continuam | Sem efeito | Falta |
 
 **Kyogre, como fazer.** `ScrCmd_CheckKyogreGroudonInParty` pede na equipe um Kyogre com origem HeartGold (7) e um Groudon
 com origem SoulSilver (8). O Kyogre da missão segue o método dos Regis (`CriaRegi`, ajuste `9585`): cópia do encontro
@@ -325,6 +326,7 @@ Ajustes [`9561`](../port/ajustes/9561_remix_funcoes.py) a
 | Passos do Repelente | `repel_steps` | Desligado | Quantos passos faltam, no canto da tela de cima |
 | Da Creche para o PC | `daycare_pc` | Desligado | Com seis na equipe |
 | Tempo das Frutas | `berry_time` | Desligado | Aviso no aparelho dos vasos |
+| Bolas do Kurt na hora | `kurt_now` | Desligado | O Kurt entrega as Bolas na mesma conversa. Quem já estava esperando recebe na conversa seguinte. Sem efeito no PKHeX: são as mesmas Bolas. Ajuste `9591`, ainda não testado |
 | Revanche diária | `daily_leaders` | Desligado | Ligar para o líder, com as 16 insígnias; uma vez por dia cada |
 | Pokémon de evento | `event_mons` | Desligado | Missões depois da Liga; o entregador das lojas dá as pistas |
 | Veteranos | `veterans` | Desligado | 19 treinadores na Rota 28, no Monte Prata e na Caverna Cerulean, depois da Liga; uma luta por dia com cada um. Sem efeito no PKHeX. Lista em [VETERANOS.md](VETERANOS.md); ajuste `9586` |

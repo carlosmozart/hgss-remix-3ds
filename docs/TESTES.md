@@ -188,6 +188,18 @@ Guarde o save atual antes.
 - [ ] Com outra pessoa: cumprimentar, trocar, batalhar e criar um grupo.
 - [ ] Com servidor: “Sequência:” nas Salas de Batalha Wi-Fi, e a resposta “Paranormal” na pesquisa da Praça Wi-Fi.
 
+## 12. Funções do ramo ideias
+
+Só valem numa compilação do ramo `ideias`. Todas vêm desligadas, na aba REMIX. Teste cada uma primeiro desligada: o jogo
+tem de agir como no original.
+
+- [ ] **Bolas do Kurt na hora** (grupo Mundo). Precisa ter resolvido o Poço dos SLOWPOKE e ter Bolotas. Fale com o Kurt em
+      Azalea e entregue algumas: ele diz que terminou e entrega as Bolas na mesma conversa, na quantidade e no tipo certos.
+      Repita com outra cor.
+- [ ] Kurt, desligada: ele pede para voltar amanhã. Ligue a opção e fale de novo: ele entrega. Depois, cancele a escolha
+      das Bolotas: ele se lamenta, e nada trava.
+- [ ] Kurt, primeira vez: a neta pede o número do Kurt na conversa seguinte, e não na primeira.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma
