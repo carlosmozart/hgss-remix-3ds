@@ -206,6 +206,15 @@ tem de agir como no original.
 - [ ] Safári, desligada: na mesma área, os Pokémon voltam aos de antes. Se possível, abrir no PKHeX um capturado com a
       opção ligada: tem de ficar legal.
 
+- [ ] **Despedida do Silver** (grupo Mundo). Precisa ter vencido o Red. Vá a New Bark: ele espera à esquerda da placa do
+      laboratório. Diga “Não”: ele continua lá, e na segunda conversa vai direto ao desafio.
+- [ ] Silver, perder: você volta ao Centro Pokémon, e ele continua em New Bark.
+- [ ] Silver, vencer: seis Pokémon do 82 ao 85, com o nome do rival e a fala “…Perdi. E não estou com raiva”. Depois da
+      conversa, ele anda até a porta e some, sem escurecer a tela, e você volta a andar. Faça uma vez de baixo dele e, em
+      outra cópia do save, uma vez da direita: aí ele precisa dar a volta em você.
+- [ ] Silver, depois: salve, reabra e volte a New Bark. Ele não aparece mais, e a revanche da semana continua.
+- [ ] Silver, desligada: ninguém ao lado do laboratório.
+
 ## Não precisa provocar
 
 As telas de erro (ROM não encontrada, save inválido, travamento) estão sem acento de propósito. Se uma

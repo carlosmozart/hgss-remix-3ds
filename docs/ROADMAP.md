@@ -634,7 +634,7 @@ no console e uma linha no changelog.
   - [ ] Torneio dos Líderes, com 4 ou 8 lutas;
   - [x] Safári sem espera (`safari_now`, ajuste 9593), legal no PKHeX;
   - [x] Bolas do Kurt na hora (`kurt_now`, ajuste 9591);
-  - [ ] Despedida do Silver, em New Bark.
+  - [x] Despedida do Silver, em New Bark (`silver_farewell`, ajuste 9574).
 - [ ] **Selvagens das duas versões (ILEGAL)**, `both_versions`: levantamento pronto; falta o autor aprovar a lista em
       [roteiro/versoes.html](roteiro/versoes.html). Nada programado.
 - [x] Lista de testes no console: [TESTES.md](TESTES.md), agora uma só, na ordem do jogo.
